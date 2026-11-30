@@ -145,24 +145,35 @@
   },
   "fsq695b7cc": {
    "set": {
-    "url": "https://www.birbsbagel.com/"
+    "url": "https://www.birbsbagel.com/",
+    "address": "Webgasse 43",
+    "zip": "1060",
+    "lat": 48.1961,
+    "lng": 16.34435
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "Vienna audit: own website address",
+   "at": "2026-11-30"
   },
   "fsq6924316": {
    "set": {
-    "url": "https://celinas.at/"
+    "url": "https://celinas.at/",
+    "address": "Kolingasse 3/1",
+    "zip": "1090",
+    "lat": 48.21563,
+    "lng": 16.36162
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "Vienna audit: own website address",
+   "at": "2026-11-30"
   },
   "fsq68dfb19": {
    "set": {
-    "url": "https://www.shodai.at/"
+    "url": "https://www.shodai.at/",
+    "name": "Shodai Matcha (Donau Zentrum)",
+    "address": "Wagramer Straße 79",
+    "zip": "1220"
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "Vienna audit: shodai.at/standorte lists this branch",
+   "at": "2026-11-30"
   },
   "fsq6857d00": {
    "set": {
@@ -2591,6 +2602,44 @@
    },
    "why": "Same shop as the brand's own listing (Kettl, 70 Greenpoint Ave): named Kettl Greenpoint by the brand's own store list, and Greenpoint is in Brooklyn. One listing instead of two (2026-11-20).",
    "at": "2026-11-20"
+  },
+  "d470aa5e06": {
+   "set": {
+    "url": "https://www.matchakomachi.com/"
+   },
+   "why": "Vienna audit: old business.site page replaced by the brand website",
+   "at": "2026-11-30"
+  },
+  "0b98ca1b51": {
+   "set": {
+    "url": ""
+   },
+   "why": "Vienna audit: its website domain no longer exists",
+   "at": "2026-11-30"
+  },
+  "1f0d8b4ca5": {
+   "set": {
+    "name": "Bert Coffee & Matcha (Fleischmarkt)",
+    "address": "Fleischmarkt 20"
+   },
+   "why": "Vienna audit: bertcoffee.com address; capitals tidied",
+   "at": "2026-11-30"
+  },
+  "5efbd29e8a": {
+   "set": {
+    "name": "MiSA atelier (Siebensterngasse)",
+    "address": "Siebensterngasse 17",
+    "url": "https://www.misatea.com/"
+   },
+   "why": "Vienna audit: misatea.com: tastings and workshops atelier; the matcha bar is on Westbahnstraße",
+   "at": "2026-11-30"
+  },
+  "fsq62415f8": {
+   "set": {
+    "zip": "1010"
+   },
+   "why": "Vienna audit: Wipplingerstraße 3 is in the 1st district",
+   "at": "2026-11-30"
   }
  }
 }

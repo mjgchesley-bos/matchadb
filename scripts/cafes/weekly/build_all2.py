@@ -372,6 +372,11 @@ if dups:
 for c in cafes: c["_key"] = c["state"] if c["cc"] == "US" else CC3[c["cc"]]
 # Audit ledger (audit_ledger.json): every venue a reviewer decided REMOVE stays off the map for good, whichever source re-supplies it.
 # Venues with no decision yet are written to unaudited_ids.json; the weekly task must review them before they are trusted.
+# Hand decisions (manual_decisions.json) are merged into the ledger first, so a removal made by hand can never come back.
+import sys as _ls_sys
+_ls_sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import ledger_sync as _ls
+_ls.sync()
 _LEDGER_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "audit_ledger.json")
 _LEDGER = json.load(open(_LEDGER_FILE, encoding="utf-8")).get("decisions", {}) if os.path.exists(_LEDGER_FILE) else {}
 _before = len(cafes)
@@ -401,6 +406,11 @@ _CORR = json.load(open(_CORR_FILE, encoding="utf-8")).get("corrections", {}) if 
 for c in cafes:
     for k, v in (_CORR.get(c["id"], {}).get("set") or {}).items():
         if k in ("name", "url", "phone", "address", "city", "zip", "lat", "lng"): c[k] = v
+# Vienna spelling: one city name, and no ALL-CAPS addresses or branch names from place data.
+for c in cafes:
+    if c.get("cc") == "AT" and 48.11 <= c["lat"] <= 48.33 and 16.18 <= c["lng"] <= 16.58:
+        if str(c.get("city", "")).strip().lower() in ("wien", "vienna", ""): c["city"] = "Wien"
+        if len(c.get("address") or "") > 4 and c["address"].replace("ß", "").isupper(): c["address"] = c["address"].title()
 # Phone numbers we must not publish (blocked by their holder, fake, or shared by unrelated businesses). Runs last so no source can bring one back.
 import sys as _sys
 _sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

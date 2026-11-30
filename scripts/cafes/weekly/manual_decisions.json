@@ -58681,12 +58681,9 @@
   "q": "rage der Herkunft, der Qualität, der Ehrlichkeit. Als ich ein veganes Matcha Gelato entwickeln wollte, sagte mir jemand: „Es gibt über 200 Sorten Matcha.“ Meine"
  },
  "00d43420af": {
-  "d": "KEEP",
-  "r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site; live re-read:",
-  "at": "2026-11-19",
-  "rule": "R6",
-  "ev": "https://www.mikata.at/",
-  "q": "5 Stück) Okonomiyaki | お好み焼き Gegrillter Kohl und Eierkuchen mit Speck Matcha Tiramisu | 抹茶ティラミス Tiramisu mit Matcha (Japanisches Grünteepulver) Reservierung Mon"
+  "d": "REMOVE",
+  "r": "Vienna audit: restaurant rule: matcha appears only as a dessert, no matcha drink",
+  "at": "2026-11-30"
  },
  "727d44b9f6": {
   "d": "KEEP",
@@ -80558,5 +80555,35 @@
   "d": "REMOVE",
   "r": "owner request 2026-11-27 (Karabetian Import & Distribution): wholesale food distributor, not a café; phone/address/menu link are its distribution business. Do not recreate from its catalog (karabetian.com)",
   "at": "2026-11-29"
+ },
+ "fsqca49582": {
+  "d": "REMOVE",
+  "r": "Vienna audit: duplicate of Café Deli Noomi (same address and website, listed under a person's name)",
+  "at": "2026-11-30"
+ },
+ "fsqe1d93cc": {
+  "d": "REMOVE",
+  "r": "Vienna audit: duplicate of Daylounge Landstraßer Hauptstraße (listed under the company name)",
+  "at": "2026-11-30"
+ },
+ "fsq4fac1cc": {
+  "d": "REMOVE",
+  "r": "Vienna audit: Tuchlauben DUE: daylounge.at lists only Landstraßer Hauptstraße 2A there",
+  "at": "2026-11-30"
+ },
+ "24364cb97e": {
+  "d": "REMOVE",
+  "r": "Vienna audit: blank-address duplicate of Superfood Deli",
+  "at": "2026-11-30"
+ },
+ "fsq64f58c0": {
+  "d": "REMOVE",
+  "r": "Vienna audit: Café Freud is now Café Göttlich & Freud (own website), same address",
+  "at": "2026-11-30"
+ },
+ "d1301c5281": {
+  "d": "REMOVE",
+  "r": "Vienna audit: Purora: online-only shop based in Upper Austria, no venue in Vienna",
+  "at": "2026-11-30"
  }
 }
