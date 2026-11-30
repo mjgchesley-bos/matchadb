@@ -106,7 +106,7 @@ def merge(old, new):
 
 def merge_weekly(old, new):
     """Results from the weekly refresh. A failed fetch never removes anything. A fresh read that finds matcha replaces the old hits
-    (menus change). A fresh read that finds none removes the listing only after TWO weekly reads in a row find none."""
+    (menus change). A fresh read that finds none NEVER removes the listing (since 2026-11-19); it is only counted."""
     if old is None: return new
     if new.get("status") != "ok" or old.get("via") == "manual": return old     # hand-verified evidence is never overwritten by a crawl
     if new.get("via") != "render" and any(h.get("r") for h in old.get("hits", [])): return old      # a plain fetch cannot see a JavaScript menu, so it cannot contradict a rendered one

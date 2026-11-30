@@ -173,11 +173,12 @@ def pick_hosts(max_hosts):
     if max_hosts: items = items[:max_hosts]
     return items, state
 
-def crawl(items):
+def crawl(items, resume=False):
     hosts_file = f"{WORK}/w_hosts_{TAG}.json"
     out = f"{WORK}/w_{TAG}.jsonl"
-    json.dump(items, open(hosts_file, "w"))
-    if os.path.exists(out): os.remove(out)
+    if not resume:
+        json.dump(items, open(hosts_file, "w"))
+        if os.path.exists(out): os.remove(out)
     run(["node", f"{HERE}/crawl2.cjs", hosts_file, out, CONC], cwd=WORK, timeout=60 * 60 * 40)
     return out
 
@@ -270,6 +271,7 @@ def publish(tmp_d, tmp_p, new, old):
     run(["git", "add", "-A"], cwd=REPO)
     msg = f"Cafés weekly refresh {TODAY}: {sum(old.values())} -> {sum(new.values())}\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"
     run(["git", "commit", "-q", "-m", msg], cwd=REPO)
+    run(["git", "pull", "-q", "--rebase", "--autostash", "origin", "main"], cwd=REPO)     # daily bots (FX, news) push while a long crawl runs
     run(["git", "push", "-q", "origin", "main"], cwd=REPO)
 
 def review_suggestions():
@@ -284,16 +286,25 @@ def review_suggestions():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--no-publish", action="store_true"); ap.add_argument("--no-render", action="store_true"); ap.add_argument("--no-crawl", action="store_true"); ap.add_argument("--max-hosts", type=int, default=0); ap.add_argument("--allow-drop", default=None, help="reason: let a reviewed, deliberate drop of more than 3% through (e.g. a new chain rule)")
+    ap.add_argument("--no-publish", action="store_true"); ap.add_argument("--no-render", action="store_true"); ap.add_argument("--no-crawl", action="store_true"); ap.add_argument("--max-hosts", type=int, default=0); ap.add_argument("--resume", default=None, help="TAG (YYYYMMDD) of an interrupted crawl: keep its results, crawl only what is left, then build and publish"); ap.add_argument("--allow-drop", default=None, help="reason: let a reviewed, deliberate drop of more than 3% through (e.g. a new chain rule)")
     a = ap.parse_args()
     report = {"date": str(TODAY), "ok": False}
     try:
-        report["sources_changed"] = refresh_sources()
-        review_suggestions()
+        if a.resume:
+            global TAG
+            TAG = a.resume
+            report["resumed"] = TAG
+        else:
+            report["sources_changed"] = refresh_sources()
+            review_suggestions()
         if not a.no_crawl:
-            items, state = pick_hosts(a.max_hosts)
+            if a.resume:
+                items = json.load(open(f"{WORK}/w_hosts_{TAG}.json"))
+                state = json.load(open(STATE)) if os.path.exists(STATE) else {}
+            else:
+                items, state = pick_hosts(a.max_hosts)
             report["crawled_hosts"] = len(items)
-            out = crawl(items)
+            out = crawl(items, resume=bool(a.resume))
             update_state(state, out)
             if not a.no_render:
                 run([sys.executable, "-X", "utf8", "-I", f"{HERE}/render_step.py"], timeout=60 * 60 * 12, check=False)      # JavaScript-built ordering-platform menus

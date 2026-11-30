@@ -16,8 +16,9 @@ outside git; everything needed to rebuild them is in this folder.
 3. **Build.** `build_all2.py` merges the place sources with the crawl results. Rules worth knowing:
    - Chains are not listed: a website used by 25+ distinct outlets is a chain.
    - A listing needs matcha on the café's own site (or in its own name).
-   - Weekly crawl results replace older ones, but a listing is only removed after **two** weekly reads in a row find no
-     matcha (a failed fetch never removes anything).
+   - Weekly crawl results replace older ones, but a crawl that finds no matcha NEVER removes a listing (since 2026-11-19: plain
+     reads miss script-built and image menus). Misses are only counted; removal needs positive proof (closed, not a venue, duplicate,
+     shop only) recorded by a person's review. A failed fetch never removes anything either.
    - Two records for the same café (same website, same spot, similar name) become one.
    - A website that belongs to a group of same-named cafés is not credited to differently named places elsewhere.
 4. **Verify.** No region may shrink by more than 3%, JSON must parse, ids must be unique, coordinates valid, and the cafés in
@@ -29,6 +30,7 @@ outside git; everything needed to rebuild them is in this folder.
 python -I weekly_refresh.py                 # full weekly run
 python -I weekly_refresh.py --no-crawl      # rebuild and publish from the crawl results already on disk
 python -I weekly_refresh.py --no-publish    # do everything except publish
+python -I weekly_refresh.py --resume 20261129   # finish an interrupted crawl (keeps its results), then build and publish
 ```
 
 ## Honest limits
