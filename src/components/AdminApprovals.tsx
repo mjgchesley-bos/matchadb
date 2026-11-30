@@ -1,7 +1,7 @@
 "use client";
 
 import { Photo } from "@/components/PhotoViewer";
-import { ProductRequests, useProductQueue } from "@/components/AdminProductApprovals";
+import { AdminProducts } from "@/components/AdminProducts";
 import Link from "@/i18n/Link";
 import { useCallback, useEffect, useState } from "react";
 import { commentPhotoUrl } from "@/components/Comments";
@@ -264,10 +264,10 @@ export function useQueueCount(enabled: boolean): number | null {
   useEffect(() => {
     if (!enabled) return;
     let live = true;
-    const load = () => Promise.all([supabase().rpc("admin_queue"), supabase().rpc("admin_product_queue")]).then(([{ data, error }, prod]) => {
+    const load = () => supabase().rpc("admin_queue").then(({ data, error }) => {
       if (!live || error || !data) return;
       const q = data as Queue;
-      setN(q.requests.length + (q.removals?.length ?? 0) + q.events + q.event_photos + ((prod.data as unknown[] | null)?.length ?? 0));
+      setN(q.requests.length + (q.removals?.length ?? 0) + q.events + q.event_photos);
     });
     void load();
     const id = setInterval(load, 60000);
@@ -304,10 +304,9 @@ export function AdminApprovals({ onOpenEvents }: { onOpenEvents: () => void }) {
     void supabase().rpc("admin_queue").then(({ data, error }) => setQ(error || !data ? "error" : (data as Queue)));
   }, []);
   useEffect(load, [load]);
-  const products = useProductQueue();
   if (q === null) return <p className="mt-4 text-sm text-ink-faint">Loading…</p>;
   if (q === "error") return <p className="mt-4 text-sm text-ink-muted">The queue isn&apos;t available yet. Run <code>supabase/admin_queue.sql</code> in the Supabase SQL editor once.</p>;
-  const total = q.requests.length + (q.removals?.length ?? 0) + q.events + q.event_photos + products.items.length;
+  const total = q.requests.length + (q.removals?.length ?? 0) + q.events + q.event_photos;
   return (
     <section className="mt-4" aria-label="Approvals queue">
       {total === 0 ? (
@@ -321,7 +320,6 @@ export function AdminApprovals({ onOpenEvents }: { onOpenEvents: () => void }) {
           <ul className="mt-2 flex flex-col gap-3">{q.requests.map((r) => <RequestCard key={r.id} r={r} onDone={load} />)}</ul>
         </div>
       )}
-      <ProductRequests items={products.items} onDone={products.load} />
       {q.removals && q.removals.length > 0 && (
         <div className="mt-5">
           <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Café removal ({q.removals.length})</h2>
@@ -334,6 +332,7 @@ export function AdminApprovals({ onOpenEvents }: { onOpenEvents: () => void }) {
           <ul className="mt-2 divide-y divide-line rounded-sm border-2 border-line bg-paper-raised">{q.done.map((d) => <DoneRow key={d.id} d={d} />)}</ul>
         </div>
       )}
+      <AdminProducts />
       {(q.events > 0 || q.event_photos > 0) && (
         <div className="mt-5">
           <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Events</h2>

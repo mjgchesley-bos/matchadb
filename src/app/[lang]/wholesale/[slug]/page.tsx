@@ -6,7 +6,7 @@ import { BrandLogo } from "@/components/product-cards";
 import { CONTACT_EMAIL, SITE_URL } from "@/lib/site";
 import { SUPPLIERS, supplierBySlug, itemGrade, itemRegion, type CatalogItem, type Supplier } from "@/lib/suppliers";
 import { ProductCard } from "@/components/ProductCard";
-import { getBrandProducts } from "@/lib/db";
+import { getBrandProducts, recheckOwnerListings } from "@/lib/db";
 import { langOf } from "@/i18n/params";
 import { INTL_LANG, isLocale, type Locale } from "@/i18n/config";
 import { getT, getTV } from "@/i18n/server";
@@ -134,6 +134,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
   if (!s) notFound();
   const p = s.profile;
   const [owner, hasOwner] = await Promise.all([getSupplierOwnerData(slug), supplierHasOwner(slug)]);
+  recheckOwnerListings();
   const dbProducts = await Promise.all(s.brands.map(async (b) => ({ brand: b, products: await getBrandProducts(b) })));
   const productCount = dbProducts.reduce((n, x) => n + x.products.length, 0);
   const url = pageAlternates(lang, `/wholesale/${s.slug}`).canonical;

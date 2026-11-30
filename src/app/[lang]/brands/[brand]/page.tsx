@@ -3,7 +3,7 @@ import Link from "@/i18n/Link";
 import { PRODUCERS } from "@/lib/producers";
 
 import { notFound } from "next/navigation";
-import { getBrandProducts, getComparablePrices } from "@/lib/db";
+import { getBrandProducts, getComparablePrices, recheckOwnerListings } from "@/lib/db";
 import { getBrandSummary } from "@/lib/product-insight";
 import { formatPrice } from "@/lib/price";
 import { getExternalLinkInfo } from "@/lib/links";
@@ -37,6 +37,7 @@ export async function generateMetadata({
 }: {
   params: Promise<{ lang: string; brand: string }>;
 }): Promise<Metadata> {
+  recheckOwnerListings();
   const { brand, lang: rawLang } = await params;
   const lang: Locale = isLocale(rawLang) ? rawLang : "en";
   const t = getT(lang);
@@ -81,6 +82,7 @@ export default async function BrandPage({
 }: {
   params: Promise<{ lang: string; brand: string }>;
 }) {
+  recheckOwnerListings();
   const { brand } = await params;
   const lang = await langOf(params);
   const t = getT(lang);
@@ -238,7 +240,7 @@ export default async function BrandPage({
                       {tv("flavor", tag)}
                     </span>
                   ))}
-                  {p.provided_by_brand === 1 && <span className="rounded-full border border-matcha text-forest px-2 py-0.5 font-medium">{t("pc.byBrand")}</span>}
+                  {p.provided_by_brand === 1 && <span className="rounded-full border border-matcha text-forest px-2 py-0.5 font-medium">{p.owner_seller ? t("pc.bySeller", { name: p.owner_seller }) : t("pc.byBrand")}</span>}
                   {p.not_found === 1 && (
                     <span className="rounded-full bg-red-50 border border-red-200 text-red-700 dark:bg-red-950/60 dark:border-red-800 dark:text-red-200 font-medium px-2 py-0.5">
                       {t("br.unverifiable")}

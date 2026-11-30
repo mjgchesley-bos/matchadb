@@ -13,14 +13,8 @@ type Listed = { id: number; brand: string; name: string; price: number | null; c
 type Form = { name: string; description: string; amount: string; currency: string; grams: string; url: string; photo_path: string | null; b2c: boolean; brand: string; grade: string; cultivar: string; region: string; link_name: string | null; oldPrice: string };
 const BLANK: Form = { name: "", description: "", amount: "", currency: "USD", grams: "", url: "", photo_path: null, b2c: false, brand: "", grade: "", cultivar: "", region: "", link_name: null, oldPrice: "" };
 
-const STATUS: Record<string, [string, string]> = {
-  approved: ["In the product database", "border-matcha bg-matcha-soft text-forest"],
-  pending: ["Waiting for approval", "border-amber-500 bg-amber-100 text-amber-950"],
-  declined: ["Not approved for the database", "border-red-700 bg-red-100 text-red-900"],
-};
-
-// The owner's products, added once: each shows on the business page straight away, and with "Add to B2C product inventory" on it also joins the
-// public product database after our team approves it. Used inside the café page editor and on the wholesaler / brand business page.
+// The owner's products, added once: each shows on the business page as soon as it is saved, and with "Add to B2C product inventory" on it is in
+// the public product database at the same moment. Used inside the café page editor and on the wholesaler / brand business page.
 export function ProductsPanel({ onChange, title = "Products you sell" }: { onChange?: (p: Product[]) => void; title?: string }) {
   const supabase = useSb();
   const demo = useDemo();
@@ -76,10 +70,10 @@ export function ProductsPanel({ onChange, title = "Products you sell" }: { onCha
   const unlinked = mine.listed.filter((l) => !products.some((p) => p.link_name === l.name && p.brand === l.brand));
 
   // Tell the site to rebuild the pages this change shows on.
-  async function refresh(brand: string | null) {
+  async function refresh(brand: string | null, no?: number) {
     if (demo) return;
     const token = (await supabase().auth.getSession()).data.session?.access_token;
-    if (token) await fetch("/api/revalidate-products", { method: "POST", headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" }, body: JSON.stringify({ brand }) }).catch(() => {});
+    if (token) await fetch("/api/revalidate-products", { method: "POST", headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" }, body: JSON.stringify({ brand, no }) }).catch(() => {});
   }
   const reset = () => { setForm(BLANK); setEditing(null); };
 
@@ -127,13 +121,15 @@ export function ProductsPanel({ onChange, title = "Products you sell" }: { onCha
       : await supabase().from("business_products").insert({ user_id: user.id, ...row });
     if (res.error) setMsg(editing ? "Could not save that product." : "Could not add that product (60 is the limit).");
     else {
-      // read back: the database decides the approval status
+      // read back: the database says whether it is in the product database
       const list = await load();
       if (list) set(list);
+      const before = products!.find((p) => p.id === editing);
+      const now = list?.find((p) => (editing ? p.id === editing : !products!.some((o) => o.id === p.id)));
       reset();
-      const waiting = list?.some((p) => p.name === row.name && p.b2c_status === "pending");
-      setMsg(waiting ? "Saved. It's on your page now, and our team will check it before it appears in the product database." : "Saved.");
-      void refresh(row.brand);
+      setMsg(now?.b2c_status === "approved" ? "Saved. It's live on your page and in the product database." : "Saved. It's live on your page.");
+      if (before?.brand && before.brand !== row.brand) void refresh(before.brand, before.b2c_no);
+      void refresh(row.brand, now?.b2c_no);
     }
     setBusy(false);
   }
@@ -143,7 +139,7 @@ export function ProductsPanel({ onChange, title = "Products you sell" }: { onCha
     if (error) return setMsg("Could not remove that product.");
     set(products!.filter((x) => x.id !== p.id));
     if (editing === p.id) reset();
-    void refresh(p.brand);
+    void refresh(p.brand, p.b2c_no);
   }
   const toForm = () => formRef.current?.scrollIntoView({ block: "start", behavior: "smooth" });
   const edit = (p: Product) => {
@@ -175,7 +171,6 @@ export function ProductsPanel({ onChange, title = "Products you sell" }: { onCha
       {products.length > 0 && (
         <ul className="mt-3 flex flex-col gap-3">
           {products.map((p) => {
-            const st = p.b2c && p.b2c_status ? STATUS[p.b2c_status] : null;
             return (
               <li key={p.id} className="flex gap-3 rounded-sm border border-line bg-paper px-4 py-3 text-sm">
                 {p.photo_path && (
@@ -190,7 +185,8 @@ export function ProductsPanel({ onChange, title = "Products you sell" }: { onCha
                   {p.description && <p className="mt-1 whitespace-pre-line text-ink-muted">{p.description}</p>}
                   <p className="mt-2 flex flex-wrap items-center gap-2 text-xs">
                     <span className="rounded-full border border-line-strong px-2.5 py-0.5 text-ink-muted">On your page</span>
-                    {st && <span className={`rounded-full border px-2.5 py-0.5 font-medium ${st[1]}`}>{p.b2c_status === "pending" && p.b2c_live ? "Changes waiting for approval (earlier version is live)" : st[0]}</span>}
+                    {p.b2c_status === "approved" && <span className="rounded-full border border-matcha bg-matcha-soft px-2.5 py-0.5 font-medium text-forest">In the product database</span>}
+                    {p.b2c_status === "declined" && <span className="rounded-full border border-red-700 bg-red-100 px-2.5 py-0.5 font-medium text-red-900">Removed from the database by MatchaDB</span>}
                   </p>
                   <p className="mt-2 flex gap-4 text-xs">
                     <button type="button" onClick={() => edit(p)} className="text-matcha underline hover:text-forest">Edit</button>
@@ -248,7 +244,7 @@ export function ProductsPanel({ onChange, title = "Products you sell" }: { onCha
             </button>
             <span>Add to B2C <Link href="/browse" target="_blank" className="text-matcha underline underline-offset-2 hover:text-forest">product inventory</Link></span>
           </div>
-          <p className="mt-2 text-xs text-ink-muted">Shoppers can find it in our product database and on your brand page, marked &ldquo;Provided by the brand&rdquo;. Our team checks new products and changes before they appear there. Your own page updates at once.</p>
+          <p className="mt-2 text-xs text-ink-muted">Shoppers can find it in our product database and on the brand&apos;s page, marked as provided by you. It goes live as soon as you save, and so do your changes.</p>
           {form.b2c && (
             <div className="mt-3 grid gap-3 sm:grid-cols-2">
               <label className={lbl}>Brand name<input required minLength={2} maxLength={80} list="prod-brands" value={form.brand} onChange={(e) => f({ brand: e.target.value, link_name: null })} className={input} />

@@ -4,7 +4,7 @@ import { Fragment } from "react";
 import Image from "next/image";
 import Link from "@/i18n/Link";
 import { notFound } from "next/navigation";
-import { getProductById, getRelatedProducts, getBrandProducts, getComparablePrices } from "@/lib/db";
+import { getProductById, getRelatedProducts, getBrandProducts, getComparablePrices, recheckOwnerListings } from "@/lib/db";
 import { getPriceInsight } from "@/lib/product-insight";
 import { formatPrice, formatPriceVariant } from "@/lib/price";
 import { getExternalLinkInfo } from "@/lib/links";
@@ -80,6 +80,7 @@ export async function generateMetadata({
 }: {
   params: Promise<{ lang: string; id: string }>;
 }): Promise<Metadata> {
+  recheckOwnerListings();
   const { id, lang: rawLang } = await params;
   const lang: Locale = isLocale(rawLang) ? rawLang : "en";
   const t = getT(lang);
@@ -329,6 +330,7 @@ export default async function ProductDetailPage({
 }: {
   params: Promise<{ lang: string; id: string }>;
 }) {
+  recheckOwnerListings();
   const { id } = await params;
   const lang = await langOf(params);
   const t = getT(lang);
@@ -449,7 +451,7 @@ export default async function ProductDetailPage({
           {product.owner_photo && (
             <figure className="w-full max-w-[260px]">
               <Photo index={0} photos={[{ src: product.owner_photo, alt: product.product_name }]} className="block w-full" imgClass="aspect-square w-full rounded-sm border border-line object-cover" />
-              <figcaption className="mt-1 text-xs text-ink-faint">{t("prod.owner.photo")}</figcaption>
+              <figcaption className="mt-1 text-xs text-ink-faint">{product.owner_seller ? t("prod.owner.photoSeller", { name: product.owner_seller }) : t("prod.owner.photo")}</figcaption>
             </figure>
           )}
           {logoPath ? (
@@ -488,9 +490,9 @@ export default async function ProductDetailPage({
           {factsLine && <p className="text-ink-muted mt-2">{factsLine}</p>}
           {product.provided_by_brand === 1 && (
             <div className="mt-3 rounded-md border-2 border-matcha bg-matcha-soft px-4 py-3">
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-forest">{t("pc.byBrand")}</p>
+              <p className="font-mono text-xs uppercase tracking-[0.2em] text-forest">{product.owner_seller ? t("pc.bySeller", { name: product.owner_seller }) : t("pc.byBrand")}</p>
               {product.owner_description && <p className="mt-1.5 whitespace-pre-line text-sm leading-relaxed text-ink">{product.owner_description}</p>}
-              <p className="mt-1.5 text-xs text-ink-muted">{t("prod.owner.note")}</p>
+              <p className="mt-1.5 text-xs text-ink-muted">{product.owner_seller ? t("prod.owner.noteSeller", { name: product.owner_seller }) : t("prod.owner.note")}</p>
             </div>
           )}
           <ShelfButtons productId={product.id} productName={product.product_name} />

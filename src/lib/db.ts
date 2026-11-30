@@ -10,9 +10,9 @@ import type { BrandMatchaInfo } from "./store-types";
 import { SUPPLIERS } from "./suppliers";
 import { applyOwnerListings, fetchOwnerListings } from "./b2c-overlay";
 
-// The built database plus the approved products business owners list (b2c-overlay.ts). The owners' list is checked at most every
+// The built database plus the products business owners list (b2c-overlay.ts). The owners' list is checked at most every
 // OWNER_TTL_MS; the database is rebuilt in memory only when that list changes.
-const OWNER_TTL_MS = 20_000;
+const OWNER_TTL_MS = 5_000;   // short: what a business saves is meant to be live right away
 let engine: Promise<{ SQL: initSqlJs.SqlJsStatic; file: Buffer }> | null = null;
 let current: { db: Database; sig: string } | null = null;
 let checkedAt = 0;
@@ -48,7 +48,8 @@ export function getDb(): Promise<Database> {
   return refreshing;
 }
 
-// Look for owner changes on the very next read (after an approval or an edit).
+// Look for owner changes on the very next read. Called after an edit or a removal, and by pages cached for a day each time they are rebuilt
+// (a rebuild that used a list a few seconds old would keep the old details for the whole day).
 export function recheckOwnerListings(): void {
   checkedAt = 0;
 }
@@ -97,6 +98,7 @@ export type ProductRow = {
   provided_by_brand?: number;
   owner_photo?: string | null;
   owner_description?: string | null;
+  owner_seller?: string | null;   // the business that listed it, when that is not the brand itself
   // Only present on getProductById's `SELECT p.*` -- other queries here
   // select an explicit column list that doesn't include these, so they're
   // optional rather than columns every ProductRow is guaranteed to carry.
@@ -283,7 +285,7 @@ export async function getProducts(filters: BrowseFilters) {
             p.price_review_reason, p.fx_converted, p.fx_rate_date,
             p.grade, p.cultivar, p.region, p.organic_certified, p.source_url,
             p.has_contradictions, p.not_found, p.page_notes, p.price_link_only,
-            p.tasting_notes, p.flavor_tags, p.use_tags, p.provided_by_brand
+            p.tasting_notes, p.flavor_tags, p.use_tags, p.provided_by_brand, p.owner_seller
      FROM products p
      JOIN brands b ON p.brand_id = b.id
      ${whereSql}
@@ -345,7 +347,7 @@ export async function getPopularProducts(limit: number, shipsTo?: ShipRegion): P
             p.price_review_reason, p.fx_converted, p.fx_rate_date,
             p.grade, p.cultivar, p.region, p.organic_certified, p.source_url,
             p.has_contradictions, p.not_found, p.page_notes, p.price_link_only,
-            p.tasting_notes, p.flavor_tags, p.use_tags, p.provided_by_brand
+            p.tasting_notes, p.flavor_tags, p.use_tags, p.provided_by_brand, p.owner_seller
      FROM products p
      JOIN brands b ON p.brand_id = b.id
      WHERE p.not_found = 0 AND ${EXCLUDE_NOVELTY_FORMATS_SQL}${shipping ? ` AND ${shipping.sql}` : ""}
@@ -394,7 +396,7 @@ export async function getProductsByIds(ids: number[], shipsTo?: ShipRegion): Pro
             p.price_review_reason, p.fx_converted, p.fx_rate_date,
             p.grade, p.cultivar, p.region, p.organic_certified, p.source_url,
             p.has_contradictions, p.not_found, p.page_notes, p.price_link_only,
-            p.tasting_notes, p.flavor_tags, p.use_tags, p.provided_by_brand
+            p.tasting_notes, p.flavor_tags, p.use_tags, p.provided_by_brand, p.owner_seller
      FROM products p
      JOIN brands b ON p.brand_id = b.id
      WHERE p.not_found = 0 AND p.id IN (${ids.map(() => "?").join(",")})${shipping ? ` AND ${shipping.sql}` : ""}`,
@@ -509,7 +511,7 @@ export async function getComparablePrices(): Promise<ComparablePrice[]> {
       `SELECT p.id, b.name as brand, p.region, p.grade, p.price_usd, p.price_size_grams
        FROM products p JOIN brands b ON p.brand_id = b.id
        WHERE p.not_found = 0 AND p.price_needs_review = 0 AND p.price_link_only = 0
-         AND p.price_usd > 0 AND p.price_size_grams > 0`
+         AND p.price_usd > 0 AND p.price_size_grams > 0 AND p.owner_seller IS NULL`   // another seller's price isn't the brand's price
     )
   );
   comparablePricesCache = rows.map((r) => ({
@@ -768,7 +770,7 @@ export async function getBrandProducts(brandName: string) {
             p.price_review_reason, p.fx_converted, p.fx_rate_date,
             p.grade, p.cultivar, p.region, p.organic_certified, p.source_url,
             p.has_contradictions, p.not_found, p.page_notes, p.price_link_only,
-            p.tasting_notes, p.flavor_tags, p.use_tags, p.provided_by_brand
+            p.tasting_notes, p.flavor_tags, p.use_tags, p.provided_by_brand, p.owner_seller
      FROM products p JOIN brands b ON p.brand_id = b.id
      WHERE b.name = ?
      ORDER BY p.product_name COLLATE NOCASE`,
@@ -793,7 +795,7 @@ export async function getRelatedProducts(
             p.price_review_reason, p.fx_converted, p.fx_rate_date,
             p.grade, p.cultivar, p.region, p.organic_certified, p.source_url,
             p.has_contradictions, p.not_found, p.page_notes, p.price_link_only,
-            p.tasting_notes, p.flavor_tags, p.use_tags, p.provided_by_brand
+            p.tasting_notes, p.flavor_tags, p.use_tags, p.provided_by_brand, p.owner_seller
      FROM products p JOIN brands b ON p.brand_id = b.id
      WHERE p.id != ? AND p.not_found = 0
        AND ((? IS NOT NULL AND p.region = ?) OR (? IS NOT NULL AND p.grade = ?))

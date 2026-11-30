@@ -1,4 +1,4 @@
-// Approved products from business owners (supabase/b2c_products.sql) laid over the built product database in memory, so search, filters,
+// Products business owners put in the database (supabase/b2c_products.sql, b2c_instant.sql) laid over the built product database in memory, so search, filters,
 // brand pages, product pages and the sitemap all include them. A product that takes over a researched entry updates that entry (same page
 // address); any other one is added as its own product with an id above OWNER_ID_BASE.
 import http from "node:http";
@@ -8,7 +8,7 @@ import fxRate from "../../data/fx-rate.json";
 import { SUPPLIERS } from "./suppliers";
 import { productPhotoUrl, type ProductSnapshot } from "./business-products";
 
-export type OwnerListing = ProductSnapshot & { no: number; slugs: string[] };
+export type OwnerListing = ProductSnapshot & { no: number; slugs: string[]; business?: string | null };
 export const OWNER_ID_BASE = 1_000_000;
 
 const URL_BASE = process.env.NEXT_PUBLIC_SUPABASE_URL || "https://gropvtwigbddfikcujhz.supabase.co";
@@ -53,7 +53,7 @@ function dropResearchedPrices(db: Database, id: number): void {
 
 export function applyOwnerListings(db: Database, rows: OwnerListing[]): void {
   // the extra columns exist whether or not anyone has listed a product, so queries can always name them
-  for (const col of ["provided_by_brand INTEGER NOT NULL DEFAULT 0", "owner_photo TEXT", "owner_description TEXT"]) db.run(`ALTER TABLE products ADD COLUMN ${col}`);
+  for (const col of ["provided_by_brand INTEGER NOT NULL DEFAULT 0", "owner_photo TEXT", "owner_description TEXT", "owner_seller TEXT"]) db.run(`ALTER TABLE products ADD COLUMN ${col}`);
   const one = (sql: string, params: (string | number)[]) => db.exec(sql, params)[0]?.values[0]?.[0] as number | undefined;
   // one row that can't be applied is skipped: it must never take the whole database (every page) down with it
   for (const r of rows) {
@@ -69,20 +69,25 @@ function applyOne(db: Database, one: (sql: string, params: (string | number)[]) 
   const name = (r.name ?? "").trim(), brand = (r.brand ?? "").trim();
   if (!name || brand.length < 2 || !Number.isInteger(r.no)) return;
   let brandId = one("SELECT id FROM brands WHERE name = ? COLLATE NOCASE", [brand]);
+  const researched = brandId !== undefined && one("SELECT id FROM products WHERE brand_id = ? AND id < ? LIMIT 1", [brandId, OWNER_ID_BASE]) !== undefined;
   if (brandId === undefined) {
     db.run("INSERT INTO brands (name) VALUES (?)", [brand]);
     brandId = one("SELECT id FROM brands WHERE name = ?", [brand])!;
   }
   // Only the wholesale listing that sells a brand may replace that brand's researched entry.
   const sellsBrand = SUPPLIERS.some((s) => r.slugs.includes(s.slug) && s.brands.some((b) => b.toLowerCase() === brand.toLowerCase()));
+  // Labelled "Provided by the brand" only when that is so: the listing that sells it, or a brand of the business's own name that we hadn't researched.
+  // Anyone else's listing is labelled with their business name.
+  const business = (r.business ?? "").trim();
+  const seller = sellsBrand || (!researched && business.toLowerCase() === brand.toLowerCase()) ? null : business || "a MatchaDB business";
   const existing = r.link_name && sellsBrand ? one("SELECT id FROM products WHERE brand_id = ? AND product_name = ? AND id < ?", [brandId, r.link_name, OWNER_ID_BASE]) : undefined;
   const id = existing ?? OWNER_ID_BASE + r.no;
   if (existing === undefined) db.run("INSERT OR REPLACE INTO products (id, brand_id, product_name, disclosed_json, flavor_tags, use_tags) VALUES (?, ?, ?, '{}', '[]', '[]')", [id, brandId, name]);
   const url = r.url && /^https:\/\//.test(r.url) ? r.url : null;
   db.run(
     `UPDATE products SET product_name = ?, grade = COALESCE(?, grade), cultivar = COALESCE(?, cultivar), region = COALESCE(?, region), source_url = COALESCE(?, source_url),
-       not_found = 0, provided_by_brand = 1, owner_photo = ?, owner_description = ? WHERE id = ?`,
-    [name, r.grade, r.cultivar, r.region, url, r.photo_path ? productPhotoUrl(r.photo_path) : null, r.description || null, id]
+       not_found = 0, provided_by_brand = 1, owner_photo = ?, owner_description = ?, owner_seller = ? WHERE id = ?`,
+    [name, r.grade, r.cultivar, r.region, url, r.photo_path ? productPhotoUrl(r.photo_path) : null, r.description || null, seller, id]
   );
   if (r.price_amount != null && r.currency) {
     const amount = Number(r.price_amount), grams = r.size_grams != null ? Number(r.size_grams) : null;
