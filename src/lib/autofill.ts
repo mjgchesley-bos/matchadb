@@ -151,9 +151,8 @@ export function parseSite(htmlPages: { url: string; html: string }[], base: stri
   const out: Suggestions = {};
   const links: Record<string, string> = {};
   let text = "";
-  const nodes: unknown[] = [];
-  for (const { html } of htmlPages) {
-    nodes.push(...jsonLd(html));
+  for (const { html: raw } of htmlPages) {
+    const html = raw.replace(/<!--[\s\S]*?-->|<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<template[\s\S]*?<\/template>/gi, " ");
     text += " " + decode(html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ");
     for (const m of html.matchAll(/href=["']([^"']+)["']/gi)) {
       const href = decode(m[1]).trim();
@@ -173,30 +172,9 @@ export function parseSite(htmlPages: { url: string; html: string }[], base: stri
       }
     }
   }
-  for (const n of nodes as Record<string, unknown>[]) {
-    if (!out.public_email && typeof n.email === "string" && /^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(n.email.replace(/^mailto:/i, ""))) out.public_email = n.email.replace(/^mailto:/i, "").toLowerCase().slice(0, 120);
-    const same = Array.isArray(n.sameAs) ? n.sameAs : n.sameAs ? [n.sameAs] : [];
-    for (const href of same as string[]) {
-      for (const [key, re, fmt] of SOCIAL) {
-        const mm = re.exec(String(href));
-        if (mm) { const v = fmt(mm); if (v && !links[key]) links[key] = v.slice(0, 200); break; }
-      }
-    }
-  }
-  const hours = pickHours(nodes, hint);
-  if (Object.keys(hours).length) out.hours = hours;
+  // OWNER RULE 2026-11-30: only what the café shows its customers. Nothing from page code (schema.org data, meta descriptions, comments, hidden blocks).
   if (Object.keys(links).length) out.links = links;
 
-  const first = htmlPages[0]?.html ?? "";
-  const meta = (name: string) => {
-    const m = new RegExp(`<meta[^>]+(?:name|property)=["']${name}["'][^>]+content=["']([^"']*)["']`, "i").exec(first) ?? new RegExp(`<meta[^>]+content=["']([^"']*)["'][^>]+(?:name|property)=["']${name}["']`, "i").exec(first);
-    return m ? decode(m[1]).replace(/\s+/g, " ").trim() : "";
-  };
-  const desc = meta("og:description") || meta("description");
-  if (desc.length >= 25 && !/^(home|welcome)$/i.test(desc)) {
-    if (desc.length <= 140) out.tagline = desc;
-    else out.bio = desc.slice(0, 2500);
-  }
   const am = KEYWORDS.filter(([re]) => re.test(text)).map(([, a]) => a);
   if (am.length) out.amenities = am.slice(0, 16);
   out.website_url = base;

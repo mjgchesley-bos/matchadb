@@ -1,10 +1,11 @@
-"""OWNER RULE 2026-11-30: a café phone number is published only if the café shows it to its customers, i.e. it is visible on its own website.
-Numbers found only in page code (settings, schema.org data, scripts, comments, hidden elements) do not count.
+"""OWNER RULE 2026-11-30: we publish a fact copied from a café's website (phone, opening hours, description, social link) only if the café shows it to
+its customers, i.e. it is visible on its own site. Page code (settings, schema.org data, meta descriptions, scripts, comments, hidden elements) does not count.
 
-Reads each listing's own site (home page plus contact / visit / location pages), keeps what a visitor could see, and records which listing
-numbers appear there. Writes data/verified-phones.json = {café id: {"h": [hash of number], "d": date}}; the site shows only those numbers.
-Polite: honest user agent, robots.txt honoured, 1.5 s between requests to one site, 403/429 ends that site. Resumable.
-usage: python verify_phones.py [--data DIR] [--workers 12] [--max-age 42] [--sample N]
+Reads each listing's own site (home page plus contact / visit / hours / location pages), keeps what a visitor could see, and records which of the
+listing's facts appear there. Writes data/verified-facts.json = {café id: {"h": [phone hashes], "o": hours shown, "x": description shown,
+"s": [social networks linked], "d": date}}; the site shows only those. Polite: honest user agent, robots.txt honoured, 1.5 s between requests to one
+site, 403/429 ends that site. Resumable.
+usage: python verify_facts.py [--data DIR] [--workers 12] [--max-age 42] [--sample N]
 """
 import argparse, collections, concurrent.futures as cf, datetime, glob, html, json, os, random, re, sys, threading, time, unicodedata
 import urllib.error, urllib.parse, urllib.request, urllib.robotparser
@@ -18,9 +19,9 @@ from bs4 import BeautifulSoup, Comment
 
 sys.stdout.reconfigure(encoding="utf-8")
 UA = "MatchaDB-cafe-check/1.0 (+https://www.matchadb.com)"
-OUT = f"{REPO}/data/verified-phones.json"
-LOG = "C:/temp/cafes/phone_verify.jsonl"
-MORE = re.compile(r"contact|about|visit|find|location|info|kontakt|contatt|contacto|nous|acces|アクセス|店舗|お問|매장|오시는", re.I)
+OUT = f"{REPO}/data/verified-facts.json"
+LOG = "C:/temp/cafes/facts_verify.jsonl"
+MORE = re.compile(r"contact|about|visit|find|location|info|hours|horaire|öffnung|orari|horario|営業|kontakt|contatt|contacto|nous|acces|アクセス|店舗|お問|매장|오시는", re.I)
 PHONE = re.compile(r"\+?\d[\d \u00a0().\-/‐–−ー]{5,20}\d")
 
 _lock = threading.Lock()
@@ -57,7 +58,7 @@ def fetch(url):
         return body
 
 def visible(page):
-    """(numbers a visitor can see or tap, links on the page)"""
+    """(numbers a visitor can see or tap, other links on the page, the visible text)"""
     soup = BeautifulSoup(page, "html.parser")
     for t in soup(["script", "style", "noscript", "template", "head", "svg", "iframe"]): t.decompose()
     for c in soup.find_all(string=lambda s: isinstance(s, Comment)): c.extract()
@@ -71,15 +72,46 @@ def visible(page):
         href = str(a["href"]).strip()
         if href.lower().startswith("tel:"): nums.append(re.sub(r"\D", "", urllib.parse.unquote(href)))
         else: links.append((href, a.get_text(" ", strip=True)))
-    return [n for n in nums if len(n) >= 7], links
+    return [n for n in nums if len(n) >= 7], links, text
 
-def check(c, phones):
+def squash(t):
+    return re.sub(r"\s+", "", unicodedata.normalize("NFKC", t).lower()).replace("a.m.", "am").replace("p.m.", "pm")
+
+def time_forms(h, m):
+    h12, half = h % 12 or 12, "am" if h % 24 < 12 else "pm"
+    forms = {f"{h:02d}:{m:02d}", f"{h}:{m:02d}", f"{h12}:{m:02d}{half}", f"{h}h{m:02d}", f"{h:02d}h{m:02d}", f"{h}.{m:02d}", f"{h12}.{m:02d}{half}", f"{h}時{m:02d}分"}
+    if m == 0: forms |= {f"{h12}{half}", f"{h}h", f"{h}時", f"{h}uhr"}
+    return forms
+
+def hours_shown(hours, text):
+    """Every opening and closing time we hold must be readable on the site."""
+    times = set()
+    for line in hours:
+        for h, m, half in re.findall(r"(?<!\d)(\d{1,2})[:.h](\d{2})\s*([ap]\.?m\.?)?", str(line), re.I) + [(h, "0", a) for h, a in re.findall(r"(?<![\d:.])(\d{1,2})\s*([ap]\.?m\.?)", str(line), re.I)]:
+            h, m = int(h), int(m)
+            if half: h = h % 12 + (12 if half.lower().startswith("p") else 0)
+            if h <= 24 and m < 60: times.add((h, m))
+    times.discard((0, 0))
+    return bool(times) and all(any(f in text for f in time_forms(h, m)) for h, m in times)
+
+def words(t):
+    return re.sub(r"\W+", "", unicodedata.normalize("NFKC", t or "").lower())
+
+def social_key(u):
+    o = urllib.parse.urlparse(u)
+    return o.netloc.lower().removeprefix("www.").removeprefix("m.") + "/" + o.path.strip("/").lower()
+
+def check(c, phones, extra):
     """phones: the listing's candidate numbers. Returns the hashes of those the café shows on its own site."""
     base = c["url"] if re.match(r"https?://", c["url"]) else "http://" + c["url"]
     want = {p: re.sub(r"\D", "", p)[-8:] for p in phones}
     found, seen, queue = set(), set(), [base]
     status = "not shown"
-    while queue and len(seen) < 4 and len(found) < len(want):
+    all_text, linked = "", set()
+    hours, desc, social = extra.get("hours"), extra.get("desc"), extra.get("social") or {}
+    ok_hours = ok_desc = False
+    ok_social = set()
+    while queue and len(seen) < 4 and (len(found) < len(want) or (hours and not ok_hours) or (desc and not ok_desc) or len(ok_social) < len(social)):
         u = queue.pop(0)
         if u in seen: continue
         seen.add(u)
@@ -89,19 +121,30 @@ def check(c, phones):
         if not page:
             if len(seen) == 1: status = "unreadable"
             continue
-        nums, links = visible(page)
+        nums, links, text = visible(page)
         for p, k in want.items():
             if any(n.endswith(k) for n in nums): found.add(H.digest(p))
+        all_text += " " + text
+        linked |= {social_key(urllib.parse.urljoin(u, html.unescape(href))) for href, _ in links}
+        if hours and not ok_hours: ok_hours = hours_shown(hours, squash(all_text))
+        if desc and not ok_desc: ok_desc = len(words(desc)) >= 20 and words(desc)[:80] in words(all_text)
+        ok_social = {k for k, v in social.items() if social_key(v) in linked}
         if len(seen) == 1:
             host = urllib.parse.urlparse(u).netloc.lower().removeprefix("www.")
             for href, label in links:
                 full = urllib.parse.urljoin(u, html.unescape(href)).split("#")[0]
                 if urllib.parse.urlparse(full).netloc.lower().removeprefix("www.") == host and (MORE.search(urllib.parse.unquote(full)) or MORE.search(label)):
                     if full not in queue: queue.append(full)
-    return {"id": c["id"], "h": sorted(found), "s": "shown" if found else status}
+    out = {"id": c["id"], "h": sorted(found), "o": int(ok_hours), "x": int(ok_desc), "n": sorted(ok_social)}
+    out["s"] = "shown" if (found or ok_hours or ok_desc or ok_social) else status
+    return out
 
 def save(results):
-    json.dump({r["id"]: {"h": r["h"], "d": r["d"]} for r in results.values() if r["h"]}, open(OUT, "w", encoding="utf-8"), separators=(",", ":"), sort_keys=True)
+    keep = {}
+    for r in results.values():
+        e = {k: v for k, v in (("h", r.get("h")), ("o", r.get("o")), ("x", r.get("x")), ("s", r.get("n"))) if v}
+        if e: keep[r["id"]] = {**e, "d": r["d"]}
+    json.dump(keep, open(OUT, "w", encoding="utf-8"), separators=(",", ":"), sort_keys=True)
 
 def main():
     ap = argparse.ArgumentParser()
@@ -118,18 +161,19 @@ def main():
     for f in glob.glob(f"{a.data}/*.json"):
         for c in json.load(open(f, encoding="utf-8")):
             ids.add(c["id"])
-            phones = [p for p in (c.get("phone"), extras.get(c["id"], {}).get("phone")) if p]
-            if not phones or not c.get("url"): continue
+            extra = extras.get(c["id"], {})
+            phones = [p for p in (c.get("phone"), extra.get("phone")) if p]
+            if not c.get("url") or not (phones or extra.get("hours") or extra.get("desc") or extra.get("social")): continue
             old = results.get(c["id"])
             if old and old["d"] >= fresh and set(old.get("tried", [])) >= {H.digest(p) for p in phones}: continue
-            todo.append((c, phones))
+            todo.append((c, phones, extra))
     random.Random(1).shuffle(todo)                 # spread the load across many sites
     if a.sample: todo = todo[:a.sample]
     from progress import Task
-    t = Task("verify-phones", "Checking café phone numbers are shown on the café's own site", total=len(todo), unit="cafés")
+    t = Task("verify-facts", "Checking phones, hours, descriptions and socials are shown on the café's own site", total=len(todo), unit="cafés")
     tally = collections.Counter()
     with cf.ThreadPoolExecutor(a.workers) as pool, open(LOG, "a", encoding="utf-8") as log:
-        futs = {pool.submit(check, c, p): (c, p) for c, p in todo}
+        futs = {pool.submit(check, c, p, e): (c, p) for c, p, e in todo}
         for n, fu in enumerate(cf.as_completed(futs), 1):
             c, phones = futs[fu]
             try: r = fu.result()
@@ -138,7 +182,7 @@ def main():
             tally[r["s"].split(" (")[0]] += 1
             results[r["id"]] = r
             log.write(json.dumps(r) + "\n"); log.flush()
-            t.update(done=n, detail=f"{tally['shown']:,} shown on their own site so far")
+            t.update(done=n, detail=f"{tally['shown']:,} cafés with facts shown on their own site so far")
             if n % 500 == 0 and not a.sample: save({k: v for k, v in results.items() if k in ids})
     if not a.sample: save({k: v for k, v in results.items() if k in ids})
     t.finish(", ".join(f"{k}: {v:,}" for k, v in tally.most_common()))

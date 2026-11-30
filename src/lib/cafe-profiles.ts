@@ -1,3 +1,4 @@
+import { verifiedFacts } from "./blocked-phones";
 import fs from "node:fs";
 import path from "node:path";
 
@@ -53,5 +54,10 @@ export function getCafeExtras(id: string): CafeExtras | null {
       extras = {};
     }
   }
-  return extras?.[id] ?? null;
+  const e = extras?.[id];
+  if (!e) return null;
+  // OWNER RULE 2026-11-30: only facts the café itself shows its customers (checked by scripts/cafes/weekly/verify_facts.py). The phone is checked where it is shown.
+  const v = verifiedFacts(id);
+  const social = Object.fromEntries(Object.entries(e.social ?? {}).filter(([k]) => v.s?.includes(k)));
+  return { phone: e.phone, host: e.host, hours: v.o ? e.hours : undefined, desc: v.x ? e.desc : undefined, social: Object.keys(social).length ? social : undefined };
 }
