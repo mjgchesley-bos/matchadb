@@ -333,14 +333,14 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
             <div className="flex items-center gap-4">
               {zone("logo", "logo", page.logo_path
                 // eslint-disable-next-line @next/next/no-img-element -- owner logo
-                ? <img src={cafeMediaUrl(page.logo_path)} alt="Your logo" width={72} height={72} className="h-16 w-16 shrink-0 rounded-md border border-line bg-paper object-contain p-1 sm:h-[72px] sm:w-[72px]" />
-                : <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-md border-2 border-dashed border-line-strong bg-paper/60 text-center text-[0.65rem] leading-tight text-ink-faint sm:h-[72px] sm:w-[72px]">Your logo</div>,
+                ? <img src={cafeMediaUrl(page.logo_path)} alt="Your logo" width={96} height={96} className="h-20 w-20 shrink-0 object-contain sm:h-24 sm:w-24" />
+                : <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-md border-2 border-dashed border-line-strong bg-paper/60 text-center text-[0.65rem] leading-tight text-ink-faint sm:h-24 sm:w-24">Your logo</div>,
                 <section className="" aria-labelledby="lg-h">
         <h2 id="lg-h" className={h2}>Logo</h2>
         <p className="mt-1 text-sm text-ink-muted">Shown next to your café&apos;s name. A square or round logo with a transparent background looks best (PNG). We shrink it to 512 px.</p>
         {page.logo_path && (
           // eslint-disable-next-line @next/next/no-img-element -- owner logo
-          <img src={cafeMediaUrl(page.logo_path)} alt="Your logo" className="mt-3 h-24 w-24 rounded-md border border-line bg-paper object-contain p-1" />
+          <img src={cafeMediaUrl(page.logo_path)} alt="Your logo" className="mt-3 h-24 w-24 object-contain" />
         )}
         <div className="mt-3 flex flex-wrap items-center gap-3">
           <label className={`inline-block cursor-pointer rounded-full border border-line-strong bg-paper px-4 py-2 text-sm text-ink hover:bg-matcha-soft ${busy ? "pointer-events-none opacity-60" : ""}`}>

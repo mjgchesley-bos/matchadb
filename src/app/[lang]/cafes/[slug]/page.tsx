@@ -165,7 +165,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
             <div className="flex items-center gap-4">
               {owner?.page.logo_path && (
                 // eslint-disable-next-line @next/next/no-img-element -- owner logo from storage
-                <img src={cafeMediaUrl(owner.page.logo_path)} alt={`${c.name} logo`} width={72} height={72} className="h-16 w-16 shrink-0 rounded-md border border-line bg-paper object-contain p-1 sm:h-[72px] sm:w-[72px]" />
+                <img src={cafeMediaUrl(owner.page.logo_path)} alt={`${c.name} logo`} width={96} height={96} className="h-20 w-20 shrink-0 object-contain sm:h-24 sm:w-24" />
               )}
               <h1 className="font-display text-3xl sm:text-4xl font-semibold text-ink leading-tight text-balance">{c.name}</h1>
             </div>
