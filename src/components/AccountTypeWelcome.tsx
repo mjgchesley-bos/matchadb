@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useAuth, TYPE_KEY } from "@/components/AuthProvider";
 import { supabase } from "@/lib/supabase";
 import { useT } from "@/i18n/client";
+import { pendingClaim } from "@/lib/claim-intent";
 
 type Kind = "general" | "cafe_owner" | "wholesaler";
 
@@ -32,6 +33,7 @@ export function AccountTypeWelcome() {
     const answered = !!(user?.user_metadata as { type_prompt_done?: boolean } | undefined)?.type_prompt_done;
     if (!brandNew || answered) { try { sessionStorage.removeItem(TYPE_KEY); } catch { /* ignore */ } return; }
     try { if (localStorage.getItem(flag(uid))) return; } catch { /* storage unavailable: fall through to the database check */ }
+    if (pendingClaim()) return done(uid);   // they signed up to claim a café: ClaimCafe sends that request
     let live = true;
     (async () => {
       const sb = supabase();

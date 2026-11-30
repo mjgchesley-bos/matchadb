@@ -8,16 +8,14 @@ import { useT } from "@/i18n/client";
 type Item = { id: number; name: string; price: string | null; description: string | null; is_matcha: boolean };
 
 // The owner's own menu for a café (supabase/tiers_menus_dms.sql). Everyone sees the items; the owner of a café (approved by the site owner) can add,
-// change and remove them. Anyone else gets "Update menu", which asks to be approved as this café's owner.
-export function CafeMenuManager({ cafeId, cafeName, children, fallbackTitle, claimed = false }: { cafeId: string; cafeName: string; children?: React.ReactNode; fallbackTitle?: string; claimed?: boolean }) {
+// change and remove them.
+export function CafeMenuManager({ cafeId, children, fallbackTitle }: { cafeId: string; children?: React.ReactNode; fallbackTitle?: string }) {
   const t = useT();
   const supabase = useSb();
-  const { user, signIn } = useAuth();
+  const { user } = useAuth();
   const [items, setItems] = useState<Item[]>([]);
   const [owner, setOwner] = useState(false);
   const [editing, setEditing] = useState(false);
-  const [claim, setClaim] = useState(false);
-  const [sent, setSent] = useState(false);
   const [draft, setDraft] = useState({ name: "", price: "", description: "" });
   const [msg, setMsg] = useState<string | null>(null);
   const uid = user?.id ?? null;
@@ -47,30 +45,17 @@ export function CafeMenuManager({ cafeId, cafeName, children, fallbackTitle, cla
     await supabase().from("cafe_menu_items").delete().eq("id", id);
     await load();
   }
-  async function requestClaim() {
-    setMsg(null);
-    const { error } = await supabase().from("account_requests").insert({ kind: "cafe_owner", business: cafeName.slice(0, 80), cafe_id: cafeId });
-    if (error) return setMsg(t("c.mn.err"));
-    setSent(true);
-  }
 
   const hasOwnMenu = items.length > 0;
   // No owner-added menu: the page's own evidence (what we found on the café's website) is the menu section, so there is only ever one.
-  if (!hasOwnMenu && !owner && !user && !children && !claimed) {
-    return (
-      <p className="mt-6 text-sm">
-        <button type="button" onClick={() => signIn(t("c.mn.signin"))} className="text-matcha underline hover:text-forest">{t("c.mn.update")}</button>
-      </p>
-    );
-  }
+  // Claiming the café is its own panel (ClaimCafe).
+  if (!hasOwnMenu && !owner && !children) return null;
   return (
     <section className="mt-8 rounded-sm border border-line bg-paper-raised p-5" aria-labelledby="owner-menu">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <h2 id="owner-menu" className={hasOwnMenu || !children ? "font-display text-lg font-semibold text-ink" : "font-mono text-xs uppercase tracking-[0.2em] text-forest"}>{hasOwnMenu || !children ? t("c.mn.h") : fallbackTitle ?? t("c.mn.h")}</h2>
-        {owner ? (
+        {owner && (
           <button type="button" onClick={() => setEditing((v) => !v)} className="rounded-full border border-line-strong px-4 py-1.5 text-sm text-ink hover:bg-matcha-soft">{editing ? t("c.mn.done") : t("c.mn.update")}</button>
-        ) : claimed ? null : (
-          <button type="button" onClick={() => (user ? setClaim((v) => !v) : signIn(t("c.mn.signin")))} className="rounded-full border border-line-strong px-4 py-1.5 text-sm text-ink hover:bg-matcha-soft">{t("c.mn.update")}</button>
         )}
       </div>
       {items.length > 0 ? (
@@ -97,16 +82,6 @@ export function CafeMenuManager({ cafeId, cafeName, children, fallbackTitle, cla
           <input maxLength={200} value={draft.description} onChange={(e) => setDraft({ ...draft, description: e.target.value })} placeholder={t("c.mn.desc")} className={`${input} sm:col-span-2`} />
           <div className="sm:col-span-2"><button type="submit" className="rounded-full bg-matcha px-5 py-2 text-sm font-medium text-paper hover:bg-forest">{t("c.mn.add")}</button></div>
         </form>
-      )}
-      {!owner && !claimed && claim && (
-        <div className="mt-4 rounded-sm bg-paper p-4 text-sm text-ink-muted">
-          {sent ? <p className="text-ink" role="status">{t("c.mn.sent")}</p> : (
-            <>
-              <p>{t("c.mn.claimIntro")}</p>
-              <button type="button" onClick={() => void requestClaim()} className="mt-3 rounded-full bg-matcha px-5 py-2 text-sm font-medium text-paper hover:bg-forest">{t("c.mn.claim")}</button>
-            </>
-          )}
-        </div>
       )}
       {msg && <p className="mt-3 text-sm text-red-700" role="alert">{msg}</p>}
     </section>

@@ -12,6 +12,7 @@ import { DEMO_CAFE_ID } from "@/lib/demo-cafe-data";
 import { publishedPhone, visiblePhone } from "@/lib/blocked-phones";
 import { chainSiblings, getCafeBySlug, nearbyCafes, redirectedCafeSlug } from "@/lib/cafes";
 import { countryName, cafeSlug, directionsUrl, formatPlace } from "@/lib/cafe-types";
+import { ClaimCafe } from "@/components/ClaimCafe";
 import { getCafeProfile, getCafeExtras, isTakeHome } from "@/lib/cafe-profiles";
 import { MiniMap } from "@/components/MiniMap";
 import { OwnerCafeSections } from "@/components/OwnerCafeSections";
@@ -244,12 +245,14 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
         </div>
       </header>
 
+      {!claimed && c.id !== DEMO_CAFE_ID && <ClaimCafe cafeId={c.id} cafeName={c.name} />}
+
       {/* Order: photos first (they sell the page), then menu and shop, then reviews and links, and About us at the bottom. */}
       {owner && <OwnerCafeSections part="photos" name={c.name} page={owner.page} photos={owner.photos} files={owner.files} products={owner.products} />}
 
       {owner && <OwnerCafeSections part="menu" name={c.name} page={owner.page} photos={owner.photos} files={owner.files} products={owner.products} />}
 
-      <CafeMenuManager cafeId={c.id} cafeName={c.name} claimed={claimed} fallbackTitle={t("cafe.menu.h2")}>
+      <CafeMenuManager cafeId={c.id} fallbackTitle={t("cafe.menu.h2")}>
         <>
         <p className="text-sm text-ink-muted">
           {c.via === "name" ? t("cafe.menu.name") : c.via === "reported" ? t("cafe.menu.reported") : c.via === "owner" ? t("cafe.menu.owner") : t("cafe.menu.web", { date: fmtDate(c.checked, lang) })}

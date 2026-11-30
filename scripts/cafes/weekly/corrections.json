@@ -2732,6 +2732,15 @@
    },
    "why": "Vienna follow-up: Demmers sells matcha to take home",
    "at": "2026-11-30"
+  },
+  "dedbec8b1b": {
+   "set": {
+    "name": "Barnaby&boo's",
+    "address": "54 High Street",
+    "city": "New Malden"
+   },
+   "why": "tidy ALL-CAPS address and town from place data",
+   "at": "2026-11-30"
   }
  }
 }

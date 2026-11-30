@@ -487,7 +487,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
         )}
         <div className="mt-5 border-t border-line pt-4">
           <p className="text-sm font-medium text-ink">Your matcha drinks and prices</p>
-          <CafeMenuManager cafeId={cafe.id} cafeName={cafe.name} />
+          <CafeMenuManager cafeId={cafe.id} />
         </div>
       </section>)}
 
