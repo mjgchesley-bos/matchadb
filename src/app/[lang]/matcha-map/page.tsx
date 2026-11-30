@@ -49,12 +49,6 @@ export default async function MatchaMapPage({ params, searchParams }: { params: 
         </p>
       </header>
 
-      <p className="mb-3 flex justify-end">
-        <Link href="/review" className="inline-flex items-center rounded-full bg-matcha px-5 py-2 text-sm font-medium tracking-wide text-paper shadow-sm transition-all hover:-translate-y-0.5 hover:bg-forest hover:shadow-md">
-          {t("nav.review.long")}
-        </Link>
-      </p>
-
       <CafeFinder contactEmail={CONTACT_EMAIL} initialRegion={initial} explicitRegion={!!wanted} />
 
       {lang === "en" && (
