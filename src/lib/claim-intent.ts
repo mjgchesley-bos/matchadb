@@ -2,6 +2,14 @@
 // and so the "Which describes you?" box stays out of the way (they have already said).
 export const CLAIM_KEY = "mdb-claim-cafe";
 
+// Someone signing up to claim a café sees only the thank-you message: no "Create a username" box on top of it
+// (the flag is AuthProvider's; they can pick a name later under My matcha).
+export function skipNamePrompt(): void {
+  try {
+    sessionStorage.removeItem("mdb-name-prompt");
+  } catch {}
+}
+
 export function pendingClaim(): string | null {
   try {
     const v = JSON.parse(localStorage.getItem(CLAIM_KEY) ?? "null") as { id?: string; at?: number } | null;

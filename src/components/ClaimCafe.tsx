@@ -4,7 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
 import { useSb } from "@/lib/demo";
 import { useT } from "@/i18n/client";
-import { CLAIM_KEY, pendingClaim } from "@/lib/claim-intent";
+import { CLAIM_KEY, pendingClaim, skipNamePrompt } from "@/lib/claim-intent";
 
 // "Are you the owner?" on every café page nobody owns yet: a quiet button in the Directions row (it concerns one visitor per café).
 // Signed-out visitors sign in first and the claim is sent as soon as they are in; signed-in ones confirm first. The request carries the
@@ -31,7 +31,7 @@ export function ClaimCafe({ cafeId, cafeName }: { cafeId: string; cafeName: stri
   useEffect(() => {
     if (!ready || !uid) return;
     void supabase().from("cafe_owners").select("cafe_id").eq("cafe_id", cafeId).maybeSingle().then(({ data }) => setMine(!!data));
-    if (pendingClaim() === cafeId) { void send(); return; }
+    if (pendingClaim() === cafeId) { skipNamePrompt(); void send(); return; }
     let live = true;
     supabase().from("account_requests").select("cafe_id").eq("cafe_id", cafeId).eq("status", "pending").limit(1)
       .then(({ data }) => live && data && data.length > 0 && setState("sent"));
