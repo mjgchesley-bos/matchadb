@@ -5850,33 +5850,53 @@
       "bulk",
       "cafe",
       "retail",
-      "private-label"
+      "private-label",
+      "ingredient"
     ],
     "how": [
-      "form"
+      "form",
+      "email"
     ],
     "serves": [
       "intl"
     ],
-    "summary": "Tokyo-based wholesaler (FRIENDS CORP.) selling Japanese matcha and hojicha in 1 kg bags from 5 kg to cafés and distributors, with paid samples and private label from 100 cans.",
+    "summary": "Tokyo-based wholesale supplier (FRIENDS CORP.) of Japanese matcha, hojicha powder and whole-leaf tencha to cafés, food and drink makers and matcha brands, with paid samples and private label from 100 cans.",
     "facts": [
-      "Bulk matcha and hojicha in 1 kg bags, minimum order 5 kg, with trial orders under 5 kg accepted",
-      "Lists 14 varieties, single cultivars and blends, from five origins in Japan",
+      "Bulk matcha and hojicha in 1 kg bags, minimum order 5 kg per product, with trial orders under 5 kg accepted",
+      "Lists 14 varieties, single cultivars and blends, from Uji, Nishio, Yame, Shizuoka and Kagoshima",
       "States matcha from US$90 per kg; price depends on grade and volume, with discounts from 15 kg per product",
-      "Paid samples (for example US$4 for 20 g of its Kagoshima YMSC) are available before a bulk order",
-      "Offers private label: its brand on cans from 100 units, plus sachets and pouches",
-      "Says it lab-tests for pesticides and that selected products meet EU limits; reports, a certificate of analysis and a certificate of origin are available on request",
-      "Ships from Tokyo to the US, UK, EU, Australia and other countries by tracked FedEx or DHL; shipping is quoted per order",
-      "Orders are quoted through an online form; bulk orders are 50% before shipping and 50% after"
+      "Paid samples (for example US$4 for 20 g of its Kagoshima YMSC) arrive in about 5 days",
+      "Whole-leaf tencha for in-store stone milling from 1 kg; its YMSC tencha is US$190 per kg, with a US$19 test sample of 100 g, subject to stock",
+      "Private label: its customers' brand on cans from 100 units, or sachets from 200, plus pouches; filled in Japan, 1 to 2 months from artwork",
+      "Wholesale partner program from 50 kg a month, with partner-only Kagoshima grades and prices",
+      "Says YMSC and other selected products meet EU pesticide limits; test results, a certificate of analysis and a certificate of origin are available on request",
+      "States it ships to 40+ countries from Tokyo by tracked FedEx or DHL: next business day when in stock, otherwise 1 to 2 weeks; shipping is quoted per order",
+      "Takes bank transfer, Wise, PayPal or card (PayPal and card carry a 5.5% fee); bulk orders are 50% before shipping and 50% after"
     ],
     "hq": "Tokyo, Japan (FRIENDS CORP.)",
     "sources": [
       {
         "label": "Bulk sale page",
         "url": "https://rikyumatcha.co.jp/bulk-sale"
+      },
+      {
+        "label": "Tencha supply",
+        "url": "https://rikyumatcha.co.jp/tencha"
+      },
+      {
+        "label": "Custom label",
+        "url": "https://rikyumatcha.co.jp/custom-label"
+      },
+      {
+        "label": "Wholesale partner program",
+        "url": "https://rikyumatcha.co.jp/wholesale-partner"
+      },
+      {
+        "label": "FAQ",
+        "url": "https://rikyumatcha.co.jp/faq"
       }
     ],
-    "verified": "2026-11-29"
+    "verified": "2026-11-30"
   },
   {
     "slug": "focus-green",
