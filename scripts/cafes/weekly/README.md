@@ -10,8 +10,8 @@ outside git; everything needed to rebuild them is in this folder.
    Australia has its own one-file pull (`export_au.py`: Overture core + extra categories, and every café-type Foursquare venue; run with `overture`, `fsq` or `both`). Foursquare OS Places (`fsq_pull_all.py` every café-type venue, `fsq_pull.py` places with matcha in the name, then
    `fsq_all_to_cands.py` / `fsq_to_cands.py`). Release versions are remembered in `overture_release.txt` / `fsq_release.txt`.
 2. **Crawl.** `crawl2.cjs` reads each café's own website (homepage, menu/drinks pages, sitemap, PDF menus) and records whether it
-   mentions matcha. Each week it re-reads: sites never checked, every site currently listed, sites that failed (until they fail
-   4 weeks in a row), and one sixth of the "checked, no matcha" sites (so everything is re-read about every 6 weeks). Honest
+   mentions matcha. Each week it re-reads: sites never checked, every site currently listed, sites that failed once (a site that fails
+   to load twice in a row is dropped from the crawl for good, since 2026-11-30; a 429 does not count), and one sixth of the "checked, no matcha" sites (so everything is re-read about every 6 weeks). Honest
    user agent, robots.txt honoured, certificate checks left on.
 3. **Build.** `build_all2.py` merges the place sources with the crawl results. Rules worth knowing:
    - Chains are not listed: a website used by 25+ distinct outlets is a chain.

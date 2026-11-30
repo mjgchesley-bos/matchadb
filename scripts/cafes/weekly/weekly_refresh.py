@@ -29,7 +29,7 @@ WEEK = TODAY.isocalendar()[1]
 CONC = "40"
 AGG = re.compile(r"(yelp|facebook|instagram|tripadvisor|doordash|ubereats|grubhub|google|toasttab|linktr\.ee|tiktok|twitter|x\.com|youtube|opentable|foursquare|tabelog|hotpepper|gnavi|retty|naver|kakao|wixsite|business\.site|square\.site|godaddysites|weebly|carrd\.co|beacons\.ai|bit\.ly|goo\.gl|order\.|menu\.|toast)", re.I)
 RETRY = {"TypeError", "http429", "http500", "http502", "http503", "http504", "AbortError", "http409", "http408"}
-MAX_FAILS = 4
+MAX_FAILS = 2      # OWNER RULE 2026-11-30: a site that fails to load twice in a row is dropped from the crawl for good (its listing, if any, stays)
 
 log_lines = []
 def log(*a):
@@ -161,6 +161,9 @@ def pick_hosts(max_hosts):
         fails = state.get(h, {}).get("fails", 0)
         slice6 = zlib.crc32(h.encode()) % 6 == WEEK % 6
         slice8 = zlib.crc32(h.encode()) % 8 == WEEK % 8
+        if fails >= MAX_FAILS:
+            why["dropped: failed twice"] += 1
+            continue
         if s is None: r = "new"
         elif h in listed or matcha.get(h): r = "listed"
         elif s in RETRY and fails < MAX_FAILS: r = "retry"
@@ -168,7 +171,7 @@ def pick_hosts(max_hosts):
         elif s in ("http404", "http403", "http410") and slice8 and fails < MAX_FAILS: r = "retry-slow"
         else: continue
         pick[h] = u; why[r] += 1
-    log("crawl set:", dict(why), "total", len(pick))
+    log("crawl set (and skipped):", dict(why), "total", len(pick))
     items = [{"host": h, "url": u} for h, u in pick.items()]
     if max_hosts: items = items[:max_hosts]
     return items, state
@@ -192,7 +195,7 @@ def update_state(state, out):
         seen += 1
         e = state.setdefault(h, {"fails": 0})
         if r.get("status") == "ok": e["fails"] = 0
-        else: e["fails"] = e.get("fails", 0) + 1
+        elif r.get("status") != "http429": e["fails"] = e.get("fails", 0) + 1      # "slow down" means the site is alive
         e["last"] = TAG
     json.dump(state, open(STATE, "w"))
     log("state updated for", seen, "hosts")
