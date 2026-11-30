@@ -739,7 +739,7 @@ export default async function ProductDetailPage({
       )}
 
       <div className={FRAMED}>
-        <Comments targetType="product" targetKey={String(product.id)} subject={product.product_name} />
+        <Comments alwaysOpen targetType="product" targetKey={String(product.id)} subject={product.product_name} />
       </div>
 
       {moreFromBrand.length > 0 && (
