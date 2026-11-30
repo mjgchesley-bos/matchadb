@@ -9,7 +9,7 @@ import { localePath } from "@/i18n/config";
 
 const LANDED_KEY = "mdb-owner-landed";
 
-// A café owner's home is their café page editor, so that is where they go:
+// A business account's home (café owner or wholesaler) is their page editor, so that is where they go:
 //  - every time they sign in, wherever they signed in from;
 //  - the first time they open the site in a browser tab (home page), and whenever they open the personal My matcha page.
 // Anywhere else on the site they can browse as usual (reading a café page from Google does not bounce them).
@@ -21,7 +21,7 @@ export function OwnerHome() {
   const lang = useLang();
 
   useEffect(() => {
-    if (!ready || !user || type !== "cafe_owner") return;
+    if (!ready || !user || (type !== "cafe_owner" && type !== "wholesaler")) return;
     const bare = pathname.replace(/^\/(ja|ko|zh|es|fr|de)(?=\/|$)/, "") || "/";
     let fresh = false;
     let landed = false;

@@ -1,0 +1,46 @@
+// The owner-managed wholesale page (supabase/supplier_pages.sql): shared types, used by the wholesaler's editor and by the public /wholesale/<slug> page.
+export type SupplierPage = {
+  slug: string;
+  tagline: string | null;
+  bio: string | null;
+  logo_path: string | null;
+  cover_path: string | null;
+  minimum_order: string | null;
+  samples: string | null;
+  shipping: string | null;
+  certifications: string | null;
+  private_label: string | null;
+  pricing: string | null;
+  customers: string | null;
+  phone: string | null;
+  public_email: string | null;
+  website_url: string | null;
+  order_url: string | null;
+  links: Record<string, string>;
+};
+export type SupplierPhoto = { id: string; path: string; caption: string | null; sort: number };
+export type SupplierFile = { id: string; path: string; label: string; kind: "pdf" | "image"; sort: number };
+export type SupplierProduct = { id: string; name: string; description: string; price: string; url: string | null };
+export type SupplierOwnerData = { page: SupplierPage; photos: SupplierPhoto[]; files: SupplierFile[]; products: SupplierProduct[] };
+
+export const SUPPLIER_NETWORKS: { key: string; label: string }[] = [
+  { key: "linkedin", label: "LinkedIn" },
+  { key: "instagram", label: "Instagram" },
+  { key: "facebook", label: "Facebook" },
+  { key: "x", label: "X" },
+  { key: "youtube", label: "YouTube" },
+  { key: "tiktok", label: "TikTok" },
+  { key: "threads", label: "Threads" },
+  { key: "pinterest", label: "Pinterest" },
+];
+
+// The ordering terms a supplier can state, in the order they are shown.
+export const SUPPLIER_TERMS: { key: keyof SupplierPage; label: string; hint: string }[] = [
+  { key: "minimum_order", label: "Minimum order", hint: "e.g. 1 kg per grade, 5 kg per order" },
+  { key: "pricing", label: "Pricing", hint: "e.g. published per kg; volume quotes on request" },
+  { key: "samples", label: "Samples", hint: "e.g. paid 30 g tasting kits, shipping included" },
+  { key: "shipping", label: "Shipping", hint: "e.g. ships worldwide from Tokyo by DHL or FedEx" },
+  { key: "certifications", label: "Certifications and documents", hint: "e.g. JAS organic, certificate of analysis on request" },
+  { key: "private_label", label: "Private label / OEM", hint: "e.g. your brand on cans from 100 units" },
+  { key: "customers", label: "Who you sell to", hint: "e.g. cafés, brands, manufacturers" },
+];

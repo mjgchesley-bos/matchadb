@@ -90,6 +90,8 @@ async function review(r: Req): Promise<Verdict> {
 function RequestCard({ r, onDone }: { r: Req; onDone: () => void }) {
   const [v, setV] = useState<Verdict | null>(null);
   const [cafe, setCafe] = useState<string>("");
+  const [sups, setSups] = useState<{ slug: string; name: string }[]>([]);
+  const [supplier, setSupplier] = useState<string>("");
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState<string | null>(null);
   useEffect(() => {
@@ -97,10 +99,23 @@ function RequestCard({ r, onDone }: { r: Req; onDone: () => void }) {
     void review(r).then((x) => { if (live) { setV(x); setCafe(x.cafeId ?? ""); } });
     return () => { live = false; };
   }, [r]);
+  useEffect(() => {
+    if (r.kind !== "wholesaler") return;
+    let live = true;
+    fetch("/api/suppliers/lookup?all=1").then((x) => x.json()).then((list: { slug: string; name: string }[]) => {
+      if (!live) return;
+      setSups(list);
+      const key = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "");
+      const want = key(r.business);
+      const hit = want.length >= 3 ? list.find((s) => key(s.name) === want) ?? list.find((s) => key(s.name).includes(want) || want.includes(key(s.name))) : undefined;
+      if (hit) setSupplier(hit.slug);
+    }).catch(() => {});
+    return () => { live = false; };
+  }, [r.kind, r.business]);
   const decide = async (approve: boolean) => {
     setBusy(true);
     setMsg(null);
-    const { data, error } = await supabase().rpc("admin_decide_request", { p_id: r.id, p_approve: approve, p_cafe_id: approve && r.kind === "cafe_owner" ? cafe || null : null });
+    const { data, error } = await supabase().rpc("admin_decide_request", { p_id: r.id, p_approve: approve, p_cafe_id: approve && r.kind === "cafe_owner" ? cafe || null : null, p_supplier_slug: approve && r.kind === "wholesaler" ? supplier || null : null });
     setBusy(false);
     if (error || !data) setMsg("That didn't go through. Reload and try again.");
     else onDone();
@@ -145,6 +160,17 @@ function RequestCard({ r, onDone }: { r: Req; onDone: () => void }) {
             {v.matches.map((m) => <option key={m.id} value={m.id}>{m.name}, {m.city}</option>)}
           </select>
           {cafe && v.matches.find((m) => m.id === cafe) && <Link href={`/cafes/${v.matches.find((m) => m.id === cafe)!.slug}`} className="text-matcha underline">Open its page</Link>}
+        </div>
+      )}
+      {r.kind === "wholesaler" && (
+        <div className="mt-3 flex flex-wrap items-center gap-2 text-sm">
+          <label htmlFor={`sup-${r.id}`} className="text-ink-muted">Link to wholesale listing:</label>
+          <select id={`sup-${r.id}`} value={supplier} onChange={(e) => setSupplier(e.target.value)} className="max-w-xs rounded-sm border border-line-strong bg-paper px-2 py-1.5 text-sm">
+            <option value="">(none yet)</option>
+            {sups.map((s) => <option key={s.slug} value={s.slug}>{s.name}</option>)}
+          </select>
+          {supplier && <Link href={`/wholesale/${supplier}`} className="text-matcha underline">Open its page</Link>}
+          {!supplier && <span className="text-xs text-ink-faint">Not in the directory? Add it to the directory first, then link it. Without a link the owner can only edit products.</span>}
         </div>
       )}
       <div className="mt-4 flex flex-wrap items-center gap-3">

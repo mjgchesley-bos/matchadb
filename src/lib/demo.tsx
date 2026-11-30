@@ -3,6 +3,7 @@
 import { createContext, useContext } from "react";
 import { supabase } from "@/lib/supabase";
 import { demoMedia } from "@/lib/demo-media";
+import { DEMO_SUPPLIER_PAGE, DEMO_SUPPLIER_PHOTOS, DEMO_SUPPLIER_PRODUCTS, DEMO_SUPPLIER_SLUG } from "@/lib/demo-supplier-data";
 import { DEMO_CAFE_ID, DEMO_FILES, DEMO_PAGE, DEMO_PHOTOS, DEMO_PRODUCTS, DEMO_SLUG } from "@/lib/demo-cafe-data";
 
 // Demo mode for the staff dashboard: the real café-owner screens run against an in-memory fake of the few database calls they make, so a staff member
@@ -28,11 +29,11 @@ function seed(kind: DemoKind): Record<string, Row[]> {
   if (kind === "wholesale") {
     return {
       profiles: [{ id: "demo-owner", account_type: "wholesaler", banner_path: null }],
-      business_products: [
-        { id: "w1", user_id: "demo-owner", name: "Ceremonial matcha, 1 kg bulk bag", description: "First-flush Uji, stone-ground. Light-proof foil bag, nitrogen flushed. Pallet pricing on request.", price: "$310 / kg", url: "https://example.com/bulk-ceremonial" },
-        { id: "w2", user_id: "demo-owner", name: "Culinary matcha, 500 g", description: "Bright and bold for lattes and baking. Our best seller with cafés.", price: "$68 / 500 g", url: "https://example.com/culinary" },
-        { id: "w3", user_id: "demo-owner", name: "Café starter kit (whisks, bowls, scoops)", description: "Everything a new matcha bar needs, packed for 10 seats.", price: "$240", url: null },
-      ],
+      supplier_owners: [{ slug: DEMO_SUPPLIER_SLUG }],
+      supplier_pages: [{ ...DEMO_SUPPLIER_PAGE }],
+      supplier_photos: DEMO_SUPPLIER_PHOTOS.map((p) => ({ ...p, slug: DEMO_SUPPLIER_SLUG })),
+      supplier_files: [],
+      business_products: DEMO_SUPPLIER_PRODUCTS.map((p) => ({ ...p, user_id: "demo-owner" })),
     };
   }
   return {
@@ -72,7 +73,7 @@ class Q {
   private match(r: Row) { return this.filters.every(([c, v]) => (v && typeof v === "object" && "not" in (v as object) ? r[c] !== (v as { not: unknown }).not : r[c] === v)); }
   private run(): Result {
     const rows = (this.db[this.table] ??= []);
-    const limits: Record<string, number> = { cafe_photos: 16, cafe_menu_files: 6, business_products: 60 };
+    const limits: Record<string, number> = { cafe_photos: 16, cafe_menu_files: 6, supplier_photos: 16, supplier_files: 8, business_products: 60 };
     let out: Row[] = [];
     if (this.op === "insert") {
       if (limits[this.table] && rows.length >= limits[this.table]) return { data: null, error: { message: "limit" } };

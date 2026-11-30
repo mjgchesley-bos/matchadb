@@ -79,7 +79,7 @@ export function HeaderAccount() {
           <p className="px-4 pt-2 pb-1 text-xs text-ink-faint">{t("c.account.signedInAs")}</p>
           <Link href="/account" role="menuitem" onClick={() => setOpen(false)} className="block px-4 text-sm font-medium text-matcha truncate hover:text-forest hover:underline">{displayName ?? "…"}</Link>
           {acctType === "cafe_owner" && <Link href="/business" role="menuitem" onClick={() => setOpen(false)} className="mb-1 block bg-matcha-soft px-4 py-2.5 text-sm font-medium text-forest hover:bg-matcha hover:text-paper">{t("c.biz.cafePage")}</Link>}
-          {acctType === "wholesaler" && <Link href="/account" role="menuitem" onClick={() => setOpen(false)} className="mb-1 block bg-matcha-soft px-4 py-2.5 text-sm font-medium text-forest hover:bg-matcha hover:text-paper">{t("c.biz.bizPage")}</Link>}
+          {acctType === "wholesaler" && <Link href="/business" role="menuitem" onClick={() => setOpen(false)} className="mb-1 block bg-matcha-soft px-4 py-2.5 text-sm font-medium text-forest hover:bg-matcha hover:text-paper">{t("c.biz.bizPage")}</Link>}
           <p className="flex items-center gap-1.5 px-4 pb-2 text-xs text-ink-faint">
             {acctType === "general" && stats ? (
               <>

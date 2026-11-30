@@ -1,0 +1,308 @@
+"use client";
+
+import Link from "@/i18n/Link";
+import { useCallback, useContext, useEffect, useState } from "react";
+import { useAuth } from "@/components/AuthProvider";
+import { ProductsPanel } from "@/components/ProductsPanel";
+import { OK_IMAGE, shrinkImage, shrinkLogo } from "@/lib/image-upload";
+import { DemoCtx, useSb } from "@/lib/demo";
+import { DEMO_SUPPLIER } from "@/lib/demo-supplier-data";
+import { cafeMediaUrl } from "@/lib/cafe-owner-page";
+import { SUPPLIER_NETWORKS, SUPPLIER_TERMS, type SupplierFile, type SupplierPage, type SupplierPhoto } from "@/lib/supplier-owner-page";
+
+// The wholesaler's editor: the business profile a supplier customises (logo, cover photo, about, ordering terms, contact and links, photos, catalog files, products).
+// It is the wholesale twin of the café page editor. Everything saved appears on the supplier's /wholesale/<slug> page (supabase/supplier_pages.sql).
+type Owned = { slug: string; name: string };
+const box = "rounded-sm border-2 border-line bg-paper-raised p-5";
+const h2 = "font-mono text-xs uppercase tracking-[0.2em] text-forest";
+const input = "mt-1 w-full rounded-sm border border-line-strong bg-paper px-3 py-2 text-sm text-ink focus:border-matcha focus:outline-none";
+const lbl = "block text-sm text-ink-muted";
+const pill = "inline-block cursor-pointer rounded-full border border-line-strong bg-paper px-4 py-2 text-sm text-ink hover:bg-matcha-soft";
+const BLANK = (slug: string): SupplierPage => ({ slug, tagline: null, bio: null, logo_path: null, cover_path: null, minimum_order: null, samples: null, shipping: null, certifications: null, private_label: null, pricing: null, customers: null, phone: null, public_email: null, website_url: null, order_url: null, links: {} });
+
+export function SupplierPageEditor() {
+  const supabase = useSb();
+  const demo = useContext(DemoCtx);
+  const { user, ready, signIn } = useAuth();
+  const uid = user?.id ?? null;
+  const [owned, setOwned] = useState<Owned[] | null>(null);
+  const [sup, setSup] = useState<Owned | null>(null);
+  const [page, setPage] = useState<SupplierPage | null>(null);
+  const [photos, setPhotos] = useState<SupplierPhoto[]>([]);
+  const [files, setFiles] = useState<SupplierFile[]>([]);
+  const [fileLabel, setFileLabel] = useState("Catalog");
+  const [msg, setMsg] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [dirty, setDirty] = useState(false);
+
+  useEffect(() => {
+    if (!uid) return;
+    let live = true;
+    (async () => {
+      const { data } = await supabase().from("supplier_owners").select("slug");
+      const slugs = ((data ?? []) as { slug: string }[]).map((r) => r.slug);
+      if (!slugs.length) return live && setOwned([]);
+      const info = demo ? [{ slug: DEMO_SUPPLIER.slug, name: DEMO_SUPPLIER.name }] : (await fetch(`/api/suppliers/lookup?slugs=${slugs.join(",")}`).then((r) => r.json()).catch(() => [])) as { slug: string; name: string }[];
+      const list = slugs.map((slug) => ({ slug, name: info.find((x) => x.slug === slug)?.name ?? "Your business" }));
+      if (live) { setOwned(list); setSup(list[0]); }
+    })();
+    return () => { live = false; };
+  }, [uid, demo, supabase]);
+
+  const load = useCallback(async (slug: string) => {
+    const sb = supabase();
+    const [p, ph, f] = await Promise.all([
+      sb.from("supplier_pages").select("*").eq("slug", slug).maybeSingle(),
+      sb.from("supplier_photos").select("id, path, caption, sort").eq("slug", slug).order("sort").order("created_at"),
+      sb.from("supplier_files").select("id, path, label, kind, sort").eq("slug", slug).order("sort").order("created_at"),
+    ]);
+    setPage((p.data as SupplierPage | null) ?? BLANK(slug));
+    setPhotos((ph.data ?? []) as SupplierPhoto[]);
+    setFiles((f.data ?? []) as SupplierFile[]);
+    setDirty(false);
+  }, [supabase]);
+  useEffect(() => { if (sup) void load(sup.slug); }, [sup, load]);
+
+  if (!ready) return null;
+  if (!user) return <button type="button" onClick={() => signIn("Sign in to edit your business page.")} className="rounded-full bg-matcha px-6 py-2.5 text-sm font-medium text-paper hover:bg-forest">Sign in</button>;
+  if (owned === null) return <p className="text-sm text-ink-faint">Loading…</p>;
+  if (owned.length === 0) {
+    return (
+      <p className="rounded-sm border-2 border-line bg-paper-raised p-5 text-ink-muted">
+        Your wholesale account is approved, but it isn&apos;t linked to a listing in our wholesale directory yet. We&apos;ll link it shortly; if it has been a while, email us and we&apos;ll finish it.
+        Until then you can add products below.
+        <span className="mt-4 block"><ProductsPanel title="Products you sell" /></span>
+      </p>
+    );
+  }
+  if (!sup || !page) return <p className="text-sm text-ink-faint">Loading…</p>;
+  const set = <K extends keyof SupplierPage>(k: K, v: SupplierPage[K]) => { setPage((p) => (p ? { ...p, [k]: v } : p)); setDirty(true); setMsg(null); };
+  const clean = (s: string | null | undefined) => (s && s.trim() ? s.trim() : null);
+
+  const revalidate = async () => {
+    const { data } = await supabase().auth.getSession();
+    const token = data.session?.access_token;
+    if (token) await fetch("/api/revalidate-supplier", { method: "POST", headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" }, body: JSON.stringify({ slug: sup.slug }) }).catch(() => {});
+  };
+
+  const save = async () => {
+    setBusy(true);
+    setMsg(null);
+    const https = /^https:\/\/\S+$/;
+    for (const [k, v] of [["Website", page.website_url], ["Apply or order link", page.order_url], ...Object.entries(page.links)] as [string, string | null][]) {
+      if (v && v.trim() && !https.test(v.trim())) { setBusy(false); return setMsg(`${k}: the link must start with https://`); }
+    }
+    const links: Record<string, string> = {};
+    for (const [k, v] of Object.entries(page.links)) if (v && v.trim()) links[k] = v.trim();
+    const row = {
+      slug: sup.slug, tagline: clean(page.tagline), bio: clean(page.bio), minimum_order: clean(page.minimum_order), samples: clean(page.samples), shipping: clean(page.shipping),
+      certifications: clean(page.certifications), private_label: clean(page.private_label), pricing: clean(page.pricing), customers: clean(page.customers),
+      phone: clean(page.phone), public_email: clean(page.public_email), website_url: clean(page.website_url), order_url: clean(page.order_url), links,
+    };
+    const { error } = await supabase().from("supplier_pages").upsert(row, { onConflict: "slug" });
+    if (error) { setBusy(false); return setMsg("Something in the form isn't valid (check the email, phone and links), or it didn't save. Please try again."); }
+    await revalidate();
+    setBusy(false);
+    setDirty(false);
+    setMsg("Saved. Your page is live.");
+  };
+
+  const put = async (body: Blob, ext: string, type: string): Promise<string | null> => {
+    const path = `${sup.slug}/${crypto.randomUUID()}.${ext}`;
+    const { error } = await supabase().storage.from("cafe-media").upload(path, body, { contentType: type, upsert: false });
+    if (error) { setMsg("The upload didn't go through. Try a smaller file."); return null; }
+    return path;
+  };
+  const rm = (path: string | null | undefined) => (path ? supabase().storage.from("cafe-media").remove([path]).catch(() => {}) : undefined);
+
+  const setImage = async (kind: "logo" | "cover", file: File | undefined) => {
+    if (!file) return;
+    if (!OK_IMAGE.test(file.type)) return setMsg("Use a JPEG, PNG or WebP picture.");
+    setBusy(true);
+    setMsg(null);
+    try {
+      const body = kind === "logo" ? await shrinkLogo(file) : await shrinkImage(file, 1800);
+      const path = await put(body, kind === "logo" ? "png" : "jpg", kind === "logo" ? "image/png" : "image/jpeg");
+      if (path) {
+        const col = kind === "logo" ? "logo_path" : "cover_path";
+        const old = page[col];
+        const { error } = await supabase().from("supplier_pages").upsert({ slug: sup.slug, [col]: path }, { onConflict: "slug" });
+        if (error) { await rm(path); setMsg("That didn't save. Please try again."); }
+        else { setPage({ ...page, [col]: path }); await rm(old); await revalidate(); setMsg(kind === "logo" ? "Logo saved." : "Cover photo saved."); }
+      }
+    } catch { setMsg("That picture couldn't be read. Try a JPEG or PNG."); }
+    setBusy(false);
+  };
+  const clearImage = async (kind: "logo" | "cover") => {
+    const col = kind === "logo" ? "logo_path" : "cover_path";
+    const old = page[col];
+    if (!old) return;
+    setBusy(true);
+    const { error } = await supabase().from("supplier_pages").upsert({ slug: sup.slug, [col]: null }, { onConflict: "slug" });
+    if (!error) { setPage({ ...page, [col]: null }); await rm(old); await revalidate(); }
+    setBusy(false);
+  };
+
+  const addPhotos = async (list: FileList | null) => {
+    if (!list || !list.length) return;
+    setBusy(true);
+    setMsg(null);
+    for (const file of [...list].slice(0, 16 - photos.length)) {
+      if (!OK_IMAGE.test(file.type)) { setMsg("Use JPEG, PNG or WebP pictures."); break; }
+      const path = await put(await shrinkImage(file, 1800), "jpg", "image/jpeg");
+      if (!path) break;
+      const { data, error } = await supabase().from("supplier_photos").insert({ slug: sup.slug, path, sort: photos.length }).select("id, path, caption, sort").single();
+      if (error || !data) { await rm(path); setMsg("You can add up to 16 photos."); break; }
+      setPhotos((p) => [...p, data as SupplierPhoto]);
+    }
+    await revalidate();
+    setBusy(false);
+  };
+  const delPhoto = async (p: SupplierPhoto) => {
+    setBusy(true);
+    const { error } = await supabase().from("supplier_photos").delete().eq("id", p.id);
+    if (!error) { setPhotos((l) => l.filter((x) => x.id !== p.id)); await rm(p.path); await revalidate(); }
+    setBusy(false);
+  };
+
+  const addFile = async (file: File | undefined) => {
+    if (!file) return;
+    const isPdf = file.type === "application/pdf";
+    if (!isPdf && !OK_IMAGE.test(file.type)) return setMsg("Catalog files must be a PDF or a picture.");
+    if (isPdf && file.size > 8 * 1024 * 1024) return setMsg("That PDF is over 8 MB. Try a smaller one.");
+    setBusy(true);
+    setMsg(null);
+    const path = isPdf ? await put(file, "pdf", "application/pdf") : await put(await shrinkImage(file, 1800), "jpg", "image/jpeg");
+    if (path) {
+      const { data, error } = await supabase().from("supplier_files").insert({ slug: sup.slug, path, label: fileLabel.trim().slice(0, 60) || "Catalog", kind: isPdf ? "pdf" : "image", sort: files.length }).select("id, path, label, kind, sort").single();
+      if (error || !data) { await rm(path); setMsg("You can add up to 8 files."); }
+      else { setFiles((l) => [...l, data as SupplierFile]); await revalidate(); }
+    }
+    setBusy(false);
+  };
+  const delFile = async (f: SupplierFile) => {
+    setBusy(true);
+    const { error } = await supabase().from("supplier_files").delete().eq("id", f.id);
+    if (!error) { setFiles((l) => l.filter((x) => x.id !== f.id)); await rm(f.path); await revalidate(); }
+    setBusy(false);
+  };
+
+  return (
+    <div className="flex flex-col gap-6">
+      <div className={`${box} flex flex-wrap items-center gap-3`}>
+        <div>
+          <p className={h2}>Your listing</p>
+          <p className="mt-1 font-display text-xl font-semibold text-ink">{sup.name}</p>
+        </div>
+        <Link href={`/wholesale/${sup.slug}`} className="ml-auto w-full rounded-full bg-matcha px-6 py-3 text-center text-base font-medium text-paper shadow-sm hover:bg-forest sm:w-auto">View my public page</Link>
+      </div>
+
+      <section className={box} aria-labelledby="sl-h">
+        <h2 id="sl-h" className={h2}>Logo</h2>
+        <p className="mt-1 text-sm text-ink-muted">Shown next to your name. A square or round logo with a transparent background (PNG) looks best. We shrink it to 512 px.</p>
+        {page.logo_path && (
+          // eslint-disable-next-line @next/next/no-img-element -- supplier logo
+          <img src={cafeMediaUrl(page.logo_path)} alt="Your logo" className="mt-3 h-24 w-24 rounded-md border border-line bg-paper object-contain p-1" />
+        )}
+        <div className="mt-3 flex flex-wrap items-center gap-3">
+          <label className={`${pill} ${busy ? "pointer-events-none opacity-60" : ""}`}>
+            {page.logo_path ? "Change logo" : "Upload your logo"}
+            <input type="file" accept="image/jpeg,image/png,image/webp" className="sr-only" onChange={(e) => { void setImage("logo", e.target.files?.[0]); e.target.value = ""; }} />
+          </label>
+          {page.logo_path && <button type="button" disabled={busy} onClick={() => void clearImage("logo")} className="text-sm text-ink-muted underline hover:text-ink disabled:opacity-50">Remove logo</button>}
+        </div>
+      </section>
+
+      <section className={box} aria-labelledby="sc-h">
+        <h2 id="sc-h" className={h2}>Cover photo</h2>
+        <p className="mt-1 text-sm text-ink-muted">The big picture at the top of your page. Wide photos (about 3:1) look best.</p>
+        {page.cover_path && (
+          // eslint-disable-next-line @next/next/no-img-element -- supplier cover photo
+          <img src={cafeMediaUrl(page.cover_path)} alt="Your cover" className="mt-3 h-40 w-full rounded-sm border border-line object-cover sm:h-56" />
+        )}
+        <div className="mt-3 flex flex-wrap items-center gap-3">
+          <label className={`${pill} ${busy ? "pointer-events-none opacity-60" : ""}`}>
+            {page.cover_path ? "Change cover photo" : "Upload a cover photo"}
+            <input type="file" accept="image/jpeg,image/png,image/webp" className="sr-only" onChange={(e) => { void setImage("cover", e.target.files?.[0]); e.target.value = ""; }} />
+          </label>
+          {page.cover_path && <button type="button" disabled={busy} onClick={() => void clearImage("cover")} className="text-sm text-ink-muted underline hover:text-ink disabled:opacity-50">Remove cover photo</button>}
+        </div>
+      </section>
+
+      <section className={box} aria-labelledby="sa-h">
+        <h2 id="sa-h" className={h2}>About your business</h2>
+        <label className={lbl}>Tagline (one line under your name)<input maxLength={140} value={page.tagline ?? ""} onChange={(e) => set("tagline", e.target.value)} placeholder="Single-origin Japanese matcha for cafés and brands" className={input} /></label>
+        <label className={`${lbl} mt-3`}>Your story (up to 2,500 characters)<textarea rows={6} maxLength={2500} value={page.bio ?? ""} onChange={(e) => set("bio", e.target.value)} className={input} /></label>
+      </section>
+
+      <section className={box} aria-labelledby="st-h">
+        <h2 id="st-h" className={h2}>Ordering terms</h2>
+        <p className="mt-1 text-sm text-ink-muted">What a buyer wants to know before they write to you. Leave blank anything you don&apos;t want to state.</p>
+        <div className="mt-3 grid gap-3 sm:grid-cols-2">
+          {SUPPLIER_TERMS.map((t) => (
+            <label key={t.key} className={lbl}>{t.label}<input maxLength={300} value={(page[t.key] as string | null) ?? ""} onChange={(e) => set(t.key, e.target.value as never)} placeholder={t.hint} className={input} /></label>
+          ))}
+        </div>
+      </section>
+
+      <section className={box} aria-labelledby="sk-h">
+        <h2 id="sk-h" className={h2}>Contact and links</h2>
+        <div className="mt-3 grid gap-3 sm:grid-cols-2">
+          <label className={lbl}>Public email for buyers<input type="email" maxLength={120} value={page.public_email ?? ""} onChange={(e) => set("public_email", e.target.value)} className={input} /></label>
+          <label className={lbl}>Phone<input maxLength={40} value={page.phone ?? ""} onChange={(e) => set("phone", e.target.value)} className={input} /></label>
+          <label className={lbl}>Website<input maxLength={200} value={page.website_url ?? ""} onChange={(e) => set("website_url", e.target.value)} placeholder="https://" className={input} /></label>
+          <label className={lbl}>Apply, wholesale or order link<input maxLength={200} value={page.order_url ?? ""} onChange={(e) => set("order_url", e.target.value)} placeholder="https://" className={input} /></label>
+          {SUPPLIER_NETWORKS.map((n) => (
+            <label key={n.key} className={lbl}>{n.label}<input maxLength={200} value={page.links[n.key] ?? ""} onChange={(e) => set("links", { ...page.links, [n.key]: e.target.value })} placeholder="https://" className={input} /></label>
+          ))}
+        </div>
+      </section>
+
+      <div className={`${box} flex flex-wrap items-center gap-4`}>
+        <button type="button" disabled={busy || !dirty} onClick={() => void save()} className="rounded-full bg-matcha px-8 py-3 text-base font-medium text-paper shadow-sm hover:bg-forest disabled:opacity-50">{busy ? "Saving…" : "Save changes"}</button>
+        {msg && <p className="text-sm text-ink" role="status">{msg}</p>}
+      </div>
+
+      <section className={box} aria-labelledby="sp-h">
+        <h2 id="sp-h" className={h2}>Photos</h2>
+        <p className="mt-1 text-sm text-ink-muted">Your farm, your mill, your packaging, your team. Up to 16. Photos save as soon as you add them.</p>
+        <ul className="mt-3 grid gap-3 sm:grid-cols-3">
+          {photos.map((p) => (
+            <li key={p.id} className="flex flex-col gap-2">
+              {/* eslint-disable-next-line @next/next/no-img-element -- supplier photo */}
+              <img src={cafeMediaUrl(p.path)} alt={p.caption ?? "Photo"} className="h-40 w-full rounded-sm border border-line object-cover" />
+              <button type="button" disabled={busy} onClick={() => void delPhoto(p)} className="self-start text-sm text-ink-muted underline hover:text-ink disabled:opacity-50">Remove</button>
+            </li>
+          ))}
+        </ul>
+        <label className={`${pill} mt-3 ${busy || photos.length >= 16 ? "pointer-events-none opacity-60" : ""}`}>
+          Add photos
+          <input type="file" multiple accept="image/jpeg,image/png,image/webp" className="sr-only" onChange={(e) => { void addPhotos(e.target.files); e.target.value = ""; }} />
+        </label>
+      </section>
+
+      <section className={box} aria-labelledby="sf-h">
+        <h2 id="sf-h" className={h2}>Catalogs and price lists</h2>
+        <p className="mt-1 text-sm text-ink-muted">PDFs or pictures buyers can open from your page: a catalog, a price list, a spec sheet. Up to 8, PDFs up to 8 MB.</p>
+        <ul className="mt-3 flex flex-col gap-2">
+          {files.map((f) => (
+            <li key={f.id} className="flex flex-wrap items-center gap-3 rounded-sm border border-line bg-paper px-3 py-2 text-sm">
+              <a href={cafeMediaUrl(f.path)} target="_blank" rel="noopener noreferrer" className="text-matcha underline hover:text-forest">{f.label}</a>
+              <span className="text-ink-faint">{f.kind === "pdf" ? "PDF" : "Picture"}</span>
+              <button type="button" disabled={busy} onClick={() => void delFile(f)} className="ml-auto text-ink-muted underline hover:text-ink disabled:opacity-50">Remove</button>
+            </li>
+          ))}
+        </ul>
+        <div className="mt-3 flex flex-wrap items-center gap-3">
+          <label className={lbl}>Name it<input maxLength={60} value={fileLabel} onChange={(e) => setFileLabel(e.target.value)} className={`${input} !mt-0 w-48`} /></label>
+          <label className={`${pill} ${busy || files.length >= 8 ? "pointer-events-none opacity-60" : ""}`}>
+            Add a file
+            <input type="file" accept="application/pdf,image/jpeg,image/png,image/webp" className="sr-only" onChange={(e) => { void addFile(e.target.files?.[0]); e.target.value = ""; }} />
+          </label>
+        </div>
+      </section>
+
+      <ProductsPanel title="Products you sell" />
+    </div>
+  );
+}

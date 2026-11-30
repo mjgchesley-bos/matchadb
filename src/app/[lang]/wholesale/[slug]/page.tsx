@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   const description = s.profile
     ? `${s.name}${s.hq ? ` (${s.hq})` : ""} supplies bulk matcha from ${s.profile.origins.join(" and ")}. ${s.profile.minimumOrder}. Terms and certifications as the supplier states them.`
     : `${s.name}: ${s.summary} Wholesale details and products as the supplier states them.`;
-  return { title, description: lang === "en" ? description : t("ws.desc"), alternates, openGraph: { title, description, url: alternates.canonical } };
+  return { title, description: lang === "en" ? description : t("ws.desc"), alternates, openGraph: { title, description, url: alternates.canonical }, ...(s.slug === DEMO_SUPPLIER_SLUG ? { robots: { index: false, follow: false } } : {}) };
 }
 
 // One supplier product or option as a card, in the style of the consumer product cards: what it is, where it is from,
@@ -162,6 +162,11 @@ function OfferCard({ s, t }: { s: Supplier; t: ReturnType<typeof getT> }) {
   );
 }
 
+import { DEMO_SUPPLIER_SLUG } from "@/lib/demo-supplier-data";
+import { getSupplierOwnerData, supplierHasOwner } from "@/lib/supplier-owner-server";
+import { SupplierOwnerSections } from "@/components/SupplierOwnerSections";
+import { cafeMediaUrl } from "@/lib/cafe-owner-page";
+
 export default async function SupplierPage({ params }: { params: Promise<{ lang: string; slug: string }> }) {
   const { slug } = await params;
   const lang = await langOf(params);
@@ -170,6 +175,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
   const s = supplierBySlug(slug);
   if (!s) notFound();
   const p = s.profile;
+  const [owner, hasOwner] = await Promise.all([getSupplierOwnerData(slug), supplierHasOwner(slug)]);
   const dbProducts = await Promise.all(s.brands.map(async (b) => ({ brand: b, products: await getBrandProducts(b) })));
   const productCount = dbProducts.reduce((n, x) => n + x.products.length, 0);
   const url = pageAlternates(lang, `/wholesale/${s.slug}`).canonical;
@@ -212,6 +218,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
           ],
         }}
       />
+      {s.slug === DEMO_SUPPLIER_SLUG && <p className="mb-3 rounded-sm border-2 border-gold bg-gold-soft px-4 py-2 text-sm text-ink">Demo page: a made-up supplier that MatchaDB staff use to preview what a wholesaler&apos;s page looks like. It is not a real business.</p>}
       <nav aria-label={t("prod.crumb.aria")} className="flex items-center gap-1.5 text-sm text-ink-muted">
         <Link href="/" className="hover:text-matcha transition-colors">MatchaDB</Link>
         <span aria-hidden="true">/</span>
@@ -220,12 +227,23 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
         <span className="text-ink-faint">{s.name}</span>
       </nav>
 
+      {owner?.page.cover_path && (
+        // eslint-disable-next-line @next/next/no-img-element -- supplier cover photo from storage
+        <img src={cafeMediaUrl(owner.page.cover_path)} alt={s.name} className="mt-6 h-40 w-full rounded-sm border-2 border-line-strong object-cover sm:h-64" />
+      )}
       <header className="mt-6 rounded-md border-2 border-matcha bg-gradient-to-br from-matcha-soft to-paper-raised p-5 shadow-sm sm:p-8">
         <p className="font-mono text-xs tracking-[0.2em] uppercase text-forest mb-2">{t("ws.slug.eyebrow")}</p>
         <div className="flex items-center gap-4">
-          <BrandLogo brandName={s.name} size={64} maxWidth={200} allowTallerThanSize />
+          {owner?.page.logo_path ? (
+            // eslint-disable-next-line @next/next/no-img-element -- supplier logo from storage
+            <img src={cafeMediaUrl(owner.page.logo_path)} alt={`${s.name} logo`} width={72} height={72} className="h-16 w-16 shrink-0 rounded-md border border-line bg-paper object-contain p-1 sm:h-[72px] sm:w-[72px]" />
+          ) : (
+            <BrandLogo brandName={s.name} size={64} maxWidth={200} allowTallerThanSize />
+          )}
           <h1 className="font-display text-3xl sm:text-4xl font-semibold text-ink leading-tight text-balance">{s.name}</h1>
         </div>
+        {owner?.page.tagline && <p className="mt-3 font-display text-lg text-forest">{owner.page.tagline}</p>}
+        {hasOwner && <p className="mt-3"><span className="inline-flex items-center gap-1.5 rounded-full border border-matcha bg-matcha-soft px-3 py-0.5 text-xs font-medium text-forest">&#10003; Verified supplier account</span></p>}
         <p className="mt-4 max-w-3xl text-lg text-ink-muted leading-relaxed">{s.summary}</p>
         <p className="mt-5 flex flex-wrap items-center gap-3 border-t border-line pt-5">
           <a
@@ -249,6 +267,8 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
           ))}
         </p>
       </header>
+
+      {owner && <SupplierOwnerSections name={s.name} data={owner} />}
 
       <section className="mt-6 overflow-hidden rounded-sm border border-line bg-paper-raised" aria-labelledby="catalog-h">
         <h2 id="catalog-h" className="border-b border-line bg-matcha-soft px-5 py-3 font-display text-xl font-semibold text-ink">{t("ws.slug.catalog")}</h2>

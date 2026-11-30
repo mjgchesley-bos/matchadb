@@ -1,4 +1,5 @@
 import data from "../../data/suppliers.json";
+import { DEMO_SUPPLIER, DEMO_SUPPLIER_SLUG } from "./demo-supplier-data";
 
 // Wholesale / B2B matcha suppliers. Every field is what the supplier states on its own website
 // (see `sources`), checked on `verified`. MatchaDB does not test the products or confirm the
@@ -108,7 +109,7 @@ export const TYPE_LABELS: Record<ProductType, string> = {
 };
 export type SupplierView = Supplier & { regions: string[]; types: ProductType[] };
 
-export const supplierBySlug = (slug: string): Supplier | undefined => SUPPLIERS.find((s) => s.slug === slug);
+export const supplierBySlug = (slug: string): Supplier | undefined => SUPPLIERS.find((s) => s.slug === slug) ?? (slug === DEMO_SUPPLIER_SLUG ? DEMO_SUPPLIER : undefined);   // the staff demo supplier is reachable by address only
 export const suppliersForBrand = (brand: string): Supplier[] => SUPPLIERS.filter((s) => s.brands.includes(brand));
 export const profiled = (): Supplier[] => SUPPLIERS.filter((s) => s.profile);
 

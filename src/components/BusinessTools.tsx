@@ -68,12 +68,12 @@ export function BusinessTools({ contactEmail, onBanner, onProducts }: { contactE
     setBanner(null);
   }
 
-  if (type === "cafe_owner") {
+  if (type === "cafe_owner" || type === "wholesaler") {
     return (
       <section className="rounded-md border-2 border-matcha bg-gradient-to-br from-matcha-soft to-paper-raised p-5 shadow-sm sm:p-6" aria-labelledby="biz-tools-h">
-        <h2 id="biz-tools-h" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Your café page</h2>
-        <p className="mt-2 max-w-2xl text-sm text-ink-muted">Everything you can change (cover photo, story, hours, menu, photos, links and the products you sell) is on one page.</p>
-        <Link href={demo ? "/admin/demo-cafe" : "/business"} className="mt-4 inline-block rounded-full bg-matcha px-5 py-2 text-sm font-medium text-paper hover:bg-forest">Edit your café page</Link>
+        <h2 id="biz-tools-h" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">{type === "wholesaler" ? "Your business page" : "Your café page"}</h2>
+        <p className="mt-2 max-w-2xl text-sm text-ink-muted">{type === "wholesaler" ? "Everything you can change (logo, cover photo, story, ordering terms, photos, catalogs and the products you sell) is on one page." : "Everything you can change (cover photo, story, hours, menu, photos, links and the products you sell) is on one page."}</p>
+        <Link href={demo ? "/admin/demo-cafe" : "/business"} className="mt-4 inline-block rounded-full bg-matcha px-5 py-2 text-sm font-medium text-paper hover:bg-forest">{type === "wholesaler" ? "Edit your business page" : "Edit your café page"}</Link>
       </section>
     );
   }
