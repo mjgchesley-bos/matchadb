@@ -7,13 +7,13 @@ const h2 = "font-mono text-xs uppercase tracking-[0.2em] text-forest";
 type Product = { id: string; name: string; description: string; price: string; url: string | null };
 
 // part: "shop" renders only the Shop (the café page puts it right under the header), "rest" everything else; leave it out for everything in one go.
-export function OwnerCafeSections({ name, page, photos, files, products = [], part }: { name: string; page: OwnerPage; photos: OwnerPhoto[]; files: OwnerMenuFile[]; products?: Product[]; part?: "shop" | "rest" }) {
+export function OwnerCafeSections({ name, page, photos, files, products = [], part }: { name: string; page: OwnerPage; photos: OwnerPhoto[]; files: OwnerMenuFile[]; products?: Product[]; part?: "photos" | "menu" | "shop" | "about"}) {
   const hasAbout = page.bio || page.matcha_info || page.amenities.length > 0;
-  const shop = part !== "rest", rest = part !== "shop";
+  const on = (x: "photos" | "menu" | "shop" | "about") => !part || part === x;
   return (
     <>
-      {rest && hasAbout && (
-        <section aria-labelledby="own-about" className={`mt-8 ${box}`}>
+      {on("about") && hasAbout && (
+        <section aria-labelledby="own-about" className={`mt-6 ${box}`}>
           <h2 id="own-about" className={h2}>About {name}</h2>
           {page.bio && <p className="mt-3 max-w-prose whitespace-pre-line leading-relaxed text-ink">{page.bio}</p>}
           {page.matcha_info && <p className="mt-3 max-w-prose text-sm text-ink-muted"><strong className="font-semibold text-ink">Our matcha:</strong> {page.matcha_info}</p>}
@@ -25,7 +25,7 @@ export function OwnerCafeSections({ name, page, photos, files, products = [], pa
         </section>
       )}
 
-      {shop && products.length > 0 && (
+      {on("shop") && products.length > 0 && (
         <section aria-labelledby="own-shop" className={`mt-6 rounded-md border-2 border-gold bg-gradient-to-br from-gold-soft to-paper-raised p-5 shadow-sm sm:p-6`}>
           <h2 id="own-shop" className={h2}>Shop</h2>
           <ul className="mt-3 grid gap-3 sm:grid-cols-2">
@@ -43,7 +43,7 @@ export function OwnerCafeSections({ name, page, photos, files, products = [], pa
         </section>
       )}
 
-      {rest && photos.length > 0 && (
+      {on("photos") && photos.length > 0 && (
         <section aria-labelledby="own-photos" className={`mt-6 ${box}`}>
           <h2 id="own-photos" className={h2}>Photos</h2>
           <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
@@ -60,7 +60,7 @@ export function OwnerCafeSections({ name, page, photos, files, products = [], pa
         </section>
       )}
 
-      {rest && files.length > 0 && (
+      {on("menu") && files.length > 0 && (
         <section aria-labelledby="own-menu" className={`mt-6 ${box}`}>
           <h2 id="own-menu" className={h2}>Menu</h2>
           <ul className="mt-3 flex flex-col gap-4">

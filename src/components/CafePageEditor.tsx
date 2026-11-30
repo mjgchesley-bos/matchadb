@@ -421,61 +421,6 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
         </div>
       </header>
 
-      <div className="hidden"><ProductsPanel onChange={setProducts} /></div>
-      {zone("shop", "shop", products.length ? (
-        <section className="overflow-hidden rounded-md border-2 border-gold bg-gradient-to-br from-gold-soft to-paper-raised shadow-sm">
-          <div className="border-b-2 border-gold/40 px-5 py-4 pr-40 sm:px-7"><h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Shop</h2><p className="mt-1 text-sm text-ink-muted">Things {cafe.name} sells.</p></div>
-          <ul className="grid gap-3 p-5 sm:grid-cols-2 sm:p-7 lg:grid-cols-3">
-            {products.map((p) => (
-              <li key={p.id} className="rounded-md border-2 border-line bg-paper-raised px-4 py-3 shadow-sm">
-                <p className="flex flex-wrap items-baseline justify-between gap-2"><span className="font-display text-lg font-semibold text-ink">{p.name}</span>{p.price && <span className="tabular-nums text-ink-muted">{p.price}</span>}</p>
-                {p.description && <p className="mt-1 text-sm text-ink-muted">{p.description}</p>}
-              </li>
-            ))}
-          </ul>
-        </section>
-      ) : hole("Shop: sell tins, whisks or gift boxes from your page (optional).", "py-8"), <ProductsPanel onChange={setProducts} />)}
-
-      {hole("Reviews and photos from members show here. MatchaDB manages these; you can reply to them from your page.", "py-6")}
-
-      {zone("about", "about", (page.bio || page.matcha_info || page.amenities.length) ? (
-        <section className="rounded-sm border-2 border-line bg-paper-raised p-5 pr-40 sm:p-6">
-          <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">About {cafe.name}</h2>
-          {page.bio && <p className="mt-3 max-w-prose whitespace-pre-line leading-relaxed text-ink">{page.bio}</p>}
-          {page.matcha_info && <p className="mt-3 max-w-prose text-sm text-ink-muted"><strong className="font-semibold text-ink">Our matcha:</strong> {page.matcha_info}</p>}
-          {page.amenities.length > 0 && <ul className="mt-4 flex flex-wrap gap-2">{page.amenities.map((a) => <li key={a} className="rounded-full border border-matcha bg-matcha-soft px-3 py-1 text-sm text-forest">{a}</li>)}</ul>}
-        </section>
-      ) : hole("About: your story, the matcha you use and what you offer.", "py-8"), (
-        <>
-          <section className="" aria-labelledby="ab-h">
-        <h2 id="ab-h" className={h2}>About your café</h2>
-        <label className={lbl}>Tagline (one line under your name)<input maxLength={140} value={page.tagline ?? ""} onChange={(e) => set("tagline", e.target.value)} placeholder="Ceremonial matcha, made to order" className={input} /></label>
-        <label className={`${lbl} mt-3`}>Your story (up to 2,500 characters)<textarea rows={6} maxLength={2500} value={page.bio ?? ""} onChange={(e) => set("bio", e.target.value)} className={input} /></label>
-        <label className={`${lbl} mt-3`}>The matcha you use: farm, region, grade (optional)<textarea rows={3} maxLength={800} value={page.matcha_info ?? ""} onChange={(e) => set("matcha_info", e.target.value)} placeholder="Ceremonial grade from Uji, Kyoto, whisked to order" className={input} /></label>
-        <p className={`${lbl} mt-4`}>Colour theme</p>
-        <div className="mt-1 flex flex-wrap gap-2" role="radiogroup" aria-label="Colour theme">
-          {(Object.keys(ACCENTS) as AccentKey[]).map((k) => (
-            <button key={k} type="button" role="radio" aria-checked={page.accent === k} onClick={() => set("accent", k)} className={`inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-sm ${page.accent === k ? "border-ink bg-paper font-medium text-ink" : "border-line-strong bg-paper text-ink-muted hover:bg-matcha-soft"}`}>
-              <span aria-hidden="true" className="h-4 w-4 rounded-full border border-black/10" style={{ background: ACCENTS[k].matcha }} />
-              {ACCENTS[k].label}
-            </button>
-          ))}
-        </div>
-      </section>
-          <section className="" aria-labelledby="am-h">
-        <h2 id="am-h" className={h2}>What you offer</h2>
-        <div className="mt-2 flex flex-wrap gap-2">
-          {AMENITIES.map((a) => {
-            const on = page.amenities.includes(a);
-            return (
-              <button key={a} type="button" aria-pressed={on} onClick={() => set("amenities", on ? page.amenities.filter((x) => x !== a) : [...page.amenities, a].slice(0, 16))} className={`rounded-full border px-3 py-1.5 text-sm ${on ? "border-matcha bg-matcha-soft font-medium text-forest" : "border-line-strong bg-paper text-ink-muted hover:bg-matcha-soft"}`}>{a}</button>
-            );
-          })}
-        </div>
-      </section>
-        </>
-      ))}
-
       {zone("photos", "photos", photos.length ? (
         <section className="rounded-sm border-2 border-line bg-paper-raised p-5 pr-40 sm:p-6">
           <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Photos</h2>
@@ -545,6 +490,61 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
           <CafeMenuManager cafeId={cafe.id} cafeName={cafe.name} />
         </div>
       </section>)}
+
+      <div className="hidden"><ProductsPanel onChange={setProducts} /></div>
+      {zone("shop", "shop", products.length ? (
+        <section className="overflow-hidden rounded-md border-2 border-gold bg-gradient-to-br from-gold-soft to-paper-raised shadow-sm">
+          <div className="border-b-2 border-gold/40 px-5 py-4 pr-40 sm:px-7"><h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Shop</h2><p className="mt-1 text-sm text-ink-muted">Things {cafe.name} sells.</p></div>
+          <ul className="grid gap-3 p-5 sm:grid-cols-2 sm:p-7 lg:grid-cols-3">
+            {products.map((p) => (
+              <li key={p.id} className="rounded-md border-2 border-line bg-paper-raised px-4 py-3 shadow-sm">
+                <p className="flex flex-wrap items-baseline justify-between gap-2"><span className="font-display text-lg font-semibold text-ink">{p.name}</span>{p.price && <span className="tabular-nums text-ink-muted">{p.price}</span>}</p>
+                {p.description && <p className="mt-1 text-sm text-ink-muted">{p.description}</p>}
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : hole("Shop: sell tins, whisks or gift boxes from your page (optional).", "py-8"), <ProductsPanel onChange={setProducts} />)}
+
+      {hole("Reviews and photos from members show here. MatchaDB manages these; you can reply to them from your page.", "py-6")}
+
+      {zone("about", "about", (page.bio || page.matcha_info || page.amenities.length) ? (
+        <section className="rounded-sm border-2 border-line bg-paper-raised p-5 pr-40 sm:p-6">
+          <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">About {cafe.name}</h2>
+          {page.bio && <p className="mt-3 max-w-prose whitespace-pre-line leading-relaxed text-ink">{page.bio}</p>}
+          {page.matcha_info && <p className="mt-3 max-w-prose text-sm text-ink-muted"><strong className="font-semibold text-ink">Our matcha:</strong> {page.matcha_info}</p>}
+          {page.amenities.length > 0 && <ul className="mt-4 flex flex-wrap gap-2">{page.amenities.map((a) => <li key={a} className="rounded-full border border-matcha bg-matcha-soft px-3 py-1 text-sm text-forest">{a}</li>)}</ul>}
+        </section>
+      ) : hole("About: your story, the matcha you use and what you offer.", "py-8"), (
+        <>
+          <section className="" aria-labelledby="ab-h">
+        <h2 id="ab-h" className={h2}>About your café</h2>
+        <label className={lbl}>Tagline (one line under your name)<input maxLength={140} value={page.tagline ?? ""} onChange={(e) => set("tagline", e.target.value)} placeholder="Ceremonial matcha, made to order" className={input} /></label>
+        <label className={`${lbl} mt-3`}>Your story (up to 2,500 characters)<textarea rows={6} maxLength={2500} value={page.bio ?? ""} onChange={(e) => set("bio", e.target.value)} className={input} /></label>
+        <label className={`${lbl} mt-3`}>The matcha you use: farm, region, grade (optional)<textarea rows={3} maxLength={800} value={page.matcha_info ?? ""} onChange={(e) => set("matcha_info", e.target.value)} placeholder="Ceremonial grade from Uji, Kyoto, whisked to order" className={input} /></label>
+        <p className={`${lbl} mt-4`}>Colour theme</p>
+        <div className="mt-1 flex flex-wrap gap-2" role="radiogroup" aria-label="Colour theme">
+          {(Object.keys(ACCENTS) as AccentKey[]).map((k) => (
+            <button key={k} type="button" role="radio" aria-checked={page.accent === k} onClick={() => set("accent", k)} className={`inline-flex items-center gap-2 rounded-full border px-3 py-1.5 text-sm ${page.accent === k ? "border-ink bg-paper font-medium text-ink" : "border-line-strong bg-paper text-ink-muted hover:bg-matcha-soft"}`}>
+              <span aria-hidden="true" className="h-4 w-4 rounded-full border border-black/10" style={{ background: ACCENTS[k].matcha }} />
+              {ACCENTS[k].label}
+            </button>
+          ))}
+        </div>
+      </section>
+          <section className="" aria-labelledby="am-h">
+        <h2 id="am-h" className={h2}>What you offer</h2>
+        <div className="mt-2 flex flex-wrap gap-2">
+          {AMENITIES.map((a) => {
+            const on = page.amenities.includes(a);
+            return (
+              <button key={a} type="button" aria-pressed={on} onClick={() => set("amenities", on ? page.amenities.filter((x) => x !== a) : [...page.amenities, a].slice(0, 16))} className={`rounded-full border px-3 py-1.5 text-sm ${on ? "border-matcha bg-matcha-soft font-medium text-forest" : "border-line-strong bg-paper text-ink-muted hover:bg-matcha-soft"}`}>{a}</button>
+            );
+          })}
+        </div>
+      </section>
+        </>
+      ))}
 
       {hole("More matcha cafés near you show here, so people can find you and your neighbours.", "py-6")}
 
