@@ -90,8 +90,11 @@ const endSignupFlow = () => {
 // The "Which describes you?" box is also part of signing up: set when someone starts signing in, read by
 // AccountTypeWelcome once the username step is over, cleared when they answer or skip. Not shown on ordinary page loads.
 export const TYPE_KEY = "mdb-type-prompt";
+// Set at every sign-in start; read by OwnerHome, which sends a café owner to their café page editor.
+export const SIGNIN_KEY = "mdb-signed-in-now";
 const startTypeFlow = () => {
   try {
+    sessionStorage.setItem(SIGNIN_KEY, "1");
     sessionStorage.setItem(TYPE_KEY, "1");
   } catch {}
 };

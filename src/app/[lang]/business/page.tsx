@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { BusinessAccountFooter } from "@/components/BusinessAccountFooter";
 import { CafePageEditor } from "@/components/CafePageEditor";
 import { langOf } from "@/i18n/params";
 
@@ -14,6 +15,7 @@ export default async function BusinessPage({ params }: { params: Promise<{ lang:
       <div className="mt-8">
         <CafePageEditor />
       </div>
+      <BusinessAccountFooter />
     </main>
   );
 }
