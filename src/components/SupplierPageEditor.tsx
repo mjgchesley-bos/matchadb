@@ -1,9 +1,11 @@
 "use client";
 
 import Link from "@/i18n/Link";
-import { useCallback, useContext, useEffect, useState } from "react";
+import { useCallback, useContext, useEffect, useRef, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
 import { ProductsPanel } from "@/components/ProductsPanel";
+import { SortableCards, type Card } from "@/components/SortableCards";
+import { SUPPLIER_SECTIONS, sectionOrder, type SupplierSection } from "@/lib/section-order";
 import { OK_IMAGE, shrinkImage, shrinkLogo } from "@/lib/image-upload";
 import { DemoCtx, useSb } from "@/lib/demo";
 import { DEMO_SUPPLIER } from "@/lib/demo-supplier-data";
@@ -12,7 +14,7 @@ import { SUPPLIER_NETWORKS, SUPPLIER_TERMS, type SupplierFile, type SupplierPage
 
 // The wholesaler's editor: the business profile a supplier customises (logo, cover photo, about, ordering terms, contact and links, photos, catalog files, products).
 // It is the wholesale twin of the café page editor. Everything saved appears on the supplier's /wholesale/<slug> page (supabase/supplier_pages.sql).
-type Owned = { slug: string; name: string };
+type Owned = { slug: string; name: string; catalog?: boolean; details?: boolean };
 const box = "rounded-sm border-2 border-line bg-paper-raised p-5";
 const h2 = "font-mono text-xs uppercase tracking-[0.2em] text-forest";
 const input = "mt-1 w-full rounded-sm border border-line-strong bg-paper px-3 py-2 text-sm text-ink focus:border-matcha focus:outline-none";
@@ -34,6 +36,7 @@ export function SupplierPageEditor() {
   const [msg, setMsg] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [dirty, setDirty] = useState(false);
+  const orderQueue = useRef<Promise<unknown>>(Promise.resolve());
 
   useEffect(() => {
     if (!uid) return;
@@ -42,8 +45,8 @@ export function SupplierPageEditor() {
       const { data } = await supabase().from("supplier_owners").select("slug");
       const slugs = ((data ?? []) as { slug: string }[]).map((r) => r.slug);
       if (!slugs.length) return live && setOwned([]);
-      const info = demo ? [{ slug: DEMO_SUPPLIER.slug, name: DEMO_SUPPLIER.name }] : (await fetch(`/api/suppliers/lookup?slugs=${slugs.join(",")}`).then((r) => r.json()).catch(() => [])) as { slug: string; name: string }[];
-      const list = slugs.map((slug) => ({ slug, name: info.find((x) => x.slug === slug)?.name ?? "Your business" }));
+      const info = demo ? [{ slug: DEMO_SUPPLIER.slug, name: DEMO_SUPPLIER.name }] : (await fetch(`/api/suppliers/lookup?slugs=${slugs.join(",")}`).then((r) => r.json()).catch(() => [])) as Owned[];
+      const list: Owned[] = slugs.map((slug) => info.find((x) => x.slug === slug) ?? { slug, name: "Your business" });
       if (live) { setOwned(list); setSup(list[0]); }
     })();
     return () => { live = false; };
@@ -83,6 +86,17 @@ export function SupplierPageEditor() {
     const { data } = await supabase().auth.getSession();
     const token = data.session?.access_token;
     if (token) await fetch("/api/revalidate-supplier", { method: "POST", headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" }, body: JSON.stringify({ slug: sup.slug }) }).catch(() => {});
+  };
+
+  // A new card order saves by itself; writes queue up so the last move is the one that sticks.
+  const saveOrder = (next: SupplierSection[]) => {
+    setPage((p) => (p ? { ...p, section_order: next } : p));
+    orderQueue.current = orderQueue.current.then(async () => {
+      const { error } = await supabase().from("supplier_pages").upsert({ slug: sup.slug, section_order: next }, { onConflict: "slug" });
+      if (error) return setMsg("The new order didn't save. Please try again.");
+      await revalidate();
+      setMsg(dirty ? "Order saved. You still have unsaved changes." : "Order saved. Your page is live.");
+    });
   };
 
   const save = async () => {
@@ -229,13 +243,18 @@ export function SupplierPageEditor() {
         </div>
       </section>
 
-      <section className={box} aria-labelledby="sa-h">
+      <p className="rounded-md border-2 border-matcha bg-matcha-soft px-4 py-3 text-sm text-forest">To change the order of the cards on your public page, drag a card by its dotted bar, or use <strong>Up</strong> and <strong>Down</strong>. The new order saves by itself.</p>
+
+      <SortableCards gap="gap-6" order={sectionOrder(page.section_order, SUPPLIER_SECTIONS)} onOrder={saveOrder} cards={{
+          about: { label: "About your business", node: (
+<section className={box} aria-labelledby="sa-h">
         <h2 id="sa-h" className={h2}>About your business</h2>
         <label className={lbl}>Tagline (one line under your name)<input maxLength={140} value={page.tagline ?? ""} onChange={(e) => set("tagline", e.target.value)} placeholder="Single-origin Japanese matcha for cafés and brands" className={input} /></label>
         <label className={`${lbl} mt-3`}>Your story (up to 2,500 characters)<textarea rows={6} maxLength={2500} value={page.bio ?? ""} onChange={(e) => set("bio", e.target.value)} className={input} /></label>
       </section>
-
-      <section className={box} aria-labelledby="st-h">
+          ) },
+          terms: { label: "Ordering terms", node: (
+<section className={box} aria-labelledby="st-h">
         <h2 id="st-h" className={h2}>Ordering terms</h2>
         <p className="mt-1 text-sm text-ink-muted">What a buyer wants to know before they write to you. Leave blank anything you don&apos;t want to state.</p>
         <div className="mt-3 grid gap-3 sm:grid-cols-2">
@@ -244,26 +263,10 @@ export function SupplierPageEditor() {
           ))}
         </div>
       </section>
-
-      <section className={box} aria-labelledby="sk-h">
-        <h2 id="sk-h" className={h2}>Contact and links</h2>
-        <div className="mt-3 grid gap-3 sm:grid-cols-2">
-          <label className={lbl}>Public email for buyers<input type="email" maxLength={120} value={page.public_email ?? ""} onChange={(e) => set("public_email", e.target.value)} className={input} /></label>
-          <label className={lbl}>Phone<input maxLength={40} value={page.phone ?? ""} onChange={(e) => set("phone", e.target.value)} className={input} /></label>
-          <label className={lbl}>Website<input maxLength={200} value={page.website_url ?? ""} onChange={(e) => set("website_url", e.target.value)} placeholder="https://" className={input} /></label>
-          <label className={lbl}>Apply, wholesale or order link<input maxLength={200} value={page.order_url ?? ""} onChange={(e) => set("order_url", e.target.value)} placeholder="https://" className={input} /></label>
-          {SUPPLIER_NETWORKS.map((n) => (
-            <label key={n.key} className={lbl}>{n.label}<input maxLength={200} value={page.links[n.key] ?? ""} onChange={(e) => set("links", { ...page.links, [n.key]: e.target.value })} placeholder="https://" className={input} /></label>
-          ))}
-        </div>
-      </section>
-
-      <div className={`${box} flex flex-wrap items-center gap-4`}>
-        <button type="button" disabled={busy || !dirty} onClick={() => void save()} className="rounded-full bg-matcha px-8 py-3 text-base font-medium text-paper shadow-sm hover:bg-forest disabled:opacity-50">{busy ? "Saving…" : "Save changes"}</button>
-        {msg && <p className="text-sm text-ink" role="status">{msg}</p>}
-      </div>
-
-      <section className={box} aria-labelledby="sp-h">
+          ) },
+          products: { label: "Products you sell", node: <ProductsPanel title="Products you sell" /> },
+          photos: { label: "Photos", node: (
+<section className={box} aria-labelledby="sp-h">
         <h2 id="sp-h" className={h2}>Photos</h2>
         <p className="mt-1 text-sm text-ink-muted">Your farm, your mill, your packaging, your team. Up to 16. Photos save as soon as you add them.</p>
         <ul className="mt-3 grid gap-3 sm:grid-cols-3">
@@ -280,8 +283,9 @@ export function SupplierPageEditor() {
           <input type="file" multiple accept="image/jpeg,image/png,image/webp" className="sr-only" onChange={(e) => { void addPhotos(e.target.files); e.target.value = ""; }} />
         </label>
       </section>
-
-      <section className={box} aria-labelledby="sf-h">
+          ) },
+          files: { label: "Catalogs and price lists", node: (
+<section className={box} aria-labelledby="sf-h">
         <h2 id="sf-h" className={h2}>Catalogs and price lists</h2>
         <p className="mt-1 text-sm text-ink-muted">PDFs or pictures buyers can open from your page: a catalog, a price list, a spec sheet. Up to 8, PDFs up to 8 MB.</p>
         <ul className="mt-3 flex flex-col gap-2">
@@ -301,8 +305,30 @@ export function SupplierPageEditor() {
           </label>
         </div>
       </section>
+          ) },
+          contact: { label: "Contact and links", node: (
+<section className={box} aria-labelledby="sk-h">
+        <h2 id="sk-h" className={h2}>Contact and links</h2>
+        <div className="mt-3 grid gap-3 sm:grid-cols-2">
+          <label className={lbl}>Public email for buyers<input type="email" maxLength={120} value={page.public_email ?? ""} onChange={(e) => set("public_email", e.target.value)} className={input} /></label>
+          <label className={lbl}>Phone<input maxLength={40} value={page.phone ?? ""} onChange={(e) => set("phone", e.target.value)} className={input} /></label>
+          <label className={lbl}>Website<input maxLength={200} value={page.website_url ?? ""} onChange={(e) => set("website_url", e.target.value)} placeholder="https://" className={input} /></label>
+          <label className={lbl}>Apply, wholesale or order link<input maxLength={200} value={page.order_url ?? ""} onChange={(e) => set("order_url", e.target.value)} placeholder="https://" className={input} /></label>
+          {SUPPLIER_NETWORKS.map((n) => (
+            <label key={n.key} className={lbl}>{n.label}<input maxLength={200} value={page.links[n.key] ?? ""} onChange={(e) => set("links", { ...page.links, [n.key]: e.target.value })} placeholder="https://" className={input} /></label>
+          ))}
+        </div>
+      </section>
+          ) },
+          offer: { label: "Wholesale offer", node: <div className="rounded-md border-2 border-dashed border-line-strong bg-paper/60 px-4 py-6 text-center text-sm text-ink-faint">MatchaDB&apos;s summary of your wholesale offer shows here, written from your own website. Email us if something in it is out of date.</div> },
+          ...(sup.catalog ? { catalog: { label: "Product catalog", node: <div className="rounded-md border-2 border-dashed border-line-strong bg-paper/60 px-4 py-6 text-center text-sm text-ink-faint">The products MatchaDB lists for your company show here.</div> } } : {}),
+          ...(sup.details ? { details: { label: "Details and certifications", node: <div className="rounded-md border-2 border-dashed border-line-strong bg-paper/60 px-4 py-6 text-center text-sm text-ink-faint">The sourcing, order and certification details MatchaDB collected from your website show here.</div> } } : {}),
+        } satisfies Partial<Record<SupplierSection, Card>>} />
 
-      <ProductsPanel title="Products you sell" />
+      <div className="sticky bottom-3 z-10 flex flex-wrap items-center gap-4 rounded-full border-2 border-line-strong bg-paper-raised px-5 py-3 shadow-md">
+        <button type="button" disabled={busy || !dirty} onClick={() => void save()} className="rounded-full bg-matcha px-8 py-2.5 text-base font-medium text-paper shadow-sm hover:bg-forest disabled:opacity-50">{busy ? "Saving…" : "Save changes"}</button>
+        <p className="text-sm text-ink" role="status">{msg ?? (dirty ? "You have unsaved changes." : "Everything is saved.")}</p>
+      </div>
     </div>
   );
 }

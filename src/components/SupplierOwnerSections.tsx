@@ -6,21 +6,24 @@ import { SUPPLIER_NETWORKS, SUPPLIER_TERMS, type SupplierOwnerData } from "@/lib
 const box = "rounded-sm border-2 border-line bg-paper-raised p-5 sm:p-6";
 const h2 = "font-mono text-xs uppercase tracking-[0.2em] text-forest";
 
-export function SupplierOwnerSections({ name, data }: { name: string; data: SupplierOwnerData }) {
+type Part = "about" | "terms" | "products" | "photos" | "files" | "contact";
+
+export function SupplierOwnerSections({ name, data, part }: { name: string; data: SupplierOwnerData; part?: Part }) {
+  const on = (x: Part) => !part || part === x;
   const { page, photos, files, products } = data;
   const terms = SUPPLIER_TERMS.filter((t) => page[t.key]);
   const networks = SUPPLIER_NETWORKS.filter((n) => page.links?.[n.key]);
   const hasContact = page.public_email || page.phone || page.order_url || networks.length > 0;
   return (
     <>
-      {page.bio && (
+      {on("about") && page.bio && (
         <section aria-labelledby="sup-about" className={`mt-6 ${box}`}>
           <h2 id="sup-about" className={h2}>About {name}</h2>
           <p className="mt-3 max-w-prose whitespace-pre-line leading-relaxed text-ink">{page.bio}</p>
         </section>
       )}
 
-      {terms.length > 0 && (
+      {on("terms") && terms.length > 0 && (
         <section aria-labelledby="sup-terms" className={`mt-6 ${box}`}>
           <h2 id="sup-terms" className={h2}>Ordering terms, as {name} states them</h2>
           <dl className="mt-3 grid gap-x-8 gap-y-3 sm:grid-cols-2">
@@ -34,7 +37,7 @@ export function SupplierOwnerSections({ name, data }: { name: string; data: Supp
         </section>
       )}
 
-      {products.length > 0 && (
+      {on("products") && products.length > 0 && (
         <section aria-labelledby="sup-products" className="mt-6 rounded-md border-2 border-gold bg-gradient-to-br from-gold-soft to-paper-raised p-5 shadow-sm sm:p-6">
           <h2 id="sup-products" className={h2}>Products from {name}</h2>
           <ul className="mt-3 grid gap-3 sm:grid-cols-2">
@@ -50,7 +53,7 @@ export function SupplierOwnerSections({ name, data }: { name: string; data: Supp
         </section>
       )}
 
-      {photos.length > 0 && (
+      {on("photos") && photos.length > 0 && (
         <section aria-labelledby="sup-photos" className={`mt-6 ${box}`}>
           <h2 id="sup-photos" className={h2}>Photos</h2>
           <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
@@ -63,7 +66,7 @@ export function SupplierOwnerSections({ name, data }: { name: string; data: Supp
         </section>
       )}
 
-      {files.length > 0 && (
+      {on("files") && files.length > 0 && (
         <section aria-labelledby="sup-files" className={`mt-6 ${box}`}>
           <h2 id="sup-files" className={h2}>Catalogs and price lists</h2>
           <ul className="mt-3 flex flex-col gap-2">
@@ -77,7 +80,7 @@ export function SupplierOwnerSections({ name, data }: { name: string; data: Supp
         </section>
       )}
 
-      {hasContact && (
+      {on("contact") && hasContact && (
         <section aria-labelledby="sup-contact" className={`mt-6 ${box}`}>
           <h2 id="sup-contact" className={h2}>Contact {name}</h2>
           <p className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">

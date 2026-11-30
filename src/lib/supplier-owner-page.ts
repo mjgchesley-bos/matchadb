@@ -17,6 +17,7 @@ export type SupplierPage = {
   website_url: string | null;
   order_url: string | null;
   links: Record<string, string>;
+  section_order?: string[] | null;   // the owner's card order (null: standard)
 };
 export type SupplierPhoto = { id: string; path: string; caption: string | null; sort: number };
 export type SupplierFile = { id: string; path: string; label: string; kind: "pdf" | "image"; sort: number };

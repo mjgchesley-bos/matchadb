@@ -119,6 +119,8 @@ import { DEMO_SUPPLIER_SLUG } from "@/lib/demo-supplier-data";
 import { getSupplierOwnerData, supplierHasOwner } from "@/lib/supplier-owner-server";
 import { SupplierOwnerSections } from "@/components/SupplierOwnerSections";
 import { ClaimButton } from "@/components/ClaimButton";
+import { Fragment } from "react";
+import { SUPPLIER_SECTIONS, sectionOrder, type SupplierSection } from "@/lib/section-order";
 import { WholesaleOffer } from "@/components/WholesaleOffer";
 import { cafeMediaUrl } from "@/lib/cafe-owner-page";
 
@@ -224,87 +226,131 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
         </p>
       </header>
 
-      {owner && <SupplierOwnerSections name={s.name} data={owner} />}
-
-      <WholesaleOffer s={s} t={t} />
-
-      {((s.catalog?.length ?? 0) > 0 || productCount > 0) && (
-      <section className="mt-6 overflow-hidden rounded-sm border border-line bg-paper-raised" aria-labelledby="catalog-h">
-        <h2 id="catalog-h" className="border-b border-line bg-matcha-soft px-5 py-3 font-display text-xl font-semibold text-ink">{t("ws.slug.catalog")}</h2>
-        <div className="flex flex-col gap-5 p-5">
-          {s.catalog && s.catalog.length > 0 && <p className="text-sm text-ink-faint">{t("ws.slug.catalogNote", { name: s.name, date: verified })}</p>}
-          <ul className="grid gap-4 sm:grid-cols-2">
-            {(s.catalog ?? []).map((item) => (
-              <CatalogCard key={item.name} item={item} t={t} tv={tv} />
-            ))}
-          </ul>
-          {productCount > 0 && (
+      {/* The cards below the header, in the owner's order. */}
+      {(() => {
+        const cards: Record<SupplierSection, React.ReactNode> = {
+          about: (
             <>
-              <p className="text-sm text-ink-faint">{t("ws.slug.dbNote", { brands: s.brands.join(", ") })}</p>
-              {dbProducts.filter((x) => x.products.length > 0).map((x) => (
-                <div key={x.brand}>
-                  {s.brands.length > 1 && (
-                    <h3 className="mb-3 text-base font-bold text-ink">
-                      <Link href={`/brands/${encodeURIComponent(x.brand)}`} className="hover:text-matcha">{x.brand}</Link>
-                    </h3>
-                  )}
-                  <ul className="grid gap-4 sm:grid-cols-2">
-                    {x.products.map((pr) => (
-                      <li key={pr.id}>
-                        <ProductCard product={pr} lang={lang} />
-                      </li>
-                    ))}
-                  </ul>
+          {owner && <SupplierOwnerSections name={s.name} data={owner} part="about" />}
+            </>
+          ),
+          terms: (
+            <>
+          {owner && <SupplierOwnerSections name={s.name} data={owner} part="terms" />}
+            </>
+          ),
+          products: (
+            <>
+          {owner && <SupplierOwnerSections name={s.name} data={owner} part="products" />}
+            </>
+          ),
+          photos: (
+            <>
+          {owner && <SupplierOwnerSections name={s.name} data={owner} part="photos" />}
+            </>
+          ),
+          files: (
+            <>
+          {owner && <SupplierOwnerSections name={s.name} data={owner} part="files" />}
+            </>
+          ),
+          contact: (
+            <>
+          {owner && <SupplierOwnerSections name={s.name} data={owner} part="contact" />}
+            </>
+          ),
+          offer: (
+            <>
+          <WholesaleOffer s={s} t={t} />
+            </>
+          ),
+          catalog: (
+            <>
+          {((s.catalog?.length ?? 0) > 0 || productCount > 0) && (
+          <section className="mt-6 overflow-hidden rounded-sm border border-line bg-paper-raised" aria-labelledby="catalog-h">
+            <h2 id="catalog-h" className="border-b border-line bg-matcha-soft px-5 py-3 font-display text-xl font-semibold text-ink">{t("ws.slug.catalog")}</h2>
+            <div className="flex flex-col gap-5 p-5">
+              {s.catalog && s.catalog.length > 0 && <p className="text-sm text-ink-faint">{t("ws.slug.catalogNote", { name: s.name, date: verified })}</p>}
+              <ul className="grid gap-4 sm:grid-cols-2">
+                {(s.catalog ?? []).map((item) => (
+                  <CatalogCard key={item.name} item={item} t={t} tv={tv} />
+                ))}
+              </ul>
+              {productCount > 0 && (
+                <>
+                  <p className="text-sm text-ink-faint">{t("ws.slug.dbNote", { brands: s.brands.join(", ") })}</p>
+                  {dbProducts.filter((x) => x.products.length > 0).map((x) => (
+                    <div key={x.brand}>
+                      {s.brands.length > 1 && (
+                        <h3 className="mb-3 text-base font-bold text-ink">
+                          <Link href={`/brands/${encodeURIComponent(x.brand)}`} className="hover:text-matcha">{x.brand}</Link>
+                        </h3>
+                      )}
+                      <ul className="grid gap-4 sm:grid-cols-2">
+                        {x.products.map((pr) => (
+                          <li key={pr.id}>
+                            <ProductCard product={pr} lang={lang} />
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+                  ))}
+                </>
+              )}
+            </div>
+            {s.catalog && s.catalog.length > 0 && (s.catalogNote || s.catalog.some((c) => c.flavor)) && (
+              <p className="border-t border-line px-5 py-3 text-xs leading-relaxed text-ink-faint">
+                {s.catalog.some((c) => c.flavor) && <>{t("ws.slug.f.note")} </>}
+                {s.catalogNote}
+              </p>
+            )}
+          </section>
+          )}
+            </>
+          ),
+          details: (
+            <>
+          {rows.length > 0 && (
+          <section className="mt-6 overflow-hidden rounded-sm border border-line bg-paper-raised" aria-labelledby="terms-h">
+            <h2 id="terms-h" className="border-b border-line bg-matcha-soft px-5 py-3 font-display text-xl font-semibold text-ink">{t("ws.slug.terms")}</h2>
+            <dl className="divide-y divide-line px-5">
+              {rows.map((r) => (
+                <div key={r.label} className="grid grid-cols-1 sm:grid-cols-[11rem_1fr] gap-x-6 gap-y-1 py-3.5">
+                  <dt className="text-sm text-ink-faint">{r.label}</dt>
+                  <dd className="text-ink leading-relaxed">{r.value}</dd>
                 </div>
               ))}
-            </>
+            </dl>
+          </section>
           )}
-        </div>
-        {s.catalog && s.catalog.length > 0 && (s.catalogNote || s.catalog.some((c) => c.flavor)) && (
-          <p className="border-t border-line px-5 py-3 text-xs leading-relaxed text-ink-faint">
-            {s.catalog.some((c) => c.flavor) && <>{t("ws.slug.f.note")} </>}
-            {s.catalogNote}
-          </p>
-        )}
-      </section>
-      )}
 
-      {rows.length > 0 && (
-      <section className="mt-6 overflow-hidden rounded-sm border border-line bg-paper-raised" aria-labelledby="terms-h">
-        <h2 id="terms-h" className="border-b border-line bg-matcha-soft px-5 py-3 font-display text-xl font-semibold text-ink">{t("ws.slug.terms")}</h2>
-        <dl className="divide-y divide-line px-5">
-          {rows.map((r) => (
-            <div key={r.label} className="grid grid-cols-1 sm:grid-cols-[11rem_1fr] gap-x-6 gap-y-1 py-3.5">
-              <dt className="text-sm text-ink-faint">{r.label}</dt>
-              <dd className="text-ink leading-relaxed">{r.value}</dd>
+          {p && (
+          <section className={`mt-6 grid gap-6 ${s.catalog?.length || productCount > 0 ? "" : "sm:grid-cols-2"}`}>
+            {!s.catalog?.length && productCount === 0 && (
+            <div className="overflow-hidden rounded-sm border border-line bg-paper-raised">
+              <h2 className="border-b border-line bg-matcha-soft px-5 py-3 font-display text-xl font-semibold text-ink">{t("ws.slug.products")}</h2>
+              <ul className="list-disc pl-10 pr-5 py-4 flex flex-col gap-1.5 text-ink-muted">
+                {p.products.map((x) => (
+                  <li key={x}>{x}</li>
+                ))}
+              </ul>
             </div>
-          ))}
-        </dl>
-      </section>
-      )}
-
-      {p && (
-      <section className={`mt-6 grid gap-6 ${s.catalog?.length || productCount > 0 ? "" : "sm:grid-cols-2"}`}>
-        {!s.catalog?.length && productCount === 0 && (
-        <div className="overflow-hidden rounded-sm border border-line bg-paper-raised">
-          <h2 className="border-b border-line bg-matcha-soft px-5 py-3 font-display text-xl font-semibold text-ink">{t("ws.slug.products")}</h2>
-          <ul className="list-disc pl-10 pr-5 py-4 flex flex-col gap-1.5 text-ink-muted">
-            {p.products.map((x) => (
-              <li key={x}>{x}</li>
-            ))}
-          </ul>
-        </div>
-        )}
-        <div className="overflow-hidden rounded-sm border border-line bg-paper-raised">
-          <h2 className="border-b border-line bg-matcha-soft px-5 py-3 font-display text-xl font-semibold text-ink">{t("ws.slug.certs")}</h2>
-          <ul className="list-disc pl-10 pr-5 py-4 flex flex-col gap-1.5 text-ink-muted">
-            {p.certifications.map((c) => (
-              <li key={c}>{c}</li>
-            ))}
-          </ul>
-        </div>
-      </section>
-      )}
+            )}
+            <div className="overflow-hidden rounded-sm border border-line bg-paper-raised">
+              <h2 className="border-b border-line bg-matcha-soft px-5 py-3 font-display text-xl font-semibold text-ink">{t("ws.slug.certs")}</h2>
+              <ul className="list-disc pl-10 pr-5 py-4 flex flex-col gap-1.5 text-ink-muted">
+                {p.certifications.map((c) => (
+                  <li key={c}>{c}</li>
+                ))}
+              </ul>
+            </div>
+          </section>
+          )}
+            </>
+          ),
+        };
+        return sectionOrder(owner?.page.section_order, SUPPLIER_SECTIONS).map((k) => <Fragment key={k}>{cards[k]}</Fragment>);
+      })()}
 
       <section className="mt-6 rounded-sm border border-dashed border-line-strong px-5 py-4 text-sm text-ink-muted leading-relaxed">
         <p>

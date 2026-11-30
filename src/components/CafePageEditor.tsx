@@ -1,11 +1,13 @@
 "use client";
 
 import Link from "@/i18n/Link";
-import { useCallback, useContext, useEffect, useState } from "react";
+import { useCallback, useContext, useEffect, useRef, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
 import { CafeMenuManager } from "@/components/CafeMenuManager";
 import { ProductsPanel, type Product } from "@/components/ProductsPanel";
 import { SocialIcons } from "@/components/SocialIcons";
+import { SortableCards } from "@/components/SortableCards";
+import { CAFE_SECTIONS, sectionOrder, type CafeSection } from "@/lib/section-order";
 import { OK_IMAGE, shrinkImage, shrinkLogo } from "@/lib/image-upload";
 import { DEMO_CAFE, DemoCtx, useSb } from "@/lib/demo";
 import { mergeIntoPage, type Suggestions } from "@/lib/autofill";
@@ -36,6 +38,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
   const [dirty, setDirty] = useState(false);
   const [menuLabel, setMenuLabel] = useState("Menu");
   const [editing, setEditing] = useState<string | null>(null);
+  const orderQueue = useRef<Promise<unknown>>(Promise.resolve());
   const uid = user?.id ?? null;
 
   useEffect(() => {
@@ -118,6 +121,17 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
     const { data } = await supabase().auth.getSession();
     const token = data.session?.access_token;
     if (token) await fetch("/api/revalidate-cafe", { method: "POST", headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" }, body: JSON.stringify({ cafeId: cafe.id }) }).catch(() => {});
+  };
+
+  // A new card order saves by itself; writes queue up so the last move is the one that sticks.
+  const saveOrder = (next: CafeSection[]) => {
+    setPage((p) => (p ? { ...p, section_order: next } : p));
+    orderQueue.current = orderQueue.current.then(async () => {
+      const { error } = await supabase().from("cafe_pages").upsert({ cafe_id: cafe.id, section_order: next }, { onConflict: "cafe_id" });
+      if (error) return setMsg("The new order didn't save. Please try again.");
+      await revalidate();
+      setMsg(dirty ? "Order saved. You still have unsaved changes." : "Order saved. Your page is live.");
+    });
   };
 
   const save = async () => {
@@ -294,6 +308,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
       <div className="rounded-md border-2 border-matcha bg-matcha-soft px-4 py-3 text-sm text-forest">
         <p className="font-medium">This is your page, exactly as visitors see it.</p>
         <p className="mt-0.5">Click the green <strong>Edit</strong> button on any part (logo, cover photo, tagline, links, hours, shop, about, photos, menu) to change it right where it sits. Dashed boxes are empty spots waiting for you.</p>
+        <p className="mt-1">To change the order of your cards, drag a card by its dotted bar, or use <strong>Up</strong> and <strong>Down</strong>. The new order saves by itself.</p>
         <div className="mt-3 flex flex-wrap items-center gap-3">
           {(cafe.slug || demo) && (
             <Link href={`/cafes/${cafe.slug}`} className="rounded-full bg-matcha px-5 py-2 text-sm font-medium text-paper shadow-sm hover:bg-forest">View {cafe.name}&rsquo;s live page</Link>
@@ -421,7 +436,9 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
         </div>
       </header>
 
-      {zone("photos", "photos", photos.length ? (
+      <div className="hidden"><ProductsPanel onChange={setProducts} /></div>
+      <SortableCards order={sectionOrder(page.section_order, CAFE_SECTIONS)} onOrder={saveOrder} cards={{
+        photos: { label: "Photos", node: zone("photos", "photos", photos.length ? (
         <section className="rounded-sm border-2 border-line bg-paper-raised p-5 pr-40 sm:p-6">
           <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Photos</h2>
           <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
@@ -454,9 +471,8 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
             <input type="file" multiple accept="image/jpeg,image/png,image/webp" className="sr-only" onChange={(e) => void addPhotos(e.target.files)} />
           </label>
         )}
-      </section>)}
-
-      {zone("menu", "menu", (
+      </section>) },
+        menu: { label: "Menu", node: zone("menu", "menu", (
         <section className="rounded-sm border-2 border-line bg-paper-raised p-5 pr-40 sm:p-6">
           <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Menu</h2>
           {files.length ? (
@@ -489,10 +505,8 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
           <p className="text-sm font-medium text-ink">Your matcha drinks and prices</p>
           <CafeMenuManager cafeId={cafe.id} />
         </div>
-      </section>)}
-
-      <div className="hidden"><ProductsPanel onChange={setProducts} /></div>
-      {zone("shop", "shop", products.length ? (
+      </section>) },
+        shop: { label: "Shop", node: zone("shop", "shop", products.length ? (
         <section className="overflow-hidden rounded-md border-2 border-gold bg-gradient-to-br from-gold-soft to-paper-raised shadow-sm">
           <div className="border-b-2 border-gold/40 px-5 py-4 pr-40 sm:px-7"><h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Shop</h2><p className="mt-1 text-sm text-ink-muted">Things {cafe.name} sells.</p></div>
           <ul className="grid gap-3 p-5 sm:grid-cols-2 sm:p-7 lg:grid-cols-3">
@@ -504,11 +518,10 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
             ))}
           </ul>
         </section>
-      ) : hole("Shop: sell tins, whisks or gift boxes from your page (optional).", "py-8"), <ProductsPanel onChange={setProducts} />)}
-
-      {hole("Reviews and photos from members show here. MatchaDB manages these; you can reply to them from your page.", "py-6")}
-
-      {zone("about", "about", (page.bio || page.matcha_info || page.amenities.length) ? (
+      ) : hole("Shop: sell tins, whisks or gift boxes from your page (optional).", "py-8"), <ProductsPanel onChange={setProducts} />) },
+        reviews: { label: "Reviews, comments & photos", node: hole("Reviews and photos from members show here. MatchaDB manages these; you can reply to them from your page.", "py-6") },
+        web: { label: "From around the web", node: hole("Links to pages that mention your café show here, when we know of any. MatchaDB manages these.", "py-6") },
+        about: { label: "About", node: zone("about", "about", (page.bio || page.matcha_info || page.amenities.length) ? (
         <section className="rounded-sm border-2 border-line bg-paper-raised p-5 pr-40 sm:p-6">
           <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">About {cafe.name}</h2>
           {page.bio && <p className="mt-3 max-w-prose whitespace-pre-line leading-relaxed text-ink">{page.bio}</p>}
@@ -544,7 +557,8 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
         </div>
       </section>
         </>
-      ))}
+      )) },
+      }} />
 
       {hole("More matcha cafés near you show here, so people can find you and your neighbours.", "py-6")}
 
