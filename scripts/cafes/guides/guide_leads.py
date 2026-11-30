@@ -4,7 +4,9 @@ A lead is never listed on its own: each one is later matched against our data an
 Honest user agent, robots.txt honoured, one request per second per host, pages cached on disk.
 usage: python -I guide_leads.py   ->  guides/leads_raw.json
 """
-import hashlib, json, os, re, sys, time, urllib.parse, urllib.request, urllib.robotparser
+import hashlib, json, os, re, sys, time, urllib.parse, urllib.request
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "weekly"))
+import robots_rules
 from bs4 import BeautifulSoup
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -25,16 +27,9 @@ robots, last = {}, {}
 def allowed(u):
     o = urllib.parse.urlparse(u)
     key = f"{o.scheme}://{o.netloc}"
-    rp = robots.get(key)
-    if rp is None:
-        rp = urllib.robotparser.RobotFileParser()
-        try:
-            body = urllib.request.urlopen(urllib.request.Request(key + "/robots.txt", headers={"User-Agent": UA}), timeout=8).read().decode("utf-8", "ignore")
-            rp.parse(body.splitlines())
-        except Exception:
-            rp.parse([])
-        robots[key] = rp
-    return rp.can_fetch("MatchaDBBot", u)
+    if key not in robots:
+        robots[key] = robots_rules.load(key, UA, timeout=8)
+    return robots_rules.allowed(robots[key], u)
 
 
 def fetch(u):

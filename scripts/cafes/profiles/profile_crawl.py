@@ -3,8 +3,10 @@
   python profile_crawl.py menus N -> the N cafés with the most search traffic: read matcha menu lines with prices from their own menu pages
 Polite: honest UA, robots.txt respected, 1.5 s between requests, 403/429 stops that site (never retried or worked around), max a handful of pages per site.
 Drafts only: writes C:/temp/crawl_<mode>.json; a separate step applies reviewed results."""
-import json, sys, time, re, glob, html, urllib.request, urllib.parse, urllib.robotparser, urllib.error
+import json, sys, time, re, glob, html, urllib.request, urllib.parse, urllib.error
 sys.path.insert(0, "C:/temp/cafes/progress")
+sys.path.insert(0, "C:/Users/mjgch/projects/matchadb/scripts/cafes/weekly")
+import robots_rules
 from progress import Task
 sys.stdout.reconfigure(encoding="utf-8")
 R = "C:/Users/mjgch/projects/matchadb/"
@@ -20,12 +22,8 @@ _robots = {}
 class Blocked(Exception): pass
 def allowed(url):
     o = urllib.parse.urlparse(url); k = o.netloc
-    if k not in _robots:
-        rp = urllib.robotparser.RobotFileParser(); rp.set_url(f"{o.scheme}://{k}/robots.txt")
-        try: rp.read()
-        except Exception: pass
-        _robots[k] = rp
-    return _robots[k].can_fetch(UA, url)
+    if k not in _robots: _robots[k] = robots_rules.load(f"{o.scheme}://{k}", UA)
+    return robots_rules.allowed(_robots[k], url)
 _last = {}
 def get(url, accept="text/html,application/json;q=0.9,*/*;q=0.5", maxb=600000):
     if not allowed(url): raise Blocked("robots")

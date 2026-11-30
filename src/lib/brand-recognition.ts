@@ -42,6 +42,7 @@
 export const BRAND_RECOGNITION_SCORES: Record<string, number> = {
   "365": 3,
   "Aiya": 7,
+  "Aiya Europe": 7,
   "Blue Bottle": 5,
   "Blue Willow Tea": 3,
   "Breakaway Matcha": 6,

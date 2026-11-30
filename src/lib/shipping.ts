@@ -82,6 +82,12 @@ export const BRAND_SHIPPING: Record<string, BrandShipping> = {
     source: "https://matchaninja.com/policies/shipping-policy",
     checked: "2026-10-29",
   },
+  "Aiya Europe": {
+    only: ["EU", "UK"],
+    note: "Ships to EU countries, the UK, Switzerland, Norway and the United Arab Emirates.",
+    source: "https://aiyatea.com/en/shipping-costs-delivery/",
+    checked: "2026-11-30",
+  },
   "AO Tea": {
     only: ["EU"],
     note: "Ships from Portugal to EU countries and does not offer standard shipping worldwide.",

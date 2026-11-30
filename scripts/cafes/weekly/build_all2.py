@@ -405,7 +405,7 @@ _CORR_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "correctio
 _CORR = json.load(open(_CORR_FILE, encoding="utf-8")).get("corrections", {}) if os.path.exists(_CORR_FILE) else {}
 for c in cafes:
     for k, v in (_CORR.get(c["id"], {}).get("set") or {}).items():
-        if k in ("name", "url", "phone", "address", "city", "zip", "lat", "lng"): c[k] = v
+        if k in ("name", "url", "phone", "address", "city", "zip", "lat", "lng", "focus"): c[k] = v
 # Vienna spelling: one city name, and no ALL-CAPS addresses or branch names from place data.
 for c in cafes:
     if c.get("cc") == "AT" and 48.11 <= c["lat"] <= 48.33 and 16.18 <= c["lng"] <= 16.58:

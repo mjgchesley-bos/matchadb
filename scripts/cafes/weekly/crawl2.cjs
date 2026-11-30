@@ -151,7 +151,7 @@ async function check({ host, url }) {
   const sameHost = (u) => { try { return new URL(u).host.replace(/^www\./, "") === baseHost; } catch { return false; } };
   const seen = new Set([base.replace(/\/$/, "")]);
   let platform = null, pdf = null, via = "home";
-  const robotsOk = (u) => { try { return !sameHost(u) || allowed(rp.rules, new URL(u).pathname); } catch { return false; } };
+  const robotsOk = (u) => { try { return !sameHost(u) || allowed(rp.rules, new URL(u).pathname + new URL(u).search); } catch { return false; } };
   const fetchPage = async (u, kind) => {
     const key = u.replace(/\/$/, "");
     if (seen.has(key) || !robotsOk(u) || late()) return null;

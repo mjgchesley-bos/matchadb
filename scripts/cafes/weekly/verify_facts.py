@@ -8,13 +8,14 @@ site, 403/429 ends that site. Resumable.
 usage: python verify_facts.py [--data DIR] [--workers 12] [--max-age 42] [--sample N]
 """
 import argparse, collections, concurrent.futures as cf, datetime, glob, html, json, os, random, re, sys, threading, time, unicodedata
-import urllib.error, urllib.parse, urllib.request, urllib.robotparser
+import urllib.error, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 sys.path.insert(0, HERE)
 sys.path.insert(0, "C:/temp/cafes/progress")
 import phone_hygiene as H
+import robots_rules
 from bs4 import BeautifulSoup, Comment
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -34,15 +35,8 @@ def fetch(url):
     k = o.netloc.lower()
     with _hosts[k]:
         if url in _pages: return _pages[url]
-        if k not in _robots:
-            rp = urllib.robotparser.RobotFileParser()
-            try:
-                with urllib.request.urlopen(urllib.request.Request(f"{o.scheme}://{o.netloc}/robots.txt", headers={"User-Agent": UA}), timeout=15) as r:
-                    rp.parse(r.read(200000).decode("utf-8", "replace").splitlines())
-            except Exception:
-                rp.parse([])
-            _robots[k] = rp
-        if not _robots[k].can_fetch(UA, url): raise PermissionError("robots")
+        if k not in _robots: _robots[k] = robots_rules.load(f"{o.scheme}://{o.netloc}", UA)
+        if not robots_rules.allowed(_robots[k], url): raise PermissionError("robots")
         wait = 1.5 - (time.time() - _last.get(k, 0))
         if wait > 0: time.sleep(wait)
         _last[k] = time.time()

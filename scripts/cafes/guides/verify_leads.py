@@ -7,7 +7,9 @@ A lead is promoted to a listing only when
 Everything else stays a lead. Honest user agent, robots.txt honoured, never bypasses a bot check.
 usage: python -I verify_leads.py [--limit N]   ->  guides/verified.json, guides/pending.json
 """
-import asyncio, hashlib, json, math, os, re, sys, time, urllib.parse, urllib.request, urllib.robotparser, datetime
+import asyncio, hashlib, json, math, os, re, sys, time, urllib.parse, urllib.request, datetime
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "weekly"))
+import robots_rules
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from playwright.async_api import async_playwright
 sys.path.insert(0, "C:/temp/cafes/progress")
@@ -68,15 +70,9 @@ robots = {}
 def allowed(u):
     o = urllib.parse.urlparse(u)
     key = f"{o.scheme}://{o.netloc}"
-    rp = robots.get(key)
-    if rp is None:
-        rp = urllib.robotparser.RobotFileParser()
-        try:
-            rp.parse(urllib.request.urlopen(urllib.request.Request(key + "/robots.txt", headers={"User-Agent": UA}), timeout=8).read().decode("utf-8", "ignore").splitlines())
-        except Exception:
-            rp.parse([])
-        robots[key] = rp
-    return rp.can_fetch("MatchaDBBot", u)
+    if key not in robots:
+        robots[key] = robots_rules.load(key, UA, timeout=8)
+    return robots_rules.allowed(robots[key], u)
 
 
 def snips(txt):

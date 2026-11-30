@@ -76156,12 +76156,9 @@
   "q": null
  },
  "e21a35f6d2": {
-  "d": "KEEP",
-  "r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: ",
-  "at": "2026-11-19",
-  "rule": "R6",
-  "ev": null,
-  "q": null
+  "d": "REMOVE",
+  "r": "Vienna follow-up: owner decision: Zuckero is pastries and cakes, remove for now",
+  "at": "2026-11-30"
  },
  "fsq570f449": {
   "d": "KEEP",
@@ -76308,12 +76305,9 @@
   "q": null
  },
  "fsq68a7217": {
-  "d": "KEEP",
-  "r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: ",
-  "at": "2026-11-19",
-  "rule": "R6",
-  "ev": null,
-  "q": null
+  "d": "REMOVE",
+  "r": "Vienna follow-up: owner decision: Zuckero is pastries and cakes, remove for now",
+  "at": "2026-11-30"
  },
  "818bbc48c4": {
   "d": "KEEP",
@@ -77676,12 +77670,9 @@
   "q": null
  },
  "8405ef5d33": {
-  "d": "KEEP",
-  "r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: ",
-  "at": "2026-11-19",
-  "rule": "R6",
-  "ev": null,
-  "q": null
+  "d": "REMOVE",
+  "r": "Vienna follow-up: owner decision: Zuckero is pastries and cakes, remove for now",
+  "at": "2026-11-30"
  },
  "24b796b743": {
   "d": "KEEP",
@@ -77945,12 +77936,9 @@
   "q": null
  },
  "8cbd22d73a": {
-  "d": "KEEP",
-  "r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: ",
-  "at": "2026-11-19",
-  "rule": "R6",
-  "ev": null,
-  "q": null
+  "d": "REMOVE",
+  "r": "Vienna follow-up: owner decision: Zuckero is pastries and cakes, remove for now",
+  "at": "2026-11-30"
  },
  "2fc11220b8": {
   "d": "KEEP",
@@ -80584,6 +80572,46 @@
  "d1301c5281": {
   "d": "REMOVE",
   "r": "Vienna audit: Purora: online-only shop based in Upper Austria, no venue in Vienna",
+  "at": "2026-11-30"
+ },
+ "6fdb6e1598": {
+  "d": "REMOVE",
+  "r": "Vienna follow-up: permanently closed (Google, relayed by the owner); was inside Gerngross, Mariahilfer Straße 42-48",
+  "at": "2026-11-30"
+ },
+ "ac44466cd0": {
+  "d": "REMOVE",
+  "r": "Vienna follow-up: owner decision: aiya sells tins, not drinks; its products are in the product database instead",
+  "at": "2026-11-30"
+ },
+ "c8ebf4f8c0": {
+  "d": "REMOVE",
+  "r": "Vienna follow-up: AIYA Europe GmbH is a business-to-business matcha supplier office, not a place to visit",
+  "at": "2026-11-30"
+ },
+ "fsq544a686": {
+  "d": "REMOVE",
+  "r": "Vienna follow-up: not on Demmers' own store list (tee.at)",
+  "at": "2026-11-30"
+ },
+ "fsq4f74796": {
+  "d": "REMOVE",
+  "r": "Vienna follow-up: not on Demmers' own store list (tee.at)",
+  "at": "2026-11-30"
+ },
+ "fsq6e05a96": {
+  "d": "REMOVE",
+  "r": "Vienna follow-up: not on Demmers' own store list (tee.at)",
+  "at": "2026-11-30"
+ },
+ "fsq4d0644a": {
+  "d": "REMOVE",
+  "r": "Vienna follow-up: duplicate: Demmers has one Shopping City Süd store (Galerie 258)",
+  "at": "2026-11-30"
+ },
+ "fsqb829d89": {
+  "d": "REMOVE",
+  "r": "Vienna follow-up: duplicate of Demmers Teahouse, Nádor utca 20",
   "at": "2026-11-30"
  }
 }

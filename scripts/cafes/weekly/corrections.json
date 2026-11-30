@@ -2640,6 +2640,98 @@
    },
    "why": "Vienna audit: Wipplingerstraße 3 is in the 1st district",
    "at": "2026-11-30"
+  },
+  "fsq4e05e21": {
+   "set": {
+    "name": "Demmers Teehaus (Eisenstadt)",
+    "address": "Ruster Straße 82-104",
+    "city": "Eisenstadt",
+    "zip": "7000",
+    "lat": 47.83521,
+    "lng": 16.52775,
+    "focus": false
+   },
+   "why": "Vienna follow-up: tee.at store list",
+   "at": "2026-11-30"
+  },
+  "fsq504efd4": {
+   "set": {
+    "name": "Demmers Teehaus (Klagenfurt)",
+    "zip": "9020",
+    "focus": false
+   },
+   "why": "Vienna follow-up: tee.at store list",
+   "at": "2026-11-30"
+  },
+  "d7ed2963d6": {
+   "set": {
+    "focus": false
+   },
+   "why": "Vienna follow-up: Demmers sells matcha to take home",
+   "at": "2026-11-30"
+  },
+  "b416183773": {
+   "set": {
+    "focus": false
+   },
+   "why": "Vienna follow-up: Demmers sells matcha to take home",
+   "at": "2026-11-30"
+  },
+  "c9eda6a455": {
+   "set": {
+    "focus": false
+   },
+   "why": "Vienna follow-up: Demmers sells matcha to take home",
+   "at": "2026-11-30"
+  },
+  "116c56c400": {
+   "set": {
+    "focus": false
+   },
+   "why": "Vienna follow-up: Demmers sells matcha to take home",
+   "at": "2026-11-30"
+  },
+  "2323c78d44": {
+   "set": {
+    "focus": false
+   },
+   "why": "Vienna follow-up: Demmers sells matcha to take home",
+   "at": "2026-11-30"
+  },
+  "4b565f6be6": {
+   "set": {
+    "focus": false
+   },
+   "why": "Vienna follow-up: Demmers sells matcha to take home",
+   "at": "2026-11-30"
+  },
+  "3f974966c3": {
+   "set": {
+    "focus": false
+   },
+   "why": "Vienna follow-up: Demmers sells matcha to take home",
+   "at": "2026-11-30"
+  },
+  "bc1ab793d6": {
+   "set": {
+    "focus": false
+   },
+   "why": "Vienna follow-up: Demmers sells matcha to take home",
+   "at": "2026-11-30"
+  },
+  "83c718b942": {
+   "set": {
+    "focus": false
+   },
+   "why": "Vienna follow-up: Demmers sells matcha to take home",
+   "at": "2026-11-30"
+  },
+  "fsq4c30a5b": {
+   "set": {
+    "focus": false
+   },
+   "why": "Vienna follow-up: Demmers sells matcha to take home",
+   "at": "2026-11-30"
   }
  }
 }
