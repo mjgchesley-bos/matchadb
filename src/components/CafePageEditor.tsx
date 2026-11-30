@@ -6,7 +6,7 @@ import { useAuth } from "@/components/AuthProvider";
 import { CafeMenuManager } from "@/components/CafeMenuManager";
 import { ProductsPanel, type Product } from "@/components/ProductsPanel";
 import { SocialIcons } from "@/components/SocialIcons";
-import { OK_IMAGE, shrinkImage } from "@/lib/image-upload";
+import { OK_IMAGE, shrinkImage, shrinkLogo } from "@/lib/image-upload";
 import { DEMO_CAFE, DemoCtx, useSb } from "@/lib/demo";
 import { mergeIntoPage, type Suggestions } from "@/lib/autofill";
 import { DEMO_SUGGESTIONS } from "@/lib/demo";
@@ -19,7 +19,7 @@ const box = "rounded-sm border-2 border-line bg-paper-raised p-5";
 const h2 = "font-mono text-xs uppercase tracking-[0.2em] text-forest";
 const input = "mt-1 w-full rounded-sm border border-line-strong bg-paper px-3 py-2 text-sm text-ink focus:border-matcha focus:outline-none";
 const lbl = "block text-sm text-ink-muted";
-const BLANK = (id: string): OwnerPage => ({ cafe_id: id, tagline: null, bio: null, matcha_info: null, announcement: null, cover_path: null, accent: "green", hours: {}, phone: null, public_email: null, website_url: null, order_url: null, reservation_url: null, links: {}, amenities: [] });
+const BLANK = (id: string): OwnerPage => ({ cafe_id: id, tagline: null, bio: null, matcha_info: null, announcement: null, cover_path: null, logo_path: null, accent: "green", hours: {}, phone: null, public_email: null, website_url: null, order_url: null, reservation_url: null, links: {}, amenities: [] });
 
 export function CafePageEditor({ onState }: { onState?: (s: { name: string; page: OwnerPage; photos: OwnerPhoto[]; files: OwnerMenuFile[]; products: Product[] }) => void } = {}) {
   const supabase = useSb();
@@ -174,6 +174,45 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
     setBusy(false);
   };
 
+  const setLogo = async (file: File | undefined) => {
+    if (!file) return;
+    if (!OK_IMAGE.test(file.type)) return setMsg("Use a JPEG, PNG or WebP picture.");
+    setBusy(true);
+    setMsg(null);
+    try {
+      const body = await shrinkLogo(file);
+      const path = `${cafe.id}/logo-${crypto.randomUUID()}.png`;
+      const up = await supabase().storage.from("cafe-media").upload(path, body, { contentType: "image/png", upsert: false });
+      if (up.error) throw up.error;
+      const old = page.logo_path;
+      const { error } = await supabase().from("cafe_pages").upsert({ cafe_id: cafe.id, logo_path: path }, { onConflict: "cafe_id" });
+      if (error) {
+        await supabase().storage.from("cafe-media").remove([path]).catch(() => {});
+        throw error;
+      }
+      setPage({ ...page, logo_path: path });
+      if (old) await supabase().storage.from("cafe-media").remove([old]).catch(() => {});
+      await revalidate();
+      setMsg("Logo saved. It now shows next to your name.");
+    } catch {
+      setMsg("The logo didn't save. Try a smaller picture, or a JPEG or PNG.");
+    }
+    setBusy(false);
+  };
+
+  const removeLogo = async () => {
+    if (!page.logo_path) return;
+    setBusy(true);
+    const old = page.logo_path;
+    const { error } = await supabase().from("cafe_pages").upsert({ cafe_id: cafe.id, logo_path: null }, { onConflict: "cafe_id" });
+    if (!error) {
+      setPage({ ...page, logo_path: null });
+      await supabase().storage.from("cafe-media").remove([old]).catch(() => {});
+      await revalidate();
+    }
+    setBusy(false);
+  };
+
   const addPhotos = async (list: FileList | null) => {
     if (!list || !list.length) return;
     setBusy(true);
@@ -241,6 +280,22 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
           <button type="button" disabled={busy} onClick={async () => { setBusy(true); setMsg(null); await autofill(page, cafe.id, false); setBusy(false); }} className="rounded-full border border-matcha px-5 py-2 text-sm font-medium text-matcha hover:bg-matcha-soft disabled:opacity-50">Fill in from public info</button>
         </div>
       </div>
+
+      <section className={box} aria-labelledby="lg-h">
+        <h2 id="lg-h" className={h2}>Logo</h2>
+        <p className="mt-1 text-sm text-ink-muted">Shown next to your café&apos;s name. A square or round logo with a transparent background looks best (PNG). We shrink it to 512 px.</p>
+        {page.logo_path && (
+          // eslint-disable-next-line @next/next/no-img-element -- owner logo
+          <img src={cafeMediaUrl(page.logo_path)} alt="Your logo" className="mt-3 h-24 w-24 rounded-md border border-line bg-paper object-contain p-1" />
+        )}
+        <div className="mt-3 flex flex-wrap items-center gap-3">
+          <label className={`inline-block cursor-pointer rounded-full border border-line-strong bg-paper px-4 py-2 text-sm text-ink hover:bg-matcha-soft ${busy ? "pointer-events-none opacity-60" : ""}`}>
+            {page.logo_path ? "Change logo" : "Upload your logo"}
+            <input type="file" accept="image/jpeg,image/png,image/webp" className="sr-only" onChange={(e) => { void setLogo(e.target.files?.[0]); e.target.value = ""; }} />
+          </label>
+          {page.logo_path && <button type="button" disabled={busy} onClick={() => void removeLogo()} className="text-sm text-ink-muted underline hover:text-ink disabled:opacity-50">Remove logo</button>}
+        </div>
+      </section>
 
       <section className={box} aria-labelledby="cv-h">
         <h2 id="cv-h" className={h2}>Cover photo</h2>

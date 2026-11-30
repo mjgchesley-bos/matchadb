@@ -160,7 +160,13 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
       <header className="mt-3 rounded-md border-2 border-matcha bg-gradient-to-br from-matcha-soft via-paper-raised to-paper-raised p-5 shadow-sm sm:p-6">
         <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_22rem]">
           <div className="min-w-0">
-            <h1 className="font-display text-3xl sm:text-4xl font-semibold text-ink leading-tight text-balance">{c.name}</h1>
+            <div className="flex items-center gap-4">
+              {owner?.page.logo_path && (
+                // eslint-disable-next-line @next/next/no-img-element -- owner logo from storage
+                <img src={cafeMediaUrl(owner.page.logo_path)} alt={`${c.name} logo`} width={72} height={72} className="h-16 w-16 shrink-0 rounded-md border border-line bg-paper object-contain p-1 sm:h-[72px] sm:w-[72px]" />
+              )}
+              <h1 className="font-display text-3xl sm:text-4xl font-semibold text-ink leading-tight text-balance">{c.name}</h1>
+            </div>
             <p className="mt-2 text-ink-muted">{where}</p>
             {owner?.page.tagline && <p className="mt-2 font-display text-lg text-forest">{owner.page.tagline}</p>}
             {(owner || isTakeHome(c.id)) && (

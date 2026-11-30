@@ -104,3 +104,6 @@ create policy "cafe media: owner add" on storage.objects for insert to authentic
 drop policy if exists "cafe media: owner remove" on storage.objects;
 create policy "cafe media: owner remove" on storage.objects for delete to authenticated
   using (bucket_id = 'cafe-media' and exists (select 1 from public.cafe_owners o where o.cafe_id = (storage.foldername(name))[1] and o.user_id = auth.uid()));
+
+-- Logo (added 2026-11-29): a square/round logo shown next to the café's name; stored in the same cafe-media bucket (path starts with the café id).
+alter table public.cafe_pages add column if not exists logo_path text check (logo_path is null or (char_length(logo_path) <= 200 and logo_path like cafe_id || '/%'));

@@ -8,6 +8,7 @@ export type OwnerPage = {
   matcha_info: string | null;
   announcement: string | null;
   cover_path: string | null;
+  logo_path: string | null;
   accent: AccentKey;
   hours: Record<string, string>;
   phone: string | null;
