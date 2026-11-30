@@ -257,9 +257,12 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
 
           <CafeMenuManager cafeId={c.id} fallbackTitle={t("cafe.menu.h2")}>
             <>
-            <p className="text-sm text-ink-muted">
-              {c.via === "name" ? t("cafe.menu.name") : c.via === "reported" ? t("cafe.menu.reported") : c.via === "owner" ? t("cafe.menu.owner") : t("cafe.menu.web", { date: fmtDate(c.checked, lang) })}
-            </p>
+            {/* an owned page that shows its menu doesn't also say we haven't seen one */}
+            {!(claimed && !!profile?.menu?.length && (c.via === "name" || c.via === "reported")) && (
+              <p className="text-sm text-ink-muted">
+                {c.via === "name" ? t("cafe.menu.name") : c.via === "reported" ? t("cafe.menu.reported") : c.via === "owner" ? t("cafe.menu.owner") : t("cafe.menu.web", { date: fmtDate(c.checked, lang) })}
+              </p>
+            )}
             {profile?.menu && profile.menu.length > 0 && (
               <ul className="mt-4 grid gap-2 sm:grid-cols-2">
                 {profile.menu.map((m) => (
