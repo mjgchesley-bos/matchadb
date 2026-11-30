@@ -165,6 +165,7 @@ function OfferCard({ s, t }: { s: Supplier; t: ReturnType<typeof getT> }) {
 import { DEMO_SUPPLIER_SLUG } from "@/lib/demo-supplier-data";
 import { getSupplierOwnerData, supplierHasOwner } from "@/lib/supplier-owner-server";
 import { SupplierOwnerSections } from "@/components/SupplierOwnerSections";
+import { ClaimButton } from "@/components/ClaimButton";
 import { cafeMediaUrl } from "@/lib/cafe-owner-page";
 
 export default async function SupplierPage({ params }: { params: Promise<{ lang: string; slug: string }> }) {
@@ -254,6 +255,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
           >
             {t("ws.slug.visit", { name: s.name })}
           </a>
+          {!hasOwner && s.slug !== DEMO_SUPPLIER_SLUG && <ClaimButton kind="wholesale" id={s.slug} name={s.name} className="bg-paper-raised px-5 py-2.5" />}
           {(s.links ?? []).map((l) => (
             <a
               key={l.url}

@@ -48,7 +48,7 @@ export function CafeMenuManager({ cafeId, children, fallbackTitle }: { cafeId: s
 
   const hasOwnMenu = items.length > 0;
   // No owner-added menu: the page's own evidence (what we found on the café's website) is the menu section, so there is only ever one.
-  // Claiming the café is its own panel (ClaimCafe).
+  // Claiming the café is its own button (ClaimButton).
   if (!hasOwnMenu && !owner && !children) return null;
   return (
     <section className="mt-8 rounded-sm border border-line bg-paper-raised p-5" aria-labelledby="owner-menu">

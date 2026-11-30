@@ -1,4 +1,4 @@
-// A visitor who pressed "Claim this café" while signed out: remembered briefly so the claim is sent after sign-in,
+// A visitor who pressed "Are you the owner?" while signed out: remembered briefly so the claim is sent after sign-in,
 // and so the "Which describes you?" box stays out of the way (they have already said).
 export const CLAIM_KEY = "mdb-claim-cafe";
 
@@ -9,6 +9,9 @@ export function skipNamePrompt(): void {
     sessionStorage.removeItem("mdb-name-prompt");
   } catch {}
 }
+
+// One value for either kind of claim: a café id or a wholesale listing slug.
+export const claimId = (kind: "cafe" | "wholesale", id: string) => `${kind}:${id}`;
 
 export function pendingClaim(): string | null {
   try {

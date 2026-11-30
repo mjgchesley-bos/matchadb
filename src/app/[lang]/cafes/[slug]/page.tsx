@@ -12,7 +12,7 @@ import { DEMO_CAFE_ID } from "@/lib/demo-cafe-data";
 import { publishedPhone, visiblePhone } from "@/lib/blocked-phones";
 import { chainSiblings, getCafeBySlug, nearbyCafes, redirectedCafeSlug } from "@/lib/cafes";
 import { countryName, cafeSlug, directionsUrl, formatPlace } from "@/lib/cafe-types";
-import { ClaimCafe } from "@/components/ClaimCafe";
+import { ClaimButton } from "@/components/ClaimButton";
 import { getCafeProfile, getCafeExtras, isTakeHome } from "@/lib/cafe-profiles";
 import { MiniMap } from "@/components/MiniMap";
 import { OwnerCafeSections } from "@/components/OwnerCafeSections";
@@ -195,7 +195,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
                 {t("cafe.directions")}
               </a>
               <FavoriteCafeButton cafeId={c.id} name={c.name} />
-              {!claimed && c.id !== DEMO_CAFE_ID && <ClaimCafe cafeId={c.id} cafeName={c.name} />}
+              {!claimed && c.id !== DEMO_CAFE_ID && <ClaimButton kind="cafe" id={c.id} name={c.name} />}
               {siteUrl && (
                 <a href={siteUrl} target="_blank" rel="noopener noreferrer" className="self-center rounded-full border border-matcha px-4 py-1.5 font-medium text-matcha hover:bg-matcha-soft">
                   {t("cafe.website", { host: hostOf(siteUrl) })}

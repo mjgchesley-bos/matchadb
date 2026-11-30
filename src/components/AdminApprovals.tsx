@@ -10,12 +10,12 @@ import { supabase } from "@/lib/supabase";
 // automatically; "flag" (red) = something does not add up. The reasons are always shown.
 type Req = {
   id: string; created_at: string; kind: "cafe_owner" | "wholesaler"; business: string; website: string | null; cafe_id: string | null; note: string | null;
-  user_id: string; member: string; member_since: string; email: string | null; provider: string | null; full_name: string | null;
+  supplier_slug?: string | null; user_id: string; member: string; member_since: string; email: string | null; provider: string | null; full_name: string | null;
   ratings: number; comments: number; cafe_has_owner: boolean;
 };
 type Cmt = { id: string; created_at: string; member: string; target_type: string; target_key: string; body: string; photos: string[] };
 type Rev = { id: string; created_at: string; member: string; product_id: number; body: string };
-type Done = { id: string; decided_at: string; kind: "cafe_owner" | "wholesaler"; business: string; status: "approved" | "declined"; member: string; cafe_id: string | null };
+type Done = { id: string; decided_at: string; kind: "cafe_owner" | "wholesaler"; business: string; status: "approved" | "declined"; member: string; cafe_id: string | null; auto_reason?: string | null };
 type Removal = { id: string; created_at: string; cafe_id: string; cafe_name: string | null; note: string | null; member: string | null; reports: number };
 type Queue = { done?: Done[]; requests: Req[]; removals?: Removal[]; comments: Cmt[]; reviews: Rev[]; events: number; event_photos: number };
 type Match = { id: string; name: string; city: string; cc: string; host: string | null; score: number; slug: string };
@@ -108,10 +108,11 @@ function RequestCard({ r, onDone }: { r: Req; onDone: () => void }) {
       const key = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "");
       const want = key(r.business);
       const hit = want.length >= 3 ? list.find((s) => key(s.name) === want) ?? list.find((s) => key(s.name).includes(want) || want.includes(key(s.name))) : undefined;
-      if (hit) setSupplier(hit.slug);
+      if (r.supplier_slug) setSupplier(r.supplier_slug);   // they claimed this listing from its own page
+      else if (hit) setSupplier(hit.slug);
     }).catch(() => {});
     return () => { live = false; };
-  }, [r.kind, r.business]);
+  }, [r.kind, r.business, r.supplier_slug]);
   const decide = async (approve: boolean) => {
     setBusy(true);
     setMsg(null);
@@ -287,7 +288,7 @@ function DoneRow({ d }: { d: Done }) {
     <li className="flex flex-wrap items-center justify-between gap-3 px-4 py-3 text-sm">
       <span className="min-w-0">
         <span className={`mr-2 rounded-full border px-2.5 py-0.5 text-xs font-semibold ${d.status === "approved" ? chip.valid : chip.look}`}>{d.status === "approved" ? "Approved" : "Declined"}</span>
-        <strong className="text-ink">{d.business}</strong> <span className="text-ink-faint">· {d.kind === "cafe_owner" ? "café claim" : "wholesaler"} · {ago(d.decided_at)}</span>
+        <strong className="text-ink">{d.business}</strong> <span className="text-ink-faint">· {d.kind === "cafe_owner" ? "café claim" : "wholesaler"} · {ago(d.decided_at)}{d.auto_reason ? ` · automatic: ${d.auto_reason}` : ""}</span>
       </span>
       <span className="flex flex-wrap gap-4">
         <Link href={`/u/${encodeURIComponent(d.member)}`} className="text-matcha underline hover:text-forest">Business profile</Link>

@@ -104,11 +104,22 @@ def waiting():
         return f"- {r['created_at'][:10]} {what}: “{r['business']}”{on}, from {who}"
     return [f"## Waiting for your approval ({len(rows)})  → {SITE}/admin"] + [line(r) for r in rows] + [""]
 
+def automatic():
+    """Claims the database approved by itself in the last two days: worth a glance."""
+    since = (dt.datetime.now(TZ) - dt.timedelta(days=2)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    try:
+        rows = rest(f"account_requests?select=decided_at,kind,business,cafe_id,supplier_slug,auto_reason,user_id&auto_reason=not.is.null&decided_at=gte.{since}&order=decided_at.asc")
+    except Exception:
+        return []                                                    # claim_auto_approve.sql not run yet
+    if not rows: return []
+    return [f"## Approved automatically in the last two days ({len(rows)})"] + [
+        f"- {r['decided_at'][:10]} “{r['business']}” ({r.get('cafe_id') or r.get('supplier_slug')}), {profiles.get(r['user_id'], 'a member')}: {r['auto_reason']}" for r in rows] + [""]
+
 if __name__ == "__main__":
     today = dt.datetime.now(TZ).date()
     days = [dt.date.fromisoformat(sys.argv[1])] if len(sys.argv) > 1 else [today - dt.timedelta(days=1), today]
     lines = [f"# MatchaDB member activity", f"Generated {dt.datetime.now(TZ).strftime('%Y-%m-%d %H:%M')} Central. Open {SITE}/admin for the live log; click any comment or review there to read it in full or hide it.", ""]
-    lines += waiting()
+    lines += waiting() + automatic()
     for d in days: lines += build(d)
     text = "\n".join(lines)
     OUT_DIR.mkdir(parents=True, exist_ok=True)

@@ -33,7 +33,7 @@ export function AccountTypeWelcome() {
     const answered = !!(user?.user_metadata as { type_prompt_done?: boolean } | undefined)?.type_prompt_done;
     if (!brandNew || answered) { try { sessionStorage.removeItem(TYPE_KEY); } catch { /* ignore */ } return; }
     try { if (localStorage.getItem(flag(uid))) return; } catch { /* storage unavailable: fall through to the database check */ }
-    if (pendingClaim()) return done(uid);   // they signed up to claim a café: ClaimCafe sends that request
+    if (pendingClaim()) return done(uid);   // they signed up to claim a business: ClaimButton sends that request
     let live = true;
     (async () => {
       const sb = supabase();

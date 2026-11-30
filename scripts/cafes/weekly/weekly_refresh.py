@@ -277,6 +277,8 @@ def publish(tmp_d, tmp_p, new, old):
     run(["git", "commit", "-q", "-m", msg], cwd=REPO)
     run(["git", "pull", "-q", "--rebase", "--autostash", "origin", "main"], cwd=REPO)     # daily bots (FX, news) push while a long crawl runs
     run(["git", "push", "-q", "origin", "main"], cwd=REPO)
+    r = subprocess.run([sys.executable, "-X", "utf8", f"{REPO}/scripts/sync_business_contacts.py", "apply"], capture_output=True, text=True, encoding="utf-8", timeout=3600)
+    log("claim auto-approval list:", (r.stdout or r.stderr).strip().splitlines()[-1:])
 
 def review_suggestions():
     """Members' "Suggest a café" submissions: confirm the place is real and add it to the venue list (scripts/cafes/suggestions).
