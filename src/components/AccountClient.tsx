@@ -15,6 +15,7 @@ import { AvatarFigure } from "@/components/AvatarFigure";
 import { Avatar } from "@/components/Avatar";
 import { parseDesign } from "@/lib/avatar-design";
 import { AccountTypePanel } from "@/components/AccountTypePanel";
+import { useAccountType } from "@/lib/use-account-type";
 import { AccountAvatar } from "@/components/AccountAvatar";
 import { commentPhotoUrl, COMMENT_BUCKET } from "@/components/Comments";
 import { BrandLogo } from "@/components/product-cards";
@@ -49,6 +50,7 @@ function ProductLink({ item, id }: { item?: Item; id: number }) {
 
 export function AccountClient() {
   const { ready, user, displayName, avatar, refreshStats, signIn, signOut } = useAuth();
+  const acctType = useAccountType();
   const t = useT();
   const [editingAvatar, setEditingAvatar] = useState(false);
   const [allRatings, setAllRatings] = useState(false);
@@ -199,6 +201,38 @@ export function AccountClient() {
     );
   }
 
+
+  // Approved café owners and wholesalers are business accounts: they get the business screens, not the personal member ones (avatar, shelves, favorites).
+  if (acctType === null) return <main className="flex-1 max-w-3xl mx-auto w-full px-6 py-12" />;
+  if (acctType !== "general") {
+    const cafe = acctType === "cafe_owner";
+    return (
+      <main className="flex-1 max-w-3xl mx-auto w-full px-6 py-10 flex flex-col gap-8">
+        <div>
+          <p className="font-mono text-xs tracking-[0.2em] uppercase text-forest mb-2">{t("c.biz.eyebrow")}</p>
+          <h1 className="font-display text-3xl sm:text-4xl font-semibold text-ink">{cafe ? t("c.biz.titleCafe") : t("c.biz.titleWholesale")}</h1>
+          <p className="mt-3 max-w-2xl text-ink-muted">{cafe ? t("c.biz.introCafe") : t("c.biz.introWholesale")}</p>
+        </div>
+        <StaffLink />
+        <BusinessTools contactEmail={CONTACT_EMAIL} />
+        <AccountTypePanel />
+        <section className="border-t border-line pt-6 text-sm text-ink-muted">
+          <button type="button" onClick={() => void signOut()} className="underline hover:text-ink">
+            {t("c.acct.signOut")}
+          </button>
+          <p className="mt-3">
+            {rich(t("c.acct.deleteAcct", { email: "{email}" }), {
+              email: (
+                <a className="text-matcha underline" href={`mailto:${CONTACT_EMAIL}?subject=Delete%20my%20MatchaDB%20account`}>
+                  {CONTACT_EMAIL}
+                </a>
+              ),
+            })}
+          </p>
+        </section>
+      </main>
+    );
+  }
 
   const h2 = "font-display text-xl font-semibold text-ink";
   const designed = parseDesign(avatar.key) ? avatar.key : null;

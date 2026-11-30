@@ -7,12 +7,14 @@ import { useAuth } from "@/components/AuthProvider";
 import { TierIcon } from "@/components/TierIcon";
 import { NotificationBell } from "@/components/NotificationBell";
 import { supabase } from "@/lib/supabase";
+import { useAccountType } from "@/lib/use-account-type";
 import { useT } from "@/i18n/client";
 
 // "Sign in" in the header, or the person's initial with a small menu once signed in.
 export function HeaderAccount() {
   const t = useT();
   const { ready, user, displayName, isPublic, avatar, stats, signIn, signOut } = useAuth();
+  const acctType = useAccountType();
   const [open, setOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement | null>(null);
   const [unread, setUnread] = useState(0);
@@ -76,8 +78,10 @@ export function HeaderAccount() {
         <div role="menu" className="absolute right-0 top-full z-40 mt-2 w-56 overflow-hidden rounded-md border border-line bg-paper-raised py-1 shadow-lg">
           <p className="px-4 pt-2 pb-1 text-xs text-ink-faint">{t("c.account.signedInAs")}</p>
           <Link href="/account" role="menuitem" onClick={() => setOpen(false)} className="block px-4 text-sm font-medium text-matcha truncate hover:text-forest hover:underline">{displayName ?? "…"}</Link>
+          {acctType === "cafe_owner" && <Link href="/business" role="menuitem" onClick={() => setOpen(false)} className="mb-1 block bg-matcha-soft px-4 py-2.5 text-sm font-medium text-forest hover:bg-matcha hover:text-paper">{t("c.biz.cafePage")}</Link>}
+          {acctType === "wholesaler" && <Link href="/account" role="menuitem" onClick={() => setOpen(false)} className="mb-1 block bg-matcha-soft px-4 py-2.5 text-sm font-medium text-forest hover:bg-matcha hover:text-paper">{t("c.biz.bizPage")}</Link>}
           <p className="flex items-center gap-1.5 px-4 pb-2 text-xs text-ink-faint">
-            {stats ? (
+            {acctType === "general" && stats ? (
               <>
                 <TierIcon tier={stats.tier} size={14} />
                 {t("c.account.points", { tier: stats.tier, points: stats.points })}
