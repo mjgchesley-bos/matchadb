@@ -401,6 +401,11 @@ _CORR = json.load(open(_CORR_FILE, encoding="utf-8")).get("corrections", {}) if 
 for c in cafes:
     for k, v in (_CORR.get(c["id"], {}).get("set") or {}).items():
         if k in ("name", "url", "phone", "address", "city", "zip", "lat", "lng"): c[k] = v
+# Phone numbers we must not publish (blocked by their holder, fake, or shared by unrelated businesses). Runs last so no source can bring one back.
+import sys as _sys
+_sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import phone_hygiene as _ph
+print("phones blanked:", _ph.apply(cafes))
 cafes.sort(key=lambda c: (c["_key"], c["city"], c["name"]))
 if os.path.isdir(OUT_DIR): shutil.rmtree(OUT_DIR)
 os.makedirs(OUT_DIR)
