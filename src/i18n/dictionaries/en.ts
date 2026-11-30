@@ -444,7 +444,7 @@ export const en = {
   "c.cm.signInReport": "Sign in to report a review.",
   "c.cm.signInPrompt": "Sign in to review {subject} and share photos.",
   "c.cm.signIn": "Sign in",
-  "c.cm.signInTail": "to join the conversation and share your photos.",
+  "c.cm.signInTail": "to post your review and photos.",
   "c.cm.addLabel": "Leave a review",
   "c.cm.selected": "Selected photo {n}",
   "c.cm.removePhoto": "Remove photo {n}",

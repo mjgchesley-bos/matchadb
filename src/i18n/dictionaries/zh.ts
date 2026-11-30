@@ -415,7 +415,7 @@ export const zh: Partial<Record<Key, string>> = {
   "c.cm.signInReport": "请登录后举报评价。",
   "c.cm.signInPrompt": "请登录后评价 {subject} 并分享照片。",
   "c.cm.signIn": "登录",
-  "c.cm.signInTail": "后即可参与讨论并分享你的照片。",
+  "c.cm.signInTail": "后即可发布评价和照片。",
   "c.cm.addLabel": "写评价",
   "c.cm.selected": "已选照片 {n}",
   "c.cm.removePhoto": "移除照片 {n}",

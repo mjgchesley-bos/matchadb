@@ -415,7 +415,7 @@ export const ko: Partial<Record<Key, string>> = {
   "c.cm.signInReport": "리뷰를 신고하려면 로그인하세요.",
   "c.cm.signInPrompt": "{subject} 리뷰와 사진을 남기려면 로그인하세요.",
   "c.cm.signIn": "로그인",
-  "c.cm.signInTail": "하면 대화에 참여하고 사진을 공유할 수 있어요.",
+  "c.cm.signInTail": "하면 리뷰와 사진을 게시할 수 있습니다.",
   "c.cm.addLabel": "리뷰 남기기",
   "c.cm.selected": "선택한 사진 {n}",
   "c.cm.removePhoto": "사진 {n} 삭제",

@@ -399,7 +399,7 @@ export const fr: Partial<Record<Key, string>> = {
   "c.cm.signInReport": "Connectez-vous pour signaler un avis.",
   "c.cm.signInPrompt": "Connectez-vous pour donner votre avis sur {subject} et partager des photos.",
   "c.cm.signIn": "Connectez-vous",
-  "c.cm.signInTail": "pour participer à la conversation et partager vos photos.",
+  "c.cm.signInTail": "pour publier votre avis et vos photos.",
   "c.cm.addLabel": "Laisser un avis",
   "c.cm.selected": "Photo sélectionnée {n}",
   "c.cm.removePhoto": "Retirer la photo {n}",

@@ -397,7 +397,7 @@ export const de: Partial<Record<Key, string>> = {
   "c.cm.signInReport": "Melde dich an, um eine Bewertung zu melden.",
   "c.cm.signInPrompt": "Melde dich an, um {subject} zu bewerten und Fotos zu teilen.",
   "c.cm.signIn": "Melden Sie sich an,",
-  "c.cm.signInTail": "um mitzudiskutieren und Ihre Fotos zu teilen.",
+  "c.cm.signInTail": "um deine Bewertung und Fotos zu veröffentlichen.",
   "c.cm.addLabel": "Bewertung schreiben",
   "c.cm.selected": "Ausgewähltes Foto {n}",
   "c.cm.removePhoto": "Foto {n} entfernen",

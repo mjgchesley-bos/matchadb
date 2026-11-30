@@ -101,6 +101,7 @@ export function Comments({
   heading,
   placeholder,
   siblings = [],
+  alwaysOpen = false,
 }: {
   targetType: "product" | "brand" | "cafe";
   targetKey: string;
@@ -108,6 +109,7 @@ export function Comments({
   heading?: string;
   placeholder?: string;
   siblings?: { id: string; label: string; slug: string }[]; // other locations of a select chain
+  alwaysOpen?: boolean; // the writing box is on the page from the start (café pages); signing in is asked for only on Post or Add photos
 }) {
   const { user, signIn } = useAuth();
   const t = useT();
@@ -126,6 +128,15 @@ export function Comments({
   const [busy, setBusy] = useState(false);
   const [composeOpen, setComposeOpen] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
+  // A review started before signing in survives the sign-in (including one that reloads the page).
+  const draftKey = `mdb-review-draft:${targetType}:${targetKey}`;
+  useEffect(() => {
+    try { const d = sessionStorage.getItem(draftKey); if (d) setText(d); } catch { /* storage unavailable */ }
+  }, [draftKey]);
+  const write = (v: string) => {
+    setText(v);
+    try { if (v) sessionStorage.setItem(draftKey, v); else sessionStorage.removeItem(draftKey); } catch { /* ignore */ }
+  };
   const [reporting, setReporting] = useState<string | null>(null);
   const [reported, setReported] = useState<Set<string>>(new Set());
   const [hearts, setHearts] = useState<Record<string, number>>({});
@@ -239,7 +250,7 @@ export function Comments({
   };
 
   const post = async () => {
-    if (!user) return;
+    if (!user) return signIn(t("c.cm.signInPrompt", { subject }));
     const body = text.trim();
     if (!body) return setMessage(t("c.cm.writeFirst"));
     setBusy(true);
@@ -261,7 +272,7 @@ export function Comments({
         .single();
       if (error) throw error;
       window.gtag?.("event", "comment_submit", { target_type: targetType, photos: uploaded.length });
-      setText("");
+      write("");
       setFiles([]);
       setComposeOpen(false);
       setMessage(data.status === "pending" ? t("c.cm.thanksPending") : t("c.cm.thanks"));
@@ -423,6 +434,7 @@ export function Comments({
         <h2 id={`comments-${targetType}`} className="font-mono text-xs uppercase tracking-[0.2em] text-forest">
           {heading ?? t("c.cm.heading")}
         </h2>
+        {!alwaysOpen && (
         <button
           type="button"
           aria-expanded={composeOpen}
@@ -431,9 +443,10 @@ export function Comments({
         >
           {composeOpen ? t("c.cm.cancel") : t("c.cm.addLabel", { subject })}
         </button>
+        )}
       </div>
 
-      {user && composeOpen && (
+      {(alwaysOpen || (user && composeOpen)) && (
         <div className="mt-4 rounded-sm border-2 border-line bg-paper-raised p-4">
           <label htmlFor={`comment-${targetType}`} className="sr-only">
             {t("c.cm.addLabel", { subject })}
@@ -441,9 +454,9 @@ export function Comments({
           <textarea
             id={`comment-${targetType}`}
             value={text}
-            onChange={(e) => setText(e.target.value.slice(0, MAX_CHARS))}
+            onChange={(e) => write(e.target.value.slice(0, MAX_CHARS))}
             rows={3}
-            autoFocus
+            autoFocus={!alwaysOpen}   // never pull the page down to the box on load
             placeholder={placeholder ?? t("c.cm.placeholder")}
             className="w-full rounded-sm border border-line-strong bg-paper px-3 py-2 text-sm text-ink placeholder:text-ink-faint focus:outline-2 focus:outline-matcha"
           />
@@ -469,6 +482,7 @@ export function Comments({
             <input ref={picker} type="file" accept="image/jpeg,image/png,image/webp" multiple className="sr-only" id={`photos-${targetType}`} onChange={(e) => addFiles(e.target.files)} />
             <label
               htmlFor={`photos-${targetType}`}
+              onClick={(e) => { if (!user) { e.preventDefault(); signIn(t("c.cm.signInPrompt", { subject })); } }}
               className={`cursor-pointer rounded-full border border-line-strong bg-paper-raised px-4 py-2 text-sm text-ink hover:bg-matcha-soft ${files.length >= MAX_PHOTOS ? "pointer-events-none opacity-50" : ""}`}
             >
               {t("c.cm.addPhotos", { n: files.length, max: MAX_PHOTOS })}
@@ -486,6 +500,11 @@ export function Comments({
             </span>
           </div>
           <p className="mt-2 text-xs text-ink-faint">{t("c.cm.rules")}</p>
+          {!user && (
+            <p className="mt-2 text-sm text-ink-muted">
+              <button type="button" onClick={() => signIn(t("c.cm.signInPrompt", { subject }))} className="text-matcha underline hover:text-forest">{t("c.cm.signIn")}</button> {t("c.cm.signInTail")}
+            </p>
+          )}
         </div>
       )}
       {message && (

@@ -336,7 +336,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
           ),
           reviews: (
             <>
-          <Comments targetType="cafe" targetKey={c.id} subject={c.name} heading={t("cafe.reviews.heading")} placeholder={t("cafe.reviews.ph")} siblings={siblings} />
+          <Comments alwaysOpen targetType="cafe" targetKey={c.id} subject={c.name} heading={t("cafe.reviews.heading")} placeholder={t("cafe.reviews.ph")} siblings={siblings} />
             </>
           ),
           web: (

@@ -415,7 +415,7 @@ export const ja: Partial<Record<Key, string>> = {
   "c.cm.signInReport": "レビューを報告するにはログインしてください。",
   "c.cm.signInPrompt": "{subject}のレビューと写真を投稿するにはログインしてください。",
   "c.cm.signIn": "ログイン",
-  "c.cm.signInTail": "すると、会話に参加して写真を共有できます。",
+  "c.cm.signInTail": "するとレビューと写真を投稿できます。",
   "c.cm.addLabel": "レビューを書く",
   "c.cm.selected": "選択した写真{n}",
   "c.cm.removePhoto": "写真{n}を削除",
