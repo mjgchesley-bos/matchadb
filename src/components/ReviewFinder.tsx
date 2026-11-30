@@ -1,0 +1,77 @@
+"use client";
+
+import { useEffect, useState } from "react";
+import Link from "@/i18n/Link";
+import { useT } from "@/i18n/client";
+
+type Hit = { label: string; sub?: string; href: string };
+type Group = { key: string; hits: Hit[] };
+
+// Where each kind of page keeps its review box (the Comments section has id comments-<type>).
+const ANCHOR: Record<string, string> = { cafes: "#comments-cafe", products: "#comments-product", brands: "#comments-brand" };
+const ORDER = ["cafes", "products", "brands"];
+
+// "Leave a review": type the name of a café, product or brand, then jump straight to its review box.
+export function ReviewFinder() {
+  const t = useT();
+  const [q, setQ] = useState("");
+  const [groups, setGroups] = useState<Group[] | null>(null);
+
+  useEffect(() => {
+    const v = q.trim();
+    if (v.length < 2) {
+      setGroups(null);
+      return;
+    }
+    const ctl = new AbortController();
+    const id = setTimeout(() => {
+      fetch(`/api/search?q=${encodeURIComponent(v)}`, { signal: ctl.signal })
+        .then((r) => (r.ok ? r.json() : null))
+        .then((j) => setGroups(j ? (j.groups as Group[]).filter((g) => ORDER.includes(g.key)).sort((a, b) => ORDER.indexOf(a.key) - ORDER.indexOf(b.key)) : null))
+        .catch(() => {});
+    }, 200);
+    return () => {
+      clearTimeout(id);
+      ctl.abort();
+    };
+  }, [q]);
+
+  const title: Record<string, string> = { cafes: t("c.search.cafes"), products: t("c.search.products"), brands: t("c.search.brands") };
+  return (
+    <div className="mt-6">
+      <label htmlFor="review-q" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">
+        {t("review.label")}
+      </label>
+      <input
+        id="review-q"
+        type="search"
+        autoComplete="off"
+        autoFocus
+        value={q}
+        onChange={(e) => setQ(e.target.value)}
+        placeholder={t("review.ph")}
+        className="mt-2 w-full rounded-md border-2 border-line-strong bg-paper-raised px-4 py-3 text-base text-ink placeholder:text-ink-faint focus:border-matcha focus:outline-none"
+      />
+      {groups && groups.length === 0 && <p className="mt-4 text-sm text-ink-muted">{t("review.none")}</p>}
+      {groups?.map((g) => (
+        <section key={g.key} className="mt-5" aria-label={title[g.key]}>
+          <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">{title[g.key]}</h2>
+          <ul className="mt-2 divide-y divide-line rounded-sm border border-line bg-paper-raised">
+            {g.hits.slice(0, 8).map((h) => (
+              <li key={h.href} className="flex items-center justify-between gap-3 px-4 py-3">
+                <span className="min-w-0">
+                  <span className="block truncate font-medium text-ink">{h.label}</span>
+                  {h.sub && <span className="block truncate text-sm text-ink-faint">{h.sub}</span>}
+                </span>
+                <Link href={`${h.href}${ANCHOR[g.key]}`} className="shrink-0 rounded-full bg-matcha px-4 py-1.5 text-sm font-medium text-paper hover:bg-forest">
+                  {t("review.go")}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+      {!groups && <p className="mt-4 text-sm text-ink-faint">{t("review.hint")}</p>}
+    </div>
+  );
+}

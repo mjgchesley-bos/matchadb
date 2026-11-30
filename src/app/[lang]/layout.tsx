@@ -151,6 +151,13 @@ export default async function RootLayout({
                 <span className="sm:hidden">{t("nav.wholesale.short")}</span>
                 <span className="hidden sm:inline">{t("nav.wholesale.long")}</span>
               </Link>
+              <Link
+                href="/review"
+                className="inline-flex items-center rounded-full bg-paper text-ink px-4 sm:px-5 xl:px-6 py-2 sm:py-2.5 text-sm font-medium tracking-wide transition-all hover:-translate-y-0.5 hover:shadow-md"
+              >
+                <span className="sm:hidden">{t("nav.review.short")}</span>
+                <span className="hidden sm:inline">{t("nav.review.long")}</span>
+              </Link>
               <SiteSearch />
             </nav>
           </div>

@@ -15,7 +15,7 @@ Run it weekly (see README.md in this folder). It never publishes anything unless
 
 Usage: python -I weekly_refresh.py [--no-publish] [--no-crawl] [--max-hosts N]
 """
-import argparse, collections, datetime, glob, json, os, re, shutil, subprocess, sys, urllib.request, zlib
+import argparse, collections, datetime, glob, json, os, re, shutil, subprocess, sys, time, urllib.request, zlib
 from urllib.parse import urlparse
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -40,7 +40,14 @@ def log(*a):
 def run(cmd, cwd=None, check=True, env=None, timeout=None):
     log("$", " ".join(cmd) if isinstance(cmd, list) else cmd)
     env = {**os.environ, **(env or {}), "PYTHONIOENCODING": "utf-8"}
-    p = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, encoding="utf-8", errors="replace", env=env, timeout=timeout, shell=isinstance(cmd, str))
+    for attempt in range(1, 6):
+        p = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, encoding="utf-8", errors="replace", env=env, timeout=timeout, shell=isinstance(cmd, str))
+        # A source host (Hugging Face) said "429 Too Many Requests": wait politely and try the same step again, never work around it.
+        if p.returncode and "429" in (p.stderr or "") and "Too Many Requests" in (p.stderr or "") and attempt < 5:
+            log(f"rate limited (429) by the source; waiting 4 minutes, then retrying (attempt {attempt})")
+            time.sleep(240)
+            continue
+        break
     if p.stdout.strip(): log(p.stdout.strip()[-1500:])
     if p.returncode and check:
         log(p.stderr.strip()[-2500:])
@@ -86,18 +93,18 @@ def refresh_sources():
             src = re.sub(r"\d{4}-\d{2}-\d{2}\.\d+", rel, src)
             tmp = f"{WORK}/_tmp_{script}"
             open(tmp, "w", encoding="utf-8").write(src)
-            run([sys.executable, "-I", tmp], timeout=7200)
-        run([sys.executable, "-I", f"{HERE}/export_au.py", rel, "", "overture"], timeout=7200)      # Australia
-        run([sys.executable, "-I", f"{HERE}/export_nz.py", rel, "", "overture"], timeout=7200)      # New Zealand
+            run([sys.executable, "-X", "utf8", "-I", tmp], timeout=7200)
+        run([sys.executable, "-X", "utf8", "-I", f"{HERE}/export_au.py", rel, "", "overture"], timeout=7200)      # Australia
+        run([sys.executable, "-X", "utf8", "-I", f"{HERE}/export_nz.py", rel, "", "overture"], timeout=7200)      # New Zealand
         open(f"{WORK}/overture_release.txt", "w").write(rel)
     if "fsq" in changed:
         rel = changed["fsq"]
         for script in ("fsq_pull_all.py", "fsq_pull.py"):
-            run([sys.executable, "-I", f"{HERE}/{script}", rel], timeout=7200)
-        run([sys.executable, "-I", f"{HERE}/fsq_all_to_cands.py"])
-        run([sys.executable, "-I", f"{HERE}/fsq_to_cands.py"])
-        run([sys.executable, "-I", f"{HERE}/export_au.py", "", rel, "fsq"], timeout=7200)           # Australia
-        run([sys.executable, "-I", f"{HERE}/export_nz.py", "", rel, "fsq"], timeout=7200)           # New Zealand
+            run([sys.executable, "-X", "utf8", "-I", f"{HERE}/{script}", rel], timeout=7200)
+        run([sys.executable, "-X", "utf8", "-I", f"{HERE}/fsq_all_to_cands.py"])
+        run([sys.executable, "-X", "utf8", "-I", f"{HERE}/fsq_to_cands.py"])
+        run([sys.executable, "-X", "utf8", "-I", f"{HERE}/export_au.py", "", rel, "fsq"], timeout=7200)           # Australia
+        run([sys.executable, "-X", "utf8", "-I", f"{HERE}/export_nz.py", "", rel, "fsq"], timeout=7200)           # New Zealand
         open(f"{WORK}/fsq_release.txt", "w").write(rel)
     return changed
 
@@ -199,7 +206,7 @@ def build_and_verify(allow_drop=None):
     os.makedirs(tmp_d); os.makedirs(tmp_p)
     run([sys.executable, f"{HERE}/osm_new_cafes.py"], timeout=5400)      # new cafés from OpenStreetMap daily changes: leads only if their own site shows matcha
     run([sys.executable, f"{HERE}/fetch_member_cafes.py"], timeout=300)      # cafés members used: audits never remove these
-    run([sys.executable, "-I", f"{HERE}/build_all2.py", tmp_d, tmp_p], cwd=WORK, timeout=7200)
+    run([sys.executable, "-X", "utf8", "-I", f"{HERE}/build_all2.py", tmp_d, tmp_p], cwd=WORK, timeout=7200)
     run([sys.executable, f"{HERE}/export_removed.py"], timeout=900)      # names + reasons of venues taken off, for the staff log
     new, old = count_slim(tmp_p), count_slim(f"{REPO}/public/data")
     problems = []
@@ -270,8 +277,8 @@ def review_suggestions():
     Never blocks the weekly run. Suggestions too vague to place stay 'checking' for a human look."""
     S = f"{REPO}/scripts/cafes/suggestions"
     try:
-        run([sys.executable, "-I", f"{S}/review_prepare.py"], timeout=3600, check=False)
-        run([sys.executable, "-I", f"{S}/review_decide.py"], timeout=900, check=False)
+        run([sys.executable, "-X", "utf8", "-I", f"{S}/review_prepare.py"], timeout=3600, check=False)
+        run([sys.executable, "-X", "utf8", "-I", f"{S}/review_decide.py"], timeout=900, check=False)
     except Exception as e:
         log("suggestion review skipped:", repr(e))
 
@@ -289,7 +296,7 @@ def main():
             out = crawl(items)
             update_state(state, out)
             if not a.no_render:
-                run([sys.executable, "-I", f"{HERE}/render_step.py"], timeout=60 * 60 * 12, check=False)      # JavaScript-built ordering-platform menus
+                run([sys.executable, "-X", "utf8", "-I", f"{HERE}/render_step.py"], timeout=60 * 60 * 12, check=False)      # JavaScript-built ordering-platform menus
         tmp_d, tmp_p, new, old, problems, missing = build_and_verify(a.allow_drop)
         report["allow_drop"] = a.allow_drop
         report.update({"before": old, "after": new, "problems": problems, "gold_missing": missing})
