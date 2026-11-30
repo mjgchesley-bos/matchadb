@@ -1,3 +1,4 @@
+import { Photo } from "@/components/PhotoViewer";
 import { cafeMediaUrl, type OwnerMenuFile, type OwnerPage, type OwnerPhoto } from "@/lib/cafe-owner-page";
 
 // The café page sections the verified owner controls: about, what they offer, photo gallery and menu files. Plain server markup (no scripts).
@@ -47,12 +48,9 @@ export function OwnerCafeSections({ name, page, photos, files, products = [], pa
         <section aria-labelledby="own-photos" className={`mt-6 ${box}`}>
           <h2 id="own-photos" className={h2}>Photos</h2>
           <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
-            {photos.map((p) => (
+            {photos.map((p, i) => (
               <li key={p.id}>
-                <a href={cafeMediaUrl(p.path)} target="_blank" rel="noopener noreferrer" className="block overflow-hidden rounded-sm border border-line">
-                  {/* eslint-disable-next-line @next/next/no-img-element -- owner photo from storage */}
-                  <img src={cafeMediaUrl(p.path)} alt={p.caption ?? `${name}`} loading="lazy" className="aspect-[4/3] w-full object-cover transition-opacity hover:opacity-90" />
-                </a>
+                <Photo index={i} photos={photos.map((x) => ({ src: cafeMediaUrl(x.path), alt: x.caption ?? name, caption: x.caption }))} className="block w-full overflow-hidden rounded-sm border border-line" imgClass="aspect-[4/3] w-full object-cover transition-opacity hover:opacity-90" />
                 {p.caption && <p className="mt-1 text-xs text-ink-muted">{p.caption}</p>}
               </li>
             ))}

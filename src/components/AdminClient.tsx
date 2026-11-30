@@ -1,5 +1,6 @@
 "use client";
 
+import { Photo } from "@/components/PhotoViewer";
 import { AdminEvents } from "@/components/AdminEvents";
 import { AdminApprovals, useQueueCount } from "@/components/AdminApprovals";
 import Link from "@/i18n/Link";
@@ -244,11 +245,8 @@ function ItemModal({ kind, refId, names, onClose, onMember, onChanged }: { kind:
           ) : null}
           {item.photos && item.photos.length > 0 && (
             <div className="flex flex-wrap gap-3">
-              {item.photos.map((p) => (
-                <a key={p} href={commentPhotoUrl(p)} target="_blank" rel="noopener noreferrer" data-notrack>
-                  {/* eslint-disable-next-line @next/next/no-img-element -- member photo from storage */}
-                  <img src={commentPhotoUrl(p)} alt="Member photo" className="max-h-64 w-auto max-w-full rounded-sm border border-line" />
-                </a>
+              {item.photos.map((p, i) => (
+                <Photo key={p} index={i} photos={item.photos!.map((x) => ({ src: commentPhotoUrl(x), alt: "Member photo" }))} imgClass="max-h-64 w-auto max-w-full rounded-sm border border-line" />
               ))}
             </div>
           )}
@@ -451,7 +449,6 @@ export function AdminClient() {
     { label: "Active members", value: summary?.active_members ?? 0 },
     { label: "Comments", value: n("comment"), kinds: ["comment"] },
     { label: "Photos", value: summary?.photos ?? 0, kinds: ["comment"] },
-    { label: "Reviews", value: n("review"), kinds: ["review"] },
     { label: "Ratings", value: n("rating", "cafe_rating"), kinds: ["rating", "cafe_rating"] },
     { label: "Saves & shelves", value: n("save", "shelf", "list"), kinds: ["save", "shelf", "list"] },
     { label: "Follows", value: n("follow"), kinds: ["follow"] },
@@ -460,7 +457,7 @@ export function AdminClient() {
     { label: "Café removals", value: n("removal"), alert: n("removal") > 0, kinds: ["removal"] },
     { label: "Reports", value: n("report"), alert: n("report") > 0, kinds: ["report"] },
   ];
-  const DAYCOLS: [string, string[]][] = [["Accounts", ["account"]], ["Comments", ["comment"]], ["Photos", ["photos"]], ["Reviews", ["review"]], ["Ratings", ["rating", "cafe_rating"]], ["Saves", ["save", "shelf", "list"]], ["Reports", ["report"]]];
+  const DAYCOLS: [string, string[]][] = [["Accounts", ["account"]], ["Comments", ["comment"]], ["Photos", ["photos"]], ["Ratings", ["rating", "cafe_rating"]], ["Saves", ["save", "shelf", "list"]], ["Reports", ["report"]]];
 
   return (
     <main className="mx-auto w-full max-w-7xl flex-1 px-6 py-10">
@@ -558,7 +555,7 @@ export function AdminClient() {
         <section className="mt-4">
           <div className="flex flex-wrap items-center gap-2">
             <button type="button" onClick={() => setKinds([])} className={`rounded-full border px-3 py-1 text-xs ${kinds.length === 0 ? "border-matcha bg-matcha-soft text-forest" : "border-line-strong text-ink-muted hover:bg-matcha-soft"}`}>Everything</button>
-            {FEED_KINDS.map((k) => (
+            {FEED_KINDS.filter((k) => k !== "review").map((k) => (
               <button key={k} type="button" onClick={() => setKinds((cur) => (cur.includes(k) ? cur.filter((x) => x !== k) : [...cur, k]))} className={`rounded-full border px-3 py-1 text-xs ${kinds.includes(k) ? "border-matcha bg-matcha-soft text-forest" : "border-line-strong text-ink-muted hover:bg-matcha-soft"}`}>
                 {KINDS[k].label}
               </button>
@@ -598,7 +595,6 @@ export function AdminClient() {
                     <th className="px-2 py-2 font-medium">Joined</th>
                     <th className="px-2 py-2 font-medium">Last seen</th>
                     <th className="px-2 py-2 text-right font-medium">Ratings</th>
-                    <th className="px-2 py-2 text-right font-medium">Reviews</th>
                     <th className="px-2 py-2 text-right font-medium">Comments</th>
                     <th className="px-2 py-2 text-right font-medium">Photos</th>
                     <th className="px-2 py-2 text-right font-medium">Saves</th>
@@ -614,7 +610,7 @@ export function AdminClient() {
                       </td>
                       <td className="px-2 py-2 text-ink-muted">{new Date(m.joined).toLocaleDateString([], { month: "short", day: "numeric" })}</td>
                       <td className="px-2 py-2 text-ink-muted">{m.last_sign_in ? ago(m.last_sign_in) : "never"}</td>
-                      {[m.ratings, m.reviews, m.comments, m.photos, m.saves, m.days].map((v, i) => <td key={i} className={`px-2 py-2 text-right tabular-nums ${v ? "text-ink" : "text-ink-faint/60"}`}>{v || "·"}</td>)}
+                      {[m.ratings, m.comments, m.photos, m.saves, m.days].map((v, i) => <td key={i} className={`px-2 py-2 text-right tabular-nums ${v ? "text-ink" : "text-ink-faint/60"}`}>{v || "·"}</td>)}
                     </tr>
                   ))}
                 </tbody>

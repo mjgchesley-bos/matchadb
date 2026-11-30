@@ -115,57 +115,11 @@ function CatalogCard({ item, t, tv }: { item: CatalogItem; t: ReturnType<typeof 
   );
 }
 
-// What every supplier offers wholesale, from the facts MatchaDB checked on its own wholesale page. Every supplier has this card.
-function OfferCard({ s, t }: { s: Supplier; t: ReturnType<typeof getT> }) {
-  const chip = "rounded-full px-2 py-0.5 text-xs";
-  return (
-    <li className="flex flex-col gap-3 rounded-sm border border-matcha/40 bg-paper p-4 sm:col-span-2">
-      <h3 className="text-base font-bold leading-snug text-ink">{t("ws.slug.offer")}</h3>
-      {s.tags.length > 0 && (
-        <div className="flex flex-wrap gap-1.5">
-          {s.tags.map((x) => (
-            <span key={x} className={`${chip} bg-matcha-soft text-matcha-ink`}>{t(`c.ws.tag.${x}` as "c.ws.tag.bulk")}</span>
-          ))}
-        </div>
-      )}
-      <p className="text-sm leading-relaxed text-ink-muted">{s.summary}</p>
-      {s.facts.length > 0 && (
-        <ul className="list-disc pl-5 flex flex-col gap-1 text-sm text-ink-muted">
-          {s.facts.map((f) => (
-            <li key={f}>{f}</li>
-          ))}
-        </ul>
-      )}
-      {(s.how.length > 0 || (s.serves ?? []).length > 0) && (
-        <dl className="grid grid-cols-1 gap-x-6 gap-y-1 text-sm sm:grid-cols-[8rem_1fr]">
-          {s.how.length > 0 && (
-            <>
-              <dt className="text-ink-faint">{t("ws.slug.offer.how")}</dt>
-              <dd className="text-ink">{s.how.map((h) => t(`c.ws.how.${h}` as "c.ws.how.form")).join(" · ")}</dd>
-            </>
-          )}
-          {(s.serves ?? []).length > 0 && (
-            <>
-              <dt className="text-ink-faint">{t("ws.slug.offer.ships")}</dt>
-              <dd className="text-ink">{(s.serves ?? []).map((x) => t(`c.ws.serves.${x}` as "c.ws.serves.us")).join(" · ")}</dd>
-            </>
-          )}
-        </dl>
-      )}
-      {s.note && <p className="text-xs leading-snug text-ink-faint">{s.note}</p>}
-      <div className="mt-auto border-t border-line pt-3">
-        <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-matcha hover:text-forest">
-          {t("ws.slug.offer.open")} &#8599;
-        </a>
-      </div>
-    </li>
-  );
-}
-
 import { DEMO_SUPPLIER_SLUG } from "@/lib/demo-supplier-data";
 import { getSupplierOwnerData, supplierHasOwner } from "@/lib/supplier-owner-server";
 import { SupplierOwnerSections } from "@/components/SupplierOwnerSections";
 import { ClaimButton } from "@/components/ClaimButton";
+import { WholesaleOffer } from "@/components/WholesaleOffer";
 import { cafeMediaUrl } from "@/lib/cafe-owner-page";
 
 export default async function SupplierPage({ params }: { params: Promise<{ lang: string; slug: string }> }) {
@@ -272,12 +226,14 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
 
       {owner && <SupplierOwnerSections name={s.name} data={owner} />}
 
+      <WholesaleOffer s={s} t={t} />
+
+      {((s.catalog?.length ?? 0) > 0 || productCount > 0) && (
       <section className="mt-6 overflow-hidden rounded-sm border border-line bg-paper-raised" aria-labelledby="catalog-h">
         <h2 id="catalog-h" className="border-b border-line bg-matcha-soft px-5 py-3 font-display text-xl font-semibold text-ink">{t("ws.slug.catalog")}</h2>
         <div className="flex flex-col gap-5 p-5">
           {s.catalog && s.catalog.length > 0 && <p className="text-sm text-ink-faint">{t("ws.slug.catalogNote", { name: s.name, date: verified })}</p>}
           <ul className="grid gap-4 sm:grid-cols-2">
-            <OfferCard s={s} t={t} />
             {(s.catalog ?? []).map((item) => (
               <CatalogCard key={item.name} item={item} t={t} tv={tv} />
             ))}
@@ -311,6 +267,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
           </p>
         )}
       </section>
+      )}
 
       {rows.length > 0 && (
       <section className="mt-6 overflow-hidden rounded-sm border border-line bg-paper-raised" aria-labelledby="terms-h">

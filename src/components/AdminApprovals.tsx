@@ -1,5 +1,6 @@
 "use client";
 
+import { Photo } from "@/components/PhotoViewer";
 import Link from "@/i18n/Link";
 import { useCallback, useEffect, useState } from "react";
 import { commentPhotoUrl } from "@/components/Comments";
@@ -204,11 +205,8 @@ function ContentCard({ kind, id, who, when, where, body, photos, onDone }: { kin
       {flags.length > 0 && <ul className="mt-2 text-sm text-amber-950">{flags.map((f) => <li key={f}>• {f}</li>)}</ul>}
       {photos && photos.length > 0 && (
         <div className="mt-2 flex flex-wrap gap-2">
-          {photos.map((p) => (
-            <a key={p} href={commentPhotoUrl(p)} target="_blank" rel="noopener noreferrer">
-              {/* eslint-disable-next-line @next/next/no-img-element -- member photo awaiting approval */}
-              <img src={commentPhotoUrl(p)} alt="Photo awaiting approval" loading="lazy" className="h-24 w-24 rounded-sm border border-line object-cover" />
-            </a>
+          {photos.map((p, i) => (
+            <Photo key={p} index={i} photos={photos.map((x) => ({ src: commentPhotoUrl(x), alt: "Photo awaiting approval" }))} imgClass="h-24 w-24 rounded-sm border border-line object-cover" />
           ))}
         </div>
       )}
@@ -288,7 +286,8 @@ function DoneRow({ d }: { d: Done }) {
     <li className="flex flex-wrap items-center justify-between gap-3 px-4 py-3 text-sm">
       <span className="min-w-0">
         <span className={`mr-2 rounded-full border px-2.5 py-0.5 text-xs font-semibold ${d.status === "approved" ? chip.valid : chip.look}`}>{d.status === "approved" ? "Approved" : "Declined"}</span>
-        <strong className="text-ink">{d.business}</strong> <span className="text-ink-faint">· {d.kind === "cafe_owner" ? "café claim" : "wholesaler"} · {ago(d.decided_at)}{d.auto_reason ? ` · automatic: ${d.auto_reason}` : ""}</span>
+        {d.auto_reason && <span title={d.auto_reason} className="mr-2 rounded-full bg-matcha px-2.5 py-0.5 text-xs font-semibold text-paper">👍 Auto verified</span>}
+        <strong className="text-ink">{d.business}</strong> <span className="text-ink-faint">· {d.kind === "cafe_owner" ? "café claim" : "wholesaler"} · {ago(d.decided_at)}{d.auto_reason ? ` · ${d.auto_reason}` : ""}</span>
       </span>
       <span className="flex flex-wrap gap-4">
         <Link href={`/u/${encodeURIComponent(d.member)}`} className="text-matcha underline hover:text-forest">Business profile</Link>

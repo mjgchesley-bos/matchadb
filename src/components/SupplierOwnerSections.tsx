@@ -1,3 +1,4 @@
+import { Photo } from "@/components/PhotoViewer";
 import { cafeMediaUrl } from "@/lib/cafe-owner-page";
 import { SUPPLIER_NETWORKS, SUPPLIER_TERMS, type SupplierOwnerData } from "@/lib/supplier-owner-page";
 
@@ -53,10 +54,9 @@ export function SupplierOwnerSections({ name, data }: { name: string; data: Supp
         <section aria-labelledby="sup-photos" className={`mt-6 ${box}`}>
           <h2 id="sup-photos" className={h2}>Photos</h2>
           <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
-            {photos.map((p) => (
+            {photos.map((p, i) => (
               <li key={p.id} className="overflow-hidden rounded-sm border border-line">
-                {/* eslint-disable-next-line @next/next/no-img-element -- supplier photo from storage */}
-                <img src={cafeMediaUrl(p.path)} alt={p.caption ?? name} loading="lazy" className="aspect-[4/3] w-full object-cover" />
+                <Photo index={i} photos={photos.map((x) => ({ src: cafeMediaUrl(x.path), alt: x.caption ?? name, caption: x.caption }))} className="block w-full" imgClass="aspect-[4/3] w-full object-cover transition-opacity hover:opacity-90" />
               </li>
             ))}
           </ul>

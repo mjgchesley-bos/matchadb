@@ -5929,5 +5929,38 @@
       }
     ],
     "verified": "2026-11-29"
+  },
+  {
+    "slug": "tiger-shot",
+    "name": "Tiger Shot",
+    "website": "https://tigershot.us",
+    "url": "https://tigershot.us",
+    "brands": [],
+    "tags": [
+      "cafe"
+    ],
+    "how": [
+      "form"
+    ],
+    "summary": "Aventura, Florida maker of ready-to-pour matcha and superfood concentrates for cafés, restaurants and bakeries: no whisking or powder, just pour into milk.",
+    "facts": [
+      "Ready-to-use concentrates made for cafés: shake and pour into lattes, smoothies, teas or cocktails",
+      "Offers a custom pre-whisked matcha service for cafés, restaurants and bakeries, according to its Instagram",
+      "Lineup includes ceremonial green matcha alongside superfood shots such as ube, dragon fruit, butterfly pea and blue spirulina",
+      "Describes its products as organic, plant-based, non-GMO, kosher, gluten-free and dairy-free, with no added sugar"
+    ],
+    "hq": "Aventura, Florida, USA",
+    "note": "No minimum order or prices are published; ask the company.",
+    "sources": [
+      {
+        "label": "Company website",
+        "url": "https://tigershot.us"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/tigershot.us/"
+      }
+    ],
+    "verified": "2026-11-30"
   }
 ]

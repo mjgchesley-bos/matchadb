@@ -1,5 +1,6 @@
 "use client";
 
+import { Photo } from "@/components/PhotoViewer";
 import Link from "@/i18n/Link";
 import { useEffect, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
@@ -341,11 +342,8 @@ export function AccountClient() {
                     <p className="mt-2 whitespace-pre-line text-sm text-ink-muted">{c.body}</p>
                     {c.photos.length > 0 && (
                       <div className="mt-2 flex flex-wrap gap-2">
-                        {c.photos.map((p) => (
-                          <a key={p} href={commentPhotoUrl(p)} target="_blank" rel="noopener noreferrer">
-                            {/* eslint-disable-next-line @next/next/no-img-element -- user photo from storage */}
-                            <img src={commentPhotoUrl(p)} alt={t("c.acct.yourPhoto")} loading="lazy" className="h-24 w-24 rounded-sm border border-line object-cover" />
-                          </a>
+                        {c.photos.map((p, i) => (
+                          <Photo key={p} index={i} photos={c.photos.map((x) => ({ src: commentPhotoUrl(x), alt: t("c.acct.yourPhoto") }))} imgClass="h-24 w-24 rounded-sm border border-line object-cover" />
                         ))}
                       </div>
                     )}
