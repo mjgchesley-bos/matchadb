@@ -1,3 +1,4 @@
+import { AboutCard } from "@/components/AboutCard";
 import { Photo } from "@/components/PhotoViewer";
 import { cafeMediaUrl } from "@/lib/cafe-owner-page";
 import { SUPPLIER_NETWORKS, SUPPLIER_TERMS, type SupplierOwnerData } from "@/lib/supplier-owner-page";
@@ -17,10 +18,7 @@ export function SupplierOwnerSections({ name, data, part }: { name: string; data
   return (
     <>
       {on("about") && page.bio && (
-        <section aria-labelledby="sup-about" className={`mt-6 ${box}`}>
-          <h2 id="sup-about" className={h2}>About {name}</h2>
-          <p className="mt-3 max-w-prose whitespace-pre-line leading-relaxed text-ink">{page.bio}</p>
-        </section>
+        <AboutCard id="sup-about" name={name} story={page.bio} logo={page.logo_path ? cafeMediaUrl(page.logo_path) : null} />
       )}
 
       {on("terms") && terms.length > 0 && (

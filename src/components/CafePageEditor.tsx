@@ -1,5 +1,6 @@
 "use client";
 
+import { AboutCard } from "@/components/AboutCard";
 import Link from "@/i18n/Link";
 import { useCallback, useContext, useEffect, useRef, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
@@ -522,12 +523,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
         reviews: { label: "Reviews, comments & photos", node: hole("Reviews and photos from members show here. MatchaDB manages these; you can reply to them from your page.", "py-6") },
         web: { label: "From around the web", node: hole("Links to pages that mention your café show here, when we know of any. MatchaDB manages these.", "py-6") },
         about: { label: "About", node: zone("about", "about", (page.bio || page.matcha_info || page.amenities.length) ? (
-        <section className="rounded-sm border-2 border-line bg-paper-raised p-5 pr-40 sm:p-6">
-          <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">About {cafe.name}</h2>
-          {page.bio && <p className="mt-3 max-w-prose whitespace-pre-line leading-relaxed text-ink">{page.bio}</p>}
-          {page.matcha_info && <p className="mt-3 max-w-prose text-sm text-ink-muted"><strong className="font-semibold text-ink">Our matcha:</strong> {page.matcha_info}</p>}
-          {page.amenities.length > 0 && <ul className="mt-4 flex flex-wrap gap-2">{page.amenities.map((a) => <li key={a} className="rounded-full border border-matcha bg-matcha-soft px-3 py-1 text-sm text-forest">{a}</li>)}</ul>}
-        </section>
+        <AboutCard id="ed-about" className="" name={cafe.name} story={page.bio} matcha={page.matcha_info} offers={page.amenities} logo={page.logo_path ? cafeMediaUrl(page.logo_path) : null} />
       ) : hole("About: your story, the matcha you use and what you offer.", "py-8"), (
         <>
           <section className="" aria-labelledby="ab-h">

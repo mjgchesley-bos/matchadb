@@ -1,3 +1,4 @@
+import { AboutCard } from "@/components/AboutCard";
 import { Photo } from "@/components/PhotoViewer";
 import { cafeMediaUrl, type OwnerMenuFile, type OwnerPage, type OwnerPhoto } from "@/lib/cafe-owner-page";
 
@@ -14,16 +15,7 @@ export function OwnerCafeSections({ name, page, photos, files, products = [], pa
   return (
     <>
       {on("about") && hasAbout && (
-        <section aria-labelledby="own-about" className={`mt-6 ${box}`}>
-          <h2 id="own-about" className={h2}>About {name}</h2>
-          {page.bio && <p className="mt-3 max-w-prose whitespace-pre-line leading-relaxed text-ink">{page.bio}</p>}
-          {page.matcha_info && <p className="mt-3 max-w-prose text-sm text-ink-muted"><strong className="font-semibold text-ink">Our matcha:</strong> {page.matcha_info}</p>}
-          {page.amenities.length > 0 && (
-            <ul className="mt-4 flex flex-wrap gap-2">
-              {page.amenities.map((a) => <li key={a} className="rounded-full border border-matcha bg-matcha-soft px-3 py-1 text-sm text-forest">{a}</li>)}
-            </ul>
-          )}
-        </section>
+        <AboutCard id="own-about" name={name} story={page.bio} matcha={page.matcha_info} offers={page.amenities} logo={page.logo_path ? cafeMediaUrl(page.logo_path) : null} />
       )}
 
       {on("shop") && products.length > 0 && (
