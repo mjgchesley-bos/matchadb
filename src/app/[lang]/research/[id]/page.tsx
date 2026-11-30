@@ -31,6 +31,14 @@ function clip(text: string, n: number) {
   return text.length > n ? `${text.slice(0, n).replace(/\s+\S*$/, "")}…` : text;
 }
 
+// Cached at the CDN for a day, rebuilt in the background: without generateStaticParams Next renders this page from scratch on EVERY request
+// (each crawler hit cost compute time; AWS Amplify bill Nov 2026). Built the first time someone asks, then kept; owners' saves refresh their page at once.
+export const revalidate = 86400;
+export const dynamicParams = true;
+export function generateStaticParams() {
+  return [];
+}
+
 export async function generateMetadata({ params }: { params: Promise<{ lang: string; id: string }> }): Promise<Metadata> {
   const { id, lang: raw } = await params;
   const lang: Locale = isLocale(raw) ? raw : "en";

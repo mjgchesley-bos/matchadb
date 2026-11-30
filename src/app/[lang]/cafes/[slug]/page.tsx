@@ -28,6 +28,10 @@ const fmtDate = (iso: string, lang: Locale) => new Date(iso + "T12:00:00").toLoc
 // Café pages are built the first time someone asks for them, then kept for a day.
 export const revalidate = 86400;
 export const dynamicParams = true;
+// Needed for the line above to take effect: a dynamic route with no generateStaticParams is rendered on every request and never cached.
+export function generateStaticParams() {
+  return [];
+}
 
 type Params = { lang: string; slug: string };
 
