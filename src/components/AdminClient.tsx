@@ -27,7 +27,7 @@ type Item = {
 
 const KINDS: Record<string, { label: string; tone: string }> = {
   account: { label: "New account", tone: "bg-gold-soft text-gold" },
-  comment: { label: "Comment", tone: "bg-matcha-soft text-forest" },
+  comment: { label: "Review", tone: "bg-matcha-soft text-forest" },
   review: { label: "Review", tone: "bg-matcha-soft text-forest" },
   rating: { label: "Product rating", tone: "bg-paper text-ink-muted border border-line" },
   cafe_rating: { label: "Café rating", tone: "bg-paper text-ink-muted border border-line" },
@@ -101,7 +101,7 @@ function describe(e: { kind: string; txt: string | null; target_type: string | n
     case "account": return { verb: "created an account", target: null };
     case "visit": return { verb: "visited the site", target: null };
     case "review": return { verb: "reviewed", target, body: e.txt ?? undefined };
-    case "comment": return { verb: e.photos ? `commented with ${e.photos} photo${e.photos > 1 ? "s" : ""} on` : "commented on", target, body: e.txt ?? undefined };
+    case "comment": return { verb: e.photos ? `reviewed with ${e.photos} photo${e.photos > 1 ? "s" : ""}` : "reviewed", target, body: e.txt ?? undefined };
     case "rating": return { verb: `rated ${e.txt}★`, target };
     case "cafe_rating": return { verb: `rated ${e.txt}★`, target };
     case "save": return { verb: "saved", target };
@@ -206,7 +206,7 @@ function ItemModal({ kind, refId, names, onClose, onMember, onChanged }: { kind:
     setBusy(false);
   };
 
-  const title = item?.kind === "comment" ? "Comment" : item?.kind === "review" ? "Review" : item?.kind === "suggestion" ? "Café suggestion" : item?.kind === "feedback" ? "Feedback" : item?.kind === "report-profile" ? "Profile report" : "Item";
+  const title = item?.kind === "comment" ? "Review" : item?.kind === "review" ? "Review" : item?.kind === "suggestion" ? "Café suggestion" : item?.kind === "feedback" ? "Feedback" : item?.kind === "report-profile" ? "Profile report" : "Item";
   const target = item && item.target_type ? targetOf({ target_type: item.target_type, target_key: item.target_key ?? null }, names) : null;
   return (
     <Modal onClose={onClose} title={item === undefined ? "Loading…" : item === null ? "Not found" : title}>
@@ -447,7 +447,7 @@ export function AdminClient() {
   const cards: { label: string; value: number; alert?: boolean; kinds?: string[] }[] = [
     { label: "New accounts", value: n("account"), kinds: ["account"] },
     { label: "Active members", value: summary?.active_members ?? 0 },
-    { label: "Comments", value: n("comment"), kinds: ["comment"] },
+    { label: "Reviews", value: n("comment") + n("review"), kinds: ["comment", "review"] },
     { label: "Photos", value: summary?.photos ?? 0, kinds: ["comment"] },
     { label: "Ratings", value: n("rating", "cafe_rating"), kinds: ["rating", "cafe_rating"] },
     { label: "Saves & shelves", value: n("save", "shelf", "list"), kinds: ["save", "shelf", "list"] },
@@ -457,7 +457,7 @@ export function AdminClient() {
     { label: "Café removals", value: n("removal"), alert: n("removal") > 0, kinds: ["removal"] },
     { label: "Reports", value: n("report"), alert: n("report") > 0, kinds: ["report"] },
   ];
-  const DAYCOLS: [string, string[]][] = [["Accounts", ["account"]], ["Comments", ["comment"]], ["Photos", ["photos"]], ["Ratings", ["rating", "cafe_rating"]], ["Saves", ["save", "shelf", "list"]], ["Reports", ["report"]]];
+  const DAYCOLS: [string, string[]][] = [["Accounts", ["account"]], ["Reviews", ["comment", "review"]], ["Photos", ["photos"]], ["Ratings", ["rating", "cafe_rating"]], ["Saves", ["save", "shelf", "list"]], ["Reports", ["report"]]];
 
   return (
     <main className="mx-auto w-full max-w-7xl flex-1 px-6 py-10">
@@ -595,7 +595,7 @@ export function AdminClient() {
                     <th className="px-2 py-2 font-medium">Joined</th>
                     <th className="px-2 py-2 font-medium">Last seen</th>
                     <th className="px-2 py-2 text-right font-medium">Ratings</th>
-                    <th className="px-2 py-2 text-right font-medium">Comments</th>
+                    <th className="px-2 py-2 text-right font-medium">Reviews</th>
                     <th className="px-2 py-2 text-right font-medium">Photos</th>
                     <th className="px-2 py-2 text-right font-medium">Saves</th>
                     <th className="px-2 py-2 text-right font-medium">Days</th>

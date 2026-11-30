@@ -30,13 +30,12 @@ import { rich } from "@/i18n/rich";
 
 type Item = { id: number; name: string; brand: string; price: string | null };
 type Rated = { product_id: number; score: number };
-type Written = { id: string; product_id: number; body: string; status: "pending" | "approved" | "hidden" };
 
 type Shelved = { product_id: number; status: ShelfStatus };
 type Saved = { study_id: number; note: string };
 type StudyInfo = { id: number; title: string; journal: string; year: number | null };
 
-type MyComment = { id: string; target_type: "product" | "brand" | "cafe"; target_key: string; body: string; photos: string[]; status: Written["status"]; created_at: string };
+type MyComment = { id: string; target_type: "product" | "brand" | "cafe"; target_key: string; body: string; photos: string[]; status: "pending" | "approved" | "hidden"; created_at: string };
 
 
 function ProductLink({ item, id }: { item?: Item; id: number }) {
@@ -58,7 +57,6 @@ export function AccountClient() {
   const [favorites, setFavorites] = useState<number[] | null>(null);
   const [ratings, setRatings] = useState<Rated[] | null>(null);
   const [cafeRatings, setCafeRatings] = useState<{ cafe_id: string; score: number }[] | null>(null);
-  const [reviews, setReviews] = useState<Written[] | null>(null);
   const [items, setItems] = useState<Record<number, Item>>({});
   const [brands, setBrands] = useState<string[] | null>(null);
   const [favCafes, setFavCafes] = useState<string[] | null>(null);
@@ -73,10 +71,9 @@ export function AccountClient() {
     let live = true;
     const sb = supabase();
     (async () => {
-      const [f, r, w, fb, cm, sh, bm, fc, cr] = await Promise.all([
+      const [f, r, fb, cm, sh, bm, fc, cr] = await Promise.all([
         sb.from("favorites").select("product_id").order("created_at", { ascending: false }),
         sb.from("ratings").select("product_id, score").order("updated_at", { ascending: false }),
-        sb.from("reviews").select("id, product_id, body, status").order("created_at", { ascending: false }),
         sb.from("favorite_brands").select("brand").order("created_at", { ascending: false }),
         sb.from("comments").select("id, target_type, target_key, body, photos, status, created_at").order("created_at", { ascending: false }),
         sb.from("shelf").select("product_id, status").order("updated_at", { ascending: false }),
@@ -87,12 +84,10 @@ export function AccountClient() {
       if (!live) return;
       const favs = (f.data ?? []).map((x) => x.product_id as number);
       const rated = (r.data ?? []).map((x) => ({ product_id: x.product_id as number, score: Number(x.score) }));
-      const written = (w.data ?? []) as Written[];
       setFavorites(favs);
       setRatings(rated);
       const crated = (cr.data ?? []).map((x) => ({ cafe_id: x.cafe_id as string, score: Number(x.score) }));
       setCafeRatings(crated);
-      setReviews(written);
       setBrands((fb.data ?? []).map((x) => x.brand as string));
       const mine = (cm.data ?? []) as MyComment[];
       setComments(mine);
@@ -112,7 +107,7 @@ export function AccountClient() {
         const sl = (await fetch(`/api/studies/lookup?ids=${marks.map((m) => m.study_id).join(",")}`).then((res) => res.json())) as StudyInfo[];
         if (live) setStudies(Object.fromEntries(sl.map((x) => [x.id, x])));
       }
-      const ids = [...new Set([...favs, ...rated.map((x) => x.product_id), ...written.map((x) => x.product_id), ...commentProducts, ...onShelf.map((x) => x.product_id)])];
+      const ids = [...new Set([...favs, ...rated.map((x) => x.product_id), ...commentProducts, ...onShelf.map((x) => x.product_id)])];
       if (ids.length) {
         const list = (await fetch(`/api/products/lookup?ids=${ids.join(",")}`).then((res) => res.json())) as Item[];
         if (live) setItems(Object.fromEntries(list.map((i) => [i.id, i])));
@@ -319,7 +314,7 @@ export function AccountClient() {
             <h2 id="comments-h" className={h2}>{t("c.mp.reviewsPhotos")}</h2>
             {comments === null ? (
               <p className="mt-2 text-sm text-ink-faint">Loading…</p>
-            ) : comments.length === 0 && (reviews?.length ?? 0) === 0 ? (
+            ) : comments.length === 0 ? (
               <p className="mt-2 text-sm text-ink-muted">{t("c.acct.commentsEmpty")}</p>
             ) : (
               <ul className="mt-3 flex flex-col gap-4">
@@ -350,15 +345,6 @@ export function AccountClient() {
                     <button type="button" onClick={() => void deleteComment(c)} className="mt-2 text-sm text-ink-muted underline hover:text-ink">
                       {t("c.cm.delete")}
                     </button>
-                  </li>
-                ))}
-                {(reviews ?? []).map((r) => (
-                  <li key={r.id} className="rounded-sm border border-line bg-paper-raised px-4 py-3">
-                    <div className="flex items-center justify-between gap-3">
-                      <ProductLink id={r.product_id} item={items[r.product_id]} />
-                      <span className="text-xs text-ink-faint">{t(`c.acct.status.${r.status}` as "c.acct.status.pending")}</span>
-                    </div>
-                    <p className="mt-2 whitespace-pre-line text-sm text-ink-muted">{r.body}</p>
                   </li>
                 ))}
               </ul>

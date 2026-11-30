@@ -4,8 +4,8 @@ import type { MemberStats } from "@/components/AuthProvider";
 export const BADGES: { name: string; hint: string; test: (s: MemberStats) => boolean }[] = [
   { name: "First rating", hint: "Rate a matcha", test: (s) => s.ratings + (s.cafe_ratings ?? 0) >= 1 },
   { name: "Taster", hint: "Rate 10 matchas", test: (s) => s.ratings + (s.cafe_ratings ?? 0) >= 10 },
-  { name: "Reviewer", hint: "Post a review", test: (s) => s.reviews >= 1 },
-  { name: "In the conversation", hint: "Post a comment", test: (s) => s.comments >= 1 },
+  { name: "Reviewer", hint: "Post a review", test: (s) => s.reviews + s.comments >= 1 },
+  { name: "In the conversation", hint: "Post 5 reviews", test: (s) => s.reviews + s.comments >= 5 },
   { name: "Photographer", hint: "Share a photo", test: (s) => s.photos >= 1 },
   { name: "Brand collector", hint: "Save 5 brands", test: (s) => s.brands >= 5 },
   { name: "Café explorer", hint: "Save 3 cafés", test: (s) => (s.cafes ?? 0) >= 3 },

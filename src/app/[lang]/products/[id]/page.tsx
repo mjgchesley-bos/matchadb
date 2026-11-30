@@ -20,7 +20,6 @@ import { ProductRating } from "@/components/ProductRating";
 import { ShelfButtons } from "@/components/ShelfButtons";
 import { CompareButton } from "@/components/CompareButton";
 import { Comments } from "@/components/Comments";
-import { ProductReviews } from "@/components/ProductReviews";
 import { usd30 } from "@/lib/unit-price";
 import { SITE_URL } from "@/lib/site";
 import { langOf } from "@/i18n/params";
@@ -739,9 +738,6 @@ export default async function ProductDetailPage({
         </SectionCard>
       )}
 
-      <div className={FRAMED}>
-        <ProductReviews productId={product.id} productName={product.product_name} />
-      </div>
       <div className={FRAMED}>
         <Comments targetType="product" targetKey={String(product.id)} subject={product.product_name} />
       </div>

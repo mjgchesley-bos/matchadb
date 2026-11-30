@@ -66,10 +66,7 @@ export function OwnerCafeSections({ name, page, photos, files, products = [], pa
               <li key={f.id}>
                 {f.kind === "image" ? (
                   <figure>
-                    <a href={cafeMediaUrl(f.path)} target="_blank" rel="noopener noreferrer">
-                      {/* eslint-disable-next-line @next/next/no-img-element -- owner menu picture */}
-                      <img src={cafeMediaUrl(f.path)} alt={`${f.label} at ${name}`} loading="lazy" className="max-h-[32rem] w-auto max-w-full rounded-sm border border-line" />
-                    </a>
+                    <Photo photos={[{ src: cafeMediaUrl(f.path), alt: `${f.label} at ${name}`, caption: f.label }]} imgClass="max-h-[32rem] w-auto max-w-full rounded-sm border border-line" />
                     <figcaption className="mt-1 text-sm text-ink-muted">{f.label}</figcaption>
                   </figure>
                 ) : (

@@ -198,7 +198,7 @@ function ContentCard({ kind, id, who, when, where, body, photos, onDone }: { kin
   return (
     <li className="rounded-sm border-2 border-line bg-paper-raised p-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <p className="text-sm text-ink"><span className="mr-2 rounded-full border border-line-strong px-2.5 py-0.5 text-xs text-ink-muted">{kind === "comment" ? "Comment with photos" : "Review"}</span><strong>{who}</strong> on {where} · {ago(when)}</p>
+        <p className="text-sm text-ink"><span className="mr-2 rounded-full border border-line-strong px-2.5 py-0.5 text-xs text-ink-muted">{kind === "comment" ? "Review with photos" : "Review"}</span><strong>{who}</strong> on {where} · {ago(when)}</p>
         <span className={`rounded-full border px-3 py-0.5 text-xs font-semibold ${chip[level]}`}>{label[level]}</span>
       </div>
       <p className="mt-2 whitespace-pre-line text-sm text-ink">{body}</p>

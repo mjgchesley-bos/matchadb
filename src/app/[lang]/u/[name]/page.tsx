@@ -1,3 +1,4 @@
+import { Photo } from "@/components/PhotoViewer";
 import type { Metadata } from "next";
 import Link from "@/i18n/Link";
 import { notFound, redirect } from "next/navigation";
@@ -45,7 +46,7 @@ type Profile = {
   cafe_ratings?: { cafe_id: string; score: number }[]; // present once public_profile_cafe_ratings.sql has been run
   cafe_rating_count?: number;
   lists: { name: string; items: number[] }[];
-  reviews: { product_id: number; body: string; created_at: string }[];
+  reviews: { target_type?: "product" | "cafe" | "brand"; target_key?: string; product_id?: number | null; body: string; created_at: string }[];
   photos: string[];
 };
 
@@ -108,7 +109,7 @@ export default async function PublicProfilePage({ params }: { params: Promise<{ 
   const biz = (bizData as { account_type: string; business_name: string | null; website: string | null; about: string | null; banner_path?: string | null; cafe_ids?: string[]; products?: { name: string; description: string; price: string; url: string | null }[] } | null) ?? null;
   const bizType = biz && biz.account_type !== "general" ? biz : null;
 
-  const ids = [...new Set([...p.shelf.map((x) => x.product_id), ...p.ratings.map((x) => x.product_id), ...p.lists.flatMap((l) => l.items), ...p.reviews.map((r) => r.product_id)])].slice(0, 160);
+  const ids = [...new Set([...p.shelf.map((x) => x.product_id), ...p.ratings.map((x) => x.product_id), ...p.lists.flatMap((l) => l.items), ...p.reviews.flatMap((r) => (r.product_id ? [r.product_id] : []))])].slice(0, 160);
   const found = await Promise.all(ids.map((id) => getProductById(id)));
   const info = new Map<number, Info>();
   for (const prod of found) {
@@ -359,11 +360,8 @@ export default async function PublicProfilePage({ params }: { params: Promise<{ 
         <section className="mt-6" aria-label={t("u.photos")}>
           <Hl>{t("u.photos")}</Hl>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-            {p.photos.slice(0, 4).map((ph) => (
-              <a key={ph} href={`${PHOTO_BASE}${ph}`} target="_blank" rel="noopener noreferrer" className="block">
-                {/* eslint-disable-next-line @next/next/no-img-element -- user photo from storage, already shrunk */}
-                <img src={`${PHOTO_BASE}${ph}`} alt={t("c.cm.photoBy", { who: p.name })} loading="lazy" className="aspect-square w-full rounded-md border-2 border-line object-cover transition-opacity hover:opacity-90" />
-              </a>
+            {p.photos.slice(0, 4).map((ph, i) => (
+              <Photo key={ph} index={i} photos={p.photos.slice(0, 4).map((x) => ({ src: `${PHOTO_BASE}${x}`, alt: t("c.cm.photoBy", { who: p.name }) }))} className="block w-full" imgClass="aspect-square w-full rounded-md border-2 border-line object-cover transition-opacity hover:opacity-90" />
             ))}
           </div>
         </section>
@@ -399,25 +397,27 @@ export default async function PublicProfilePage({ params }: { params: Promise<{ 
         {p.reviews.length > 0 && (
           <Fold title={t("c.rv.heading")} count={p.reviews.length}>
             <ul className="flex flex-col gap-4">
-              {p.reviews.map((r) => (
-                <li key={r.product_id} className="border-t border-line pt-3">
-                  <Link href={`/products/${r.product_id}`} className="font-medium text-ink hover:text-matcha">
-                    {info.get(r.product_id)?.name ?? t("c.acct.product", { id: r.product_id })}
-                  </Link>
-                  <p className="mt-1 whitespace-pre-line text-sm text-ink-muted">{r.body}</p>
-                </li>
-              ))}
+              {p.reviews.map((r) => {
+                const cafe = r.target_type === "cafe" ? find(r.target_key ?? "") : null;
+                const to =
+                  r.target_type === "cafe" ? { href: cafe?.href ?? null, label: cafe?.name ?? t("c.acct.aCafe") }
+                  : r.target_type === "brand" ? { href: `/brands/${encodeURIComponent(r.target_key ?? "")}`, label: r.target_key ?? "" }
+                  : { href: `/products/${r.product_id}`, label: info.get(r.product_id ?? 0)?.name ?? t("c.acct.product", { id: r.product_id ?? 0 }) };
+                return (
+                  <li key={`${to.label}-${r.created_at}`} className="border-t border-line pt-3">
+                    {to.href ? <Link href={to.href} className="font-medium text-ink hover:text-matcha">{to.label}</Link> : <span className="font-medium text-ink">{to.label}</span>}
+                    <p className="mt-1 whitespace-pre-line text-sm text-ink-muted">{r.body}</p>
+                  </li>
+                );
+              })}
             </ul>
           </Fold>
         )}
         {p.photos.length > 4 && (
           <Fold title={t("u.photos")} count={p.photos.length}>
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-              {p.photos.map((ph) => (
-                <a key={ph} href={`${PHOTO_BASE}${ph}`} target="_blank" rel="noopener noreferrer" className="block">
-                  {/* eslint-disable-next-line @next/next/no-img-element -- user photo from storage, already shrunk */}
-                  <img src={`${PHOTO_BASE}${ph}`} alt={t("c.cm.photoBy", { who: p.name })} loading="lazy" className="aspect-square w-full rounded-sm border border-line object-cover transition-opacity hover:opacity-90" />
-                </a>
+              {p.photos.map((ph, i) => (
+                <Photo key={ph} index={i} photos={p.photos.map((x) => ({ src: `${PHOTO_BASE}${x}`, alt: t("c.cm.photoBy", { who: p.name }) }))} className="block w-full" imgClass="aspect-square w-full rounded-sm border border-line object-cover transition-opacity hover:opacity-90" />
               ))}
             </div>
           </Fold>
