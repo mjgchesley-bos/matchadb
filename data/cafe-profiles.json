@@ -12794,5 +12794,16 @@
         "price": "€7,00"
       }
     ]
+  },
+  "99097e929e": {
+    "about": "An independent Korean-inspired café in New Malden.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Strawberry matcha latte"
+      }
+    ]
   }
 }

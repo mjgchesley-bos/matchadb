@@ -35,7 +35,7 @@ export type Cafe = {
   ev: CafeEvidence[];
   // "name": listed because matcha is in the business's own name (no menu seen yet). "web": found on a web search lead and its own site.
   // "reported": its own site shows no matcha (or has no site), but 2+ independent local sources say it serves matcha; ev holds those sources.
-  via?: "name" | "web" | "reported";
+  via?: "name" | "web" | "reported" | "owner"; // "owner": the café told us itself
   menu: string | null;
   platform: string | null;
   pdf: string | null;
@@ -46,7 +46,7 @@ export type Cafe = {
 };
 
 // What the map and list need for each café: id, name, address, city, state, zip, lat, lng, focus (1/0), country code.
-// focus: 0 = matcha on their site, 1 = matcha-focused, 2 = listed because matcha is in the name, 3 = reported by local sources.
+// focus: 0 = matcha on their site, 1 = matcha-focused, 2 = listed because matcha is in the name, 3 = reported by local sources, 4 = told to us by the café.
 export type CafeSlim = [string, string, string, string, string, string, number, number, number, string?];
 
 export const CAT_LABEL: Record<string, string> = {

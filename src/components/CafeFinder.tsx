@@ -20,7 +20,7 @@ import { SuggestCafe } from "@/components/SuggestCafe";
 // to Mapbox's geocoder to turn it into a point.)
 
 // A place on the Matcha map. kind: "drinks" (a café serving matcha), "shop" (sells packaged matcha to take home), or "brandcafe" (a café a matcha brand lists as where to find it).
-type Cafe = { id: string; name: string; address: string; city: string; state: string; zip: string; lat: number; lng: number; focus: boolean; nameOnly: boolean; reported: boolean; cc: string; kind: "drinks" | "shop" | "brandcafe" | "sweets"; brands?: string[]; home?: boolean };
+type Cafe = { id: string; name: string; address: string; city: string; state: string; zip: string; lat: number; lng: number; focus: boolean; nameOnly: boolean; reported: boolean; told?: boolean; cc: string; kind: "drinks" | "shop" | "brandcafe" | "sweets"; brands?: string[]; home?: boolean };
 type Show = "all" | "drinks" | "sweets" | "shop";
 type ShopRow = [string, string, string, string, string, string, number, number, string, "s" | "b", string[]];
 const fromShop = (r: ShopRow): Cafe => ({ id: r[0], name: r[1], address: r[2], city: r[3], state: r[4], zip: r[5], lat: r[6], lng: r[7], cc: r[8] || "US", focus: true, nameOnly: false, reported: false, kind: r[9] === "s" ? "shop" : "brandcafe", brands: r[10] });
@@ -32,7 +32,7 @@ type Opt = { kind: "cafe"; cafe: Cafe; dist: number | null } | { kind: "place"; 
 const RADII = [5, 10, 25, 50, 0]; // 0 = any distance
 const LIST_CAP = 30;
 
-const fromSlim = (r: CafeSlim): Cafe => ({ id: r[0], name: r[1], address: r[2], city: r[3], state: r[4], zip: r[5], lat: r[6], lng: r[7], focus: r[8] === 1 || r[8] === 2, nameOnly: r[8] === 2, reported: r[8] === 3, cc: r[9] ?? "US", kind: "drinks" });
+const fromSlim = (r: CafeSlim): Cafe => ({ id: r[0], name: r[1], address: r[2], city: r[3], state: r[4], zip: r[5], lat: r[6], lng: r[7], focus: r[8] === 1 || r[8] === 2, nameOnly: r[8] === 2, reported: r[8] === 3, told: r[8] === 4, cc: r[9] ?? "US", kind: "drinks" });
 
 // The popup over a pin. Built with DOM nodes and textContent so a café name can never inject markup.
 function buildPopup(c: Cafe, lang: Locale, linkText: string, sells: string): HTMLElement {
@@ -815,7 +815,7 @@ export function CafeFinder({ contactEmail, initialRegion = "us", explicitRegion 
                 <button type="button" onClick={() => select(c.id)} className="mt-0.5 block w-full text-left text-sm text-ink-muted" title="Show on the map">{place(c)}</button>
                 <p className="mt-2 flex flex-wrap items-center gap-1.5 text-xs">
                   <span className={`rounded-full px-2 py-0.5 ${c.kind === "shop" ? "bg-gold-soft text-ink" : c.kind === "sweets" ? "bg-[#f8e1ea] text-ink" : "bg-matcha-soft text-matcha-ink"}`}>{sellsLabel(c)}</span>
-                  {(c.kind === "drinks" || c.kind === "sweets") && <span className="rounded-full border border-line-strong px-2 py-0.5 text-ink-muted">{c.reported ? t("c.cf.reported") : c.nameOnly ? t("c.cf.inName") : t("c.cf.onSite")}</span>}
+                  {(c.kind === "drinks" || c.kind === "sweets") && <span className="rounded-full border border-line-strong px-2 py-0.5 text-ink-muted">{c.told ? t("c.cf.told") : c.reported ? t("c.cf.reported") : c.nameOnly ? t("c.cf.inName") : t("c.cf.onSite")}</span>}
                   {c.brands && c.brands.length > 0 && <span className="text-ink-muted">{c.brands.slice(0, 3).join(", ")}</span>}
                 </p>
                 <p className="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-xs">

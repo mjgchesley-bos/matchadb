@@ -54,7 +54,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const c = getCafeBySlug(slug);
   if (!c) return { title: t("cafe.notFound"), robots: { index: false } };
   let title = t("cafe.meta.title", { name: c.name, loc: loc(c, lang) });
-  let description = t(c.via === "name" ? "cafe.meta.desc.name" : c.via === "reported" ? "cafe.meta.desc.reported" : "cafe.meta.desc.web", { name: c.name, where: formatPlace(c, lang) });
+  let description = t(c.via === "name" ? "cafe.meta.desc.name" : c.via === "reported" ? "cafe.meta.desc.reported" : c.via === "owner" ? "cafe.meta.desc.owner" : "cafe.meta.desc.web", { name: c.name, where: formatPlace(c, lang) });
   if (lang === "en") {
     // People search "{café} menu"; say so in the title, and when the café's own menu shows a clean matcha item with a price, quote it.
     title = `${c.name} Menu: Matcha in ${loc(c, lang)}`;
@@ -62,6 +62,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     const tail = "Menu, directions, and member ratings and reviews.";
     if (item) description = `${c.name} in ${c.city || loc(c, lang)} lists ${item.name} at ${item.price} on its own menu. ${tail}`;
     else if (c.via === "name") description = `${c.name} at ${formatPlace(c, lang)} is named for matcha. ${tail}`;
+    else if (c.via === "owner") description = `${c.name} at ${formatPlace(c, lang)} told us it serves matcha. ${tail}`;
     else if (c.via === "reported") description = `${c.name} at ${formatPlace(c, lang)} is reported by locals to serve matcha. ${tail}`;
     else description = `${c.name} at ${formatPlace(c, lang)} lists matcha on its own website. ${tail}`;
     // Japanese cafés are searched for by their Japanese name, so the title and snippet carry the Japanese words too.
@@ -251,7 +252,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
       <CafeMenuManager cafeId={c.id} cafeName={c.name} claimed={claimed} fallbackTitle={t("cafe.menu.h2")}>
         <>
         <p className="text-sm text-ink-muted">
-          {c.via === "name" ? t("cafe.menu.name") : c.via === "reported" ? t("cafe.menu.reported") : t("cafe.menu.web", { date: fmtDate(c.checked, lang) })}
+          {c.via === "name" ? t("cafe.menu.name") : c.via === "reported" ? t("cafe.menu.reported") : c.via === "owner" ? t("cafe.menu.owner") : t("cafe.menu.web", { date: fmtDate(c.checked, lang) })}
         </p>
         {profile?.menu && profile.menu.length > 0 && (
           <ul className="mt-4 grid gap-2 sm:grid-cols-2">
