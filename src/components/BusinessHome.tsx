@@ -1,5 +1,6 @@
 "use client";
 
+import { BusinessQuickLinks } from "@/components/BusinessQuickLinks";
 import { BusinessAccountFooter } from "@/components/BusinessAccountFooter";
 import { CafePageEditor } from "@/components/CafePageEditor";
 import { SupplierPageEditor } from "@/components/SupplierPageEditor";
@@ -19,6 +20,7 @@ export function BusinessHome() {
           ? "Make your wholesale page your own: a logo and cover photo, your story, ordering terms, contact details, photos, catalogs and the products you sell. It's live the moment you save."
           : "Make your page your own: a cover photo, your story, hours, menu, photos, every social link and the products you sell. It's live the moment you save."}
       </p>
+      {(type === "cafe_owner" || wholesale) && <div className="mt-6"><BusinessQuickLinks kind={wholesale ? "wholesale" : "cafe"} /></div>}
       <div className="mt-8">{wholesale ? <SupplierPageEditor /> : <CafePageEditor />}</div>
       <BusinessAccountFooter />
     </main>

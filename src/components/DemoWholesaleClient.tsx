@@ -1,5 +1,6 @@
 "use client";
 
+import { BusinessQuickLinks } from "@/components/BusinessQuickLinks";
 import Link from "@/i18n/Link";
 import { useEffect, useMemo, useState } from "react";
 import type { User } from "@supabase/supabase-js";
@@ -58,6 +59,7 @@ export function DemoWholesaleClient() {
               <p className="mb-2 font-mono text-xs uppercase tracking-[0.2em] text-forest">For wholesalers</p>
               <h1 className="font-display text-3xl font-semibold text-ink sm:text-4xl">Your business page</h1>
               <p className="mt-3 max-w-2xl text-ink-muted">Make your wholesale page your own: a logo and cover photo, your story, ordering terms, contact details, photos, catalogs and the products you sell. It&apos;s live the moment you save.</p>
+              <div className="mt-6"><BusinessQuickLinks kind="wholesale" /></div>
               <div className="mt-8">
                 <SupplierPageEditor />
               </div>
