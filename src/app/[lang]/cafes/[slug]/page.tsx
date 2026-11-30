@@ -9,7 +9,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { ProductRating } from "@/components/ProductRating";
 import { cityPath, citySlug, MIN_CAFES_FOR_CITY_PAGE, getPlaceIndex } from "@/lib/cafe-places";
 import { DEMO_CAFE_ID } from "@/lib/demo-cafe-data";
-import { visiblePhone } from "@/lib/blocked-phones";
+import { publishedPhone, visiblePhone } from "@/lib/blocked-phones";
 import { chainSiblings, getCafeBySlug, nearbyCafes, redirectedCafeSlug } from "@/lib/cafes";
 import { countryName, cafeSlug, directionsUrl, formatPlace } from "@/lib/cafe-types";
 import { getCafeProfile, getCafeExtras, isTakeHome } from "@/lib/cafe-profiles";
@@ -124,7 +124,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   const aroundWebList = [...new Map(aroundWeb.map((x) => [hostOf(x.url), x] as const)).values()].map((x) => ({ ...x, host: hostOf(x.url), label: x.label || SOCIAL[hostOf(x.url)] || hostOf(x.url) }));
   for (const [k, v] of Object.entries(owner?.page.links ?? {})) socialLinks[k] = v;
   if (owner?.page.website_url) socialLinks.website = owner.page.website_url;
-  const phone = visiblePhone(owner?.page.phone) ?? visiblePhone(c.phone) ?? visiblePhone(extra?.phone);
+  const phone = visiblePhone(owner?.page.phone) ?? publishedPhone(c.id, c.phone) ?? publishedPhone(c.id, extra?.phone);
   const ownerHours = owner ? DAYS.filter(([k]) => owner.page.hours[k]).map(([k, name]) => `${name}: ${owner.page.hours[k]}`) : [];
   const hours = ownerHours.length ? ownerHours : (profile?.hours ?? extra?.hours ?? null);
 
@@ -136,7 +136,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
           "@type": "CafeOrCoffeeShop",
           name: c.name,
           url: c.url ?? undefined,
-          telephone: visiblePhone(c.phone) ?? undefined,
+          telephone: publishedPhone(c.id, c.phone) ?? undefined,
           hasMenu: c.menu ?? undefined,
           address: { "@type": "PostalAddress", streetAddress: c.address, addressLocality: c.city, addressRegion: c.state || undefined, postalCode: c.zip, addressCountry: c.cc ?? "US" },
           geo: { "@type": "GeoCoordinates", latitude: c.lat, longitude: c.lng },

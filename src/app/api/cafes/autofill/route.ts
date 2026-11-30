@@ -1,3 +1,4 @@
+import { publishedPhone } from "@/lib/blocked-phones";
 import { createClient } from "@supabase/supabase-js";
 import { getAllCafes } from "@/lib/cafes";
 import { extraPages, parseSite, type Suggestions } from "@/lib/autofill";
@@ -73,7 +74,8 @@ export async function POST(req: Request) {
     const social = parseSite([{ url: site, html: `<a href="${site}">x</a>` }], "").links;
     if (social) found.links = { ...social, ...(found.links ?? {}) };
   }
-  if (!found.phone && cafe.phone) found.phone = cafe.phone;
+  const shown = publishedPhone(cafe.id, cafe.phone);
+  if (!found.phone && shown) found.phone = shown;
   if (!found.website_url && site && !/(instagram|facebook)\./i.test(site)) found.website_url = site;
   return Response.json({ ok: true, source, found });
 }

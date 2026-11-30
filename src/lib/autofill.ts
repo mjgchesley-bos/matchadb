@@ -174,7 +174,6 @@ export function parseSite(htmlPages: { url: string; html: string }[], base: stri
     }
   }
   for (const n of nodes as Record<string, unknown>[]) {
-    if (!out.phone && typeof n.telephone === "string" && /\d{7,}/.test(n.telephone.replace(/\D/g, ""))) out.phone = n.telephone.trim().slice(0, 40);
     if (!out.public_email && typeof n.email === "string" && /^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(n.email.replace(/^mailto:/i, ""))) out.public_email = n.email.replace(/^mailto:/i, "").toLowerCase().slice(0, 120);
     const same = Array.isArray(n.sameAs) ? n.sameAs : n.sameAs ? [n.sameAs] : [];
     for (const href of same as string[]) {
