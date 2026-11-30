@@ -80553,5 +80553,10 @@
   "d": "REMOVE",
   "r": "Duplicate of The Cannon (665d3acd95): same venue, pin within 30 m, same/no website",
   "at": "2026-11-20"
+ },
+ "4358376b31": {
+  "d": "REMOVE",
+  "r": "owner request 2026-11-27 (Karabetian Import & Distribution): wholesale food distributor, not a café; phone/address/menu link are its distribution business. Do not recreate from its catalog (karabetian.com)",
+  "at": "2026-11-29"
  }
 }

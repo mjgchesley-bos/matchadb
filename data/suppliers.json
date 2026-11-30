@@ -5839,5 +5839,75 @@
       }
     ],
     "verified": "2026-11-17"
+  },
+  {
+    "slug": "rikyu-matcha",
+    "name": "RIKYU Matcha",
+    "website": "https://rikyumatcha.co.jp",
+    "url": "https://rikyumatcha.co.jp/bulk-sale",
+    "brands": [],
+    "tags": [
+      "bulk",
+      "cafe",
+      "retail",
+      "private-label"
+    ],
+    "how": [
+      "form"
+    ],
+    "serves": [
+      "intl"
+    ],
+    "summary": "Tokyo-based wholesaler (FRIENDS CORP.) selling Japanese matcha and hojicha in 1 kg bags from 5 kg to cafés and distributors, with paid samples and private label from 100 cans.",
+    "facts": [
+      "Bulk matcha and hojicha in 1 kg bags, minimum order 5 kg, with trial orders under 5 kg accepted",
+      "Lists 14 varieties, single cultivars and blends, from five origins in Japan",
+      "States matcha from US$90 per kg; price depends on grade and volume, with discounts from 15 kg per product",
+      "Paid samples (for example US$4 for 20 g of its Kagoshima YMSC) are available before a bulk order",
+      "Offers private label: its brand on cans from 100 units, plus sachets and pouches",
+      "Says it lab-tests for pesticides and that selected products meet EU limits; reports, a certificate of analysis and a certificate of origin are available on request",
+      "Ships from Tokyo to the US, UK, EU, Australia and other countries by tracked FedEx or DHL; shipping is quoted per order",
+      "Orders are quoted through an online form; bulk orders are 50% before shipping and 50% after"
+    ],
+    "hq": "Tokyo, Japan (FRIENDS CORP.)",
+    "sources": [
+      {
+        "label": "Bulk sale page",
+        "url": "https://rikyumatcha.co.jp/bulk-sale"
+      }
+    ],
+    "verified": "2026-11-29"
+  },
+  {
+    "slug": "focus-green",
+    "name": "Focus Green (GREEN FOCUS)",
+    "website": "https://focusgreen.eu",
+    "url": "https://focusgreen.eu/",
+    "brands": [],
+    "tags": [
+      "cafe",
+      "retail"
+    ],
+    "how": [
+      "form"
+    ],
+    "serves": [
+      "eu"
+    ],
+    "summary": "European B2B supplier of ready-to-use matcha latte products (3-in-1 powder, single-serve sachets and Dolce Gusto compatible capsules) for vending and automatic coffee systems.",
+    "facts": [
+      "Products are matcha latte mixes (3-in-1), not straight matcha powder",
+      "Sells three formats: powder for vending and automatic coffee machines (800 g bags), single-serve sachets, and Dolce Gusto compatible capsules",
+      "Serves distributors, resellers, vending operators, offices, hotels and other professional buyers in Europe",
+      "Does not sell to the public; quotes are requested through an enquiry form",
+      "Says it manages product development from formulation and testing to packaging and delivery"
+    ],
+    "sources": [
+      {
+        "label": "Home page",
+        "url": "https://focusgreen.eu/"
+      }
+    ],
+    "verified": "2026-11-29"
   }
 ]
