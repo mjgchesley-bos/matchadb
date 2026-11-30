@@ -93,10 +93,22 @@ def build(d):
     if not ev: out += ["Nothing happened.", ""]
     return out
 
+def waiting():
+    """Owner and wholesaler requests still waiting for approval, however old: nobody is emailed about them, so every report lists them."""
+    rows = rest("account_requests?select=created_at,kind,business,cafe_id,user_id&status=eq.pending&order=created_at.asc")
+    if not rows: return ["No café or wholesaler requests are waiting for approval.", ""]
+    def line(r):
+        who = profiles.get(r["user_id"], "a member")
+        what = "café claim" if r["kind"] == "cafe_owner" else "wholesaler request"
+        on = f" for {cafes.get(r['cafe_id'], r['cafe_id'])}" if r.get("cafe_id") else ""
+        return f"- {r['created_at'][:10]} {what}: “{r['business']}”{on}, from {who}"
+    return [f"## Waiting for your approval ({len(rows)})  → {SITE}/admin"] + [line(r) for r in rows] + [""]
+
 if __name__ == "__main__":
     today = dt.datetime.now(TZ).date()
     days = [dt.date.fromisoformat(sys.argv[1])] if len(sys.argv) > 1 else [today - dt.timedelta(days=1), today]
     lines = [f"# MatchaDB member activity", f"Generated {dt.datetime.now(TZ).strftime('%Y-%m-%d %H:%M')} Central. Open {SITE}/admin for the live log; click any comment or review there to read it in full or hide it.", ""]
+    lines += waiting()
     for d in days: lines += build(d)
     text = "\n".join(lines)
     OUT_DIR.mkdir(parents=True, exist_ok=True)
