@@ -5962,5 +5962,49 @@
       }
     ],
     "verified": "2026-11-30"
+  },
+  {
+    "slug": "noritual-lab",
+    "name": "NORITUAL LAB",
+    "website": "https://norituallab.de",
+    "url": "https://norituallab.de/pages/b2b",
+    "brands": [
+      "Noritual Lab"
+    ],
+    "tags": [
+      "cafe",
+      "retail"
+    ],
+    "how": [
+      "form"
+    ],
+    "summary": "Berlin-run Japanese matcha brand (Ancora Pacific GmbH) that invites cafés to serve its matcha and shops to stock its tins.",
+    "facts": [
+      "Its business page invites cafés to make matcha drinks with it and shops to carry its tins, and says it usually replies within a few hours",
+      "States its matcha comes only from first-harvest leaves, shaded for 30 days, from partner farms in Japan",
+      "Its shop shows Ceremonial Kagoshima (70 g, €39.90) and Single Cultivar Saemidori (40 g, €29.90) at retail, and announces a ceremonial instant matcha",
+      "Says its founder grew up in Japan"
+    ],
+    "hq": "Berlin, Germany (Ancora Pacific GmbH)",
+    "note": "No wholesale prices or minimum order are published; ask the company.",
+    "sources": [
+      {
+        "label": "Business page",
+        "url": "https://norituallab.de/pages/b2b"
+      },
+      {
+        "label": "About",
+        "url": "https://norituallab.de/pages/uber-uns"
+      },
+      {
+        "label": "Legal notice",
+        "url": "https://norituallab.de/policies/legal-notice"
+      },
+      {
+        "label": "Shop",
+        "url": "https://norituallab.de/"
+      }
+    ],
+    "verified": "2026-11-30"
   }
 ]
