@@ -528,7 +528,6 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
         </section>
       ) : hole("Shop: sell tins, whisks or gift boxes from your page (optional).", "py-8"), <ProductsPanel onChange={setProducts} />) },
         reviews: { label: "Reviews, comments & photos", node: hole("Reviews and photos from members show here. MatchaDB manages these; you can reply to them from your page.", "py-6") },
-        web: { label: "From around the web", node: hole("Links to pages that mention your café show here, when we know of any. MatchaDB manages these.", "py-6") },
         about: { label: "About", node: zone("about", "about", (page.bio || page.matcha_info || page.amenities.length) ? (
         <AboutCard id="ed-about" className="" name={cafe.name} story={page.bio} matcha={page.matcha_info} offers={page.amenities} logo={page.logo_path ? cafeMediaUrl(page.logo_path) : null} />
       ) : hole("About: your story, the matcha you use and what you offer.", "py-8"), (

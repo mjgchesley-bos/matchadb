@@ -4,7 +4,7 @@ import path from "node:path";
 
 // Researched write-ups for individual cafés (data/cafe-profiles.json, keyed by café id): a short story, menu highlights, hours, facts,
 // links and the sources each came from. Kept apart from data/cafes/*.json because the weekly refresh rewrites those files.
-// Only facts a named source states go in here; the sources are shown on the page.
+// Only facts a named source states go in here; the sources are kept with each profile.
 export type CafeProfile = {
   about?: string;
   matcha?: string;

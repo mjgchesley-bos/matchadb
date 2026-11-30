@@ -49,7 +49,6 @@ const hostOf = (u: string) => {
   }
 };
 // "Austin, TX" in the US, "Kyoto, Japan" elsewhere.
-const SOCIAL: Record<string, string> = { "instagram.com": "Instagram", "facebook.com": "Facebook", "tiktok.com": "TikTok", "yelp.com": "Yelp", "x.com": "X", "twitter.com": "X", "youtube.com": "YouTube", "tripadvisor.com": "Tripadvisor" };
 const loc = (c: { city: string; state: string; cc?: string }, lang: Locale) => (!c.cc || c.cc === "US" ? [c.city, c.state] : [c.city, countryName(c.cc, lang)]).filter(Boolean).join(", ");
 
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
@@ -121,13 +120,6 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   const hubUrl = [c.url, ...c.ev.map((e) => e.u), ...(profile?.links ?? []).map((l) => l.url)].find((u) => isHub(u)) ?? null;
   if (hubUrl) socialLinks.linkinbio = hubUrl;
   const siteUrl = c.url && !isHub(c.url) ? c.url : null;
-  // Pages that mention the café (news, review sites), one per site, never the café's own site, its social profiles or its link-in-bio page.
-  const usedHosts = new Set([ownHost, ...Object.values(socialLinks).map((u) => hostOf(u))]);
-  const aroundWeb = [
-    ...c.ev.map((e) => ({ url: e.u, label: "" })),
-    ...(profile?.sources ?? []).map((x) => ({ url: x.url, label: x.label })),
-  ].filter((x) => !socialKey(x.url) && !isHub(x.url) && !usedHosts.has(hostOf(x.url)));
-  const aroundWebList = [...new Map(aroundWeb.map((x) => [hostOf(x.url), x] as const)).values()].map((x) => ({ ...x, host: hostOf(x.url), label: x.label || SOCIAL[hostOf(x.url)] || hostOf(x.url) }));
   for (const [k, v] of Object.entries(owner?.page.links ?? {})) socialLinks[k] = v;
   if (owner?.page.website_url) socialLinks.website = owner.page.website_url;
   const phone = visiblePhone(owner?.page.phone) ?? publishedPhone(c.id, c.phone) ?? publishedPhone(c.id, extra?.phone);
@@ -340,25 +332,6 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
           reviews: (
             <>
           <Comments alwaysOpen targetType="cafe" targetKey={c.id} subject={c.name} heading={t("cafe.reviews.heading")} placeholder={t("cafe.reviews.ph")} siblings={siblings} />
-            </>
-          ),
-          web: (
-            <>
-          {aroundWebList.length > 0 && (
-            <section aria-labelledby="cafe-web" className="mt-6 rounded-sm border-2 border-line bg-paper-raised p-5 sm:p-6">
-              <h2 id="cafe-web" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">{lang === "en" ? "From around the web" : t("cafe.menu.h2")}</h2>
-              <ul className="mt-3 grid gap-2 sm:grid-cols-2">
-                {aroundWebList.map((x) => (
-                  <li key={x.host}>
-                    <a href={x.url} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between gap-3 rounded-sm border border-line bg-paper px-4 py-2.5 text-sm hover:border-matcha hover:bg-matcha-soft">
-                      <span className="font-medium text-ink">{x.label}</span>
-                      <span className="text-xs text-ink-faint">{x.host} ↗</span>
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
             </>
           ),
           about: (
