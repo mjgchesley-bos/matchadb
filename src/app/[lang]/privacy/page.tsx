@@ -62,7 +62,8 @@ export default async function PrivacyPage({ params }: { params: Promise<{ lang: 
           handled for us by Supabase. Signing in keeps a session token in your browser&apos;s local
           storage so you stay signed in; it is separate from the analytics and advertising cookies above.
           Messages you send can be read by you and the person or business you send them to. When someone sends you a message we may
-          email you a short notice that names the sender but never includes the message; the email is delivered by Resend, and you can
+          email you a short notice, from hello@matchadb.com, that a new message is waiting; it never includes the message or who sent it.
+          The email is delivered by Resend, and you can
           switch these notices off in your message settings.
           You can delete your own reviews and ratings at any time. To delete your account and everything
           linked to it, email us at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
