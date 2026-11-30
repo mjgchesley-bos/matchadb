@@ -120,6 +120,7 @@ export const de: Partial<Record<Key, string>> = {
   "c.mn.h": "Speisekarte vom Café",
   "c.cl.p": "Übernimm diese Seite und richte dein Unternehmensprofil ein: Logo, Fotos, Karte, Öffnungszeiten, Links und eure Geschichte.",
   "c.cl.btn": "Ist das dein Café?",
+  "c.cl.thanks": "Danke, dass du dein Café beansprucht hast! Unser Team prüft die Anfrage schnell und meldet sich bei dir 😊",
   "c.cl.go": "Café übernehmen",
   "c.cl.signin": "Melde dich mit Google an, um {name} zu übernehmen.",
   "c.cl.sent": "Anfrage gesendet. Wir prüfen, ob du dieses Café führst. Nach der Freigabe führt dich die Anmeldung direkt zum Editor deiner Unternehmensseite.",

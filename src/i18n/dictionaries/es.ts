@@ -120,6 +120,7 @@ export const es: Partial<Record<Key, string>> = {
   "c.mn.h": "Carta de la cafetería",
   "c.cl.p": "Reclama esta página para crear tu perfil de negocio: logo, fotos, menú, horario, enlaces y tu historia.",
   "c.cl.btn": "¿Es tu cafetería?",
+  "c.cl.thanks": "¡Gracias por reclamar tu cafetería! Nuestro equipo verificará la solicitud rápidamente y se pondrá en contacto contigo 😊",
   "c.cl.go": "Reclamar esta cafetería",
   "c.cl.signin": "Inicia sesión con Google para reclamar {name}.",
   "c.cl.sent": "Solicitud enviada. Comprobaremos que gestionas esta cafetería. Cuando se apruebe, al iniciar sesión irás al editor de tu página de negocio.",

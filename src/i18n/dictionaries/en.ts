@@ -160,6 +160,7 @@ export const en = {
   "c.mn.h": "Menu from the café",
   "c.cl.p": "Claim this page to set up your business profile: logo, photos, menu, hours, links and your story.",
   "c.cl.btn": "Are you the owner?",
+  "c.cl.thanks": "Thank you for claiming your cafe! Our team will quickly verify the request and follow up 😊",
   "c.cl.go": "Claim this café",
   "c.cl.signin": "Sign in with Google to claim {name}.",
   "c.cl.sent": "Claim sent. We'll check that you run this café. Once it's approved, signing in takes you to your business page editor.",

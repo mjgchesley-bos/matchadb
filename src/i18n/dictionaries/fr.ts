@@ -120,6 +120,7 @@ export const fr: Partial<Record<Key, string>> = {
   "c.mn.h": "Carte du café",
   "c.cl.p": "Revendiquez cette page pour créer votre profil professionnel : logo, photos, carte, horaires, liens et votre histoire.",
   "c.cl.btn": "C'est votre café ?",
+  "c.cl.thanks": "Merci d'avoir revendiqué votre café ! Notre équipe vérifiera rapidement la demande et reviendra vers vous 😊",
   "c.cl.go": "Revendiquer ce café",
   "c.cl.signin": "Connectez-vous avec Google pour revendiquer {name}.",
   "c.cl.sent": "Demande envoyée. Nous vérifierons que vous gérez ce café. Une fois approuvée, la connexion vous mènera à l'éditeur de votre page professionnelle.",

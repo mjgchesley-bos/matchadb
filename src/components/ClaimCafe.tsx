@@ -16,6 +16,7 @@ export function ClaimCafe({ cafeId, cafeName }: { cafeId: string; cafeName: stri
   const uid = user?.id ?? null;
   const [state, setState] = useState<"idle" | "busy" | "sent" | "pending" | "error">("idle");
   const [open, setOpen] = useState(false);
+  const [thanks, setThanks] = useState(false);
   const [mine, setMine] = useState(false);   // already approved as this café's owner (the page itself can be cached for a day)
 
   const send = useCallback(async () => {
@@ -24,6 +25,7 @@ export function ClaimCafe({ cafeId, cafeName }: { cafeId: string; cafeName: stri
     try { localStorage.removeItem(CLAIM_KEY); } catch { /* ignore */ }
     // 23505: this account already has a café request waiting (one at a time)
     setState(!error ? "sent" : error.code === "23505" ? "pending" : "error");
+    if (!error) setThanks(true);
   }, [cafeId, cafeName, supabase]);
 
   useEffect(() => {
@@ -35,6 +37,13 @@ export function ClaimCafe({ cafeId, cafeName }: { cafeId: string; cafeName: stri
       .then(({ data }) => live && data && data.length > 0 && setState("sent"));
     return () => { live = false; };
   }, [ready, uid, cafeId, send, supabase]);
+
+  useEffect(() => {
+    if (!thanks) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setThanks(false);
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, [thanks]);
 
   function claim() {
     if (uid) return setOpen((v) => !v);
@@ -50,6 +59,15 @@ export function ClaimCafe({ cafeId, cafeName }: { cafeId: string; cafeName: stri
       <button type="button" onClick={claim} aria-expanded={uid ? !!note : undefined} className="self-center rounded-full border border-line-strong px-4 py-2 text-sm font-medium text-ink hover:bg-matcha-soft">
         {t("c.cl.btn")}
       </button>
+      {thanks && (
+        // above the first-time username box, so a new owner sees this first
+        <div className="fixed inset-0 z-[60] flex items-center justify-center bg-ink/50 px-4" onMouseDown={(e) => e.target === e.currentTarget && setThanks(false)}>
+          <div role="dialog" aria-modal="true" aria-labelledby="claim-thanks" className="w-full max-w-sm rounded-md border-2 border-matcha bg-paper-raised p-6 text-center shadow-lg">
+            <p id="claim-thanks" className="font-display text-xl font-semibold leading-snug text-ink">{t("c.cl.thanks")}</p>
+            <button type="button" autoFocus onClick={() => setThanks(false)} className="mt-5 rounded-full bg-matcha px-8 py-2 text-sm font-medium text-paper hover:bg-forest">OK</button>
+          </div>
+        </div>
+      )}
       {note && (
         <div className="order-last flex basis-full flex-wrap items-center gap-3 rounded-sm border border-line bg-paper px-4 py-3">
           <p className="max-w-prose text-sm text-ink-muted" role="status">{note}</p>
