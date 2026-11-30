@@ -19,11 +19,11 @@ begin
       'from', 'MatchaDB <hello@matchadb.com>',
       'to', jsonb_build_array(p_to),
       'subject', rtrim(line, '.'),
-      'text', line || E'\n\nView message: ' || view_url || E'\n\nTurn off these emails: ' || off_url,
+      'text', line || E'\n\nView message: ' || view_url || E'\n\nTurn off direct message notification emails: ' || off_url,
       'html', '<div style="font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;color:#1f2a17">'
         || '<p>' || line || '</p>'
         || '<p><a href="' || view_url || '" style="display:inline-block;background:#3c7a2a;color:#ffffff;text-decoration:none;font-weight:bold;padding:12px 24px;border-radius:999px">View message</a></p>'
-        || '<p style="font-size:12px;color:#6b7264;margin-top:28px"><a href="' || off_url || '" style="color:#6b7264">Turn off these emails</a></p></div>')
+        || '<p style="font-size:12px;color:#6b7264;margin-top:28px"><a href="' || off_url || '" style="color:#6b7264">Turn off direct message notification emails</a></p></div>')
   ) into req;
   return req;
 end $$;
