@@ -21,7 +21,7 @@ import { BrandLogo } from "@/components/product-cards";
 import { SHELF_KEYS, type ShelfStatus } from "@/components/ShelfButtons";
 import { Stars } from "@/components/Stars";
 import { cafeSlug, type CafeSlim } from "@/lib/cafe-types";
-import { useSb } from "@/lib/demo";
+import { supabase } from "@/lib/supabase";
 import { CONTACT_EMAIL } from "@/lib/site";
 import { useT } from "@/i18n/client";
 import { rich } from "@/i18n/rich";
@@ -49,7 +49,6 @@ function ProductLink({ item, id }: { item?: Item; id: number }) {
 
 export function AccountClient() {
   const { ready, user, displayName, avatar, refreshStats, signIn, signOut } = useAuth();
-  const sbc = useSb();
   const t = useT();
   const [editingAvatar, setEditingAvatar] = useState(false);
   const [allRatings, setAllRatings] = useState(false);
@@ -69,7 +68,7 @@ export function AccountClient() {
   useEffect(() => {
     if (!user) return;
     let live = true;
-    const sb = sbc();
+    const sb = supabase();
     (async () => {
       const [f, r, w, fb, cm, sh, bm, fc, cr] = await Promise.all([
         sb.from("favorites").select("product_id").order("created_at", { ascending: false }),
@@ -124,7 +123,7 @@ export function AccountClient() {
   // The "Using now" spot holds one product. Choosing another moves the old one to the shelf; clearing moves it to the shelf too.
   const setUsing = async (c: { id: number; brand: string; name: string }) => {
     if (!user) return;
-    const sb = sbc();
+    const sb = supabase();
     const now = new Date().toISOString();
     await sb.from("shelf").update({ status: "want", updated_at: now }).eq("user_id", user.id).eq("status", "using").neq("product_id", c.id);
     const { error } = await sb.from("shelf").upsert({ user_id: user.id, product_id: c.id, status: "using", updated_at: now }, { onConflict: "user_id,product_id" });
@@ -140,7 +139,7 @@ export function AccountClient() {
   };
   const clearUsing = async () => {
     if (!user) return;
-    await sbc().from("shelf").update({ status: "want", updated_at: new Date().toISOString() }).eq("user_id", user.id).eq("status", "using");
+    await supabase().from("shelf").update({ status: "want", updated_at: new Date().toISOString() }).eq("user_id", user.id).eq("status", "using");
     setShelved((s) => (s ?? []).map((x) => (x.status === "using" ? { ...x, status: "want" as ShelfStatus } : x)));
     void refreshStats();
   };
@@ -148,33 +147,33 @@ export function AccountClient() {
   const unshelve = async (id: number) => {
     if (!user) return;
     setShelved((s) => s?.filter((x) => x.product_id !== id) ?? s);
-    await sbc().from("shelf").delete().eq("user_id", user.id).eq("product_id", id);
+    await supabase().from("shelf").delete().eq("user_id", user.id).eq("product_id", id);
     void refreshStats();
   };
 
   const unbookmark = async (id: number) => {
     if (!user) return;
     setSaved((s) => s?.filter((x) => x.study_id !== id) ?? s);
-    await sbc().from("research_bookmarks").delete().eq("user_id", user.id).eq("study_id", id);
+    await supabase().from("research_bookmarks").delete().eq("user_id", user.id).eq("study_id", id);
     void refreshStats();
   };
 
   const unsaveBrand = async (brand: string) => {
     if (!user) return;
     setBrands((b) => b?.filter((x) => x !== brand) ?? b);
-    await sbc().from("favorite_brands").delete().eq("user_id", user.id).eq("brand", brand);
+    await supabase().from("favorite_brands").delete().eq("user_id", user.id).eq("brand", brand);
   };
 
   const unsaveCafe = async (id: string) => {
     if (!user) return;
     setFavCafes((l) => l?.filter((x) => x !== id) ?? l);
-    await sbc().from("favorite_cafes").delete().eq("user_id", user.id).eq("cafe_id", id);
+    await supabase().from("favorite_cafes").delete().eq("user_id", user.id).eq("cafe_id", id);
     void refreshStats();
   };
 
   const deleteComment = async (c: MyComment) => {
     if (!confirm(t("c.acct.confirmDelete"))) return;
-    const sb = sbc();
+    const sb = supabase();
     if (c.photos.length) await sb.storage.from(COMMENT_BUCKET).remove(c.photos);
     const { error } = await sb.from("comments").delete().eq("id", c.id);
     if (!error) setComments((list) => list?.filter((x) => x.id !== c.id) ?? list);
@@ -183,7 +182,7 @@ export function AccountClient() {
   const unsave = async (id: number) => {
     if (!user) return;
     setFavorites((f) => f?.filter((x) => x !== id) ?? f);
-    await sbc().from("favorites").delete().eq("user_id", user.id).eq("product_id", id);
+    await supabase().from("favorites").delete().eq("user_id", user.id).eq("product_id", id);
   };
 
   if (!ready) return <main className="flex-1 max-w-3xl mx-auto w-full px-6 py-12" />;

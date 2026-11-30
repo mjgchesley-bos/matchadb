@@ -1,10 +1,9 @@
-import type { Metadata } from "next";
-import { DemoCafeClient } from "@/components/DemoCafeClient";
+import { redirect } from "next/navigation";
+import { localePath } from "@/i18n/config";
 import { langOf } from "@/i18n/params";
 
-export const metadata: Metadata = { title: "Demo café owner: Your café page", robots: { index: false, follow: false } };
-
+// The owner editor is the demo's main page now; this old address forwards to it.
 export default async function DemoCafeEditPage({ params }: { params: Promise<{ lang: string }> }) {
-  await langOf(params);
-  return <DemoCafeClient view="edit" />;
+  const lang = await langOf(params);
+  redirect(localePath(lang, "/admin/demo-cafe"));
 }
