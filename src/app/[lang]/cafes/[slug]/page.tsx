@@ -195,6 +195,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
                 {t("cafe.directions")}
               </a>
               <FavoriteCafeButton cafeId={c.id} name={c.name} />
+              {!claimed && c.id !== DEMO_CAFE_ID && <ClaimCafe cafeId={c.id} cafeName={c.name} />}
               {siteUrl && (
                 <a href={siteUrl} target="_blank" rel="noopener noreferrer" className="self-center rounded-full border border-matcha px-4 py-1.5 font-medium text-matcha hover:bg-matcha-soft">
                   {t("cafe.website", { host: hostOf(siteUrl) })}
@@ -244,8 +245,6 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
           </div>
         </div>
       </header>
-
-      {!claimed && c.id !== DEMO_CAFE_ID && <ClaimCafe cafeId={c.id} cafeName={c.name} />}
 
       {/* Order: photos first (they sell the page), then menu and shop, then reviews and links, and About us at the bottom. */}
       {owner && <OwnerCafeSections part="photos" name={c.name} page={owner.page} photos={owner.photos} files={owner.files} products={owner.products} />}
