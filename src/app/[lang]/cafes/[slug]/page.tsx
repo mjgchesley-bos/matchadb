@@ -14,6 +14,7 @@ import { publishedPhone, visiblePhone } from "@/lib/blocked-phones";
 import { chainSiblings, getCafeBySlug, nearbyCafes, redirectedCafeSlug } from "@/lib/cafes";
 import { countryName, cafeSlug, directionsUrl, formatPlace } from "@/lib/cafe-types";
 import { ClaimButton } from "@/components/ClaimButton";
+import { BusinessMessageButton } from "@/components/BusinessMessageButton";
 import { Fragment } from "react";
 import { CAFE_SECTIONS, sectionOrder, type CafeSection } from "@/lib/section-order";
 import { getCafeProfile, getCafeExtras, isTakeHome } from "@/lib/cafe-profiles";
@@ -199,6 +200,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               </a>
               <FavoriteCafeButton cafeId={c.id} name={c.name} />
               {!claimed && c.id !== DEMO_CAFE_ID && <ClaimButton kind="cafe" id={c.id} name={c.name} />}
+              {c.id !== DEMO_CAFE_ID && <BusinessMessageButton handle={`cafe:${c.id}`} />}
               {siteUrl && (
                 <a href={siteUrl} target="_blank" rel="noopener noreferrer" className="self-center rounded-full border border-matcha px-4 py-1.5 font-medium text-matcha hover:bg-matcha-soft">
                   {t("cafe.website", { host: hostOf(siteUrl) })}

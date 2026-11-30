@@ -1,4 +1,6 @@
 import { AboutCard } from "@/components/AboutCard";
+import { ProductFacts } from "@/components/ProductFacts";
+import { productPhotoUrl, type PublicProduct } from "@/lib/business-products";
 import { Photo } from "@/components/PhotoViewer";
 import { cafeMediaUrl, type OwnerMenuFile, type OwnerPage, type OwnerPhoto } from "@/lib/cafe-owner-page";
 
@@ -6,10 +8,9 @@ import { cafeMediaUrl, type OwnerMenuFile, type OwnerPage, type OwnerPhoto } fro
 const box = "rounded-sm border-2 border-line bg-paper-raised p-5 sm:p-6";
 const h2 = "font-mono text-xs uppercase tracking-[0.2em] text-forest";
 
-type Product = { id: string; name: string; description: string; price: string; url: string | null };
 
 // part: "shop" renders only the Shop (the café page puts it right under the header), "rest" everything else; leave it out for everything in one go.
-export function OwnerCafeSections({ name, page, photos, files, products = [], part }: { name: string; page: OwnerPage; photos: OwnerPhoto[]; files: OwnerMenuFile[]; products?: Product[]; part?: "photos" | "menu" | "shop" | "about"}) {
+export function OwnerCafeSections({ name, page, photos, files, products = [], part }: { name: string; page: OwnerPage; photos: OwnerPhoto[]; files: OwnerMenuFile[]; products?: PublicProduct[]; part?: "photos" | "menu" | "shop" | "about"}) {
   const hasAbout = page.bio || page.matcha_info || page.amenities.length > 0;
   const on = (x: "photos" | "menu" | "shop" | "about") => !part || part === x;
   return (
@@ -24,10 +25,12 @@ export function OwnerCafeSections({ name, page, photos, files, products = [], pa
           <ul className="mt-3 grid gap-3 sm:grid-cols-2">
             {products.map((p) => (
               <li key={p.id} className="flex flex-col rounded-md border-2 border-matcha/50 bg-paper px-4 py-3">
+                {p.photo_path && <Photo index={0} photos={[{ src: productPhotoUrl(p.photo_path), alt: p.name }]} className="mb-3 block w-full" imgClass="aspect-[4/3] w-full rounded-sm object-cover" />}
                 <p className="flex flex-wrap items-baseline justify-between gap-2">
                   <span className="font-display text-lg font-semibold text-ink">{p.name}</span>
                   {p.price && <span className="font-medium tabular-nums text-forest">{p.price}</span>}
                 </p>
+                <ProductFacts p={p} />
                 {p.description && <p className="mt-1 whitespace-pre-line text-sm text-ink-muted">{p.description}</p>}
                 {p.url && <a href={p.url} target="_blank" rel="noopener noreferrer nofollow" className="mt-3 w-fit rounded-full border border-matcha px-4 py-1.5 text-sm font-medium text-matcha hover:bg-matcha-soft">Buy or learn more</a>}
               </li>

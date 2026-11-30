@@ -45,6 +45,7 @@ export function ProductCard({ product: p, lang = "en" }: { product: ProductRow; 
               {tv("flavor", tag)}
             </span>
           ))}
+          {p.provided_by_brand === 1 && <span className="rounded-full border border-matcha text-forest px-2 py-0.5 font-medium">{t("pc.byBrand")}</span>}
           {p.not_found === 1 && (
             <span className="rounded-full bg-red-50 border border-red-200 text-red-700 dark:bg-red-950/60 dark:border-red-800 dark:text-red-200 font-medium px-2 py-0.5">
               {t("pc.unverifiable")}

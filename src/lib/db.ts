@@ -8,26 +8,49 @@ import { brandsNotShippingTo, type ShipRegion } from "./shipping";
 import { BRAND_RECOGNITION_SCORES, DEFAULT_RECOGNITION_SCORE, getBrandRecognitionScore } from "./brand-recognition";
 import type { BrandMatchaInfo } from "./store-types";
 import { SUPPLIERS } from "./suppliers";
+import { applyOwnerListings, fetchOwnerListings } from "./b2c-overlay";
 
-let dbPromise: Promise<Database> | null = null;
+// The built database plus the approved products business owners list (b2c-overlay.ts). The owners' list is checked at most every
+// OWNER_TTL_MS; the database is rebuilt in memory only when that list changes.
+const OWNER_TTL_MS = 20_000;
+let engine: Promise<{ SQL: initSqlJs.SqlJsStatic; file: Buffer }> | null = null;
+let current: { db: Database; sig: string } | null = null;
+let checkedAt = 0;
+let refreshing: Promise<Database> | null = null;
 
-async function loadDb(): Promise<Database> {
+async function loadEngine() {
   const SQL = await initSqlJs({
     // sql.js needs to locate its .wasm file at runtime
     locateFile: (file: string) =>
       path.join(process.cwd(), "node_modules", "sql.js", "dist", file),
   });
-  const filePath = path.join(process.cwd(), "data", "matcha.db");
-  const fileBuffer = fs.readFileSync(filePath);
-  return new SQL.Database(fileBuffer);
+  return { SQL, file: fs.readFileSync(path.join(process.cwd(), "data", "matcha.db")) };
+}
+
+async function refreshDb(): Promise<Database> {
+  const [{ SQL, file }, rows] = await Promise.all([(engine ??= loadEngine()), fetchOwnerListings()]);
+  checkedAt = Date.now();
+  const sig = JSON.stringify(rows ?? []);
+  if (current && (rows === null || sig === current.sig)) return current.db;
+  const db = new SQL.Database(new Uint8Array(file));   // a copy: sql.js writes into the buffer it is given
+  applyOwnerListings(db, rows ?? []);
+  const old = current?.db;
+  current = { db, sig };
+  comparablePricesCache = null;
+  if (old) setTimeout(() => old.close(), 30_000).unref?.();   // after any request still reading it has finished
+  return db;
 }
 
 // Cached across requests within the same server process/lambda instance.
 export function getDb(): Promise<Database> {
-  if (!dbPromise) {
-    dbPromise = loadDb();
-  }
-  return dbPromise;
+  if (current && Date.now() - checkedAt < OWNER_TTL_MS) return Promise.resolve(current.db);
+  refreshing ??= refreshDb().finally(() => { refreshing = null; });
+  return refreshing;
+}
+
+// Look for owner changes on the very next read (after an approval or an edit).
+export function recheckOwnerListings(): void {
+  checkedAt = 0;
 }
 
 export type ProductPriceRow = {
@@ -70,6 +93,10 @@ export type ProductRow = {
   tasting_notes: string | null;
   flavor_tags: string;
   use_tags: string;
+  // Set when the brand's own account lists the product (b2c-overlay.ts).
+  provided_by_brand?: number;
+  owner_photo?: string | null;
+  owner_description?: string | null;
   // Only present on getProductById's `SELECT p.*` -- other queries here
   // select an explicit column list that doesn't include these, so they're
   // optional rather than columns every ProductRow is guaranteed to carry.
@@ -256,7 +283,7 @@ export async function getProducts(filters: BrowseFilters) {
             p.price_review_reason, p.fx_converted, p.fx_rate_date,
             p.grade, p.cultivar, p.region, p.organic_certified, p.source_url,
             p.has_contradictions, p.not_found, p.page_notes, p.price_link_only,
-            p.tasting_notes, p.flavor_tags, p.use_tags
+            p.tasting_notes, p.flavor_tags, p.use_tags, p.provided_by_brand
      FROM products p
      JOIN brands b ON p.brand_id = b.id
      ${whereSql}
@@ -318,7 +345,7 @@ export async function getPopularProducts(limit: number, shipsTo?: ShipRegion): P
             p.price_review_reason, p.fx_converted, p.fx_rate_date,
             p.grade, p.cultivar, p.region, p.organic_certified, p.source_url,
             p.has_contradictions, p.not_found, p.page_notes, p.price_link_only,
-            p.tasting_notes, p.flavor_tags, p.use_tags
+            p.tasting_notes, p.flavor_tags, p.use_tags, p.provided_by_brand
      FROM products p
      JOIN brands b ON p.brand_id = b.id
      WHERE p.not_found = 0 AND ${EXCLUDE_NOVELTY_FORMATS_SQL}${shipping ? ` AND ${shipping.sql}` : ""}
@@ -367,7 +394,7 @@ export async function getProductsByIds(ids: number[], shipsTo?: ShipRegion): Pro
             p.price_review_reason, p.fx_converted, p.fx_rate_date,
             p.grade, p.cultivar, p.region, p.organic_certified, p.source_url,
             p.has_contradictions, p.not_found, p.page_notes, p.price_link_only,
-            p.tasting_notes, p.flavor_tags, p.use_tags
+            p.tasting_notes, p.flavor_tags, p.use_tags, p.provided_by_brand
      FROM products p
      JOIN brands b ON p.brand_id = b.id
      WHERE p.not_found = 0 AND p.id IN (${ids.map(() => "?").join(",")})${shipping ? ` AND ${shipping.sql}` : ""}`,
@@ -741,7 +768,7 @@ export async function getBrandProducts(brandName: string) {
             p.price_review_reason, p.fx_converted, p.fx_rate_date,
             p.grade, p.cultivar, p.region, p.organic_certified, p.source_url,
             p.has_contradictions, p.not_found, p.page_notes, p.price_link_only,
-            p.tasting_notes, p.flavor_tags, p.use_tags
+            p.tasting_notes, p.flavor_tags, p.use_tags, p.provided_by_brand
      FROM products p JOIN brands b ON p.brand_id = b.id
      WHERE b.name = ?
      ORDER BY p.product_name COLLATE NOCASE`,
@@ -766,7 +793,7 @@ export async function getRelatedProducts(
             p.price_review_reason, p.fx_converted, p.fx_rate_date,
             p.grade, p.cultivar, p.region, p.organic_certified, p.source_url,
             p.has_contradictions, p.not_found, p.page_notes, p.price_link_only,
-            p.tasting_notes, p.flavor_tags, p.use_tags
+            p.tasting_notes, p.flavor_tags, p.use_tags, p.provided_by_brand
      FROM products p JOIN brands b ON p.brand_id = b.id
      WHERE p.id != ? AND p.not_found = 0
        AND ((? IS NOT NULL AND p.region = ?) OR (? IS NOT NULL AND p.grade = ?))

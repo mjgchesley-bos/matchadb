@@ -6,6 +6,8 @@ import { useCallback, useContext, useEffect, useRef, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
 import { CafeMenuManager } from "@/components/CafeMenuManager";
 import { ProductsPanel, type Product } from "@/components/ProductsPanel";
+import { ProductFacts } from "@/components/ProductFacts";
+import { productPhotoUrl } from "@/lib/business-products";
 import { SocialIcons } from "@/components/SocialIcons";
 import { SortableCards } from "@/components/SortableCards";
 import { CAFE_SECTIONS, sectionOrder, type CafeSection } from "@/lib/section-order";
@@ -513,7 +515,12 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
           <ul className="grid gap-3 p-5 sm:grid-cols-2 sm:p-7 lg:grid-cols-3">
             {products.map((p) => (
               <li key={p.id} className="rounded-md border-2 border-line bg-paper-raised px-4 py-3 shadow-sm">
+                {p.photo_path && (
+                  // eslint-disable-next-line @next/next/no-img-element -- the owner's own product photo from storage
+                  <img src={productPhotoUrl(p.photo_path)} alt="" className="mb-3 aspect-[4/3] w-full rounded-sm object-cover" />
+                )}
                 <p className="flex flex-wrap items-baseline justify-between gap-2"><span className="font-display text-lg font-semibold text-ink">{p.name}</span>{p.price && <span className="tabular-nums text-ink-muted">{p.price}</span>}</p>
+                <ProductFacts p={p} />
                 {p.description && <p className="mt-1 text-sm text-ink-muted">{p.description}</p>}
               </li>
             ))}

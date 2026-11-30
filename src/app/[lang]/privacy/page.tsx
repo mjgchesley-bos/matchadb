@@ -16,7 +16,7 @@ export default async function PrivacyPage({ params }: { params: Promise<{ lang: 
   if (!isLocale(raw)) notFound();
   const lang: Locale = raw;
   return (
-    <LegalPage lang={lang} englishOnly eyebrow="Legal" title="Privacy Policy" updated="November 4, 2026">
+    <LegalPage lang={lang} englishOnly eyebrow="Legal" title="Privacy Policy" updated="November 30, 2026">
       <p>
         MatchaDB (&ldquo;we,&rdquo; &ldquo;us&rdquo;) is a research database of matcha products. This
         policy explains what information is collected when you use matchadb.com and the choices you
@@ -61,6 +61,9 @@ export default async function PrivacyPage({ params }: { params: Promise<{ lang: 
           next to your username. Profiles of accounts created from 10 November 2026 are public by default (earlier accounts stay private unless their owner switches a public profile on), and you can change this at any time in My matcha. Anyone can see a public profile&apos;s username, avatar or profile photo, bio, tier, shelves, ratings, lists, saved brands, favorite cafés, approved reviews and the photos posted. Public profile pages ask search engines not to list them. Signed-in members can follow each other: the people you follow and the people who follow you are visible only to you, and a public profile shows how many followers and followed members it has. Anyone signed in can find a public profile by typing the start of its username. If you switch on &ldquo;Let people find me by my Google name or email&rdquo; in My matcha, someone who types your exact name or email address in full can find your username; your name and email address are never shown to anyone. Accounts, sign-in and this data are
           handled for us by Supabase. Signing in keeps a session token in your browser&apos;s local
           storage so you stay signed in; it is separate from the analytics and advertising cookies above.
+          Messages you send can be read by you and the person or business you send them to. When someone sends you a message we may
+          email you a short notice that names the sender but never includes the message; the email is delivered by Resend, and you can
+          switch these notices off in your message settings.
           You can delete your own reviews and ratings at any time. To delete your account and everything
           linked to it, email us at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
         </li>

@@ -1,3 +1,5 @@
+import type { PublicProduct } from "./business-products";
+
 // The owner-managed wholesale page (supabase/supplier_pages.sql): shared types, used by the wholesaler's editor and by the public /wholesale/<slug> page.
 export type SupplierPage = {
   slug: string;
@@ -21,7 +23,7 @@ export type SupplierPage = {
 };
 export type SupplierPhoto = { id: string; path: string; caption: string | null; sort: number };
 export type SupplierFile = { id: string; path: string; label: string; kind: "pdf" | "image"; sort: number };
-export type SupplierProduct = { id: string; name: string; description: string; price: string; url: string | null };
+export type SupplierProduct = PublicProduct;
 export type SupplierOwnerData = { page: SupplierPage; photos: SupplierPhoto[]; files: SupplierFile[]; products: SupplierProduct[] };
 
 export const SUPPLIER_NETWORKS: { key: string; label: string }[] = [

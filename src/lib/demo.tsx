@@ -126,4 +126,5 @@ export function useSb(): typeof supabase {
   if (!fakes[demo]) { const c = makeDemoClient(demo); fakes[demo] = (() => c) as unknown as typeof supabase; }
   return fakes[demo]!;
 }
+export const useDemo = () => useContext(DemoCtx);
 export const resetDemo = () => { delete fakes.cafe; delete fakes.wholesale; demoMedia.clear(); };

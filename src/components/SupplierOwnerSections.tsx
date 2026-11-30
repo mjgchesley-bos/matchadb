@@ -1,5 +1,7 @@
 import { AboutCard } from "@/components/AboutCard";
 import { Photo } from "@/components/PhotoViewer";
+import { ProductFacts } from "@/components/ProductFacts";
+import { productPhotoUrl } from "@/lib/business-products";
 import { cafeMediaUrl } from "@/lib/cafe-owner-page";
 import { SUPPLIER_NETWORKS, SUPPLIER_TERMS, type SupplierOwnerData } from "@/lib/supplier-owner-page";
 
@@ -41,8 +43,10 @@ export function SupplierOwnerSections({ name, data, part }: { name: string; data
           <ul className="mt-3 grid gap-3 sm:grid-cols-2">
             {products.map((p) => (
               <li key={p.id} className="rounded-sm border border-line bg-paper-raised p-4">
+                {p.photo_path && <Photo index={0} photos={[{ src: productPhotoUrl(p.photo_path), alt: p.name }]} className="mb-3 block w-full" imgClass="aspect-[4/3] w-full rounded-sm object-cover" />}
                 <p className="font-medium text-ink">{p.name}</p>
                 {p.price && <p className="text-sm font-semibold text-forest">{p.price}</p>}
+                <ProductFacts p={p} />
                 {p.description && <p className="mt-1 text-sm text-ink-muted">{p.description}</p>}
                 {p.url && <a href={p.url} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-sm text-matcha underline hover:text-forest">View product</a>}
               </li>

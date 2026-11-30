@@ -104,6 +104,15 @@ def waiting():
         return f"- {r['created_at'][:10]} {what}: “{r['business']}”{on}, from {who}"
     return [f"## Waiting for your approval ({len(rows)})  → {SITE}/admin"] + [line(r) for r in rows] + [""]
 
+def products_waiting():
+    """Products businesses asked to add to the public product database."""
+    try:
+        rows = rest("business_products?select=brand,name,b2c_changed_at&b2c=is.true&b2c_status=eq.pending&order=b2c_changed_at.asc")
+    except Exception:
+        return []                                                    # b2c_products.sql not run yet
+    if not rows: return []
+    return [f"## Products waiting for your approval ({len(rows)})  → {SITE}/admin"] + [f"- {(r.get('b2c_changed_at') or '')[:10]} {r['brand']}: {r['name']}" for r in rows] + [""]
+
 def automatic():
     """Claims the database approved by itself in the last two days: worth a glance."""
     since = (dt.datetime.now(TZ) - dt.timedelta(days=2)).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -119,7 +128,7 @@ if __name__ == "__main__":
     today = dt.datetime.now(TZ).date()
     days = [dt.date.fromisoformat(sys.argv[1])] if len(sys.argv) > 1 else [today - dt.timedelta(days=1), today]
     lines = [f"# MatchaDB member activity", f"Generated {dt.datetime.now(TZ).strftime('%Y-%m-%d %H:%M')} Central. Open {SITE}/admin for the live log; click any comment or review there to read it in full or hide it.", ""]
-    lines += waiting() + automatic()
+    lines += waiting() + products_waiting() + automatic()
     for d in days: lines += build(d)
     text = "\n".join(lines)
     OUT_DIR.mkdir(parents=True, exist_ok=True)

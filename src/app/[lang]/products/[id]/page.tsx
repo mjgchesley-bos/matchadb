@@ -1,3 +1,4 @@
+import { Photo } from "@/components/PhotoViewer";
 import type { Metadata } from "next";
 import { Fragment } from "react";
 import Image from "next/image";
@@ -393,6 +394,7 @@ export default async function ProductDetailPage({
           brand: { "@type": "Brand", name: product.brand_name },
           description: buildProductDescription(product, t, tv, lang, insight?.shortClause),
           url: productUrl,
+          ...(product.owner_photo ? { image: product.owner_photo } : {}),
           ...(product.price_usd != null
             ? {
                 offers: {
@@ -444,8 +446,14 @@ export default async function ProductDetailPage({
       <div className="grid grid-cols-1 md:grid-cols-[260px_1fr] gap-8 items-start">
         {/* The logo sits directly on the page (no big framed box), as large as its shape allows. */}
         <div className="flex flex-col items-center gap-3 text-center md:items-start md:text-left">
+          {product.owner_photo && (
+            <figure className="w-full max-w-[260px]">
+              <Photo index={0} photos={[{ src: product.owner_photo, alt: product.product_name }]} className="block w-full" imgClass="aspect-square w-full rounded-sm border border-line object-cover" />
+              <figcaption className="mt-1 text-xs text-ink-faint">{t("prod.owner.photo")}</figcaption>
+            </figure>
+          )}
           {logoPath ? (
-            <BrandLogo brandName={product.brand_name} size={132} maxWidth={260} allowTallerThanSize plain />
+            <BrandLogo brandName={product.brand_name} size={product.owner_photo ? 72 : 132} maxWidth={260} allowTallerThanSize plain />
           ) : (
             <span className="font-display text-2xl font-semibold text-ink leading-snug">{product.brand_name}</span>
           )}
@@ -478,6 +486,13 @@ export default async function ProductDetailPage({
             <ProductRating productId={product.id} productName={product.product_name} className="shrink-0 rounded-sm border border-line bg-paper-raised px-4 py-3 max-w-md" />
           </div>
           {factsLine && <p className="text-ink-muted mt-2">{factsLine}</p>}
+          {product.provided_by_brand === 1 && (
+            <div className="mt-3 rounded-md border-2 border-matcha bg-matcha-soft px-4 py-3">
+              <p className="font-mono text-xs uppercase tracking-[0.2em] text-forest">{t("pc.byBrand")}</p>
+              {product.owner_description && <p className="mt-1.5 whitespace-pre-line text-sm leading-relaxed text-ink">{product.owner_description}</p>}
+              <p className="mt-1.5 text-xs text-ink-muted">{t("prod.owner.note")}</p>
+            </div>
+          )}
           <ShelfButtons productId={product.id} productName={product.product_name} />
           <ShippingNote brand={product.brand_name} lang={lang} />
 

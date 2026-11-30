@@ -16,6 +16,7 @@ import { AvatarFigure } from "@/components/AvatarFigure";
 import { Avatar } from "@/components/Avatar";
 import { parseDesign } from "@/lib/avatar-design";
 import { AccountTypePanel } from "@/components/AccountTypePanel";
+import { MessageSettings } from "@/components/MessageSettings";
 import { useAccountType } from "@/lib/use-account-type";
 import { AccountAvatar } from "@/components/AccountAvatar";
 import { commentPhotoUrl, COMMENT_BUCKET } from "@/components/Comments";
@@ -471,7 +472,7 @@ export function AccountClient() {
       </div>
 
       <StaffLink />
-      <AccountTypePanel />
+      <MessageSettings />
       <BusinessTools contactEmail={CONTACT_EMAIL} />
 
       <section className="border-t border-line pt-6 text-sm text-ink-muted">

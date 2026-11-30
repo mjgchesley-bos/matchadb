@@ -119,6 +119,7 @@ import { DEMO_SUPPLIER_SLUG } from "@/lib/demo-supplier-data";
 import { getSupplierOwnerData, supplierHasOwner } from "@/lib/supplier-owner-server";
 import { SupplierOwnerSections } from "@/components/SupplierOwnerSections";
 import { ClaimButton } from "@/components/ClaimButton";
+import { BusinessMessageButton } from "@/components/BusinessMessageButton";
 import { Fragment } from "react";
 import { SUPPLIER_SECTIONS, sectionOrder, type SupplierSection } from "@/lib/section-order";
 import { WholesaleOffer } from "@/components/WholesaleOffer";
@@ -212,6 +213,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
             {t("ws.slug.visit", { name: s.name })}
           </a>
           {!hasOwner && s.slug !== DEMO_SUPPLIER_SLUG && <ClaimButton kind="wholesale" id={s.slug} name={s.name} className="bg-paper-raised px-5 py-2.5" />}
+          {s.slug !== DEMO_SUPPLIER_SLUG && <BusinessMessageButton handle={`wholesale:${s.slug}`} className="px-5 py-2.5" />}
           {(s.links ?? []).map((l) => (
             <a
               key={l.url}

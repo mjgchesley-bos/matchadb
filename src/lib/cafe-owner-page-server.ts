@@ -1,9 +1,10 @@
 import { DEMO_CAFE_ID, DEMO_FILES, DEMO_PAGE, DEMO_PHOTOS, DEMO_PRODUCTS } from "./demo-cafe-data";
 import { supabaseAnon } from "@/lib/supabase-server";
+import type { PublicProduct } from "@/lib/business-products";
 import type { OwnerMenuFile, OwnerPage, OwnerPhoto } from "@/lib/cafe-owner-page";
 
 // What a café's verified owner has put on its page (public read; supabase/cafe_pages.sql). Null when the café has no owner page (or the tables are not set up yet).
-export type OwnerProduct = { id: string; name: string; description: string; price: string; url: string | null };
+export type OwnerProduct = PublicProduct;
 export type OwnerData = { page: OwnerPage; photos: OwnerPhoto[]; files: OwnerMenuFile[]; products: OwnerProduct[] };
 // True when an account owns the café (supabase/cafe_has_owner.sql). False until that has been run, so the page falls back to "has an owner page".
 export async function cafeHasOwner(cafeId: string): Promise<boolean> {
