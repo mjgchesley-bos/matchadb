@@ -1,10 +1,10 @@
 "use client";
 
 import Link from "@/i18n/Link";
-import { useEffect, useState } from "react";
+import { useContext, useEffect, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
 import { FeedbackButton } from "@/components/FeedbackButton";
-import { useSb } from "@/lib/demo";
+import { DemoCtx, useSb } from "@/lib/demo";
 import { ProductsPanel, type Product } from "@/components/ProductsPanel";
 import { OK_IMAGE, shrinkImage } from "@/lib/image-upload";
 
@@ -15,6 +15,7 @@ import { bannerUrl } from "@/lib/business";
 // (Needs supabase/business_profiles.sql; the panel stays quiet until it has been run.)
 export function BusinessTools({ contactEmail, onBanner, onProducts }: { contactEmail: string; onBanner?: (path: string | null) => void; onProducts?: (p: Product[]) => void }) {
   const supabase = useSb();
+  const demo = useContext(DemoCtx);
   const { user } = useAuth();
   const uid = user?.id ?? null;
   const [type, setType] = useState<string | null>(null);
@@ -72,7 +73,7 @@ export function BusinessTools({ contactEmail, onBanner, onProducts }: { contactE
       <section className="rounded-md border-2 border-matcha bg-gradient-to-br from-matcha-soft to-paper-raised p-5 shadow-sm sm:p-6" aria-labelledby="biz-tools-h">
         <h2 id="biz-tools-h" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Your café page</h2>
         <p className="mt-2 max-w-2xl text-sm text-ink-muted">Everything you can change (cover photo, story, hours, menu, photos, links and the products you sell) is on one page.</p>
-        <Link href="/business" className="mt-4 inline-block rounded-full bg-matcha px-5 py-2 text-sm font-medium text-paper hover:bg-forest">Edit your café page</Link>
+        <Link href={demo ? "/admin/demo-cafe/edit" : "/business"} className="mt-4 inline-block rounded-full bg-matcha px-5 py-2 text-sm font-medium text-paper hover:bg-forest">Edit your café page</Link>
       </section>
     );
   }

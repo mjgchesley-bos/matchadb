@@ -1,3 +1,4 @@
+import { DEMO_CAFE_REC, DEMO_SLUG } from "./demo-cafe-data";
 import fs from "node:fs";
 import path from "node:path";
 import { cafeFileKey, cafeSlug, parseCafeSlug, type Cafe, type CafeSlim } from "./cafe-types";
@@ -26,6 +27,7 @@ export function getCafesInFile(key: string): Cafe[] {
 }
 
 export function getCafeBySlug(slug: string): Cafe | null {
+  if (slug === DEMO_SLUG) return DEMO_CAFE_REC;   // staff demo of the owner experience; never listed anywhere
   const p = parseCafeSlug(slug);
   if (!p) return null;
   return getCafesInFile(p.key).find((c) => c.id === p.id) ?? null;

@@ -1,3 +1,4 @@
+import { DEMO_CAFE_ID, DEMO_FILES, DEMO_PAGE, DEMO_PHOTOS, DEMO_PRODUCTS } from "./demo-cafe-data";
 import { supabaseAnon } from "@/lib/supabase-server";
 import type { OwnerMenuFile, OwnerPage, OwnerPhoto } from "@/lib/cafe-owner-page";
 
@@ -6,6 +7,7 @@ export type OwnerProduct = { id: string; name: string; description: string; pric
 export type OwnerData = { page: OwnerPage; photos: OwnerPhoto[]; files: OwnerMenuFile[]; products: OwnerProduct[] };
 // True when an account owns the café (supabase/cafe_has_owner.sql). False until that has been run, so the page falls back to "has an owner page".
 export async function cafeHasOwner(cafeId: string): Promise<boolean> {
+  if (cafeId === DEMO_CAFE_ID) return true;
   try {
     const { data, error } = await supabaseAnon().rpc("cafe_has_owner", { p_cafe_id: cafeId });
     return !error && data === true;
@@ -14,6 +16,7 @@ export async function cafeHasOwner(cafeId: string): Promise<boolean> {
   }
 }
 export async function getOwnerData(cafeId: string): Promise<OwnerData | null> {
+  if (cafeId === DEMO_CAFE_ID) return { page: DEMO_PAGE, photos: DEMO_PHOTOS, files: DEMO_FILES, products: DEMO_PRODUCTS };
   try {
     const sb = supabaseAnon();
     const { data: page, error } = await sb.from("cafe_pages").select("*").eq("cafe_id", cafeId).maybeSingle();

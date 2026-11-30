@@ -8,6 +8,7 @@ import { CafeMenuManager } from "@/components/CafeMenuManager";
 import { JsonLd } from "@/components/JsonLd";
 import { ProductRating } from "@/components/ProductRating";
 import { cityPath, citySlug, MIN_CAFES_FOR_CITY_PAGE, getPlaceIndex } from "@/lib/cafe-places";
+import { DEMO_CAFE_ID } from "@/lib/demo-cafe-data";
 import { chainSiblings, getCafeBySlug, nearbyCafes, redirectedCafeSlug } from "@/lib/cafes";
 import { countryName, cafeSlug, directionsUrl, formatPlace } from "@/lib/cafe-types";
 import { getCafeProfile, getCafeExtras, isTakeHome } from "@/lib/cafe-profiles";
@@ -65,7 +66,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     }
   }
   const alternates = pageAlternates(lang, `/cafes/${cafeSlug(c)}`);
-  return { title, description, alternates, openGraph: { title, description, url: alternates.canonical } };
+  return { title, description, alternates, openGraph: { title, description, url: alternates.canonical }, ...(c.id === DEMO_CAFE_ID ? { robots: { index: false, follow: false } } : {}) };
 }
 
 export default async function CafePage({ params }: { params: Promise<Params> }) {
@@ -137,6 +138,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
         }}
       />
 
+      {c.id === DEMO_CAFE_ID && <p className="mb-3 rounded-sm border-2 border-gold bg-gold-soft px-4 py-2 text-sm text-ink">Demo page: a made-up café that MatchaDB staff use to preview what a café owner&apos;s page looks like. It is not a real business.</p>}
       <nav aria-label={t("prod.crumb.aria")} className="text-sm text-ink-faint">
         <Link href="/matcha-map" className="hover:text-ink-muted">
           {t("cafe.crumb")}

@@ -4,23 +4,22 @@ import Link from "@/i18n/Link";
 import { useEffect, useMemo, useState } from "react";
 import type { User } from "@supabase/supabase-js";
 import { AuthContext, useAuth } from "@/components/AuthProvider";
+import { AccountClient } from "@/components/AccountClient";
 import { CafePageEditor } from "@/components/CafePageEditor";
-import { OwnerCafeSections } from "@/components/OwnerCafeSections";
 import { DemoCtx, resetDemo } from "@/lib/demo";
-import { accentStyle, type OwnerMenuFile, type OwnerPage, type OwnerPhoto } from "@/lib/cafe-owner-page";
+import { DEMO_SLUG } from "@/lib/demo-cafe-data";
 import { supabase } from "@/lib/supabase";
 
-// Staff-only: "log in" as a made-up café owner. The real owner screens (My account business box, café page editor) run on an in-memory fake database
-// (src/lib/demo.tsx), so every button works but nothing is saved, no account exists and the café is not on the map. Reload or "Start over" resets it.
-type Snap = { name: string; page: OwnerPage; photos: OwnerPhoto[]; files: OwnerMenuFile[]; products: { id: string; name: string; description: string; price: string; url: string | null }[] };
-const panel = "rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm sm:p-6";
-const head = "font-mono text-xs uppercase tracking-[0.2em] text-forest";
-
-export function DemoCafeClient() {
+// Staff-only: "log in" as a made-up café owner and use the REAL owner screens, page for page:
+//   /admin/demo-cafe        = the owner's My account page (with the "Your café page" box),
+//   /admin/demo-cafe/edit   = the owner's café page editor (identical to /business),
+//   /cafes/<demo slug>      = the owner's public page, rendered by the real café page.
+// The screens run on an in-memory fake database (src/lib/demo.tsx): every button works but nothing is saved, no account exists and the café is not on the map.
+// Edits survive moving between these pages and are reset by "Start over" or a reload. The public page always shows the starting demo content.
+export function DemoCafeClient({ view }: { view: "account" | "edit" }) {
   const real = useAuth();
   const [staff, setStaff] = useState<boolean | null>(null);
   const [run, setRun] = useState(0);
-  const [snap, setSnap] = useState<Snap | null>(null);
 
   useEffect(() => {
     if (!real.user) return setStaff(real.ready ? false : null);
@@ -44,44 +43,35 @@ export function DemoCafeClient() {
     );
 
   return (
-    <main className="mx-auto w-full max-w-4xl flex-1 px-4 py-6 sm:px-6 sm:py-10">
-      <header className="rounded-md border-2 border-matcha bg-gradient-to-br from-matcha-soft to-paper-raised p-5 shadow-sm sm:p-8">
-        <p className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Demo · signed in as a café owner</p>
-        <h1 className="mt-1 font-display text-3xl font-semibold leading-tight text-ink sm:text-4xl">The Demo Matcha House</h1>
-        <p className="mt-3 max-w-2xl text-ink-muted">
-          This is exactly what a café owner sees: one page with everything they can edit. Every button works, but it is a pretend café: nothing is saved to the database, it is not on the map and no
-          account exists. Reloading the page puts everything back.
-        </p>
-        <div className="mt-4 flex flex-wrap gap-3 text-sm">
-          <button type="button" onClick={() => { resetDemo(); setSnap(null); setRun((n) => n + 1); }} className="rounded-full border border-matcha px-4 py-1.5 font-medium text-matcha hover:bg-matcha-soft">Start over</button>
-          <Link href="/admin" className="rounded-full border border-line-strong px-4 py-1.5 text-ink-muted hover:bg-paper">Back to the dashboard</Link>
+    <>
+      <div className="border-b-2 border-gold bg-gold-soft px-4 py-2 text-sm text-ink sm:px-6">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-4 gap-y-1">
+          <span className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Staff demo · you are The Demo Matcha House&rsquo;s owner · nothing is saved</span>
+          <Link href="/admin/demo-cafe" className="underline hover:text-forest">My account</Link>
+          <Link href="/admin/demo-cafe/edit" className="underline hover:text-forest">Edit café page</Link>
+          <Link href={`/cafes/${DEMO_SLUG}`} className="underline hover:text-forest">View public page</Link>
+          <button type="button" onClick={() => { resetDemo(); setRun((n) => n + 1); }} className="underline hover:text-forest">Start over</button>
+          <Link href="/admin" className="ml-auto underline hover:text-forest">Back to the dashboard</Link>
         </div>
-      </header>
-
+      </div>
       <AuthContext.Provider value={fake}>
         <DemoCtx.Provider value="cafe">
-          <div key={run} className="mt-6 flex flex-col gap-8">
-            <CafePageEditor onState={setSnap} />
-
-            {snap && (
-              <section id="visitor-preview" aria-labelledby="d3" style={accentStyle(snap.page.accent)} className="scroll-mt-4">
-                <h2 id="d3" className={`${head} mb-3`}>{snap.name}&rsquo;s public page (what visitors see; updates as you edit)</h2>
-                <div className={panel}>
-                  {snap.page.announcement && <p className="mb-4 rounded-sm border-2 border-matcha bg-matcha-soft px-4 py-2 text-sm text-forest">{snap.page.announcement}</p>}
-                  <p className="font-display text-2xl font-semibold text-ink">{snap.name}</p>
-                  {snap.page.tagline && <p className="mt-1 text-ink-muted">{snap.page.tagline}</p>}
-                  <dl className="mt-4 grid gap-2 text-sm sm:grid-cols-2">
-                    {Object.entries(snap.page.hours).map(([d, h]) => (
-                      <div key={d} className="flex justify-between rounded-sm border border-line px-3 py-1.5"><dt className="capitalize text-ink-muted">{d}</dt><dd className="text-ink">{h}</dd></div>
-                    ))}
-                  </dl>
+          <div key={run} className="flex flex-1 flex-col">
+            {view === "account" ? (
+              <AccountClient />
+            ) : (
+              <main className="mx-auto w-full max-w-4xl flex-1 px-6 py-10">
+                <p className="mb-2 font-mono text-xs uppercase tracking-[0.2em] text-forest">For café owners</p>
+                <h1 className="font-display text-3xl font-semibold text-ink sm:text-4xl">Your café page</h1>
+                <p className="mt-3 max-w-2xl text-ink-muted">Make your page your own: a cover photo, your story, hours, menu, photos, every social link and the products you sell. It&apos;s live the moment you save.</p>
+                <div className="mt-8">
+                  <CafePageEditor />
                 </div>
-                <OwnerCafeSections name={snap.name} page={snap.page} photos={snap.photos} files={snap.files} products={snap.products} />
-              </section>
+              </main>
             )}
           </div>
         </DemoCtx.Provider>
       </AuthContext.Provider>
-    </main>
+    </>
   );
 }

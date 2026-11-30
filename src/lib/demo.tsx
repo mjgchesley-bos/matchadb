@@ -3,12 +3,13 @@
 import { createContext, useContext } from "react";
 import { supabase } from "@/lib/supabase";
 import { demoMedia } from "@/lib/demo-media";
+import { DEMO_CAFE_ID, DEMO_FILES, DEMO_PAGE, DEMO_PHOTOS, DEMO_PRODUCTS, DEMO_SLUG } from "@/lib/demo-cafe-data";
 
 // Demo mode for the staff dashboard: the real café-owner screens run against an in-memory fake of the few database calls they make, so a staff member
 // can try every button without creating an account or touching real data. Nothing here is sent anywhere; a reload resets it.
 export type DemoKind = "cafe" | "wholesale";
 export const DemoCtx = createContext<DemoKind | false>(false);
-export const DEMO_CAFE = { id: "demo-cafe", name: "The Demo Matcha House", city: "Nowhere", slug: "demo" };
+export const DEMO_CAFE = { id: DEMO_CAFE_ID, name: "The Demo Matcha House", city: "Nowhere", slug: DEMO_SLUG };
 
 // What "Fill in from public info" returns in the demo (a real café gets this from its own website).
 export const DEMO_SUGGESTIONS = {
@@ -37,26 +38,15 @@ function seed(kind: DemoKind): Record<string, Row[]> {
   return {
     cafe_owners: [{ cafe_id: DEMO_CAFE.id }],
     profiles: [{ id: "demo-owner", account_type: "cafe_owner", banner_path: null }],
-    cafe_pages: [{
-      cafe_id: DEMO_CAFE.id, tagline: "Ceremonial matcha, whisked to order", accent: "pink",
-      bio: "We are a tiny, made-up matcha bar that exists only to show café owners what their page can do. Everything on this screen is editable and nothing is saved anywhere.",
-      matcha_info: "Ceremonial grade from Uji, Kyoto, stone-ground and whisked to order", announcement: "Demo special: iced strawberry matcha, two for one on Fridays.",
-      cover_path: null, hours: { mon: "8am to 4pm", tue: "8am to 4pm", wed: "8am to 4pm", thu: "8am to 6pm", fri: "8am to 6pm", sat: "9am to 6pm", sun: "Closed" },
-      phone: "(555) 010-0199", public_email: "hello@demomatchahouse.example", website_url: "https://example.com", order_url: null, reservation_url: null,
-      links: { instagram: "https://instagram.com/demomatchahouse" }, amenities: [],
-    }],
-    cafe_photos: [],
-    cafe_menu_files: [],
+    cafe_pages: [{ ...DEMO_PAGE }],
+    cafe_photos: DEMO_PHOTOS.map((p) => ({ ...p, cafe_id: DEMO_CAFE.id })),
+    cafe_menu_files: DEMO_FILES.map((f) => ({ ...f, cafe_id: DEMO_CAFE.id })),
     cafe_menu_items: [
       { id: 1, cafe_id: DEMO_CAFE.id, name: "Ceremonial matcha, hot", price: "$6", description: "Whisked to order, 4 g of first-flush Uji matcha", is_matcha: true },
       { id: 2, cafe_id: DEMO_CAFE.id, name: "Iced strawberry matcha latte", price: "$7.50", description: "House strawberry purée, oat milk", is_matcha: true },
       { id: 3, cafe_id: DEMO_CAFE.id, name: "Hojicha latte", price: "$6", description: null, is_matcha: false },
     ],
-    business_products: [
-      { id: "p1", user_id: "demo-owner", name: "House ceremonial matcha, 30 g tin", description: "The matcha we serve at the bar, packed in a light-proof tin.", price: "$28 / 30 g", url: "https://example.com/matcha" },
-      { id: "p2", user_id: "demo-owner", name: "Bamboo whisk and scoop set", description: "Hand-carved chasen with a matching chashaku.", price: "$22", url: null },
-      { id: "p3", user_id: "demo-owner", name: "Gift box: tin, whisk, bowl", description: "Everything to make a first bowl at home.", price: "$64", url: "https://example.com/gift" },
-    ],
+    business_products: DEMO_PRODUCTS.map((p) => ({ ...p, user_id: "demo-owner" })),
     account_requests: [],
   };
 }
@@ -75,10 +65,11 @@ class Q {
   update(v: Row) { this.op = "update"; this.payload = v; return this; }
   delete() { this.op = "delete"; return this; }
   eq(c: string, v: unknown) { this.filters.push([c, v]); return this; }
-  order(c: string) { this.orderBy = c; return this; }
+  neq(c: string, v: unknown) { this.filters.push([c, { not: v }]); return this; }
+  order(c: string, _o?: { ascending?: boolean }) { this.orderBy = c; return this; }
   single() { this.one = "single"; return this; }
   maybeSingle() { this.one = "maybe"; return this; }
-  private match(r: Row) { return this.filters.every(([c, v]) => r[c] === v); }
+  private match(r: Row) { return this.filters.every(([c, v]) => (v && typeof v === "object" && "not" in (v as object) ? r[c] !== (v as { not: unknown }).not : r[c] === v)); }
   private run(): Result {
     const rows = (this.db[this.table] ??= []);
     const limits: Record<string, number> = { cafe_photos: 16, cafe_menu_files: 6, business_products: 60 };
@@ -122,6 +113,7 @@ function makeDemoClient(kind: DemoKind) {
       }),
     },
     auth: { getSession: async () => ({ data: { session: null } }) },
+    rpc: async () => ({ data: null, error: null }),
   };
 }
 

@@ -265,7 +265,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
     <div style={accentStyle(page.accent)} className="flex flex-col gap-6">
       <div className="flex flex-col gap-3">
         {(cafe.slug || demo) && (
-          <Link href={demo ? "#visitor-preview" : `/cafes/${cafe.slug}`} className="w-full rounded-full bg-matcha px-6 py-3 text-center text-base font-medium text-paper shadow-sm hover:bg-forest sm:w-auto sm:self-start">
+          <Link href={`/cafes/${cafe.slug}`} className="w-full rounded-full bg-matcha px-6 py-3 text-center text-base font-medium text-paper shadow-sm hover:bg-forest sm:w-auto sm:self-start">
             View {cafe.name}&rsquo;s page
           </Link>
         )}
