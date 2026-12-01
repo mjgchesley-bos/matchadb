@@ -492,6 +492,28 @@ def _idkeep():
     for c in cafes: c.pop("_kept_id", None)
     return n
 print("listed cafés that kept their id through a source id change:", _idkeep())
+# ADD GATE (owner standard 2026-11-18: "only add venues we can see serve matcha"). A venue that has never been on the published map and has no
+# audit decision is added only when its own site shows a matcha DRINK (add_gate.classify == definitive-drink). Everything else waits in
+# held_new_venues.json: nothing is removed, and a held venue is added by itself as soon as a later read of its site shows a drink.
+# Hand-reviewed leads (name / reported / owner / audit), member-rated cafés and already-listed cafés are not gated.
+import add_gate as _AG
+def _gate():
+    _pub_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "data", "cafes")
+    pub = set()
+    for _f in _glob.glob(os.path.join(_pub_dir, "*.json")):
+        try: pub |= {x["id"] for x in json.load(open(_f, encoding="utf-8"))}
+        except Exception: pass
+    if len(pub) < 1000: return cafes, []            # no published map to compare with (fresh checkout): do not gate
+    keep, held = [], []
+    for c in cafes:
+        if c["id"] in pub or c["id"] in _LEDGER or c.get("via") or c["id"] in _MEMBER or c["id"] in _LEADIDS: keep.append(c); continue
+        t, q = _AG.classify([x for e in (c.get("ev") or []) for x in (e.get("s") or [])])
+        if t == "definitive-drink": keep.append(c)
+        else: held.append({"id": c["id"], "name": c["name"], "cc": c["cc"], "city": c.get("city"), "tier": t, "url": c.get("url"), "ev": (c.get("ev") or [{}])[0].get("u"), "quote": (q or "")[:200]})
+    return keep, held
+cafes, _held = _gate()
+json.dump(_held, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "held_new_venues.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+print("add gate: new venues held for lack of a matcha drink on their own site:", len(_held), dict(collections.Counter(h["tier"] for h in _held)))
 # Confirmed chain brands (chain_brands.json): 25+ outlets, dropped whichever source supplies them, so a chain removed once cannot return outlet by outlet.
 # Kept: brands the owner selected (select_chains.json hosts), owner-claimed leads, and any café a member rated or saved.
 try: _CB = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "chain_brands.json"), encoding="utf-8"))["brands"]
