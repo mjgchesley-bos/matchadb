@@ -32,3 +32,18 @@ export async function getOwnerData(cafeId: string): Promise<OwnerData | null> {
     return null;
   }
 }
+
+// How long the public page of a café that has an owner may be served from cache. Hosting keeps a cached page for as long as the page says
+// (a day for ordinary café pages) and cannot be told to drop it early, so an owner's edits used to take up to a day to show.
+// One cached read with a short lifetime lowers the whole page's lifetime to match; only pages with an owner pay for the extra renders.
+export const OWNED_PAGE_SECONDS = 300;
+const SB_URL = process.env.NEXT_PUBLIC_SUPABASE_URL || "https://gropvtwigbddfikcujhz.supabase.co";
+const SB_KEY = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || "sb_publishable_dnmAgCJBuiLfaLYCOmv25w_AMkQd0dS";
+export async function ownedPageFreshness(cafeId: string): Promise<void> {
+  if (cafeId === DEMO_CAFE_ID) return;
+  try {
+    await fetch(`${SB_URL}/rest/v1/cafe_pages?select=cafe_id&cafe_id=eq.${encodeURIComponent(cafeId)}`, { headers: { apikey: SB_KEY }, next: { revalidate: OWNED_PAGE_SECONDS } });
+  } catch {
+    // the page still renders; it just keeps the standard cache lifetime
+  }
+}

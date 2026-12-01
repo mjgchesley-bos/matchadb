@@ -167,7 +167,7 @@ async function check({ host, url }) {
   const cand = [];
   for (const l of links(home.body, base)) {
     if (/\.pdf(\?|$)/i.test(l.url) && MENU_RE.test(l.url + " " + l.text)) { pdf ??= l.url; continue; }
-    if (PLATFORMS.test(l.url) && !platform) platform = l.url;
+    if (PLATFORMS.test(l.url) && !platform && !/gift-?cards?|rewards|sign-?up|loyalty/i.test(l.url.split("?")[0])) platform = l.url;  // an ordering page, not a gift-card / rewards / sign-up link
     if (SKIP_URL.test(l.url)) continue;
     let path; try { path = safeDecode(new URL(l.url).pathname); } catch { continue; }
     const ok = (sameHost(l.url) || PLATFORMS.test(l.url)) && (MENU_RE.test(l.text) || MENU_PATH.test(path));

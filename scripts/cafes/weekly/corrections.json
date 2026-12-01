@@ -2741,6 +2741,28 @@
    },
    "why": "tidy ALL-CAPS address and town from place data",
    "at": "2026-11-30"
+  },
+  "9ca6dcf505": {
+   "set": {
+    "address": "302 Colonades Way, Ste 109",
+    "url": "https://www.pineapplesol.com/matcha",
+    "menu": "https://www.pineapplesol.com/menus",
+    "platform": "https://order.toasttab.com/online/pineapplesol",
+    "ev": [
+     {
+      "u": "https://www.pineapplesol.com/matcha",
+      "k": "menu",
+      "st": 3,
+      "n": 1,
+      "s": [
+       "Matcha Latte $6.95 / $7.95 Our classic ceremonial-grade organic matcha, hot or iced."
+      ]
+     }
+    ],
+    "checked": "2026-11-30"
+   },
+   "why": "Owner (claimed listing, business-domain email 2026-11-30) asked for 'Ste 109' and the right website / menu / ordering links; each confirmed on the cafe's own site: address in its footer, /matcha and /menus pages live, order.toasttab.com/online/pineapplesol is its 'Order' link. Old links were its lunch page and a Toast rewards sign-up.",
+   "at": "2026-11-30"
   }
  }
 }

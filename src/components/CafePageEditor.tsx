@@ -133,7 +133,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
       const { error } = await supabase().from("cafe_pages").upsert({ cafe_id: cafe.id, section_order: next }, { onConflict: "cafe_id" });
       if (error) return setMsg("The new order didn't save. Please try again.");
       await revalidate();
-      setMsg(dirty ? "Order saved. You still have unsaved changes." : "Order saved. Your page is live.");
+      setMsg(dirty ? "Order saved. You still have unsaved changes." : "Order saved. Your public page updates within about 5 minutes.");
     });
   };
 
@@ -161,7 +161,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
     await revalidate();
     setBusy(false);
     setDirty(false);
-    setMsg("Saved. Your page is live.");
+    setMsg("Saved. Your public page updates within about 5 minutes.");
   };
 
   const upload = async (file: File, kind: "image" | "pdf"): Promise<string | null> => {
@@ -211,7 +211,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
       setPage({ ...page, logo_path: path });
       if (old) await supabase().storage.from("cafe-media").remove([old]).catch(() => {});
       await revalidate();
-      setMsg("Logo saved. It now shows next to your name.");
+      setMsg("Logo saved. It shows next to your name on your public page within about 5 minutes.");
     } catch {
       setMsg("The logo didn't save. Try a smaller picture, or a JPEG or PNG.");
     }

@@ -20,7 +20,7 @@ import { CAFE_SECTIONS, sectionOrder, type CafeSection } from "@/lib/section-ord
 import { getCafeProfile, getCafeExtras, isTakeHome } from "@/lib/cafe-profiles";
 import { MiniMap } from "@/components/MiniMap";
 import { OwnerCafeSections } from "@/components/OwnerCafeSections";
-import { cafeHasOwner, getOwnerData } from "@/lib/cafe-owner-page-server";
+import { cafeHasOwner, getOwnerData, ownedPageFreshness } from "@/lib/cafe-owner-page-server";
 import { accentStyle, cafeMediaUrl, DAYS } from "@/lib/cafe-owner-page";
 import { SocialIcons } from "@/components/SocialIcons";
 import { matchaItem } from "@/lib/cafe-snippet";
@@ -101,6 +101,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   const profile = getCafeProfile(c.id);
   const owner = await getOwnerData(c.id);  // set when the verified owner has customised the page
   const claimed = !!owner || (await cafeHasOwner(c.id));  // an account already owns this café: no "claim" prompt
+  if (claimed) await ownedPageFreshness(c.id);  // an owner edits this page: keep its cached copy for minutes, not a day
   const link = "text-matcha hover:text-forest underline";
   // The café's other pages and handles (Instagram, Yelp, TikTok...): every source host that is not its own website.
   const ownHost = c.url ? hostOf(c.url) : "";
@@ -119,7 +120,8 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   const isHub = (u: string | null | undefined) => !!u && HUBS.test(hostOf(u));
   const hubUrl = [c.url, ...c.ev.map((e) => e.u), ...(profile?.links ?? []).map((l) => l.url)].find((u) => isHub(u)) ?? null;
   if (hubUrl) socialLinks.linkinbio = hubUrl;
-  const siteUrl = c.url && !isHub(c.url) ? c.url : null;
+  // The owner's own website and ordering links replace the ones we found by crawling; they never sit side by side.
+  const siteUrl = owner?.page.website_url || (c.url && !isHub(c.url) ? c.url : null);
   for (const [k, v] of Object.entries(owner?.page.links ?? {})) socialLinks[k] = v;
   if (owner?.page.website_url) socialLinks.website = owner.page.website_url;
   const phone = visiblePhone(owner?.page.phone) ?? publishedPhone(c.id, c.phone) ?? publishedPhone(c.id, extra?.phone);
@@ -203,7 +205,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
                   {t("cafe.fullMenu")}
                 </a>
               )}
-              {c.platform && (
+              {c.platform && !owner?.page.order_url && (
                 <a href={c.platform} target="_blank" rel="noopener noreferrer" className="self-center text-matcha hover:text-forest underline">
                   {t("cafe.order")}
                 </a>
