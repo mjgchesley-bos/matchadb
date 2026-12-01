@@ -306,6 +306,22 @@
    ],
    "outlets": "100+",
    "src": "chain check 2026-11-30: dessert chain"
+  },
+  {
+   "name": "Yaya Tea",
+   "pre": [
+    "yayatea"
+   ],
+   "outlets": "25+",
+   "src": "NYC audit and whole-map sweep (2026-11): chain with 25+ outlets; an outlet returned under a new id in the 2026-11-29 place refresh"
+  },
+  {
+   "name": "T-Swirl Crêpe",
+   "pre": [
+    "tswirlcrepe"
+   ],
+   "outlets": "25+",
+   "src": "NYC audit: chain with 25+ outlets; returned under a new id in the 2026-11-29 place refresh"
   }
  ],
  "checked_under_25": [

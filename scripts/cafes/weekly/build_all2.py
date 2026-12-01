@@ -223,6 +223,18 @@ try: SELECT_HOSTS = {h.lower() for b in json.load(open(os.path.join(os.path.dirn
 except Exception: SELECT_HOSTS = set()
 print("select chains:", sorted(SELECT_HOSTS))
 SITE_OVERRIDES = {"fsq6a36b1e826853143d41f3bfe": "https://www.matchariacafe.com/"}      # Matcharia (Malta): Foursquare has no website; menu verified by hand
+_PUBURL = {}
+for _f in _glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "data", "cafes", "*.json")):
+    try:
+        for _x in json.load(open(_f, encoding="utf-8")):
+            if _x.get("url") and not _x.get("via"): _PUBURL[_x["id"]] = _x["url"]
+    except Exception: pass
+# ids that already have a row whose own website shows matcha: the fallback below is only for venues that would otherwise have no evidence at all
+_HAS_EV = set()
+for _r in rows:
+    if _r[10]:
+        _rr0 = res.get(host_of(_r[10]))
+        if _rr0 and _rr0.get("status") == "ok" and _rr0.get("matcha"): _HAS_EV.add(_r[0].replace("-", "")[:10])
 for (id_, name, cat, cc, address, city, state, zip_, lat, lng, website, phone, conf, wd, nm) in rows:
     website = SITE_OVERRIDES.get(id_, website)
     if cat == "internet_cafe": continue
@@ -244,6 +256,14 @@ for (id_, name, cat, cc, address, city, state, zip_, lat, lng, website, phone, c
     if h and not _sel and (h in CHAIN_HOSTS or _chain_key(name, city) in NAME_CHAINS): stats['name_chain'] += 1; continue   # same name at 25+ outlets with few websites = a chain
     if not_a_cafe(name, cat, h): stats['not_a_cafe'] += 1; continue      # shops, agencies, studios and convenience chains that are not cafes
     r = res.get(h) if h else None
+    if not (r and r.get("status") == "ok" and r.get("matcha")):
+        # The place source dropped or changed this venue's website (2026-11-29 refresh: 335 listed cafés would have lost their own-menu evidence
+        # and left the map for that reason alone). A listed café keeps the website it was verified on while that site still shows matcha.
+        _pu = _PUBURL.get(id_.replace("-", "")[:10]) if id_.replace("-", "")[:10] not in _HAS_EV else None
+        _ph = host_of(_pu) if _pu else None
+        _pr = res.get(_ph) if _ph else None
+        if _pr and _pr.get("status") == "ok" and _pr.get("matcha") and host_rows[_ph] < 25 and _ph not in CHAIN_HOSTS:
+            h, r, website = _ph, _pr, _pu; stats["kept the website it was verified on"] += 1
     ev = evidence(r) if r and r.get("status") == "ok" and r.get("matcha") else []
     via = None
     if not ev:
@@ -395,13 +415,38 @@ _ls.sync()
 _LEDGER_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "audit_ledger.json")
 _LEDGER = json.load(open(_LEDGER_FILE, encoding="utf-8")).get("decisions", {}) if os.path.exists(_LEDGER_FILE) else {}
 _before = len(cafes)
-EV_BAD_HOSTS = {"localcraft.app", "menupages.com", "joinoko.com", "bizsite.link", "seedsheets.com", "emmidesserts.com", "ircagroup.com", "liquidline.co.uk", "inspiration-thes.com", "thecateredaffair.com", "marriott.com"}   # evidence that is a directory/blog/supplier/hotel-group page, never the venue's own menu
+EV_BAD_HOSTS = {"altafoodcraft.com", "bigcatcoffees.com", "localcraft.app", "menupages.com", "joinoko.com", "bizsite.link", "seedsheets.com", "emmidesserts.com", "ircagroup.com", "liquidline.co.uk", "inspiration-thes.com", "thecateredaffair.com", "marriott.com"}   # evidence that is a directory/blog/supplier/hotel-group page, never the venue's own menu
 def _evhost(c):
     u = (c.get("ev") or [{}])[0].get("u", ""); h = urlparse(u).netloc.lower().replace("www.", ""); return h
 _MEMBER_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "member_cafes.json")
 _MEMBER = set(json.load(open(_MEMBER_FILE))) if os.path.exists(_MEMBER_FILE) else set()  # cafés members rated/commented/favorited: never removed by an audit
 cafes = [c for c in cafes if (c["id"] in _MEMBER or _LEDGER.get(c["id"], {}).get("d") != "REMOVE") and not (not c.get("via") and any(_evhost(c) == x or _evhost(c).endswith("." + x) for x in EV_BAD_HOSTS))]
 print("audit ledger removed", _before - len(cafes), "venues")
+# A removal follows the venue, not its id (removed_geo.json, written by removed_geo.py). Place sources re-issue ids: the 2026-11-29 place refresh
+# brought 131 audited removals back under new ids. A venue the ledger has never seen, with the same bare name within 150 m of a removed venue,
+# is that venue. Not applied to duplicate removals (the twin that stayed has the same name and spot), hand-verified leads, owner pages,
+# owner-selected chains or cafés members rated.
+try: _RGEO = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "removed_geo.json"), encoding="utf-8"))
+except Exception: _RGEO = {}
+_rgrid = collections.defaultdict(list)
+for _i, (_n, _la, _lo, _cc, _why) in _RGEO.items():
+    if len(_n) >= 4 and not re.search(r"duplicate|second copy|same venue", _why, re.I): _rgrid[(round(_la, 2), round(_lo, 2))].append((_n, _la, _lo, _i, _why))
+def _bare0(n): return re.sub(r"[\W_]+", "", "".join(ch for ch in unicodedata.normalize("NFKD", re.sub(r"[(（].*?[)）]", "", n or "")) if not unicodedata.combining(ch)).lower())
+def _removed_before(c):
+    if c["id"] in _LEDGER or c["id"] in _MEMBER or c["id"] in _LEADIDS or c.get("via") == "owner": return None
+    _h = host_of(c["url"]) if c.get("url") else ""
+    if _h and _h.lower() in SELECT_HOSTS: return None
+    k = _bare0(c["name"])
+    if len(k) < 4: return None
+    for dx in (-0.01, 0, 0.01):
+        for dy in (-0.01, 0, 0.01):
+            for n, la, lo, i, why in _rgrid.get((round(c["lat"] + dx, 2), round(c["lng"] + dy, 2)), ()):
+                if n == k and abs(la - c["lat"]) < 0.00135 and abs(lo - c["lng"]) < 0.0019: return (i, why)
+    return None
+_ret = [(c, _removed_before(c)) for c in cafes]
+_retids = {c["id"] for c, r in _ret if r}
+print("removed venues returning under a new id, dropped:", len(_retids), json.dumps([(c["name"], c.get("city"), r[0], r[1][:60]) for c, r in _ret if r][:15], ensure_ascii=False))
+cafes = [c for c in cafes if c["id"] not in _retids]
 json.dump(sorted(c["id"] for c in cafes if c["id"] not in _LEDGER), open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "unaudited_ids.json"), "w"))
 # Restaurant rule (owner, 2026-11-12): a restaurant/bar is listed only if it serves matcha TEA or LATTES (drinks), not just matcha-flavoured food, desserts or cocktails.
 # Venues already judged are in restaurant_ok.json (pass) or the ledger (removed); a restaurant not yet judged needs drink evidence in its own matcha snippets.
@@ -415,6 +460,38 @@ def _rest_ok(c):
 _b4 = len(cafes)
 cafes = [c for c in cafes if _rest_ok(c)]
 print("restaurant rule removed", _b4 - len(cafes), "venues")
+# A listed café keeps its id when its place source re-issues one (2026-11-29 refresh: 470 listed cafés would have changed id, breaking their
+# page address, their ratings and their audit record). A café on the published map that is missing from this build, with a not-yet-published
+# venue of the same name within 150 m, is that venue: it takes the published id back.
+def _idkeep():
+    _pub_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "data", "cafes")
+    pub = {}
+    for _f in _glob.glob(os.path.join(_pub_dir, "*.json")):
+        try:
+            for x in json.load(open(_f, encoding="utf-8")): pub[x["id"]] = x
+        except Exception: pass
+    if not pub: return 0
+    have = {c["id"] for c in cafes}
+    grid = collections.defaultdict(list)
+    for c in cafes:
+        if c["id"] not in pub: grid[(round(c["lat"], 2), round(c["lng"], 2))].append(c)
+    n = 0
+    for i, o in pub.items():
+        if i in have or _LEDGER.get(i, {}).get("d") == "REMOVE": continue
+        k = _bare0(o["name"])
+        if len(k) < 4: continue
+        hit = None
+        for dx in (-0.01, 0, 0.01):
+            for dy in (-0.01, 0, 0.01):
+                for c in grid.get((round(o["lat"] + dx, 2), round(o["lng"] + dy, 2)), ()):
+                    kc = _bare0(c["name"])
+                    if c.get("_kept_id") or abs(c["lat"] - o["lat"]) >= 0.00135 or abs(c["lng"] - o["lng"]) >= 0.0019: continue
+                    if kc == k or (len(k) >= 5 and len(kc) >= 5 and (k in kc or kc in k)): hit = c
+        if hit is not None and hit["id"] not in _LEADIDS:
+            hit["_kept_id"] = True; hit["id"] = i; have.add(i); n += 1
+    for c in cafes: c.pop("_kept_id", None)
+    return n
+print("listed cafés that kept their id through a source id change:", _idkeep())
 # Confirmed chain brands (chain_brands.json): 25+ outlets, dropped whichever source supplies them, so a chain removed once cannot return outlet by outlet.
 # Kept: brands the owner selected (select_chains.json hosts), owner-claimed leads, and any café a member rated or saved.
 try: _CB = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "chain_brands.json"), encoding="utf-8"))["brands"]
