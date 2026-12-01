@@ -2440,6 +2440,16 @@
 "quote": "to finish strong. Drink Size 12oz, 16oz, 20oz Related products Drinks Matcha Tea Latte *Iced | Hot $ 4.50 – $ 5.45 Price range: $4.50 through $5.45 Select"
 },
 {
+"id": "b9018f4f3a",
+"name": "The Local Place",
+"cc": "US",
+"city": "Torrance",
+"tier": "mention",
+"url": "http://www.thelocalplace.com/",
+"ev": "https://www.toasttab.com/king-s-hawaiian-the-local-place-master-western",
+"quote": ", fluffy, and uniquely chewy best selling donut. $3.50 MOCHI DONUT || Matcha Matcha flavored white chocolate with drizzles of white chocolate tops our incredibly mois"
+},
+{
 "id": "e06332e9e6",
 "name": "Valerie Confections",
 "cc": "US",
@@ -3330,6 +3340,16 @@
 "quote": "rmint bark mocha • Whipped cream & sprinkles View & Order Grinch Matcha Peppermint bark • Cold foam & sprinkles View & Order Merry Berry Energy Pomegr"
 },
 {
+"id": "fdaa99d41d",
+"name": "Caffe Medici",
+"cc": "US",
+"city": "Austin",
+"tier": "retail-only",
+"url": "http://www.caffemedici.com",
+"ev": "https://mediciroasting.com/collections/spirit-tea",
+"quote": "k View Honey Alpine (Black) 250g $88.40 Add to Cart Quick View Komei (Matcha) 1000g $325.00 Add to Cart Quick View Komei (Matcha) 50g $40.00 Add to Cart Quick V"
+},
+{
 "id": "38ac5a0cd6",
 "name": "Sightseer Coffee Bar",
 "cc": "US",
@@ -3724,10 +3744,10 @@
 "name": "Treeline Coffee Downtown",
 "cc": "US",
 "city": "Bozeman",
-"tier": "retail-only",
+"tier": "definitive-price",
 "url": "http://www.treelinecoffee.com",
-"ev": "https://treelinecoffee.com/pages/pantry",
-"quote": "Kitchen - Ginger Tea $15.00 icon-X \"Close (esc)\" Sold Out Quick view Matcha Powder $35.00 icon-X \"Close (esc)\" Quick view Tea By Treeline from $8.00 icon-X \"Cl"
+"ev": "https://treeline-coffee-roasters.square.site/s/order",
+"quote": "RTADO  $5.00  CAPPUCCINO  $5.00  LATTE  $5.25 - $6.25  MOCHA  $5.75 - $6.75  MATCHA  $5.75 - $6.75  TURMERIC  $5.50 - $7.50  CHAI  $5.75 - $6.75  MACCHIATO  $5.00  STEAMER  "
 },
 {
 "id": "18d6b4142c",
@@ -3744,10 +3764,10 @@
 "name": "Treeline Coffee Roasters",
 "cc": "US",
 "city": "Bozeman",
-"tier": "retail-only",
+"tier": "definitive-price",
 "url": "http://www.treelinecoffee.com",
-"ev": "https://treelinecoffee.com/pages/pantry",
-"quote": "Kitchen - Ginger Tea $15.00 icon-X \"Close (esc)\" Sold Out Quick view Matcha Powder $35.00 icon-X \"Close (esc)\" Quick view Tea By Treeline from $8.00 icon-X \"Cl"
+"ev": "https://treeline-coffee-roasters.square.site/s/order",
+"quote": "RTADO  $5.00  CAPPUCCINO  $5.00  LATTE  $5.25 - $6.25  MOCHA  $5.75 - $6.75  MATCHA  $5.75 - $6.75  TURMERIC  $5.50 - $7.50  CHAI  $5.75 - $6.75  MACCHIATO  $5.00  STEAMER  "
 },
 {
 "id": "40a4bba17c",
@@ -4980,6 +5000,16 @@
 "quote": "nded- one size only Summer seasonal 2026 2026 summer menu B-A-N-A-N-A matcha $8.00/16oz $8.75/24oz $9.75/32oz Made with banana milk $1 upcharge Made with salty"
 },
 {
+"id": "ba310f4447",
+"name": "Reserva Coffee Roasters",
+"cc": "US",
+"city": "McAllen",
+"tier": "definitive-price",
+"url": "http://www.reservacoffee.com",
+"ev": "https://order.toasttab.com/online/reserva",
+"quote": "gerbread Latte (ICED) House made gingerbread served as an iced latte. $5.10+ Matcha Horchata (HOT) House made horchata and organic matcha $5.50+ Matcha Horchata (ICED) House"
+},
+{
 "id": "aaa9c18e1e",
 "name": "Succulent Coffee Roasters",
 "cc": "US",
@@ -5328,6 +5358,16 @@
 "url": "http://blackwhiteroasters.com/",
 "ev": "https://www.blackwhiteroasters.com/",
 "quote": "From $16.00 USD B&W Carter Travel Cup $35.00 USD Apple Pie $14.00 USD Matcha 001 $45.00 USD Diego Bermudez - M03 From $14.00 USD Holiday Blend - 'Tis The Season"
+},
+{
+"id": "59437fdb3b",
+"name": "Reserva Coffee Roasters",
+"cc": "US",
+"city": "McAllen",
+"tier": "definitive-price",
+"url": "http://reservacoffee.com",
+"ev": "https://order.toasttab.com/online/reserva",
+"quote": "gerbread Latte (ICED) House made gingerbread served as an iced latte. $5.10+ Matcha Horchata (HOT) House made horchata and organic matcha $5.50+ Matcha Horchata (ICED) House"
 },
 {
 "id": "4abfbcff54",
@@ -9688,6 +9728,16 @@
 "url": "http://perkyshepherd.com/",
 "ev": "https://www.perkyshepherd.com/",
 "quote": "nal Drinks Thanksgiving Latte (Cranberry & White Chocolate) Apple Pie Matcha (W/ Honey Cinnamon Cold Foam) Southern Comfort Latte (Hickory Bourbon W/ Salted Pec"
+},
+{
+"id": "04671c3c6c",
+"name": "The White Magnolia Coffee Co.",
+"cc": "US",
+"city": "Myerstown",
+"tier": "definitive-drink",
+"url": "http://www.whitemagnoliacoffeeco.com/",
+"ev": "https://the-white-magnolia-coffee-co-108823.square.site/",
+"quote": "7  London Fog  Earl Grey tea + milk + housemade vanilla syrup  $5.28  Matcha Latte  matcha powder + milk + flavor of choice  $5.38 - $6.37  Loose Leaf Tea  Honeybush Mint, "
 },
 {
 "id": "a27f43066e",
@@ -14518,6 +14568,16 @@
 "url": "https://www.groundcentral.com",
 "ev": "https://groundcentral.com/products/matcha-premium-latte",
 "quote": "Organic Matcha Latte Mix, 350 g | Ground Central Skip to content Your cart is empty Continue shopp"
+},
+{
+"id": "66952a5947",
+"name": "Kona Island Coffee",
+"cc": "US",
+"city": "Sunnyvale",
+"tier": "mention",
+"url": "http://www.konaislandcoffee.com/",
+"ev": "https://kona-island-coffee.square.site/",
+"quote": "atte  Double shot of Kona espresso with milk  $6.50  Available later  Matcha Brûlée  Premium Japanese matcha layered between silky vanilla crème brûlée, served with m"
 },
 {
 "id": "2e07be2d60",
@@ -23410,6 +23470,16 @@
 "quote": "uices contain caffeine from natural energy sources such as green tea, matcha, coffee berry, and green coffee bean extract. We list all ingredients on the bottle"
 },
 {
+"id": "fsq6296814",
+"name": "Daboba",
+"cc": "US",
+"city": "San Diego",
+"tier": "definitive-drink",
+"url": "http://www.dabobakearnymesa.com",
+"ev": "https://www.clover.com/online-ordering/daboba--kearny-mesa-san-diego",
+"quote": "IT TEA SERIES DAILY SPECIALS I. THAI MILK TEA SERIES J. COFFEE SERIES CEREMONIAL MATCHA SERIES BANH MI SERIES HOT TEA SERIES CROFFLE SERIES Uncategorized B. BROWN SUGAR SERIES B"
+},
+{
 "id": "fsq4bf97ca",
 "name": "Cent' Anni Gourmet Café",
 "cc": "US",
@@ -23818,6 +23888,16 @@
 "url": "http://todosantos.online",
 "ev": "https://order.toasttab.com/online/todosantos-cafe-grill-1610-newkirk-ave",
 "quote": "ascarpone sauce and dusted with 100% cocoa powder $6.49+ Sugar Cookie Matcha Latte Made with our house made sugar cookie syrup, our house matcha & choice of milk. Topped wi"
+},
+{
+"id": "fsq6a71b31",
+"name": "Plant Shack",
+"cc": "ES",
+"city": "Palmanova",
+"tier": "mention",
+"url": "https://plantshack.com",
+"ev": "https://plant-shack-calpe.square.site/",
+"quote": "kiwi, strawberry, blueberry, chia and mint  €12.00  Green Power Bowl  Matcha, spinach, kiwi, banana, mango, oat mylk - topped with granola, kiwi, banana, blueberry, c"
 },
 {
 "id": "fsq69ef0d4",
@@ -26280,6 +26360,16 @@
 "quote": "r (Concord) Boston Cream Puff (Concord) COOKIES Chocolate Chip Cookie Matcha White Chocolate Cookie Black Sesame Cookie MUFFINS Blueberry Streusel Lemon Poppy ("
 },
 {
+"id": "fsq69fe105",
+"name": "Kona Island Coffee",
+"cc": "US",
+"city": "Mountain View",
+"tier": "mention",
+"url": "https://www.konaislandcoffee.com",
+"ev": "https://kona-island-coffee.square.site/",
+"quote": "atte  Double shot of Kona espresso with milk  $6.50  Available later  Matcha Brûlée  Premium Japanese matcha layered between silky vanilla crème brûlée, served with m"
+},
+{
 "id": "fsq5b18845",
 "name": "J.Sweets",
 "cc": "US",
@@ -27694,10 +27784,10 @@
 "name": "Treeline Roasting Room",
 "cc": "US",
 "city": "Bozeman",
-"tier": "retail-only",
+"tier": "definitive-price",
 "url": "http://www.treelinecoffee.com",
-"ev": "https://treelinecoffee.com/pages/pantry",
-"quote": "Kitchen - Ginger Tea $15.00 icon-X \"Close (esc)\" Sold Out Quick view Matcha Powder $35.00 icon-X \"Close (esc)\" Quick view Tea By Treeline from $8.00 icon-X \"Cl"
+"ev": "https://treeline-coffee-roasters.square.site/s/order",
+"quote": "RTADO  $5.00  CAPPUCCINO  $5.00  LATTE  $5.25 - $6.25  MOCHA  $5.75 - $6.75  MATCHA  $5.75 - $6.75  TURMERIC  $5.50 - $7.50  CHAI  $5.75 - $6.75  MACCHIATO  $5.00  STEAMER  "
 },
 {
 "id": "fsq69d66f2",
@@ -28878,6 +28968,16 @@
 "url": "https://queencitycollectivecoffee.com",
 "ev": "https://queencitycollectivecoffee.com/products/qc-matcha",
 "quote": "Ceremonial Matcha from Kagoshima, Japan | 30g – Queen City Collective Coffee Skip to content Yo"
+},
+{
+"id": "fsq649707f",
+"name": "LaTinto Café",
+"cc": "US",
+"city": "Denver",
+"tier": "definitive-price",
+"url": "http://www.latintocafe.com",
+"ev": "https://order.toasttab.com/online/la-tinto-cafe-1417-s-broadway",
+"quote": "enjoy the delicious combination of sweet chocolate and melted cheese. $4.00 Matcha Matcha Finely ground green tea powder made from shade-grown tea leaves, blended with your choice"
 },
 {
 "id": "fsqaec4bac",
@@ -30448,6 +30548,16 @@
 "url": "https://www.madeinwashington.com",
 "ev": "https://madeinwashington.com/collections/coffee-beverages",
 "quote": "Bean $17 ADD TO BAG | $17 Flying Bird Botanicals Golden Coconut Chai Matcha Green Tea Powder 1 review $21 ADD TO BAG | $21 Flying Bird Botanicals Lavender Mint"
+},
+{
+"id": "89ab4b2bcc",
+"name": "The Green Can",
+"cc": "US",
+"city": "Homer",
+"tier": "definitive-price",
+"url": "https://www.thekannery.com",
+"ev": "https://www.toasttab.com/thekannery",
+"quote": "$10.00 Desserts Creme Brulee $15.00 Tiramisu Mousse Cake OUT OF STOCK $15.00 Matcha Roll Cake $15.00 Ice Cream $5.00 Crustabled OUT OF STOCK $15.00 Specials Prime Rib OUT OF"
 },
 {
 "id": "0da2887c3d",
