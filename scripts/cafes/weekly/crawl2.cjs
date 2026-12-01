@@ -266,7 +266,13 @@ async function check({ host, url }) {
     while (i < todo.length) {
       const h = todo[i++];
       let r;
-      try { r = await check(h); } catch (e) { r = { host: h.host, url: h.url, status: "error", err: String(e).slice(0, 80) }; }
+      // Hard limit per site: a connection that neither answers nor closes used to hold its worker for ever, and the whole weekly refresh with it
+      // (2026-12-01: the last 3 of 258,715 sites hung for 7 hours, so nothing was built or published). After 5 minutes the site is recorded as
+      // not answering (retried next week like any time-out) and the worker moves on.
+      let limit;
+      const late = new Promise((res) => { limit = setTimeout(() => res({ host: h.host, url: h.url, at: new Date().toISOString().slice(0, 10), v: 2, status: "AbortError" }), 5 * 60 * 1000); });
+      try { r = await Promise.race([check(h), late]); } catch (e) { r = { host: h.host, url: h.url, status: "error", err: String(e).slice(0, 80) }; }
+      clearTimeout(limit);
       out.write(JSON.stringify(r) + "\n");
       fin++;
       if (r.status === "ok") ok++;
@@ -275,6 +281,6 @@ async function check({ host, url }) {
     }
   }
   await Promise.all(Array.from({ length: +conc }, worker));
-  out.end();
   console.log(`DONE ${fin} ok ${ok} matcha ${matcha}`);
+  out.end(() => process.exit(0));      // leave even if an abandoned connection is still open
 })();
