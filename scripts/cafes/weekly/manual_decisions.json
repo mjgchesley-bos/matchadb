@@ -23770,14 +23770,14 @@
   "at": "2026-11-14"
  },
  "1ee81a6651": {
-  "d": "KEEP",
-  "r": "deeper crawl found a matcha item on own pages",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "chain: One Zo Boba (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "fsq5e3f90d": {
-  "d": "KEEP",
-  "r": "deeper crawl found a matcha item on own pages",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "chain: One Zo Boba (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "a613d4b472": {
   "d": "REMOVE",
@@ -23790,9 +23790,9 @@
   "at": "2026-11-14"
  },
  "4956b53fb4": {
-  "d": "KEEP",
-  "r": "deeper crawl found a matcha item on own pages",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "chain: One Zo Boba (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "babb525a7e": {
   "d": "REMOVE",
@@ -23800,14 +23800,14 @@
   "at": "2026-11-14"
  },
  "fsq6463f2c": {
-  "d": "KEEP",
-  "r": "deeper crawl found a matcha item on own pages",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "chain: One Zo Boba (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "fsq5dc888a": {
-  "d": "KEEP",
-  "r": "deeper crawl found a matcha item on own pages",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "chain: One Zo Boba (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "34fad9ebd2": {
   "d": "REMOVE",
@@ -23820,14 +23820,14 @@
   "at": "2026-11-14"
  },
  "83b7417f94": {
-  "d": "KEEP",
-  "r": "deeper crawl found a matcha item on own pages",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "chain: One Zo Boba (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "8517e4ff86": {
-  "d": "KEEP",
-  "r": "deeper crawl found a matcha item on own pages",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "chain: One Zo Boba (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "3f901675de": {
   "d": "REMOVE",
@@ -23855,9 +23855,9 @@
   "at": "2026-11-12"
  },
  "3fe5e83aa3": {
-  "d": "KEEP",
-  "r": "deeper crawl found a matcha item on own pages",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "chain: One Zo Boba (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "475174e228": {
   "d": "KEEP",
@@ -29283,14 +29283,14 @@
   "at": "2026-11-12"
  },
  "307857b77c": {
-  "d": "KEEP",
-  "r": "second pass: Tea shop product category Matcha",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "chain: UMe Tea (~37 outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "2994c582f1": {
-  "d": "KEEP",
-  "r": "second pass: Tea shop product category Matcha",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "chain: UMe Tea (~37 outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "fsq63fab0a": {
   "d": "REMOVE",
@@ -33558,9 +33558,9 @@
   "at": "2026-11-12"
  },
  "87376514e3": {
-  "d": "KEEP",
-  "r": "second pass: Bubble tea shop offers matcha flavour",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "chain: The Whale Tea (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "3d05bdd91a": {
   "d": "REMOVE",
@@ -34992,9 +34992,9 @@
   "at": "2026-11-12"
  },
  "fsq5f9afda": {
-  "d": "KEEP",
-  "r": "NYC audit: shizuoka matcha milk tea w. crème brulee & red bean",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "24750da5ce": {
   "d": "KEEP",
@@ -36022,9 +36022,9 @@
   "at": "2026-11-13"
  },
  "76b279bd0d": {
-  "d": "KEEP",
-  "r": "NZ audit: live own-site matcha text this week; triaged for retail/chain/dessert-only",
-  "at": "2026-11-13"
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "d53826dd9a": {
   "d": "KEEP",
@@ -73244,76 +73244,49 @@
   "q": "k Ice Cream (Honey, Yuzu Peel, Yuzu Pulp), Corn Flakes Matcha Darling Ceremonial Matcha True Milk Ice Cream Matcha Honeymee Ceremonial Matcha Tru"
  },
  "02a0f97038": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "http://www.machimachi.com.au/?m=home&c=Lists&a=index&tid=69",
-  "q": "Latte with Panna Cotta BottIe I $12.8 奶酪草莓鮮奶 Machi Matcha 抹茶 Red Bean Matcha Smoothie M I/H $8.5 靜岡抹茶紅豆冰沙 Red Bean Brulee Matcha Smoothie M I"
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "ce8a703269": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "http://www.machimachi.com.au/?m=home&c=Lists&a=index&tid=69",
-  "q": "Latte with Panna Cotta BottIe I $12.8 奶酪草莓鮮奶 Machi Matcha 抹茶 Red Bean Matcha Smoothie M I/H $8.5 靜岡抹茶紅豆冰沙 Red Bean Brulee Matcha Smoothie M I"
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "c9a7d0a4e1": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "http://www.machimachi.com.au/?m=home&c=Lists&a=index&tid=69",
-  "q": "Latte with Panna Cotta BottIe I $12.8 奶酪草莓鮮奶 Machi Matcha 抹茶 Red Bean Matcha Smoothie M I/H $8.5 靜岡抹茶紅豆冰沙 Red Bean Brulee Matcha Smoothie M I"
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "e6828bbaea": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "http://www.machimachi.com.au/?m=home&c=Lists&a=index&tid=69",
-  "q": "Latte with Panna Cotta BottIe I $12.8 奶酪草莓鮮奶 Machi Matcha 抹茶 Red Bean Matcha Smoothie M I/H $8.5 靜岡抹茶紅豆冰沙 Red Bean Brulee Matcha Smoothie M I"
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "913fa0ebc5": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "http://www.machimachi.com.au/?m=home&c=Lists&a=index&tid=69",
-  "q": "Latte with Panna Cotta BottIe I $12.8 奶酪草莓鮮奶 Machi Matcha 抹茶 Red Bean Matcha Smoothie M I/H $8.5 靜岡抹茶紅豆冰沙 Red Bean Brulee Matcha Smoothie M I"
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "818d9e10df": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "http://www.machimachi.com.au/?m=home&c=Lists&a=index&tid=69",
-  "q": "Latte with Panna Cotta BottIe I $12.8 奶酪草莓鮮奶 Machi Matcha 抹茶 Red Bean Matcha Smoothie M I/H $8.5 靜岡抹茶紅豆冰沙 Red Bean Brulee Matcha Smoothie M I"
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "02e0c6f0b1": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "http://www.machimachi.com.au/?m=home&c=Lists&a=index&tid=69",
-  "q": "Latte with Panna Cotta BottIe I $12.8 奶酪草莓鮮奶 Machi Matcha 抹茶 Red Bean Matcha Smoothie M I/H $8.5 靜岡抹茶紅豆冰沙 Red Bean Brulee Matcha Smoothie M I"
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "9b0d97095f": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "http://www.machimachi.com.au/?m=home&c=Lists&a=index&tid=69",
-  "q": "Latte with Panna Cotta BottIe I $12.8 奶酪草莓鮮奶 Machi Matcha 抹茶 Red Bean Matcha Smoothie M I/H $8.5 靜岡抹茶紅豆冰沙 Red Bean Brulee Matcha Smoothie M I"
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "3dc4e71cc1": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "http://www.machimachi.com.au/?m=home&c=Lists&a=index&tid=69",
-  "q": "Latte with Panna Cotta BottIe I $12.8 奶酪草莓鮮奶 Machi Matcha 抹茶 Red Bean Matcha Smoothie M I/H $8.5 靜岡抹茶紅豆冰沙 Red Bean Brulee Matcha Smoothie M I"
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "1b58b80dde": {
   "d": "KEEP",
@@ -73628,44 +73601,29 @@
   "q": "sesamsiroop, melk, hojicha, cold foam en zwarte sesam 6.9 iced orange matcha sinaasappelsiroop, melk, matcha en cold foam 6.9 --> --> Food breakfast all day cro"
  },
  "f36f985b12": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://yifangteausa.com/menu",
-  "q": "Fruit Tea Brown Sugar Pearl Black Tea Latte Green Tea Latte Kyoto Uji Matcha Latte Oolong Tea Latte Pearl Black Tea Latte Grass Jelly Black Tea Latte Winter Mel"
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "57850c92e1": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://yifangteausa.com/menu",
-  "q": "Fruit Tea Brown Sugar Pearl Black Tea Latte Green Tea Latte Kyoto Uji Matcha Latte Oolong Tea Latte Pearl Black Tea Latte Grass Jelly Black Tea Latte Winter Mel"
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "9cf064239a": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://yifangteausa.com/menu",
-  "q": "Fruit Tea Brown Sugar Pearl Black Tea Latte Green Tea Latte Kyoto Uji Matcha Latte Oolong Tea Latte Pearl Black Tea Latte Grass Jelly Black Tea Latte Winter Mel"
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "63fd1e15d7": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://yifangteausa.com/menu",
-  "q": "Fruit Tea Brown Sugar Pearl Black Tea Latte Green Tea Latte Kyoto Uji Matcha Latte Oolong Tea Latte Pearl Black Tea Latte Grass Jelly Black Tea Latte Winter Mel"
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "4c4d1074d2": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://yifangteausa.com/menu",
-  "q": "Fruit Tea Brown Sugar Pearl Black Tea Latte Green Tea Latte Kyoto Uji Matcha Latte Oolong Tea Latte Pearl Black Tea Latte Grass Jelly Black Tea Latte Winter Mel"
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "7207d79aa5": {
   "d": "KEEP",
@@ -73780,108 +73738,69 @@
   "q": "Chocolate, chai and tea Hot Chocolate White Hot Chocolate Chai Latte Matcha Latte English Breakfast Salted Caramel Hot Chocolate Peppermint Tea Extras Coffee E"
  },
  "a7fe9062b6": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://www.wushiland-usa.com/product-list.asp",
-  "q": "Oolong Tea Macchiato MORE --> Four Season Tea Macchiato MORE --> Uji Matcha Latte Matcchiato MORE --> Latte Red Bean Black Tea Latte MORE --> Green Tea Latte M"
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "da33d12e81": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://www.wushiland-usa.com/product-list.asp",
-  "q": "Oolong Tea Macchiato MORE --> Four Season Tea Macchiato MORE --> Uji Matcha Latte Matcchiato MORE --> Latte Red Bean Black Tea Latte MORE --> Green Tea Latte M"
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "14a8551763": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://www.wushiland-usa.com/product-list.asp",
-  "q": "Oolong Tea Macchiato MORE --> Four Season Tea Macchiato MORE --> Uji Matcha Latte Matcchiato MORE --> Latte Red Bean Black Tea Latte MORE --> Green Tea Latte M"
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "bc722f8716": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://www.wushiland-usa.com/product-list.asp",
-  "q": "Oolong Tea Macchiato MORE --> Four Season Tea Macchiato MORE --> Uji Matcha Latte Matcchiato MORE --> Latte Red Bean Black Tea Latte MORE --> Green Tea Latte M"
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "c8f1dfcf8b": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://www.wushiland-usa.com/product-list.asp",
-  "q": "Oolong Tea Macchiato MORE --> Four Season Tea Macchiato MORE --> Uji Matcha Latte Matcchiato MORE --> Latte Red Bean Black Tea Latte MORE --> Green Tea Latte M"
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "adde81a053": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://www.wushiland-usa.com/product-list.asp",
-  "q": "Oolong Tea Macchiato MORE --> Four Season Tea Macchiato MORE --> Uji Matcha Latte Matcchiato MORE --> Latte Red Bean Black Tea Latte MORE --> Green Tea Latte M"
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "572b734676": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://www.wushiland-usa.com/product-list.asp",
-  "q": "Oolong Tea Macchiato MORE --> Four Season Tea Macchiato MORE --> Uji Matcha Latte Matcchiato MORE --> Latte Red Bean Black Tea Latte MORE --> Green Tea Latte M"
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "20a46789fb": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://www.wushiland-usa.com/product-list.asp",
-  "q": "Oolong Tea Macchiato MORE --> Four Season Tea Macchiato MORE --> Uji Matcha Latte Matcchiato MORE --> Latte Red Bean Black Tea Latte MORE --> Green Tea Latte M"
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "eb9e56a94b": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://www.wushiland-usa.com/product-list.asp",
-  "q": "Oolong Tea Macchiato MORE --> Four Season Tea Macchiato MORE --> Uji Matcha Latte Matcchiato MORE --> Latte Red Bean Black Tea Latte MORE --> Green Tea Latte M"
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "108c293473": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://www.wushiland-usa.com/product-list.asp",
-  "q": "Oolong Tea Macchiato MORE --> Four Season Tea Macchiato MORE --> Uji Matcha Latte Matcchiato MORE --> Latte Red Bean Black Tea Latte MORE --> Green Tea Latte M"
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "f831bf2124": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://www.wushiland-usa.com/product-list.asp",
-  "q": "Oolong Tea Macchiato MORE --> Four Season Tea Macchiato MORE --> Uji Matcha Latte Matcchiato MORE --> Latte Red Bean Black Tea Latte MORE --> Green Tea Latte M"
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "439c8a702c": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://www.wushiland-usa.com/product-list.asp",
-  "q": "Oolong Tea Macchiato MORE --> Four Season Tea Macchiato MORE --> Uji Matcha Latte Matcchiato MORE --> Latte Red Bean Black Tea Latte MORE --> Green Tea Latte M"
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "27e539c02f": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://www.wushiland-usa.com/product-list.asp",
-  "q": "Oolong Tea Macchiato MORE --> Four Season Tea Macchiato MORE --> Uji Matcha Latte Matcchiato MORE --> Latte Red Bean Black Tea Latte MORE --> Green Tea Latte M"
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "58a4b13711": {
   "d": "KEEP",
@@ -74196,244 +74115,154 @@
   "q": "e. Broccoli Cheddar Soup Creamy broccoli and cheddar soup. Strawberry Matcha French Macaron Pink macaron shells filled with a ring of matcha buttercream and str"
  },
  "761ceabd4b": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "74ab4fc180": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "49240d3fe9": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "897e374c3d": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "27d2aafa1f": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "b8f84d5652": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "cad0abcc0a": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "99be434e26": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "af7fa6261f": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "585a5073b2": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "beebf32cda": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "8aa6d68b20": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "ffc07a2510": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "cdf92fa373": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "7f68cd8b88": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "8a5b600f24": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "b7853b86d3": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "a8a78c33b2": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "12b5bf7128": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "5ceb0f183c": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "6f7c0f29f3": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "1bbe5bc70b": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "574bdbfb0c": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "a201dbdab0": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "f6f0b777e5": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "2f7172fc9d": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "a0cde6130f": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "e38ec189a8": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "1bccf38355": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "470748e359": {
-  "d": "KEEP",
-  "r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-  "at": "2026-11-19",
-  "rule": "H",
-  "ev": "https://thetosticlub.nl/",
-  "q": "langs voor een goede tosti lunch, een heerlijke barista koffie of een matcha latte. Even geen zin in brood? Dan hebben we ook acaï smoothiebowls, pancakes, gran"
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
  },
  "d5ae733ac4": {
   "d": "KEEP",
@@ -80651,6 +80480,691 @@
  "fsq4f32497": {
   "d": "REMOVE",
   "r": "chain: Blue Bottle Coffee (about 100 cafés)",
+  "at": "2026-11-30"
+ },
+ "733e514513": {
+  "d": "REMOVE",
+  "r": "chain: Hokkaido Baked Cheese Tart (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "1d396a7f7e": {
+  "d": "REMOVE",
+  "r": "chain: Hokkaido Baked Cheese Tart (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "7e66be935a": {
+  "d": "REMOVE",
+  "r": "chain: Hokkaido Baked Cheese Tart (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "bc9b2fd59d": {
+  "d": "REMOVE",
+  "r": "chain: Hokkaido Baked Cheese Tart (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "847ec7858b": {
+  "d": "REMOVE",
+  "r": "chain: Hokkaido Baked Cheese Tart (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq5a0d990": {
+  "d": "REMOVE",
+  "r": "chain: Hokkaido Baked Cheese Tart (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "8a85635317": {
+  "d": "REMOVE",
+  "r": "chain: Hokkaido Baked Cheese Tart (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "da06413cd3": {
+  "d": "REMOVE",
+  "r": "chain: Hokkaido Baked Cheese Tart (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "b028eaa067": {
+  "d": "REMOVE",
+  "r": "chain: Hokkaido Baked Cheese Tart (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "6e48c8f8c9": {
+  "d": "REMOVE",
+  "r": "chain: Hokkaido Baked Cheese Tart (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "46eeef05fa": {
+  "d": "REMOVE",
+  "r": "chain: Hokkaido Baked Cheese Tart (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "148604a78e": {
+  "d": "REMOVE",
+  "r": "chain: Hokkaido Baked Cheese Tart (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "ff868438d9": {
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "5ff31053b5": {
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "6099e3e709": {
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq626ce64": {
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq5ff833b": {
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "10d3ac341d": {
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "aa338b438f": {
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "76445bad13": {
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "9936ba41bd": {
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "8c6c92e44a": {
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "f75bc11115": {
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "906a42fb75": {
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "3733024943": {
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "a862ff8200": {
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "c2188d001b": {
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "41869e7e6e": {
+  "d": "REMOVE",
+  "r": "chain: machi machi (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "5a61a2d969": {
+  "d": "REMOVE",
+  "r": "chain: Comebuy (300+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq5855b59": {
+  "d": "REMOVE",
+  "r": "chain: Comebuy (300+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "1021c57bc8": {
+  "d": "REMOVE",
+  "r": "chain: Comebuy (300+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "8c10955d19": {
+  "d": "REMOVE",
+  "r": "chain: Comebuy (300+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "a93c192cd1": {
+  "d": "REMOVE",
+  "r": "chain: Comebuy (300+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "ea64f12f9b": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "45a6cd76f9": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "2492ebf996": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq6a756f1": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "7ac7cae6e3": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "0d66eab0bb": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "eceb5e4b14": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "4e4879bce4": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq0f8646f": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "4c6bc51eff": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq8e22ef6": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "bfb3615f85": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "2a2764eb16": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "6ac7606c94": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "53bf666ac7": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "3674a2da15": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "b32a7f3255": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq60da113": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "87b1b8aca3": {
+  "d": "REMOVE",
+  "r": "chain: Yifang Taiwan Fruit Tea (1,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "2df660f3ab": {
+  "d": "REMOVE",
+  "r": "chain: Ten Ren's Tea Time (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "842a23a4ef": {
+  "d": "REMOVE",
+  "r": "chain: Ten Ren's Tea Time (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "d942ea3164": {
+  "d": "REMOVE",
+  "r": "chain: Ten Ren's Tea Time (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "776c23f157": {
+  "d": "REMOVE",
+  "r": "chain: Ten Ren's Tea Time (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq5a78e7e": {
+  "d": "REMOVE",
+  "r": "chain: Ten Ren's Tea Time (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "30ccabbaee": {
+  "d": "REMOVE",
+  "r": "chain: Ten Ren's Tea Time (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "8b475b1170": {
+  "d": "REMOVE",
+  "r": "chain: Ten Ren's Tea Time (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "990f08ba34": {
+  "d": "REMOVE",
+  "r": "chain: Ten Ren's Tea Time (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "e8a9c1d91f": {
+  "d": "REMOVE",
+  "r": "chain: Ten Ren's Tea Time (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq4b49378": {
+  "d": "REMOVE",
+  "r": "chain: Ten Ren's Tea Time (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "1e646d2375": {
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "938fd54ce8": {
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "165d9e53de": {
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq687edeb": {
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "236a26dc27": {
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "0a67481b69": {
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "317f769b45": {
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "06b42dd718": {
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "6a7842808e": {
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "0034d4dc76": {
+  "d": "REMOVE",
+  "r": "chain: Wushiland Boba (50嵐) (600+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq6ac1cff": {
+  "d": "REMOVE",
+  "r": "chain: CHAGEE (6,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "aa918263c6": {
+  "d": "REMOVE",
+  "r": "chain: CHAGEE (6,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "2f9a81c586": {
+  "d": "REMOVE",
+  "r": "chain: CHAGEE (6,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "02ad103230": {
+  "d": "REMOVE",
+  "r": "chain: CHAGEE (6,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "16d354fc28": {
+  "d": "REMOVE",
+  "r": "chain: CHAGEE (6,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "bf8a488a93": {
+  "d": "REMOVE",
+  "r": "chain: CHAGEE (6,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "b5706e57b7": {
+  "d": "REMOVE",
+  "r": "chain: CHAGEE (6,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq6a69176": {
+  "d": "REMOVE",
+  "r": "chain: CHAGEE (6,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq6a4482d": {
+  "d": "REMOVE",
+  "r": "chain: CHAGEE (6,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "80df922c8d": {
+  "d": "REMOVE",
+  "r": "chain: CHAGEE (6,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "baa5238bc4": {
+  "d": "REMOVE",
+  "r": "chain: CHAGEE (6,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq6a0d480": {
+  "d": "REMOVE",
+  "r": "chain: CHAGEE (6,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq634d2e1": {
+  "d": "REMOVE",
+  "r": "chain: CHAGEE (6,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq69f9c6d": {
+  "d": "REMOVE",
+  "r": "chain: CHAGEE (6,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "87dd2e4cf0": {
+  "d": "REMOVE",
+  "r": "chain: One Zo Boba (100+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "3446494690": {
+  "d": "REMOVE",
+  "r": "chain: UMe Tea (~37 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq69f7b26": {
+  "d": "REMOVE",
+  "r": "chain: UMe Tea (~37 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq6a8b4eb": {
+  "d": "REMOVE",
+  "r": "chain: UMe Tea (~37 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq6ac959f": {
+  "d": "REMOVE",
+  "r": "chain: UMe Tea (~37 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "6a6c633d07": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "f6bd773902": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "f2c055066a": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "ca62fa8a6a": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "4adbb9e624": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "ce65c839ba": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "b3d10c92e4": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "8c4c5fe793": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "46b091a1ba": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "087009082c": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "df368fad97": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "741c101fe1": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "2c7401821b": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "df55a7ac42": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "39300654a7": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "cc7b82b06c": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "baa2471760": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "6b6c64fa57": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "b696430fa0": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "f618b6dc03": {
+  "d": "REMOVE",
+  "r": "chain: Copper Branch (~40 outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq596982e": {
+  "d": "REMOVE",
+  "r": "chain: Presotea (400+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "be87ffb828": {
+  "d": "REMOVE",
+  "r": "chain: Presotea (400+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq6574d31": {
+  "d": "REMOVE",
+  "r": "chain: Presotea (400+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "d7004cb4e4": {
+  "d": "REMOVE",
+  "r": "chain: Presotea (400+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "cd7587fa71": {
+  "d": "REMOVE",
+  "r": "chain: Presotea (400+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "436700b087": {
+  "d": "REMOVE",
+  "r": "chain: Presotea (400+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "3ec8bbc8e4": {
+  "d": "REMOVE",
+  "r": "chain: Presotea (400+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "0dc56f26b6": {
+  "d": "REMOVE",
+  "r": "chain: Presotea (400+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq612ebee": {
+  "d": "REMOVE",
+  "r": "chain: Presotea (400+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "2fd8bc7217": {
+  "d": "REMOVE",
+  "r": "chain: Happy Lemon (2,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq5b06307": {
+  "d": "REMOVE",
+  "r": "chain: Happy Lemon (2,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "14962c0332": {
+  "d": "REMOVE",
+  "r": "chain: Happy Lemon (2,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "de08f8e522": {
+  "d": "REMOVE",
+  "r": "chain: Happy Lemon (2,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "4e0b74bbdc": {
+  "d": "REMOVE",
+  "r": "chain: Happy Lemon (2,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "96dfe9e214": {
+  "d": "REMOVE",
+  "r": "chain: Happy Lemon (2,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "bdd834e8fb": {
+  "d": "REMOVE",
+  "r": "chain: Happy Lemon (2,000+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "bbfec0153b": {
+  "d": "REMOVE",
+  "r": "chain: The Whale Tea (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "b44d6506ff": {
+  "d": "REMOVE",
+  "r": "chain: The Whale Tea (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "52208140c5": {
+  "d": "REMOVE",
+  "r": "chain: The Whale Tea (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "7d60d37757": {
+  "d": "REMOVE",
+  "r": "chain: The Whale Tea (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "d972c6af0d": {
+  "d": "REMOVE",
+  "r": "chain: The Whale Tea (25+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "a9754ed690": {
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "461cc94a45": {
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "2b62a8a988": {
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsq625ece3": {
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "2d07f04c2a": {
+  "d": "REMOVE",
+  "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
   "at": "2026-11-30"
  }
 }

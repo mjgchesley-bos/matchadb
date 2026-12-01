@@ -415,6 +415,19 @@ def _rest_ok(c):
 _b4 = len(cafes)
 cafes = [c for c in cafes if _rest_ok(c)]
 print("restaurant rule removed", _b4 - len(cafes), "venues")
+# Confirmed chain brands (chain_brands.json): 25+ outlets, dropped whichever source supplies them, so a chain removed once cannot return outlet by outlet.
+# Kept: brands the owner selected (select_chains.json hosts), owner-claimed leads, and any café a member rated or saved.
+try: _CB = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "chain_brands.json"), encoding="utf-8"))["brands"]
+except Exception: _CB = []
+def _cb_bare(n): return re.sub(r"[\W_]+", "", "".join(ch for ch in unicodedata.normalize("NFKD", re.sub(r"[(（].*?[)）]|\s[-–|]\s.*$", "", n or "")) if not unicodedata.combining(ch)).lower())
+def _cb_hit(c):
+    k = _cb_bare(c["name"])
+    if not any(k in b.get("eq", []) or any(k.startswith(p) for p in b.get("pre", [])) for b in _CB): return False
+    if c.get("via") == "owner" or c["id"] in _MEMBER: return False
+    h = host_of(c["url"]) if c.get("url") else ""
+    return not (h and h.lower() in SELECT_HOSTS)
+_n0 = len(cafes); cafes = [c for c in cafes if not _cb_hit(c)]
+print("confirmed chain brands dropped:", _n0 - len(cafes))
 # One town, one name, one city page (city_hygiene.py; LESSONS 2026-11-30). Runs before corrections so a verified correction always wins.
 import sys as _sys0
 _sys0.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

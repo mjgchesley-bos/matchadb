@@ -1,0 +1,345 @@
+{
+ "_note": "Brands confirmed to have 25 or more outlets (owner rule: the map lists independent cafés; large chains are left out unless the owner selects them in select_chains.json). build_all2.py drops every venue whose bare name matches, whichever source supplies it, so a chain removed once cannot come back outlet by outlet (pin audit 2026-11-30: Blue Bottle and Comebuy had returned). 'eq' = the folded bare name equals this; 'pre' = starts with it. Add a brand only with a source for its outlet count. Matcha specialists (Cha Cha Matcha, Matcha Cafe Maiko, Kyo Matcha, Matchaful...) are not listed here: that is the owner's call.",
+ "brands": [
+  {
+   "name": "Läderach",
+   "pre": [
+    "laderach",
+    "confiseurladerach"
+   ],
+   "outlets": "~250",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "Paper & Tea",
+   "pre": [
+    "paperandtea",
+    "papertea",
+    "ptpaper"
+   ],
+   "eq": [
+    "pt"
+   ],
+   "outlets": "~30",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "亀屋万年堂",
+   "pre": [
+    "亀屋万年堂"
+   ],
+   "outlets": "25+",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "Coco di Mama",
+   "pre": [
+    "cocodimama"
+   ],
+   "outlets": "25+",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "Czas na Herbatę",
+   "pre": [
+    "czasnaherbate"
+   ],
+   "outlets": "50+",
+   "src": "Poland audit"
+  },
+  {
+   "name": "BuBu Tea",
+   "pre": [
+    "bubutea"
+   ],
+   "outlets": "40+",
+   "src": "Poland audit"
+  },
+  {
+   "name": "Fuwa Fuwa",
+   "pre": [
+    "fuwafuwa"
+   ],
+   "outlets": "25+",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "Fluffy Fluffy",
+   "pre": [
+    "fluffyfluffy"
+   ],
+   "outlets": "25+",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "Crêpeaffaire",
+   "pre": [
+    "crepeaffaire"
+   ],
+   "outlets": "25+",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "Wasabi Sushi & Bento",
+   "pre": [
+    "wasabisushibento",
+    "wasabisushiandbento"
+   ],
+   "outlets": "~41",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "ROYCE'",
+   "pre": [
+    "roycechocolate"
+   ],
+   "eq": [
+    "royce"
+   ],
+   "outlets": "100+",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "Bird & Blend Tea Co.",
+   "pre": [
+    "birdblend",
+    "birdandblend"
+   ],
+   "outlets": "~30",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "Itsu",
+   "eq": [
+    "itsu"
+   ],
+   "outlets": "80+",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "Cojean",
+   "pre": [
+    "cojean"
+   ],
+   "outlets": "25+",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "Bagel Corner",
+   "pre": [
+    "bagelcorner"
+   ],
+   "outlets": "25+",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "12oz Street Coffee",
+   "pre": [
+    "12ozstreetcoffee",
+    "12ozcoffee"
+   ],
+   "outlets": "~30",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "Really Awesome Coffee",
+   "pre": [
+    "reallyawesomecoffee"
+   ],
+   "outlets": "25+",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "Comebuy",
+   "pre": [
+    "comebuy"
+   ],
+   "outlets": "300+",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "MeetFresh 鮮芋仙",
+   "pre": [
+    "meetfresh"
+   ],
+   "outlets": "700+",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "UMe Tea",
+   "pre": [
+    "umeteasnacks",
+    "umetea"
+   ],
+   "outlets": "~37",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "The Whale Tea",
+   "pre": [
+    "thewhaletea",
+    "whaletea"
+   ],
+   "outlets": "25+",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "Marugame Udon",
+   "pre": [
+    "marugameudon"
+   ],
+   "outlets": "1,000+",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "One Zo Boba",
+   "pre": [
+    "onezo"
+   ],
+   "outlets": "100+",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "Sweethoney Dessert",
+   "pre": [
+    "sweethoneydessert"
+   ],
+   "outlets": "25+",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "KOI Thé",
+   "pre": [
+    "koithe"
+   ],
+   "outlets": "500+",
+   "src": "whole-database audit 2026-11-14"
+  },
+  {
+   "name": "Blue Bottle Coffee",
+   "pre": [
+    "bluebottlecoffee"
+   ],
+   "outlets": "~100",
+   "src": "pin audit 2026-11-30"
+  },
+  {
+   "name": "CHAGEE",
+   "pre": [
+    "chagee"
+   ],
+   "outlets": "6,000+",
+   "src": "chain check 2026-11-30: public company filings and its own store counts"
+  },
+  {
+   "name": "Yifang Taiwan Fruit Tea",
+   "pre": [
+    "yifangtaiwanfruittea",
+    "yifangfruittea",
+    "yifangtea"
+   ],
+   "outlets": "1,000+",
+   "src": "chain check 2026-11-30: its own site describes 1,000+ stores worldwide"
+  },
+  {
+   "name": "Happy Lemon",
+   "pre": [
+    "happylemon"
+   ],
+   "outlets": "2,000+",
+   "src": "chain check 2026-11-30: its own site"
+  },
+  {
+   "name": "Presotea",
+   "pre": [
+    "presotea"
+   ],
+   "outlets": "400+",
+   "src": "chain check 2026-11-30: its own site"
+  },
+  {
+   "name": "machi machi",
+   "pre": [
+    "machimachi"
+   ],
+   "outlets": "25+",
+   "src": "chain check 2026-11-30: 24 outlets on our own map in AU/CA/NZ/US plus the stores its own list shows in Hong Kong, Japan, Malaysia, the Philippines, Cambodia and Europe (machitea.com/pages/stores)"
+  },
+  {
+   "name": "Wushiland Boba (50嵐)",
+   "pre": [
+    "wushiland"
+   ],
+   "outlets": "600+",
+   "src": "chain check 2026-11-30: the US brand of Taiwan's 50嵐; 20 outlets on our own map"
+  },
+  {
+   "name": "Copper Branch",
+   "pre": [
+    "copperbranch"
+   ],
+   "outlets": "~40",
+   "src": "chain check 2026-11-30: Restaurant Business Online, 'nearly 40 restaurant locations on its website'"
+  },
+  {
+   "name": "The Tosti Club",
+   "pre": [
+    "thetosticlub",
+    "tosticlub"
+   ],
+   "outlets": "32+",
+   "src": "chain check 2026-11-30: 32 distinct outlets on our own map, all on thetosticlub.nl"
+  },
+  {
+   "name": "Ten Ren's Tea Time",
+   "pre": [
+    "tenrensteatime",
+    "tenrenteatime"
+   ],
+   "outlets": "100+",
+   "src": "chain check 2026-11-30: Ten Ren Tea group"
+  },
+  {
+   "name": "Hokkaido Baked Cheese Tart",
+   "pre": [
+    "hokkaidobakedcheesetart"
+   ],
+   "outlets": "100+",
+   "src": "chain check 2026-11-30: dessert chain"
+  }
+ ],
+ "checked_under_25": [
+  {
+   "name": "Shibam Coffee",
+   "outlets": 24,
+   "src": "shibamcoffee.com/locations, 2026-11-30",
+   "recheck": "2027-02"
+  },
+  {
+   "name": "Sweet Paris Crêperie & Café",
+   "outlets": "24 (own site) to 29 (Wikipedia)",
+   "src": "sweetparis.com/our-story, 2026-11-30",
+   "recheck": "2027-02"
+  },
+  {
+   "name": "Florence Coffee Co.",
+   "outlets": 23,
+   "src": "florencecoffeeco.com/pages/locations, 2026-11-30"
+  },
+  {
+   "name": "Izy Coffee",
+   "outlets": 12,
+   "src": "izycoffee.be/locations, 2026-11-30"
+  },
+  {
+   "name": "Demmers Teehaus",
+   "outlets": "about 12",
+   "src": "franchiseportal.at, 2026-11-30"
+  },
+  {
+   "name": "Kale Me Crazy, Cali Coffee, Sprinkles Gelato (UK)",
+   "outlets": "not found",
+   "src": "one search each 2026-11-30; fewer than 25 rows on our map; left listed"
+  }
+ ]
+}
