@@ -2443,19 +2443,19 @@
   },
   "3c82288657": {
    "set": {
-    "name": "Caffe Medici - Springdale",
+    "name": "Medici Roasting - Springdale General",
     "address": "1023 Springdale Rd #1A",
     "zip": "78721"
    },
-   "why": "Medici's own locations page: Springdale General.",
-   "at": "2026-11-12"
+   "why": "The business now trades as Medici Roasting (its own site, mediciroasting.com/pages/locations, read 2026-12-01: six cafés, all listed); the owner searched for 'Medici Roasting - Guadalupe' and did not find it under the old name Caffe Medici",
+   "at": "2026-12-01"
   },
   "711608cd39": {
    "set": {
-    "name": "Caffe Medici - Airport (Gate 7)"
+    "name": "Medici Roasting - Airport (Gate 7)"
    },
-   "why": "Medici's own locations page: Airport, Gate 7.",
-   "at": "2026-11-12"
+   "why": "The business now trades as Medici Roasting (its own site, mediciroasting.com/pages/locations, read 2026-12-01: six cafés, all listed); the owner searched for 'Medici Roasting - Guadalupe' and did not find it under the old name Caffe Medici",
+   "at": "2026-12-01"
   },
   "9aa58db5e5": {
    "set": {
@@ -2926,6 +2926,34 @@
     "name": "오설록 티샵 (롯데백화점 잠실점)"
    },
    "why": "Osulloc's own store list, read 2026-12-01",
+   "at": "2026-12-01"
+  },
+  "51b10e74c2": {
+   "set": {
+    "name": "Medici Roasting - Guadalupe"
+   },
+   "why": "The business now trades as Medici Roasting (its own site, mediciroasting.com/pages/locations, read 2026-12-01: six cafés, all listed); the owner searched for 'Medici Roasting - Guadalupe' and did not find it under the old name Caffe Medici",
+   "at": "2026-12-01"
+  },
+  "1aa1832905": {
+   "set": {
+    "name": "Medici Roasting - South Lamar"
+   },
+   "why": "The business now trades as Medici Roasting (its own site, mediciroasting.com/pages/locations, read 2026-12-01: six cafés, all listed); the owner searched for 'Medici Roasting - Guadalupe' and did not find it under the old name Caffe Medici",
+   "at": "2026-12-01"
+  },
+  "67439f88b0": {
+   "set": {
+    "name": "Medici Roasting - Domain"
+   },
+   "why": "The business now trades as Medici Roasting (its own site, mediciroasting.com/pages/locations, read 2026-12-01: six cafés, all listed); the owner searched for 'Medici Roasting - Guadalupe' and did not find it under the old name Caffe Medici",
+   "at": "2026-12-01"
+  },
+  "5a23fade7f": {
+   "set": {
+    "name": "Medici Roasting - West Lynn"
+   },
+   "why": "The business now trades as Medici Roasting (its own site, mediciroasting.com/pages/locations, read 2026-12-01: six cafés, all listed); the owner searched for 'Medici Roasting - Guadalupe' and did not find it under the old name Caffe Medici",
    "at": "2026-12-01"
   }
  }

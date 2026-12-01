@@ -4120,6 +4120,16 @@
 "quote": "ond Latte 6.00 Honey Cinnamon Oat Milk Latte 6.40 Fruit Smoothie 5.70 Matcha 5.70 Bottled Beverages Coca-Cola 3.25 Smart Water 3.50 Perrier 3.75 Lemonade 4.00 O"
 },
 {
+"id": "cc5e81c4a0",
+"name": "Trail Coffee Roasters",
+"cc": "US",
+"city": "Stockton",
+"tier": "definitive-drink",
+"url": "http://trailcoffeeroasters.com/",
+"ev": "https://trailcoffeeroasters.square.site/",
+"quote": "white chocolate mocha and milk of your choice  $6.40 - $6.90  Matcha  Matcha green tea with milk  $5.40 - $5.90  Beverages  Cortado  Double shot of espresso with steamed milk, "
+},
+{
 "id": "25fe9a4bfa",
 "name": "Hold Fast Coffee Co",
 "cc": "US",
@@ -11078,6 +11088,16 @@
 "url": "https://www.shebrews.org/",
 "ev": "https://shebrews.org/menu-examples/",
 "quote": "00 Cinnamon Roll housemade cinnamon roll with icing 5.00 Iced Blossom Matcha matcha, rose syrup, milk, lavender cold foam 7.00 Winter Orange Latte fresh roasted"
+},
+{
+"id": "7d1cf110cb",
+"name": "Trail Coffee Roasters",
+"cc": "US",
+"city": "Stockton",
+"tier": "definitive-drink",
+"url": "http://www.trailcoffeeroasters.com/",
+"ev": "https://trailcoffeeroasters.square.site/",
+"quote": "white chocolate mocha and milk of your choice  $6.40 - $6.90  Matcha  Matcha green tea with milk  $5.40 - $5.90  Beverages  Cortado  Double shot of espresso with steamed milk, "
 },
 {
 "id": "ff1da1251a",

@@ -97,6 +97,13 @@ async function build(): Promise<Cache> {
   } catch {
     /* optional */
   }
+  // Former or alternative names kept by hand (a café that renamed itself is still found under its old name): public/data/cafe-aliases-manual.json
+  try {
+    const manual = JSON.parse(fs.readFileSync(path.join(process.cwd(), "public", "data", "cafe-aliases-manual.json"), "utf8")) as Record<string, string[]>;
+    for (const [id, list] of Object.entries(manual)) aliases[id] = [...(aliases[id] ?? []), ...list];
+  } catch {
+    /* optional */
+  }
   const cafes: Item[] = [...getCafeSlimIndex().values()].map((r) => {
     const slug = cafeSlug({ id: r[0], name: r[1], city: r[3], state: r[4], cc: r[9] ?? "" });
     const it = mk(r[1], `/cafes/${slug}`, r[3], `${r[3]} ${r[4] ?? ""} ${r[9] ? countryName(r[9]) : ""} ${(aliases[r[0]] ?? []).join(" ")}`);
