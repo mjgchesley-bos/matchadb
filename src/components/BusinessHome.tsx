@@ -13,6 +13,7 @@ export function BusinessHome() {
   const wholesale = type === "wholesaler";
   return (
     <main className="mx-auto w-full max-w-4xl flex-1 px-6 py-10">
+      {(type === "cafe_owner" || wholesale) && <BusinessQuickLinks kind={wholesale ? "wholesale" : "cafe"} />}
       <p className="mb-2 font-mono text-xs uppercase tracking-[0.2em] text-forest">{wholesale ? "For wholesalers" : "For café owners"}</p>
       <h1 className="font-display text-3xl font-semibold text-ink sm:text-4xl">{wholesale ? "Your business page" : "Your café page"}</h1>
       <p className="mt-3 max-w-2xl text-ink-muted">
@@ -20,7 +21,6 @@ export function BusinessHome() {
           ? "Make your wholesale page your own: a logo and cover photo, your story, ordering terms, contact details, photos, catalogs and the products you sell. It's live the moment you save."
           : "Make your page your own: a cover photo, your story, hours, menu, photos, every social link and the products you sell. It's live the moment you save."}
       </p>
-      {(type === "cafe_owner" || wholesale) && <div className="mt-6"><BusinessQuickLinks kind={wholesale ? "wholesale" : "cafe"} /></div>}
       <div className="mt-8">{wholesale ? <SupplierPageEditor /> : <CafePageEditor />}</div>
       <BusinessAccountFooter />
     </main>

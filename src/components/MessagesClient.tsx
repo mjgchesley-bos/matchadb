@@ -12,7 +12,7 @@ import { useT } from "@/i18n/client";
 type Convo = { handle?: string; name: string; account_type?: string; avatar: string | null; avatar_path: string | null; at: string; last: string; unread: number };
 type Contact = { handle: string; name: string; account_type: string; avatar: string | null; avatar_path: string | null; username: string | null; refusal: string | null; blocked: boolean };
 type Msg = { id: number; mine: boolean; body: string; at: string };
-const ERRORS = ["length", "no_such_member", "blocked", "closed", "rate", "sign_in"];
+const ERRORS = ["length", "no_such_member", "blocked", "closed", "rate", "sign_in", "cafes_first"];
 
 // Direct messages between members and between businesses (supabase/business_messages.sql). A conversation is addressed by a handle:
 // cafe:<id>, wholesale:<slug>, a username or id:<uuid>. The database decides who may write to whom.

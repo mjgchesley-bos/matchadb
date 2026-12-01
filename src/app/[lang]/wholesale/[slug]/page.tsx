@@ -119,7 +119,7 @@ import { DEMO_SUPPLIER_SLUG } from "@/lib/demo-supplier-data";
 import { getSupplierOwnerData, supplierHasOwner } from "@/lib/supplier-owner-server";
 import { SupplierOwnerSections } from "@/components/SupplierOwnerSections";
 import { ClaimButton } from "@/components/ClaimButton";
-import { BusinessMessageButton } from "@/components/BusinessMessageButton";
+import { WholesaleMessageButton } from "@/components/WholesaleMessageButton";
 import { Fragment } from "react";
 import { SUPPLIER_SECTIONS, sectionOrder, type SupplierSection } from "@/lib/section-order";
 import { WholesaleOffer } from "@/components/WholesaleOffer";
@@ -178,13 +178,16 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
         }}
       />
       {s.slug === DEMO_SUPPLIER_SLUG && <p className="mb-3 rounded-sm border-2 border-gold bg-gold-soft px-4 py-2 text-sm text-ink">Demo page: a made-up supplier that MatchaDB staff use to preview what a wholesaler&apos;s page looks like. It is not a real business.</p>}
-      <nav aria-label={t("prod.crumb.aria")} className="flex items-center gap-1.5 text-sm text-ink-muted">
-        <Link href="/" className="hover:text-matcha transition-colors">MatchaDB</Link>
-        <span aria-hidden="true">/</span>
-        <Link href="/wholesale" className="hover:text-matcha transition-colors">{t("footer.wholesale")}</Link>
-        <span aria-hidden="true">/</span>
-        <span className="text-ink-faint">{s.name}</span>
-      </nav>
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <nav aria-label={t("prod.crumb.aria")} className="flex items-center gap-1.5 text-sm text-ink-muted">
+          <Link href="/" className="hover:text-matcha transition-colors">MatchaDB</Link>
+          <span aria-hidden="true">/</span>
+          <Link href="/wholesale" className="hover:text-matcha transition-colors">{t("footer.wholesale")}</Link>
+          <span aria-hidden="true">/</span>
+          <span className="text-ink-faint">{s.name}</span>
+        </nav>
+        {s.slug !== DEMO_SUPPLIER_SLUG && <WholesaleMessageButton slug={s.slug} name={s.name} website={s.url} />}
+      </div>
 
       {owner?.page.cover_path && (
         // eslint-disable-next-line @next/next/no-img-element -- supplier cover photo from storage
@@ -214,7 +217,6 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
             {t("ws.slug.visit", { name: s.name })}
           </a>
           {!hasOwner && s.slug !== DEMO_SUPPLIER_SLUG && <ClaimButton kind="wholesale" id={s.slug} name={s.name} className="bg-paper-raised px-5 py-2.5" />}
-          {s.slug !== DEMO_SUPPLIER_SLUG && <BusinessMessageButton handle={`wholesale:${s.slug}`} className="px-5 py-2.5" />}
           {(s.links ?? []).map((l) => (
             <a
               key={l.url}

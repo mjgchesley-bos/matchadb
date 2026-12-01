@@ -56,10 +56,10 @@ export function DemoWholesaleClient() {
         <DemoCtx.Provider value="wholesale">
           <div key={run} className="flex flex-1 flex-col">
             <main className="mx-auto w-full max-w-4xl flex-1 px-6 py-10">
+              <BusinessQuickLinks kind="wholesale" />
               <p className="mb-2 font-mono text-xs uppercase tracking-[0.2em] text-forest">For wholesalers</p>
               <h1 className="font-display text-3xl font-semibold text-ink sm:text-4xl">Your business page</h1>
               <p className="mt-3 max-w-2xl text-ink-muted">Make your wholesale page your own: a logo and cover photo, your story, ordering terms, contact details, photos, catalogs and the products you sell. It&apos;s live the moment you save.</p>
-              <div className="mt-6"><BusinessQuickLinks kind="wholesale" /></div>
               <div className="mt-8">
                 <SupplierPageEditor />
               </div>

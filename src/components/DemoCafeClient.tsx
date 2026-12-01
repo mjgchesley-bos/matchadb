@@ -56,10 +56,10 @@ export function DemoCafeClient() {
         <DemoCtx.Provider value="cafe">
           <div key={run} className="flex flex-1 flex-col">
             <main className="mx-auto w-full max-w-4xl flex-1 px-6 py-10">
+              <BusinessQuickLinks kind="cafe" />
               <p className="mb-2 font-mono text-xs uppercase tracking-[0.2em] text-forest">For café owners</p>
               <h1 className="font-display text-3xl font-semibold text-ink sm:text-4xl">Your café page</h1>
               <p className="mt-3 max-w-2xl text-ink-muted">Make your page your own: a cover photo, your story, hours, menu, photos, every social link and the products you sell. It&apos;s live the moment you save.</p>
-              <div className="mt-6"><BusinessQuickLinks kind="cafe" /></div>
               <div className="mt-8">
                 <CafePageEditor />
               </div>
