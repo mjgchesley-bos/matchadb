@@ -400,9 +400,17 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
 
       {near.length > 0 && (
         <section className="mt-8 rounded-sm border-2 border-line bg-paper-raised p-5 sm:p-6" aria-labelledby="cafe-near">
-          <h2 id="cafe-near" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">
-            {t("cafe.near")}
-          </h2>
+          <div className="flex flex-wrap items-baseline justify-between gap-3">
+            <h2 id="cafe-near" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">
+              {t("cafe.near")}
+            </h2>
+            {/* the city page is what people searching "matcha near me" land on: link every café to its own town's list */}
+            {cityHub && (
+              <Link href={cityPath(cityHub)} className="text-sm font-medium text-matcha underline hover:text-forest">
+                {lang === "en" ? `All ${cityHub.cafes.length} matcha cafés in ${cityLabel(cityHub, lang)} →` : `${cityLabel(cityHub, lang)} (${cityHub.cafes.length}) →`}
+              </Link>
+            )}
+          </div>
           <ul className="mt-3 grid gap-2 sm:grid-cols-2">
             {near.map((n) => (
               <li key={n.id} className="flex items-baseline justify-between gap-3 rounded-sm border border-line bg-paper px-4 py-2.5 hover:border-matcha hover:bg-matcha-soft">
