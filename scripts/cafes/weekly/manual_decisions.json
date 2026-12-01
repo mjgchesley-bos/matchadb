@@ -26038,9 +26038,9 @@
 "at": "2026-11-12"
 },
 "fsq7ee7a5b": {
-"d": "KEEP",
-"r": "name-only web check: MACCHA HOUSE matcha shop at Mitsui Outlet Park Shiga Ryuoh south mall, per own s",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "not on MACCHA HOUSE's own shop list (maccha-house.com: 13 shops in Japan, Singapore 1, Indonesia 1; read 2026-12-01). A chain is listed as the brand lists it (owner 2026-12-01)",
+"at": "2026-12-01"
 },
 "fsq5695e94": {
 "d": "REMOVE",
@@ -26278,9 +26278,9 @@
 "at": "2026-11-12"
 },
 "fsq57df957": {
-"d": "KEEP",
-"r": "name-only web check: MACCHA HOUSE 抹茶館 at Mitsui Outlet Park Shiga Ryuo; multi-outlet chain",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "not on MACCHA HOUSE's own shop list (maccha-house.com: 13 shops in Japan, Singapore 1, Indonesia 1; read 2026-12-01). A chain is listed as the brand lists it (owner 2026-12-01)",
+"at": "2026-12-01"
 },
 "fsq590d236": {
 "d": "REMOVE",
@@ -26488,9 +26488,9 @@
 "at": "2026-11-12"
 },
 "fsq5fbb208": {
-"d": "KEEP",
-"r": "name-only web check: MACCHA HOUSE Shinkyogoku store; matcha drinks and tiramisu sweets",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "not on MACCHA HOUSE's own shop list (maccha-house.com: 13 shops in Japan, Singapore 1, Indonesia 1; read 2026-12-01). A chain is listed as the brand lists it (owner 2026-12-01)",
+"at": "2026-12-01"
 },
 "fsq6a1076f": {
 "d": "KEEP",
@@ -27078,9 +27078,9 @@
 "at": "2026-11-12"
 },
 "fsq6a7c2a9": {
-"d": "KEEP",
-"r": "name-only web check: THE MATCHA TOKYO atre Ebisu, opened July 2026, organic matcha drinks",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "duplicate of 3bd6fb07b4: second record of THE MATCHA TOKYO atre EBISU (same building, 150 m apart); the brand's own page lists one Ebisu café",
+"at": "2026-12-01"
 },
 "fsq6a7c270": {
 "d": "REMOVE",
@@ -72061,12 +72061,9 @@
 "q": "JENKI Matcha | Matcha Powder Skip to content Free UK shipping on orders over ers over £40"
 },
 "a983473b1e": {
-"d": "KEEP",
-"r": "owner rule 2026-11-18: sells raw matcha product on its own site: take-home",
-"at": "2026-11-18",
-"rule": "R5",
-"ev": "http://jenki.co.uk/collections/matcha",
-"q": "JENKI Matcha | Matcha Powder Skip to content Free UK shipping on orders over ers over £40"
+"d": "REMOVE",
+"r": "duplicate of fsq68d2216: second record of JENKI Battersea Power Station (no address, 150 m from the listed bar); JENKI's own page lists one Battersea bar",
+"at": "2026-12-01"
 },
 "5ee38d7bc0": {
 "d": "KEEP",
@@ -81396,5 +81393,60 @@
 "d": "REMOVE",
 "r": "pin audit 2026-11-30: duplicate of 80472d8f62 (same name and street address; this copy's pin was further from the address)",
 "at": "2026-11-30"
+},
+"d9a9a67669": {
+"d": "REMOVE",
+"r": "duplicate of 4ee0861b36: second record of Cha Cha Matcha Century City (no address, same spot as 10250 Santa Monica Blvd)",
+"at": "2026-12-01"
+},
+"92d9a60eec": {
+"d": "REMOVE",
+"r": "Cha Cha Matcha's own locations page (11 shops, read 2026-12-01) no longer lists 373 Broome St; a chain is listed as the brand lists it",
+"at": "2026-12-01"
+},
+"9b9b8c8398": {
+"d": "REMOVE",
+"r": "not on 108 Matcha Saro's own current shop lists (108matcha-saro.com/shop.html: 9 shops in Japan; 108matchasaro.com/shops: Singapore 3, Malaysia 4, Taiwan 4; read 2026-12-01). A chain is listed as the brand lists it (owner 2026-12-01)",
+"at": "2026-12-01"
+},
+"5f5116b0bc": {
+"d": "REMOVE",
+"r": "not on 108 Matcha Saro's own current shop lists (108matcha-saro.com/shop.html: 9 shops in Japan; 108matchasaro.com/shops: Singapore 3, Malaysia 4, Taiwan 4; read 2026-12-01). A chain is listed as the brand lists it (owner 2026-12-01)",
+"at": "2026-12-01"
+},
+"424b6a37ae": {
+"d": "REMOVE",
+"r": "not on 108 Matcha Saro's own current shop lists (108matcha-saro.com/shop.html: 9 shops in Japan; 108matchasaro.com/shops: Singapore 3, Malaysia 4, Taiwan 4; read 2026-12-01). A chain is listed as the brand lists it (owner 2026-12-01)",
+"at": "2026-12-01"
+},
+"d6e5e18bec": {
+"d": "REMOVE",
+"r": "not on 108 Matcha Saro's own current shop lists (108matcha-saro.com/shop.html: 9 shops in Japan; 108matchasaro.com/shops: Singapore 3, Malaysia 4, Taiwan 4; read 2026-12-01). A chain is listed as the brand lists it (owner 2026-12-01)",
+"at": "2026-12-01"
+},
+"a3923517cc": {
+"d": "REMOVE",
+"r": "not on 108 Matcha Saro's own current shop lists (108matcha-saro.com/shop.html: 9 shops in Japan; 108matchasaro.com/shops: Singapore 3, Malaysia 4, Taiwan 4; read 2026-12-01). A chain is listed as the brand lists it (owner 2026-12-01)",
+"at": "2026-12-01"
+},
+"627cc816f2": {
+"d": "REMOVE",
+"r": "not on 108 Matcha Saro's own current shop lists (108matcha-saro.com/shop.html: 9 shops in Japan; 108matchasaro.com/shops: Singapore 3, Malaysia 4, Taiwan 4; read 2026-12-01). A chain is listed as the brand lists it (owner 2026-12-01)",
+"at": "2026-12-01"
+},
+"5f3fc12864": {
+"d": "REMOVE",
+"r": "not on 108 Matcha Saro's own current shop lists (108matcha-saro.com/shop.html: 9 shops in Japan; 108matchasaro.com/shops: Singapore 3, Malaysia 4, Taiwan 4; read 2026-12-01). A chain is listed as the brand lists it (owner 2026-12-01)",
+"at": "2026-12-01"
+},
+"59a537a211": {
+"d": "REMOVE",
+"r": "not on 108 Matcha Saro's own current shop lists (108matcha-saro.com/shop.html: 9 shops in Japan; 108matchasaro.com/shops: Singapore 3, Malaysia 4, Taiwan 4; read 2026-12-01). A chain is listed as the brand lists it (owner 2026-12-01)",
+"at": "2026-12-01"
+},
+"88422b7ccd": {
+"d": "REMOVE",
+"r": "not on 108 Matcha Saro's own current shop lists (108matcha-saro.com/shop.html: 9 shops in Japan; 108matchasaro.com/shops: Singapore 3, Malaysia 4, Taiwan 4; read 2026-12-01). A chain is listed as the brand lists it (owner 2026-12-01)",
+"at": "2026-12-01"
 }
 }

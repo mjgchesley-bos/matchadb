@@ -49,6 +49,49 @@
         "nanasgreenteawa.com"
       ],
       "why": "owner 2026-12-01: matcha-specific chains are listed, and with every location. About 80 shops on its own list (62 Japan, 9 US incl. San Mateo 'coming soon' which is left out until open); added as leads (chain: nana). Not pinned yet: Kyoto Shijo Muromachi, Kansai Airport T2, Sydney Haymarket, Melbourne Swanston St."
+    },
+    {
+      "name": "Cha Cha Matcha",
+      "hosts": [
+        "chachamatcha.com"
+      ],
+      "why": "owner 2026-12-01: matcha chains listed in full. 11 shops on its own page, all listed."
+    },
+    {
+      "name": "JENKI Matcha Bar",
+      "hosts": [
+        "jenki.co.uk"
+      ],
+      "why": "owner 2026-12-01: matcha chains listed in full. 9 bars on its own page, all listed (Liverpool Street added as a lead)."
+    },
+    {
+      "name": "Matchaful",
+      "hosts": [
+        "matchaful.com"
+      ],
+      "why": "owner 2026-12-01: matcha chains listed in full. 9 cafés on its own page, all listed."
+    },
+    {
+      "name": "THE MATCHA TOKYO (Japan, Canada)",
+      "hosts": [
+        "the-matcha.tokyo"
+      ],
+      "why": "owner 2026-12-01: matcha chains listed in full. Japan 7 on its own page (Harajuku added as a lead); Takanawa (fsq68c2d7b) is listed by us but not on the brand page yet: kept, recheck. Hong Kong cafés (7) wait: no Hong Kong region on the map. SE Asia outlets handled 2026-11-30."
+    },
+    {
+      "name": "108 Matcha Saro (一〇八抹茶茶廊)",
+      "hosts": [
+        "108matcha-saro.com",
+        "108matchasaro.com"
+      ],
+      "why": "owner 2026-12-01: matcha chains listed in full, as the brand lists them. Japan 9, Singapore 3, Malaysia 4. Taiwan (4) waits: no Taiwan region on the map."
+    },
+    {
+      "name": "MACCHA HOUSE 抹茶館",
+      "hosts": [
+        "maccha-house.com"
+      ],
+      "why": "owner 2026-12-01: matcha chains listed in full, as the brand lists them. Japan 13, Singapore 1, Indonesia 1."
     }
   ]
 }

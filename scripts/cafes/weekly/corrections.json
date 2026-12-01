@@ -744,10 +744,11 @@
   },
   "fsq692873f": {
    "set": {
-    "url": "https://www.jenki.co.uk"
+    "url": "https://www.jenki.co.uk",
+    "name": "JENKI Matcha Bar (Canary Wharf)"
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "JENKI's own find-us page (jenki.co.uk/pages/find-us, read 2026-12-01): 9 bars",
+   "at": "2026-12-01"
   },
   "fsq6ab12f1": {
    "set": {
@@ -919,10 +920,11 @@
   },
   "fsq6363821": {
    "set": {
-    "url": "https://www.108matcha-saro.com/"
+    "url": "https://www.108matcha-saro.com/",
+    "name": "一〇八抹茶茶廊 ふかや花園プレミアム・アウトレット店"
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "108 Matcha Saro's own shop lists, read 2026-12-01",
+   "at": "2026-12-01"
   },
   "fsq59463e1": {
    "set": {
@@ -968,10 +970,11 @@
   },
   "fsq692c400": {
    "set": {
-    "url": "https://maccha-house.com/cr1489/"
+    "url": "https://maccha-house.com/cr1489/",
+    "address": "浅草1丁目30-6 橋本ビル 1F"
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "MACCHA HOUSE's own shop list, read 2026-12-01",
+   "at": "2026-12-01"
   },
   "fsq6965a42": {
    "set": {
@@ -1306,10 +1309,11 @@
   },
   "fsq5af00ff": {
    "set": {
-    "url": "https://maccha-house.com/"
+    "url": "https://maccha-house.com/",
+    "name": "MACCHA HOUSE 抹茶館 神戸ハーバーランドumie MOSAIC"
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "MACCHA HOUSE's own shop list, read 2026-12-01",
+   "at": "2026-12-01"
   },
   "fsq6725a85": {
    "set": {
@@ -1341,10 +1345,11 @@
   },
   "fsq66bdafc": {
    "set": {
-    "url": "https://www.108matcha-saro.com/"
+    "url": "https://www.108matcha-saro.com/",
+    "name": "一〇八抹茶茶廊 池袋サンシャインアルタ店"
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "108 Matcha Saro's own shop lists, read 2026-12-01",
+   "at": "2026-12-01"
   },
   "fsq6ab6253": {
    "set": {
@@ -1355,10 +1360,11 @@
   },
   "fsq67a6ff8": {
    "set": {
-    "url": "https://maccha-house.com/"
+    "url": "https://maccha-house.com/",
+    "name": "MACCHA HOUSE 抹茶館 金沢ひがし茶屋街"
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "MACCHA HOUSE's own shop list, read 2026-12-01",
+   "at": "2026-12-01"
   },
   "fsq64fe9ad": {
    "set": {
@@ -2841,6 +2847,34 @@
     "name": "nana's green tea (Seattle)"
    },
    "why": "nana's green tea's own shop list (nanasgreentea.com/blogs/shoplist, read 2026-12-01)",
+   "at": "2026-12-01"
+  },
+  "fsq68d2216": {
+   "set": {
+    "name": "JENKI Matcha Bar (Battersea Power Station)"
+   },
+   "why": "JENKI's own find-us page (jenki.co.uk/pages/find-us, read 2026-12-01): 9 bars",
+   "at": "2026-12-01"
+  },
+  "a370c1df3a": {
+   "set": {
+    "city": "New York"
+   },
+   "why": "Matchaful's own cafés page (matchaful.com/pages/cafes, read 2026-12-01): 9 cafés, all listed",
+   "at": "2026-12-01"
+  },
+  "fsq66f64b4": {
+   "set": {
+    "name": "一〇八抹茶茶廊 エミテラス所沢店"
+   },
+   "why": "108 Matcha Saro's own shop lists, read 2026-12-01",
+   "at": "2026-12-01"
+  },
+  "fsq5baf16a": {
+   "set": {
+    "name": "MACCHA HOUSE 抹茶館 酒々井プレミアム・アウトレット"
+   },
+   "why": "MACCHA HOUSE's own shop list, read 2026-12-01",
    "at": "2026-12-01"
   }
  }
