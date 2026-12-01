@@ -1891,10 +1891,11 @@
   },
   "fsq62f2fea": {
    "set": {
-    "url": "https://matcha-cafe-maiko-fl.square.site/"
+    "url": "https://matcha-cafe-maiko-fl.square.site/",
+    "address": "1630 Lemoine Ave"
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "Matcha Cafe Maiko's own store list (matchacafe-maiko.com/eng/store, read 2026-12-01)",
+   "at": "2026-12-01"
   },
   "fsq6a45cc5": {
    "set": {
@@ -2234,10 +2235,11 @@
   },
   "fsq69d466d": {
    "set": {
-    "url": "https://junbishop.com/"
+    "url": "https://junbishop.com/",
+    "address": "464 S 600 E Unit A"
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "Junbi's own locations page (junbishop.com/pages/locations, read 2026-12-01)",
+   "at": "2026-12-01"
   },
   "fsq6983be9": {
    "set": {
@@ -2311,10 +2313,12 @@
   },
   "fsq68431e7": {
    "set": {
-    "url": "https://junbishop.com/"
+    "url": "https://junbishop.com/",
+    "address": "722 E Pike St, Ste 110",
+    "name": "Junbi Matcha & Tea (Seattle)"
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "Junbi's own locations page (junbishop.com/pages/locations, read 2026-12-01)",
+   "at": "2026-12-01"
   },
   "fsq68546c6": {
    "set": {
@@ -2823,6 +2827,21 @@
    },
    "why": "pin audit 2026-11-30: pin was 350 m to 2 km off its street address; moved (address-level geocode: 江別市あけぼの町37番8号)",
    "at": "2026-11-30"
+  },
+  "fsq67db3fb": {
+   "set": {
+    "url": "https://junbishop.com/",
+    "name": "Junbi Matcha & Tea (San Francisco)"
+   },
+   "why": "Junbi's own locations page (junbishop.com/pages/locations, read 2026-12-01)",
+   "at": "2026-12-01"
+  },
+  "a71f25b9c5": {
+   "set": {
+    "name": "nana's green tea (Seattle)"
+   },
+   "why": "nana's green tea's own shop list (nanasgreentea.com/blogs/shoplist, read 2026-12-01)",
+   "at": "2026-12-01"
   }
  }
 }

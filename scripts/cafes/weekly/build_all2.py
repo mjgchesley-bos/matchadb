@@ -224,9 +224,11 @@ except Exception: SELECT_HOSTS = set()
 print("select chains:", sorted(SELECT_HOSTS))
 SITE_OVERRIDES = {"fsq6a36b1e826853143d41f3bfe": "https://www.matchariacafe.com/"}      # Matcharia (Malta): Foursquare has no website; menu verified by hand
 _PUBURL = {}
+_PUBIDS = set()          # every id on the published map
 for _f in _glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "data", "cafes", "*.json")):
     try:
         for _x in json.load(open(_f, encoding="utf-8")):
+            _PUBIDS.add(_x["id"])
             if _x.get("url") and not _x.get("via"): _PUBURL[_x["id"]] = _x["url"]
     except Exception: pass
 # ids that already have a row whose own website shows matcha: the fallback below is only for venues that would otherwise have no evidence at all
@@ -350,11 +352,23 @@ for c in cafes:
             _na, _no = re.findall(r"\d+", c["address"]), re.findall(r"\d+", o["address"])
             if _na and _no and _na[0] != _no[0]: wide = False
         return abs(o["lat"] - c["lat"]) < (0.012 if wide else 0.0015) and abs(o["lng"] - c["lng"]) < (0.016 if wide else 0.002)
+    # An outlet added from a brand's own store list (lead with "chain") replaces a never-listed source record of the same shop. Before, the
+    # source record won this check and was then held back by the add gate or dropped as a chain, so the shop was on the map under neither id
+    # (2026-12-01: Matcha Cafe Maiko New York / Philadelphia / Tysons / Richmond, nana's green tea Bellevue). A listed or member-rated record stays.
+    if c.get("chain"):
+        _k2 = norm(re.sub(r"[(（].*?[)）]|\s[-–]\s.*$", "", c["name"]))
+        for _o in [o for o in seen.get(key, []) if _near(o)] + [o for o in seen2.get(_k2, []) if abs(o["lat"] - c["lat"]) < 0.0011 and abs(o["lng"] - c["lng"]) < 0.0015]:
+            if _o["id"] in _LEADIDS or _o["id"] in _PUBIDS or _o["id"] in _MEM0 or _o not in kept: continue
+            kept.remove(_o); stats["source record replaced by brand-list outlet"] += 1
+            for _d in (seen, seen2):
+                for _v in _d.values():
+                    if _o in _v: _v.remove(_o)
+            for _k3 in [k for k, v in seen3.items() if v is _o]: del seen3[_k3]
     if any(_near(o) for o in seen.get(key, []) if not (c["id"] in _LEADIDS and o["id"] in _REJ0)): continue
     # the same venue from two sources, one name carrying a bracketed reading or branch: "カフェヒンメル" / "カフェヒンメル (Cafe Himmel)",
     # "Eat Sprout - Annapolis" / "Eat Sprout (Annapolis)". Same bare name within ~120 m is one café (pin audit 2026-11-30: 10 such twins).
     key2 = norm(re.sub(r"[(（].*?[)）]|\s[-–]\s.*$", "", c["name"])) or key
-    _tw = next((o for o in seen2.get(key2, []) if abs(o["lat"] - c["lat"]) < 0.0011 and abs(o["lng"] - c["lng"]) < 0.0015 and not (c["id"] in _LEADIDS and o["id"] in _LEADIDS)), None) if len(key2) >= 4 else None
+    _tw = next((o for o in seen2.get(key2, []) if abs(o["lat"] - c["lat"]) < 0.0011 and abs(o["lng"] - c["lng"]) < 0.0015 and not (c["id"] in _LEADIDS and (o["id"] in _LEADIDS or o["id"] in _REJ0))), None) if len(key2) >= 4 else None   # a rejected record must not shadow a lead here either (2026-12-01: 5 chain outlets added from the brand's own list vanished with the rejected record)
     if _tw is not None and c["id"] not in _MEM0:
         stats["bracket-name twin within 120 m"] += 1; _twins.append((c["cc"], c["name"], _tw["name"], c.get("address"), _tw.get("address"))); continue
     # the same name at the same street address in the same town, however far apart the two pins are: one café listed twice, one pin wrong
@@ -362,7 +376,7 @@ for c in cafes:
     _a3 = re.sub(r"\b(suite|ste|unit|apt|#)\s*[\w-]+", "", (c.get("address") or "").lower())
     _a3 = norm(re.sub(r"\b(street|st|avenue|ave|road|rd|boulevard|blvd|drive|dr|lane|ln|highway|hwy|north|south|east|west|n|s|e|w)\b\.?", "", _a3))
     key3 = (c["cc"], norm(c.get("city") or ""), key2, _a3) if len(key2) >= 4 and len(_a3) >= 5 and re.search(r"\d", c.get("address") or "") else None
-    if key3 and key3 in seen3 and c["id"] not in _MEM0 and not (c["id"] in _LEADIDS and seen3[key3]["id"] in _LEADIDS):
+    if key3 and key3 in seen3 and c["id"] not in _MEM0 and not (c["id"] in _LEADIDS and (seen3[key3]["id"] in _LEADIDS or seen3[key3]["id"] in _REJ0)):
         stats["same name and street address, pins apart"] += 1; continue
     if key3: seen3.setdefault(key3, c)
     seen.setdefault(key, []).append(c)
