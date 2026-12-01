@@ -5,11 +5,13 @@ import { cafeSitemapCount } from "@/lib/cafes";
 
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: {
-      userAgent: "*",
+    // The same rules for everyone, and the AI assistants' crawlers are named so there is no doubt they are welcome: ChatGPT search (OAI-SearchBot),
+    // ChatGPT browsing for a user (ChatGPT-User), OpenAI training (GPTBot), Perplexity, Claude, Google's AI (Google-Extended), Bing and Apple.
+    rules: ["*", "OAI-SearchBot", "ChatGPT-User", "GPTBot", "PerplexityBot", "Perplexity-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "Google-Extended", "bingbot", "Applebot", "Applebot-Extended"].map((userAgent) => ({
+      userAgent,
       allow: "/",
       disallow: ["/account", "/admin", "/messages", "/api/", ...LOCALES.filter((l) => l !== "en").flatMap((l) => [`/${l}/account`, `/${l}/admin`, `/${l}/messages`])],
-    },
+    })),
     sitemap: [`${SITE_URL}/sitemap.xml`, ...Array.from({ length: cafeSitemapCount() }, (_, i) => `${SITE_URL}/cafes-sitemap/sitemap/${i}.xml`)],
   };
 }

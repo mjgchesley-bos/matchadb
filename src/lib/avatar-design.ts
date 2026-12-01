@@ -3,7 +3,7 @@
 export const DESIGN_BG = ["#dff0d6", "#e8f2dc", "#f3ead9", "#e2ecf6", "#fbe4ec", "#efe4f2", "#f6e6d6", "#dcefe6"];
 export const DESIGN_SKIN = ["#fde3cf", "#f6cfae", "#e9b58a", "#cf9468", "#a8714a", "#7d5236", "#5a3a28", "#f8d9c4"];
 export const DESIGN_HAIR = ["#2b2118", "#5a3a24", "#9a6a3a", "#d9b46a", "#b5472f", "#8a8a92", "#3f7d3a", "#c0577a", "#e9d8a6", "#3a6ab0", "#7a4a8a", "#1c1c22"];
-export const HAIR_STYLES = ["None", "Short", "Long", "Bun", "Bob", "Curly", "Cap", "Bamboo hat", "Headband", "Beret", "Ponytail", "Pigtails", "Pixie", "Space buns", "Long wavy", "Braid", "Buzz cut", "Side part", "Slicked back", "Man bun", "Mohawk", "Pompadour", "Beanie", "Bucket hat", "Undercut"];
+export const HAIR_STYLES = ["None", "Short", "Long", "Bun", "Bob", "Curly", "Cap", "Bamboo hat", "Headband", "Beret", "Ponytail", "Pigtails", "Pixie", "Space buns", "Long wavy", "Braid", "Buzz cut", "Side part", "Slicked back", "Man bun", "Mohawk", "Pompadour", "Beanie", "Bucket hat", "Undercut", "Long, in front", "Long, down the back", "Bangs", "Long with bangs"];
 export const EYES = ["Dots", "Happy", "Wide", "Sleepy", "Round glasses", "Sunglasses", "Lashes", "Wink", "Cat-eye glasses", "Aviators", "Heart sunglasses", "Square glasses"];
 export const MOUTHS = ["Smile", "Grin", "Flat", "Open", "Small", "Smirk", "Lipstick", "Kiss", "Tongue out"];
 export const EXTRAS = ["None", "Matcha cup", "Whisk", "Leaf", "Blush", "Sparkles", "Earrings", "Flower", "Bow", "Headphones", "Freckles", "Cat ears", "Stubble", "Beard", "Moustache", "Goatee"];

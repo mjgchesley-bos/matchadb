@@ -388,7 +388,7 @@ export function build(code: string) {
   else if (hs === 5) { for (let i = 0; i < 40; i++) { const a = Math.random() * Math.PI * 2, b = Math.random() * 1.15; const x = Math.sin(b) * Math.cos(a) * 0.52, z = Math.sin(b) * Math.sin(a) * 0.52 - 0.04, y = Math.cos(b) * 0.58; if (z > 0.3 && y < 0.3) continue; add(new THREE.SphereGeometry(0.16, 14, 10), hairM, x, headY + y, z, g, 0.012); } }
   else if (hs === 6) { cap(0.62, Math.PI * 0.4); const brim = add(new THREE.CylinderGeometry(0.4, 0.4, 0.045, 28, 1, false, -Math.PI / 2, Math.PI), hairM, 0, headY + 0.2, 0.5, g, 0.012); brim.scale.set(1, 1, 0.55); brim.rotation.x = 0.15; }
   else if (hs === 7) { add(new THREE.ConeGeometry(0.62, 0.42, 32), phys("#e6c47a", { roughness: 0.8 }), 0, headY + 0.58, 0, g, 0.016); add(new THREE.CylinderGeometry(0.78, 0.78, 0.045, 36), phys("#d9b46a", { roughness: 0.8 }), 0, headY + 0.36, 0, g, 0.014); }
-  else if (hs === 8) { cap(); const band = add(new THREE.TorusGeometry(0.58, 0.045, 10, 40), phys("#c0577a"), 0, headY + 0.22, 0); band.rotation.x = Math.PI / 2; band.scale.set(0.97, 1, 1); }
+  else if (hs === 8) { cap(); const band = add(new THREE.TorusGeometry(0.645, 0.042, 10, 40, Math.PI), phys("#c0577a"), 0, headY + 0.03, -0.05); band.rotation.x = -0.32; band.scale.set(0.97, 1.05, 1); }      // an arc over the hair from ear to ear, resting on it (it used to be a level ring that floated in front of the forehead)
   else if (hs === 9) { const b = add(new THREE.SphereGeometry(0.5, 28, 18), phys("#3f7d3a", { roughness: 0.8 }), 0.04, headY + 0.5, 0, g, 0.016); b.scale.set(1.15, 0.3, 1.05); add(new THREE.SphereGeometry(0.045, 10, 8), phys("#3f7d3a"), 0.04, headY + 0.67, 0); }
 
   else if (hs === 10) { cap(); add(new THREE.CapsuleGeometry(0.13, 0.6, 8, 16), hairM, 0, headY - 0.05, -0.74, g, 0.014).rotation.x = 0.3; add(new THREE.TorusGeometry(0.13, 0.035, 8, 18), phys("#c0577a"), 0, headY + 0.3, -0.56).rotation.x = Math.PI / 2 - 0.7; }
@@ -407,6 +407,11 @@ export function build(code: string) {
   else if (hs === 22) { cap(0.64, Math.PI * 0.52); add(new THREE.TorusGeometry(0.6, 0.06, 10, 40), phys(shade(H, -0.1), { roughness: 0.85 }), 0, headY + 0.2, -0.02).rotation.x = Math.PI / 2 - 0.25; add(new THREE.SphereGeometry(0.1, 14, 10), phys("#e9e4d6", { roughness: 0.9 }), 0, headY + 0.65, -0.1); }
   else if (hs === 23) { add(new THREE.CylinderGeometry(0.5, 0.6, 0.4, 32), phys(H, { roughness: 0.85 }), 0, headY + 0.42, 0, g, 0.016); add(new THREE.CylinderGeometry(0.84, 0.84, 0.04, 40), phys(H, { roughness: 0.85 }), 0, headY + 0.24, 0, g, 0.014); }
   else if (hs === 24) { cap(0.6, Math.PI * 0.3); const sw = add(new THREE.SphereGeometry(0.3, 18, 12), hairM, 0, headY + 0.42, 0.3, g, 0.012); sw.scale.set(1.1, 0.5, 0.8); }
+  // 2026-12-01: long hair that shows from the front, long hair that hangs free down the back, and fringes
+  else if (hs === 25) { cap(0.63, Math.PI * 0.5); add(new THREE.CapsuleGeometry(0.46, 0.7, 10, 24), hairM, 0, headY - 0.42, -0.14, g, 0.018).scale.set(1, 1, 0.55); for (const sx of [-1, 1]) { const lock = add(new THREE.CapsuleGeometry(0.13, 0.78, 10, 18), hairM, sx * 0.43, headY - 0.52, 0.2, g, 0.014); lock.rotation.x = -0.3; lock.rotation.z = sx * -0.2; lock.scale.set(1.15, 1, 0.7); } }
+  else if (hs === 26) { cap(0.63, Math.PI * 0.5); add(new THREE.CapsuleGeometry(0.4, 0.66, 10, 24), hairM, 0, headY - 0.5, -0.4, g, 0.018).scale.set(1.25, 1, 0.42); for (const sx of [-1, 1]) add(new THREE.CapsuleGeometry(0.09, 0.4, 8, 16), hairM, sx * 0.55, headY - 0.26, -0.1, g, 0.012); }
+  else if (hs === 27) { cap(); const fr = add(new THREE.SphereGeometry(0.3, 22, 14), hairM, 0, headY + 0.38, 0.4, g, 0.012); fr.scale.set(1.6, 0.42, 0.62); }
+  else if (hs === 28) { cap(0.63, Math.PI * 0.5); add(new THREE.CapsuleGeometry(0.4, 0.66, 10, 24), hairM, 0, headY - 0.5, -0.4, g, 0.018).scale.set(1.05, 1, 0.42); for (const sx of [-1, 1]) add(new THREE.CapsuleGeometry(0.1, 0.5, 8, 16), hairM, sx * 0.55, headY - 0.3, 0.0, g, 0.012); const fr = add(new THREE.SphereGeometry(0.3, 22, 14), hairM, 0, headY + 0.38, 0.4, g, 0.012); fr.scale.set(1.6, 0.42, 0.62); }
 
   // ---- extras
   if (extra === 2) {

@@ -3,8 +3,9 @@
 import { useEffect, useState } from "react";
 import Link from "@/i18n/Link";
 import { useT } from "@/i18n/client";
+import { nearestFirst } from "@/lib/approx-location";
 
-type Hit = { label: string; sub?: string; href: string };
+type Hit = { label: string; sub?: string; href: string; ll?: [number, number]; s?: number };
 type Group = { key: string; hits: Hit[] };
 
 // Where each kind of page keeps its review box (the Comments section has id comments-<type>).
@@ -25,9 +26,9 @@ export function ReviewFinder() {
     }
     const ctl = new AbortController();
     const id = setTimeout(() => {
-      fetch(`/api/search?q=${encodeURIComponent(v)}`, { signal: ctl.signal })
+      fetch(`/api/search?q=${encodeURIComponent(v)}&geo=1`, { signal: ctl.signal })
         .then((r) => (r.ok ? r.json() : null))
-        .then((j) => setGroups(j ? (j.groups as Group[]).filter((g) => ORDER.includes(g.key)).sort((a, b) => ORDER.indexOf(a.key) - ORDER.indexOf(b.key)) : null))
+        .then((j) => setGroups(j ? (j.groups as Group[]).filter((g) => ORDER.includes(g.key)).map((g) => (g.key === "cafes" ? { ...g, hits: nearestFirst(g.hits) } : g)).sort((a, b) => ORDER.indexOf(a.key) - ORDER.indexOf(b.key)) : null))
         .catch(() => {});
     }, 200);
     return () => {

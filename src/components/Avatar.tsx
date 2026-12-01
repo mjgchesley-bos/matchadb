@@ -144,7 +144,8 @@ export function designedFace(parts: DesignParts) {
   const [bg, skin, hs, hc, eyes, mouth, extra] = parts;
   const B = DESIGN_BG[bg], S = DESIGN_SKIN[skin], H = DESIGN_HAIR[hc], ink = "#2b2118";
   const hairBack =
-    hs === 2 ? <path d="M17 30c0-14 6-21 15-21s15 7 15 21v18H17z" fill={H} /> :
+    hs === 2 || hs === 25 ? <path d="M17 30c0-14 6-21 15-21s15 7 15 21v18H17z" fill={H} /> :
+    hs === 26 || hs === 28 ? <path d="M16.500 30c0-14 6-21 15.500-21s15.500 7 15.500 21v30h-31z" fill={H} /> :
     hs === 4 ? <path d="M17 28c0-12 6-19 15-19s15 7 15 19v8H17z" fill={H} /> :
     hs === 3 ? <circle cx="32" cy="9" r="6" fill={H} /> :
     hs === 10 ? <g fill={H}><path d="M43 20c9-1 13 8 10 22-2-7-5-11-10-13z" /><circle cx="43" cy="21" r="2.4" fill="#c0577a" /></g> :
@@ -155,6 +156,9 @@ export function designedFace(parts: DesignParts) {
     hs === 19 ? <g><circle cx="32" cy="8.5" r="5.2" fill={H} /><rect x="28" y="12.500" width="8" height="2" rx="1" fill="#3a3a42" /></g> : null;
   const hairFront =
     hs === 1 ? <path d="M19 27c0-9 5-15 13-15s13 6 13 15c-3-5-8-7-13-7s-10 2-13 7z" fill={H} /> :
+    hs === 25 ? <g fill={H}><path d="M19 27c0-9 5-14 13-14s13 5 13 14c-4-4-8-6-13-6s-9 2-13 6z" /><path d="M16.500 25c-1.500 9-1.500 19 .500 27h6.500c-2.500-8-3.500-17-2.500-25zM47.500 25c1.500 9 1.500 19-.500 27h-6.500c2.500-8 3.500-17 2.500-25z" /></g> :
+    hs === 26 ? <path d="M19 27c0-9 5-14 13-14s13 5 13 14c-4-4-8-6-13-6s-9 2-13 6z" fill={H} /> :
+    hs === 27 || hs === 28 ? <g><path d="M18.500 28c0-11 5-17 13.500-17s13.500 6 13.500 17c-4-2-8.500-2.800-13.500-2.800s-9.500 .800-13.500 2.800z" fill={H} /><path d="M25 19v6M32 18.500v6.500M39 19v6" stroke="#000" strokeWidth=".7" opacity=".14" strokeLinecap="round" /></g> :
     hs === 2 || hs === 4 ? <path d="M19 27c0-9 5-14 13-14s13 5 13 14c-4-4-8-6-13-6s-9 2-13 6z" fill={H} /> :
     hs === 3 || hs === 10 || hs === 11 || hs === 13 || hs === 14 || hs === 15 ? <path d="M19 27c0-9 5-14 13-14s13 5 13 14c-4-4-8-6-13-6s-9 2-13 6z" fill={H} /> :
     hs === 12 ? <path d="M19 28c0-10 5-16 13-16s13 6 13 16c-3-4-7-6-11-6-3 4-9 6-15 6z" fill={H} /> :
@@ -168,7 +172,7 @@ export function designedFace(parts: DesignParts) {
     hs === 5 ? <g fill={H}>{[[21, 20], [27, 15], [33, 14], [39, 16], [44, 22], [19, 27], [45, 28]].map(([x, y]) => <circle key={x} cx={x} cy={y} r="5.5" />)}</g> :
     hs === 6 ? <g><path d="M18 25c0-9 6-14 14-14s14 5 14 14z" fill={H} /><path d="M16 25h26c3 0 5 1 6 3H16z" fill={H} /></g> :
     hs === 7 ? <g><path d="M10 24h44c-3 3-9 4-22 4s-19-1-22-4z" fill="#d9b46a" /><path d="M32 6l16 19H16z" fill="#e6c47a" /><path d="M24 17l-3 7M32 12v12M40 17l3 7" stroke="#b8923f" strokeWidth="1" /></g> :
-    hs === 8 ? <g><path d="M18 26c0-9 6-14 14-14s14 5 14 14c-5-3-9-4-14-4s-9 1-14 4z" fill={H} /><rect x="18" y="22" width="28" height="3.5" rx="1.7" fill="#c0577a" /></g> :
+    hs === 8 ? <g><path d="M18 26c0-9 6-14 14-14s14 5 14 14c-5-3-9-4-14-4s-9 1-14 4z" fill={H} /><path d="M19.500 24.500c.500-8.500 5.500-13 12.500-13s12 4.500 12.500 13" fill="none" stroke="#c0577a" strokeWidth="3.200" strokeLinecap="round" /></g> :
     hs === 9 ? <g><ellipse cx="33" cy="17" rx="15" ry="6" fill="#3f7d3a" /><circle cx="33" cy="10.5" r="1.6" fill="#3f7d3a" /></g> :
     hs === 22 ? <g><path d="M18 26c0-10 6-16 14-16s14 6 14 16z" fill={H} /><rect x="17" y="22.500" width="30" height="5" rx="2.500" fill="#000" opacity="0.2" /><circle cx="32" cy="9" r="3" fill="#e9e4d6" /></g> :
     hs === 23 ? <g><path d="M10 24h44c-2 3-8 4-22 4s-20-1-22-4z" fill={H} /><path d="M18 24c0-9 5-13 14-13s14 4 14 13z" fill={H} /><rect x="18" y="21.500" width="28" height="2.500" fill="#000" opacity="0.2" /></g> : null;

@@ -4,10 +4,17 @@ import { useEffect, useRef, useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import Link from "@/i18n/Link";
 import { useT } from "@/i18n/client";
+import { nearestFirst } from "@/lib/approx-location";
 
-type Hit = { label: string; sub?: string; href: string };
+type Hit = { label: string; sub?: string; href: string; ll?: [number, number]; s?: number };
 type Result = { groups: { key: string; hits: Hit[] }[]; closest: boolean; popular: Hit[] };
 const TITLE: Record<string, string> = { products: "c.search.products", brands: "c.search.brands", producers: "c.search.producers", cafes: "c.search.cafes", places: "c.search.places", regions: "c.search.regions", cultivars: "c.search.cultivars", wholesale: "c.search.wholesale" };
+
+// Cafés that match are re-ordered here, in the browser, so the ones near the visitor come first: a café across the street beats an equally
+// good match on another continent. A clearly better name match still wins (distance can cost at most 0.3 of a match score of about 1).
+function nearFirst(j: Result | null): Result | null {
+  return j ? { ...j, groups: j.groups.map((g) => (g.key === "cafes" ? { ...g, hits: nearestFirst(g.hits) } : g)) } : j;
+}
 
 // The site-wide search bar in the header: cafés, places, brands and products in one box. Enter opens the full /search results page.
 export function SiteSearch({ variant = "header" }: { variant?: "header" | "hero" }) {
@@ -30,9 +37,9 @@ export function SiteSearch({ variant = "header" }: { variant?: "header" | "hero"
     }
     const ctl = new AbortController();
     const id = setTimeout(() => {
-      fetch(`/api/search?q=${encodeURIComponent(v)}`, { signal: ctl.signal })
+      fetch(`/api/search?q=${encodeURIComponent(v)}&geo=1`, { signal: ctl.signal })
         .then((r) => (r.ok ? r.json() : null))
-        .then((j) => setRes(j))
+        .then((j) => setRes(nearFirst(j)))
         .catch(() => {});
     }, 200);
     return () => {

@@ -4156,8 +4156,8 @@
 "city": "New York",
 "tier": "definitive-price",
 "url": "http://www.SevenGramsCaffe.com/",
-"ev": "https://sevengramscaffe.com/collections/all-products",
-"quote": "ger Cookie From $44 Limited Edition: The PB&J Stuffed Cookie From $44 Matcha White Chocolate Chip Cookie From $39 Cookie Trio Gift Box – Classic, Peanut Butter,"
+"ev": "http://seven-grams-caffe.square.site/shop/catering-pick-up-or-delivery-in-nyc/2",
+"quote": "oaves- 8 slices each)  $60.00  Dozen Cookies (3 x Classic, 3x PB, 3 x Matcha, 3 x VCC)  $75.00  Brownie Bites (8 sets of two brownie bites)  $50.00  Cold Brew Concentrate  $29.90  "
 },
 {
 "id": "6b74b1d8c6",
@@ -4326,8 +4326,8 @@
 "city": "New York",
 "tier": "definitive-price",
 "url": "http://www.sevengramscaffe.com/",
-"ev": "https://sevengramscaffe.com/collections/all-products",
-"quote": "ger Cookie From $44 Limited Edition: The PB&J Stuffed Cookie From $44 Matcha White Chocolate Chip Cookie From $39 Cookie Trio Gift Box – Classic, Peanut Butter,"
+"ev": "http://seven-grams-caffe.square.site/shop/catering-pick-up-or-delivery-in-nyc/2",
+"quote": "oaves- 8 slices each)  $60.00  Dozen Cookies (3 x Classic, 3x PB, 3 x Matcha, 3 x VCC)  $75.00  Brownie Bites (8 sets of two brownie bites)  $50.00  Cold Brew Concentrate  $29.90  "
 },
 {
 "id": "5220055f0d",
@@ -4457,7 +4457,7 @@
 "tier": "mention",
 "url": "http://www.forumcoffeeco.com/",
 "ev": "https://forum-coffee.square.site/",
-"quote": "Matcha"
+"quote": "ENCE  Most popular Signature & Seasonal Drinks Hot Coffee Cold Coffee Matcha Hot Tea Iced Tea   More Pastries Soft Serve, Shakes, & Hot Chocolate Freezes (Smoothies) "
 },
 {
 "id": "8408245656",
@@ -4666,8 +4666,8 @@
 "city": "New York",
 "tier": "definitive-price",
 "url": "http://www.sevengramscaffe.com",
-"ev": "https://sevengramscaffe.com/collections/all-products",
-"quote": "ger Cookie From $44 Limited Edition: The PB&J Stuffed Cookie From $44 Matcha White Chocolate Chip Cookie From $39 Cookie Trio Gift Box – Classic, Peanut Butter,"
+"ev": "http://seven-grams-caffe.square.site/shop/catering-pick-up-or-delivery-in-nyc/2",
+"quote": "oaves- 8 slices each)  $60.00  Dozen Cookies (3 x Classic, 3x PB, 3 x Matcha, 3 x VCC)  $75.00  Brownie Bites (8 sets of two brownie bites)  $50.00  Cold Brew Concentrate  $29.90  "
 },
 {
 "id": "91f32d6c99",
@@ -5257,7 +5257,7 @@
 "tier": "mention",
 "url": "http://www.forumcoffeeco.com/",
 "ev": "https://forum-coffee.square.site/",
-"quote": "Matcha"
+"quote": "ENCE  Most popular Signature & Seasonal Drinks Hot Coffee Cold Coffee Matcha Hot Tea Iced Tea   More Pastries Soft Serve, Shakes, & Hot Chocolate Freezes (Smoothies) "
 },
 {
 "id": "ab79b8f1c6",
@@ -9737,7 +9737,7 @@
 "tier": "mention",
 "url": "http://www.forumcoffeeco.com/",
 "ev": "https://forum-coffee.square.site/",
-"quote": "Matcha"
+"quote": "ENCE  Most popular Signature & Seasonal Drinks Hot Coffee Cold Coffee Matcha Hot Tea Iced Tea   More Pastries Soft Serve, Shakes, & Hot Chocolate Freezes (Smoothies) "
 },
 {
 "id": "30d3b32f4f",
@@ -11220,16 +11220,6 @@
 "quote": "ea blended with chocolatey Oreo cookie flavor. Matcha (Kagoshima, JP) MATCHA LATTE Smooth matcha blended with creamy milk for a rich, ear"
 },
 {
-"id": "5e03b85528",
-"name": "First XI Coffee",
-"cc": "US",
-"city": "Buchanan",
-"tier": "mention",
-"url": "http://www.firstxicoffee.com/",
-"ev": "https://www.firstxicoffee.com/",
-"quote": "ter store menu ↗ 10 Canvas · Sister store Terre Verte Ginger-cardamom matcha with oat milk, finished with cardamom. View Canvas · Sister store menu ↗ Menus and"
-},
-{
 "id": "ceef43acdb",
 "name": "Dilworth Coffee",
 "cc": "US",
@@ -12328,6 +12318,16 @@
 "url": "http://www.ground-central.com/",
 "ev": "https://groundcentral.com/products/matcha-premium-latte",
 "quote": "Organic Matcha Latte Mix, 350 g | Ground Central Skip to content Your cart is empty Continue shopp"
+},
+{
+"id": "cb62d0199b",
+"name": "Honeylux Coffee",
+"cc": "US",
+"city": "Watsonville",
+"tier": "definitive-drink",
+"url": "https://honeyluxcoffee.com",
+"ev": "https://honeylux-coffee.square.site/",
+"quote": "5  Honey Tea Bowl  Honey // Tea // Milk  $6.75 - $7.25  Out of stock  Matcha Latte  Matcha powder // Milk  $7.00 - $7.50  Steamer  $4.00 - $5.00  Hot Chocolate  $5.00 - $6."
 },
 {
 "id": "8df18ee285",
@@ -15464,10 +15464,10 @@
 "name": "Two Dog Night Creamery",
 "cc": "US",
 "city": "Windsor",
-"tier": "definitive-drink",
+"tier": "definitive-price",
 "url": "http://www.twodognightcreamery.com",
-"ev": "https://www.twodognightcreamery.com/",
-"quote": " Merch Now Available! Click here! Featured Flavors --> Matcha Organic Matcha green tea ice cream! --> --> Vegan Pistachio --> --> Cookie Monster"
+"ev": "http://twodognight.square.site/",
+"quote": "Order Here!   Featured Items  Thai Tea  $6.25 - $12.25  Banana Split  $14.00  Vegan Matcha  $6.25 - $12.25  Milkshakes  $9.25 - $10.25  Ice Cream Taco  $9.00 - $10.00  Sundae Funda"
 },
 {
 "id": "6301eaecba",
@@ -15494,10 +15494,10 @@
 "name": "Two Dog Night Creamery",
 "cc": "US",
 "city": "Sebastopol",
-"tier": "definitive-drink",
+"tier": "definitive-price",
 "url": "http://www.twodognightcreamery.com",
-"ev": "https://www.twodognightcreamery.com/",
-"quote": " Merch Now Available! Click here! Featured Flavors --> Matcha Organic Matcha green tea ice cream! --> --> Vegan Pistachio --> --> Cookie Monster"
+"ev": "http://twodognight.square.site/",
+"quote": "Order Here!   Featured Items  Thai Tea  $6.25 - $12.25  Banana Split  $14.00  Vegan Matcha  $6.25 - $12.25  Milkshakes  $9.25 - $10.25  Ice Cream Taco  $9.00 - $10.00  Sundae Funda"
 },
 {
 "id": "b24cdcb57b",
@@ -16237,7 +16237,7 @@
 "tier": "mention",
 "url": "http://www.forumcoffeeco.com/",
 "ev": "https://forum-coffee.square.site/",
-"quote": "Matcha"
+"quote": "ENCE  Most popular Signature & Seasonal Drinks Hot Coffee Cold Coffee Matcha Hot Tea Iced Tea   More Pastries Soft Serve, Shakes, & Hot Chocolate Freezes (Smoothies) "
 },
 {
 "id": "b17e92c04b",
@@ -21667,7 +21667,7 @@
 "tier": "mention",
 "url": "http://www.forumcoffeeco.com/",
 "ev": "https://forum-coffee.square.site/",
-"quote": "Matcha"
+"quote": "ENCE  Most popular Signature & Seasonal Drinks Hot Coffee Cold Coffee Matcha Hot Tea Iced Tea   More Pastries Soft Serve, Shakes, & Hot Chocolate Freezes (Smoothies) "
 },
 {
 "id": "cc14b71517",
@@ -21798,6 +21798,16 @@
 "url": "https://www.icescreaminswfl.com",
 "ev": "https://icescreaminswfl.com/menu/",
 "quote": "Fudge Super-premium Malt Amore Super-premium Maple Nut Super-premium Matcha Green Tea Super-premium Me Want Cookie™ Super-premium Mint Avalanche Super-premium"
+},
+{
+"id": "fsq5b6f2e7",
+"name": "Uptown Poke",
+"cc": "US",
+"city": "New York",
+"tier": "definitive-drink",
+"url": "http://uptownpokenyc.com",
+"ev": "http://order.chownow.com/order/12822/locations",
+"quote": ", and buckwheat noodles.  $7.99  Bubble Tea Milk Tea Milk Tea  $7.00  Matcha Tea Matcha Tea  $7.00  Taro Tea Taro Tea  $7.00  Thai Tea Thai Tea  $7.00  Mango Tea Mango Te"
 },
 {
 "id": "fsq526e66d",
@@ -23780,6 +23790,16 @@
 "quote": "ts\":[{\"id\":45146612924544,\"price\":22500,\"name\":\"B.O.T.O. RIVER Lace - Matcha - 35\",\"public_title\":\"35\",\"sku\":\"98298967\"},{\"id\":45146612957312,\"price\":22500,\"nam"
 },
 {
+"id": "fsq68a10c0",
+"name": "Todosantos Cafe & Grill",
+"cc": "US",
+"city": "Brooklyn",
+"tier": "definitive-drink",
+"url": "http://todosantos.online",
+"ev": "https://order.toasttab.com/online/todosantos-cafe-grill-1610-newkirk-ave",
+"quote": "ascarpone sauce and dusted with 100% cocoa powder $6.49+ Sugar Cookie Matcha Latte Made with our house made sugar cookie syrup, our house matcha & choice of milk. Topped wi"
+},
+{
 "id": "fsq69ef0d4",
 "name": "Deli - Santa Maria",
 "cc": "ES",
@@ -25107,7 +25127,7 @@
 "tier": "mention",
 "url": "http://forumcoffeeco.com",
 "ev": "https://forum-coffee.square.site/",
-"quote": "Matcha"
+"quote": "ENCE  Most popular Signature & Seasonal Drinks Hot Coffee Cold Coffee Matcha Hot Tea Iced Tea   More Pastries Soft Serve, Shakes, & Hot Chocolate Freezes (Smoothies) "
 },
 {
 "id": "fsq221855d",
@@ -26088,6 +26108,16 @@
 "url": "http://www.laterzacoffee.com",
 "ev": "https://laterzacoffee.com/pages/cafe-menu",
 "quote": "Green Clean, grassy, refreshing Jasmine Reserve Floral, grassy, sweet Matcha+ Bright, grassy, full Green Pomegranate Fresh, sweet, tart Herbal Tea (caffeine fre"
+},
+{
+"id": "fsq4ad4c01",
+"name": "Papermoon Diner",
+"cc": "US",
+"city": "Baltimore",
+"tier": "definitive-drink",
+"url": "http://www.papermoondiner24.com",
+"ev": "https://order.toasttab.com/online/papermoon-diner-227-w-29th-st",
+"quote": "colate ice cream $8.50 Matcha Milkshke Vanilla ice cream blended with matcha green tea $8.50 MilkShake Vanilla, Chocolate, Black & White $8"
 },
 {
 "id": "fsq525d18c",
@@ -31267,7 +31297,7 @@
 "tier": "mention",
 "url": "http://www.forumcoffeeco.com/",
 "ev": "https://forum-coffee.square.site/",
-"quote": "Matcha"
+"quote": "ENCE  Most popular Signature & Seasonal Drinks Hot Coffee Cold Coffee Matcha Hot Tea Iced Tea   More Pastries Soft Serve, Shakes, & Hot Chocolate Freezes (Smoothies) "
 },
 {
 "id": "3477e64f70",
@@ -31837,7 +31867,7 @@
 "tier": "mention",
 "url": "http://www.forumcoffeeco.com/",
 "ev": "https://forum-coffee.square.site/",
-"quote": "Matcha"
+"quote": "ENCE  Most popular Signature & Seasonal Drinks Hot Coffee Cold Coffee Matcha Hot Tea Iced Tea   More Pastries Soft Serve, Shakes, & Hot Chocolate Freezes (Smoothies) "
 },
 {
 "id": "7ae68cf563",
@@ -32177,7 +32207,7 @@
 "tier": "mention",
 "url": "http://www.forumcoffeeco.com/",
 "ev": "https://forum-coffee.square.site/",
-"quote": "Matcha"
+"quote": "ENCE  Most popular Signature & Seasonal Drinks Hot Coffee Cold Coffee Matcha Hot Tea Iced Tea   More Pastries Soft Serve, Shakes, & Hot Chocolate Freezes (Smoothies) "
 },
 {
 "id": "3f6b887bdb",
@@ -32407,7 +32437,7 @@
 "tier": "mention",
 "url": "http://www.forumcoffeeco.com/",
 "ev": "https://forum-coffee.square.site/",
-"quote": "Matcha"
+"quote": "ENCE  Most popular Signature & Seasonal Drinks Hot Coffee Cold Coffee Matcha Hot Tea Iced Tea   More Pastries Soft Serve, Shakes, & Hot Chocolate Freezes (Smoothies) "
 },
 {
 "id": "b31f465ce9",
@@ -33367,7 +33397,7 @@
 "tier": "mention",
 "url": "http://www.forumcoffeeco.com/",
 "ev": "https://forum-coffee.square.site/",
-"quote": "Matcha"
+"quote": "ENCE  Most popular Signature & Seasonal Drinks Hot Coffee Cold Coffee Matcha Hot Tea Iced Tea   More Pastries Soft Serve, Shakes, & Hot Chocolate Freezes (Smoothies) "
 },
 {
 "id": "bed5314ab6",

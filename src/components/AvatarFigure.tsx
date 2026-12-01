@@ -40,7 +40,7 @@ function Body({ parts, outfit, back }: { parts: DesignParts; outfit: [number, nu
           {hs === 5 ? <g fill={H}>{[[21, 20], [27, 15], [33, 14], [39, 16], [44, 22], [19, 27], [45, 28], [26, 34], [38, 34], [32, 30]].map(([x, y]) => <circle key={`${x}-${y}`} cx={x} cy={y} r="5.5" />)}</g> : null}
           {hs === 6 ? <g><path d="M18 25c0-9 6-14 14-14s14 5 14 14z" fill={H} /><path d="M16 25h26c3 0 5 1 6 3H16z" fill={H} /></g> : null}
           {hs === 7 ? <g><path d="M10 24h44c-3 3-9 4-22 4s-19-1-22-4z" fill="#d9b46a" /><path d="M32 6l16 19H16z" fill="#e6c47a" /></g> : null}
-          {hs === 8 ? <rect x="18" y="22" width="28" height="3.5" rx="1.7" fill="#c0577a" /> : null}
+          {hs === 8 ? <path d="M19.500 24.500c.500-8.500 5.500-13 12.500-13s12 4.500 12.500 13" fill="none" stroke="#c0577a" strokeWidth="3.200" strokeLinecap="round" /> : null}
           {hs === 9 ? <ellipse cx="33" cy="17" rx="15" ry="6" fill="#3f7d3a" /> : null}
           {hs >= 10 ? hairBack : null}
         </g>

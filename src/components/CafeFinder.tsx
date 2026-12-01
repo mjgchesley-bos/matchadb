@@ -13,6 +13,7 @@ import { useLang, useT } from "@/i18n/client";
 import { INTL_LANG, localePath, type Locale } from "@/i18n/config";
 import { rich } from "@/i18n/rich";
 import { SuggestCafe } from "@/components/SuggestCafe";
+import { rememberLocation } from "@/lib/approx-location";
 
 // Find cafés near you whose own website lists matcha, in the US, Canada, Europe, Japan, South Korea and Australia.
 // Search by ZIP, postcode or city, or use your device's location. Your position is only used in your
@@ -402,6 +403,7 @@ export function CafeFinder({ contactEmail, initialRegion = "us", explicitRegion 
     navigator.geolocation.getCurrentPosition(
       (pos) => {
         const o: Origin = { lat: pos.coords.latitude, lng: pos.coords.longitude, label: t("c.cf.yourLocation") };
+        rememberLocation(o.lat, o.lng);      // this browser only: the search box uses it to list nearby cafés first
         setMyLoc(o);
         setBusy(null);
         // A quiet, automatic fix must never pull the map away from where the visitor is already looking.

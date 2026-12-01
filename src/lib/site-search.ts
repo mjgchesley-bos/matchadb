@@ -14,7 +14,7 @@ import { SUPPLIERS } from "@/lib/suppliers";
 // One search for the whole site. Every word typed is matched separately against everything we know, so "brand + product",
 // "city + cafe", a country, a region, a producer or a cultivar all work; typos are forgiven; and when nothing matches well
 // it falls back to the closest guesses and then to popular picks, so the answer is never an empty box.
-type Hit = { label: string; sub?: string; href: string };
+type Hit = { label: string; sub?: string; href: string; ll?: [number, number]; s?: number };
 type Item = { n: string; w: string[]; hit: Hit; weight?: number };
 
 const STOP = new Set(["cafe", "cafes", "coffee", "shop", "matcha", "tea", "in", "the", "a", "of", "and", "near", "best", "buy"]);
@@ -48,13 +48,13 @@ function score(qw: string[], it: Item, min: number): number {
   return sum / qw.length + (it.n.startsWith(qw.join(" ")) ? 0.2 : 0);
 }
 
-function rank(items: Item[], qw: string[], min: number, limit: number): Hit[] {
+function rank(items: Item[], qw: string[], min: number, limit: number, withScore = false): Hit[] {
   const out: { s: number; it: Item }[] = [];
   for (const it of items) {
     const s = score(qw, it, min);
     if (s > 0) out.push({ s: s + (it.weight ?? 0), it });
   }
-  return out.sort((a, b) => b.s - a.s || a.it.hit.label.length - b.it.hit.label.length).slice(0, limit).map((x) => x.it.hit);
+  return out.sort((a, b) => b.s - a.s || a.it.hit.label.length - b.it.hit.label.length).slice(0, limit).map((x) => (withScore ? { ...x.it.hit, s: Math.round(x.s * 100) / 100 } : x.it.hit));
 }
 
 const mk = (label: string, href: string, sub?: string, extra = "", weight = 0): Item => {
@@ -99,7 +99,9 @@ async function build(): Promise<Cache> {
   }
   const cafes: Item[] = [...getCafeSlimIndex().values()].map((r) => {
     const slug = cafeSlug({ id: r[0], name: r[1], city: r[3], state: r[4], cc: r[9] ?? "" });
-    return mk(r[1], `/cafes/${slug}`, r[3], `${r[3]} ${r[4] ?? ""} ${r[9] ? countryName(r[9]) : ""} ${(aliases[r[0]] ?? []).join(" ")}`);
+    const it = mk(r[1], `/cafes/${slug}`, r[3], `${r[3]} ${r[4] ?? ""} ${r[9] ? countryName(r[9]) : ""} ${(aliases[r[0]] ?? []).join(" ")}`);
+    it.hit.ll = [Math.round(r[6] * 100) / 100, Math.round(r[7] * 100) / 100];      // lets the search box put nearby cafés first (sorted in the browser)
+    return it;
   });
   // Shops and brand-run stores (the stores directory: Kettl's shops, take-home shops...) are places people look for too, so they are found here as well.
   try {
@@ -114,7 +116,7 @@ async function build(): Promise<Cache> {
   return cache;
 }
 
-export async function searchAll(rawIn: string, opts: { only?: string; scale?: number } = {}) {
+export async function searchAll(rawIn: string, opts: { only?: string; scale?: number; geo?: boolean } = {}) {
   const raw = rawIn.trim().slice(0, 80);
   const scale = opts.scale ?? 1;
   const all = norm(raw).split(" ").filter(Boolean);
@@ -129,7 +131,7 @@ export async function searchAll(rawIn: string, opts: { only?: string; scale?: nu
 
   // Cafés lead: most people searching the site are looking for a place to drink matcha.
   const lists: [string, Item[], number][] = [
-    ["cafes", c.cafes, Math.round(8 * scale)],
+    ["cafes", c.cafes, opts.geo ? 40 : Math.round(8 * scale)],      // with geo, the browser keeps the 8 best after weighing distance
     ["places", c.places, Math.round(5 * scale)],
     ["brands", c.brands, Math.round(4 * scale)],
     ["wholesale", c.wholesale, Math.round(3 * scale)],
@@ -138,7 +140,7 @@ export async function searchAll(rawIn: string, opts: { only?: string; scale?: nu
     ["regions", c.regions, Math.round(3 * scale)],
     ["cultivars", c.cultivars, Math.round(3 * scale)],
   ];
-  const run = (qw: string[], min: number) => lists.map(([k, items, n]) => ({ key: k, hits: rank(items, qw, min, n) })).filter((g) => g.hits.length);
+  const run = (qw: string[], min: number) => lists.map(([k, items, n]) => ({ key: k, hits: rank(items, qw, min, n, !!opts.geo && k === "cafes") })).filter((g) => g.hits.length);
 
   // 1. every word matches (typos allowed); 2. ignoring filler words like "cafe"/"matcha"; 3. closest guesses: any one word matches.
   let groups = run(all, 0.6);
@@ -156,12 +158,13 @@ export async function searchAll(rawIn: string, opts: { only?: string; scale?: nu
         else groups.push(x);
       }
     }
-    groups = groups.map((g) => ({ ...g, hits: g.hits.slice(0, 4) }));
+    groups = groups.map((g) => ({ ...g, hits: g.hits.slice(0, opts.geo && g.key === "cafes" ? 40 : 4) }));
   }
   // A group whose top hit is exactly what was typed (a country, a brand, a region) leads.
   const qn = all.join(" ");
   const lead = (g: { hits: Hit[] }) => (norm(g.hits[0].label) === qn ? 2 : norm(g.hits[0].label).includes(qn) ? 1 : 0);
-  groups.sort((a, b) => lead(b) - lead(a));
+  // Cafés always come first (owner, 2026-12-01); the other groups follow, an exact match leading.
+  groups.sort((a, b) => (b.key === "cafes" ? 1 : 0) - (a.key === "cafes" ? 1 : 0) || lead(b) - lead(a));
   // 4. still nothing: popular picks, so the box is never empty.
   let popular: Hit[] = [];
   if (!groups.length) {
