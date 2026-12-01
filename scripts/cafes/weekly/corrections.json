@@ -1220,10 +1220,12 @@
   },
   "fsq69366a1": {
    "set": {
-    "url": "https://www.instagram.com/nezunonaka_matcha_stand/"
+    "url": "https://www.instagram.com/nezunonaka_matcha_stand/",
+    "lat": 35.71985,
+    "lng": 139.76301
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "pin was 930 km away in Miyazaki; moved to the address geocode (Mapbox, address level: 文京区根津1丁目22番12号)",
+   "at": "2026-11-30"
   },
   "57d13ab7c7": {
    "set": {
@@ -2536,10 +2538,12 @@
    "set": {
     "address": "Dobra 40 (Elektrownia Powiśle)",
     "city": "Warszawa",
-    "zip": "00-344"
+    "zip": "00-344",
+    "lat": 52.24014,
+    "lng": 21.02706
    },
-   "why": "Poland audit: address per the venue's own site/listing",
-   "at": "2026-11-14"
+   "why": "pin was 396 km away in western Poland; moved to the address geocode (OpenStreetMap building: Dobra 40, Powiśle, Warszawa)",
+   "at": "2026-11-30"
   },
   "a3d5ccf10b": {
    "set": {
@@ -2762,6 +2766,14 @@
     "checked": "2026-11-30"
    },
    "why": "Owner (claimed listing, business-domain email 2026-11-30) asked for 'Ste 109' and the right website / menu / ordering links; each confirmed on the cafe's own site: address in its footer, /matcha and /menus pages live, order.toasttab.com/online/pineapplesol is its 'Order' link. Old links were its lunch page and a Toast rewards sign-up.",
+   "at": "2026-11-30"
+  },
+  "93816a43f1": {
+   "set": {
+    "lat": 46.81308,
+    "lng": -71.20301
+   },
+   "why": "pin was on 23 Rue Notre-Dame in Bromptonville, 159 km away; moved to 23 Rue Notre-Dame, Québec G1K 4E9 (Mapbox, address level)",
    "at": "2026-11-30"
   }
  }

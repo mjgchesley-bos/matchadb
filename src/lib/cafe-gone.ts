@@ -15,8 +15,9 @@ function reason(why: string): { text: string; named: boolean } {
   if (/closed/.test(w)) return { text: "Its own website or notice says it has closed.", named: true };
   if (/duplicate/.test(w)) return { text: "It was a second copy of another listing.", named: true };
   if (/chain|outlets|franchise/.test(w)) return { text: "It belongs to a large chain. The map lists independent cafés and a few matcha specialists.", named: true };
-  if (w) return { text: "We could not confirm a matcha drink on its own menu, and the map only lists places where we could.", named: true };
-  return { text: "It is no longer on the matcha map.", named: true };
+  if (/no fixed|pop-?up|\bcart\b|trailer|\bstall\b|home-based|residential|not a (venue|caf)|no venue|unrelated|agency|not food|cannot (load|verify)|not found/.test(w)) return { text: "We could not confirm a café at a fixed address for it.", named: true };
+  if (/no matcha|matcha only|no drink|dessert|restaurant|bakery|ice-cream|retail|product|review|whisk|sweets/.test(w)) return { text: "We could not confirm a matcha drink on its own menu, and the map only lists places where we could.", named: true };
+  return { text: "It did not meet the map's listing rules when we last checked.", named: true };
 }
 
 // The three-letter country code a town's cafés carry in their addresses ("aut" for Innsbruck).

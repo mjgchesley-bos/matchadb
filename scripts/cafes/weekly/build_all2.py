@@ -318,7 +318,9 @@ DROP_IDS = {"e954a130b5", "ec78dcf276", "fsq4e5aac6", "d0672fc10f", "da0d167240"
 cafes = [c for c in cafes if c["id"] not in DROP_IDS]
 def norm(s): return re.sub(r'[\W_]+', '', s.lower())
 cafes.sort(key=lambda c: -c["conf"])
-kept, seen = [], {}
+kept, seen, seen2, _twins = [], {}, {}, []
+_MEM0_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "member_cafes.json")
+_MEM0 = set(json.load(open(_MEM0_FILE))) if os.path.exists(_MEM0_FILE) else set()   # a café members rated or saved is never the twin that gets dropped
 for c in cafes:
     key = norm(c["name"]) or c["id"]
     def _near(o):
@@ -329,9 +331,17 @@ for c in cafes:
             if _na and _no and _na[0] != _no[0]: wide = False
         return abs(o["lat"] - c["lat"]) < (0.012 if wide else 0.0015) and abs(o["lng"] - c["lng"]) < (0.016 if wide else 0.002)
     if any(_near(o) for o in seen.get(key, []) if not (c["id"] in _LEADIDS and o["id"] in _REJ0)): continue
+    # the same venue from two sources, one name carrying a bracketed reading or branch: "カフェヒンメル" / "カフェヒンメル (Cafe Himmel)",
+    # "Eat Sprout - Annapolis" / "Eat Sprout (Annapolis)". Same bare name within ~120 m is one café (pin audit 2026-11-30: 10 such twins).
+    key2 = norm(re.sub(r"[(（].*?[)）]|\s[-–]\s.*$", "", c["name"])) or key
+    _tw = next((o for o in seen2.get(key2, []) if abs(o["lat"] - c["lat"]) < 0.0011 and abs(o["lng"] - c["lng"]) < 0.0015 and not (c["id"] in _LEADIDS and o["id"] in _LEADIDS)), None) if len(key2) >= 4 else None
+    if _tw is not None and c["id"] not in _MEM0:
+        stats["bracket-name twin within 120 m"] += 1; _twins.append((c["cc"], c["name"], _tw["name"], c.get("address"), _tw.get("address"))); continue
     seen.setdefault(key, []).append(c)
+    seen2.setdefault(key2, []).append(c)
     kept.append(c)
 cafes = kept
+print('bracket-name twins dropped:', len(_twins), json.dumps(_twins[:25], ensure_ascii=False))
 import difflib
 _CJK = re.compile(r"[぀-ヿ㐀-鿿가-힯]")
 def _nn(x): return re.sub(r"[\W_]+", "", unicodedata.normalize("NFKD", x.lower()).encode("ascii", "ignore").decode()) or re.sub(r"[\W_]+", "", x.lower())

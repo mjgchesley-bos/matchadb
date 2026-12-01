@@ -25728,9 +25728,9 @@
   "at": "2026-11-12"
  },
  "fsq69b7156": {
-  "d": "KEEP",
-  "r": "name-only web check: Poke, matcha and bubble tea bar in Canada Water Station ticket hall; own site.",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 7464bce232 (same name, same address, pins within 120 m)",
+  "at": "2026-11-30"
  },
  "fsq6866776": {
   "d": "KEEP",
@@ -76542,12 +76542,9 @@
   "q": null
  },
  "fsq4e7d581": {
-  "d": "KEEP",
-  "r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: ",
-  "at": "2026-11-19",
-  "rule": "R6",
-  "ev": null,
-  "q": null
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 0b89e250f0 (same name, same address, pins within 120 m)",
+  "at": "2026-11-30"
  },
  "809446dfd3": {
   "d": "KEEP",
@@ -76590,12 +76587,9 @@
   "q": null
  },
  "fsq4b59b17": {
-  "d": "KEEP",
-  "r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: ",
-  "at": "2026-11-19",
-  "rule": "R6",
-  "ev": null,
-  "q": null
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 60ac37417f (same name, same address, pins within 120 m)",
+  "at": "2026-11-30"
  },
  "fsq622ee49": {
   "d": "KEEP",
@@ -80612,6 +80606,51 @@
  "fsqb829d89": {
   "d": "REMOVE",
   "r": "Vienna follow-up: duplicate of Demmers Teahouse, Nádor utca 20",
+  "at": "2026-11-30"
+ },
+ "6c507f9871": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 439ff445a0 (same name, same address, pins within 120 m)",
+  "at": "2026-11-30"
+ },
+ "fsq4b6618e": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 96647f90c0 (same name, same address, pins within 120 m)",
+  "at": "2026-11-30"
+ },
+ "fsq5eaceb2": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 2986ac32e2 (same name, same address, pins within 120 m)",
+  "at": "2026-11-30"
+ },
+ "fsq56a8588": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of de19325e20 (same name, same address, pins within 120 m)",
+  "at": "2026-11-30"
+ },
+ "fsq53c79eb": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of b1a1c875f3 (same name, same address, pins within 120 m)",
+  "at": "2026-11-30"
+ },
+ "fsq546fce3": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of cd62d9ecc7 (same name, same address, pins within 120 m)",
+  "at": "2026-11-30"
+ },
+ "fsq641ef30": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 5bf4b1faeb (same name, same address, pins within 120 m)",
+  "at": "2026-11-30"
+ },
+ "fcea1eed7a": {
+  "d": "REMOVE",
+  "r": "chain: Blue Bottle Coffee (about 100 cafés); found in the pin audit, its pin was also 41 km off",
+  "at": "2026-11-30"
+ },
+ "fsq4f32497": {
+  "d": "REMOVE",
+  "r": "chain: Blue Bottle Coffee (about 100 cafés)",
   "at": "2026-11-30"
  }
 }

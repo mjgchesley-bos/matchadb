@@ -8,7 +8,7 @@ import { ReportNoMatchaButton } from "@/components/ReportNoMatchaButton";
 import { CafeMenuManager } from "@/components/CafeMenuManager";
 import { JsonLd } from "@/components/JsonLd";
 import { ProductRating } from "@/components/ProductRating";
-import { cityPath, citySlug, MIN_CAFES_FOR_CITY_PAGE, getPlaceIndex } from "@/lib/cafe-places";
+import { cityLabel, cityPath, citySlug, MIN_CAFES_FOR_CITY_PAGE, getPlaceIndex } from "@/lib/cafe-places";
 import { DEMO_CAFE_ID } from "@/lib/demo-cafe-data";
 import { publishedPhone, visiblePhone } from "@/lib/blocked-phones";
 import { chainSiblings, getCafeBySlug, nearbyCafes, redirectedCafeSlug } from "@/lib/cafes";
@@ -28,7 +28,7 @@ import { goneCafe } from "@/lib/cafe-gone";
 import { CafeGone } from "@/components/CafeGone";
 import { OwnerFreshness } from "@/components/OwnerFreshness";
 import { matchaItem } from "@/lib/cafe-snippet";
-import { CONTACT_EMAIL } from "@/lib/site";
+import { CONTACT_EMAIL, SITE_URL } from "@/lib/site";
 import { getT } from "@/i18n/server";
 import { INTL_LANG, isLocale, localePath, type Locale } from "@/i18n/config";
 import { pageAlternates } from "@/i18n/seo";
@@ -144,13 +144,31 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
       <JsonLd
         data={{
           "@context": "https://schema.org",
-          "@type": "CafeOrCoffeeShop",
-          name: c.name,
-          url: c.url ?? undefined,
-          telephone: publishedPhone(c.id, c.phone) ?? undefined,
-          hasMenu: c.menu ?? undefined,
-          address: { "@type": "PostalAddress", streetAddress: c.address, addressLocality: c.city, addressRegion: c.state || undefined, postalCode: c.zip, addressCountry: c.cc ?? "US" },
-          geo: { "@type": "GeoCoordinates", latitude: c.lat, longitude: c.lng },
+          "@graph": [
+            {
+              "@type": "CafeOrCoffeeShop",
+              "@id": `${SITE_URL}/cafes/${cafeSlug(c)}#cafe`,
+              name: c.name,
+              url: siteUrl ?? undefined,
+              telephone: phone ?? undefined,
+              hasMenu: c.menu ?? undefined,
+              image: owner?.page.cover_path ? cafeMediaUrl(owner.page.cover_path) : undefined,
+              logo: owner?.page.logo_path ? cafeMediaUrl(owner.page.logo_path) : undefined,
+              sameAs: Object.entries(socialLinks).filter(([k]) => k !== "website" && k !== "linkinbio").map(([, v]) => v),
+              address: { "@type": "PostalAddress", streetAddress: c.address, addressLocality: c.city, addressRegion: c.state || undefined, postalCode: c.zip, addressCountry: c.cc ?? "US" },
+              geo: { "@type": "GeoCoordinates", latitude: c.lat, longitude: c.lng },
+            },
+            {
+              // the trail Google shows above the result: Matcha cafés > country > city > café
+              "@type": "BreadcrumbList",
+              itemListElement: [
+                { "@type": "ListItem", position: 1, name: "Matcha cafés", item: `${SITE_URL}/cafes` },
+                { "@type": "ListItem", position: 2, name: countryName(cc, "en"), item: `${SITE_URL}/cafes/in/${cc.toLowerCase()}` },
+                ...(cityHub ? [{ "@type": "ListItem", position: 3, name: cityLabel(cityHub, "en"), item: `${SITE_URL}${cityPath(cityHub)}` }] : []),
+                { "@type": "ListItem", position: cityHub ? 4 : 3, name: c.name, item: `${SITE_URL}/cafes/${cafeSlug(c)}` },
+              ],
+            },
+          ],
         }}
       />
 
@@ -162,7 +180,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
         / <Link href={`/cafes/in/${cc.toLowerCase()}`} className="hover:text-ink-muted">{countryName(cc, lang)}</Link>
         {cityHub && (
           <>
-            {" "}/ <Link href={cityPath(cityHub)} className="hover:text-ink-muted">{cityHub.city}</Link>
+            {" "}/ <Link href={cityPath(cityHub)} className="hover:text-ink-muted">{cityLabel(cityHub, lang)}</Link>
           </>
         )}{" "}
         / {c.name}
