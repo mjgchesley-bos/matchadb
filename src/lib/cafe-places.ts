@@ -1,3 +1,5 @@
+import fs from "node:fs";
+import path from "node:path";
 import { getAllCafes } from "@/lib/cafes";
 import type { Cafe } from "@/lib/cafe-types";
 
@@ -52,3 +54,32 @@ export function otherCafes(cc: string): Cafe[] {
 export const otherPages = (cc: string): number => Math.ceil(otherCafes(cc).length / OTHER_CHUNK);
 
 export const cityPath = (e: Pick<CityEntry, "cc" | "slug">): string => `/cafes/in/${e.cc.toLowerCase()}/${encodeURIComponent(e.slug)}`;
+
+// Japanese cities are filed under their Japanese name; pages in a Latin-script language show both, "Kyoto (京都市)", because that is how visitors search.
+// Only names that mean one place: 中央区 / 北区 / 港区 exist in several cities and stay as written.
+const CITY_EN: Record<string, string> = {
+  京都市: "Kyoto", 大阪市: "Osaka", 名古屋市: "Nagoya", 横浜市: "Yokohama", 福岡市: "Fukuoka", 札幌市: "Sapporo", 神戸市: "Kobe", 広島市: "Hiroshima", 仙台市: "Sendai", 奈良市: "Nara", 金沢市: "Kanazawa",
+  宇治市: "Uji", 鎌倉市: "Kamakura", 川崎市: "Kawasaki", さいたま市: "Saitama", 千葉市: "Chiba", 静岡市: "Shizuoka", 浜松市: "Hamamatsu", 新潟市: "Niigata", 岡山市: "Okayama", 熊本市: "Kumamoto",
+  那覇市: "Naha", 北九州市: "Kitakyushu", 堺市: "Sakai", 相模原市: "Sagamihara", 渋谷区: "Shibuya, Tokyo", 新宿区: "Shinjuku, Tokyo", 台東区: "Taito, Tokyo", 千代田区: "Chiyoda, Tokyo", 目黒区: "Meguro, Tokyo",
+  世田谷区: "Setagaya, Tokyo", 豊島区: "Toshima, Tokyo", 江東区: "Koto, Tokyo", 墨田区: "Sumida, Tokyo", 文京区: "Bunkyo, Tokyo", 品川区: "Shinagawa, Tokyo", 杉並区: "Suginami, Tokyo", 中野区: "Nakano, Tokyo",
+};
+export const cityLabel = (e: Pick<CityEntry, "cc" | "city">, lang: string): string => {
+  const en = e.cc === "JP" && !["ja", "zh", "ko"].includes(lang) ? CITY_EN[e.city] : undefined;
+  return en ? `${en} (${e.city})` : e.city;
+};
+
+// A city page whose cafés were folded into another name ("Prague" into "Praha", a Kyoto ward into Kyoto) forwards there.
+// data/city-redirects.json is written by scripts/cafes/weekly/city_hygiene.py: "CC/old-slug" -> "new-slug".
+let cityRedirects: Record<string, string> | null = null;
+export function cityRedirect(cc: string, slug: string): CityEntry | null {
+  if (!cityRedirects) {
+    try {
+      cityRedirects = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "city-redirects.json"), "utf8")) as Record<string, string>;
+    } catch {
+      cityRedirects = {};
+    }
+  }
+  const to = cityRedirects[`${cc.toUpperCase()}/${slug}`];
+  const e = to ? getPlaceIndex().cities.get(`${cc.toUpperCase()}/${to}`) : undefined;
+  return e && e.cafes.length >= MIN_CAFES_FOR_CITY_PAGE ? e : null;
+}

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { PageHero, Panel } from "@/components/PageUI";
 import Link from "@/i18n/Link";
 import { notFound } from "next/navigation";
-import { cityPath, getPlaceIndex, otherPages, otherCafes } from "@/lib/cafe-places";
+import { cityPath, getPlaceIndex, otherPages, otherCafes, cityLabel } from "@/lib/cafe-places";
 import { countryName } from "@/lib/cafe-types";
 import { isLocale, type Locale } from "@/i18n/config";
 import { getT } from "@/i18n/server";
@@ -49,7 +49,7 @@ export default async function CafeCountry({ params }: { params: Promise<Params> 
         <ul className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {cities.map((e) => (
             <li key={e.slug} className="flex items-baseline justify-between gap-3 rounded-md border-2 border-line bg-paper-raised px-4 py-3 shadow-sm hover:border-matcha hover:bg-matcha-soft">
-              <Link href={cityPath(e)} className="text-ink hover:text-matcha">{e.city}{e.state ? `, ${e.state}` : ""}</Link>
+              <Link href={cityPath(e)} className="text-ink hover:text-matcha">{cityLabel(e, lang)}{e.state ? `, ${e.state}` : ""}</Link>
               <span className="text-sm tabular-nums text-ink-faint">{e.cafes.length}</span>
             </li>
           ))}

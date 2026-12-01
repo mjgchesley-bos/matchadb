@@ -405,6 +405,11 @@ def _rest_ok(c):
 _b4 = len(cafes)
 cafes = [c for c in cafes if _rest_ok(c)]
 print("restaurant rule removed", _b4 - len(cafes), "venues")
+# One town, one name, one city page (city_hygiene.py; LESSONS 2026-11-30). Runs before corrections so a verified correction always wins.
+import sys as _sys0
+_sys0.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import city_hygiene as _ch
+print("city names:", dict(_ch.apply(cafes)))
 # Verified corrections (corrections.json, keyed by the venue's output id): renames, new website/phone/address confirmed by us. They survive every rebuild.
 _CORR_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "corrections.json")
 _CORR = json.load(open(_CORR_FILE, encoding="utf-8")).get("corrections", {}) if os.path.exists(_CORR_FILE) else {}

@@ -1,14 +1,16 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageUI";
 import Link from "@/i18n/Link";
-import { notFound } from "next/navigation";
-import { MIN_CAFES_FOR_CITY_PAGE, OTHER_CHUNK, cityPath, getPlaceIndex, otherCafes, otherPages } from "@/lib/cafe-places";
+import { notFound, permanentRedirect } from "next/navigation";
+import { MIN_CAFES_FOR_CITY_PAGE, OTHER_CHUNK, cityLabel, cityPath, cityRedirect, getPlaceIndex, otherCafes, otherPages } from "@/lib/cafe-places";
+import { getCafeExtras, getCafeProfile } from "@/lib/cafe-profiles";
+import { formatHours } from "@/lib/hours-format";
 import { matchaItem } from "@/lib/cafe-snippet";
 import { JsonLd } from "@/components/JsonLd";
 import { SITE_URL } from "@/lib/site";
 import { cafeSlug, countryName, formatPlace } from "@/lib/cafe-types";
 import type { Cafe } from "@/lib/cafe-types";
-import { isLocale, type Locale } from "@/i18n/config";
+import { isLocale, localePath, type Locale } from "@/i18n/config";
 import { getT } from "@/i18n/server";
 import { pageAlternates } from "@/i18n/seo";
 
@@ -26,7 +28,12 @@ function find(cc: string, city: string) {
   const e = getPlaceIndex().cities.get(`${cc.toUpperCase()}/${slug}`);
   return e && e.cafes.length >= MIN_CAFES_FOR_CITY_PAGE ? e : null;
 }
-const placeOf = (e: { city: string; state: string; cc: string }, lang: Locale) => `${e.city}, ${e.cc === "US" ? e.state : countryName(e.cc, lang)}`.replace(/, $/, "");
+const placeOf = (e: { city: string; state: string; cc: string }, lang: Locale) => `${cityLabel(e, lang)}, ${e.cc === "US" ? e.state : countryName(e.cc, lang)}`.replace(/, $/, "");
+const median = (xs: number[]) => {
+  const s = [...xs].sort((a, b) => a - b);
+  return s.length % 2 ? s[(s.length - 1) / 2] : (s[s.length / 2 - 1] + s[s.length / 2]) / 2;
+};
+const money = (n: number) => `$${Number.isInteger(n) ? n : n.toFixed(2)}`;
 
 // Matcha-focused cafés first (matcha in the name or all over the menu), then those with a priced matcha item, then the rest.
 function pickCafes(list: Cafe[]): Cafe[] {
@@ -51,7 +58,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     const alternates = pageAlternates(lang, `/cafes/in/${cc.toLowerCase()}/other-${on}`);
     return { title, description, alternates, openGraph: { title, description, url: alternates.canonical } };
   }
-  const e = find(cc, city);
+  const e = find(cc, city) ?? cityRedirect(cc, decodeURIComponent(city));
   if (!e) return { title: t("cafe.notFound"), robots: { index: false } };
   const place = placeOf(e, lang);
   const alternates = pageAlternates(lang, `/cafes/in/${cc.toLowerCase()}/${encodeURIComponent(e.slug)}`);
@@ -96,8 +103,13 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
       </main>
     );
   }
-  const e = find(cc, city);
-  if (!e) notFound();
+  const found = find(cc, city);
+  if (!found) {
+    const to = cityRedirect(cc, decodeURIComponent(city)); // its cafés were folded into another city name
+    if (to) permanentRedirect(localePath(lang, cityPath(to)));
+    notFound();
+  }
+  const e = found;
   const place = placeOf(e, lang);
   const cafes = [...e.cafes].sort((a, b) => a.name.localeCompare(b.name));
   const en = lang === "en";
@@ -111,6 +123,25 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
     .slice(0, 8)
     .map((v) => v.x);
   const url = `${SITE_URL}${cityPath(e)}`;
+  // Facts for the summary, the rows and the questions below: all from the cafés' own menus and websites, nothing estimated.
+  const label = cityLabel(e, lang);
+  const specialists = pickCafes(e.cafes).filter((c) => c.focus || c.via === "name");
+  const hoursOf = new Map(
+    cafes.map((c) => {
+      const h = getCafeProfile(c.id)?.hours ?? getCafeExtras(c.id)?.hours ?? null;
+      return [c.id, h && h.length ? formatHours(h, c.cc).slice(0, 3) : null] as const;
+    }),
+  );
+  const withHours = [...hoursOf.values()].filter(Boolean).length;
+  const asOf = new Date().toLocaleDateString("en-US", { month: "long", year: "numeric" });
+  const faq: [string, string][] = en
+    ? [
+        [`How many cafés serve matcha in ${label}?`, `${cafes.length} cafés in ${place} are on the MatchaDB map as of ${asOf}. Each one lists matcha on its own menu or website, has matcha in its name, or was confirmed by its owner or by locals.`],
+        ...(specialists.length ? [[`Which cafés in ${label} specialise in matcha?`, `${specialists.slice(0, 8).map((c) => c.name).join(", ")}${specialists.length > 8 ? ` and ${specialists.length - 8} more` : ""}. These put matcha at the centre of the menu or carry it in their name.`] as [string, string]] : []),
+        ...(prices.length >= 3 ? [[`How much does a matcha drink cost in ${label}?`, `On the ${prices.length} menus that show a price, a matcha drink costs ${money(Math.min(...prices))} to ${money(Math.max(...prices))}, with ${money(median(prices))} in the middle. Prices are the cafés' own and can change.`] as [string, string]] : []),
+        [`How does a café get on this list?`, `We read each café's own menu or website and list it when matcha is on it. Large chains are left out, and a café is removed if it closes or stops serving matcha. Owners can claim their page and add their menu, hours and photos.`],
+      ]
+    : [];
   return (
     <main className="flex-1 max-w-4xl mx-auto w-full px-6 py-10">
       <JsonLd
@@ -123,12 +154,13 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
               numberOfItems: cafes.length,
               itemListElement: cafes.slice(0, 50).map((c, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE_URL}/cafes/${cafeSlug(c)}`, name: c.name })),
             },
+            ...(faq.length ? [{ "@type": "FAQPage", mainEntity: faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) }] : []),
             {
               "@type": "BreadcrumbList",
               itemListElement: [
                 { "@type": "ListItem", position: 1, name: "Matcha cafés", item: `${SITE_URL}/cafes` },
                 { "@type": "ListItem", position: 2, name: countryName(e.cc, "en"), item: `${SITE_URL}/cafes/in/${cc.toLowerCase()}` },
-                { "@type": "ListItem", position: 3, name: e.city, item: url },
+                { "@type": "ListItem", position: 3, name: label, item: url },
               ],
             },
           ],
@@ -140,10 +172,16 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
         lede={<>{en
           ? `${cafes.length} cafés in ${place} list matcha on their own menu or website${prices.length >= 3 ? `; where a price is shown, matcha drinks run about $${Math.min(...prices)}–$${Math.max(...prices)}` : ""}. Each entry links to the café's page with its menu evidence, directions, and member ratings and reviews.`
           : t("pl.city.desc", { n: cafes.length, place })}</>}
+        tiles={en ? ([
+          ["cafés with matcha", String(cafes.length)],
+          ...(specialists.length ? [["matcha specialists", String(specialists.length)] as [string, string]] : []),
+          ...(prices.length >= 3 ? [["matcha drink price", `${money(Math.min(...prices))}–${money(Math.max(...prices))}`] as [string, string]] : []),
+          ...(withHours ? [["with hours listed", String(withHours)] as [string, string]] : []),
+        ] as [string, string][]) : undefined}
       />
       {en && picks.length > 0 && (
         <section className="mt-6 rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm sm:p-6" aria-labelledby="picks">
-          <h2 id="picks" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Best places for matcha in {e.city}</h2>
+          <h2 id="picks" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Best places for matcha in {label}</h2>
           <p className="mt-1 text-sm text-ink-muted">Cafés where matcha is front and centre, or where we found a priced matcha item on their own menu.</p>
           <ul className="mt-3 grid gap-3 sm:grid-cols-2">
             {picks.map((c) => {
@@ -160,27 +198,42 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
         </section>
       )}
       <section className="mt-6 rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm sm:p-6" aria-labelledby="all-cafes">
-      <h2 id="all-cafes" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">{en ? `All ${cafes.length} matcha cafés in ${e.city}` : t("pl.city.h1", { place })}</h2>
+      <h2 id="all-cafes" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">{en ? `All ${cafes.length} matcha cafés in ${label}` : t("pl.city.h1", { place })}</h2>
       <ul className="mt-3 divide-y-2 divide-line">
         {cafes.map((c) => {
           const it = itemOf.get(c.id);
           return (
             <li key={c.id} className="py-3">
               <Link href={`/cafes/${cafeSlug(c)}`} className="font-medium text-ink hover:text-matcha">{c.name}</Link>
+              {en && (c.focus || c.via === "name") && <span className="ml-2 rounded-full border border-matcha bg-matcha-soft px-2 py-0.5 align-middle text-[0.7rem] font-medium text-forest">Matcha specialist</span>}
               {en && it && <span className="ml-2 text-sm text-ink-muted">{it.name}, {it.price}</span>}
               <span className="block text-sm text-ink-faint">{formatPlace(c, lang)}</span>
+              {hoursOf.get(c.id) && <span className="block text-sm text-ink-muted">{hoursOf.get(c.id)!.map((h) => `${h.days ? h.days + " " : ""}${h.time}`).join(" · ")}</span>}
             </li>
           );
         })}
       </ul>
       </section>
+      {faq.length > 0 && (
+        <section className="mt-6 rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm sm:p-6" aria-labelledby="city-faq">
+          <h2 id="city-faq" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Matcha in {label}: quick answers</h2>
+          <dl className="mt-3 divide-y-2 divide-line">
+            {faq.map(([q, a]) => (
+              <div key={q} className="py-3">
+                <dt className="font-medium text-ink">{q}</dt>
+                <dd className="mt-1 text-sm leading-relaxed text-ink-muted">{a}</dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+      )}
       {en && nearby.length > 0 && (
         <section className="mt-6 rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm sm:p-6" aria-labelledby="nearby">
           <h2 id="nearby" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Matcha in nearby cities</h2>
           <p className="mt-3 flex flex-wrap gap-2 text-sm">
             {nearby.map((x) => (
               <Link key={x.slug} href={cityPath(x)} className="rounded-full border-2 border-line-strong px-3 py-1 text-ink hover:bg-matcha-soft">
-                {x.city} ({x.cafes.length})
+                {cityLabel(x, lang)} ({x.cafes.length})
               </Link>
             ))}
           </p>

@@ -24,6 +24,8 @@ import { cafeHasOwner, getOwnerData, ownedPageFreshness } from "@/lib/cafe-owner
 import { accentStyle, cafeMediaUrl, DAYS } from "@/lib/cafe-owner-page";
 import { SocialIcons } from "@/components/SocialIcons";
 import { formatHours } from "@/lib/hours-format";
+import { goneCafe } from "@/lib/cafe-gone";
+import { CafeGone } from "@/components/CafeGone";
 import { OwnerFreshness } from "@/components/OwnerFreshness";
 import { matchaItem } from "@/lib/cafe-snippet";
 import { CONTACT_EMAIL } from "@/lib/site";
@@ -58,7 +60,11 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const lang: Locale = isLocale(raw) ? raw : "en";
   const t = getT(lang);
   const c = getCafeBySlug(slug);
-  if (!c) return { title: t("cafe.notFound"), robots: { index: false } };
+  if (!c) {
+    const gone = redirectedCafeSlug(slug) ? null : goneCafe(slug);
+    if (gone) return { title: `${gone.name ?? "This café"}: no longer on the matcha map`, description: gone.hub ? `Matcha cafés in ${gone.hub.city} that are on the map.` : undefined, robots: { index: false, follow: true } };
+    return { title: t("cafe.notFound"), robots: { index: false } };
+  }
   let title = t("cafe.meta.title", { name: c.name, loc: loc(c, lang) });
   let description = t(c.via === "name" ? "cafe.meta.desc.name" : c.via === "reported" ? "cafe.meta.desc.reported" : c.via === "owner" ? "cafe.meta.desc.owner" : "cafe.meta.desc.web", { name: c.name, where: formatPlace(c, lang) });
   if (lang === "en") {
@@ -90,7 +96,9 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   if (!c) {
     const to = redirectedCafeSlug(slug);
     if (to) permanentRedirect(localePath(lang, `/cafes/${to}`));
-    notFound();
+    const gone = goneCafe(slug);
+    if (!gone) notFound();
+    return <CafeGone gone={gone} lang={lang} />;
   }
   // A venue renamed with its place in brackets keeps working at its old address, which now forwards to the current one (one page for Google, not two).
   if (slug !== cafeSlug(c)) permanentRedirect(localePath(lang, `/cafes/${cafeSlug(c)}`));
