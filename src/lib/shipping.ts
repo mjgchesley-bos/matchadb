@@ -128,7 +128,7 @@ const EU_COUNTRIES = new Set("AT BE BG HR CY CZ DK EE FI FR DE GR HU IE IT LV LT
 /** The shopping region implied by a visitor's country (from the CDN's country header, else the region in Accept-Language), or undefined. */
 export function shipRegionFromHeaders(h: { get(name: string): string | null }): ShipRegion | undefined {
   let cc = (h.get("cloudfront-viewer-country") || h.get("x-vercel-ip-country") || "").toUpperCase();
-  if (!cc) cc = ((h.get("accept-language") || "").split(",")[0].match(/-([A-Za-z]{2})/)?.[1] || "").toUpperCase();
+  if (!cc) cc = ((h.get("accept-language") || "").split(",")[0].match(/-([A-Za-z]{2})\b/)?.[1] || "").toUpperCase();
   if (cc === "US") return "US";
   if (cc === "CA") return "CA";
   if (cc === "GB") return "UK";

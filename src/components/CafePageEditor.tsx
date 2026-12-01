@@ -281,7 +281,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
     await revalidate();
   };
 
-  const hole = (text: string, cls = "") => <div className={`flex items-center justify-center rounded-md border-2 border-dashed border-line-strong bg-paper/60 px-4 text-center text-sm text-ink-faint ${/w-(16|20|24)/.test(cls) ? "py-6" : "pb-5 pt-12"} ${cls}`}>{text}</div>;
+  const hole = (text: string, cls = "") => <div className={`flex items-center justify-center rounded-md border-2 border-dashed border-line-strong bg-paper/60 px-4 text-center text-sm text-ink-faint ${/\bw-(16|20|24)\b/.test(cls) ? "py-6" : "pb-5 pt-12"} ${cls}`}>{text}</div>;
   // A block of the page as visitors see it, with an Edit button on it. Clicking opens that block's form right there.
   const zone = (id: string, label: string, view: React.ReactNode, form: React.ReactNode, cls = "") => {
     const small = id === "logo";   // the logo box is tiny: its button sits on the corner and its form opens as a popover under it

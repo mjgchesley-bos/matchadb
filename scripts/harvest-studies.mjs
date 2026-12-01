@@ -198,9 +198,9 @@ async function europepmc() {
 // ---------------------------------------------------------------- classify
 const TEA_CONTEXT = /(\btea\b|camellia|catechin|theanine|egcg|caffeine|polyphenol|tencha|gyokuro|sencha|shaded|uji\b|japan|green tea|chlorophyll|flavan|epigallo)/i;
 const MATCHA = /\bmatcha\b/i;
-const FOOD_STRICT = /(cake|cookie|ice cream|noodle|latte|dessert|beverage|yogh?urt|chocolate|caramel|bread|confection|food product|smoothie|milkshake|pastry|biscuit|candy|gelato|mochi|tiramisu)/i;
+const FOOD_STRICT = /(\bcake|cookie|ice cream|noodle|\blatte|dessert|beverage|yogh?urt|chocolate|caramel|\bbread|confection|food product|smoothie|milkshake|pastry|biscuit|candy|gelato|mochi|tiramisu)/i;
 const TITLE_PRODUCT = /(powder|packag|beverage|drink|minuman|caf(e|é)|cake|cookie|latte|dessert|product|consum|purchase|intention|industry|market|brand|extract|nano|functionali[sz]ed|alzheimer|diet|health|tea ceremony|chasen|bowl)/i;
-const TITLE_NOISE = /(kindle|[pdf]|t(é|e)l(é|e)chargement|matching|pluton|ascites|process book|reviews?|recenzje|t(é|e)l(é|e)charger|vd+.d+|carbonatite|mole|dream state|cena|price)/i;
+const TITLE_NOISE = /(kindle|[pdf]|t(é|e)l(é|e)chargement|matching|pluton|ascites|process book|\breviews?\b|recenzje|t(é|e)l(é|e)charger|\bv\d+\.\d+|carbonatite|mole\b|dream state|\bcena\b|\bprice\b)/i;
 const CS_NOISE = /(neural|graph neural|speech synthesis|text-to-speech|pre-?training|language model|deep learning|transformer|algorithm|dataset|benchmark|chart|knowledge graph|matching (problem|algorithm)|machine learning)/i;
 const EDU_NOISE = /(pelatihan|pengembangan media|pembelajaran|literasi|students?' (learning|literacy)|entrepreneurship|portfolio|assignment|business plan)/i;
 

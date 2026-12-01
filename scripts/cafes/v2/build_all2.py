@@ -106,7 +106,7 @@ for cf in CRAWL_FILES:
         except Exception: continue
         res[r["host"]] = merge(res.get(r["host"]), r)
 crawled = len(res)
-SKIP_HIT = re.compile(r"[/_-](cart|account|login|gift|careers|jobs|privacy|terms|policies|catering|blog|press|news|wholesale|franchise|investors?)", re.I)
+SKIP_HIT = re.compile(r"[/_-](cart|account|login|gift|careers|jobs|privacy|terms|policies|catering|blog|press|news|wholesale|franchise|investors?)\b", re.I)
 for _h, _r in res.items():
     if _r.get("hits"):
         _r["hits"] = [x for x in _r["hits"] if not SKIP_HIT.search(x["url"])]

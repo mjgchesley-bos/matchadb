@@ -119,7 +119,7 @@ async def probe(ctx, site):
         if not isinstance(u, str) or not u.startswith("http") or "#" in u.split("/")[-1] and not PLATFORM.search(u):
             continue
         uh = urllib.parse.urlparse(u).netloc.lower().replace("www.", "")
-        if re.search(r"squareup\.com/gift|doordash|ubereats|grubhub|instagram|facebook|google|yelp|career|/jobs?|hiring|employment|press|privacy|terms", u, re.I) or re.search(r"career|jobs?|hiring|employment|press|privacy|terms", t, re.I):
+        if re.search(r"squareup\.com/gift|doordash|ubereats|grubhub|instagram|facebook|google|yelp|career|/jobs?\b|hiring|employment|press|privacy|terms", u, re.I) or re.search(r"career|jobs?|hiring|employment|press|privacy|terms", t, re.I):
             continue
         if PLATFORM.search(u) or (uh == host and MENU.search(t + " " + urllib.parse.urlparse(u).path)):
             key = u.split("#")[0].rstrip("/")

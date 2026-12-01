@@ -119,7 +119,7 @@ def main():
         venue = (re.search(r"Venue\s*:\s*(.+?)(?=Sign in|Sources|Organizer|Questions|$)", t) or [None, None])[1]
         m = re.search(r"Sources(?:<!-- -->)?:</span>(.*?)</p>", d, re.S)
         if venue:
-            venue = re.split(r"\s+(?:Admission|\d+(?:st|nd|rd|th)|Going|Interested|Calendar|Share|Guests)", venue)[0].strip(" ,:") or None
+            venue = re.split(r"\s+(?:Admission|\d+(?:st|nd|rd|th)\b|Going|Interested|Calendar|Share|Guests)", venue)[0].strip(" ,:") or None
         block = m.group(1) if m else ""
         links = [u for u in re.findall(r'href="(https?://[^"]+)"', block) if not SKIP_HOSTS.search(u)]
         url = links[0] if links else None

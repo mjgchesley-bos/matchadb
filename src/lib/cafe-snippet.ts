@@ -6,7 +6,7 @@ import type { Cafe } from "@/lib/cafe-types";
 const WORD = "[A-Z][A-Za-z'’&.-]{1,18}";
 const ITEM = new RegExp(`((?:${WORD}\\s){0,2}Matcha(?:\\s(?:${WORD}|&|and|with)){0,3})\\s*[-–:·.]?\\s*\\$\\s?(\\d{1,2}(?:\\.\\d{2})?)(?![\\d.])`);
 // Words that mean the "item" is really page chrome or a shop product, not a drink.
-const BAD = /add to|cart|powder|tin\b|sale|regular price|mix\b|bag\b|ceremonial grade|order|menu\b|share|login|cookie|shipping|gift|subscribe|ounce|\boz\b|gram|\bg\b|kit\b|whisk|bowl|unavailable|organic|pure|blend|drinks?|sold out|special|show more|more/i;
+const BAD = /add to|cart|powder|tin\b|sale|regular price|mix\b|bag\b|ceremonial grade|order|menu\b|share|login|cookie|shipping|gift|subscribe|ounce|\boz\b|gram|\bg\b|kit\b|whisk|bowl|unavailable|organic|pure\b|blend|drinks?\b|sold out|special|show more|more\b/i;
 // Real menu items end in one of these (or are plain "Matcha"), so a stray product name or page heading is dropped.
 const END = /(matcha|latte|tea|smoothie|lemonade|frappe|frappuccino|cappuccino|cupcake|cookie|loaf|madeleine|madeline|tiramisu|croissant|muffin|scone|donut|doughnut|cake|shake|float|spritz|refresher|cold foam|affogato)$/i;
 
