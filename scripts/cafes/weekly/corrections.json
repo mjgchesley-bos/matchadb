@@ -2878,6 +2878,55 @@
    },
    "why": "MACCHA HOUSE's own shop list, read 2026-12-01",
    "at": "2026-12-01"
+  },
+  "33bd3cb579": {
+   "set": {
+    "name": "오설록 티하우스 MMCA (국립현대미술관 서울)"
+   },
+   "why": "Osulloc's own store list, read 2026-12-01",
+   "at": "2026-12-01"
+  },
+  "3079a149b9": {
+   "set": {
+    "name": "오설록 1979"
+   },
+   "why": "Osulloc's own store list, read 2026-12-01",
+   "at": "2026-12-01"
+  },
+  "7ca2971e5e": {
+   "set": {
+    "name": "오설록 티하우스 용산파크점"
+   },
+   "why": "Osulloc's own store list, read 2026-12-01",
+   "at": "2026-12-01"
+  },
+  "e9b2b57301": {
+   "set": {
+    "name": "제주 오설록 티뮤지엄 (Osulloc Tea Museum)"
+   },
+   "why": "Osulloc's own store list, read 2026-12-01",
+   "at": "2026-12-01"
+  },
+  "a0e5820351": {
+   "set": {
+    "name": "오설록 티샵 (현대백화점 무역센터점)"
+   },
+   "why": "Osulloc's own store list, read 2026-12-01",
+   "at": "2026-12-01"
+  },
+  "f57c0fd545": {
+   "set": {
+    "name": "오설록 티샵 (신세계백화점 강남점)"
+   },
+   "why": "Osulloc's own store list, read 2026-12-01",
+   "at": "2026-12-01"
+  },
+  "f0092010e5": {
+   "set": {
+    "name": "오설록 티샵 (롯데백화점 잠실점)"
+   },
+   "why": "Osulloc's own store list, read 2026-12-01",
+   "at": "2026-12-01"
   }
  }
 }

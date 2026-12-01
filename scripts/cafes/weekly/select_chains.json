@@ -104,6 +104,11 @@
       "name": "Blue Bottle Coffee",
       "hosts": [],
       "why": "owner request 2026-12-01 ('yes add Blue Bottle Coffee'); a chain is listed with every location, so outlets are added one by one as leads (chain: bluebottle) from the brand's own café pages, with the brand's own coordinates. The host is deliberately NOT selected: raw place rows stay out, the brand's list decides. US 84 cafés. Japan, Korea, Hong Kong lists still to add."
+    },
+    {
+      "name": "Osulloc 오설록",
+      "hosts": [],
+      "why": "owner 2026-12-01: 'Osulloc sells matcha... they need to be on the site: the cafes and any retail places selling raw product in tins'. Listed as its own store list gives them: 7 tea houses + 16 department-store tea shops. Outlets are leads (chain: osulloc); the host is not selected, the brand's list decides. Not added: Haeundae tea house (구남로 36-1, no address-level pin yet) and the 2 duty-free shops (inside airport / duty-free store)."
     }
   ]
 }

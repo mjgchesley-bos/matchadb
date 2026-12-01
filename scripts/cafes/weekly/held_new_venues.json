@@ -28460,6 +28460,56 @@
 "quote": "のメニューも多数ご用意しています SWEETS えんむすび シフォンケーキ 当店イチオシ看板メニュー! バニラ／ショコラ／キャラメル／紅茶／抹茶 ￥650〜 とろとろ焼きプリン ￥300 ティラミス ￥500 モンブラン ￥1,100 チーズクランブル ￥600 わらび餅 ￥450 アイスクリーム ベリー／キャラメル／"
 },
 {
+"id": "fsq4516921",
+"name": "Wachsstub'n Café",
+"cc": "AT",
+"city": "Friesach",
+"tier": "mention",
+"url": "http://www.wachsstube-friesach.at",
+"ev": "https://wachsstube-friesach.at/caffeinated-beverages-and-bloating-acidity-serving-size-individual-tolerance/",
+"quote": "alt gebrühter Kaffee Grüner Tee Kräutertees Niedrigsäure-Kaffeemarken Matcha Die Wahl dieser Alternativen kann helfen, Verdauungsprobleme zu minimieren, während"
+},
+{
+"id": "fsq0889bbf",
+"name": "EdelTee",
+"cc": "DE",
+"city": "München",
+"tier": "definitive-drink",
+"url": "https://www.edeltee.de",
+"ev": "https://www.edeltee.de/",
+"quote": "chts- & Wintertee Saison Halloween-Tee Wintertee Saison Matcha Matcha-Tee Matcha-Zubehör Teekannen Kyusu Einhandkannen Porzellan Keramik Glas-Teek"
+},
+{
+"id": "fsq8fbf0d7",
+"name": "All Orient GmbH",
+"cc": "DE",
+"city": "Garching bei München",
+"tier": "definitive-drink",
+"url": "http://all-orient.de",
+"ev": "https://all-orient.de/",
+"quote": "BIO Tees Ayurvedisch-pharaonischer Tee Schwarztee Oolong Tee Grüntee Matcha Tee Weißer Tee Früchtetee Kräutertee Rooibostee Mate-Tee Lapachotee Gewürze BIO Gew"
+},
+{
+"id": "fsq50fbecd",
+"name": "Mensch & Natur",
+"cc": "DE",
+"city": "München",
+"tier": "mention",
+"url": "https://www.menschundnatur.de",
+"ev": "https://www.biotiva.de/collections/superfood-1",
+"quote": "ilze Besonderes Tee Grüntee Schwarztee Oolong & Weißer Tee Teezubehör Matcha Essen & Trinken Backen Gewürze Kaffee Fruchtpulver Pflanzenöle Kakao Kräuter Kräute"
+},
+{
+"id": "fsq5672c3a",
+"name": "Yang Chai Tea",
+"cc": "DE",
+"city": "München",
+"tier": "mention",
+"url": "http://www.yang-chai.com",
+"ev": "https://www.amazon.de/-/en/gp/video/storefront?ref_=nav_cs_prime_video",
+"quote": "MatchaDBBot/1.0 (+https://www.matchadb.com; checks whether cafes list matcha on their own site)\""
+},
+{
 "id": "fsqbb7c053",
 "name": "Wörner's Cafehaus Reber und Cafe am Dom e. K.",
 "cc": "DE",
