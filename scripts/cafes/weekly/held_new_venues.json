@@ -1650,6 +1650,16 @@
 "quote": "vibes, even on Mondays. You rarely meet her in clubs unless it is the Matcha Club. As a sporty whirlwind she is constantly in motion, and even if she was once a"
 },
 {
+"id": "fa59ebaee2",
+"name": "Coffee Source Francouzská",
+"cc": "CZ",
+"city": "Praha",
+"tier": "mention",
+"url": "http://www.coffeesource.eu/",
+"ev": "https://coffeesource.eu/",
+"quote": "hy Alternativní kávovary Čaje a čokolády Čaje a čokolády Chai Latte a Matcha Čaje Čokolády Horká čokoláda Ostatní Kurzy Hledat Přihlášení Košík 0 Navigace na we"
+},
+{
 "id": "97dce4e942",
 "name": "Kahls The & Kaffehandel",
 "cc": "SE",
@@ -2980,6 +2990,66 @@
 "quote": "p Add to cart Lavender Cornflower Discs $19.95 Quick shop Add to cart Matcha Green Tea and Jasmine Shards $14.95 1 2 Sign up to our mailing list Sign up to our"
 },
 {
+"id": "1b749f24a2",
+"name": "Switch New Brighton",
+"cc": "NZ",
+"city": "Christchurch",
+"tier": "retail-only",
+"url": "http://www.switchespresso.co.nz",
+"ev": "https://www.switchespresso.co.nz/collections/all",
+"quote": "s Sale price $16.00 + Add to cart + Add to cart Morning Made Original Matcha Sale price $12.00 Quick view Quick view Quick view Nicaragua Jinotega Finca Las Cam"
+},
+{
+"id": "46f864886b",
+"name": "Flight Coffee Hangar",
+"cc": "NZ",
+"city": "Wellington",
+"tier": "definitive-drink",
+"url": "http://www.flightcoffee.co.nz/",
+"ev": "https://flightcoffee.co.nz/",
+"quote": "z Find your perfect match Take the quiz chevron_left Pantry Chocolate Matcha View all Pantry Take the coffee quiz Find your perfect match Take the quiz chevron_"
+},
+{
+"id": "1ac3ccc5ce",
+"name": "Catroux",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "definitive-price",
+"url": "http://www.catroux.co.nz/",
+"ev": "https://www.catroux.co.nz/collections/cakes",
+"quote": "f stock Price $ From - $ To Filters View 12 items Quick add Raspberry Matcha From $50.00 Quick add Chocolate Ganache From $50.00 Quick add Lime & Boysenberry Me"
+},
+{
+"id": "462ff562df",
+"name": "Crave",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "mention",
+"url": "http://www.cravecafe.co.nz/",
+"ev": "https://www.cravecafe.co.nz/pages/eats",
+"quote": ", hot choc 6.5 mocha 7 chai latte, sweet or spicy 6.5 plant lattes // matcha 8.5 batch brew // fresh single origin filter 5 iced americano / chocolate / latte /"
+},
+{
+"id": "1f6a44c49b",
+"name": "Ozone Coffee",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "mention",
+"url": "https://ozonecoffee.co.nz",
+"ev": "https://ozonecoffee.co.nz/",
+"quote": "t Close search Shop Coffee Subscriptions Gifting Kit West Coast Cocoa Matcha Events View All Find Your Flavour Quiz Subscriptions Learn About Us Brew Guides Cof"
+},
+{
+"id": "e7536c45bb",
+"name": "Vaniye Patisserie",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "mention",
+"url": "http://www.vaniye.com/",
+"ev": "https://www.vaniye.com/collections/christmas-menu",
+"quote": ".00 Regular price Sale price $39.00 Save $-39.00 (%) Unit price / per Matcha dipped Madeleines (BOX OF 8) in your cart Add to cart Sold out Error Quantity must"
+},
+{
 "id": "fdb40c353b",
 "name": "Civil Coffee",
 "cc": "US",
@@ -3660,6 +3730,16 @@
 "quote": "Kitchen - Ginger Tea $15.00 icon-X \"Close (esc)\" Sold Out Quick view Matcha Powder $35.00 icon-X \"Close (esc)\" Quick view Tea By Treeline from $8.00 icon-X \"Cl"
 },
 {
+"id": "18d6b4142c",
+"name": "Cafe M",
+"cc": "US",
+"city": "Bozeman",
+"tier": "definitive-drink",
+"url": "http://www.mtcafem.com/",
+"ev": "https://order.toasttab.com/online/cafe-m-kagy-33-west-kagy-boulevard",
+"quote": "h steamed milk and our Hollander chocolate. $4.25+ Matcha Unsweetened matcha tea with steamed milk. Add vanilla, lavender, or honey to sweeten it up. $5.25+ Steamer St"
+},
+{
 "id": "9c6c28973c",
 "name": "Treeline Coffee Roasters",
 "cc": "US",
@@ -3928,6 +4008,16 @@
 "url": "http://rvccoffee.com",
 "ev": "https://www.rvccoffee.com/",
 "quote": "Tea, Chai & Matcha"
+},
+{
+"id": "6b1f8b3cbf",
+"name": "Cafe M",
+"cc": "US",
+"city": "Bozeman",
+"tier": "definitive-drink",
+"url": "http://www.mtcafem.com",
+"ev": "https://order.toasttab.com/online/cafe-m-kagy-33-west-kagy-boulevard",
+"quote": "h steamed milk and our Hollander chocolate. $4.25+ Matcha Unsweetened matcha tea with steamed milk. Add vanilla, lavender, or honey to sweeten it up. $5.25+ Steamer St"
 },
 {
 "id": "22ea2b6601",
@@ -4828,6 +4918,16 @@
 "url": "http://www.sipjojo.com/",
 "ev": "https://sipjojo.com/collections/all",
 "quote": "hai Black Masala Chai from $11.00 Cafe Matcha Cafe Matcha from $40.00 Ceremonial Matcha Ceremonial Matcha $59.20 Chamomile Chamom"
+},
+{
+"id": "1cd2161dcb",
+"name": "Mescalito Coffee",
+"cc": "US",
+"city": "Brenham",
+"tier": "definitive-price",
+"url": "http://www.mescalitocoffee.com",
+"ev": "https://order.toasttab.com/online/mescalito-coffee-100-e-alamo-st",
+"quote": "e! $7.25+ Grapefruit Mint Matcha Grapefruit and fresh mint syrup in a matcha! $7.25+ Spiced Maple Cold Brew House-made spiced maple syrup! Col"
 },
 {
 "id": "d06b917c84",
@@ -6350,6 +6450,16 @@
 "quote": "tion Courses Coffee Books Training Tools More More Drip Merch Collabs Matcha Gift Cards % Sale Café Stories Wholesale About us About us Roastery Our Values Our"
 },
 {
+"id": "6d1b402570",
+"name": "Coffee Source",
+"cc": "CZ",
+"city": "Praha",
+"tier": "mention",
+"url": "https://www.coffeesource.eu",
+"ev": "https://coffeesource.eu/",
+"quote": "hy Alternativní kávovary Čaje a čokolády Čaje a čokolády Chai Latte a Matcha Čaje Čokolády Horká čokoláda Ostatní Kurzy Hledat Přihlášení Košík 0 Navigace na we"
+},
+{
 "id": "04f20867c7",
 "name": "THE BOX",
 "cc": "DE",
@@ -6598,6 +6708,16 @@
 "url": "http://www.blikle.pl/",
 "ev": "https://blikle.pl/",
 "quote": "w środku, chrupiące na zewnątrz. Poznaj wszystkie smaki! Red Velvet, Matcha, Czekolada, Karmel, Oreo. Na który się skusisz? red velvet oreo matcha Odkryj wszys"
+},
+{
+"id": "c8bd34f330",
+"name": "Piekarnia Aromat",
+"cc": "PL",
+"city": "Warszawa",
+"tier": "mention",
+"url": "http://aromatpiekarnia.pl/",
+"ev": "https://aromatpiekarnia.pl/",
+"quote": "y Już prawie 10 lat współpracujemy z warszawską palarnią Czarna Fala. Matcha W naszych lokalach serwujemy organiczną Oromatchę. POZNAJ PEŁNĄ OFERTĘ Współpraca B"
 },
 {
 "id": "2d891f9108",
@@ -7030,6 +7150,16 @@
 "quote": "qui s'adaptent à vos envies de chocolat, de vanille, de citron ou de matcha. Proposé avec ou sans lactose, notre gâteau américain est orné de crème chantilly,"
 },
 {
+"id": "6a5cf9937a",
+"name": "French Revolution",
+"cc": "RO",
+"city": "București",
+"tier": "mention",
+"url": "http://www.frenchrevolution.ro/",
+"ev": "https://frenchrevolution.com/collections/available-specials",
+"quote": "oc. Signature boxes Creează Cutie Custom Rezervă eclere 2 produse *\"> Matcha Ecler cu matcha Preț redus 29,00 lei Orange Chocolat Ecler cu portocală și ciocolat"
+},
+{
 "id": "d9b4e11446",
 "name": "Carmela Ice Cream",
 "cc": "US",
@@ -7098,6 +7228,16 @@
 "url": "http://www.macadons.com/",
 "ev": "https://macadons.com/products/green-tea-matcha",
 "quote": "s & Cream $3.75 Double Chocolate $3.75 Fruity Pebbles $3.75 Green Tea Matcha $3.75 Guava $3.75 Lemon $3.75 Nutella $3.75 Chevron Chevron Digital Gift card | 20%"
+},
+{
+"id": "bcc6e1e5db",
+"name": "Ghraoui Chocolate",
+"cc": "HU",
+"city": "Budapest",
+"tier": "mention",
+"url": "http://www.ghraouichocolate.com/",
+"ev": "https://www.ghraouichocolate.com/",
+"quote": "te Selection €24 View More Ghraoui Signatures Ruby Snowman selections Matcha selections Milk Chocolate Santa selections Fruits Rouges selections Ganache de Tonk"
 },
 {
 "id": "cfa6b4ee96",
@@ -7548,6 +7688,16 @@
 "url": "http://www.b-bakery.com/",
 "ev": "https://b-bakery.com/london/brigits-bakery/very-hungry-caterpillar-afternoon-tea",
 "quote": "h Jardin Rouge Green Tea Courtisanes, Jasmine Chung Hao, Lundi Light, Matcha-Sencha Latte, Japan Sencha Herbal Tea & Decaffeinated Beautiful B, Camomile, Pepper"
+},
+{
+"id": "015e1f77f8",
+"name": "Zabrakadabra",
+"cc": "HU",
+"city": "Budapest",
+"tier": "definitive-drink",
+"url": "http://www.zabrakadabra.com/",
+"ev": "https://zabrakadabra.com/termek/green-tea/",
+"quote": "ABRA Egy finomság. A te pillanatod. Torták · ZABRAKADABRA Green tea A matcha tea és a lime fantasztikus egyvelege. A választott változat jelölései Paleo Gluténm"
 },
 {
 "id": "e729f37c6a",
@@ -8048,6 +8198,36 @@
 "url": "http://www.ohboo.com.au/",
 "ev": "https://ohboo.com.au/",
 "quote": "Raspberry Dark Chocolate Bark 90g $16.00 18 Piece Praline Box $65.00 Matcha Macadamia Dragée 145g $22.00 Classic 70% Dark Chocolate Bar 90g $13.50 Only at Oh!B"
+},
+{
+"id": "c7a78d8208",
+"name": "ARK Coffee Company",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "definitive-drink",
+"url": "https://www.arkcoffee.co.nz",
+"ev": "https://arkcoffee.co.nz/",
+"quote": "38.00 Add to cart Add to cart Organic Premium Latte Grade Matcha NZ | Matcha Matcha Sale price $45.00 Sold out Kinto Slow Coffee Style Stacking Mug"
+},
+{
+"id": "e8c23a0247",
+"name": "Little Bird Kitchen",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "retail-only",
+"url": "https://littlebirdorganics.co.nz/",
+"ev": "https://littlebirdorganics.co.nz/collections/little-bird-range",
+"quote": "c Drinking Chocolate Sale price $16.95 (7) Add to cart Good Macaroons Matcha Strawberry Sale price $13.90 (11) Add to cart Good Macaroons Mint Chocolate Chunk S"
+},
+{
+"id": "66ba44f005",
+"name": "Eighthirty Coffee Roasters",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "definitive-price",
+"url": "http://www.eighthirty.com/",
+"ev": "https://eighthirty.com/collections/all",
+"quote": "ty.com – we’ll get back to you within 24 hours. matcha Choose premium matcha mie premium matcha mie $50.00 Choose superior kyoto matcha su"
 },
 {
 "id": "02d686fd6a",
@@ -8727,7 +8907,7 @@
 "tier": "mention",
 "url": "http://www.konesso.pl",
 "ev": "https://www.konesso.pl/pol_m_Herbata_Producent_Lune-Tea-9186.html",
-"quote": "Herbata żółta Herbata ziołowa Herbata rumiankowa Herbata funkcjonalna Matcha Mieszanki ziołowe Herbata Świąteczna Rooibos Rozwiń Typ Typ Pokaż wszystkie Herbata"
+"quote": "bata żółta Herbatka ziołowa Herbatka rumiankowa Herbatka funkcjonalna Matcha Mieszanki ziołowe Herbaty zimowe i świąteczne Rooibos Ube Rozwiń Typ Typ Pokaż wszy"
 },
 {
 "id": "b2b181b2b4",
@@ -8890,6 +9070,16 @@
 "quote": "essige Zeit mit euch. Danke, dass ihr bei uns vorbeikommt, Kaffee und Matcha trinkt, bruncht und frühstückt, euch hier mit Familie und Freund*innen trefft, uns"
 },
 {
+"id": "f049f95cd5",
+"name": "Michelle Bakery and Coffee",
+"cc": "SK",
+"city": "Zvolen",
+"tier": "definitive-drink",
+"url": "https://michelle-coffee.sk/",
+"ev": "https://michelle-coffee.sk/zvolen-zapad/",
+"quote": "tuai, Caturra Spracovanie: Fully Washed limetka, ružový grep, hrozno, matcha tea, juicy colombia - geisha los cedros Typ: Limited Edition Arabica 87-SCA Odroda:"
+},
+{
 "id": "160476dd9a",
 "name": "Field Coffee",
 "cc": "DE",
@@ -8998,6 +9188,16 @@
 "url": "https://livebeaming.com/",
 "ev": "https://livebeaming.com/pages/our-menu",
 "quote": "e. Skip the second stop, we've got your caffeine covered. Arabica and matcha doing the heavy lifting, plus shroom coffee and chai made with adaptogenic mushroom"
+},
+{
+"id": "35301ba4f3",
+"name": "Csáklit Kávéház",
+"cc": "HU",
+"city": "Budapest",
+"tier": "mention",
+"url": "https://csaklitkavehaz.hu/",
+"ev": "https://csaklitkavehaz.hu/etlap/",
+"quote": "nta Bögrében Pumpkin spice latte Sütőtökös-karamellás latte Sütőtökös matcha Narancsos-gyömbéres immun koktél A nyomtatott étlap Kattints egy oldalra, és lapozd"
 },
 {
 "id": "89a0f21ff5",
@@ -9418,6 +9618,26 @@
 "url": "https://www.cacao.com.au/",
 "ev": "https://www.cacao.com.au/?utm_source=GMB&utm_medium=organic&utm_campaign=website",
 "quote": "ce box 16 piece box 25 piece box Macarons Assorted boxes Strawberry & Matcha Bubble Gum 2 Piece Box 4 Piece Box 6 Piece Box 12 Piece Box 20 piece box 24 piece b"
+},
+{
+"id": "e404cc0733",
+"name": "Bee Box",
+"cc": "NZ",
+"city": "Kaikoura",
+"tier": "definitive-price",
+"url": "https://beeboxonline.co.nz/",
+"ev": "https://beeboxonline.co.nz/pages/menu",
+"quote": "t / iced] $6.50 Chai Latte [sweet / spicy] $6.50 Turmeric Latte $6.50 Matcha $6.50 Iced Honey Coffee $8.50 Iced Honey Chocolate $8.50 Teas For 1 / Pot for 2 Eng"
+},
+{
+"id": "0f549564bf",
+"name": "Salut Pies",
+"cc": "NZ",
+"city": "Wellington",
+"tier": "definitive-price",
+"url": "http://www.salutpies.co.nz/",
+"ev": "https://salutpies.co.nz/pages/deals",
+"quote": "rt Check out Continue shopping Deals Willis Lane Exclusive $10 Mini & Matcha Available only at Willis Lane! Pair your iced or hot regular Matcha with a Mini pie"
 },
 {
 "id": "65c2debb55",
@@ -10580,6 +10800,16 @@
 "quote": "Prix décroissant Date la plus récente Date la plus ancienne Partager Matcha 0,00 € Café Allongé 1,90 € Cappuccino Nature ou Arômatisé 4,95 € Café Expresso 1,90"
 },
 {
+"id": "4349abda79",
+"name": "Cafe Vibe",
+"cc": "BG",
+"city": "Велико Търново",
+"tier": "mention",
+"url": "https://vibe-cafe.websites.northr.ai/",
+"ev": "https://vibecafe-bg.com/",
+"quote": "мача и кроасани, на място или за вкъщи, до любимия ви десерт. Coffee, matcha and croissants, t"
+},
+{
 "id": "069978a845",
 "name": "Bröd & Malt",
 "cc": "SE",
@@ -10708,6 +10938,16 @@
 "url": "https://www.rumblecoffee.com.au/",
 "ev": "https://www.rumblecoffee.com.au/collections/all",
 "quote": "ee Equipment Office Coffee Merch & Gifts Mugs Chai, Hot Chocolate and Matcha All Products Impact Sustainability B Corp Transparency Project Impact Reports About"
+},
+{
+"id": "b3acca09e1",
+"name": "Miann Ponsonby",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "food-only",
+"url": "http://www.miannchocolatefactory.com/",
+"ev": "https://miannchocolatefactory.com/pages/patisserie-showcase-menu",
+"quote": "and Lemon Sorbet Heilala Vanilla Gelato Pistachio Praline Gelato Uji Matcha Gelato Ube Gelato Gianduja Gelato Macarons Daily changing — $4 each Celebration Cak"
 },
 {
 "id": "07c08c73e1",
@@ -11440,6 +11680,16 @@
 "quote": "e Menu Pre-order Whole Cakes, Financiers, Fatcarons Coffee Beans Tea& Matcha Cups and Accessories About Us FAQ About us Brewing Equipment Search Log in Cart 0 i"
 },
 {
+"id": "c768ca2854",
+"name": "Kavana Dora",
+"cc": "HR",
+"city": "Varaždin",
+"tier": "mention",
+"url": "https://kavana-dora.com/",
+"ev": "https://kavana-dora.com/",
+"quote": "Šalica po tvom izboru Naša kava priprema se od svježe prženih zrna, a matcha od kvalitetnog praška koji daje punu boju i okus. Topla ili hladna, klasična ili s"
+},
+{
 "id": "4b487e6abd",
 "name": "ジェリーの謎解きルーム",
 "cc": "JP",
@@ -11558,6 +11808,16 @@
 "url": "http://www.buttercreambabebakery.com/",
 "ev": "https://www.buttercreambabebakery.com/flavors",
 "quote": "kerdoodle Oatmeal Raisin Peanut Butter Toffee Molasses Confetti Sugar Matcha White Chocolate Salted Double Dark Chocolate Espresso Thumbprint Coconut Macaroon S"
+},
+{
+"id": "2129f9600e",
+"name": "Mons Mellis Pitești",
+"cc": "RO",
+"city": "Pitești",
+"tier": "mention",
+"url": "http://www.monsmellis.ro/",
+"ev": "https://monsmellis.ro/collections/gama-fara",
+"quote": "epuizat PRE-COMANDĂ 19 Recenzii Dietetice Baton artizanal cu lapte și matcha 3%, fără zahăr adăugat – Mons Mellis 4 recenzii SKU: CCM754 DISPONIBILITATE: În sto"
 },
 {
 "id": "c794ca6215",
@@ -11798,6 +12058,16 @@
 "url": "http://jigglecheesecake.com.au/",
 "ev": "https://jigglecheesecake.com.au/collections/cheesecakes",
 "quote": "iginal $9.50 Jiggle Cheesecake Original 2 $19.00 - $38.00 Baby Jiggle Matcha $9.50 Jiggle Cheesecake Matcha $19.00 - $38.00 Baby Jiggle Chocolate $9.50 Jiggle C"
+},
+{
+"id": "a4320cb59f",
+"name": "Fresh Pots",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "definitive-drink",
+"url": "http://flightcoffee.co.nz/",
+"ev": "https://flightcoffee.co.nz/",
+"quote": "z Find your perfect match Take the quiz chevron_left Pantry Chocolate Matcha View all Pantry Take the coffee quiz Find your perfect match Take the quiz chevron_"
 },
 {
 "id": "38a744e04c",
@@ -12680,6 +12950,16 @@
 "quote": "ea Oolong Tea Black Tea Pu-erh Tea Herbal Tea Blooming Tea Flower Tea Matcha & Japanese Tea Tasmanian Tea Tea Sampler Packs By Caffeine Level By Caffeine Level"
 },
 {
+"id": "9901475fd8",
+"name": "Tsujiri New Zealand 辻利茶舖",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "food-only",
+"url": "https://www.tsujiri.co.nz/",
+"ev": "https://tsujiri.co.nz/",
+"quote": "ct/Delivery Click & Collect Pre-Order Pastry Retail Pastry collection Matcha Crepe Cake (Pre-Order) Matcha Crepe Cake (Pre-Order) Regular price $110.00 Sale pri"
+},
+{
 "id": "81b8be87fd",
 "name": "Copper Mountain Coffee",
 "cc": "US",
@@ -12918,6 +13198,16 @@
 "url": "http://cominstea.com/",
 "ev": "https://cominstea.com/pages/tea",
 "quote": "y [Shizouka] High Grade Sencha Fukamushi From $12.00 Premium Sencha / Matcha Blend $16.00 Takahashi San Tamaryokucha Powder From $19.00 Tokuya’s Houjicha Tea [S"
+},
+{
+"id": "07040900e5",
+"name": "Park Kaféčko",
+"cc": "CZ",
+"city": "Litoměřice",
+"tier": "mention",
+"url": "http://www.kafecko.cz/",
+"ev": "https://linktr.ee/musicalbeatupofficial",
+"quote": "r Watch beatup full album teaser Watch FIFA 2026 official audio Watch matcha x green tea audio Watch matcha x green tea audio MATCHA (LISTEN NOW) MATCHA (LISTEN"
 },
 {
 "id": "1a5bc5abaa",
@@ -13440,6 +13730,16 @@
 "quote": "Matcha, japanischer Tee & Ronnefeldt – Moses Tee Shop Österreich Direkt zum Inhalt Pause D"
 },
 {
+"id": "694cc7118e",
+"name": "Čajovna a Kavárna Legenda Draka Fénixe",
+"cc": "CZ",
+"city": "Pardubice",
+"tier": "mention",
+"url": "http://www.cajprozdravi-krasu.cz/",
+"ev": "https://www.cajprozdravi-krasu.cz/www-cajprozdravi-krasu-cz/eshop/18-1-Vyrobky-z-kamenu/54-2-Nahrdelniky",
+"quote": "ign 1 Naše cena Kč 516 (22 EUR) Skladem Japonský čajový set pro obřad matcha - Bílá porcelánová miska matcha Naše cena Kč 1 860 (80 EUR) Skladem Přenosná nebo k"
+},
+{
 "id": "5ea8c964b8",
 "name": "Glory Juice",
 "cc": "CA",
@@ -13858,6 +14158,16 @@
 "url": "http://www.aromateashop.com",
 "ev": "https://aromateashop.com/collections/japanese-green-teas",
 "quote": "maicha Green Teas Gyokuro Hojicha Japanese Green Teas mandarin orange Matcha Roasted Green Tea Sort by Featured Most relevant Best selling Alphabetically, A-Z A"
+},
+{
+"id": "a33afd9f9d",
+"name": "Cafe M",
+"cc": "US",
+"city": "Belgrade",
+"tier": "definitive-drink",
+"url": "http://www.mtcafem.com/",
+"ev": "https://order.toasttab.com/online/cafe-m-kagy-33-west-kagy-boulevard",
+"quote": "h steamed milk and our Hollander chocolate. $4.25+ Matcha Unsweetened matcha tea with steamed milk. Add vanilla, lavender, or honey to sweeten it up. $5.25+ Steamer St"
 },
 {
 "id": "6a94b4e8b1",
@@ -15370,6 +15680,16 @@
 "quote": "でした。バリスタに聞いたところ、豆の選定からミルクのスチーム温度まで、すべて本場の基準に合わせているそうです。 日本独自の進化も見られます。抹茶フラットホワイトやほうじ茶フラットホワイトなど、日本茶とのコラボレーションメニューを提供するカフェも登場しています。 自宅でプロ並みのフラットホワイトを作る方法 エスプレッソマ"
 },
 {
+"id": "d66aef9548",
+"name": "Przypadek Coffee OnBoard - kawiarnia NCKF",
+"cc": "PL",
+"city": "Łódź",
+"tier": "mention",
+"url": "http://www.coffeeonboard.pl/",
+"ev": "https://coffeeonboard.pl/",
+"quote": "Produkt niedostępny Darjeeling czarna od 27.00 zł Produkt niedostępny Matcha zielona od 41.00 zł Produkt niedostępny Pai Mu Tan biała od 26.00 zł Produkt niedos"
+},
+{
 "id": "0a8f759174",
 "name": "Teehaus",
 "cc": "DE",
@@ -15428,6 +15748,16 @@
 "url": "http://www.xochocolate.co.uk/",
 "ev": "https://xochocolate.co.uk/collections/all",
 "quote": "art Rocky Road Bites Sale price $13.25 USD Add to cart Milk Chocolate Matcha Bites Sale price $13.25 USD Add to cart Dark Chocolate Peppermint Creams Sale price"
+},
+{
+"id": "ba334b9120",
+"name": "Mona Liza",
+"cc": "PL",
+"city": "Tarnów",
+"tier": "food-only",
+"url": "https://monalizatarnow.pl/",
+"ev": "https://monalizatarnow.pl/menu/",
+"quote": "łożeniem zamówienia. Lody Kawa i napoje Desery lodowe Gofry bąbelkowe Matcha Pancake 01 Lody Naturalne lody sprzedawane na wagę. Smaki zmieniają się codziennie."
 },
 {
 "id": "5e5447bcbb",
@@ -16000,6 +16330,16 @@
 "quote": "price $16.00 Sale price Regular price $16.00 Unit price / per Horija Matcha Citron Quick add Horija Matcha Citron Regular price From $18.75 Sale price Regular"
 },
 {
+"id": "a11880ab88",
+"name": "Maeve Coffee Roasters",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "definitive-price",
+"url": "http://www.eighthirty.com/",
+"ev": "https://eighthirty.com/collections/all",
+"quote": "ty.com – we’ll get back to you within 24 hours. matcha Choose premium matcha mie premium matcha mie $50.00 Choose superior kyoto matcha su"
+},
+{
 "id": "6223652792",
 "name": "Kawiarnia Prego Caffe",
 "cc": "PL",
@@ -16068,6 +16408,26 @@
 "url": "http://www.royce.com/",
 "ev": "https://www.royce.com/brand/ingredients/",
 "quote": "ムパウダー、ココアパウダー／香料、乳化剤、（一部に乳成分・大豆を含む） 1粒当たり 39 0.5 3.1 2.2 0.01 生チョコレート［抹茶］ 生クリーム（国内製造）、ココアバター、砂糖、脱脂粉乳、全粉乳、乳糖、抹茶、洋酒／乳化剤、香料、（一部に乳成分・大豆を含む） 1粒当たり 37 0.5 2.7 2.6 0.0"
+},
+{
+"id": "f8fca1994f",
+"name": "Kokako Organic Coffee",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "nav-only",
+"url": "http://www.kokako.co.nz/",
+"ev": "https://www.kokako.co.nz/collections/shop-all",
+"quote": "loose leaf, tea bags, and tea accessories from Zealong. Explore Thea Matcha. Thoughtfully sourced and now available at Kōkako! Brew like a pro at home with our"
+},
+{
+"id": "a14220d552",
+"name": "Volare Bread Ltd",
+"cc": "NZ",
+"city": "Hamilton",
+"tier": "definitive-drink",
+"url": "http://www.volarebread.com/",
+"ev": "https://volarebread.com/collections/all",
+"quote": "ce $7.50 Regular price Sale price $7.50 Unit price / per Morning Made Matcha Latte Powder Regular price $59.00 Regular price Sale price $59.00 Unit price / per"
 },
 {
 "id": "146e261e67",
@@ -16450,6 +16810,16 @@
 "quote": "a simple cup into a moment of restoration and self-care. Indulge MYCO MATCHA Sustained Energy, Reimagined Meet the newest creation in our MYCO family, Headspace"
 },
 {
+"id": "dc1df8b921",
+"name": "MY coffee",
+"cc": "CZ",
+"city": "Praha",
+"tier": "mention",
+"url": "http://www.vipetcoffee.cz/",
+"ev": "https://vipetcoffee.cz/menu/",
+"quote": "ericano 70,- New Trending batch brew 60,-/90,- 2dcl/4dcl New Trending matcha letté 95,- New Trending chai latté 95,- New Trending horká čokoláda 80,- New Trendi"
+},
+{
 "id": "97254ce1eb",
 "name": "Teekontor Quedlinburg",
 "cc": "DE",
@@ -16477,7 +16847,7 @@
 "tier": "definitive-drink",
 "url": "http://pijalniadarynatury.pl/",
 "ev": "https://pijalniadarynatury.pl/menu-pijalnii/",
-"quote": "lońskiej z dodatkiem syropu truskawkowego i liofilizowanych truskawek Matcha latte 22,00 zł także w wersji na zimno Matcha truskawkowa 24,00 zł matcha z dodatki"
+"quote": "eko – klasyczne/ bez laktozy. Napój roślinny – owsiany/ sojowy Matcha Matcha latte 22,00 zł Matcha błękitna 23,00 zł matcha, wybrane mleko lub napój rośl"
 },
 {
 "id": "7ad0acde7b",
@@ -16830,6 +17200,16 @@
 "quote": "py žvýkačka a borůvka jablko a maracuja až 14 8 Louhovaný čaj a šejkr Matcha Mood Matcha, sirupy jahoda a mango jahoda a mango až 14 8 Rozmíchaná matcha a šejkr"
 },
 {
+"id": "31f419d483",
+"name": "Fonyódi Szállások",
+"cc": "HU",
+"city": "Fonyód",
+"tier": "mention",
+"url": "https://fonyodinyar.hu/",
+"ev": "https://fonyodinyar.hu/programok/nyarzaro-hangfurdo-matcha-villa-kavezo-fonyod-2026",
+"quote": "Nyárzáró hangfürdő és matcha a fonyódi Villa Kávézóban Ugrás a tartalomhoz Fo"
+},
+{
 "id": "1bb130cb5e",
 "name": "Cloud Kitchen",
 "cc": "DE",
@@ -17050,6 +17430,16 @@
 "quote": "w środku, chrupiące na zewnątrz. Poznaj wszystkie smaki! Red Velvet, Matcha, Czekolada, Karmel, Oreo. Na który się skusisz? red velvet oreo matcha Odkryj wszys"
 },
 {
+"id": "a166cf5eb5",
+"name": "Strava Weganska Cukiernia i Catering",
+"cc": "PL",
+"city": "Zielonki",
+"tier": "definitive-drink",
+"url": "http://www.stravacatering.pl/",
+"ev": "https://stravacatering.pl/menustravy/",
+"quote": "Americano – 10 zł Cappuccino – 14 zł Flat white – 14 zł Latte – 16 zł Matcha latte – 18 zł Herbata (dzbanek) – 12 zł Napoje smakowe Coconut latte – 17 zł Lotus"
+},
+{
 "id": "c0d0a110d3",
 "name": "Kyo Tea House",
 "cc": "AU",
@@ -17058,6 +17448,16 @@
 "url": "http://www.kyoteahouse.com.au/",
 "ev": "http://www.kyoteahouse.com.au/",
 "quote": "ATIONAL JAPANESE MATCHA EXPERIENCE By Kyo Tea House VIEW MENU --> KYO MATCHA SOFT SERVE ONLY $3.80 EACH Ava"
+},
+{
+"id": "ab3ae0f123",
+"name": "Posh Porridge",
+"cc": "NZ",
+"city": "Christchurch",
+"tier": "mention",
+"url": "http://www.poshporridge.co.nz/",
+"ev": "https://www.poshporridge.co.nz/collections/shop-all",
+"quote": "gular price $24.00 NZD Regular price Sale price $24.00 NZD Mumma Bear Matcha & Strawberry Granola - 600g Mumma Bear Matcha & Strawberry Granola - 600g Regular p"
 },
 {
 "id": "feba481272",
@@ -17238,6 +17638,16 @@
 "url": "http://www.lekopatisserie.com/",
 "ev": "https://www.lekopatisserie.com/online-ordering",
 "quote": "emium coffee beans House-made cream cheese foam $5.99 Latte $4.99 Tea Matcha Float Matcha Ice Cream Premium matcha powder Organic milk $5.99 Strawberry Jasmine"
+},
+{
+"id": "7a9299a5c9",
+"name": "Blue Moon Bakehouse",
+"cc": "NZ",
+"city": "Christchurch",
+"tier": "nav-only",
+"url": "https://bluemoonbake.house/",
+"ev": "https://www.bluemoonbakehouse.co.nz/collections/shop-blue-moon/others",
+"quote": "s Skip to content Order Cakes Treat Boxes Cafe Menu Gift Card Recipes Matcha Workshop Loyalty Search More Order Cakes Treat Boxes Cafe Menu Gift Card Recipes Ma"
 },
 {
 "id": "9effd5103c",
@@ -18460,6 +18870,26 @@
 "quote": "Turrón Té Matcha Tokio Style 1880 200 g Parece que JavaScript está deshabilitado en su navegador. Fo"
 },
 {
+"id": "d77b8a07e5",
+"name": "French Revolution",
+"cc": "RO",
+"city": "București",
+"tier": "mention",
+"url": "http://www.frenchrevolution.ro",
+"ev": "https://frenchrevolution.com/collections/available-specials",
+"quote": "oc. Signature boxes Creează Cutie Custom Rezervă eclere 2 produse *\"> Matcha Ecler cu matcha Preț redus 29,00 lei Orange Chocolat Ecler cu portocală și ciocolat"
+},
+{
+"id": "270904f55e",
+"name": "Piekarnia Aromat",
+"cc": "PL",
+"city": "Warsaw",
+"tier": "mention",
+"url": "https://www.aromatpiekarnia.pl",
+"ev": "https://aromatpiekarnia.pl/",
+"quote": "y Już prawie 10 lat współpracujemy z warszawską palarnią Czarna Fala. Matcha W naszych lokalach serwujemy organiczną Oromatchę. POZNAJ PEŁNĄ OFERTĘ Współpraca B"
+},
+{
 "id": "ce10e2525d",
 "name": "CACAOCAT",
 "cc": "JP",
@@ -18558,6 +18988,16 @@
 "url": "http://gloryjuiceco.com",
 "ev": "https://gloryjuiceco.com/pages/in-store-menu",
 "quote": "ice Banana Dates Nut Butter Hemp Hearts Spirulina vegan-icon lbs-icon Matcha : Almond Nut Mylk Banana Maple Matcha Coconut Oil Spirulina vegan-icon lbs-icon Man"
+},
+{
+"id": "636065e19b",
+"name": "Piekarnia Aromat",
+"cc": "PL",
+"city": "Warsaw",
+"tier": "mention",
+"url": "https://www.aromatpiekarnia.pl",
+"ev": "https://aromatpiekarnia.pl/",
+"quote": "y Już prawie 10 lat współpracujemy z warszawską palarnią Czarna Fala. Matcha W naszych lokalach serwujemy organiczną Oromatchę. POZNAJ PEŁNĄ OFERTĘ Współpraca B"
 },
 {
 "id": "96a20e67bc",
@@ -18920,6 +19360,16 @@
 "quote": "or the joy. Christmas dinner, toasted. Gingerbread Matcha Your favourite matcha, dressed up for Christmas. All Wrapped Up (vg) Roasted root v"
 },
 {
+"id": "c62c61bb14",
+"name": "Lehel Pékség",
+"cc": "HU",
+"city": "Budapest",
+"tier": "mention",
+"url": "http://www.govcenter.hu/uzlet/Public/Uzleteklista.aspx",
+"ev": "https://www.govcenter.hu/uzlet/Public/Uzleteklista.aspx?onk_id=1",
+"quote": "1055 Budapest Nyugati tér 7. 01-09-375298 28819763-4771-113-01 OI175 matcha & more 1137 Budapest Szent István körút 12. Ü-3. 12 0 Hétfő: 08:00 - 20:00, Kedd: 0"
+},
+{
 "id": "47ee8053a5",
 "name": "Giovanni´s Eisdiele",
 "cc": "DE",
@@ -19008,6 +19458,16 @@
 "url": "https://www.cacaokobo.jp",
 "ev": "https://cacaokobo.jp/collections/sweets",
 "quote": "eats YORÜ 金平糖とダークチョコレート Japanese Sugar Candy in Dark Chocolate BONSAÏ 抹茶＆ダークチョコレート Matcha and Dark Chocolate SAKURAÉ いちごとダークチョコレート Strawberry & Dark Chocolate O"
+},
+{
+"id": "ee84b447d5",
+"name": "Upečeme.cz",
+"cc": "CZ",
+"city": "Praha",
+"tier": "mention",
+"url": "https://www.upeceme.cz",
+"ev": "https://www.upeceme.cz/",
+"quote": "te najít? Hledat Doporučujeme Následující Předchozí Vaječný koňak bio MATCHA 500 ml 459 Kč Linecké kolečka BEZLEPKOVÉ - vyprodáno 1 649 Kč Vánoční makronky 3 ks"
 },
 {
 "id": "c2cf662281",
@@ -19608,6 +20068,36 @@
 "url": "https://hareruya.com.au",
 "ev": "https://hareruya.com.au/collections/everyday-menu",
 "quote": "e Regular price $7.50 Regular price Sale price $7.50 Unit price / per Matcha Cookie Regular price $6.80 Regular price Sale price $6.80 Unit price / per Fruits S"
+},
+{
+"id": "59fc47b918",
+"name": "Bunsen",
+"cc": "NZ",
+"city": "Christchurch",
+"tier": "retail-only",
+"url": "https://www.switchespresso.co.nz",
+"ev": "https://www.switchespresso.co.nz/collections/all",
+"quote": "s Sale price $16.00 + Add to cart + Add to cart Morning Made Original Matcha Sale price $12.00 Quick view Quick view Quick view Nicaragua Jinotega Finca Las Cam"
+},
+{
+"id": "b83eb72e87",
+"name": "Kokako Cafe",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "nav-only",
+"url": "http://www.kokako.co.nz",
+"ev": "https://www.kokako.co.nz/collections/shop-all",
+"quote": "loose leaf, tea bags, and tea accessories from Zealong. Explore Thea Matcha. Thoughtfully sourced and now available at Kōkako! Brew like a pro at home with our"
+},
+{
+"id": "c3dece51c9",
+"name": "Volare",
+"cc": "NZ",
+"city": "Hamilton",
+"tier": "definitive-drink",
+"url": "https://www.volarebread.com",
+"ev": "https://volarebread.com/collections/all",
+"quote": "ce $7.50 Regular price Sale price $7.50 Unit price / per Morning Made Matcha Latte Powder Regular price $59.00 Regular price Sale price $59.00 Unit price / per"
 },
 {
 "id": "a0f5d7f843",
@@ -20520,6 +21010,16 @@
 "quote": "hroom more often, you can still get the same benefits from one cup of matcha. This is made of ground green tea leaves. 4. Tea could aid with weight loss Ardine"
 },
 {
+"id": "cbecff16bc",
+"name": "Sprig and Thistle",
+"cc": "NZ",
+"city": "Manapouri",
+"tier": "mention",
+"url": "http://www.sprigandthistle.co.nz/",
+"ev": "https://www.sprigandthistle.co.nz/thesprigandthistlecaravan",
+"quote": "y made coffee using locally roasted beans by Higher Ground, alongside matcha, iced drinks and seasonal favourites. FROM THE CABINET Our cabinet is filled each m"
+},
+{
 "id": "98bedb13ac",
 "name": "Greater Goods Coffee Roasters",
 "cc": "US",
@@ -20840,6 +21340,16 @@
 "quote": "누카꿀이 블랜딩되어 카페인 없이 즐길 수 있는 밀크티 Deep Green Milk Tea 보성 어린잎으로 만든 진하고 쌉쌀한 말차와 은은한 향의 홍차가 조화를 이룬 밀크티 Milk tea Tea&Coffee Dessert 클로리스 티와 커피 클로리스는 고유의 향미를 즐길 수 있는 고품질"
 },
 {
+"id": "6d7854cd9c",
+"name": "Kawa365",
+"cc": "PL",
+"city": "Ostrołęka",
+"tier": "definitive-drink",
+"url": "https://kawa365.pl/",
+"ev": "https://kawa365.pl/firm-pol-1308137313-Ahmad-Tea.html",
+"quote": "omocyjna: 11,50 zł 38,33 zł / 100g Do koszyka Ahmad Slim Lemon Mate & Matcha Green Tea Cena promocyjna: 11,00 zł 27,50 zł / 100g Do koszyka Ahmad Special Blend"
+},
+{
 "id": "36185dad8a",
 "name": "Cupaki Mykonos",
 "cc": "GR",
@@ -20990,6 +21500,16 @@
 "quote": "色いちごとレモン〜（4個入） ¥1,080 （税込） NEW おすすめ プチギフト 常温商品 手土産 東京レモンチェ 東京レモンチェ〜ぼくの抹茶レモン〜（4個入） ¥993 （税込） --> NEW おすすめ アソート 常温商品 手土産 東京レモンチェ 東京レモンチェ ～ふわふわレモンクリームサンドアソート～ （9個入"
 },
 {
+"id": "6a64d4dbfd",
+"name": "FANKERY",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "definitive-drink",
+"url": "http://www.fankery.com/",
+"ev": "https://www.fankery.com/collections/instore-preorder",
+"quote": "5.00 Jasmine Yuzu Pomelo Mochi Filled Chiffon Crepe From $65.00 Mango Matcha Mochi Filled Chiffon Crepe From $65.00 Black Sesame Mochi Filled Burnt Basque Chees"
+},
+{
 "id": "d4c97c702a",
 "name": "Coffea Oro",
 "cc": "SI",
@@ -21120,6 +21640,16 @@
 "quote": "Junbi Matcha Pop Up — Lee's Donuts 0 Skip to Content Donuts Locations All Stores Granville"
 },
 {
+"id": "3b84b8f503",
+"name": "Mons Mellis Craiova",
+"cc": "RO",
+"city": "Craiova",
+"tier": "mention",
+"url": "http://www.monsmellis.ro/",
+"ev": "https://monsmellis.ro/collections/gama-fara",
+"quote": "epuizat PRE-COMANDĂ 19 Recenzii Dietetice Baton artizanal cu lapte și matcha 3%, fără zahăr adăugat – Mons Mellis 4 recenzii SKU: CCM754 DISPONIBILITATE: În sto"
+},
+{
 "id": "872893108b",
 "name": "Dancing Goats Coffee Atlanta Roastery",
 "cc": "US",
@@ -21177,7 +21707,7 @@
 "tier": "mention",
 "url": "http://matcha-bistro.pl",
 "ev": "https://matcha-bistro.pl/",
-"quote": "matcha b & b - Dostawa, Odbiór osobisty, Rezerwacje"
+"quote": "matcha b & b - Dostawa, Odbiór osobisty, Rezerwacje Używamy plików cookie w celu zapewnien"
 },
 {
 "id": "fsq69dd53c",
@@ -21308,6 +21838,16 @@
 "url": "https://kith.com/pages/treats-individual-locations#manhattan",
 "ev": "https://kith.com/collections/mens-footwear",
 "quote": "ts\":[{\"id\":45146612924544,\"price\":22500,\"name\":\"B.O.T.O. RIVER Lace - Matcha - 35\",\"public_title\":\"35\",\"sku\":\"98298967\"},{\"id\":45146612957312,\"price\":22500,\"nam"
+},
+{
+"id": "fsq68fb551",
+"name": "Vitalove",
+"cc": "CZ",
+"city": "Ostrava",
+"tier": "mention",
+"url": "http://vitalove.cz",
+"ev": "https://www.vitalove.cz/klient/zapomenute-heslo/",
+"quote": "ík Prázdný košík Vilgain produkty - AKTIN Ashwagandha VITA GREENS ČAJ MATCHA Med SYPANÉ SVÍČKY PRODEJNA KONTAKTY Zmrzka Pečivo Vilgain Top Natur Přihlášení Více"
 },
 {
 "id": "fsq532830a",
@@ -22140,6 +22680,16 @@
 "quote": "ásit Vytvořit účet Zapomenuté heslo Káva Kávové předplatné Čaj, chai, matcha Čokoláda Kávovary Mlýnky Příslušenství Dárky Instagram Facebook Vyhledat Váš účet P"
 },
 {
+"id": "fsq69b03ad",
+"name": "Vipet Coffee",
+"cc": "CZ",
+"city": "Praha",
+"tier": "mention",
+"url": "https://vipetcoffee.cz",
+"ev": "https://vipetcoffee.cz/menu/",
+"quote": "ericano 70,- New Trending batch brew 60,-/90,- 2dcl/4dcl New Trending matcha letté 95,- New Trending chai latté 95,- New Trending horká čokoláda 80,- New Trendi"
+},
+{
 "id": "fsq5dfe06d",
 "name": "Tee-Maas",
 "cc": "DE",
@@ -22640,6 +23190,26 @@
 "quote": "Wantry Caffè ｜Caffè, Specialty Coffee, Matcha Uji, Tè Fruttati & Soda Vai direttamente ai contenuti Wantry Every day,Everyday Oka"
 },
 {
+"id": "fsq50c2f3d",
+"name": "Zeno Pékség",
+"cc": "HU",
+"city": "Maglód",
+"tier": "mention",
+"url": "http://www.govcenter.hu/uzlet/Public/Uzleteklista.aspx",
+"ev": "https://www.govcenter.hu/uzlet/Public/Uzleteklista.aspx?onk_id=1",
+"quote": "1055 Budapest Nyugati tér 7. 01-09-375298 28819763-4771-113-01 OI175 matcha & more 1137 Budapest Szent István körút 12. Ü-3. 12 0 Hétfő: 08:00 - 20:00, Kedd: 0"
+},
+{
+"id": "fsq59c7c88",
+"name": "Lovas Cukràszda",
+"cc": "HU",
+"city": "Budapest",
+"tier": "mention",
+"url": "http://www.govcenter.hu/uzlet/Public/Uzleteklista.aspx",
+"ev": "https://www.govcenter.hu/uzlet/Public/Uzleteklista.aspx?onk_id=1",
+"quote": "1055 Budapest Nyugati tér 7. 01-09-375298 28819763-4771-113-01 OI175 matcha & more 1137 Budapest Szent István körút 12. Ü-3. 12 0 Hétfő: 08:00 - 20:00, Kedd: 0"
+},
+{
 "id": "fsq6a78b3e",
 "name": "Ullis Teeladen",
 "cc": "DE",
@@ -23028,6 +23598,26 @@
 "url": "https://www.courant.com/ctnow/events",
 "ev": "https://www.courant.com/things-to-do/restaurants-food-drink/",
 "quote": "a quick and satisfying dinner. Products in food-inspired colors like matcha and ube are popping up in unexpected places By The Associated Press November 22, 20"
+},
+{
+"id": "fsq61bdf65",
+"name": "The Capsule Café",
+"cc": "PT",
+"city": "Ericeira",
+"tier": "definitive-drink",
+"url": "https://capsule.cafe",
+"ev": "https://menu.capsule.cafe/",
+"quote": "tchen closes at 17:30 Where Rua da Fonte do Cabo 54A, Ericeira Coffee Matcha Tea & signature drinks Sandos & toast Sweets Coffee Espresso €1.50 Double Espresso"
+},
+{
+"id": "fsq4c4b54a",
+"name": "Bambi Café",
+"cc": "PT",
+"city": "São Pedro de Muel",
+"tier": "mention",
+"url": "http://www.bambicafe.net",
+"ev": "https://www.bambicafe.net/",
+"quote": "COMING SOON ハーブ すべて見る COMING SOON お勧め商品 すべて見る COMING SOON 新着商品 すべて見る 抹茶よもぎ湯のもと20回分 JPY 2,500 (USD 15.65) 綿よもぎ100ｇ 最後の一つ JPY 1,000 (USD 6.26) 【閉店セール】よもぎ蒸しセット 椅子"
 },
 {
 "id": "fsq26d67ec",
@@ -23488,16 +24078,6 @@
 "url": "https://www.bagelcove.com",
 "ev": "https://bagelcove.com/menu",
 "quote": "l good food that hits. Download Drinks Menu Cove's Cafe: coffee, matcha, juices, smoothies and wellness shots. Download Newsletter Get fresh baked news Sub"
-},
-{
-"id": "fsq6a3d2d3",
-"name": "Madame Olivia Midtown-Miami",
-"cc": "US",
-"city": "Miami",
-"tier": "mention",
-"url": "http://madameoliviamiami.com/midtown-miami",
-"ev": "https://madameoliviamiami.com/coffee",
-"quote": "f coffee, from classic espresso to hand brewed and iced. Plus organic matcha and cold brew. Order Coffee Take It Home 12oz bags, freshly roasted Our blend, bagg"
 },
 {
 "id": "fsq3d20a87",
@@ -24100,6 +24680,26 @@
 "quote": "kkaido Milk 北海道牛乳 $6.99 Order Strawberry Snow 雪覆莓果 $6.99 Order Double Matcha 二倍抹茶 $6.99 Order Almond Tofu 杏仁豆腐 $6.99 Order Muscat Grape 雪覆晴王 $6.99 Order Matcha"
 },
 {
+"id": "fsq5f902cd",
+"name": "French Revolution",
+"cc": "RO",
+"city": "București",
+"tier": "mention",
+"url": "https://frenchrevolutioneclairs.com",
+"ev": "https://frenchrevolution.com/collections/available-specials",
+"quote": "oc. Signature boxes Creează Cutie Custom Rezervă eclere 2 produse *\"> Matcha Ecler cu matcha Preț redus 29,00 lei Orange Chocolat Ecler cu portocală și ciocolat"
+},
+{
+"id": "fsq5fbf6c5",
+"name": "French Revolution",
+"cc": "RO",
+"city": "București",
+"tier": "mention",
+"url": "https://frenchrevolutioneclairs.com",
+"ev": "https://frenchrevolution.com/collections/available-specials",
+"quote": "oc. Signature boxes Creează Cutie Custom Rezervă eclere 2 produse *\"> Matcha Ecler cu matcha Preț redus 29,00 lei Orange Chocolat Ecler cu portocală și ciocolat"
+},
+{
 "id": "fsq4e9bc2b",
 "name": "Cofetăria Saray",
 "cc": "RO",
@@ -24108,6 +24708,16 @@
 "url": "http://www.cofetariasaray.ro",
 "ev": "https://saray.ro/produse/vtiramisu-matcha-120g/",
 "quote": "Tiramisu matcha - Saray Cofetărie Tiramisu matcha Cofetărie Tiramisu matcha Preț: 20,00 RON / buc C"
+},
+{
+"id": "fsq552e794",
+"name": "Mons Mellis",
+"cc": "RO",
+"city": "Harman",
+"tier": "mention",
+"url": "http://www.monsmellis.ro",
+"ev": "https://monsmellis.ro/collections/gama-fara",
+"quote": "epuizat PRE-COMANDĂ 19 Recenzii Dietetice Baton artizanal cu lapte și matcha 3%, fără zahăr adăugat – Mons Mellis 4 recenzii SKU: CCM754 DISPONIBILITATE: În sto"
 },
 {
 "id": "fsq6af871a",
@@ -24288,6 +24898,56 @@
 "url": "https://www.kaldi.dk",
 "ev": "https://www.kaldi.nl/collections/jura-espressomachines",
 "quote": "te thee Rooibos thee Kruidenthee Vruchtenthee Witte thee Seizoensthee Matcha Thee pakketten Alle categorieën Espressomachines Alle categorieën Volautomaten Half"
+},
+{
+"id": "fsq636f790",
+"name": "L’Emotion Bistro",
+"cc": "PL",
+"city": "Warsaw",
+"tier": "definitive-drink",
+"url": "http://www.lemotionbistro.pl",
+"ev": "https://lemotionbistro.pl/menu",
+"quote": "zł Cappuccino 19 zł Latte 20 zł Mocha 20 zł Caramel Cream Latte 24 zł Matcha Latte 25 zł Mango Tango 18 zł Mandarine & Ginger 18 zł Earl Grey Imperial 18 zł Eng"
+},
+{
+"id": "fsq5e42748",
+"name": "Colours of Coffee",
+"cc": "PL",
+"city": "Warszawa",
+"tier": "mention",
+"url": "https://www.coloursofcoffee.pl",
+"ev": "https://coloursofcoffee.pl/",
+"quote": "ee.pl WARSZTATY KUNSZTU BARISTY MOBILNY BAR KAWOWY ZIMOWY BAR MOBILNY MATCHA BAR I BAR KOKTAJLOWY WYNAJEM ROWERU KAWOWEGO WARSZTATY INTEGRACYJNE WYNAJEM EKSPRES"
+},
+{
+"id": "fsq6128ecb",
+"name": "Piekarnia Aromat",
+"cc": "PL",
+"city": "Warszawa",
+"tier": "mention",
+"url": "https://www.aromatpiekarnia.pl",
+"ev": "https://aromatpiekarnia.pl/",
+"quote": "y Już prawie 10 lat współpracujemy z warszawską palarnią Czarna Fala. Matcha W naszych lokalach serwujemy organiczną Oromatchę. POZNAJ PEŁNĄ OFERTĘ Współpraca B"
+},
+{
+"id": "fsq5813262",
+"name": "Piekarnia Aromat Koszyki",
+"cc": "PL",
+"city": "Warszawa",
+"tier": "mention",
+"url": "https://www.aromatpiekarnia.pl",
+"ev": "https://aromatpiekarnia.pl/",
+"quote": "y Już prawie 10 lat współpracujemy z warszawską palarnią Czarna Fala. Matcha W naszych lokalach serwujemy organiczną Oromatchę. POZNAJ PEŁNĄ OFERTĘ Współpraca B"
+},
+{
+"id": "fsq5bf1989",
+"name": "Piekarnia Aromat",
+"cc": "PL",
+"city": "Warsaw",
+"tier": "mention",
+"url": "https://www.aromatpiekarnia.pl",
+"ev": "https://aromatpiekarnia.pl/",
+"quote": "y Już prawie 10 lat współpracujemy z warszawską palarnią Czarna Fala. Matcha W naszych lokalach serwujemy organiczną Oromatchę. POZNAJ PEŁNĄ OFERTĘ Współpraca B"
 },
 {
 "id": "fsq4d6f3e0",
@@ -24660,6 +25320,16 @@
 "quote": "소개 연혁 투자자 정보 메뉴 프레시 밀크티 프루트 티 브루드 티 티-에스프레소 퓨어 티-에스프레소 라떼 티-에스프레소 프라페 말차 글로벌 매장 브랜드 뉴스 문의하기 채용 한국어 한국어 English 회사 소개 메뉴 글로벌 매장 브랜드 뉴스 문의하기 채용 한국어 한국어 English AB"
 },
 {
+"id": "fsq5dbc068",
+"name": "Mons Mellis",
+"cc": "RO",
+"city": "Timișoara",
+"tier": "mention",
+"url": "https://monsmellis.ro",
+"ev": "https://monsmellis.ro/collections/gama-fara",
+"quote": "epuizat PRE-COMANDĂ 19 Recenzii Dietetice Baton artizanal cu lapte și matcha 3%, fără zahăr adăugat – Mons Mellis 4 recenzii SKU: CCM754 DISPONIBILITATE: În sto"
+},
+{
 "id": "fsq50d829f",
 "name": "Weidener Teeladen",
 "cc": "DE",
@@ -24898,6 +25568,16 @@
 "url": "https://www.hernandezoslo.no",
 "ev": "https://www.hernandezoslo.no/online-ordering",
 "quote": "Sagene Brent Baskisk Ostekake - Burnt Basque Cheesecake Coffee Beans Matcha Merchandising Hernandez Oslo Brent Baskisk Ostekake - Burnt Basque Cheesecake Klass"
+},
+{
+"id": "fsq588caf0",
+"name": "Aroma Café Speciality Coffee",
+"cc": "PL",
+"city": "Warszawa",
+"tier": "mention",
+"url": "https://aromatkawy.com",
+"ev": "https://aromatkawy.com/",
+"quote": "Skradnie Twoje serce! SPRAWDŹ Oryginalna z organicznych upraw, pyszna Matcha Prezenty idealne na ciepło i zimno! SPRAWDŹ W naszym sklepie Odkryj nasze produkty"
 },
 {
 "id": "fsq377545b",
@@ -25650,6 +26330,16 @@
 "quote": "nddaggerco Coffee Cold Brew Espresso Cappuccino Latte Americano Mocha Matcha Chia Latte Hot Chocolate Coffee Milk Iced Tea Fresh Squeezed Lemonade Liquid Death"
 },
 {
+"id": "fsq59075cd",
+"name": "Kawa Na Ławę",
+"cc": "PL",
+"city": "Zamość",
+"tier": "mention",
+"url": "http://www.kawanalawe.com",
+"ev": "https://www.kawanalawe.com/menu",
+"quote": "🇧 English Menu Aktualne menu Kawy na Ławę w Zamościu: kawa, herbaty, matcha, lemoniady, piwa, desery lodowe i mleczne koktajle. Sezonowe nowości Polecajki i se"
+},
+{
 "id": "fsq4e87071",
 "name": "The English Shop",
 "cc": "FR",
@@ -25848,6 +26538,16 @@
 "url": "https://turksheadcoffee.com",
 "ev": "https://turksheadcoffee.com/",
 "quote": "Time. Discover the Turks Head Tea collection, from vibrant ceremonial matcha to smooth, roasted hojicha. Bring your favorite café tea rituals home. Filter: Avai"
+},
+{
+"id": "fsq51e1198",
+"name": "Botano",
+"cc": "GR",
+"city": "Moíres",
+"tier": "definitive-price",
+"url": "http://botano.gr",
+"ev": "https://botano.gr/collections/green-tea",
+"quote": "| Organic from €7.00 + 50g Green Tea Lemon from €3.10 + 50g Matcha | Organic from €2.40 + 25g Sencha Green Tea | Organic from €2.90 + 50g bo"
 },
 {
 "id": "fsq61330b4",
@@ -26188,6 +26888,46 @@
 "url": "https://maisonbecam.com/pages/nos-boutiques",
 "ev": "https://maisonbecam.com/collections/boisson-chaude",
 "quote": "Prix décroissant Date la plus récente Date la plus ancienne Partager Matcha 0,00 € Café Allongé 1,90 € Cappuccino Nature ou Arômatisé 4,95 € Café Expresso 1,90"
+},
+{
+"id": "fsq5a46a92",
+"name": "Ath.Er",
+"cc": "GR",
+"city": "Αθήνα",
+"tier": "definitive-price",
+"url": "http://www.ather.gr",
+"ev": "https://ather.gr/",
+"quote": ",00 Mint Freshness, €9,00 Lavender Healing, €9,00 Oats & Honey, €9,00 Matcha & lemon, €9,00 Citrus Fruit Scrub, €9,00 Blooming Rose, €9,00 Scroll View more Skip"
+},
+{
+"id": "fsq6a60aad",
+"name": "IKYL Athens",
+"cc": "GR",
+"city": "Αθήνα",
+"tier": "mention",
+"url": "http://ikyl.gr",
+"ev": "https://ikyl.gr/collections",
+"quote": "ards Merch Blog Contact More Search Account Cart 0 Menu COFFEE COFFEE MATCHA MATCHA COCONUT CLOUD SPECIALS COCONUT CLOUD SPECIALS SOFT SERVE SOFT SERVE STRAWBER"
+},
+{
+"id": "fsq658eeab",
+"name": "Magenta Deli",
+"cc": "HU",
+"city": "Budapest",
+"tier": "mention",
+"url": "http://www.magentadeli.hu",
+"ev": "https://magentadeli.hu/hu-hu/c/italok/tea/",
+"quote": "lur Bazsalikomos kert BLEND Boba Cat Bobble BOS Meridiani Moomin Moya Matcha One&Only Sudár Birtok SUPERTEA Yorkshire Zhao Zhou Származási ország Magyarország T"
+},
+{
+"id": "fsqe33a247",
+"name": "Otthon Íze Cukrászda",
+"cc": "HU",
+"city": "Paks",
+"tier": "mention",
+"url": "http://www.govcenter.hu/uzlet/Public/Uzleteklista.aspx",
+"ev": "https://www.govcenter.hu/uzlet/Public/Uzleteklista.aspx?onk_id=1",
+"quote": "1055 Budapest Nyugati tér 7. 01-09-375298 28819763-4771-113-01 OI175 matcha & more 1137 Budapest Szent István körút 12. Ü-3. 12 0 Hétfő: 08:00 - 20:00, Kedd: 0"
 },
 {
 "id": "fsq504e191",
@@ -26840,6 +27580,16 @@
 "quote": "クリーム・砂糖・バター・卵黄を加え煉り上げたすいーとぽてとあんをアーモンドプードルをたっ 292 円 (税込) 詳細 くずまる君 「小倉」「抹茶」「いちごさん」「クレメンティン」4種類の味からお選びいただけます。（オンライン店では 216 円 (税込) 詳細 和栗羊羹（1個） 季節の贈りものにピッタリな新商品が出来まし"
 },
 {
+"id": "fsq554a4c6",
+"name": "EXPECT spol. s r.o.",
+"cc": "CZ",
+"city": "Hořice",
+"tier": "definitive-drink",
+"url": "http://www.expect.cz",
+"ev": "https://www.expect.cz/matcha-tea-ceremony/",
+"quote": "Matcha tea ceremony Musíte změnit nastavení vašeho prohlížeče Podívejte se na: Jak povolit"
+},
+{
 "id": "fsq022bd75",
 "name": "A. Blikle. Kawiarnia, cukiernia",
 "cc": "PL",
@@ -27408,6 +28158,26 @@
 "url": "https://chagee.co.kr/kr/ko",
 "ev": "https://chagee.co.kr/kr/ko",
 "quote": "소개 연혁 투자자 정보 메뉴 프레시 밀크티 프루트 티 브루드 티 티-에스프레소 퓨어 티-에스프레소 라떼 티-에스프레소 프라페 말차 글로벌 매장 브랜드 뉴스 문의하기 채용 한국어 한국어 English 회사 소개 메뉴 글로벌 매장 브랜드 뉴스 문의하기 채용 한국어 한국어 English AB"
+},
+{
+"id": "fsq569255e",
+"name": "Es mīlu kafiju",
+"cc": "LV",
+"city": "Rīga",
+"tier": "mention",
+"url": "http://esmilukafiju.lv",
+"ev": "https://www.esmilukafiju.lv/",
+"quote": "Zaļā tēja Rooibos un zāļu tēja Tējas piederumi Elektriskās tējkannas Matcha Matcha tēja Matcha piederumi Piena putotāji ★ Kā pagatavot matcha Atpakaļ Kopšana u"
+},
+{
+"id": "fsq6685462",
+"name": "When Coffee Meets Whisky",
+"cc": "LV",
+"city": "Riga",
+"tier": "definitive-drink",
+"url": "http://wcmw.bar",
+"ev": "https://wcmw.bar/",
+"quote": "atte 4.5 Flat White 4 Iced Latte 4.5 Espresso Tonic 5 Moba Ceremonial Matcha 6 Boba Matcha 7 Hot Chocolate 3.5 Tea 3 Tea Pot 5 Moba Ceremonial Matcha (30g) 35 W"
 },
 {
 "id": "fsq687b9e8",
@@ -28460,6 +29230,16 @@
 "quote": "のメニューも多数ご用意しています SWEETS えんむすび シフォンケーキ 当店イチオシ看板メニュー! バニラ／ショコラ／キャラメル／紅茶／抹茶 ￥650〜 とろとろ焼きプリン ￥300 ティラミス ￥500 モンブラン ￥1,100 チーズクランブル ￥600 わらび餅 ￥450 アイスクリーム ベリー／キャラメル／"
 },
 {
+"id": "fsq5ed2514",
+"name": "Eklerownia",
+"cc": "PL",
+"city": "Gdańsk",
+"tier": "mention",
+"url": "http://eklerownia.pl",
+"ev": "https://eklerownia.pl/",
+"quote": "eloty 2 Codziennie 10:00–19:00 +48 730 737 230 Instagram: @eklerownia.matcha Zamówienia ze strony: +48 790 744 973 Język Polski English Wyszukiwanie Więcej Zamó"
+},
+{
 "id": "fsq4516921",
 "name": "Wachsstub'n Café",
 "cc": "AT",
@@ -28800,6 +29580,16 @@
 "quote": "w środku, chrupiące na zewnątrz. Poznaj wszystkie smaki! Red Velvet, Matcha, Czekolada, Karmel, Oreo. Na który się skusisz? red velvet oreo matcha Odkryj wszys"
 },
 {
+"id": "fsqe68b0b2",
+"name": "Laboratorio Graziosi",
+"cc": "IT",
+"city": "Formigine",
+"tier": "mention",
+"url": "https://www.laboratoriograziosi.com",
+"ev": "https://laboratoriograziosi.com/prodotto/smoothie-matcha/",
+"quote": "Smoothie al matcha senza glutine 280 g | Supernova Non solo per celiaci – Scopri i prodotti Menu Menu"
+},
+{
 "id": "fsq4b5a071",
 "name": "Cosy",
 "cc": "FR",
@@ -29100,6 +29890,146 @@
 "quote": "hop / Tea, Chocolate & Syrups Tea, chocolate & syrups Tea Syrups Chai Matcha Chocolate Latte Filter: Price The highest price is $75.00 $ From $ To Brand Alchemy"
 },
 {
+"id": "fsq695fef1",
+"name": "Tea and Tonic",
+"cc": "NZ",
+"city": "Matakana",
+"tier": "definitive-price",
+"url": "http://www.teaandtonic.co.nz",
+"ev": "https://teaandtonic.co.nz/collections/teaware",
+"quote": "Sold out On Sundays Tea Infuser $28.00 Maeve Tumbler Cup $55.00 Maeve Matcha Whisk & Holder $50.00 Maeve Matcha Bowl $65.00 Maeve Matcha Set | Full $350.00 Maev"
+},
+{
+"id": "fsq62f6093",
+"name": "Miann",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "food-only",
+"url": "http://www.miann.co.nz",
+"ev": "https://miannchocolatefactory.com/pages/patisserie-showcase-menu",
+"quote": "and Lemon Sorbet Heilala Vanilla Gelato Pistachio Praline Gelato Uji Matcha Gelato Ube Gelato Gianduja Gelato Macarons Daily changing — $4 each Celebration Cak"
+},
+{
+"id": "fsq5cd77dd",
+"name": "La Belle Poste Café",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "nav-only",
+"url": "http://www.kokako.co.nz",
+"ev": "https://www.kokako.co.nz/collections/shop-all",
+"quote": "loose leaf, tea bags, and tea accessories from Zealong. Explore Thea Matcha. Thoughtfully sourced and now available at Kōkako! Brew like a pro at home with our"
+},
+{
+"id": "fsq5ba71aa",
+"name": "Miann",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "food-only",
+"url": "http://www.miannchocolatefactory.com",
+"ev": "https://miannchocolatefactory.com/pages/patisserie-showcase-menu",
+"quote": "and Lemon Sorbet Heilala Vanilla Gelato Pistachio Praline Gelato Uji Matcha Gelato Ube Gelato Gianduja Gelato Macarons Daily changing — $4 each Celebration Cak"
+},
+{
+"id": "fsq6960010",
+"name": "K Cake",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "mention",
+"url": "http://www.kcake.co.nz",
+"ev": "https://www.kcake.co.nz/pages/faq",
+"quote": "charge ) - pistachio sponge. strawberry jam. pistachio praline cream Matcha strawberry (jam) chiffon cake ( 8 inch or smaller/extra charge ) - green tea sponge"
+},
+{
+"id": "fsq52785f1",
+"name": "La Noisette",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "food-only",
+"url": "https://www.lanoisette.co.nz",
+"ev": "https://www.lanoisette.co.nz/",
+"quote": "in \"Oscar is a wizard creating Out-of-this world combinations, like a Matcha cake sweetened with Yuzu. Amazingly Delicious\" “We love to know that people are hap"
+},
+{
+"id": "fsq4ca0ea2",
+"name": "Open Coffee",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "definitive-price",
+"url": "http://www.eighthirty.com",
+"ev": "https://eighthirty.com/collections/all",
+"quote": "ty.com – we’ll get back to you within 24 hours. matcha Choose premium matcha mie premium matcha mie $50.00 Choose superior kyoto matcha su"
+},
+{
+"id": "fsq4c7d8b2",
+"name": "Kokako Cafe",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "nav-only",
+"url": "https://www.kokako.co.nz/pages/flagship-cafe",
+"ev": "https://www.kokako.co.nz/collections/shop-all",
+"quote": "loose leaf, tea bags, and tea accessories from Zealong. Explore Thea Matcha. Thoughtfully sourced and now available at Kōkako! Brew like a pro at home with our"
+},
+{
+"id": "fsq5529d72",
+"name": "Little Bird Unbakery Britomart",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "retail-only",
+"url": "https://littlebirdorganics.co.nz",
+"ev": "https://littlebirdorganics.co.nz/collections/little-bird-range",
+"quote": "c Drinking Chocolate Sale price $16.95 (7) Add to cart Good Macaroons Matcha Strawberry Sale price $13.90 (11) Add to cart Good Macaroons Mint Chocolate Chunk S"
+},
+{
+"id": "fsq581d9e1",
+"name": "Miaan Britomart",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "food-only",
+"url": "https://miannchocolatefactory.com",
+"ev": "https://miannchocolatefactory.com/pages/patisserie-showcase-menu",
+"quote": "and Lemon Sorbet Heilala Vanilla Gelato Pistachio Praline Gelato Uji Matcha Gelato Ube Gelato Gianduja Gelato Macarons Daily changing — $4 each Celebration Cak"
+},
+{
+"id": "fsq5642a3b",
+"name": "Miann",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "food-only",
+"url": "https://www.miann.co.nz",
+"ev": "https://miannchocolatefactory.com/pages/patisserie-showcase-menu",
+"quote": "and Lemon Sorbet Heilala Vanilla Gelato Pistachio Praline Gelato Uji Matcha Gelato Ube Gelato Gianduja Gelato Macarons Daily changing — $4 each Celebration Cak"
+},
+{
+"id": "fsq6a477e2",
+"name": "Vaniye Patisserrie - Onehunga",
+"cc": "NZ",
+"city": "Onehunga",
+"tier": "mention",
+"url": "http://www.vaniye.com",
+"ev": "https://www.vaniye.com/collections/christmas-menu",
+"quote": ".00 Regular price Sale price $39.00 Save $-39.00 (%) Unit price / per Matcha dipped Madeleines (BOX OF 8) in your cart Add to cart Sold out Error Quantity must"
+},
+{
+"id": "fsq4c5b42e",
+"name": "Ozone Beanstore",
+"cc": "NZ",
+"city": "New Plymouth",
+"tier": "mention",
+"url": "http://www.ozonecoffee.co.nz",
+"ev": "https://ozonecoffee.co.nz/",
+"quote": "t Close search Shop Coffee Subscriptions Gifting Kit West Coast Cocoa Matcha Events View All Find Your Flavour Quiz Subscriptions Learn About Us Brew Guides Cof"
+},
+{
+"id": "fsq6767174",
+"name": "Volare Te Awamutu",
+"cc": "NZ",
+"city": "Te Awamutu",
+"tier": "definitive-drink",
+"url": "https://www.volarebread.com/locations",
+"ev": "https://volarebread.com/collections/all",
+"quote": "ce $7.50 Regular price Sale price $7.50 Unit price / per Morning Made Matcha Latte Powder Regular price $59.00 Regular price Sale price $59.00 Unit price / per"
+},
+{
 "id": "e9fab69ffa",
 "name": "Hop & Stork",
 "cc": "NL",
@@ -29310,6 +30240,16 @@
 "quote": "Products – Bella Mia Matcha Skip to content Home Find Your Matcha Online Store Stamp Card FAQs Open a Bella Mia"
 },
 {
+"id": "3910b288bd",
+"name": "Cejlonský čaj",
+"cc": "CZ",
+"city": "Pardubice",
+"tier": "mention",
+"url": "http://www.cejlonskycaj.cz/",
+"ev": "https://www.cejlonskycaj.cz/caj-english-tea-shop/",
+"quote": "BIO oolong čaj Vyprodáno 7871 75 Kč English Tea Shop Organic, Mighty Matcha, BIO zelený čaj matcha Vyprodáno 7994 75 Kč English Tea Shop Organic, Darjeeling Bl"
+},
+{
 "id": "064519f346",
 "name": "Mochi Cream",
 "cc": "US",
@@ -29318,6 +30258,16 @@
 "url": "http://www.mochicream.com",
 "ev": "https://mochicream.com/product-matcha/",
 "quote": "、抹茶餡と生クリーム、かのこ豆を包みました。濃厚な抹茶の味わいを楽しめます。 原材料名：白餡（国内製造）、もち米粉、砂糖、クリーム、甘納豆、抹茶、デキストリン／加工でん粉、グリシン、増粘剤（加工でん粉、増粘多糖類）、酵素、ｐＨ調整剤 ア"
+},
+{
+"id": "87f774e10a",
+"name": "Mons Mellis Targoviste",
+"cc": "RO",
+"city": "Târgoviște",
+"tier": "mention",
+"url": "https://www.monsmellis.ro/",
+"ev": "https://monsmellis.ro/collections/gama-fara",
+"quote": "epuizat PRE-COMANDĂ 19 Recenzii Dietetice Baton artizanal cu lapte și matcha 3%, fără zahăr adăugat – Mons Mellis 4 recenzii SKU: CCM754 DISPONIBILITATE: În sto"
 },
 {
 "id": "35d7dbb90b",
@@ -29707,7 +30657,7 @@
 "tier": "definitive-price",
 "url": "https://www.gratitudecoffeebar.com",
 "ev": "https://orderatgratitude.square.site/",
-"quote": "ow Pass Rd # B  Today at 2:40 PM  Change MOST POPULAR  LATTE  $6.50 - $7.25  MATCHA  $6.75 - $9.00  DARK MOCHA  $7.50 - $8.25  AMERICANO  $4.50 - $5.00  COFFEE DRINKS  AMERI"
+"quote": "ow Pass Rd # B  Today at 2:50 PM  Change MOST POPULAR  LATTE  $6.50 - $7.25  MATCHA  $6.75 - $9.00  DARK MOCHA  $7.50 - $8.25  CAPPUCCINO  $5.25  COFFEE DRINKS  AMERICANO  $"
 },
 {
 "id": "ea253fe32f",
@@ -30030,6 +30980,16 @@
 "quote": "just a little bit elevated. Order Pumpkin Pie cookies now! Strawberry Matcha with Yuzu Mochi Center A strawberry matcha cookie stuffed with soft yuzu mochi. Ear"
 },
 {
+"id": "4c914a6c21",
+"name": "Volare Cambridge",
+"cc": "NZ",
+"city": "Cambridge",
+"tier": "definitive-drink",
+"url": "http://www.volarebread.co.nz/",
+"ev": "https://volarebread.com/collections/all",
+"quote": "ce $7.50 Regular price Sale price $7.50 Unit price / per Morning Made Matcha Latte Powder Regular price $59.00 Regular price Sale price $59.00 Unit price / per"
+},
+{
 "id": "cd5c3f1fbd",
 "name": "Café Synchro",
 "cc": "CA",
@@ -30277,7 +31237,7 @@
 "tier": "mention",
 "url": "https://ifcafe.cz/info/27-if-cafe-jungmannova",
 "ev": "https://ippacafe.cz/eshop",
-"quote": "Pistáciový vaječňák 0,5 l 790 Kč Do košíku Pistáciový vaječňák 0,5 l Matcha Vaječňák 1l Vaječňák 1 l Vaječňák 0,5 l Matcha Vaječňák 0,5 l Pistáciový Vaječňák 1"
+"quote": "k IPPA Café Vaječňák Vaječňák 0,5 l Vaječňák 0,5 l 690 Kč 0 Do košíku Matcha Vaječňák 1l Matcha Vaječňák 1l 1 050 Kč 0 Do košíku Pistáciový Vaječňák 1 l Pistáci"
 },
 {
 "id": "ffa50124d6",
@@ -31410,6 +32370,16 @@
 "quote": "头珍珠奶茶 Taro Bubble Milk € 5,75 + 椰奶珍珠奶茶 Kokosmelk Bubble Milk € 5,75 + 抹茶珍珠奶茶 Matcha Bubble Tea € 5,75 + 冰咖啡 IJskoffie € 5,75 + 蜜瓜珍珠奶茶 Meloen Bubble Milk € 5,75"
 },
 {
+"id": "f382c2244d",
+"name": "French Bakery",
+"cc": "RO",
+"city": "București",
+"tier": "mention",
+"url": "http://www.frenchrevolution.ro/",
+"ev": "https://frenchrevolution.com/collections/available-specials",
+"quote": "oc. Signature boxes Creează Cutie Custom Rezervă eclere 2 produse *\"> Matcha Ecler cu matcha Preț redus 29,00 lei Orange Chocolat Ecler cu portocală și ciocolat"
+},
+{
 "id": "c69576b213",
 "name": "Savannah Coffee Roasters",
 "cc": "US",
@@ -31630,6 +32600,16 @@
 "quote": "egular price $89.95 AUD Regular price Sale price $89.95 AUD Happy Way Matcha Green Tea Powder – 100g Happy Way Matcha Green Tea Powder – 100g Regular price $50."
 },
 {
+"id": "c2d8e86c0e",
+"name": "Urban Flair",
+"cc": "NZ",
+"city": "Kumeu",
+"tier": "definitive-price",
+"url": "https://www.urbanflair.co.nz/",
+"ev": "https://www.urbanflair.co.nz/menu",
+"quote": ", Green tea, Peppermint, Herbal $4.00 Hot Chocolate - Regular - $5.00 Matcha - Regular - $5.00 - Large - $6.00 - Large - $6.00 Chai - Regular - $4.50 Ginger - R"
+},
+{
 "id": "e695a94328",
 "name": "Milk & Honey: Breakfast Club",
 "cc": "US",
@@ -31668,6 +32648,16 @@
 "url": "http://www.thecoffeespot.nl/",
 "ev": "https://www.thecoffeespot.nl/home/",
 "quote": ". Van rijk belegde sandwiches en huisgemaakte bakes tot goede koffie, matcha en seizoensspecials: bij The Coffee Spot draait alles om verse ingrediënten, kwalit"
+},
+{
+"id": "6556d9831b",
+"name": "GoodTea.eu",
+"cc": "CZ",
+"city": "Praha",
+"tier": "mention",
+"url": "http://www.goodtea.eu/",
+"ev": "https://www.goodtea.eu/green-tea",
+"quote": "| Chaoqing Baked | Hongqing Sun-dried | Shaiqing Steamed | Zhengqing Matcha Yellow tea Open menu Huang Ya Huang Xiao Huang Da Oolong Open menu Low oxidized Med"
 },
 {
 "id": "9f4a3ce23f",
@@ -31950,6 +32940,16 @@
 "quote": "re fueling you. Jul 26, 2025 The History and Cultural Significance of Matcha Matcha is more than just a trendy health drink or stylish coffee alternative. Its o"
 },
 {
+"id": "153e47752d",
+"name": "Mlsáme spolu",
+"cc": "CZ",
+"city": "Rajhrad",
+"tier": "mention",
+"url": "https://mlsamespolu.cz/",
+"ev": "https://mlsamespolu.cz/nabidka/",
+"quote": "Kč Alergeny: lepek, vejce, mléko, skořápkové plody Zobrazit detail → Matcha řez 54 Kč Zobrazit detail → Panna cotta 59 Kč Zobrazit detail → Pina colada 94 Kč A"
+},
+{
 "id": "e0696330f5",
 "name": "so / season",
 "cc": "DE",
@@ -32098,6 +33098,16 @@
 "url": "http://www.motherleaf.jp",
 "ev": "https://www.motherleaf.jp/menu_sweets.html",
 "quote": "ュミルクティー チョコレートと相性の良い柑橘系の香りが後味を爽やかに感じさせ、ミルクが苦みを和らげます。 北海道あずきの黒みつ抹茶ワッフル 抹茶アイスとあずきの甘さ、黒蜜ときなこの風味が上品な味わいを演出する和風ワッフルです。 オススメのペアリングティー ウバ キレのある爽やかな渋みが、あずきや黒蜜の甘さ"
+},
+{
+"id": "21512b6beb",
+"name": "Co&Wo café",
+"cc": "CZ",
+"city": "Havířov",
+"tier": "definitive-drink",
+"url": "http://www.co-wo.cz/",
+"ev": "https://co-wo.cz/kavarna/menu",
+"quote": "nilkový 15 Kč Káva prodejní Trismoka 250g 250 Kč Čaj Chai latte 89 Kč Matcha Latte 95 Kč Sypaný čaj 75 Kč Domácí limonády borůvková 0,5l 85 Kč citron a kiwi 0,5"
 },
 {
 "id": "d1552aeb19",
@@ -32470,6 +33480,16 @@
 "quote": "he heart of Denmark, Western Australia. Enjoy high quality green tea, matcha beverages and desserts in a calm, peaceful setting. Tea * Matcha * Cakes * Gelato O"
 },
 {
+"id": "df6b568a17",
+"name": "The Remarkable Chocolate Co",
+"cc": "NZ",
+"city": "Auckland",
+"tier": "definitive-drink",
+"url": "http://www.remarkablechocolate.co.nz/",
+"ev": "https://remarkablechocolate.com/collections/most-popular",
+"quote": "res Kit $29.90 Quick View 72% Dark Chocolate | S... $29.90 Strawberry Matcha | Chocolate Bark 125G $14.90 Quick View Strawberry Matcha | Ch... $14.90 Crispy Min"
+},
+{
 "id": "731dccefa3",
 "name": "Set Coffee",
 "cc": "US",
@@ -32578,6 +33598,16 @@
 "url": "http://threadandseed.blogspot.com",
 "ev": "http://threadandseed.blogspot.com/",
 "quote": "titude.. 10 years ago petalplum Coconut-sugar pastry Tarts with Honey-Matcha Labne and raspberries. 11 years ago yardage design ~ hand printed fabric and homewa"
+},
+{
+"id": "78ac7743aa",
+"name": "Aureate Artisan Foods",
+"cc": "NZ",
+"city": "Wellington",
+"tier": "mention",
+"url": "http://www.aureate.nz/",
+"ev": "https://aureate.nz/pages/about-us",
+"quote": "ns I got it right. Flavour innovation matters too, from Mont Blanc to Matcha and Red Bean to Sake and Rewarewa Honey, but what really drives me is the question:"
 },
 {
 "id": "cff64b4148",
@@ -32808,6 +33838,16 @@
 "url": "http://Breakfastbrosfl.com/",
 "ev": "https://www.breakfastbrosfl.com/menu",
 "quote": "Fresh bagels, stacked sandwiches, hot & cold lunches, iced coffee and matcha — breakfast all day. Catering and business delivery available. Order Online → Downl"
+},
+{
+"id": "481a1959b7",
+"name": "Baked by Nesi",
+"cc": "PT",
+"city": "Sintra",
+"tier": "mention",
+"url": "http://nesibakery.com/",
+"ev": "https://nesibakery.com/menu",
+"quote": "roquino · verde & hortelã Limão e Gengibre 1.50 Chá Verde 1.20 matchas Clássico 4.20 quente ou frio Com Baunilha 4.50 quente ou frio Com Morango 4.90 que"
 },
 {
 "id": "eb23ad7720",

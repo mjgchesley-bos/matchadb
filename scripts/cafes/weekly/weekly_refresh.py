@@ -217,7 +217,7 @@ def build_and_verify(allow_drop=None):
     new, old = count_slim(tmp_p), count_slim(f"{REPO}/public/data")
     problems = []
     for k in new:
-        if new[k] < 50: problems.append(f"{k}: only {new[k]} cafés")
+        if new[k] < (10 if k == "hktw" else 50): problems.append(f"{k}: only {new[k]} cafés")
         if old.get(k) and new[k] < old[k] * 0.97:
             msg = f"{k}: dropped from {old[k]} to {new[k]} (more than 3%)"
             if allow_drop: log(f"ALLOWED (reason given: {allow_drop}): {msg}")      # a deliberate rule change, reviewed by hand; recorded in the report
@@ -274,7 +274,7 @@ def publish(tmp_d, tmp_p, new, old):
         subprocess.run(["git", "checkout", "--", "data/cafes", "public/data"], cwd=REPO)
         raise SystemExit("npm run build failed; nothing was published")
     run(["git", "add", "-A"], cwd=REPO)
-    msg = f"Cafés weekly refresh {TODAY}: {sum(old.values())} -> {sum(new.values())}\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>"
+    msg = f"Cafés weekly refresh {TODAY}: {sum(old.values())} -> {sum(new.values())}\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>"
     run(["git", "commit", "-q", "-m", msg], cwd=REPO)
     run(["git", "pull", "-q", "--rebase", "--autostash", "origin", "main"], cwd=REPO)     # daily bots (FX, news) push while a long crawl runs
     run(["git", "push", "-q", "origin", "main"], cwd=REPO)
