@@ -1,5 +1,10 @@
 // Icon links for a place's own social profiles. Only the ones we have are shown. The big networks use their real logo; the rest use a simple mark.
+// Each one is drawn in its network's own colour (owner request 2026-11-30: no black-and-white logos).
 type Icon = { label: string; d?: string; glyph?: string; stroke?: string };
+const COLOR: Record<string, string> = {
+  instagram: "#E4405F", x: "#000000", facebook: "#1877F2", tiktok: "#000000", youtube: "#FF0000", threads: "#000000", pinterest: "#E60023", yelp: "#FF1A1A", linkedin: "#0A66C2", spotify: "#1DB954",
+  google_maps: "#EA4335", linkinbio: "#2B5A20", website: "#2B5A20",
+};
 const ICONS: Record<string, Icon> = {
   instagram: { label: "Instagram", d: "M12 2.2c3.2 0 3.6 0 4.8.1 3.2.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 100 12.4 6.2 6.2 0 000-12.4zM12 16a4 4 0 110-8 4 4 0 010 8zm6.4-11.8a1.4 1.4 0 100 2.9 1.4 1.4 0 000-2.9z" },
   x: { label: "X", d: "M18.9 1.2h3.7l-8 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.2h7.6l5.2 6.9 6.1-6.9zm-1.3 19.4h2L6.5 3.3H4.3l13.3 17.3z" },
@@ -26,11 +31,16 @@ export function SocialIcons({ links }: { links: Partial<Record<string, string>> 
         const ic = ICONS[k];
         return (
           <li key={k}>
-            <a href={links[k]} target="_blank" rel="noopener noreferrer nofollow" aria-label={ic.label} title={ic.label} className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-line-strong bg-paper text-ink transition-colors hover:border-matcha hover:bg-matcha-soft hover:text-forest">
-              {ic.d ? (
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d={ic.d} /></svg>
+            <a href={links[k]} target="_blank" rel="noopener noreferrer nofollow" aria-label={ic.label} title={ic.label} style={{ color: COLOR[k], borderColor: COLOR[k] }} className="inline-flex h-11 w-11 items-center justify-center rounded-full border-2 bg-white shadow-sm transition-transform hover:-translate-y-0.5 hover:shadow-md">
+              {k === "instagram" ? (
+                <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true">
+                  <defs><linearGradient id="ig-grad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stopColor="#FEDA75" /><stop offset="0.3" stopColor="#FA7E1E" /><stop offset="0.55" stopColor="#D62976" /><stop offset="0.8" stopColor="#962FBF" /><stop offset="1" stopColor="#4F5BD5" /></linearGradient></defs>
+                  <path d={ic.d} fill="url(#ig-grad)" />
+                </svg>
+              ) : ic.d ? (
+                <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d={ic.d} /></svg>
               ) : ic.stroke ? (
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={ic.stroke} /></svg>
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={ic.stroke} /></svg>
               ) : (
                 <span aria-hidden="true" className="text-sm font-bold leading-none">{ic.glyph}</span>
               )}

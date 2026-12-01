@@ -60,11 +60,12 @@ export function CafeMenuManager({ cafeId, children, fallbackTitle }: { cafeId: s
       </div>
       {items.length > 0 ? (
         <>
-          <ul className="mt-3 flex flex-col gap-2">
+          <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
             {items.map((i) => (
-              <li key={i.id} className={`flex items-start justify-between gap-4 rounded-sm border px-4 py-2.5 ${i.is_matcha ? "border-2 border-matcha bg-matcha-soft" : "border-line bg-paper"}`}>
-                <span className="min-w-0"><span className="block text-sm font-medium text-ink">{i.name}{i.is_matcha && <span className="ml-2 rounded-full bg-matcha px-2 py-0.5 align-middle text-[0.65rem] font-medium uppercase tracking-wide text-paper">Matcha</span>}</span>{i.description && <span className="block text-xs text-ink-muted">{i.description}</span>}</span>
-                <span className="flex items-center gap-3 text-sm text-ink-muted">{i.price}{owner && editing && <button type="button" onClick={() => void remove(i.id)} className="text-xs text-ink-faint underline hover:text-ink">{t("c.mn.remove")}</button>}</span>
+              <li key={i.id} className="flex aspect-square flex-col overflow-hidden rounded-md border-2 border-matcha bg-matcha-soft p-4 shadow-sm">
+                <span className="font-display text-base font-semibold leading-snug text-ink">{i.name}</span>
+                {i.description && <span title={i.description} className="mt-1.5 line-clamp-4 text-xs leading-relaxed text-ink-muted">{i.description}</span>}
+                <span className="mt-auto flex items-center justify-between gap-2 pt-2 text-sm font-medium tabular-nums text-forest">{i.price}{owner && editing && <button type="button" onClick={() => void remove(i.id)} className="text-xs font-normal text-ink-faint underline hover:text-ink">{t("c.mn.remove")}</button>}</span>
               </li>
             ))}
           </ul>

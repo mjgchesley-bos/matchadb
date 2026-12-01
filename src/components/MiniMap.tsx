@@ -25,5 +25,5 @@ export function MiniMap({ lat, lng, label }: { lat: number; lng: number; label: 
     };
   }, [lat, lng, token]);
   if (!token) return null;
-  return <div ref={ref} role="img" aria-label={label} className="h-56 w-full overflow-hidden rounded-sm border border-line-strong sm:h-64" />;
+  return <div ref={ref} role="img" aria-label={label} className="h-56 w-full sm:h-64" />;
 }

@@ -23,6 +23,7 @@ import { OwnerCafeSections } from "@/components/OwnerCafeSections";
 import { cafeHasOwner, getOwnerData, ownedPageFreshness } from "@/lib/cafe-owner-page-server";
 import { accentStyle, cafeMediaUrl, DAYS } from "@/lib/cafe-owner-page";
 import { SocialIcons } from "@/components/SocialIcons";
+import { formatHours } from "@/lib/hours-format";
 import { matchaItem } from "@/lib/cafe-snippet";
 import { CONTACT_EMAIL } from "@/lib/site";
 import { getT } from "@/i18n/server";
@@ -233,12 +234,28 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
             <div className="mt-4"><SocialIcons links={socialLinks} /></div>
           </div>
           <div className="flex flex-col gap-4">
-            <MiniMap lat={c.lat} lng={c.lng} label={`Map of ${c.name}`} />
+            <div className="overflow-hidden rounded-md border-2 border-matcha bg-paper-raised shadow-md">
+              <MiniMap lat={c.lat} lng={c.lng} label={`Map of ${c.name}`} />
+              <a href={directionsUrl(c)} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between gap-3 border-t-2 border-matcha bg-matcha-soft px-4 py-2.5 text-sm hover:bg-matcha hover:text-paper transition-colors group">
+                <span className="min-w-0 truncate font-medium text-ink group-hover:text-paper">{c.address || loc(c, lang)}</span>
+                <span className="shrink-0 font-mono text-xs uppercase tracking-[0.15em] text-forest group-hover:text-paper">{t("cafe.directions")} →</span>
+              </a>
+            </div>
             {hours && hours.length > 0 && (
-              <div className="rounded-sm border border-line p-4">
-                <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Hours</h2>
-                <ul className="mt-2 flex flex-col gap-1 text-sm text-ink-muted">{hours.map((h) => <li key={h}>{h}</li>)}</ul>
-                <p className="mt-2 text-xs text-ink-faint">{ownerHours.length ? "Set by the owner." : profile?.hours ? "As reported at opening; check before you go." : "From their website; check before you go."}</p>
+              <div className="overflow-hidden rounded-md border-2 border-matcha bg-paper-raised shadow-md">
+                <h2 className="flex items-center gap-2 bg-matcha px-4 py-2.5 font-mono text-xs uppercase tracking-[0.2em] text-paper">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
+                  Hours
+                </h2>
+                <dl className="divide-y divide-line px-4">
+                  {formatHours(hours, c.cc).map((h) => (
+                    <div key={h.days + h.time} className="flex items-baseline justify-between gap-4 py-2 text-sm">
+                      {h.days && <dt className="font-semibold text-ink">{h.days}</dt>}
+                      <dd className={`tabular-nums text-ink ${h.days ? "text-right" : ""}`}>{h.time}</dd>
+                    </div>
+                  ))}
+                </dl>
+                <p className="border-t border-line bg-paper px-4 py-2 text-xs text-ink-faint">{ownerHours.length ? "Set by the owner." : profile?.hours ? "As reported at opening; check before you go." : "From their website; check before you go."}</p>
               </div>
             )}
           </div>
@@ -266,11 +283,12 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               </p>
             )}
             {profile?.menu && profile.menu.length > 0 && (
-              <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+              <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
                 {profile.menu.map((m) => (
-                  <li key={m.name} className="flex items-start justify-between gap-3 rounded-sm border-2 border-matcha bg-matcha-soft px-4 py-2.5">
-                    <span className="min-w-0"><span className="block text-sm font-medium text-ink">{m.name}<span className="ml-2 rounded-full bg-matcha px-2 py-0.5 align-middle text-[0.65rem] font-medium uppercase tracking-wide text-paper">Matcha</span></span>{m.note && m.price == null && <span className="block text-xs text-ink-muted">{m.note}</span>}</span>
-                    {(m.price ?? null) !== null && <span className="shrink-0 text-sm tabular-nums text-ink-muted">{m.price}</span>}
+                  <li key={m.name} className="flex aspect-square flex-col overflow-hidden rounded-md border-2 border-matcha bg-matcha-soft p-4 shadow-sm">
+                    <span className="font-display text-base font-semibold leading-snug text-ink">{m.name}</span>
+                    {m.note && m.price == null && <span title={m.note} className="mt-1.5 line-clamp-4 text-xs leading-relaxed text-ink-muted">{m.note}</span>}
+                    {(m.price ?? null) !== null && <span className="mt-auto pt-2 text-sm font-medium tabular-nums text-forest">{m.price}</span>}
                   </li>
                 ))}
               </ul>
