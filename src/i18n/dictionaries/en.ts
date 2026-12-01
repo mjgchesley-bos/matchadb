@@ -515,7 +515,7 @@ export const en = {
   "c.save.count.one": "Saved by {count} person",
   "c.save.count.other": "Saved by {count} people",
   "cafes.meta.title": "Matcha Map: Where to Drink and Buy Matcha Near You",
-  "cafes.meta.description": "One map of matcha: cafés whose own menu lists matcha, and shops that sell matcha to take home, in the US, Canada, Europe, Japan, South Korea, Australia and New Zealand. Search any city, filter drinks or take-home, and open a place for details.",
+  "cafes.meta.description": "One map of matcha: cafés whose own menu lists matcha, and shops that sell matcha to take home, in the US, Canada, Europe, Japan, South Korea, Southeast Asia, Australia and New Zealand. Search any city, filter drinks or take-home, and open a place for details.",
   "cafes.eyebrow": "Matcha map",
   "cafes.h1": "The matcha map",
   "cafes.lede": "Every place we can find to drink matcha or buy it to take home. Search a city, postcode or country, or just pan the map; filter for lattes or for tins and powder; open a place to see what it sells, its menu, brands and member reviews.",

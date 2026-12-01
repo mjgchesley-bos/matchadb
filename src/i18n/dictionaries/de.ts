@@ -468,7 +468,7 @@ export const de: Partial<Record<Key, string>> = {
   "c.save.count.one": "Von {count} Person gespeichert",
   "c.save.count.other": "Von {count} Personen gespeichert",
   "cafes.meta.title": "Matcha-Cafés in meiner Nähe: Cafés finden, die Matcha servieren",
-  "cafes.meta.description": "Finden Sie Cafés in Ihrer Nähe, deren eigene Karte Matcha führt – in den USA, Kanada, Europa, Japan, Südkorea und Australien. Suchen Sie per Postleitzahl oder mit Ihrem Standort, sehen Sie sie auf einer Karte, lesen Sie den Beleg zur Karte und bewerten oder rezensieren Sie ein Café mit Fotos.",
+  "cafes.meta.description": "Finden Sie Cafés in Ihrer Nähe, deren eigene Karte Matcha führt – in den USA, Kanada, Europa, Japan, Südkorea, Südostasien, Australien und Neuseeland. Suchen Sie per Postleitzahl oder mit Ihrem Standort, sehen Sie sie auf einer Karte, lesen Sie den Beleg zur Karte und bewerten oder rezensieren Sie ein Café mit Fotos.",
   "cafes.eyebrow": "Matcha-Karte",
   "cafes.h1": "Matcha-Karte",
   "cafes.lede": "Cafés, deren eigene Website Matcha aufführt. Wählen Sie eine Region, suchen Sie per Postleitzahl oder Stadt oder verwenden Sie Ihren Standort, öffnen Sie ein Café, um zu sehen, wo es Matcha erwähnt, und bewerten Sie es anschließend mit einem Foto Ihres Getränks.",
