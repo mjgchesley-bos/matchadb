@@ -98,6 +98,7 @@ export type ProductRow = {
   provided_by_brand?: number;
   owner_photo?: string | null;
   owner_description?: string | null;
+  disclosed_json?: string;        // the product page's own fields (getBrandProducts and getProductById only)
   owner_seller?: string | null;   // the business that listed it, when that is not the brand itself
   // Only present on getProductById's `SELECT p.*` -- other queries here
   // select an explicit column list that doesn't include these, so they're
@@ -770,7 +771,7 @@ export async function getBrandProducts(brandName: string) {
             p.price_review_reason, p.fx_converted, p.fx_rate_date,
             p.grade, p.cultivar, p.region, p.organic_certified, p.source_url,
             p.has_contradictions, p.not_found, p.page_notes, p.price_link_only,
-            p.tasting_notes, p.flavor_tags, p.use_tags, p.provided_by_brand, p.owner_seller
+            p.tasting_notes, p.flavor_tags, p.use_tags, p.provided_by_brand, p.owner_seller, p.disclosed_json
      FROM products p JOIN brands b ON p.brand_id = b.id
      WHERE b.name = ?
      ORDER BY p.product_name COLLATE NOCASE`,

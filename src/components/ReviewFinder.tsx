@@ -40,7 +40,7 @@ export function ReviewFinder() {
   return (
     <div className="mt-6">
       <label htmlFor="review-q" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">
-        {t("review.label")}
+        {t("c.review.label")}
       </label>
       <input
         id="review-q"
@@ -49,10 +49,10 @@ export function ReviewFinder() {
         autoFocus
         value={q}
         onChange={(e) => setQ(e.target.value)}
-        placeholder={t("review.ph")}
+        placeholder={t("c.review.ph")}
         className="mt-2 w-full rounded-md border-2 border-line-strong bg-paper-raised px-4 py-3 text-base text-ink placeholder:text-ink-faint focus:border-matcha focus:outline-none"
       />
-      {groups && groups.length === 0 && <p className="mt-4 text-sm text-ink-muted">{t("review.none")}</p>}
+      {groups && groups.length === 0 && <p className="mt-4 text-sm text-ink-muted">{t("c.review.none")}</p>}
       {groups?.map((g) => (
         <section key={g.key} className="mt-5" aria-label={title[g.key]}>
           <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">{title[g.key]}</h2>
@@ -64,14 +64,14 @@ export function ReviewFinder() {
                   {h.sub && <span className="block truncate text-sm text-ink-faint">{h.sub}</span>}
                 </span>
                 <Link href={`${h.href}${ANCHOR[g.key]}`} className="shrink-0 rounded-full bg-matcha px-4 py-1.5 text-sm font-medium text-paper hover:bg-forest">
-                  {t("review.go")}
+                  {t("c.review.go")}
                 </Link>
               </li>
             ))}
           </ul>
         </section>
       ))}
-      {!groups && <p className="mt-4 text-sm text-ink-faint">{t("review.hint")}</p>}
+      {!groups && <p className="mt-4 text-sm text-ink-faint">{t("c.review.hint")}</p>}
     </div>
   );
 }

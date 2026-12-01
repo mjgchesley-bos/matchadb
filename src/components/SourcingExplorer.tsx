@@ -885,8 +885,8 @@ function DetailPanel({
             {loc.note && <p className="text-xs text-ink-faint leading-relaxed">{loc.note}</p>}
             <div className="grid grid-cols-2 gap-2">
               <Stat label={t("c.mp.s.median")} value={usd30(loc.median)} sub={loc.pricedCount ? t("c.mp.s.perPriced", { n: loc.pricedCount }) : t("c.mp.s.noPrice")} />
-              <Stat label={t("c.mp.s.mid")} value={loc.p25 != null && loc.p75 != null ? `${usd30(loc.p25)}–${usd30(loc.p75)}` : t("gt.na")} sub={t("c.mp.s.per30")} />
-              <Stat label={t("c.mp.s.organic")} value={loc.products ? `${Math.round((loc.organicCount / loc.products) * 100)}%` : t("gt.na")} sub={t("c.mp.s.ofN", { a: loc.organicCount, b: loc.products })} />
+              <Stat label={t("c.mp.s.mid")} value={loc.p25 != null && loc.p75 != null ? `${usd30(loc.p25)}–${usd30(loc.p75)}` : t("c.na")} sub={t("c.mp.s.per30")} />
+              <Stat label={t("c.mp.s.organic")} value={loc.products ? `${Math.round((loc.organicCount / loc.products) * 100)}%` : t("c.na")} sub={t("c.mp.s.ofN", { a: loc.organicCount, b: loc.products })} />
               <Stat label={t("c.mp.s.brands")} value={String(loc.brands)} sub={t("c.mp.s.sourceHere")} />
             </div>
             {loc.grades.length > 0 && (

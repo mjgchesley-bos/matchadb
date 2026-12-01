@@ -4,8 +4,8 @@ import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
 import { BrandLogo } from "@/components/product-cards";
 import { CONTACT_EMAIL, SITE_URL } from "@/lib/site";
-import { SUPPLIERS, supplierBySlug, itemGrade, itemRegion, type CatalogItem, type Supplier } from "@/lib/suppliers";
-import { ProductCard } from "@/components/ProductCard";
+import { SUPPLIERS, supplierBySlug, type Supplier } from "@/lib/suppliers";
+import { CatalogCard, WholesaleProductCard } from "@/components/WholesaleCards";
 import { getBrandProducts, recheckOwnerListings } from "@/lib/db";
 import { langOf } from "@/i18n/params";
 import { INTL_LANG, isLocale, type Locale } from "@/i18n/config";
@@ -35,84 +35,6 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
     ? `${s.name}${s.hq ? ` (${s.hq})` : ""} supplies bulk matcha from ${s.profile.origins.join(" and ")}. ${s.profile.minimumOrder}. Terms and certifications as the supplier states them.`
     : `${s.name}: ${s.summary} Wholesale details and products as the supplier states them.`;
   return { title, description: lang === "en" ? description : t("ws.desc"), alternates, openGraph: { title, description, url: alternates.canonical }, ...(s.slug === DEMO_SUPPLIER_SLUG ? { robots: { index: false, follow: false } } : {}) };
-}
-
-// One supplier product or option as a card, in the style of the consumer product cards: what it is, where it is from,
-// what the supplier says it is for, its own taste ratings, the options and price it states, and a link to its page.
-function CatalogCard({ item, t, tv }: { item: CatalogItem; t: ReturnType<typeof getT>; tv: ReturnType<typeof getTV> }) {
-  const chip = "rounded-full px-2 py-0.5 text-xs";
-  const grade = itemGrade(item);
-  const region = itemRegion(item);
-  const flavor = item.flavor
-    ? ([
-        [t("ws.slug.f.sweet"), item.flavor.sweetness],
-        [t("ws.slug.f.bitter"), item.flavor.bitterness],
-        [t("ws.slug.f.aroma"), item.flavor.aroma],
-        [t("ws.slug.f.foam"), item.flavor.foam],
-        [t("ws.slug.f.finish"), item.flavor.finish],
-      ] as [string, number][])
-    : null;
-  return (
-    <li className="flex flex-col gap-3 rounded-sm border border-line bg-paper p-4">
-      <h3 className="text-base font-bold leading-snug text-ink">{item.name}</h3>
-      <div className="flex flex-wrap gap-1.5">
-        {grade && <span className={`${chip} bg-matcha-soft text-matcha-ink`}>{tv("grade", grade)}</span>}
-        {region && <span className={`${chip} border border-line bg-paper-raised text-ink-muted`}>{tv("region", region)}</span>}
-        {item.origin && item.origin !== region && <span className={`${chip} border border-line bg-paper-raised text-ink-muted`}>{item.origin}</span>}
-        {item.cultivar && <span className={`${chip} bg-matcha-soft text-matcha-ink`}>{item.cultivar}</span>}
-        {item.shading && <span className={`${chip} border border-line bg-paper-raised text-ink-muted`}>{item.shading}</span>}
-        {item.harvest && <span className={`${chip} border border-line bg-paper-raised text-ink-muted`}>{item.harvest}</span>}
-        {item.picking && <span className={`${chip} border border-line bg-paper-raised text-ink-muted`}>{item.picking}</span>}
-        {(item.badges ?? []).map((b) => (
-          <span key={b} className={`${chip} bg-gold-soft text-gold`}>{b}</span>
-        ))}
-        {(item.uses ?? []).map((u) => (
-          <span key={u} className={`${chip} border border-line-strong bg-paper-raised text-ink-muted`}>{u}</span>
-        ))}
-      </div>
-      <p className="text-sm leading-relaxed text-ink-muted">{item.notes}</p>
-      {flavor && (
-        <dl className="grid grid-cols-[auto_1fr] items-center gap-x-4 gap-y-1 text-xs text-ink-faint">
-          {flavor.map(([label, n]) => (
-            <div key={label} className="contents">
-              <dt>{label}</dt>
-              <dd className="flex gap-1" role="img" aria-label={`${label}: ${n} / 5`}>
-                {[1, 2, 3, 4, 5].map((i) => (
-                  <span key={i} aria-hidden="true" className={`h-2 w-2 rounded-full border ${i <= n ? "border-matcha bg-matcha" : "border-line-strong"}`} />
-                ))}
-              </dd>
-            </div>
-          ))}
-        </dl>
-      )}
-      {item.options && item.options.length > 0 && (
-        <div className="text-sm">
-          <p className="text-xs font-medium uppercase tracking-wide text-ink-faint">{t("ws.slug.p.opts")}</p>
-          <ul className="mt-1 flex flex-col gap-0.5 text-ink-muted">
-            {item.options.map((o) => (
-              <li key={o}>{o}</li>
-            ))}
-          </ul>
-        </div>
-      )}
-      {(item.price || item.url) && (
-        <div className="mt-auto border-t border-line pt-3">
-          {item.price && (
-            <p className="flex items-baseline justify-between gap-3 text-sm">
-              <span className="text-xs font-medium uppercase tracking-wide text-ink-faint">{t("ws.slug.p.price")}</span>
-              <span className="tabular-nums font-medium text-ink">{item.price}</span>
-            </p>
-          )}
-          {item.priceNote && <p className="mt-1 text-xs leading-snug text-ink-faint">{item.priceNote}</p>}
-          {item.url && (
-            <a href={item.url} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-xs font-medium text-matcha hover:text-forest">
-              {t("ws.slug.p.view")} &rarr;
-            </a>
-          )}
-        </div>
-      )}
-    </li>
-  );
 }
 
 import { DEMO_SUPPLIER_SLUG } from "@/lib/demo-supplier-data";
@@ -294,7 +216,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
                       <ul className="grid gap-4 sm:grid-cols-2">
                         {x.products.map((pr) => (
                           <li key={pr.id}>
-                            <ProductCard product={pr} lang={lang} />
+                            <WholesaleProductCard product={pr} lang={lang} t={t} tv={tv} />
                           </li>
                         ))}
                       </ul>

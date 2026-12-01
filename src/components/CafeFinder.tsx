@@ -734,17 +734,12 @@ export function CafeFinder({ contactEmail, initialRegion = "us", explicitRegion 
 
       <div className="mt-6 grid grid-cols-1 lg:grid-cols-[1fr_24rem] gap-5">
         <div>
-          <p className="mb-2">
-            <Link href="/review" className="inline-flex items-center rounded-full bg-matcha px-5 py-2 text-sm font-medium tracking-wide text-paper shadow-sm transition-all hover:-translate-y-0.5 hover:bg-forest hover:shadow-md">
-              {t("nav.review.long")}
-            </Link>
-          </p>
           <div className="relative h-[360px] lg:h-[648px] rounded-sm overflow-hidden border border-line">
             {token ? <div ref={containerRef} className="h-full w-full" /> : <div className="flex h-full items-center justify-center text-ink-muted">{t("c.cf.noToken")}</div>}
           </div>
         </div>
 
-        <section aria-label={t("c.cf.listLabel")} className="lg:h-[680px] lg:overflow-y-auto">
+        <section aria-label={t("c.cf.listLabel")} className="lg:h-[648px] lg:overflow-y-auto">
           {loadError ? (
             <p className="text-sm text-ink-muted">{t("c.cf.loadError")}</p>
           ) : all === null ? (
