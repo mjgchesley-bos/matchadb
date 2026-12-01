@@ -47,6 +47,31 @@ def classify(snips):
     return best
 
 
+# ---- the gate itself: stricter than the tiers above, because it decides alone, with nobody looking.
+# "definitive-drink" above also fires on "thé matcha" / "té matcha" / "Matcha Tea" used as a PRODUCT name: 80 of the 602 venues the deep recheck
+# had rightly removed as tea shops and chocolatiers classified as drinks (checked 2026-11-30). For an unattended add, the drink must be a made
+# drink (latte, iced, frappé, 抹茶ラテ ...), with no shop wording around it and no price that is too high for a cup.
+MADE_DRINK = re.compile(
+    r"matcha\s+(?:latte|lattes|lemonade|frapp[eé]|frappuccino|smoothie|shake|milk tea|affogato|cold foam|espresso|soda|spritz|refresher|float|cappuccino|americano|mocha|chai|boba|slush|tonic)"
+    r"|(?:iced|hot|dirty|strawberry|coconut|vanilla|oat|blueberry|ube|lavender|rose|honey|cloud|salted|sea salt|mango|peach|brown sugar|caramel|banana)\s+matcha(?!\s+(?:powder|tea set|set|bowl|whisk|kit|tin|cake|cookie|ice cream|gelato|chocolate|kit ?kat))"
+    r"|whisked\s+matcha|usucha|koicha|matcha\s*\(\s*(?:hot|iced|ice)|matcha\s*(?:12|16|8)\s?oz"
+    r"|latte\s+(?:al\s+|de\s+|di\s+)?matcha|cappuccino\s+(?:al\s+)?matcha"
+    r"|抹茶\s?(?:ラテ|オレ|ミルク|フラペチーノ|フラッペ|ソーダ|スムージー|ラッテ|ドリンク|ジュース|シェイク)|말차\s*(?:라떼|프라페|스무디|에이드)|抹茶拿铁|抹茶奶茶", re.I)
+SHOP_NEAR = re.compile(
+    r"powder|pulver|polvo|poudre|polvere|mix\b|\b(?:tin|bag|pouch|jar|sachet|capsules?|pods?|set|kit|bowl|whisk|tablet)\b"
+    r"|\b\d+\s?(?:g|gr|gram|grams|kg)\b|tablette|chocolate bar|cookie|cake|gelato|ice cream|g[âa]teau|recipe|recette|receta|rezept|レシピ|ｇ|グラム|袋|缶|個入|枚入|飴|帽子|どら焼|羊羹|饅頭", re.I)
+PRICE = re.compile(r"(?:[$€£]|AUD|CAD|USD|EUR|GBP)\s?(\d{1,4})(?:[.,]\d{1,2})?|(\d{1,4})(?:[.,]\d{1,2})?\s?(?:€|EUR|zł|kr)")
+
+
 def may_add(snips):
-    """True when a never-listed venue's own-site evidence meets the owner's standard for adding."""
-    return classify(snips)[0] in ("definitive-drink", "definitive-price")
+    """True when a never-listed venue's own-site evidence shows a made matcha drink, with no shop wording or shop-sized price around it."""
+    for s in snips:
+        if NOT_SERVED.search(s): return False
+    for s in snips:
+        for m in MADE_DRINK.finditer(s):
+            near = s[max(0, m.start() - 45): m.end() + 45]
+            if SHOP_NEAR.search(near): continue
+            p = PRICE.search(s[m.end(): m.end() + 40])
+            if p and float(p.group(1) or p.group(2)) >= 15: continue          # a cup does not cost 15+ dollars / euros / pounds; a tin does
+            return True
+    return False

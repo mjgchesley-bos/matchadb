@@ -515,8 +515,9 @@ def _gate():
     keep, held = [], []
     for c in cafes:
         if c["id"] in pub or c["id"] in _LEDGER or c.get("via") or c["id"] in _MEMBER or c["id"] in _LEADIDS: keep.append(c); continue
-        t, q = _AG.classify([x for e in (c.get("ev") or []) for x in (e.get("s") or [])])
-        if t == "definitive-drink": keep.append(c)
+        _sn = [x for e in (c.get("ev") or []) for x in (e.get("s") or [])]
+        t, q = _AG.classify(_sn)
+        if _AG.may_add(_sn): keep.append(c)          # a made matcha drink, no shop wording or shop-sized price around it
         else: held.append({"id": c["id"], "name": c["name"], "cc": c["cc"], "city": c.get("city"), "tier": t, "url": c.get("url"), "ev": (c.get("ev") or [{}])[0].get("u"), "quote": (q or "")[:200]})
     return keep, held
 cafes, _held = _gate()
