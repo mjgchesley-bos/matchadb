@@ -22,6 +22,11 @@
         "blankstreet.com"
       ],
       "why": "owner request 2026-11-19: wants every location (109 on its own locations page, US + UK); matcha on its menu"
+    },
+    {
+      "name": "Southeast Asia matcha chains: Fuku Matcha (TH), Matcha Vibe (VN), The Matcha Tokyo, Đảo Matcha (VN), Maccha House",
+      "hosts": [],
+      "why": "owner request 2026-11-30 ('add the matcha specific chains'). Southeast Asia is an allowlist region, so these are listed outlet by outlet as leads (C:/temp/sea/accept.jsonl, chain:true), each matched to the brand's own outlet list or a second source; not by host."
     }
   ]
 }
