@@ -359,6 +359,8 @@ export const zh: Partial<Record<Key, string>> = {
   "c.region.au.ph": "例如 悉尼 或 墨尔本",
   "c.region.nz": "新西兰",
   "c.region.nz.ph": "例如：奥克兰或惠灵顿",
+  "c.region.sea": "东南亚",
+  "c.region.sea.ph": "例如：曼谷、新加坡或巴厘岛",
   "c.cf.zip": "邮编或城市",
   "c.cf.searchLabel": "按咖啡馆名称、城市或邮政编码搜索",
   "c.cf.searchPh": "咖啡馆名称、城市或邮政编码",

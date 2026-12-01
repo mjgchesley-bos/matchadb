@@ -1,7 +1,7 @@
 // The parts of the world the café finder covers. Each region has its own map list
 // (public/data/cafes-slim-{key}.json), so visitors only download the part they look at.
 
-export type RegionKey = "us" | "ca" | "eu" | "jp" | "kr" | "au" | "nz";
+export type RegionKey = "us" | "ca" | "eu" | "jp" | "kr" | "au" | "nz" | "sea";
 
 export type Region = {
   key: RegionKey;
@@ -16,6 +16,8 @@ export type Region = {
 
 export const EUROPE = ["gb", "ie", "fr", "de", "it", "es", "pt", "nl", "be", "lu", "at", "ch", "se", "no", "dk", "fi", "is", "pl", "cz", "sk", "hu", "gr", "ro", "bg", "hr", "si", "ee", "lv", "lt", "mt", "cy"];
 
+export const SOUTHEAST_ASIA = ["th", "sg", "id", "my", "vn", "ph", "kh", "mm", "la", "bn", "tl"];
+
 export const REGIONS: Region[] = [
   { key: "us", label: "United States", countries: ["us"], bounds: [[-125, 24.5], [-66.5, 49.5]], unit: "mi", placeholder: "e.g. 90028 or Austin, TX" },
   { key: "ca", label: "Canada", countries: ["ca"], bounds: [[-135, 42], [-52, 60]], unit: "km", placeholder: "e.g. M5V 2T6 or Vancouver" },
@@ -24,6 +26,7 @@ export const REGIONS: Region[] = [
   { key: "kr", label: "South Korea", countries: ["kr"], bounds: [[125.5, 33], [130, 38.7]], unit: "km", placeholder: "e.g. Seoul or Busan" },
   { key: "au", label: "Australia", countries: ["au"], bounds: [[112, -44.5], [154.5, -10]], unit: "km", placeholder: "e.g. Sydney or 3000" },
   { key: "nz", label: "New Zealand", countries: ["nz"], bounds: [[166, -47.5], [178.7, -34]], unit: "km", placeholder: "e.g. Auckland or Wellington" },
+  { key: "sea", label: "Southeast Asia", countries: SOUTHEAST_ASIA, bounds: [[92, -11], [141, 28.5]], unit: "km", placeholder: "e.g. Bangkok, Singapore or Bali" },
 ];
 
 export const regionByKey = (k: string | undefined | null): Region => REGIONS.find((r) => r.key === k) ?? REGIONS[0];
@@ -45,5 +48,6 @@ export function regionFromTimeZone(tz: string | undefined | null): RegionKey | n
   if (z === "Asia/Seoul") return "kr";
   if (/^Australia\//.test(z)) return "au";
   if (/^Pacific\/(Auckland|Chatham)$/.test(z)) return "nz";
+  if (/^Asia\/(Bangkok|Singapore|Jakarta|Pontianak|Makassar|Jayapura|Kuala_Lumpur|Kuching|Ho_Chi_Minh|Saigon|Manila|Phnom_Penh|Vientiane|Yangon|Rangoon|Brunei|Dili)$/.test(z)) return "sea";
   return null;
 }

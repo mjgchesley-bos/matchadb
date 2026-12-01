@@ -341,6 +341,8 @@ export const de: Partial<Record<Key, string>> = {
   "c.region.au.ph": "z. B. Sydney oder Melbourne",
   "c.region.nz": "Neuseeland",
   "c.region.nz.ph": "z. B. Auckland oder Wellington",
+  "c.region.sea": "Südostasien",
+  "c.region.sea.ph": "z. B. Bangkok, Singapur oder Bali",
   "c.cf.zip": "Postleitzahl oder Stadt",
   "c.cf.searchLabel": "Suche nach Café-Name, Stadt oder Postleitzahl",
   "c.cf.searchPh": "Café-Name, Stadt oder Postleitzahl",

@@ -388,6 +388,8 @@ export const en = {
   "c.region.au.ph": "e.g. Sydney or 3000",
   "c.region.nz": "New Zealand",
   "c.region.nz.ph": "e.g. Auckland or Wellington",
+  "c.region.sea": "Southeast Asia",
+  "c.region.sea.ph": "e.g. Bangkok, Singapore or Bali",
   "c.cf.zip": "ZIP code, postcode or city",
   "c.cf.searchLabel": "Search a place, city, country, ZIP or postcode",
   "c.cf.searchPh": "Place name, city, country, ZIP or postcode",

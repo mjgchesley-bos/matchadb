@@ -202,7 +202,7 @@ def update_state(state, out):
 
 # ----------------------------------------------------------------------------------------------- 3-4. build + verify
 def count_slim(d):
-    return {k: len(json.load(open(f"{d}/cafes-slim-{k}.json", encoding="utf-8"))) for k in ("us", "ca", "eu", "jp", "kr", "au", "nz") if os.path.exists(f"{d}/cafes-slim-{k}.json")}
+    return {k: len(json.load(open(f"{d}/cafes-slim-{k}.json", encoding="utf-8"))) for k in ("us", "ca", "eu", "jp", "kr", "au", "nz", "sea") if os.path.exists(f"{d}/cafes-slim-{k}.json")}
 
 def build_and_verify(allow_drop=None):
     tmp_d, tmp_p = f"{WORK}/out_weekly/d", f"{WORK}/out_weekly/p"
