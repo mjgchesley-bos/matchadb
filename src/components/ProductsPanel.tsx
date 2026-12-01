@@ -127,7 +127,7 @@ export function ProductsPanel({ onChange, title = "Products you sell" }: { onCha
       const before = products!.find((p) => p.id === editing);
       const now = list?.find((p) => (editing ? p.id === editing : !products!.some((o) => o.id === p.id)));
       reset();
-      setMsg(now?.b2c_status === "approved" ? "Saved. It's live on your page and in the product database." : "Saved. It's live on your page.");
+      setMsg(now?.b2c_status === "approved" ? "Saved. It shows on your page and in the product database within about 5 minutes." : "Saved. It shows on your page within about 5 minutes.");
       if (before?.brand && before.brand !== row.brand) void refresh(before.brand, before.b2c_no);
       void refresh(row.brand, now?.b2c_no);
     }

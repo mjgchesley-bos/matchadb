@@ -4,6 +4,8 @@ import { Fragment } from "react";
 import Image from "next/image";
 import Link from "@/i18n/Link";
 import { notFound } from "next/navigation";
+import { ownedPageFreshness } from "@/lib/cafe-owner-page-server";
+import { OWNER_ID_BASE } from "@/lib/b2c-overlay";
 import { getProductById, getRelatedProducts, getBrandProducts, getComparablePrices, recheckOwnerListings } from "@/lib/db";
 import { getPriceInsight } from "@/lib/product-insight";
 import { formatPrice, formatPriceVariant } from "@/lib/price";
@@ -339,6 +341,7 @@ export default async function ProductDetailPage({
   if (!Number.isFinite(productId)) notFound();
 
   const product = await getProductById(productId);
+  if (productId >= OWNER_ID_BASE) await ownedPageFreshness();  // a business's own listing: cache for minutes, not a day
   if (!product) notFound();
 
   const disclosedEntries = Object.entries(product.disclosed || {}).filter(

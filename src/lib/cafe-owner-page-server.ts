@@ -39,10 +39,11 @@ export async function getOwnerData(cafeId: string): Promise<OwnerData | null> {
 export const OWNED_PAGE_SECONDS = 300;
 const SB_URL = process.env.NEXT_PUBLIC_SUPABASE_URL || "https://gropvtwigbddfikcujhz.supabase.co";
 const SB_KEY = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || "sb_publishable_dnmAgCJBuiLfaLYCOmv25w_AMkQd0dS";
-export async function ownedPageFreshness(cafeId: string): Promise<void> {
+// Call it from any page a business can change (café page, supplier page, a brand or product page with a business listing).
+export async function ownedPageFreshness(cafeId?: string): Promise<void> {
   if (cafeId === DEMO_CAFE_ID) return;
   try {
-    await fetch(`${SB_URL}/rest/v1/cafe_pages?select=cafe_id&cafe_id=eq.${encodeURIComponent(cafeId)}`, { headers: { apikey: SB_KEY }, next: { revalidate: OWNED_PAGE_SECONDS } });
+    await fetch(`${SB_URL}/rest/v1/cafe_pages?select=cafe_id&limit=1`, { headers: { apikey: SB_KEY }, next: { revalidate: OWNED_PAGE_SECONDS } });
   } catch {
     // the page still renders; it just keeps the standard cache lifetime
   }

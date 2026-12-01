@@ -39,6 +39,8 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
 
 import { DEMO_SUPPLIER_SLUG } from "@/lib/demo-supplier-data";
 import { getSupplierOwnerData, supplierHasOwner } from "@/lib/supplier-owner-server";
+import { ownedPageFreshness } from "@/lib/cafe-owner-page-server";
+import { OwnerFreshness } from "@/components/OwnerFreshness";
 import { SupplierOwnerSections } from "@/components/SupplierOwnerSections";
 import { ClaimButton } from "@/components/ClaimButton";
 import { WholesaleMessageButton } from "@/components/WholesaleMessageButton";
@@ -56,6 +58,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
   if (!s) notFound();
   const p = s.profile;
   const [owner, hasOwner] = await Promise.all([getSupplierOwnerData(slug), supplierHasOwner(slug)]);
+  if (owner || hasOwner) await ownedPageFreshness();  // a business edits this page: cache it for minutes, not a day
   recheckOwnerListings();
   const dbProducts = await Promise.all(s.brands.map(async (b) => ({ brand: b, products: await getBrandProducts(b) })));
   const productCount = dbProducts.reduce((n, x) => n + x.products.length, 0);
@@ -138,6 +141,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
           >
             {t("ws.slug.visit", { name: s.name })}
           </a>
+          {!hasOwner && s.slug !== DEMO_SUPPLIER_SLUG && <OwnerFreshness kind="supplier" id={s.slug} />}
           {!hasOwner && s.slug !== DEMO_SUPPLIER_SLUG && <ClaimButton kind="wholesale" id={s.slug} name={s.name} className="bg-paper-raised px-5 py-2.5" />}
           {(s.links ?? []).map((l) => (
             <a

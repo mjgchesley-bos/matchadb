@@ -3,6 +3,8 @@ import Link from "@/i18n/Link";
 import { PRODUCERS } from "@/lib/producers";
 
 import { notFound } from "next/navigation";
+import { ownedPageFreshness } from "@/lib/cafe-owner-page-server";
+import { OWNER_ID_BASE } from "@/lib/b2c-overlay";
 import { getBrandProducts, getComparablePrices, recheckOwnerListings } from "@/lib/db";
 import { getBrandSummary } from "@/lib/product-insight";
 import { formatPrice } from "@/lib/price";
@@ -89,6 +91,7 @@ export default async function BrandPage({
   const tv = getTV(lang);
   const brandName = decodeURIComponent(brand);
   const products = await getBrandProducts(brandName);
+  if (products.some((p) => p.id >= OWNER_ID_BASE)) await ownedPageFreshness();  // carries a business's own listing: cache for minutes, not a day
 
   if (products.length === 0) notFound();
 

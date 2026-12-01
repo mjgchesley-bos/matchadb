@@ -24,6 +24,7 @@ import { cafeHasOwner, getOwnerData, ownedPageFreshness } from "@/lib/cafe-owner
 import { accentStyle, cafeMediaUrl, DAYS } from "@/lib/cafe-owner-page";
 import { SocialIcons } from "@/components/SocialIcons";
 import { formatHours } from "@/lib/hours-format";
+import { OwnerFreshness } from "@/components/OwnerFreshness";
 import { matchaItem } from "@/lib/cafe-snippet";
 import { CONTACT_EMAIL } from "@/lib/site";
 import { getT } from "@/i18n/server";
@@ -131,6 +132,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
 
   return (
     <main style={owner ? accentStyle(owner.page.accent) : undefined} className="flex-1 max-w-5xl mx-auto w-full px-6 py-10">
+      {!claimed && c.id !== DEMO_CAFE_ID && <OwnerFreshness kind="cafe" id={c.id} />}
       <JsonLd
         data={{
           "@context": "https://schema.org",

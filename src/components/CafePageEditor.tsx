@@ -30,6 +30,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
   const supabase = useSb();
   const demo = useContext(DemoCtx);
   const { user, ready, signIn } = useAuth();
+  const [stamp, setStamp] = useState(() => Date.now());   // a fresh address for "view live page", so the owner never lands on an older cached copy
   const [owned, setOwned] = useState<Owned[] | null>(null);
   const [cafe, setCafe] = useState<Owned | null>(null);
   const [page, setPage] = useState<OwnerPage | null>(null);
@@ -121,6 +122,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
   const clean = (s: string | null | undefined) => (s && s.trim() ? s.trim() : null);
 
   const revalidate = async () => {
+    setStamp(Date.now());
     const { data } = await supabase().auth.getSession();
     const token = data.session?.access_token;
     if (token) await fetch("/api/revalidate-cafe", { method: "POST", headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" }, body: JSON.stringify({ cafeId: cafe.id }) }).catch(() => {});
@@ -314,7 +316,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
         <p className="mt-1">To change the order of your cards, drag a card by its dotted bar, or use <strong>Up</strong> and <strong>Down</strong>. The new order saves by itself.</p>
         <div className="mt-3 flex flex-wrap items-center gap-3">
           {(cafe.slug || demo) && (
-            <Link href={`/cafes/${cafe.slug}`} className="rounded-full bg-matcha px-5 py-2 text-sm font-medium text-paper shadow-sm hover:bg-forest">View {cafe.name}&rsquo;s live page</Link>
+            <Link href={`/cafes/${cafe.slug}?v=${stamp}`} className="rounded-full bg-matcha px-5 py-2 text-sm font-medium text-paper shadow-sm hover:bg-forest">View {cafe.name}&rsquo;s live page</Link>
           )}
           <button type="button" disabled={busy} onClick={async () => { setBusy(true); setMsg(null); await autofill(page, cafe.id, false); setBusy(false); }} className="rounded-full border border-matcha px-5 py-2 text-sm font-medium text-matcha hover:bg-matcha-soft disabled:opacity-50">Fill in from public info</button>
           {owned.length > 1 && (
@@ -370,7 +372,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
       </section>, "shrink-0")}
               <div className="min-w-0">
                 <h1 className="font-display text-3xl font-semibold leading-tight text-ink text-balance sm:text-4xl">{cafe.name}</h1>
-                <p className="mt-1 text-sm text-ink-muted">{cafe.city || "Your café"} <span className="text-ink-faint">· name and address come from the map listing</span></p>
+                <p className="mt-1 text-sm text-ink-muted">{cafe.city || "Your café"} <span className="text-ink-faint">· name and address come from the map listing.</span> <a href={`mailto:hello@matchadb.com?subject=${encodeURIComponent(`MatchaDB café correction: ${cafe.name}`)}`} className="text-matcha underline hover:text-forest">Something wrong? Tell us and we&rsquo;ll fix it.</a></p>
               </div>
             </div>
 

@@ -46,7 +46,7 @@ export function OwnerCafeSections({ name, page, photos, files, products = [], pa
             {photos.map((p, i) => (
               <li key={p.id}>
                 <Photo index={i} photos={photos.map((x) => ({ src: cafeMediaUrl(x.path), alt: x.caption ?? name, caption: x.caption }))} className="block w-full overflow-hidden rounded-sm border border-line" imgClass="aspect-[4/3] w-full object-cover transition-opacity hover:opacity-90" />
-                {p.caption && <p className="mt-1 text-xs text-ink-muted">{p.caption}</p>}
+                {p.caption && <p className="mt-1.5 text-sm font-medium text-matcha">{p.caption}</p>}
               </li>
             ))}
           </ul>

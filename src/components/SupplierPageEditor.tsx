@@ -27,6 +27,7 @@ export function SupplierPageEditor() {
   const demo = useContext(DemoCtx);
   const { user, ready, signIn } = useAuth();
   const uid = user?.id ?? null;
+  const [stamp, setStamp] = useState(() => Date.now());   // a fresh address for "view my page", so the owner never lands on an older cached copy
   const [owned, setOwned] = useState<Owned[] | null>(null);
   const [sup, setSup] = useState<Owned | null>(null);
   const [page, setPage] = useState<SupplierPage | null>(null);
@@ -83,6 +84,7 @@ export function SupplierPageEditor() {
   const clean = (s: string | null | undefined) => (s && s.trim() ? s.trim() : null);
 
   const revalidate = async () => {
+    setStamp(Date.now());
     const { data } = await supabase().auth.getSession();
     const token = data.session?.access_token;
     if (token) await fetch("/api/revalidate-supplier", { method: "POST", headers: { Authorization: `Bearer ${token}`, "Content-Type": "application/json" }, body: JSON.stringify({ slug: sup.slug }) }).catch(() => {});
@@ -95,7 +97,7 @@ export function SupplierPageEditor() {
       const { error } = await supabase().from("supplier_pages").upsert({ slug: sup.slug, section_order: next }, { onConflict: "slug" });
       if (error) return setMsg("The new order didn't save. Please try again.");
       await revalidate();
-      setMsg(dirty ? "Order saved. You still have unsaved changes." : "Order saved. Your page is live.");
+      setMsg(dirty ? "Order saved. You still have unsaved changes." : "Order saved. Your public page updates within about 5 minutes.");
     });
   };
 
@@ -118,7 +120,7 @@ export function SupplierPageEditor() {
     await revalidate();
     setBusy(false);
     setDirty(false);
-    setMsg("Saved. Your page is live.");
+    setMsg("Saved. Your public page updates within about 5 minutes.");
   };
 
   const put = async (body: Blob, ext: string, type: string): Promise<string | null> => {
@@ -208,7 +210,7 @@ export function SupplierPageEditor() {
           <p className={h2}>Your listing</p>
           <p className="mt-1 font-display text-xl font-semibold text-ink">{sup.name}</p>
         </div>
-        <Link href={`/wholesale/${sup.slug}`} className="ml-auto w-full rounded-full bg-matcha px-6 py-3 text-center text-base font-medium text-paper shadow-sm hover:bg-forest sm:w-auto">View my public page</Link>
+        <Link href={`/wholesale/${sup.slug}?v=${stamp}`} className="ml-auto w-full rounded-full bg-matcha px-6 py-3 text-center text-base font-medium text-paper shadow-sm hover:bg-forest sm:w-auto">View my public page</Link>
       </div>
 
       <section className={box} aria-labelledby="sl-h">
