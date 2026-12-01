@@ -216,14 +216,6 @@
    "src": "whole-database audit 2026-11-14"
   },
   {
-   "name": "Blue Bottle Coffee",
-   "pre": [
-    "bluebottlecoffee"
-   ],
-   "outlets": "~100",
-   "src": "pin audit 2026-11-30"
-  },
-  {
    "name": "CHAGEE",
    "pre": [
     "chagee"
