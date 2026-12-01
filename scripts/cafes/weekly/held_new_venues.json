@@ -1010,6 +1010,36 @@
 "quote": ".85 Latte Cafe Original $4.89 Cappuccino $4.89 Mocha $5.99 Rose $5.99 Matcha $5.99 Signatures Specialty Coffee $7.99 Dirty Coffee $8.99 Sakura Soda $6.29 Iced R"
 },
 {
+"id": "f2dc40fc71",
+"name": "Theehandlung Schönbichler und TeeGschwendner",
+"cc": "AT",
+"city": "Wien",
+"tier": "mention",
+"url": "http://www.schoenbichler.at/",
+"ev": "https://schoenbichler.at/",
+"quote": "ißen Tee, Oolong, Kräutertee, Früchtetee, Rooibos und Honeybush sowie Matcha und besondere Teeraritäten. Das Sortiment umfasst klassische Herkunftstees, aromati"
+},
+{
+"id": "4919188899",
+"name": "Lajmi Coffee Roasters",
+"cc": "DK",
+"city": "SABRO",
+"tier": "mention",
+"url": "http://www.lajmi.dk/",
+"ev": "https://lajmi.dk/collections/specialiteter",
+"quote": "automatiske Kværne Filter/pour over maskiner Specialiteter Chai/Kakao Matcha Sirup Te Outlet Gavekort Abonnement Erhverv Bliv kunde Erhvervsmaskiner Espressomas"
+},
+{
+"id": "9ec68bd297",
+"name": "En og en hel del",
+"cc": "DK",
+"city": "Randers",
+"tier": "mention",
+"url": "http://www.enogenheldel.dk/",
+"ev": "https://enogenheldel.dk/specialiteter/",
+"quote": "ørk chokolade 125,00 kr. Tilføj til kurv Valrhona: Mælkechokolade med matcha 150,00 kr. Tilføj til kurv Valrhona: Kakaopulver 100% 125,00 kr. Tilføj til kurv En"
+},
+{
 "id": "83adf3603c",
 "name": "Cha Cha Tea",
 "cc": "CA",
@@ -1028,6 +1058,16 @@
 "url": "http://www.fancyacuppa.co.uk/reviews/2012/04/07/truffles-cafe-ironbridge",
 "ev": "https://www.fancyacuppa.co.uk/history-of-tea/",
 "quote": "onal black and green teas to more exotic varieties such as pu-erh and matcha. The tea industry faces many challenges, including fair trade issues and sustainabi"
+},
+{
+"id": "bcabe01530",
+"name": "Forida's",
+"cc": "SE",
+"city": "Göteborg",
+"tier": "mention",
+"url": "http://www.foridas.se/",
+"ev": "https://www.foridas.se/bubbletea",
+"quote": "15. Hibiskus 16. Vindruva eller Special/Latte S1. Kaffe S2. Taro S3. Matcha S4. Thai S5. Kokos S6. Chai S7. Hokkaido Topping Popping Blåbär Citron Granatäpple"
 },
 {
 "id": "0e05ee66e2",
@@ -1060,6 +1100,16 @@
 "quote": "tly Oat Beverage Barista Edition $6.00 From $5.50 Submersion Matcha - Matcha Ceremonial Grade 100g $75.00 300g'> Leaves House & Café Pista Black Velvet"
 },
 {
+"id": "3f07cc9c49",
+"name": "Teainfusion",
+"cc": "ES",
+"city": "Berriozar",
+"tier": "mention",
+"url": "https://teainfusion.es/",
+"ev": "https://teainfusion.es/",
+"quote": "É Té Negro Té Verde Té Rojo Pu-erh Té Blanco Té Azul - Oolong Té Chai Matcha Té Earl Grey INFUSIONES Rooibos Rooibos Verde Honeybush Infusiones de Frutas Infusi"
+},
+{
 "id": "c31648007f",
 "name": "Kiss the Hippo Coffee",
 "cc": "GB",
@@ -1078,6 +1128,16 @@
 "url": "http://www.lagregue.fr/",
 "ev": "https://www.lagregue.fr/categorie-produit/the/the-vert/",
 "quote": "5.00 € Boîte 25 sachets Miss Dammann 13.50 € Etui 15 sticks matcha tradition 27.50 € Boîte 25 sachets cristal Noël en Laponie 13.00 € Rêves"
+},
+{
+"id": "3587da0153",
+"name": "Good Karma Coffee",
+"cc": "DE",
+"city": "Karlsruhe",
+"tier": "mention",
+"url": "http://www.goodkarmacoffee.de/",
+"ev": "https://www.goodkarmacoffee.de/c/gkc-familie",
+"quote": "e M Unverpackt-Laden Körnerstraße 26 76135 Karlsruhe Coffee!n coffee, matcha & brunch Kopernikusstraße 17a 69115 Heidelberg Hofladen Kraut & Rüben Steiermärker"
 },
 {
 "id": "7975986e86",
@@ -1120,6 +1180,36 @@
 "quote": "a great alternative to coffee in the afternoons! I’m not a big fan of matcha but this was subtle and really tasty. Cécile Le Moing Purple Latte Barista 100g Bea"
 },
 {
+"id": "69eacdb007",
+"name": "Nordic Tea",
+"cc": "DK",
+"city": "HILLERØD",
+"tier": "mention",
+"url": "http://nordic-tea.dk/",
+"ev": "https://nordic-tea.dk/en/collections/okologisk-te",
+"quote": "Tea of the month Black tea Green tea White tea Yellow tea Oolong tea Matcha Earl Grey tea Licorice tea Go to Teas Tea from all over the world African tea Ceylo"
+},
+{
+"id": "3f27a7f877",
+"name": "TeeMaa teehuone & teekauppa",
+"cc": "FI",
+"city": "Helsinki",
+"tier": "mention",
+"url": "http://www.teemaa.com/",
+"ev": "https://www.teemaa.fi/pages/learn-more-about-tea",
+"quote": "More Preparing Tea Tips about how to brew a good cup of tea READ MORE MATCHA Grounded green tea powder from Japan, with amazing tastes, long history and rich cu"
+},
+{
+"id": "343b6602a0",
+"name": "Andante Speciality Coffee",
+"cc": "FI",
+"city": "Helsinki",
+"tier": "food-only",
+"url": "http://andantecoffee.com/",
+"ev": "https://andantecoffee.com/",
+"quote": "rday 11-18 Address: Fredrikinkatu 20, 00120 Helsinki Andante classics Matcha tiramisu Basque cheesecake Carrot cake Scones You can find our classic pastries at"
+},
+{
 "id": "98dd9a45c2",
 "name": "Relove Freda",
 "cc": "FI",
@@ -1128,6 +1218,16 @@
 "url": "http://relove.fi",
 "ev": "https://www.relove.fi/",
 "quote": "okaisena päivänä THE ICON Tutustu Reloven 10 vuotiskampanjaan, maista Matcha-tiramisua ja osallistu luksuslaukun arvontaan! Brasserie Rue Madame Nauti aamupala,"
+},
+{
+"id": "402de27028",
+"name": "Old Tea Shop Helsinki",
+"cc": "FI",
+"city": "Helsinki",
+"tier": "mention",
+"url": "http://www.oldteashop.fi/",
+"ev": "https://oldteashop.fi/",
+"quote": "ain pieni osa tuotteista on pakattu valmiiksi alkuperämaassaan, esim. matcha.) Katso teevalikoimamme Ilmainen toimitus yli 50 euron ostoksille! Teehuone ja kaup"
 },
 {
 "id": "ec050dfb16",
@@ -1208,6 +1308,16 @@
 "url": "http://www.barplentea.com",
 "ev": "https://barplentea.com/blogs/tea-love/can-we-drink-green-tea-everyday",
 "quote": "L HERBAL BOLD AROMATIC FRUITY SPICY LATTE TEA TYPE BLACK GREEN TISANE MATCHA ACCESSORIES WHOLESALE SUBSCRIPTION BOXES TEA LOVE BLOG MEDIA 0 Login HOME SHOP BY S"
+},
+{
+"id": "d8c624c76c",
+"name": "Wide Awake Specialty Coffee Brew Bar",
+"cc": "BE",
+"city": "BRUXELLES",
+"tier": "definitive-price",
+"url": "http://www.wideawake.coffee/",
+"ev": "https://wideawake.coffee/collections/tea",
+"quote": "es Accessories Matcha and tea Equipment Apparel Gift cards Kage Ryoku Matcha 50g €28,80 Kage Roku Hojicha"
 },
 {
 "id": "99789db0f7",
@@ -4420,6 +4530,16 @@
 "quote": "Rooibos Teas Teas Black Tea Green Tea Oolong Tea Pu-erh Tea White Tea Matcha Matcha Matcha Matcha Bursts Fall Matcha Sale Fruit & Herbal Fruit & Herbal Fruit Ti"
 },
 {
+"id": "bf2a1c11f8",
+"name": "InfiniTea Vershal Eindhoven",
+"cc": "NL",
+"city": "Eindhoven",
+"tier": "mention",
+"url": "http://www.infinitea.shop/",
+"ev": "https://infinitea.shop/collections",
+"quote": "ox Energie & Opwekkend Spijsvertering Ontspanning & relaxen Weerstand Matcha Accessoires Zeefjes Alle accessoires Onze winkels Inloggen Menu Home Deals Bubble T"
+},
+{
 "id": "d779510c73",
 "name": "Manufaktura - Rybnickie Lody Rzemieślnicze",
 "cc": "PL",
@@ -4498,6 +4618,16 @@
 "url": "http://www.alphabetcafe.ca/",
 "ev": "https://alphabetcafe.ca/",
 "quote": "Alphabet Cafe Skip to content Home Our Coffee Beans Our ABC Matcha Alphabet Merch Mobile Coffee Cart Gift Cards Language English English Français Inst"
+},
+{
+"id": "f7c75c153e",
+"name": "Café Kehrle",
+"cc": "DE",
+"city": "Karlsruhe",
+"tier": "mention",
+"url": "http://www.cafe-kehrle.de",
+"ev": "https://www.cafe-kehrle.de/shop/Matcha-Truffel-p791107936/",
+"quote": "Matcha Trüffel Ihr Shop-Inhalt wird jetzt geladen ... Shop icon Hoppla! Es ist etwas passi"
 },
 {
 "id": "774d4a8510",
@@ -6210,16 +6340,6 @@
 "quote": "日前までにご予約お願いします。 ✨️ ● 甘酒パフェ 単品：1,500円（税込）/ ドリンクセット：1,800円 甘酒とお豆腐、有機きなこ、抹茶、ココアパウダー、フルーツ、米粉グラノーラ、豆乳カスタードクリームを使用しています。甘酒の甘みとお豆腐のなめらかな優しいパフェになります。 ＊ 卵・乳製品・小麦粉不使用 ● 甘"
 },
 {
-"id": "925063f1a1",
-"name": "おやつcafe Nico⁺",
-"cc": "JP",
-"city": "明石市",
-"tier": "food-only",
-"url": "https://oyatsucafe-nicoplus.com/",
-"ev": "https://oyatsucafe-nicoplus.com/",
-"quote": "すように。 2026/11/27 SNSに投稿しました ガレット・デ・ロワのご案内です 2026/11/27 SNSに投稿しました 2026抹茶のガトーショコラ 2026/11/27 SNSに投稿しました 2026チーズケーキ 2026/11/27 SNSに投稿しました 2026リースクリスマス 2026/11/27"
-},
-{
 "id": "2fa04c5b6f",
 "name": "Nina's Paris",
 "cc": "JP",
@@ -6268,16 +6388,6 @@
 "url": "http://www.formosa.lt/",
 "ev": "https://store.formosa.lt/",
 "quote": "Formosa Bubble Tea Kalba: lt Lietuvių kalba English 0 Visi produktai Matcha ritualo reikmenys Chazz Rinkiniai Dovanų kortelės Gertuvė Šiaudeliai Merchas Pocky"
-},
-{
-"id": "76b06abde1",
-"name": "稲沢市カフェ  ル・カフェ プルミエール",
-"cc": "JP",
-"city": "稲沢市",
-"tier": "food-only",
-"url": "https://www.lecafepremiere.com/",
-"ev": "https://www.lecafepremiere.com/",
-"quote": "節のパフェ 》 抹茶 ＆甘く弾ける『シャインマスカット』 季節限定 シャインマスカットパフェ ￥2700 (税込) シャインマスカット果実 抹茶アイス 生クリーム ミルクブランマンジェ シフォンケ"
 },
 {
 "id": "daf921e55c",
@@ -6478,6 +6588,16 @@
 "url": "http://browholesale.com/",
 "ev": "https://browholesale.com/collections/equipment",
 "quote": "nks & Ingredients Drinks & Ingredients Tea Hot Chocolate Monin Syrups Matcha Essentials Essentials Cleaning Products Cups & Lids Serving Essentials Retail & Mer"
+},
+{
+"id": "4f06119ff1",
+"name": "Five O'clock Te Handel",
+"cc": "SE",
+"city": "Malmö",
+"tier": "definitive-price",
+"url": "http://fiveoclock.se/",
+"ev": "https://palomateacompany.com/",
+"quote": "d $13 View all products For the love of matcha Paloma Tea Company Bio Matcha Izumi $30 Premium grade Japanese matcha. Our Izumi Ma"
 },
 {
 "id": "7f8ab39625",
@@ -6690,16 +6810,6 @@
 "quote": "ASHI～ テイクアウトでおうちごはん～四季創菓 HAYASHI～ ［なくなり次第終了］●苺ケーキ大福270円●Wチーズケーキ大福270円●抹茶ティラミスケーキ大福270円●びっくり！ケーキ大福290円●甘夏ケーキ大福270円●バナナ苺ケーキ大福270円※種類は季節により異なります。数量限定のため事前予約が... 20"
 },
 {
-"id": "e3ca8e8a07",
-"name": "ル・スリジェダムール 則武店",
-"cc": "JP",
-"city": "岐阜市",
-"tier": "mention",
-"url": "http://www.cerisierdamour.com",
-"ev": "https://cerisierdamour.com/menu_category/petitgateau/",
-"quote": "> --> --> プチガトー タルトフリュイ 旬の果物をふんだんに使ったタルト！ --> NEW --> --> --> プチガトー 宇治抹茶 抹茶とバニラのムースを2色の求肥でふんわりと包みました --> NEW --> --> --> プチガトー 期間限定 和栗のモンブラン 和栗を使いモンブランにしました -->"
-},
-{
 "id": "aed5bcbac6",
 "name": "Beaming Wellness Inc",
 "cc": "US",
@@ -6768,16 +6878,6 @@
 "url": "https://www.planetdoughnut.co.uk/in-the-dough/stockist/planet-doughnut-telford",
 "ev": "https://planetdoughnut.co.uk/pages/doughlicious",
 "quote": "hnut, dipped in white chocolate and topped with pistachios. RASPBERRY MATCHA Matcha flavoured doughnut with raspberry pieces and edible rose petals. DARK CHOCOL"
-},
-{
-"id": "5da7938703",
-"name": "ベーグルホリック",
-"cc": "JP",
-"city": "いわき市",
-"tier": "food-only",
-"url": "http://bagel-holic.jp/",
-"ev": "http://bagel-holic.jp/menu/",
-"quote": "地に、キャラメルクリームを 巻き込み、ココアクッキーを乗せています。 抹茶大納言クリーム GREEN TEA RED BEAN CREAM 抹茶の生地に抹茶クリームチーズと 大納言小豆を巻き込んでいます。 チョリソー CHORIZO ちょっと辛いソー"
 },
 {
 "id": "f69af6e6b7",
@@ -6850,16 +6950,6 @@
 "quote": "丹黒 きな粉・抹茶・ほうじ茶｜レ・フレール・ムトウ Les Frères Moutaux エントランス > 京都 TOP > 丹黒 きな粉・抹茶・ほうじ茶 10月〜4月"
 },
 {
-"id": "22109b28d0",
-"name": "冬夏 tearoom toka",
-"cc": "JP",
-"city": "京都市中京区",
-"tier": "definitive-price",
-"url": "http://www.tokaseisei.com/",
-"ev": "https://tokaseisei.com/collections/tea",
-"quote": "格 $17.25 通常価格 $17.25 単価 / あたり SALE SOLD OUT matcha_asahi matcha_asahi 抹茶 販売元 20g 通常価格 $48.56 販売価格 $48.56 通常価格 $17.25 単価 / あたり SALE SOLD OUT matcha_okumidori mat"
-},
-{
 "id": "6f3bcfc67d",
 "name": "Manan Bakery Las Vegas",
 "cc": "US",
@@ -6890,16 +6980,6 @@
 "quote": "（税込） ¥4,500 （税込） 単価 / あたり 購入する バリエーション ミルク ¥3,900 クリームリッチ ¥5,100 ミルク・抹茶・チョコ（各２） ¥3,900 ミルク・クリームリッチ（各２）、抹茶・チョコ（各１） ¥4,500 冷蔵配送 送料込み ぷりん 6個セット（3種×各2） 通常価格 ¥4,200"
 },
 {
-"id": "8fc4ba6f1a",
-"name": "はなさき菓子店",
-"cc": "JP",
-"city": "京都市中京区",
-"tier": "mention",
-"url": "https://www.hanasakikashiten.com/",
-"ev": "https://www.hanasakikashiten.com/",
-"quote": "介 Sweets ロールケーキ Roll cake 季節毎の美味しい果物を使った 「本日のフルーツロール」はじめ プレーンはもちろんチョコや抹茶など 様々な味が愉しめる当店一番人気の ふわっふわロールケーキです シュークリーム Cream puff 外はサクサク、中はふわっふわ 形や食感など改良に改良を重ねて出来た は"
-},
-{
 "id": "2ef63671f8",
 "name": "Royce' Chocolate Houston",
 "cc": "US",
@@ -6918,16 +6998,6 @@
 "url": "https://www.belamer.jp",
 "ev": "https://belamer.jp/pages/seasonal-items",
 "quote": "フィナンシェ チョコチップ 税込¥238（本体価格￥220） ホワイトチョコを使用したしっとり生地にチョコチップをトッピング フィナンシェ抹茶 税込¥238（本体価格￥220） 抹茶とホワイトチョコを使用したしっとり生地のフィナンシェ ブラウニーベリー 税込¥260（本体価格￥240） 甘酸っぱいベリーとホワイトチョ"
-},
-{
-"id": "f3c4e457d2",
-"name": "ドリームドルチェ",
-"cc": "JP",
-"city": "河東郡上士幌町",
-"tier": "mention",
-"url": "https://dream-dolce.com/",
-"ev": "https://dream-dolce.com/menu/",
-"quote": "けてカップもご用意しています。 [ 定番フレーバー]（一部） ※季節等によりご用意がない場合がございます。 ミルク / 苺 / チョコ / 抹茶 / 苺ヨーグルト / レアチーズ / バニラクッキー / キャラメル / 塩キャラメル / 塩クッキー / バルカーノ / シーベリー / ピスタチオ / ハスカップ / キ"
 },
 {
 "id": "9df8269870",
@@ -7540,6 +7610,16 @@
 "quote": "5pm ★ coffee + chill · kingston upon thames · EST. 2024 · pour-over · matcha · pastries · independent · 10+ single-origins on the bar · come and say hi · ★ coff"
 },
 {
+"id": "818865f756",
+"name": "Tee Zwanck",
+"cc": "DE",
+"city": "Hamburg",
+"tier": "mention",
+"url": "http://www.teezwanck.de/",
+"ev": "https://teezwanck.de/",
+"quote": "ndkostenfrei ab 50€ Shop Shop Tee Tee Grün Schwarz Oolong Weiß Pu-Erh Matcha Earl Grey Aroma-Schwarz Aroma-Grün Kräuter Früchte Hausmischungen Alle Tees Regione"
+},
+{
 "id": "a0700c422f",
 "name": "가배도",
 "cc": "KR",
@@ -7810,16 +7890,6 @@
 "quote": "ole Umeboshi Orange sanguine Citron jaune Citron vert Praliné Praliné matcha Praliné Sésame Fleur de lait Piment d’espelette Lait sans ciel Crème de sudachi Crè"
 },
 {
-"id": "51a870537f",
-"name": "パティスリー アフレイル",
-"cc": "JP",
-"city": "南牟婁郡紀宝町",
-"tier": "mention",
-"url": "http://www.afreile.com/",
-"ev": "https://www.afreile.com/detail/item.cfm?cl_id=1244",
-"quote": "込２３７６円） （お電話でご注文頂き、代金引換で発送できます） 古道の石畳 熊野古道の石畳をイメージした、ホロッとした食感のクッキー 黒糖・抹茶･きなこ３種類の味でご用意しております １袋８個入り、３種類×１の３袋入り １２００円（税込１２９６円） ３種類×２の６袋入り ２３００円（税込２４８４円） （お電話でご注文頂"
-},
-{
 "id": "c3275c3d6e",
 "name": "ブーランジェリー ボヌール 梅屋敷店",
 "cc": "JP",
@@ -7940,16 +8010,6 @@
 "quote": "ュをやさしく包みました。 やわらかシリーズ コレクション やわらかプレーン ホワイトチョコの甘さと きなこの絶妙な風味 やわらか抹茶 芳醇な抹茶の風味を 楽しめる逸品 やわらかいちご いちごのフルーティーな 美味しさです やわらかミルク リッチなバニラ香る 美味しさです 銘菓コレクション Meika col"
 },
 {
-"id": "cfcab06138",
-"name": "南蛮菓子北海道牛乳カステラ カフェ",
-"cc": "JP",
-"city": "千歳市",
-"tier": "mention",
-"url": "http://h-castella.jp",
-"ev": "http://h-castella.jp/shopitem",
-"quote": "。 【きな粉】 道産のきな粉をさらに炒って深い香りを出し、キャラメルに練り込みました。仕上げに表面にもまぶした、きな粉尽くしの一品です。 【抹茶】 辻口のベトナムに持つ茶園で『無農薬』で作られた抹茶を使用。深い味わいが特徴です。 【フランボワーズ】 味、色、香りが劣化しないように低温でじっくり時間をかけて炊き上げました"
-},
-{
 "id": "c14726088b",
 "name": "Boulangerie Maison Becam",
 "cc": "FR",
@@ -7958,26 +8018,6 @@
 "url": "http://maisonbecam.com",
 "ev": "https://maisonbecam.com/collections/boisson-chaude",
 "quote": "Prix décroissant Date la plus récente Date la plus ancienne Partager Matcha 0,00 € Café Allongé 1,90 € Cappuccino Nature ou Arômatisé 4,95 € Café Expresso 1,90"
-},
-{
-"id": "ebfbdb7de6",
-"name": "パティシエ・エス・アサダ",
-"cc": "JP",
-"city": "長崎市",
-"tier": "mention",
-"url": "http://s-asada.com/",
-"ev": "http://s-asada.com/baked/",
-"quote": "生菓子 ギフト くやまどれーぬ 税込230円 笑顔のくやまどれーぬ 税込230円 シェルマドレーヌ 紅茶 税込160円 シェルマドレーヌ 抹茶 税込160円 シェルマドレーヌ 税込160円 ガレット 税込200円 焼きモンブラン 税込220円 ダコワーズ 税込230円 フロランタン 税込220円 フォンティーヌショコ"
-},
-{
-"id": "d1b778ce72",
-"name": "Patisserie Sourire",
-"cc": "JP",
-"city": "坂井市",
-"tier": "mention",
-"url": "http://www.sourire-mikuni.com/",
-"ev": "https://sourire-mikuni.com/lineup.html",
-"quote": "★ プリン・ア・ラ・モード ぷりん みんな大好き！ とてもオーソドックスなプリンです。 和茶（わちゃ） 大人気！ほうじ茶ムースの軽い味わいと抹茶ゼリーで仕上げました。★数量限定★7 BAKED CAKE'S 商品価格は店舗にお問い合わせください フィナンシェアマンド さっくりだけどしっとり。バター風味いっぱい。 フィナ"
 },
 {
 "id": "7e5bbe01e3",
@@ -8540,16 +8580,6 @@
 "quote": "、少しだけお椀に入れて後はコーヒーとして召し上がるのも良いですね。 ※【冷たいコーヒーぜんざい】の提供期間中はお取り扱いがありません 温かい抹茶ぜんざい 「温かいコーヒーぜんざい」と同じく、ぜんざいのお椀にお汁が入っておりませんので、お抹茶をご自身で好きなだけ入れてお召し上がりいただきます。 白玉にあんこを付けて、お団"
 },
 {
-"id": "6a2f71e2c5",
-"name": "カフェ＆ギャラリー三味",
-"cc": "JP",
-"city": "金沢市",
-"tier": "food-only",
-"url": "https://www.syami.jp/",
-"ev": "https://syami.jp/cafe.html",
-"quote": "、少しだけお椀に入れて後はコーヒーとして召し上がるのも良いですね。 ※【冷たいコーヒーぜんざい】の提供期間中はお取り扱いがありません 温かい抹茶ぜんざい 「温かいコーヒーぜんざい」と同じく、ぜんざいのお椀にお汁が入っておりませんので、お抹茶をご自身で好きなだけ入れてお召し上がりいただきます。 白玉にあんこを付けて、お団"
-},
-{
 "id": "ffd56f7b0e",
 "name": "Coffee King Liverpool",
 "cc": "GB",
@@ -8598,16 +8628,6 @@
 "url": "https://www.tanteijelly.com/mysterycafe",
 "ev": "https://jellyroom.jp/store/honten/",
 "quote": ""
-},
-{
-"id": "c2de98a519",
-"name": "京都祇園ボロニヤ",
-"cc": "JP",
-"city": "京都市東山区",
-"tier": "mention",
-"url": "http://boloniya1979.com/",
-"ev": "https://boloniya1979.com/",
-"quote": "斤】 ¥1,242 / 京都祇園ボロニヤ 元祖デニッシュ食パン【紅茶 1.5斤】 ¥1,458 / 京都祇園ボロニヤ 元祖デニッシュ食パン【抹茶 1.5斤】 ¥1,458 / 京都祇園ボロニヤ 元祖デニッシュ食パン【チョコ 1.5斤】 ¥1,458 / 5.0 京都祇園ボロニヤ 元祖デニッシュ食パン【プレーン 3斤】"
 },
 {
 "id": "ad37258675",
@@ -8688,16 +8708,6 @@
 "url": "http://www.olliopatisserie.com",
 "ev": "https://www.olliopatisserie.com/menu-frisco",
 "quote": "Single Macarons - Variety Packs Macaron Towers Coffee & Espresso Teas/Matcha/Chai/Iced Tea Non-Coffee Grab n' Go Beverages Pastry Bundles Cookies - Packs B"
-},
-{
-"id": "c87d0f7827",
-"name": "Mari Bakeshop",
-"cc": "CA",
-"city": "Calgary",
-"tier": "definitive-price",
-"url": "http://maribakeshop.ca/",
-"ev": "https://www.maribakeshop.ca/menu",
-"quote": "$3.25 PASSION FRUIT $3.25 COFFEE $3.25 CHOCOLATE $3.25 HAZELNUT $3.25 MATCHA $3.25 FERRERO-ROCHOUX $3.25 WEEKEND SPECIALS $3.25 ROLLCAKE Slice - $5.50 \\\\\\ 6\" Mi"
 },
 {
 "id": "35a48c4777",
@@ -9240,6 +9250,16 @@
 "quote": "提供しております。 最新情報は インスタグラム からどうぞ。 おすすめメニュー SET MENU [ 選べるおやき2個セット ] ドリンク＋抹茶あんこ寒天付 1,350 円(税別) eat in 1,485円(税込) take out 1,458円(税込) [ 選べるおやき1個セット ] ドリンク＋抹茶あんこ寒天付 9"
 },
 {
+"id": "d37d68cbd4",
+"name": "Neye",
+"cc": "SE",
+"city": "MALMÖ",
+"tier": "mention",
+"url": "https://www.neye.se/",
+"ev": "https://www.neye.se/ryggsackar/",
+"quote": "semester eller annat. På så sätt kan ryggsäcken matcha din stil, utan att det ska vara besvärande på axeln eller obekvämt"
+},
+{
 "id": "8f7dad89c0",
 "name": "Lagarto Chomutovka",
 "cc": "CZ",
@@ -9258,6 +9278,16 @@
 "url": "http://www.elso-pesti-teahaz.hu/",
 "ev": "https://www.elso-pesti-teahaz.hu/",
 "quote": "Prémium teák és matcha webáruház | Első Pesti Teaház Ugrás a tartalomhoz Teák Teák Natúr fekete Ízesített"
+},
+{
+"id": "cce00524c3",
+"name": "Østerlandsk Thehus",
+"cc": "DK",
+"city": "København",
+"tier": "retail-only",
+"url": "http://www.osterlandsk.com/",
+"ev": "https://www.osterlandsk.eu/tea",
+"quote": "Subcategories: Tea Chai Tea Bags Matcha Premium Collection Favorites: Matcha Tea, 30g tin, Organic 49,50 € Green Ginger & L"
 },
 {
 "id": "f2257ece8a",
@@ -9800,16 +9830,6 @@
 "quote": "es & Fudge $15.00 Add to Cart Add to Cart Pre-order Added to cart --> Matcha $15.00 Add to Cart Add to Cart Pre-order Added to cart --> Mint Cookies & Cream $15"
 },
 {
-"id": "4d95a08e6f",
-"name": "ボビーズチーズケーキアピタ店【ボビチー】",
-"cc": "JP",
-"city": "富山市",
-"tier": "mention",
-"url": "https://bobbicheee.com/",
-"ev": "https://bobbicheee.com/green-tea/",
-"quote": "BOBBY’S CHEESE CAKE抹茶味【約12㎝(4号サイズ/約360g)/冷凍】 | BOBBY'S CHEESE CAKE ゲスト ログイン 新規会員登録 カートの中 0 ホーム 商品一覧 ボビチーが買える場"
-},
-{
 "id": "a027c72879",
 "name": "中村屋山形寿町店",
 "cc": "JP",
@@ -9868,16 +9888,6 @@
 "url": "https://www.matchaful.com/",
 "ev": "https://www.matchaful.com/",
 "quote": "Premium Japanese Matcha | Farm-to-Whisk® | Matchaful Skip to content This site has limited support for your"
-},
-{
-"id": "d71099e0a2",
-"name": "まんすて",
-"cc": "JP",
-"city": "近江八幡市",
-"tier": "mention",
-"url": "https://mansute.1net.jp/",
-"ev": "https://mansute.1net.jp/",
-"quote": "販売を再開させて頂きます 手芸工房 アプリーレ 新作品 始めました・・・「よもぎ餅」 始めました・・・「酒まん」 始めました・・「ぜんざい・抹茶と和菓子」 始めました・・「栗蒸し羊かん」 甘さ控えめの小豆の漉し餡の蒸し羊羹に 柔らかな栗の甘露煮をたっぷりのせました。 始めました・・「栗吹雪」 小豆の粒餡を包んだ蒸し饅頭"
 },
 {
 "id": "60503cb548",
@@ -11060,16 +11070,6 @@
 "quote": "ave an account? Log in to check out faster. Continue shopping coffee, matcha & handmade plant-based cakes and sweets coffee, matcha & handmade plant-based cakes"
 },
 {
-"id": "8aba739dd1",
-"name": "Enrico Gallo Shop",
-"cc": "IT",
-"city": "Salerno",
-"tier": "mention",
-"url": "http://www.galloenrico.com/",
-"ev": "https://www.galloenrico.com/shop/106-foodness-capsule",
-"quote": "gazzino  Anteprima FOODNESS 10 CAPSULE DOLCEGUSTO - GINSENG & MATCHA I monaci buddhisti utilizzano il matcha per la loro cerimonia del tè, perchè è il p"
-},
-{
 "id": "5612df6e78",
 "name": "和楽庵",
 "cc": "JP",
@@ -11750,16 +11750,6 @@
 "quote": "Herbst entstehen unter Claras Leitung ganz neue Geschmackserlebnisse. Matcha-Schokolade und Himbeerschokolade gehören ebenso dazu wie eine neue Linie handgefert"
 },
 {
-"id": "20695a1f54",
-"name": "toco*towa DELI",
-"cc": "JP",
-"city": "和歌山市",
-"tier": "food-only",
-"url": "https://www.tocotowa.com",
-"ev": "https://www.tocotowa.com/c/coffee-beans-chocolat",
-"quote": "バニラと塩の甘じょっぱさが特長です。 --> 抹茶プレミアム 創業450年の京都宇治の老舗上林春松の抹茶を100%使用。香り深く、風味豊かな抹茶のガナッシュを、スイートチョコでコーディングしました。金粉仕上げで、見た目もプレミ"
-},
-{
 "id": "23d0a1aa0c",
 "name": "茶房前田",
 "cc": "JP",
@@ -11788,16 +11778,6 @@
 "url": "http://www.crazygoat.co/",
 "ev": "https://crazygoat.co/pages/shop-home",
 "quote": "remium quality materials Premium quality materials £599 Select Select Matcha Starter Premium quality materials Lifetime warranty Free shipping worldwide £299 Se"
-},
-{
-"id": "eeb1d1ed87",
-"name": "ひとつ石",
-"cc": "JP",
-"city": "東筑摩郡生坂村",
-"tier": "mention",
-"url": "http://hitotsuishi.blogspot.jp/",
-"ev": "http://hitotsuishi.blogspot.com/2017/01/sofubo-densetsu-cafeinzubakuro-stock.html",
-"quote": "古道具燕 四賀倉庫の地図 SOFUBO DENSETSU CAFE in四賀倉庫 SOFUBO DENSETSU CAFE in四賀倉庫 抹茶 SOFUBO DENSETSU CAFE in四賀倉庫 ヤカン SOFUBO DENSETSU CAFE in四賀倉庫 珈琲と干菓子と抹茶 SOFUBO DENSETSU C"
 },
 {
 "id": "8abd56c5de",
@@ -12140,16 +12120,6 @@
 "quote": "emy tak, jak lubisz – klasycznie, ze smakiem albo na zimno. Obok niej matcha, sezonowe latte i słodkości z naszej witryny: cornetto, pączki i ciasta, a jesienią"
 },
 {
-"id": "3fa90c70c4",
-"name": "カレー＆工芸　けやき",
-"cc": "JP",
-"city": "長崎市",
-"tier": "none",
-"url": "http://www.keyaki-kougei.com/",
-"ev": "https://www.keyaki-kougei.com/page0100.html",
-"quote": ""
-},
-{
 "id": "a47d455c07",
 "name": "茶縁　中国茶専門店",
 "cc": "JP",
@@ -12350,16 +12320,6 @@
 "quote": "0) Shop All Shop by Collection Loose Leaf Pyramid Teabags Sticky Chai Matcha Shop by Function Teas for Digestion Teas for Wellbeing Teas for Pregnancy Caffeine-"
 },
 {
-"id": "c3a62ff154",
-"name": "French Truck Coffee",
-"cc": "US",
-"city": "New Orleans",
-"tier": "mention",
-"url": "https://www.frenchtruckcoffee.com/",
-"ev": "https://www.frenchtruckcoffee.com/pages/our-story",
-"quote": "ic coffee drinks, to a variety of high-quality teas, like our beloved Matcha sourced directly from Wazuka, Japan, to our blueberry lavender lemonade, the qualit"
-},
-{
 "id": "7c42b0cd72",
 "name": "Tea with Tae Café",
 "cc": "US",
@@ -12378,16 +12338,6 @@
 "url": "http://www.lefthandcoffee.com/",
 "ev": "https://lefthandcoffee.com/pages/coffee-menu",
 "quote": "CORTADO MOCHACCINO LATTE CHAI DIRTY CHAI VIETNAMESE TURMERIC NUTELLA MATCHA AVAILABLE ICED ADD ONS: CARAMEL / VANILLA / HAZELNUT / PUMPKIN SPICE (SEASONAL) CBD"
-},
-{
-"id": "5121d0ffe4",
-"name": "French Truck Coffee",
-"cc": "US",
-"city": "Memphis",
-"tier": "mention",
-"url": "https://www.frenchtruckcoffee.com/",
-"ev": "https://www.frenchtruckcoffee.com/pages/our-story",
-"quote": "ic coffee drinks, to a variety of high-quality teas, like our beloved Matcha sourced directly from Wazuka, Japan, to our blueberry lavender lemonade, the qualit"
 },
 {
 "id": "99db1724ae",
@@ -12620,16 +12570,6 @@
 "quote": "Add to cart Single Origin Sencha Tsuyuhikari - 50g $10.00 Add to cart Matcha Wind - 30g $12.00 Add to cart Matcha Bird - 30g $17.00 Add to cart Pesticide-free H"
 },
 {
-"id": "89a52de654",
-"name": "Manufaktur der feinen Noten",
-"cc": "DE",
-"city": "Stein",
-"tier": "mention",
-"url": "https://feine-noten.de/",
-"ev": "https://feine-noten.de/restaurant/",
-"quote": "fee858, ein junges Unternehmen mit besonderen KaffeeRöstungen und Bio-Matcha im Sortiment. Unsere Öffnungszeiten Mo,Mi,Do,Fr von 12:00 Uhr bis 18:00 Uhr, Samsta"
-},
-{
 "id": "d064c68b01",
 "name": "喫茶 オモカゲ",
 "cc": "JP",
@@ -12658,16 +12598,6 @@
 "url": "http://www.fujiwarascreamery.com/",
 "ev": "https://fujiwarascreamery.com/collections/all",
 "quote": "Cheesecake Mango No Bake Cheesecake $25.00 Unit price $25.00 each Add Matcha No Bake Cheesecake Matcha No Bake Cheesecake $25.00 Unit price $25.00 each Add Matc"
-},
-{
-"id": "eccc9844cb",
-"name": "Bloom Bagels",
-"cc": "US",
-"city": "Campbell",
-"tier": "mention",
-"url": "http://bloombagels.com/",
-"ev": "https://www.bloombagels.com/menu",
-"quote": "a coffee, organic extra rich Straus milk, and organic/ceremonial Hawa Matcha (6g-7g per drink). Every cream/syrup made in house. FREE oat milk sub ❤️ VANILLA BE"
 },
 {
 "id": "79677b18d6",
@@ -12830,16 +12760,6 @@
 "quote": "ié en France. 🍵 Thés & Infusions Thés en vrac, infusettes premium et matcha pour tous les goûts. ⚙️ Machine Location, mise à disposition ou achat. Essai 30 jou"
 },
 {
-"id": "cef335027a",
-"name": "Avant Garde Official",
-"cc": "KR",
-"city": "Seoul",
-"tier": "mention",
-"url": "http://www.avantbakery.com/",
-"ev": "https://avantbakery.com/menu",
-"quote": "(H) 5500 카페라떼 (I) 6000 카페라떼 (H) 6000 오렌지 주스 4500 런던포그 6500 겨울 밤 6500 말차브리즈 6500 초코멜로 6500 초코키즈 4500 설레나 봄 6500 피어나 봄 7300 Dining 새우 아보카도 샌드위치 14000 한우 라구 파스타 2"
-},
-{
 "id": "8b3aaa0a30",
 "name": "からふね屋Cafe 岸辺健都店",
 "cc": "JP",
@@ -12908,6 +12828,16 @@
 "url": "https://gontrancherrier.jp/",
 "ev": "https://gontrancherrier.jp/collections",
 "quote": "個セット 【送料込】 ¥4,320 (税抜 ¥4,000) Add to cart Assortiment de 6 Croissants matcha et haricots rouges クロワッサン抹茶あんこ6個セット 【送料込】 ¥4,320 (税抜 ¥4,000) Add to cart Assortimen"
+},
+{
+"id": "218dc53bda",
+"name": "Black Jebena | Coffee Roastery & Gallery",
+"cc": "ES",
+"city": "Sevilla",
+"tier": "mention",
+"url": "https://blackjebena.com/",
+"ev": "https://blackjebena.com/en/collections/te-verde",
+"quote": "e price From 5,40€ Unit price / per Choose options Sale Organic Japan Matcha Ceremonial Green Tea Sale Organic Japan Matcha Ceremonial Green Tea Regular price 1"
 },
 {
 "id": "8ef7c198ff",
@@ -13020,6 +12950,16 @@
 "quote": "❄ betterave et cacao 5 € Blue ❄ spiruline et noix de coco 5 € Green ❄ matcha premium et moringa 5 € Golden ❄ curcuma et mélange d’épices 5 € Black ❄ sésame noir"
 },
 {
+"id": "39d37328a6",
+"name": "BULLS Coffee GmbH | Kaffeerösterei I Holzkapseln I Kaffeekapseln kompostierbar | Kaffeemaschinen",
+"cc": "CH",
+"city": "Brugg",
+"tier": "mention",
+"url": "http://www.bulls-coffee.com/",
+"ev": "https://bulls-coffee.com/products/wasserspender-drinking-standup",
+"quote": "aiskapseln NatureCups - Maiskapseln NES Business Pro Pads E.S.E. Pads Matcha & Tea PottKorn La Marzocco Baby Hardtank - Cold-Brew-Maker Wasserspender DrinKing K"
+},
+{
 "id": "b850e48e11",
 "name": "Tea Shop",
 "cc": "IT",
@@ -13108,16 +13048,6 @@
 "url": "https://www.alchemyorganicjuice.com",
 "ev": "https://www.alchemyorganics.com/collections/packages/products/superfood-latte-trio",
 "quote": "e → Superfood Powders 4 Mushroom Blend From $37.00 Inner Alchemy Matcha From $40.00 Maca Chocolate Latte $38.00 Superfood Latte Trio $97.00 See more Local"
-},
-{
-"id": "fd0c6bec6f",
-"name": "Cafe Moka",
-"cc": "US",
-"city": "Virginia Beach",
-"tier": "mention",
-"url": "http://www.cafemoka.us",
-"ev": "https://www.breezewaycoffee.com/collections/tea",
-"quote": "ate, new to old Remove all Apply Apply Remove all 7 products Japanese Matcha (Organic) Japanese Matcha (Organic) Vendor: Breezeway Tea Regular price From $26.00"
 },
 {
 "id": "4ad612cbf0",
@@ -13740,6 +13670,16 @@
 "quote": "it price / per Blendsmiths Japanese Matcha Blend Blendsmiths Japanese Matcha Blend Regular price £22.99 Regular price Sale pri"
 },
 {
+"id": "6550d0094d",
+"name": "Restaurant Vino",
+"cc": "DE",
+"city": "Wittenberg",
+"tier": "definitive-price",
+"url": "http://www.restaurant-vino.de",
+"ev": "https://restaurant-vino.de/items/Flavored-Coffee-Latte-Non-Alcoholic-Irish-Cream-Coffee-Drink/534129",
+"quote": "All-Natural Dried Fruit Blends, Single Serve Packets (12 Flavors) $ 8 Matcha Organics Ceremonial Grade Matcha Powder | 1st Harvest Japanese Green Tea | USDA & J"
+},
+{
 "id": "b322a4a268",
 "name": "A. Blikle",
 "cc": "PL",
@@ -13840,16 +13780,6 @@
 "quote": "Week ¡Hasta -50%! 🎄 Christmas collection Tés Infusiones Rooibos Tés Matcha Mini Latas con Té Café gourmet Packs y regalos Accesorios para té Alimentación y be"
 },
 {
-"id": "795030bd32",
-"name": "Kofio",
-"cc": "CZ",
-"city": "Praha",
-"tier": "mention",
-"url": "https://www.kofio.cz",
-"ev": "https://www.kofio.cz/",
-"quote": "příslušenství Digitální váhy na kávu Konvice Hrnky, šálky a termosky Matcha a příslušenství Dózy na kávu Filtrace a úprava vody Cupping Více ... BF Black Frida"
-},
-{
 "id": "79b8272d9f",
 "name": "Bicerin",
 "cc": "JP",
@@ -13858,6 +13788,16 @@
 "url": "https://bicerin.co.jp",
 "ev": "https://bicerin.co.jp/specialorder",
 "quote": "、ご要望に応じたご提案を申し上げます。 Order item オーダーアイテム オリジナルロゴ焼印 ビチェリンオリジナルクッキー(プレーン・抹茶・チョコレート)にお客様がご用意したロゴを一枚一枚丁寧に焼印し、オリジナルロゴクッキーを作成いたします。 ★最低ロット100枚 オリジナルロゴリボン作成 リボンの箔押し部分にお"
+},
+{
+"id": "8564a4ef3f",
+"name": "Wide Awake Coffee",
+"cc": "BE",
+"city": "Brussel",
+"tier": "definitive-price",
+"url": "https://wideawake.coffee",
+"ev": "https://wideawake.coffee/collections/tea",
+"quote": "es Accessories Matcha and tea Equipment Apparel Gift cards Kage Ryoku Matcha 50g €28,80 Kage Roku Hojicha"
 },
 {
 "id": "ee2aa0e337",
@@ -14480,6 +14420,16 @@
 "quote": "an offer more than doughnuts with product such as cookies, coffee and matcha Dream team, dream doughnuts With the same incredible team and delicious recipes, th"
 },
 {
+"id": "d5b8ea6569",
+"name": "Juice Brothers",
+"cc": "NL",
+"city": "Amsterdam",
+"tier": "mention",
+"url": "http://www.juicebro.com",
+"ev": "https://juicebro.com/",
+"quote": "workout Merel Lieve mensen, leuk! Lekkere sappies ⭐️⭐️⭐️⭐️⭐️ Amazing matcha protein smoothie! ⭐️⭐️⭐️⭐️⭐️ Nicest women work here! Thanks for helping me make my"
+},
+{
 "id": "f770893bed",
 "name": "Rausch Schokoladenhaus",
 "cc": "DE",
@@ -14508,16 +14458,6 @@
 "url": "http://www.sogo-bakery.com/",
 "ev": "https://joycelohas.com/",
 "quote": "割烹 味美」 11/ 扮成公主太不適合我們 🤣 扮成女版Bl 🥰 孩子們長大眨眼的事 來住期待超 🤗 這次北海道行第一個訂的住宿就是 抹茶控千萬不要看…… …………. 看 Load More 在 Instagram 上追蹤 最新文章 量身訂做的結婚蛋糕♥客製... 2022-10-20 晚宴前的Candy Bar"
-},
-{
-"id": "e85c597f3a",
-"name": "米粉ぱん専門店 六志",
-"cc": "JP",
-"city": "大阪市住吉区",
-"tier": "mention",
-"url": "http://www.komekopan-rossi.com",
-"ev": "https://www.komekopan-rossi.com/menu/index.html",
-"quote": "もっちり食感のメロンぱん 食ぱん 特上食ぱん お米の甘みがあり一押しの食ぱんです 玄米食ぱん 玄米の香ばしさを活かした体に優しい食ぱんです 抹茶食ぱん 京都宇治抹茶を練りこみ、黒豆を入れた『和』の食ぱんです さつまいも食ぱん さつまいもを折り込んだ食ぱんです レーズン食ぱん ほんのり甘くて、バターとの相性ばっちり！大人"
 },
 {
 "id": "58e4c54b2e",
@@ -14888,16 +14828,6 @@
 "url": "http://www.harubakucoffee.com/",
 "ev": "https://harubakucoffee.com/collections/all",
 "quote": "rice $30.00 CAD Unit price / per Sold out Yame Matcha S Sold out Yame Matcha S Regular price $30.00 CAD Regular price Sale price $30.00 C"
-},
-{
-"id": "06c12cb606",
-"name": "こども茶道-茶道って楽しい！Nomad Tea Culture",
-"cc": "JP",
-"city": "荒川区",
-"tier": "mention",
-"url": "https://nomadteaculture.jp/",
-"ev": "https://nomadteaculture.jp/",
-"quote": "English オンライン茶道 Gallery アクセシブル/ユニバーサルな茶道 （準備中） 商品（現在取り扱っておりません） Enjoy Matcha, Sadou ＆ Japanese Culture 抹茶を味わう、茶道をたのしむ、日本をしる 世界と交流する For Visitors (English) ★今人気！"
 },
 {
 "id": "d5aa742e8d",
@@ -15300,16 +15230,6 @@
 "quote": "定価 特価 ¥5,600 季節を問わず不動の人気フレーバーの10個セットです。 一番人気の山中牧場ミルクを始めとして、チョコ系、フルーツ系、抹茶などの和風のものなどバランスよくお楽しみいただけます。 VIEW MORE お得な年12回お届け定期-ジェラート10個セット 定価 ¥4,760 定価 特価 ¥4,760 年1"
 },
 {
-"id": "635213057c",
-"name": "Tella Balls Dessert Bar",
-"cc": "AU",
-"city": "Maitland",
-"tier": "definitive-price",
-"url": "http://tellaballsdessertbar.com",
-"ev": "https://tellaballsdessertbar.com/menu.php",
-"quote": "hipped Cream, Marshmallows topped w. Melted Nutella Pancake... $25.00 Matcha Stack Four Matcha Buttermilk Pancakes, Citrus Curd topped w. Blueberries, Sliced St"
-},
-{
 "id": "d3a02b47fb",
 "name": "Plizer Homie",
 "cc": "US",
@@ -15338,16 +15258,6 @@
 "url": "spoon-cooking.com",
 "ev": "https://spoon-cooking.com/post321",
 "quote": "| 料理教室SPOON 2015年3月 aメニュー aメニュー お豆腐のハンバーグ 温玉のせ 照り焼きソース せりと油揚げのサラダ かす汁 抹茶のブランマンジェ ＊食材の仕入れ状況により、一部変更の場合があります ©Copyright SPOON"
-},
-{
-"id": "0b300558d6",
-"name": "お菓子の劇場 シブヤ",
-"cc": "JP",
-"city": "川崎市川崎区",
-"tier": "mention",
-"url": "http://www.yougashi-shibuya.com/",
-"ev": "https://www.yougashi-shibuya.com/menu.html",
-"quote": "硬めのプリンに、様々なフルーツをトッピング。プリンとフルーツ、生クリームの贅沢なコラボレーションです。 1個 420円 大納言小豆 香り高い抹茶をふんだんに使用。抹茶を混ぜた高級なベルギーホワイトチョコレートでコーティングした、贅沢なロールケーキです。 1個 350円 ガトーショコラ 生チョコクリームを使用し、少し苦味"
 },
 {
 "id": "405c242034",
@@ -15431,16 +15341,6 @@
 },
 {
 "id": "e703d0d46c",
-"name": "Le Ebon Fleur",
-"cc": "US",
-"city": "Chicago",
-"tier": "mention",
-"url": "https://leebonfleur.com/pages/sign-up",
-"ev": "https://leebonfleur.com/collections/all-teas",
-"quote": "r price $17.50 Regular price Sale price $17.50 Add to cart Quick view Matcha Acai Berry Matcha Acai Berry Regular price $18.00 Regular price $24.00 Sale price $"
-},
-{
-"id": "67378f40b1",
 "name": "Le Ebon Fleur",
 "cc": "US",
 "city": "Chicago",
@@ -15700,16 +15600,6 @@
 "quote": "e formats Microlots Single-Serve / Pods Cold Brew Fan Favorites Tea & Matcha Gift Cards Gift a Subscription Subscribe & Save Subscribe & Save Brew for a Cause B"
 },
 {
-"id": "7da42ea024",
-"name": "Tea Collective",
-"cc": "KR",
-"city": "Seoul",
-"tier": "mention",
-"url": "http://www.tea-collective.com/",
-"ev": "https://www.tea-collective.com/category/shop/42/",
-"quote": "렉티브 라이튼 핸드크림 레이터 29,000원 70ml 부드러운 향기와 촉촉한 보습감을 부여하는 핸드크림 Add to Cart MATCHA CLARIFY HAND CREAM 티컬렉티브 클래리파이 핸드크림 말차 29,000원 70ml 부드러운 향기와 촉촉한 보습감을 부여하는 핸드크림 Add"
-},
-{
 "id": "8f4a923da1",
 "name": "Comunicaffè",
 "cc": "IT",
@@ -15890,16 +15780,6 @@
 "quote": "色いちごとレモン〜（4個入） ¥1,080 （税込） NEW おすすめ プチギフト 常温商品 手土産 東京レモンチェ 東京レモンチェ〜ぼくの抹茶レモン〜（4個入） ¥993 （税込） --> NEW おすすめ アソート 常温商品 手土産 東京レモンチェ 東京レモンチェ ～ふわふわレモンクリームサンドアソート～ （9個入"
 },
 {
-"id": "e461394eda",
-"name": "HOPE Coffee",
-"cc": "US",
-"city": "Dallas",
-"tier": "mention",
-"url": "http://www.hopecoffee.com/",
-"ev": "https://hopecoffee.com/iced-and-frozen-drinks/",
-"quote": "irl everything together. You can repeat this concept with tea lattes, matcha, and chocolate milk! Frozen Drinks Frozen drinks often seem intimidating due to the"
-},
-{
 "id": "d4c97c702a",
 "name": "Coffea Oro",
 "cc": "SI",
@@ -15938,6 +15818,16 @@
 "url": "https://www.chaenbiyori.com/",
 "ev": "https://www.chaenbiyori.com/blank-5",
 "quote": "実演・販売】／札幌 ななや 【チョコレート】／石狩 松風 【練り切り作りワークショップ】／ニセコ 武者小路千家 北海道官休会 岩見沢教室 【抹茶席】／岩見沢 ９月７日（土）のみ出店 札幌茶楼 茶譜 【中国茶】／札幌 JIRIRITAじりりた＆Mみゅう 【ハーブティー・焼菓子】／札幌 茶語（Cha Yu） 【中国茶・台湾"
+},
+{
+"id": "62655e24bd",
+"name": "Mikko Nygren Oy",
+"cc": "FI",
+"city": "Helsinki",
+"tier": "mention",
+"url": "http://www.oldteashop.fi/",
+"ev": "https://oldteashop.fi/",
+"quote": "ain pieni osa tuotteista on pakattu valmiiksi alkuperämaassaan, esim. matcha.) Katso teevalikoimamme Ilmainen toimitus yli 50 euron ostoksille! Teehuone ja kaup"
 },
 {
 "id": "e93cb22ce2",
@@ -16008,16 +15898,6 @@
 "url": "https://www.leesdonuts.ca",
 "ev": "https://www.leesdonuts.ca/outside-of-the-box/junbi-matcha",
 "quote": "Junbi Matcha Pop Up — Lee's Donuts 0 Skip to Content Donuts Locations All Stores Granville"
-},
-{
-"id": "98bd52335e",
-"name": "Sisu Pancakes",
-"cc": "GB",
-"city": "Gloucester",
-"tier": "definitive-price",
-"url": "http://Www.sisupancakes.co.uk/",
-"ev": "https://sisupancakes.co.uk/collections/all",
-"quote": "to old Sort Apply Clear all Loading... Click & Collect Local Delivery Matcha Ube Regular price From £90.00 GBP Unit price / per Choose options Quick shop for Ma"
 },
 {
 "id": "872893108b",
@@ -17340,16 +17220,6 @@
 "quote": "ITH PURCHASE OF 75$ HOME GIFTS BEST SELLERS TEAS WELLNESS HERBAL TEAS MATCHA & ACCESSORIES HERBALISM Log in Let's create your account! Language Currency Faceboo"
 },
 {
-"id": "fsq698a66c",
-"name": "ProCafetière.ca",
-"cc": "CA",
-"city": "Varennes",
-"tier": "mention",
-"url": "http://www.procafetiere.ca",
-"ev": "https://procafetiere.ca/collections/carte-cadeau",
-"quote": "Camomille Tisane - Éclat Citron Gingembre Tisane - Menthe biologique Matcha Matcha Hojicha Matcha Sora Matcha Barista Matcha Set | Focus Accessoires et plus Fo"
-},
-{
 "id": "fsq57af36b",
 "name": "Petits Gâteaux Boutique Cupcakes",
 "cc": "CA",
@@ -17588,16 +17458,6 @@
 "url": "https://guillam.co.uk",
 "ev": "https://guillam.co.uk/collections/speciality-tea",
 "quote": "Speciality Tea | Matcha | Herbal, Black & Green Tea - Guillam Coffee House Skip to Content Shop Shop All Pr"
-},
-{
-"id": "fsq4d948db",
-"name": "Espresso Etc.",
-"cc": "US",
-"city": "Eugene",
-"tier": "mention",
-"url": "http://www.espresso-etc.com",
-"ev": "https://www.espresso-etc.com/specialty-coffee.html",
-"quote": "rs prefer a smooth single-origin roast, a flavored coffee, tea, chai, matcha, or rich hot chocolate. Espresso-Etc! offers a thoughtfully selected assortment of"
 },
 {
 "id": "fsq3cd17d7",
@@ -18730,6 +18590,16 @@
 "quote": "s consumed can also be beneficial. We recommend possibly switching to matcha or green tea if you are looking to consume caffeine. Consume 5 juices throughout th"
 },
 {
+"id": "fsq6aeeec9",
+"name": "House Hernandez",
+"cc": "NO",
+"city": "Oslo",
+"tier": "mention",
+"url": "https://www.hernandezoslo.no",
+"ev": "https://www.hernandezoslo.no/online-ordering",
+"quote": "Sagene Brent Baskisk Ostekake - Burnt Basque Cheesecake Coffee Beans Matcha Merchandising Hernandez Oslo Brent Baskisk Ostekake - Burnt Basque Cheesecake Klass"
+},
+{
 "id": "fsq4b82a15",
 "name": "Le Thé des Muses",
 "cc": "FR",
@@ -18840,14 +18710,14 @@
 "quote": "きみくら＞は、自慢の抹茶とその泡立ちを際立たせるドリンクメニューやスイーツで、みなさまに美味しさと笑顔をご提供いたします。 トレードマークは抹茶のM。それは掛川の山々と茶畑の形。そしてしあわせの緑のヒゲの形。 抹茶きみくらは緑のヒゲで、世界中を笑顔にしていきます。 抹茶はお茶の葉の栄養素を余すところなく取り入れられる、"
 },
 {
-"id": "fsq4f32a9f",
-"name": "Cabin Fever Coffee",
+"id": "fsq60285fa",
+"name": "Pu’er Taiwan Tea & Coffee",
 "cc": "US",
-"city": "Defiance",
-"tier": "mention",
-"url": "http://cabinfevercoffee.com/",
-"ev": "https://cabinonlineordering.square.site/",
-"quote": "Matcha"
+"city": "Katy",
+"tier": "nav-only",
+"url": "http://puerteacoffee.com",
+"ev": "https://puerteacoffee.com/",
+"quote": "autiful texture. Tiramisu Collection: - Tiramisu Espresso - ⁠Tiramisu Matcha Gift Card By giving this gift card away, we are sending tons of love away by cateri"
 },
 {
 "id": "fsq4fb6973",
@@ -19078,6 +18948,16 @@
 "url": "http://www.yasuda-yogurt.co.jp",
 "ev": "https://www.yasuda-yogurt.co.jp/seihin/zero.html",
 "quote": ".5％ 乳脂肪分0.3％ 原材料 無脂肪牛乳、砂糖、キウイフルーツ、洋梨シロップ漬、ケール濃縮汁、ほうれん草、乳清タンパク、りんご濃縮果汁、抹茶 栄養成分表示 （100ml当たり） エネルギー62kcal、たんぱく質3.5g、脂質0.1g、炭水化物11.6g、食塩相当量0.13g、カルシウム95mg 内容量／150ml"
+},
+{
+"id": "fsqcaf192d",
+"name": "マンマル テラス",
+"cc": "JP",
+"city": "上越市",
+"tier": "mention",
+"url": "http://manmaruterrace.com",
+"ev": "https://manmaruterrace.com/",
+"quote": "和牛乳をたっぷりと使い、上越産のお米を製粉して作った米粉を混ぜて焼き上げています。 自家製レーズンを混ぜ込んだもののほか、プレーンや紅茶味、抹茶味などお好みにあわせてどうぞ。 ぶどうジュース 果汁100％ジュース「ぶどうのしずく」や、ぶどうソーダ、ぶどうラテなど。ぶどうのさまざまな美味しさをお楽しみいただけます。 季節"
 },
 {
 "id": "fsq4bde407",
@@ -19350,6 +19230,16 @@
 "quote": "al experiences. For two decades, his mornings have started with quiet matcha meditation—followed now by espresso service at the BKON coffee counter. He thrives"
 },
 {
+"id": "fsq6488386",
+"name": "Bulls Coffee Shop",
+"cc": "CH",
+"city": "Brugg",
+"tier": "mention",
+"url": "http://www.bulls-coffee.com",
+"ev": "https://bulls-coffee.com/products/wasserspender-drinking-standup",
+"quote": "aiskapseln NatureCups - Maiskapseln NES Business Pro Pads E.S.E. Pads Matcha & Tea PottKorn La Marzocco Baby Hardtank - Cold-Brew-Maker Wasserspender DrinKing K"
+},
+{
 "id": "fsq76db03b",
 "name": "Turm Kaffee GmbH",
 "cc": "DE",
@@ -19588,16 +19478,6 @@
 "url": "http://www.frenchtruckcoffee.com",
 "ev": "https://www.frenchtruckcoffee.com/pages/our-story",
 "quote": "ic coffee drinks, to a variety of high-quality teas, like our beloved Matcha sourced directly from Wazuka, Japan, to our blueberry lavender lemonade, the qualit"
-},
-{
-"id": "fsq285890f",
-"name": "Java Estate Roastery",
-"cc": "US",
-"city": "Holly Ridge",
-"tier": "mention",
-"url": "http://www.javaestate.com",
-"ev": "https://javaestate.com/",
-"quote": "quest a wholesale account today! Request Wholesale Account NEW ARTEAO MATCHA Shop Our Best Sellers \" }' class=\"css-slider css-slider--bottom-navigation\" id=\"css"
 },
 {
 "id": "fsq5a4cca3",
@@ -20148,6 +20028,16 @@
 "url": "http://www.shinsun.co.jp",
 "ev": "https://www.shinsun.co.jp/menus/",
 "quote": "む） フルーツカレーセット サラダ・スープ・デザート(カットフルーツ)付き (小麦・乳製品・大豆を含む) BASIC PAFE MENUS 抹茶パフェ （卵・乳製品を含む） チョコバナナパフェ （卵・乳製品を含む） チョコバナナパフェ （卵・乳製品を含む） フルーツパフェ （卵・乳製品を含む） フルーツパフェ （卵・乳"
+},
+{
+"id": "fsq92598b7",
+"name": "菓心まるいち 本店・工場",
+"cc": "JP",
+"city": "佐賀市",
+"tier": "mention",
+"url": "http://www.kashinmaruichi.co.jp",
+"ev": "https://www.kashinmaruichi.co.jp/product_list.php?category_id=2",
+"quote": "クリーム・砂糖・バター・卵黄を加え煉り上げたすいーとぽてとあんをアーモンドプードルをたっ 292 円 (税込) 詳細 くずまる君 「小倉」「抹茶」「いちごさん」「クレメンティン」4種類の味からお選びいただけます。（オンライン店では 216 円 (税込) 詳細 和栗羊羹（1個） 季節の贈りものにピッタリな新商品が出来まし"
 },
 {
 "id": "fsq022bd75",
@@ -21650,16 +21540,6 @@
 "quote": "Dubai Frambozen Hazelnoot hojicha Koffie Kokos Letter Mango Marsepein matcha Melk Muisjes Oreo Pastry Praline Pringles Puur Suikervrij Truffels uji Valentijn Ve"
 },
 {
-"id": "0828c307d7",
-"name": "Madò Ho.re.ca",
-"cc": "IT",
-"city": "Casal di Principe",
-"tier": "definitive-price",
-"url": "http://www.madohoreca.com/",
-"ev": "https://www.madohoreca.com/",
-"quote": ". Novità Matcha - Tokyo Edition - Crema Spalmabile Artigianale €17,59 €21,99 Novità Matcha Pistacch"
-},
-{
 "id": "318fafe810",
 "name": "Chocolate Moonshine Chesterfield",
 "cc": "US",
@@ -22060,16 +21940,6 @@
 "quote": "Tonic Mocha Cold Brew Latte Nitro La Brea Latte Seasonal Specials TEA Matcha House Chai Songbird Black Silver Tip Green Botanical Anja Hojicha Bites Sugarbloom"
 },
 {
-"id": "88fd486987",
-"name": "The Coffee Guys",
-"cc": "US",
-"city": "Union City",
-"tier": "mention",
-"url": "http://www.thecoffeeguy.co.nz",
-"ev": "https://thecoffeeguy.co.nz/",
-"quote": "ivery Events Latest News Keep it fresh this spring with our signature Matcha line up! 🌿 Read More Pre-Load, Save Time & Win: The Coffee Guy Prepaid Card & Loya"
-},
-{
 "id": "5d01f617a3",
 "name": "Gratitude Coffee Bar",
 "cc": "US",
@@ -22148,16 +22018,6 @@
 "url": "https://thehotbev.com",
 "ev": "https://thehotbev.com/",
 "quote": "e Desert Eagle Caramel, vanilla, drizzle whip cream, breve. Signature Matcha Premium matcha. Comes hot also! Add an energy shot to any bev for only $1.25 more."
-},
-{
-"id": "73902c3ac1",
-"name": "Tierras Planas Roasters",
-"cc": "US",
-"city": "Lubbock",
-"tier": "definitive-price",
-"url": "https://tierrasplanasroasters.com",
-"ev": "https://tierrasplanasroasters.com/collections/tpr-ws-tea",
-"quote": "ce $15.00 Regular price TPR WS Matcha TPR WS Matcha Add Choose TPR WS Matcha TPR WS Matcha $268.00 Sale price $268.00 Reg"
 },
 {
 "id": "d115e94c5e",
@@ -22610,16 +22470,6 @@
 "quote": "ts\":[{\"id\":45146612924544,\"price\":22500,\"name\":\"B.O.T.O. RIVER Lace - Matcha - 35\",\"public_title\":\"35\",\"sku\":\"98298967\"},{\"id\":45146612957312,\"price\":22500,\"nam"
 },
 {
-"id": "6272b0e839",
-"name": "Saffron Rolled Ice Cream & Desserts",
-"cc": "US",
-"city": "Skokie",
-"tier": "mention",
-"url": "http://www.saffronrolledicecream.com/",
-"ev": "http://www.saffronrolledicecream.com/menu/",
-"quote": "osion Chocolate, brownie Rose nectar Vanilla, rose petals, rose water Matcha Vanilla, matcha Nescafé Vanilla, Nescafé Apple caramel Vanilla, green apple, carame"
-},
-{
 "id": "77ea49851a",
 "name": "Crumbs.nd.Creams",
 "cc": "US",
@@ -22758,6 +22608,36 @@
 "url": "http://www.versavintage.ch/",
 "ev": "https://versavintage.ch/pages/kaffee",
 "quote": "Weiter shoppen KAFFEEBAR Bei versa. coffee & vintage gibt es Kaffee, Matcha, die besten Cinnamon Rolls der Stadt, frische Bagels, hausgemachte Limos und Drinks"
+},
+{
+"id": "bfbbd2404e",
+"name": "Hernández Oslo",
+"cc": "NO",
+"city": "OSLO",
+"tier": "mention",
+"url": "https://www.hernandezoslo.no/",
+"ev": "https://www.hernandezoslo.no/online-ordering",
+"quote": "Sagene Brent Baskisk Ostekake - Burnt Basque Cheesecake Coffee Beans Matcha Merchandising Hernandez Oslo Brent Baskisk Ostekake - Burnt Basque Cheesecake Klass"
+},
+{
+"id": "9303112c2e",
+"name": "Søren Café",
+"cc": "ES",
+"city": "Pamplona",
+"tier": "mention",
+"url": "https://www.sorencafe.com/",
+"ev": "https://sorencafe.com/en/",
+"quote": "Søren Café Specialty coffee: espresso, flat white, latte, americano, matcha and chai, with coffees selected together with TOMA CAFÉ. Breakfast and brunch: toas"
+},
+{
+"id": "90101e018d",
+"name": "Bistro Bike",
+"cc": "SE",
+"city": "STOCKHOLM",
+"tier": "mention",
+"url": "https://bistro.bike/",
+"ev": "https://bistro.bike/pages/an-italian-coffee-affair",
+"quote": "ffee bars Editorials About Cart Home Book a Ride Well-crafted coffee, matcha, and the occasional espresso martini. Served wherever the moment calls for it. Coff"
 },
 {
 "id": "78502d655a",
@@ -23650,16 +23530,6 @@
 "quote": "soria i Dodatki Wróć do: Herbata Specialty Czarne / Earl Grey Zielone Matcha Białe Żółte Oolong Czerwone / pu-ehr Rooibos Owocowe Ziołowe / miętowe Chai Tea Yer"
 },
 {
-"id": "b9387b6933",
-"name": "Clemie's Vegan Cakes",
-"cc": "GB",
-"city": "Nottingham",
-"tier": "mention",
-"url": "http://www.clemievegancake.com/",
-"ev": "https://www.clemievegancake.com/customisable-cake-menu",
-"quote": "mon, Coffee, Almond, Gingerbread, Carrot, Red Velvet, Salted Caramel, Matcha ​ 2. Choose any baked in additions; White or dark chocolate chips, Fresh fruit piec"
-},
-{
 "id": "892168da74",
 "name": "Donutlan",
 "cc": "CA",
@@ -24050,16 +23920,6 @@
 "quote": "onin Complete Monin Range Monin Syrups Monin Sauces & Purees Teapigs, Matcha & Chai Teapigs Matcha Ninja Drink Me Chai Coffee Brewing Brewers & Filters Home Gri"
 },
 {
-"id": "31b7eb54b4",
-"name": "A.Blikle Gorzów Wielkopolski",
-"cc": "PL",
-"city": "Gorzów Wielkopolski",
-"tier": "mention",
-"url": "http://www.blikle.pl/",
-"ev": "https://blikle.pl/",
-"quote": "w środku, chrupiące na zewnątrz. Poznaj wszystkie smaki! Red Velvet, Matcha, Czekolada, Karmel, Oreo. Na który się skusisz? red velvet oreo matcha Odkryj wszys"
-},
-{
 "id": "f9fd17bc36",
 "name": "Kossik Tea & Coffee Shop",
 "cc": "HU",
@@ -24088,6 +23948,16 @@
 "url": "https://www.pacecoffeeclub.be/",
 "ev": "https://www.pacecoffeeclub.be/",
 "quote": "than coffee. Le coffee shop où l'on prend le temps. Specialty coffee, matcha, pâtisseries artisanales — et une communauté toujours en mouvement. Always on the P"
+},
+{
+"id": "9996c10bf0",
+"name": "FRIDA – Café & Frühstück in Büsum",
+"cc": "DE",
+"city": "Büsum",
+"tier": "mention",
+"url": "https://fridabuesum.de/",
+"ev": "https://fridabuesum.de/",
+"quote": "Kaffeespezialitäten aus der Siebträgermaschine. Außerdem gibt es Tee, Matcha, hausgemachte Limonaden und ausgewählte Softdrinks. Ab mittags knallen dazu die Kor"
 },
 {
 "id": "210c421bd1",
@@ -24198,16 +24068,6 @@
 "url": "http://huhuworld.ca/",
 "ev": "https://huhuworld.ca/menu",
 "quote": "kkaido Milk 北海道牛乳 $6.99 Order Strawberry Snow 雪覆莓果 $6.99 Order Double Matcha 二倍抹茶 $6.99 Order Almond Tofu 杏仁豆腐 $6.99 Order Muscat Grape 雪覆晴王 $6.99 Order Matcha"
-},
-{
-"id": "53cbfa14b4",
-"name": "Cheesecake Galore SC",
-"cc": "US",
-"city": "Anderson",
-"tier": "mention",
-"url": "http://www.cheesecakegalore.com/",
-"ev": "https://cheesecakegalore.com/indulge-in-irresistible-cheesecake-flavors",
-"quote": "strawberry and chocolate to unique creations like salted caramel and matcha, there's a flavor for every palate. 1/1/2025 1 min read Join us as we explore the h"
 },
 {
 "id": "3f38156681",
@@ -24368,6 +24228,26 @@
 "url": "http://kaidrybar.com/",
 "ev": "https://kaidrybar.com/menu",
 "quote": "Menu ✦ Crafted with care, served with warmth ✦ Seasonal Drinks Coffee Matcha Hot Chocolate Tea Soft Drinks Dry Cocktails Bar Nibbles Pastries Seasonal Drinks Ru"
+},
+{
+"id": "a6506aaf6e",
+"name": "TeaMood",
+"cc": "IT",
+"city": "Torino",
+"tier": "mention",
+"url": "https://www.teamood.it/",
+"ev": "https://www.teamood.it/",
+"quote": "Matcha Tè Tisane online Dammann Frères Keiko | TeaMood Salta al contenuto Home Prodotti Es"
+},
+{
+"id": "122fc1a1e4",
+"name": "Nucci's Limburg",
+"cc": "NL",
+"city": "Schinveld",
+"tier": "mention",
+"url": "https://nuccis.setmore.com/",
+"ev": "https://nuccis.setmore.com/",
+"quote": "ete quality drink (zoals specialty koffie, ceremoniële cacao, premium matcha en huisgemaakte iced teas) en voedzame ontbijt-, brunch- en lunchopties voor jong e"
 },
 {
 "id": "82c241ed1c",
@@ -24658,16 +24538,6 @@
 "url": "http://www.personalfoodcoaching.nl/",
 "ev": "https://personalfoodcoaching.nl/2016/01/11/havermout-met-matcha-banaan-kokos/",
 "quote": "Havermout met matcha, banaan & kokos | voedingsadvies, receptontwikkeling & food fotografie Menu Spring"
-},
-{
-"id": "122ac9a6b6",
-"name": "Sydney Tea Expo",
-"cc": "AU",
-"city": "Sydney",
-"tier": "mention",
-"url": "https://www.teaexpo.com.au/",
-"ev": "https://www.teaexpo.com.au/",
-"quote": "China and Australia. Explore six major tea categories, premium teas, matcha and fine teaware. Tea Tastings Sip, savour and discover exceptional teas. Experienc"
 },
 {
 "id": "8faea1c883",

@@ -2775,6 +2775,54 @@
    },
    "why": "pin was on 23 Rue Notre-Dame in Bromptonville, 159 km away; moved to 23 Rue Notre-Dame, Québec G1K 4E9 (Mapbox, address level)",
    "at": "2026-11-30"
+  },
+  "5d8aabfc6b": {
+   "set": {
+    "lat": 47.12763,
+    "lng": -1.82821
+   },
+   "why": "pin audit 2026-11-30: pin was 350 m to 2 km off its street address; moved (two geocoders agree on the house: 4 Rue Jean-François Champollion, Saint-Hilaire-de-Chaléons)",
+   "at": "2026-11-30"
+  },
+  "f293138fe8": {
+   "set": {
+    "lat": 35.51413,
+    "lng": 139.50515
+   },
+   "why": "pin audit 2026-11-30: pin was 350 m to 2 km off its street address; moved (address-level geocode: 横浜市緑区霧が丘3丁目25番地2)",
+   "at": "2026-11-30"
+  },
+  "fsq6a45cf6": {
+   "set": {
+    "lat": 30.57119,
+    "lng": -98.2761
+   },
+   "why": "pin audit 2026-11-30: pin was 350 m to 2 km off its street address; moved (two geocoders agree on the house: 206 N US Highway 281, Marble Falls TX)",
+   "at": "2026-11-30"
+  },
+  "35243b1e37": {
+   "set": {
+    "lat": 35.73608,
+    "lng": 139.62531
+   },
+   "why": "pin audit 2026-11-30: pin was 350 m to 2 km off its street address; moved (address-level geocode: 練馬区富士見台2丁目18番13号)",
+   "at": "2026-11-30"
+  },
+  "e93b09124f": {
+   "set": {
+    "lat": 35.5222,
+    "lng": 137.48899
+   },
+   "why": "pin audit 2026-11-30: pin was 350 m to 2 km off its street address; moved (address-level geocode: 中津川市瀬戸1250番地6)",
+   "at": "2026-11-30"
+  },
+  "cf161c1b50": {
+   "set": {
+    "lat": 43.10618,
+    "lng": 141.58038
+   },
+   "why": "pin audit 2026-11-30: pin was 350 m to 2 km off its street address; moved (address-level geocode: 江別市あけぼの町37番8号)",
+   "at": "2026-11-30"
   }
  }
 }

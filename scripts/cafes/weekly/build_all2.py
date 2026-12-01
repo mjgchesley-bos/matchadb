@@ -338,7 +338,7 @@ DROP_IDS = {"e954a130b5", "ec78dcf276", "fsq4e5aac6", "d0672fc10f", "da0d167240"
 cafes = [c for c in cafes if c["id"] not in DROP_IDS]
 def norm(s): return re.sub(r'[\W_]+', '', s.lower())
 cafes.sort(key=lambda c: -c["conf"])
-kept, seen, seen2, _twins = [], {}, {}, []
+kept, seen, seen2, seen3, _twins = [], {}, {}, {}, []
 _MEM0_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "member_cafes.json")
 _MEM0 = set(json.load(open(_MEM0_FILE))) if os.path.exists(_MEM0_FILE) else set()   # a café members rated or saved is never the twin that gets dropped
 for c in cafes:
@@ -357,6 +357,14 @@ for c in cafes:
     _tw = next((o for o in seen2.get(key2, []) if abs(o["lat"] - c["lat"]) < 0.0011 and abs(o["lng"] - c["lng"]) < 0.0015 and not (c["id"] in _LEADIDS and o["id"] in _LEADIDS)), None) if len(key2) >= 4 else None
     if _tw is not None and c["id"] not in _MEM0:
         stats["bracket-name twin within 120 m"] += 1; _twins.append((c["cc"], c["name"], _tw["name"], c.get("address"), _tw.get("address"))); continue
+    # the same name at the same street address in the same town, however far apart the two pins are: one café listed twice, one pin wrong
+    # (pin audit 2026-11-30: 77 such pairs, pins up to 1,100 km apart). The higher-confidence record stays; a member-rated one is never dropped.
+    _a3 = re.sub(r"\b(suite|ste|unit|apt|#)\s*[\w-]+", "", (c.get("address") or "").lower())
+    _a3 = norm(re.sub(r"\b(street|st|avenue|ave|road|rd|boulevard|blvd|drive|dr|lane|ln|highway|hwy|north|south|east|west|n|s|e|w)\b\.?", "", _a3))
+    key3 = (c["cc"], norm(c.get("city") or ""), key2, _a3) if len(key2) >= 4 and len(_a3) >= 5 and re.search(r"\d", c.get("address") or "") else None
+    if key3 and key3 in seen3 and c["id"] not in _MEM0 and not (c["id"] in _LEADIDS and seen3[key3]["id"] in _LEADIDS):
+        stats["same name and street address, pins apart"] += 1; continue
+    if key3: seen3.setdefault(key3, c)
     seen.setdefault(key, []).append(c)
     seen2.setdefault(key2, []).append(c)
     kept.append(c)

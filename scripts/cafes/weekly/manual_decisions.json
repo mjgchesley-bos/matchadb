@@ -23252,9 +23252,9 @@
   "at": "2026-11-12"
  },
  "fsq4b71f28": {
-  "d": "KEEP",
-  "r": "deeper crawl found a matcha item on own pages",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of bc84f65de2 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
  },
  "fsq58af503": {
   "d": "KEEP",
@@ -23407,9 +23407,9 @@
   "at": "2026-11-12"
  },
  "2058b09c1f": {
-  "d": "KEEP",
-  "r": "deeper crawl found a matcha item on own pages",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 8bd59ef36e (same name and street address; this copy's pin was further from the address)",
+  "at": "2026-11-30"
  },
  "8bd59ef36e": {
   "d": "KEEP",
@@ -23905,9 +23905,9 @@
   "at": "2026-11-12"
  },
  "f692742875": {
-  "d": "KEEP",
-  "r": "deeper crawl found a matcha item on own pages",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 06c3ead330 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
  },
  "06c3ead330": {
   "d": "KEEP",
@@ -30088,9 +30088,9 @@
   "at": "2026-11-12"
  },
  "3efa052e97": {
-  "d": "KEEP",
-  "r": "second pass: Sells Seicha Matcha lemonade drinks",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 5c8215225a (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
  },
  "5c8215225a": {
   "d": "KEEP",
@@ -30533,9 +30533,9 @@
   "at": "2026-11-12"
  },
  "fsq5932af5": {
-  "d": "KEEP",
-  "r": "second pass: Shop category Matcha on doughnut shop site",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 3bc61b8ccf (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
  },
  "73861e9648": {
   "d": "REMOVE",
@@ -30758,9 +30758,9 @@
   "at": "2026-11-12"
  },
  "502f2bfa21": {
-  "d": "KEEP",
-  "r": "second pass: Named matcha tea products listed with ingredients",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 5d8aabfc6b (same name and street address; this copy's pin was further from the address)",
+  "at": "2026-11-30"
  },
  "5d8aabfc6b": {
   "d": "KEEP",
@@ -30988,9 +30988,9 @@
   "at": "2026-11-12"
  },
  "1a31216882": {
-  "d": "KEEP",
-  "r": "second pass: Coffee shop's own shop category Matcha",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of ad5c06798e (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
  },
  "ad5c06798e": {
   "d": "KEEP",
@@ -33063,9 +33063,9 @@
   "at": "2026-11-12"
  },
  "425eab247a": {
-  "d": "KEEP",
-  "r": "second pass: Coffee shop retails matcha in its own shop",
-  "at": "2026-11-12"
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 61bc40b997 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
  },
  "143945ee77": {
   "d": "KEEP",
@@ -35822,9 +35822,9 @@
   "at": "2026-11-13"
  },
  "fsq4be7254": {
-  "d": "KEEP",
-  "r": "NZ audit: live own-site matcha text this week; triaged for retail/chain/dessert-only",
-  "at": "2026-11-13"
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 502960bbfb (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
  },
  "fsq5a53ed0": {
   "d": "KEEP",
@@ -36320,9 +36320,9 @@
   "at": "2026-11-13"
  },
  "fsq5c14578": {
-  "d": "KEEP",
-  "r": "NZ audit: live own-site matcha text this week; triaged for retail/chain/dessert-only",
-  "at": "2026-11-13"
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 4e8bad8fd6 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
  },
  "bfb3700ca4": {
   "d": "KEEP",
@@ -64479,12 +64479,9 @@
   "q": "ョコレートケーキ。削ったチョコレートをたっぷりと飾り幸せな気分に。 特定原材料：小麦、卵、乳 価格はお問合せください。 お抹茶スフレ 定番お抹茶ケーキ。しっとりふわりとした抹茶のスフレ生地に、お抹茶のシャンティクリーム。 特定原材料：小麦、卵、乳 価格はお問合せください。 伝統のザッハトルテ 本場ウィ"
  },
  "ab6399a073": {
-  "d": "KEEP",
-  "r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-  "at": "2026-11-19",
-  "rule": "R6",
-  "ev": "https://www.bayern.co.jp/menu/cutcake/",
-  "q": "ョコレートケーキ。削ったチョコレートをたっぷりと飾り幸せな気分に。 特定原材料：小麦、卵、乳 価格はお問合せください。 お抹茶スフレ 定番お抹茶ケーキ。しっとりふわりとした抹茶のスフレ生地に、お抹茶のシャンティクリーム。 特定原材料：小麦、卵、乳 価格はお問合せください。 伝統のザッハトルテ 本場ウィ"
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of bf78ec20c8 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
  },
  "e2948c0158": {
   "d": "KEEP",
@@ -65335,12 +65332,9 @@
   "q": "リメイク。アプリコットとチョコレートガナッシュでより食べやすく仕上げました。 オペラ・テ・ヴェール 厳選した抹茶を使用したオペラです。濃厚な抹茶のクリームをお楽しみください。 ロッソ ベリーのピューレを使用したチョコムースの中に、チーズクリームが入った甘酸っぱいケーキです。 プリントルテ"
  },
  "566a8b0df3": {
-  "d": "KEEP",
-  "r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-  "at": "2026-11-19",
-  "rule": "R6",
-  "ev": "https://www.centneuf.jp/menu.html",
-  "q": "リメイク。アプリコットとチョコレートガナッシュでより食べやすく仕上げました。 オペラ・テ・ヴェール 厳選した抹茶を使用したオペラです。濃厚な抹茶のクリームをお楽しみください。 ロッソ ベリーのピューレを使用したチョコムースの中に、チーズクリームが入った甘酸っぱいケーキです。 プリントルテ"
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of f9b541e6fa (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
  },
  "d819113294": {
   "d": "KEEP",
@@ -65783,12 +65777,9 @@
   "q": "の香りをきかせたつくねにしました。甘辛のタレが食欲をそそります。青じその入った大根おろしと一緒にさっぱりと召し上がってください。 スイーツ『抹茶のかんてん～練乳がけ～』 ; 4月 季節のランチ 三元豚のミンチを春キャベツで巻きました。ボリュームも満足度もたっぷりです。ぷかぷかの季節のランチで春を感じてください。 3月"
  },
  "ad78295ae7": {
-  "d": "KEEP",
-  "r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-  "at": "2026-11-19",
-  "rule": "R6",
-  "ev": "http://pukapuka-pan.xsrv.jp/index.php?%E3%81%B7%E3%81%8B%E3%81%B7%E3%81%8B%E3%82%AB%E3%83%95%E3%82%A7",
-  "q": "の香りをきかせたつくねにしました。甘辛のタレが食欲をそそります。青じその入った大根おろしと一緒にさっぱりと召し上がってください。 スイーツ『抹茶のかんてん～練乳がけ～』 ; 4月 季節のランチ 三元豚のミンチを春キャベツで巻きました。ボリュームも満足度もたっぷりです。ぷかぷかの季節のランチで春を感じてください。 3月"
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of f293138fe8 (same name and street address; this copy's pin was further from the address)",
+  "at": "2026-11-30"
  },
  "d5056628b6": {
   "d": "KEEP",
@@ -67868,12 +67859,9 @@
   "q": "ルコール飲料 キリンビール（おつまみ付） 750円 デザート アイスクリーム (バニラ・イチゴ・抹茶) 750円 モカパフェ 1,000円 抹茶パフェ 1,000円 プリンアラモード 970円 あんみつ豆 850円 クリームあんみつ豆 900円 軽食 ミックスサンド （ハム&"
  },
  "c1e5b05752": {
-  "d": "KEEP",
-  "r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-  "at": "2026-11-19",
-  "rule": "R6",
-  "ev": "https://pastel-pudding.com/menu",
-  "q": "ざいます。予め最寄りの店舗にお問い合わせくださいませ。 ※一部価格の異なる店舗がございます。 480円（税込）445円（税別） なめらか宇治抹茶プリン レギュラー商品 なめらか宇治抹茶プリン 販売期間 2026/11/01～2027/01/31 まで 豊かな抹茶の香りをお楽しみいただけるよう軽い口当たりに仕上げたなめら"
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of d6b641b4cc (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
  },
  "d6b641b4cc": {
   "d": "KEEP",
@@ -68524,12 +68512,9 @@
   "q": "甘い香りと、さわやかテイストののワッフルです。 長崎産の〝さちのか苺〟使用 ストロベリー やっぱりみんな大好き、人気ベスト３のひとつです。 抹茶のコクが人気の〝和ワッフル〟 抹茶 人気の抹茶味はいかがですか。 爽やかで、程よい酸味が人気 ヨーグルト 爽やか系ワッフルの人気商品。 林檎の果肉がたっぷりの爽やか系 アップル"
  },
  "64621a608a": {
-  "d": "KEEP",
-  "r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-  "at": "2026-11-19",
-  "rule": "R6",
-  "ev": "https://www.kara.co.jp/menu/",
-  "q": "キ 山椒のホワイトチョコパウンドケーキ リエコーヒー からお取り寄せしたこだわりケーキ ニューヨークチーズケーキ チョコレートチーズケーキ 抹茶のシフォンケーキ ブルーベリーシフォンケーキ カラメルりんごのブラウニー レアチーズケーキのブルーベリー添え ブルーベリーマフィン ウオーターチョコレートケーキ セットドリンク"
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of fsq5322906 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
  },
  "fsq5322906": {
   "d": "KEEP",
@@ -76110,12 +76095,9 @@
   "q": null
  },
  "01759d15e1": {
-  "d": "KEEP",
-  "r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: ",
-  "at": "2026-11-19",
-  "rule": "R6",
-  "ev": null,
-  "q": null
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of fsq57fe24d (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
  },
  "0b91b2317b": {
   "d": "KEEP",
@@ -76605,12 +76587,9 @@
   "q": null
  },
  "3ea5257623": {
-  "d": "KEEP",
-  "r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: ",
-  "at": "2026-11-19",
-  "rule": "R6",
-  "ev": null,
-  "q": null
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 7664fa68ee (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
  },
  "7eec15ae9e": {
   "d": "KEEP",
@@ -77365,12 +77344,9 @@
   "q": null
  },
  "d6f4e6a3d8": {
-  "d": "KEEP",
-  "r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: ",
-  "at": "2026-11-19",
-  "rule": "R6",
-  "ev": null,
-  "q": null
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 7d193828f9 (same name and street address; this copy's pin was further from the address)",
+  "at": "2026-11-30"
  },
  "1103e5abe1": {
   "d": "KEEP",
@@ -79260,12 +79236,9 @@
   "q": null
  },
  "47da450424": {
-  "d": "KEEP",
-  "r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: ",
-  "at": "2026-11-19",
-  "rule": "R6",
-  "ev": null,
-  "q": null
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 0483dfc00e (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
  },
  "fsq4bfcb58": {
   "d": "KEEP",
@@ -79492,12 +79465,9 @@
   "q": null
  },
  "b4f7326e8e": {
-  "d": "KEEP",
-  "r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: ",
-  "at": "2026-11-19",
-  "rule": "R6",
-  "ev": null,
-  "q": null
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 35243b1e37 (same name and street address; this copy's pin was further from the address)",
+  "at": "2026-11-30"
  },
  "a91bcc74a3": {
   "d": "KEEP",
@@ -81165,6 +81135,266 @@
  "2d07f04c2a": {
   "d": "REMOVE",
   "r": "chain: The Tosti Club (32+ outlets); chain_brands.json",
+  "at": "2026-11-30"
+ },
+ "fsqb0bb05f": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 4aef20e885 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "991fc4a1b8": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of b85a526564 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "0a7ced3a70": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 8a681cc431 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "fsq5a46a69": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of acc0dd7d53 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "b9e7277bcb": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 1a49ac2cea (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "027eedf9b4": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of c9ec880543 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "2678ed348e": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 25420f85e7 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "3e04e47e31": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 332c6608f2 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "fsq6a1f4bb": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 7b5757f72e (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "97febd28c5": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 92074dfed8 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "ffbccf6615": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of f6c677ffa9 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "7171c5152e": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of bb84e44bba (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "428be86a6f": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 0841ac7ea9 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "86df5eb4a7": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 91e9964990 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "84fe356e77": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 57bccc3d74 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "f8ca5df621": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of fec6cd4dda (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "29d188eaa4": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 74c80ba71f (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "5b0d51331c": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of dd24add4a0 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "fsq6a74ce8": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of aa939b7d1c (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "e4f0325df7": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of c4ff6304e4 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "e8b8490b72": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 46bf232b24 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "b364566260": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 50bb0a1a7c (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "a4f71faecc": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 67b5604b28 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "12e8775657": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 3664b5ed0a (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "fe641e7f60": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 6bec0b47fa (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "75f3adb9b9": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 7d538c1bd0 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "e5ad631c44": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of b35e0fd761 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "ed898ec2b9": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of e469004ba1 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "55c38bc6f7": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 870a7befd0 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "a2a21ab793": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 8cfbd33572 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "0c5bfd55a8": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of ababd769df (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "6a5f84a060": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 1c2343f039 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "d20d14d1f9": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 282567deb5 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "d196c08602": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of fsq646bb68 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "02e792dad9": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 9b9fcc263a (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "fsq61a4d57": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 9f4b9e2eb5 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "fsq5508aa1": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of b586ee2b41 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "8a120f200b": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of e5fd253903 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "fsq6a023aa": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of db7e45757c (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "fsqf4d0624": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of f9e1413335 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "de0569852e": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of fsq5cb427a (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "fsq5dd44ca": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of b700c49b76 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "fsq5e2646a": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 800b63be7c (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "fsq663b874": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of fsq3766998 (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "f35bfcce3f": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of fsq4be0f2c (same name and street address; this copy's pin was off the address)",
+  "at": "2026-11-30"
+ },
+ "92dc9d337d": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 6113d1c1d9 (same name and street address; this copy's pin was further from the address)",
+  "at": "2026-11-30"
+ },
+ "2a2ae13eb2": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of fsq6a45cf6 (same name and street address; this copy's pin was further from the address)",
+  "at": "2026-11-30"
+ },
+ "643da132c5": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of e93b09124f (same name and street address; this copy's pin was further from the address)",
+  "at": "2026-11-30"
+ },
+ "fcbe0d476c": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of cf161c1b50 (same name and street address; this copy's pin was further from the address)",
+  "at": "2026-11-30"
+ },
+ "cb7f62ba34": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of eb2c668749 (same name and street address; this copy's pin was further from the address)",
+  "at": "2026-11-30"
+ },
+ "f938605ba3": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of c687548d55 (same name and street address; this copy's pin was further from the address)",
+  "at": "2026-11-30"
+ },
+ "fsq4cca37d": {
+  "d": "REMOVE",
+  "r": "pin audit 2026-11-30: duplicate of 80472d8f62 (same name and street address; this copy's pin was further from the address)",
   "at": "2026-11-30"
  }
 }
