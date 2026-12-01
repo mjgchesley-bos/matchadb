@@ -27433,9 +27433,9 @@
 "at": "2026-11-12"
 },
 "fsq64a0faa": {
-"d": "KEEP",
-"r": "name-only web check: Super Matcha Shinsegae Gangnam store, listed in the brand's own Instagram.",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "not on SUPER MATCHA's own store list for Korea (supermatcha.com/store: 8 stores, read 2026-12-01). A chain is listed as the brand lists it (owner 2026-12-01)",
+"at": "2026-12-01"
 },
 "fsq69996d2": {
 "d": "KEEP",
@@ -27443,9 +27443,9 @@
 "at": "2026-11-12"
 },
 "fsq650d129": {
-"d": "KEEP",
-"r": "name-only web check: Super Matcha Trade Center branch in Samseong; named in brand's own Instagram.",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "not on SUPER MATCHA's own store list for Korea (supermatcha.com/store: 8 stores, read 2026-12-01). A chain is listed as the brand lists it (owner 2026-12-01)",
+"at": "2026-12-01"
 },
 "fsq6a9d0b0": {
 "d": "REMOVE",
@@ -27498,9 +27498,9 @@
 "at": "2026-11-12"
 },
 "fsq62788a0": {
-"d": "KEEP",
-"r": "name-only web check: Super Matcha The Cafe in Hyundai Mokdong 6F food court; blog lists hours.",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "not on SUPER MATCHA's own store list for Korea (supermatcha.com/store: 8 stores, read 2026-12-01). A chain is listed as the brand lists it (owner 2026-12-01)",
+"at": "2026-12-01"
 },
 "fsq670c75f": {
 "d": "KEEP",
@@ -27538,19 +27538,19 @@
 "at": "2026-11-12"
 },
 "fsq63ec6fa": {
-"d": "KEEP",
-"r": "name-only web check: Blog reviews confirm matcha soft serve at Starfield Hanam 1F",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "duplicate of fsq63367fd: second record of Super Matcha Starfield Hanam at the same address",
+"at": "2026-12-01"
 },
 "fsq6186087": {
-"d": "KEEP",
-"r": "name-only web check: Super Matcha Dongtan at Lotte Dept Store B1, matcha drinks confirmed",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "not on SUPER MATCHA's own store list for Korea (supermatcha.com/store: 8 stores, read 2026-12-01). A chain is listed as the brand lists it (owner 2026-12-01)",
+"at": "2026-12-01"
 },
 "fsq62f1097": {
-"d": "KEEP",
-"r": "name-only web check: Same Super Matcha Dongtan Lotte B1 store, matcha latte confirmed",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "not on SUPER MATCHA's own store list for Korea (supermatcha.com/store: 8 stores, read 2026-12-01). A chain is listed as the brand lists it (owner 2026-12-01)",
+"at": "2026-12-01"
 },
 "fsq691ba19": {
 "d": "KEEP",
