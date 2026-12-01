@@ -361,6 +361,8 @@ export const ja: Partial<Record<Key, string>> = {
   "c.region.nz.ph": "例：オークランド、ウェリントン",
   "c.region.sea": "東南アジア",
   "c.region.sea.ph": "例：バンコク、シンガポール、バリ",
+  "c.region.hktw": "香港・台湾",
+  "c.region.hktw.ph": "例：セントラル、尖沙咀、台北",
   "c.cf.zip": "郵便番号または地名",
   "c.cf.searchLabel": "カフェ名・市区町村・郵便番号で検索",
   "c.cf.searchPh": "カフェ名、市区町村、郵便番号",

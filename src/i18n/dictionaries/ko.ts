@@ -361,6 +361,8 @@ export const ko: Partial<Record<Key, string>> = {
   "c.region.nz.ph": "예: 오클랜드 또는 웰링턴",
   "c.region.sea": "동남아시아",
   "c.region.sea.ph": "예: 방콕, 싱가포르, 발리",
+  "c.region.hktw": "홍콩·대만",
+  "c.region.hktw.ph": "예: 센트럴, 침사추이, 타이베이",
   "c.cf.zip": "우편번호 또는 도시",
   "c.cf.searchLabel": "카페 이름, 도시, 우편번호로 검색",
   "c.cf.searchPh": "카페 이름, 도시, 우편번호",

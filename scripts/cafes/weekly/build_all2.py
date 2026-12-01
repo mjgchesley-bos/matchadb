@@ -31,10 +31,11 @@ NAME_CATS = {None, "cafe", "coffee_shop", "tea_room", "bubble_tea_shop", "coffee
 
 CC3 = {"CA": "CAN", "JP": "JPN", "KR": "KOR", "AU": "AUS", "GB": "GBR", "IE": "IRL", "FR": "FRA", "DE": "DEU", "IT": "ITA", "ES": "ESP", "PT": "PRT", "NL": "NLD", "BE": "BEL",
        "LU": "LUX", "AT": "AUT", "CH": "CHE", "SE": "SWE", "NO": "NOR", "DK": "DNK", "FI": "FIN", "IS": "ISL", "PL": "POL", "CZ": "CZE", "SK": "SVK", "HU": "HUN",
-       "GR": "GRC", "RO": "ROU", "BG": "BGR", "HR": "HRV", "SI": "SVN", "NZ": "NZL", "TH": "THA", "SG": "SGP", "ID": "IDN", "MY": "MYS", "VN": "VNM", "PH": "PHL", "KH": "KHM", "MM": "MMR", "LA": "LAO", "BN": "BRN", "TL": "TLS", "EE": "EST", "LV": "LVA", "LT": "LTU", "MT": "MLT", "CY": "CYP"}
+       "GR": "GRC", "RO": "ROU", "BG": "BGR", "HR": "HRV", "SI": "SVN", "NZ": "NZL", "TH": "THA", "SG": "SGP", "ID": "IDN", "MY": "MYS", "VN": "VNM", "PH": "PHL", "KH": "KHM", "MM": "MMR", "LA": "LAO", "BN": "BRN", "TL": "TLS", "HK": "HKG", "TW": "TWN", "EE": "EST", "LV": "LVA", "LT": "LTU", "MT": "MLT", "CY": "CYP"}
 EU = {"GB", "IE", "FR", "DE", "IT", "ES", "PT", "NL", "BE", "LU", "AT", "CH", "SE", "NO", "DK", "FI", "IS", "PL", "CZ", "SK", "HU", "GR", "RO", "BG", "HR", "SI", "EE", "LV", "LT", "MT", "CY"}
 
 SEA = {"TH", "SG", "ID", "MY", "VN", "PH", "KH", "MM", "LA", "BN", "TL"}
+HKTW = {"HK", "TW"}      # Hong Kong & Taiwan: allowlist region like SEA (2026-12-01), only outlets added from a brand's own store list
 
 def region_of(cc):
     if cc == "US": return "us"
@@ -43,6 +44,7 @@ def region_of(cc):
     if cc == "KR": return "kr"
     if cc == "AU": return "au"
     if cc == "NZ": return "nz"
+    if cc in HKTW: return "hktw"
     if cc in SEA: return "sea"   # Southeast Asia: listed only as reviewed leads (allowlist region, LESSONS 2026-12-01)
     return "eu" if cc in EU else None
 
@@ -243,6 +245,7 @@ for (id_, name, cat, cc, address, city, state, zip_, lat, lng, website, phone, c
     if lat is None or lng is None: continue
     if cc == "US" and not state: continue
     if cc == "US" and re.match(r"(?i)US-[A-Z]{2}$", state.strip()): state = state.strip()[3:]      # place data refreshed 2026-11-29 writes regions as "US-CA": without this every state file splits in two (LESSONS 2026-11-30)
+    if cc in HKTW: stats["hktw_not_allowlisted"] += 1; continue      # Hong Kong & Taiwan: allowlist region, only outlets from a brand's own store list (2026-12-01)
     if cc in SEA: stats["sea_not_allowlisted"] += 1; continue      # Southeast Asia is an allowlist region: only reviewed leads are listed, never raw place rows (LESSONS 2026-11-30)
     if region_of(cc) is None: continue
     if conf is not None and conf < 0.3: continue
@@ -588,7 +591,7 @@ for k, cs in files.items():
 slims = {}
 for c in cafes:
     slims.setdefault(region_of(c["cc"]), []).append([c["id"], c["name"], c["address"], c["city"], c["state"], c["zip"], c["lat"], c["lng"], 2 if c.get("via") == "name" else (3 if c.get("via") == "reported" else (4 if c.get("via") == "owner" else (1 if c["focus"] else 0))), c["cc"]])
-for reg in ("us", "ca", "eu", "jp", "kr", "au", "nz", "sea"):
+for reg in ("us", "ca", "eu", "jp", "kr", "au", "nz", "sea", "hktw"):
     json.dump(slims.get(reg, []), open(os.path.join(SLIM_DIR, f"cafes-slim-{reg}.json"), "w", encoding="utf8"), separators=(",", ":"), ensure_ascii=False)
 
 print(stats); print(f"hosts crawled {crawled}; cafés with matcha on their own site: {len(cafes)} (matcha-focused {sum(c['focus'] for c in cafes)})")
@@ -596,4 +599,4 @@ print("by region", {k: len(v) for k, v in slims.items()})
 print("by country", Counter(c["cc"] for c in cafes).most_common(14))
 print("evidence strength", Counter(max((e["st"] for e in c["ev"]), default=0) for c in cafes))
 print("files", len(files), "full KB", sum(os.path.getsize(os.path.join(OUT_DIR, f)) for f in os.listdir(OUT_DIR)) // 1024,
-      "slim KB", {k: os.path.getsize(os.path.join(SLIM_DIR, f"cafes-slim-{k}.json")) // 1024 for k in ("us", "ca", "eu", "jp", "kr", "au", "nz", "sea")})
+      "slim KB", {k: os.path.getsize(os.path.join(SLIM_DIR, f"cafes-slim-{k}.json")) // 1024 for k in ("us", "ca", "eu", "jp", "kr", "au", "nz", "sea", "hktw")})

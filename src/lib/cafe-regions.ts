@@ -1,7 +1,7 @@
 // The parts of the world the café finder covers. Each region has its own map list
 // (public/data/cafes-slim-{key}.json), so visitors only download the part they look at.
 
-export type RegionKey = "us" | "ca" | "eu" | "jp" | "kr" | "au" | "nz" | "sea";
+export type RegionKey = "us" | "ca" | "eu" | "jp" | "kr" | "au" | "nz" | "sea" | "hktw";
 
 export type Region = {
   key: RegionKey;
@@ -27,6 +27,7 @@ export const REGIONS: Region[] = [
   { key: "au", label: "Australia", countries: ["au"], bounds: [[112, -44.5], [154.5, -10]], unit: "km", placeholder: "e.g. Sydney or 3000" },
   { key: "nz", label: "New Zealand", countries: ["nz"], bounds: [[166, -47.5], [178.7, -34]], unit: "km", placeholder: "e.g. Auckland or Wellington" },
   { key: "sea", label: "Southeast Asia", countries: SOUTHEAST_ASIA, bounds: [[92, -11], [141, 28.5]], unit: "km", placeholder: "e.g. Bangkok, Singapore or Bali" },
+  { key: "hktw", label: "Hong Kong & Taiwan", countries: ["hk", "tw"], bounds: [[113.8, 21.8], [122.1, 25.4]], unit: "km", placeholder: "e.g. Central, Tsim Sha Tsui or Taipei" },
 ];
 
 export const regionByKey = (k: string | undefined | null): Region => REGIONS.find((r) => r.key === k) ?? REGIONS[0];
@@ -49,5 +50,6 @@ export function regionFromTimeZone(tz: string | undefined | null): RegionKey | n
   if (/^Australia\//.test(z)) return "au";
   if (/^Pacific\/(Auckland|Chatham)$/.test(z)) return "nz";
   if (/^Asia\/(Bangkok|Singapore|Jakarta|Pontianak|Makassar|Jayapura|Kuala_Lumpur|Kuching|Ho_Chi_Minh|Saigon|Manila|Phnom_Penh|Vientiane|Yangon|Rangoon|Brunei|Dili)$/.test(z)) return "sea";
+  if (z === "Asia/Hong_Kong" || z === "Asia/Taipei") return "hktw";
   return null;
 }
