@@ -107,7 +107,18 @@ export const TYPE_LABELS: Record<ProductType, string> = {
   culinary: "Culinary & latte grade",
   organic: "Organic-certified",
 };
-export type SupplierView = Supplier & { regions: string[]; types: ProductType[] };
+// samples / pricesListed / lowMin are read from what the supplier itself states (its facts, profile and catalogue), never guessed.
+export type SupplierView = Supplier & { regions: string[]; types: ProductType[]; samples: boolean; pricesListed: boolean; lowMin: boolean };
+
+const MONEY = /[$€£¥]\s?\d|\d\s?(?:USD|EUR|GBP|JPY)\b/;
+/** What a buyer can find out before writing to the supplier, from the supplier's own statements. */
+export function buyerFlags(s: Supplier): { samples: boolean; pricesListed: boolean; lowMin: boolean } {
+  const said = [...s.facts, s.summary, s.profile?.samples ?? "", s.profile?.minimumOrder ?? "", s.profile?.pricing ?? ""];
+  const samples = said.some((x) => /\bsamples?\b/i.test(x) && !/\bno samples?\b|does not (?:offer|send|provide) samples|samples? (?:are|is) not/i.test(x));
+  const pricesListed = (s.catalog ?? []).some((i) => !!i.price && MONEY.test(i.price));
+  const lowMin = said.some((x) => /\bno minimum|without a minimum|no MOQ|minimums? (?:is|are) (?:low|small)|low minimums?|accessible for small|from (?:1|one) (?:case|bag|kg|kilo|unit|tin|pouch)\b/i.test(x));
+  return { samples, pricesListed, lowMin };
+}
 
 export const supplierBySlug = (slug: string): Supplier | undefined => SUPPLIERS.find((s) => s.slug === slug) ?? (slug === DEMO_SUPPLIER_SLUG ? DEMO_SUPPLIER : undefined);   // the staff demo supplier is reachable by address only
 export const suppliersForBrand = (brand: string): Supplier[] => SUPPLIERS.filter((s) => s.brands.includes(brand));

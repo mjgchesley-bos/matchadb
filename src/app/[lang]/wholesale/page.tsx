@@ -4,7 +4,7 @@ import { WholesaleDirectory } from "@/components/WholesaleDirectory";
 import { getBrandFacets } from "@/lib/db";
 import { REGION_CONTENT } from "@/lib/region-content";
 import { CONTACT_EMAIL, SITE_URL } from "@/lib/site";
-import { SUPPLIERS, type ProductType, type SupplierView } from "@/lib/suppliers";
+import { SUPPLIERS, buyerFlags, type ProductType, type SupplierView } from "@/lib/suppliers";
 import { langOf } from "@/i18n/params";
 import { isLocale, type Locale } from "@/i18n/config";
 import { getT } from "@/i18n/server";
@@ -53,7 +53,7 @@ export default async function WholesalePage({ params }: { params: Promise<{ lang
       if (/culinary|latte/i.test(text)) types.add("culinary");
       if (/organic/i.test(text)) types.add("organic");
     }
-    return { ...s, regions: [...regions], types: [...types] };
+    return { ...s, regions: [...regions], types: [...types], ...buyerFlags(s) };
   });
   const brandCount = new Set(SUPPLIERS.flatMap((s) => s.brands)).size;
   const fromBrands = SUPPLIERS.filter((s) => s.brands.length > 0).length;
