@@ -52,7 +52,7 @@ export function HeaderAccount() {
       <button
         type="button"
         onClick={() => signIn()}
-        className="inline-flex items-center rounded-full border border-paper/70 px-3.5 sm:px-5 py-2 sm:py-2.5 text-sm font-medium tracking-wide text-paper transition-all hover:bg-paper hover:text-ink"
+        className="inline-flex items-center rounded-md bg-paper px-4 sm:px-5 py-2 sm:py-2.5 text-[0.95rem] sm:text-base font-semibold text-forest transition-colors hover:bg-paper-raised"
       >
         {t("c.account.signIn")}
       </button>
@@ -70,7 +70,7 @@ export function HeaderAccount() {
         aria-label={t("c.account.yours")}
         aria-haspopup="menu"
         aria-expanded={open}
-        className="inline-flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-paper text-sm font-semibold text-ink transition-all hover:-translate-y-0.5 hover:shadow-md"
+        className="inline-flex h-9 w-9 sm:h-10 sm:w-10 items-center justify-center rounded-full bg-paper text-sm font-semibold text-forest transition-colors hover:bg-paper-raised"
       >
         {avatar.key || avatar.path ? <Avatar avatar={avatar.key} photoPath={avatar.path} name={displayName} size={36} /> : initial}
       </button>

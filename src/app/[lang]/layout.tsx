@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Fraunces, Manrope, Geist_Mono } from "next/font/google";
+import { Fraunces, Manrope, Geist_Mono, Inter } from "next/font/google";
 import Link from "@/i18n/Link";
 import Script from "next/script";
 import { GoogleAnalyticsPageView } from "./google-analytics-pageview";
@@ -29,6 +29,11 @@ const fraunces = Fraunces({
 
 const manrope = Manrope({
   variable: "--font-manrope",
+  subsets: ["latin", "latin-ext"],
+});
+
+const inter = Inter({
+  variable: "--font-inter",
   subsets: ["latin", "latin-ext"],
 });
 
@@ -83,7 +88,7 @@ export default async function RootLayout({
   return (
     <html
       lang={HTML_LANG[lang]}
-      className={`${fraunces.variable} ${manrope.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${fraunces.variable} ${manrope.variable} ${geistMono.variable} ${inter.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         <Script
@@ -120,41 +125,41 @@ export default async function RootLayout({
         <AuthProvider>
         <CompareProvider>
         <header className="sticky top-0 z-30 bg-matcha">
-          <div className="w-full px-4 sm:px-6 py-4 flex flex-wrap items-center gap-x-4 lg:gap-x-8 gap-y-3">
+          <div className="mx-auto w-full max-w-[90rem] px-4 sm:px-6 py-4 sm:py-5 flex flex-wrap items-center gap-x-4 lg:gap-x-12 gap-y-2">
             <Link href="/" className="flex items-baseline group">
-              <span className="font-display text-[1.4rem] font-semibold tracking-tight text-paper">MatchaDB</span>
-              <span className="h-1.5 w-1.5 rounded-full bg-paper ml-0.5 mb-0.5 transition-transform group-hover:scale-125" />
+              <span className="font-display text-[1.6rem] sm:text-[1.75rem] font-semibold tracking-tight text-paper">MatchaDB</span>
+              <span className="h-1.5 w-1.5 rounded-full bg-paper ml-0.5 mb-0.5" />
             </Link>
             {/* Sign in and the menu sit together in the far top-right corner at every screen size. The language list lives in the footer. */}
             <div className="order-2 ml-auto flex items-center gap-2 lg:order-3 lg:shrink-0">
               <HeaderAccount />
               <HeaderMenu />
             </div>
-            <nav className="order-3 flex w-full flex-wrap items-center gap-2 sm:gap-3 xl:gap-4 text-[0.9rem] lg:order-2 lg:w-auto lg:min-w-0 lg:flex-1 lg:justify-start">
+            <nav className="order-3 flex w-full flex-wrap items-center gap-x-5 gap-y-1 sm:gap-x-8 text-base lg:order-2 lg:w-auto lg:min-w-0 lg:flex-1 lg:justify-start">
               <Link
                 href="/matcha-map"
-                className="inline-flex items-center rounded-full bg-paper text-ink px-4 sm:px-5 xl:px-6 py-2 sm:py-2.5 text-sm font-medium tracking-wide transition-all hover:-translate-y-0.5 hover:shadow-md"
+                className="inline-flex items-center py-2 text-base sm:text-[1.0625rem] font-medium text-paper decoration-2 underline-offset-8 hover:underline focus-visible:underline"
               >
                 <span className="sm:hidden">{t("nav.cafes.short")}</span>
                 <span className="hidden sm:inline">{t("nav.cafes.long")}</span>
               </Link>
               <Link
                 href="/review"
-                className="inline-flex items-center rounded-full bg-paper text-ink px-4 sm:px-5 xl:px-6 py-2 sm:py-2.5 text-sm font-medium tracking-wide transition-all hover:-translate-y-0.5 hover:shadow-md"
+                className="inline-flex items-center py-2 text-base sm:text-[1.0625rem] font-medium text-paper decoration-2 underline-offset-8 hover:underline focus-visible:underline"
               >
                 <span className="sm:hidden">{t("nav.review.short")}</span>
                 <span className="hidden sm:inline">{t("nav.review.long")}</span>
               </Link>
               <Link
                 href="/browse"
-                className="inline-flex items-center rounded-full bg-paper text-ink px-4 sm:px-5 xl:px-6 py-2 sm:py-2.5 text-sm font-medium tracking-wide transition-all hover:-translate-y-0.5 hover:shadow-md"
+                className="inline-flex items-center py-2 text-base sm:text-[1.0625rem] font-medium text-paper decoration-2 underline-offset-8 hover:underline focus-visible:underline"
               >
                 <span className="sm:hidden">{t("nav.search.short")}</span>
                 <span className="hidden sm:inline">{t("nav.search.long")}</span>
               </Link>
               <Link
                 href="/wholesale"
-                className="inline-flex items-center rounded-full bg-paper text-ink px-4 sm:px-5 xl:px-6 py-2 sm:py-2.5 text-sm font-medium tracking-wide transition-all hover:-translate-y-0.5 hover:shadow-md"
+                className="inline-flex items-center py-2 text-base sm:text-[1.0625rem] font-medium text-paper decoration-2 underline-offset-8 hover:underline focus-visible:underline"
               >
                 <span className="sm:hidden">{t("nav.wholesale.short")}</span>
                 <span className="hidden sm:inline">{t("nav.wholesale.long")}</span>
