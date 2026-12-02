@@ -5,7 +5,7 @@ Reads each listing's own site (home page plus contact / visit / hours / location
 listing's facts appear there. Writes data/verified-facts.json = {café id: {"h": [phone hashes], "o": hours shown, "x": description shown,
 "s": [social networks linked], "d": date}}; the site shows only those. Polite: honest user agent, robots.txt honoured, 1.5 s between requests to one
 site, 403/429 ends that site. Resumable.
-usage: python verify_facts.py [--data DIR] [--workers 12] [--max-age 42] [--sample N]
+usage: python verify_facts.py [--data DIR] [--workers 12] [--max-age 60] [--sample N]
 """
 import argparse, collections, concurrent.futures as cf, datetime, glob, html, json, os, random, re, sys, threading, time, unicodedata
 import urllib.error, urllib.parse, urllib.request
@@ -142,7 +142,7 @@ def save(results):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--data", default=f"{REPO}/data/cafes"); ap.add_argument("--workers", type=int, default=12); ap.add_argument("--max-age", type=int, default=42); ap.add_argument("--sample", type=int, default=0)
+    ap.add_argument("--data", default=f"{REPO}/data/cafes"); ap.add_argument("--workers", type=int, default=12); ap.add_argument("--max-age", type=int, default=60); ap.add_argument("--sample", type=int, default=0)
     a = ap.parse_args()
     extras = json.load(open(f"{REPO}/data/cafe-extras.json", encoding="utf-8"))
     results = {}
