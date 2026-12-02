@@ -136,8 +136,11 @@ ROTATE_WEEKS = {**{c: 6 for c in ("cafe", "coffee_shop", "tea_room", "bubble_tea
                                   "hong_kong_style_cafe", "cat_cafe", "dog_cafe", None)},      # cafés, tea and drink places: the likely ones
                 **{c: 26 for c in ("bakery", "ice_cream_shop", "gelato_shop", "donut_shop", "creperie", "bagel_shop", "breakfast_and_brunch_restaurant",
                                    "vegan_restaurant", "health_food_restaurant")},            # food places that sometimes add a matcha drink: twice a year
-                "japanese_restaurant": 52}                                                    # once a year; every other kind (sandwich shops, food trucks, chocolatiers ...) is not re-read
-HOST_CAT = {}
+                "japanese_restaurant": 26}                                                    # outside Japan: twice a year; every other kind (sandwich shops, food trucks, chocolatiers ...) is not re-read
+# In Japan "Japanese restaurant" is simply a restaurant (sushi, ramen, izakaya: 87% of the place data's rows of this kind are in Japan), so there
+# it is read once a year; abroad a Japanese restaurant is a likelier place for a matcha drink (owner question, 2026-12-01).
+JP_RESTAURANT_WEEKS = 52
+HOST_CAT, HOST_JP = {}, set()
 
 def place_hosts():
     import duckdb
@@ -147,10 +150,13 @@ def place_hosts():
     for pq in ("us_cafes", "intl_cafes", "ext_cands", "fsq_cands", "fsq_all_cands", "au_cafes", "au_ext", "fsq_au_cafes", "nz_cafes", "nz_ext", "fsq_nz_cafes"):
         p = f"{WORK}/{pq}.parquet"
         if not os.path.exists(p): continue
-        for (w, c) in con.execute(f"select website, cat from '{p}' where website is not null").fetchall():
+        _cols = [x[0] for x in con.execute(f"describe select * from '{p}'").fetchall()]
+        _cc = "cc" if "cc" in _cols else "''"
+        for (w, c, cc) in con.execute(f"select website, cat, {_cc} from '{p}' where website is not null").fetchall():
             h = host_of(w)
             if not h or AGG.search(h): continue
             cnt[h] += 1; cats[h][c] += 1
+            if cc == "JP": HOST_JP.add(h)
             urls.setdefault(h, w if re.match(r"https?://", w) else "http://" + w)
     HOST_CAT.update({h: c.most_common(1)[0][0] for h, c in cats.items()})
     return {h: u for h, u in urls.items() if cnt[h] < 25}      # a site shared by 25+ places is a chain: not listed
@@ -172,6 +178,7 @@ def pick_hosts(max_hosts):
         s = best.get(h)
         fails = state.get(h, {}).get("fails", 0)
         cyc = ROTATE_WEEKS.get(HOST_CAT.get(h), 0)
+        if HOST_CAT.get(h) == "japanese_restaurant" and h in HOST_JP: cyc = JP_RESTAURANT_WEEKS
         slice6 = bool(cyc) and zlib.crc32(h.encode()) % cyc == WEEK % cyc      # its turn in its own cycle (6, 26 or 52 weeks; 0 = not re-read)
         slice8 = zlib.crc32(h.encode()) % 8 == WEEK % 8
         if fails >= MAX_FAILS:
