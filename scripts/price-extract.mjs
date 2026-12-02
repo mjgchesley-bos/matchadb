@@ -61,6 +61,23 @@ function isPerUnitRateWeight(text, matchStartIndex) {
   return PER_UNIT_RATE_BEHIND_RE.test(text.slice(Math.max(0, matchStartIndex - 6), matchStartIndex));
 }
 
+// A multipack states its size as a multiplication: "10 x 2g", "2 x 30g", "250g x 4 bags", "1kg (100g x 10 bags)".
+// The price is for all the units together, so the size is the product, never one unit's weight
+// (Ippodo "Matcha To-Go Packets (10 x 2g)" was stored as 2 g and showed $345 per 30 g; found 2026-12-01).
+// Returns total grams, or null when the label has no such multiplication.
+const MULTI_COUNT_FIRST_RE = /(\d+)\s*[x×]\s*(\d+(?:\.\d+)?)\s*(kg|g)\b/i;
+const MULTI_WEIGHT_FIRST_RE = /(\d+(?:\.\d+)?)\s*(kg|g)\s*[x×]\s*(\d+)\b/i;
+export function multipackGrams(label) {
+  const text = label || "";
+  let m = MULTI_COUNT_FIRST_RE.exec(text);
+  let count, weight, unit;
+  if (m) [count, weight, unit] = [parseInt(m[1], 10), parseFloat(m[2]), m[3]];
+  else if ((m = MULTI_WEIGHT_FIRST_RE.exec(text))) [weight, unit, count] = [parseFloat(m[1]), m[2], parseInt(m[3], 10)];
+  else return null;
+  if (!(count > 0) || !(weight > 0)) return null;
+  return Math.round(count * weight * (unit.toLowerCase() === "kg" ? 1000 : 1) * 1000) / 1000;
+}
+
 export function findWeights(text) {
   const out = [];
   let m;

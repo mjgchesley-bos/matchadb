@@ -19,7 +19,7 @@ import initSqlJs from "sql.js";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { findWeights } from "./price-extract.mjs";
+import { findWeights, multipackGrams } from "./price-extract.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DB_PATH = path.join(__dirname, "..", "data", "matcha.db");
@@ -174,6 +174,8 @@ function packMultiplier(label) {
 }
 
 function gramsFromLabel(label) {
+  const multi = multipackGrams(label); // "10 x 2g" is 20 g, not 2 g
+  if (multi != null) return multi;
   const weights = findWeights(label);
   if (weights.length === 0) return null;
   const native = weights.find((w) => w.isNativeGram);

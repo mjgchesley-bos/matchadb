@@ -3807,7 +3807,7 @@
     "variants": [
       {
         "label": "Matcha To-Go Packets (10 × 2g)",
-        "grams": 2,
+        "grams": 20,
         "priceNative": 23,
         "currency": "USD"
       }
@@ -8348,13 +8348,13 @@
       },
       {
         "label": "2 x 30g",
-        "grams": 30,
+        "grams": 60,
         "priceNative": 69,
         "currency": "USD"
       },
       {
         "label": "3 x 30g",
-        "grams": 30,
+        "grams": 90,
         "priceNative": 98,
         "currency": "USD"
       }
@@ -9035,13 +9035,13 @@
       },
       {
         "label": "2 x 100g Tins",
-        "grams": 100,
+        "grams": 200,
         "priceNative": 64.86,
         "currency": "USD"
       },
       {
         "label": "3 x 100g Tins",
-        "grams": 100,
+        "grams": 300,
         "priceNative": 92.64,
         "currency": "USD"
       }
@@ -9087,7 +9087,7 @@
       },
       {
         "label": "2 x 100g Tins",
-        "grams": 100,
+        "grams": 200,
         "priceNative": 35.2,
         "currency": "USD"
       }
@@ -9110,13 +9110,13 @@
       },
       {
         "label": "2 x 100g Tins",
-        "grams": 100,
+        "grams": 200,
         "priceNative": 69.56,
         "currency": "USD"
       },
       {
         "label": "3 x 100g Tins",
-        "grams": 100,
+        "grams": 300,
         "priceNative": 97.76,
         "currency": "USD"
       },
@@ -10103,7 +10103,7 @@
     "variants": [
       {
         "label": "Yame Single-Cultivar Matcha Set (4x20g)",
-        "grams": 20,
+        "grams": 80,
         "priceNative": 85,
         "currency": "USD"
       }
@@ -10709,7 +10709,7 @@
     "variants": [
       {
         "label": "Drinking Matcha Sampler Set (3 x 5g)",
-        "grams": 5,
+        "grams": 15,
         "priceNative": 2000,
         "currency": "JPY"
       }
@@ -11867,7 +11867,7 @@
       },
       {
         "label": "1kg / 2.2 lbs (250g x 4 bags)",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 1278.36,
         "currency": "USD"
       }
@@ -11902,7 +11902,7 @@
       },
       {
         "label": "MULTIPACK 1kg (250g x 4 resealable bags) / 2.2 lbs",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 1086.61,
         "currency": "USD"
       }
@@ -11994,7 +11994,7 @@
       },
       {
         "label": "MULTIPACK 1kg (250g x 4 bags) / 2.2 lbs / Please inquire for production",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 1214.45,
         "currency": "USD"
       }
@@ -18173,7 +18173,7 @@
       },
       {
         "label": "30g x 5 SET",
-        "grams": 30,
+        "grams": 150,
         "priceNative": 130,
         "currency": "USD"
       }
@@ -18345,13 +18345,13 @@
       },
       {
         "label": "30g x 3 SET",
-        "grams": 30,
+        "grams": 90,
         "priceNative": 50,
         "currency": "USD"
       },
       {
         "label": "30g x 10 SET",
-        "grams": 30,
+        "grams": 300,
         "priceNative": 175,
         "currency": "USD"
       },
@@ -18444,7 +18444,7 @@
       },
       {
         "label": "30gx3 SET",
-        "grams": null,
+        "grams": 90,
         "priceNative": 74,
         "currency": "USD"
       },
@@ -18456,7 +18456,7 @@
       },
       {
         "label": "100gx2 SET",
-        "grams": null,
+        "grams": 200,
         "priceNative": 90,
         "currency": "USD"
       },
@@ -18669,7 +18669,7 @@
       },
       {
         "label": "1kg (100g x 10 bags) / 3.5 oz / Grinding on demand / Resealable stand bag",
-        "grams": 100,
+        "grams": 1000,
         "priceNative": 1463.73,
         "currency": "USD"
       },
@@ -18704,7 +18704,7 @@
       },
       {
         "label": "MULTIPACK - 1kg (100g x 10 bags) / 3.5 oz / Grinding: On demand / Resealable stand bag",
-        "grams": 100,
+        "grams": 1000,
         "priceNative": 1719.4,
         "currency": "USD"
       },
@@ -18769,7 +18769,7 @@
       },
       {
         "label": "MULTIPACK of Resealable bags - 1kg (100g x 10 / 2.2 lbs)",
-        "grams": 100,
+        "grams": 1000,
         "priceNative": 1329.5,
         "currency": "USD"
       }
@@ -18792,7 +18792,7 @@
       },
       {
         "label": "MULTIPACK 1kg (100g x 10 bags) / 2.2 lbs / Lead time: 2-3 months if not in stock",
-        "grams": 100,
+        "grams": 1000,
         "priceNative": 607.22,
         "currency": "USD"
       },
@@ -18845,7 +18845,7 @@
       },
       {
         "label": "MULTIPACK - 1kg (100g x 10 resealable bags) / 2.2 lbs /",
-        "grams": 100,
+        "grams": 1000,
         "priceNative": 1975.07,
         "currency": "USD"
       },
@@ -18886,7 +18886,7 @@
       },
       {
         "label": "MULTIPACK - 1kg (100g x 10 bags) / 3.5 oz / Grinding on demand / Resealable stand bag",
-        "grams": 100,
+        "grams": 1000,
         "priceNative": 1029.08,
         "currency": "USD"
       }
@@ -18980,7 +18980,7 @@
       },
       {
         "label": "MULTIPACK of Resealable bags - 1kg (100g x 10 / 2.2 lbs)",
-        "grams": 100,
+        "grams": 1000,
         "priceNative": 1457.33,
         "currency": "USD"
       }
@@ -19153,7 +19153,7 @@
       },
       {
         "label": "1kg (250g x 4 bulk bags) / 2.2 lbs / Custom labeling by Yunomi.life (not certified organic)",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 281.24,
         "currency": "USD"
       },
@@ -19188,13 +19188,13 @@
       },
       {
         "label": "1kg (250g x 4 resealable bags) / 2.2 lbs / Customizable / Request production on demand",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 249.28,
         "currency": "USD"
       },
       {
         "label": "MULTIPACK 3kg (30g x 100 pull-top cans) / 6.6 lbs / Customizable / Request production on demand",
-        "grams": 30,
+        "grams": 3000,
         "priceNative": 1406.2,
         "currency": "USD"
       }
@@ -19229,7 +19229,7 @@
       },
       {
         "label": "MULTIPACK 5kg (500g x 10 bags) / 11 lbs / bulk bag (non-resealable)",
-        "grams": 500,
+        "grams": 5000,
         "priceNative": 2237.14,
         "currency": "USD"
       },
@@ -19311,7 +19311,7 @@
       },
       {
         "label": "MULTIPACK 5kg (500g x 10 bags) / 11 lbs / bulk bag (non-resealable)",
-        "grams": 500,
+        "grams": 5000,
         "priceNative": 1661.87,
         "currency": "USD"
       },
@@ -19387,7 +19387,7 @@
       },
       {
         "label": "MULTIPACK 5kg (500g x 10 bags) / 11 lbs / bulk bag (non-resealable)",
-        "grams": 500,
+        "grams": 5000,
         "priceNative": 1597.95,
         "currency": "USD"
       },
@@ -19428,7 +19428,7 @@
       },
       {
         "label": "MULTIPACK 1kg (250g x 4 bags) / 2.2 lbs / Resealable bag",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 664.75,
         "currency": "USD"
       },
@@ -19469,13 +19469,13 @@
       },
       {
         "label": "MULTIPACK 1kg (250g x 4 bags) / 2.2 lbs / Resealable bag",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 370.73,
         "currency": "USD"
       },
       {
         "label": "MULTIPACK 10kg (250g x 40 bags) / 22 lbs / Resealable bag",
-        "grams": 250,
+        "grams": 10000,
         "priceNative": 3323.75,
         "currency": "USD"
       },
@@ -19516,7 +19516,7 @@
       },
       {
         "label": "1kg (250g x 4 bags) / 2.2 lbs / Silver Stand-up Resealable Bag",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 236.5,
         "currency": "USD"
       },
@@ -19557,7 +19557,7 @@
       },
       {
         "label": "1kg (250g x 4 bags) / 2.2 lbs / Silver Stand-up Resealable Bag",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 290.83,
         "currency": "USD"
       },
@@ -19616,7 +19616,7 @@
       },
       {
         "label": "1kg (250g x 4 bags) / 2.2 lbs / Bulk bag",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 421.86,
         "currency": "USD"
       }
@@ -19651,7 +19651,7 @@
       },
       {
         "label": "MULTIPACK 1kg (100g x 10 generic refill bags) / 2.2 lbs",
-        "grams": 100,
+        "grams": 1000,
         "priceNative": 543.3,
         "currency": "USD"
       },
@@ -19669,13 +19669,13 @@
       },
       {
         "label": "MULTIPACK 1.5kg (30g x 50 generic refill bags) / 3.3 lbs",
-        "grams": 30,
+        "grams": 1500,
         "priceNative": 1080.22,
         "currency": "USD"
       },
       {
         "label": "MULTIPACK 5kg (500g x 10 generic refill bags) / 11 lbs",
-        "grams": 500,
+        "grams": 5000,
         "priceNative": 2364.97,
         "currency": "USD"
       }
@@ -19704,7 +19704,7 @@
       },
       {
         "label": "MULTIPACK 1.5kg (30g x 50 refill bags ) / 3.3 lbs",
-        "grams": 30,
+        "grams": 1500,
         "priceNative": 1102.59,
         "currency": "USD"
       },
@@ -19830,7 +19830,7 @@
       },
       {
         "label": "MULTIPACK (30g x 10 refill bags) / 10.6 oz / Bulk bag",
-        "grams": 30,
+        "grams": 300,
         "priceNative": 268.46,
         "currency": "USD"
       },
@@ -19848,13 +19848,13 @@
       },
       {
         "label": "MULTIPACK 1kg (250g x 4 resealable bags) / 8.8 oz",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 767.02,
         "currency": "USD"
       },
       {
         "label": "MULTIPACK 5kg (250g x 20 resealable bags) / 11 lbs",
-        "grams": 250,
+        "grams": 5000,
         "priceNative": 3451.58,
         "currency": "USD"
       },
@@ -19895,13 +19895,13 @@
       },
       {
         "label": "MULTIPACK 1.5kg (30g x 50 refill bags) / 3.3 lbs",
-        "grams": 30,
+        "grams": 1500,
         "priceNative": 767.02,
         "currency": "USD"
       },
       {
         "label": "MULTIPACK 5kg (500g x 10 bags) / 11 lbs / bulk bag (non-resealable)",
-        "grams": 500,
+        "grams": 5000,
         "priceNative": 2301.06,
         "currency": "USD"
       }
@@ -19936,13 +19936,13 @@
       },
       {
         "label": "MULTIPACK 1.5kg (30g x 50 refill bags) / 3.3 lbs",
-        "grams": 30,
+        "grams": 1500,
         "priceNative": 958.77,
         "currency": "USD"
       },
       {
         "label": "MULTIPACK 5kg (500g x 10 bags) / 11 lbs / bulk bag (non-resealable)",
-        "grams": 500,
+        "grams": 5000,
         "priceNative": 2876.32,
         "currency": "USD"
       }
@@ -19965,7 +19965,7 @@
       },
       {
         "label": "MULTIPACK (30g x 10 refill bags) / 10.6 oz / Bulk bag",
-        "grams": 30,
+        "grams": 300,
         "priceNative": 319.59,
         "currency": "USD"
       },
@@ -19977,7 +19977,7 @@
       },
       {
         "label": "MULTIPACK 1kg (250g x 4 resealable bags) / 8.8 oz",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 894.85,
         "currency": "USD"
       },
@@ -20209,19 +20209,19 @@
       },
       {
         "label": "MULTIPACK 1kg (250g x 4 Resealable bags) / 2.2 lbs",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 575.26,
         "currency": "USD"
       },
       {
         "label": "MULTIPACK 1.5kg (30g x 50 refill bags) / 3.3 lbs",
-        "grams": 30,
+        "grams": 1500,
         "priceNative": 862.9,
         "currency": "USD"
       },
       {
         "label": "MULTIPACK 3kg (30g x 100 pulltop cans) / 6.6 lbs / Produced on demand",
-        "grams": 30,
+        "grams": 3000,
         "priceNative": 2428.89,
         "currency": "USD"
       }
@@ -20262,13 +20262,13 @@
       },
       {
         "label": "MULTIPACK 1kg (250g x 4 generic resealable bags) / 2.2 lbs",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 517.74,
         "currency": "USD"
       },
       {
         "label": "MULTIPACK 1.5kg (30g x 50 generic refill bags) / 3.3 lbs",
-        "grams": 30,
+        "grams": 1500,
         "priceNative": 958.77,
         "currency": "USD"
       }
@@ -20458,7 +20458,7 @@
       },
       {
         "label": "MULTIPACK 1kg (250g x 4 Bulk Bags) / 2.2 lbs",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 1035.47,
         "currency": "USD"
       }
@@ -20691,13 +20691,13 @@
       },
       {
         "label": "MULTIPACK 1.5kg (30g x 50 refill bags) / 3.3 lbs",
-        "grams": 30,
+        "grams": 1500,
         "priceNative": 1406.2,
         "currency": "USD"
       },
       {
         "label": "MULTIPACK 5kg (500g x 10 bags) / 11 lbs / bulk bag (non-resealable)",
-        "grams": 500,
+        "grams": 5000,
         "priceNative": 3464.37,
         "currency": "USD"
       }
@@ -20732,13 +20732,13 @@
       },
       {
         "label": "MULTIPACK 1kg (250g x 4 Resealable bags) / 2.2 lbs",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 767.02,
         "currency": "USD"
       },
       {
         "label": "MULTIPACK 1.5kg (30g x 50 refill bags) / 3.3 lbs",
-        "grams": 30,
+        "grams": 1500,
         "priceNative": 1374.24,
         "currency": "USD"
       }
@@ -20974,7 +20974,7 @@
       },
       {
         "label": "MULTIPACK 1kg (250g x 4 Resealable bags) / 2.2 lbs",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 1534.04,
         "currency": "USD"
       },
@@ -21126,7 +21126,7 @@
       },
       {
         "label": "MULTIPACK 1kg (250g x 4 Resealable bags) / 2.2 lbs / Produced on demand",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 958.77,
         "currency": "USD"
       }
@@ -21167,7 +21167,7 @@
       },
       {
         "label": "MULTIPACK 1kg (250g x 4 Resealable bags) / 2.2 lbs",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 997.12,
         "currency": "USD"
       }
@@ -21196,7 +21196,7 @@
       },
       {
         "label": "MULTIPACK 1kg (250g x 4 resealable bags) / 2.2 lbs",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 345.16,
         "currency": "USD"
       },
@@ -23232,13 +23232,13 @@
       },
       {
         "label": "4 x 250g (1kg / 35oz)",
-        "grams": 250,
+        "grams": 1000,
         "priceNative": 150,
         "currency": "USD"
       },
       {
         "label": "10 x 250g (2.5kg / 88oz)",
-        "grams": 250,
+        "grams": 2500,
         "priceNative": 375,
         "currency": "USD"
       }
