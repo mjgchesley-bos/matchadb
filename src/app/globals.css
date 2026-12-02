@@ -100,8 +100,8 @@ body {
 }
 
 /* 2026-12 restyle: one neutral typeface, tight confident headings, hairline borders, small radii. */
-.font-display { letter-spacing: -0.025em; font-weight: 650; }
+.font-display { letter-spacing: -0.02em; font-weight: 600; }
 h1.font-display { letter-spacing: -0.035em; }
-.font-mono { letter-spacing: 0.08em; font-weight: 600; }
+.font-mono { letter-spacing: 0.08em; font-weight: 500; }
 .border-2 { border-width: 1px; }
 .shadow-sm { box-shadow: 0 1px 2px rgba(14, 23, 18, 0.05); }

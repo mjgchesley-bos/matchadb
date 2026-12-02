@@ -52,7 +52,7 @@ export function HeaderAccount() {
       <button
         type="button"
         onClick={() => signIn()}
-        className="inline-flex items-center rounded-md bg-paper px-4 sm:px-5 py-2 sm:py-2.5 text-[0.95rem] sm:text-base font-semibold text-forest transition-colors hover:bg-paper-raised"
+        className="inline-flex items-center rounded-md bg-paper px-4 py-2 text-[0.9375rem] font-semibold text-forest transition-colors hover:bg-paper-raised"
       >
         {t("c.account.signIn")}
       </button>
