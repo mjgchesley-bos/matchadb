@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   const cafes = [...getPlaceIndex().countries.values()].reduce((a, b) => a + b, 0);
   const countries = getPlaceIndex().countries.size;
   const description = `MatchaDB is a free map of ${cafes.toLocaleString("en-US")} cafés that serve matcha in ${countries} countries, and a comparison database of matcha products, brands and wholesale suppliers.`;
-  return { alternates: pageAlternates(l, "/"), description, openGraph: { description, url: SITE_URL, siteName: SITE_NAME, title: "MatchaDB: matcha café map and product database" } };
+  return { title: { absolute: "MatchaDB: Matcha Café Map and Matcha Product Database" }, alternates: pageAlternates(l, "/"), description, openGraph: { description, url: SITE_URL, siteName: SITE_NAME, title: "MatchaDB: matcha café map and product database" } };
 }
 
 export default async function Home({

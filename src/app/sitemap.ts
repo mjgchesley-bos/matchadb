@@ -54,6 +54,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...getStores().filter((x) => x.commentsFrom).map((x) => ({ url: `${SITE_URL}/stores/${x.id}`, changeFrequency: "monthly" as const, priority: 0.4 })),
     ...SUPPLIERS.map((s) => ({ url: `${SITE_URL}/wholesale/${s.slug}`, changeFrequency: "monthly" as const, priority: 0.6 })),
     ...multilingual("/about", "monthly", 0.5),
+    ...multilingual("/badge", "monthly", 0.4),
     ...multilingual("/contact", "yearly", 0.3),
     { url: `${SITE_URL}/privacy`, changeFrequency: "yearly", priority: 0.3 },
     { url: `${SITE_URL}/terms`, changeFrequency: "yearly", priority: 0.3 },

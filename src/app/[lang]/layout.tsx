@@ -186,6 +186,7 @@ export default async function RootLayout({
                 <Link href="/research" className="hover:text-ink-muted transition-colors">{t("footer.research")}</Link>
                 <Link href="/about" className="hover:text-ink-muted transition-colors">{t("footer.about")}</Link>
                 <Link href="/contact" className="hover:text-ink-muted transition-colors">{t("footer.contact")}</Link>
+                <Link href="/badge" className="hover:text-ink-muted transition-colors">Badge</Link>
                 <Link href="/privacy" className="hover:text-ink-muted transition-colors">{t("footer.privacy")}</Link>
                 <Link href="/terms" className="hover:text-ink-muted transition-colors">{t("footer.terms")}</Link>
                 <CookieSettingsButton />
