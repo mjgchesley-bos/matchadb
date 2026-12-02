@@ -2700,6 +2700,16 @@
 "quote": "gy Booster Stress Relief Sleep Maker Hangover Cure Teaware & Tea Sets Matcha In-house Tea Menu Journal Journal Blogs News About Tea Brewing Guide Language Engli"
 },
 {
+"id": "e6388d375b",
+"name": "Draft Coffee Roasters",
+"cc": "AU",
+"city": "Sydney",
+"tier": "definitive-price",
+"url": "http://draftcoffeeroasters.com.au/",
+"ev": "https://draftcoffeeroasters.square.site/",
+"quote": " Most popular  Flat White  A$5.80  Black Sesame  A$5.50  Batch Brew  A$7.00  Matcha  A$6.50  Coffee  Batch Brew  A$7.00  Espresso  A$5.80  Long Black  A$5.80  Flat White  A$"
+},
+{
 "id": "e581def8a6",
 "name": "The Bogey Hole Cafe",
 "cc": "AU",
@@ -3204,20 +3214,20 @@
 "name": "Small World Coffee",
 "cc": "US",
 "city": "Princeton",
-"tier": "mention",
+"tier": "definitive-price",
 "url": "http://smallworldcoffee.com",
-"ev": "https://smallworldcoffee.com/pages/about",
-"quote": "xceptional ingredients and careful preparation. Enjoy our chai, Nola, matcha, and scones, all made from scratch in our kitchen for you year-round. For Pickup Sh"
+"ev": "https://order.toasttab.com/online/small-world-coffee-witherspoon",
+"quote": "with house-made vanilla syrup, steamed milk, and microfoam. 16 fl oz. $5.25 Matcha Matcha steeped in Oat Milk & house made Vanilla Syrup. Served hot. 10 fl oz. $7.95 Hot Chocolate"
 },
 {
 "id": "c0bc185f99",
 "name": "Small World Coffee",
 "cc": "US",
 "city": "Princeton",
-"tier": "mention",
+"tier": "definitive-price",
 "url": "http://www.smallworldcoffee.com",
-"ev": "https://smallworldcoffee.com/pages/about",
-"quote": "xceptional ingredients and careful preparation. Enjoy our chai, Nola, matcha, and scones, all made from scratch in our kitchen for you year-round. For Pickup Sh"
+"ev": "https://order.toasttab.com/online/small-world-coffee-witherspoon",
+"quote": "with house-made vanilla syrup, steamed milk, and microfoam. 16 fl oz. $5.25 Matcha Matcha steeped in Oat Milk & house made Vanilla Syrup. Served hot. 10 fl oz. $7.95 Hot Chocolate"
 },
 {
 "id": "f97a6d56c7",
@@ -3228,6 +3238,16 @@
 "url": "https://buddhascup.com/",
 "ev": "https://buddhascup.com/products/tea-club",
 "quote": "to cart White Tea 1 bag per month $22.50 $25.00 Add to cart Hawaiian Matcha 1x bag per month $22.50 $25.00 Add to cart Manny's Brew Coffee Leaf Tea 1x bag per"
+},
+{
+"id": "2cacc23d3b",
+"name": "Uptown Coffee",
+"cc": "US",
+"city": "Glendale",
+"tier": "definitive-drink",
+"url": "http://uptown.coffee/",
+"ev": "https://www.clover.com/online-ordering/uptown",
+"quote": "cial Sold Out  Strawberry Cake Slice Sold Out  Tea Bin $20.00  MATCHA CEREMONIAL Matcha Ceremonial $8.00  DESSERT Choco Strawberry Box Sold Out  Mini Almond Croissant Sold Out  "
 },
 {
 "id": "8c34fd3710",
@@ -4440,16 +4460,6 @@
 "quote": "to when you arrive. Whether it's a pour over on your way to work or a matcha for the patio, ordering ahead means more time for the good part: drinking it. Order"
 },
 {
-"id": "8aeb374990",
-"name": "Dripp",
-"cc": "US",
-"city": "Fullerton",
-"tier": "definitive-drink",
-"url": "http://www.dripp.com/",
-"ev": "https://dripp.coffee/collections",
-"quote": "Classic Espresso® $16.00 Tea View all › Green Gold Ceremonial Matcha $24.95 Andalusia $14.95 Moroccan Mint $14.95 Dragons Punch Tea $14.95 Gifts View al"
-},
-{
 "id": "747b8c8bc7",
 "name": "Dose In The Box by Coffee Dose",
 "cc": "US",
@@ -4508,6 +4518,16 @@
 "url": "http://junbishop.com/",
 "ev": "https://junbishop.com/pages/menu",
 "quote": "rt Spend $75.00 and receive free shipping! Your cart is empty 50% OFF MATCHA • FREE SHIPPING OVER $75 About Our Why Why Matcha Menu Contact Locations Menu Locat"
+},
+{
+"id": "1a3cf77575",
+"name": "Makeworth Coffee",
+"cc": "US",
+"city": "Bellingham",
+"tier": "definitive-price",
+"url": "https://www.makeworthcoffeeroasters.com/",
+"ev": "https://makeworthcoffee.square.site/",
+"quote": "ODEMARI  $8.00  MEADOW TEA  $4.00 - $5.00  LORD BERGAMOT TEA  $4.00 - $5.00  MATCHA  $4.00 - $6.25  LONDON FOG  $6.50 - $6.75  ORANGE CARDAMOM MATCHA  $7.00 - $7.25  Retail "
 },
 {
 "id": "8c4d907f8b",
@@ -6930,6 +6950,16 @@
 "quote": "House Specials Milk Tea Fruit Tea & Juices Smoothies Coffee Slushies Matcha Drinks Items Pho Noodles Appetizers 🤩 POPULAR Chicken Egg Roll (2pcs) $ 4.00 🤩 PO"
 },
 {
+"id": "add51fa95e",
+"name": "Ugly Duckling Maine",
+"cc": "US",
+"city": "Portland",
+"tier": "definitive-price",
+"url": "http://www.uglyducklingmaine.com/",
+"ev": "https://order.toasttab.com/online/ugly-duckling-246-danforth-st",
+"quote": "ea Master, makes our special blends just for you $3.50 Black Iced Tea $3.50 Matcha Ceremonial Grade Unsweeted Matcha, Steamed with Choice of Milk. Add a Flavor to Sweeten i"
+},
+{
 "id": "ebcf94648c",
 "name": "栗りん",
 "cc": "JP",
@@ -7370,6 +7400,16 @@
 "quote": "s; low sugar; low carbs; low fat; more than 24 vitamins. Customize 18 Matcha Banana Metabolic Fire $9.50 24g protein; under 240 calories; low sugar; low carbs;"
 },
 {
+"id": "f14c52604d",
+"name": "Kiki Japanese Restaurant",
+"cc": "US",
+"city": "San Francisco",
+"tier": "definitive-price",
+"url": "http://www.kikisushi.com/",
+"ev": "https://www.toasttab.com/kikijapanese",
+"quote": " MILK TEA $3.50 Calpico $4.00 MILK $3.00 LEMONADE $4.00 HOJICHA LATTE $5.50 MATCHA STRAWBERRY LATTE $6.00 ROYAL MILK TEA OUT OF STOCK $3.00 MATCHA MANGO $6.00 DRAC LATTE $7"
+},
+{
 "id": "9492e737e2",
 "name": "Old New York Deli and Bakery",
 "cc": "US",
@@ -7388,6 +7428,16 @@
 "url": "https://sweetgeneral.com/",
 "ev": "https://www.sweetgeneral.com/",
 "quote": "$53.00 USD Regular price Sale price From $53.00 USD Unit price / per Matcha Cake Matcha Cake Regular price From $60.00 USD Regular price Sale price From $60.00"
+},
+{
+"id": "1c68ffd560",
+"name": "Sweet Bean",
+"cc": "US",
+"city": "Chicago",
+"tier": "definitive-drink",
+"url": "https://www.sweetbeanchicago.com/",
+"ev": "https://sweet-bean.square.site/",
+"quote": "6.75  Out of stock  Hot Dog & Cheese Bun 芝士熱狗麵包  $3.95  Out of stock  Strawberry Matcha Mousse Cake 草莓抹茶慕斯蛋糕  $7.25  Low stock  Black Sesame Mochi Bun 麻薯黑芝麻麵包  $4.50  Low stock "
 },
 {
 "id": "c982c7045d",
@@ -10610,6 +10660,26 @@
 "quote": "ガーリック アールグレイ& ジューシーオレンジ ヘーゼルナッツ& カフェプラリネ ショコラスク ミルクショコラスク ラズベリーショコラスク 抹茶ショコラスク ひとくちラスク コロコロラスク 焼きショコラ シュガーバター バジル シナモン やまとラスク きなこ 黒糖 和三盆 ピース東京 クロワッサンラスク イン・ショコラ"
 },
 {
+"id": "0f6a930e10",
+"name": "The Bagelry - Canton",
+"cc": "US",
+"city": "Canton",
+"tier": "definitive-drink",
+"url": "http://www.nybagelry.com/",
+"ev": "https://www.toasttab.com/parkbros-potsdam",
+"quote": "milk $6.25+ Strawberry Smoothie strawberry, banana, whole milk $6.25+ Matcha Smoothie powdered green tea, cane sugar, banana, whole milk $7.25+ Tea Blueberry Lemonade Spritz H"
+},
+{
+"id": "80484325aa",
+"name": "The Bagelry",
+"cc": "US",
+"city": "Potsdam",
+"tier": "definitive-drink",
+"url": "http://nybagelry.com/",
+"ev": "https://www.toasttab.com/parkbros-potsdam",
+"quote": "milk $6.25+ Strawberry Smoothie strawberry, banana, whole milk $6.25+ Matcha Smoothie powdered green tea, cane sugar, banana, whole milk $7.25+ Tea Blueberry Lemonade Spritz H"
+},
+{
 "id": "9863413ca6",
 "name": "Rosa Canina Frankfurt",
 "cc": "DE",
@@ -11494,10 +11564,10 @@
 "name": "Fieldstone Coffee Roasters and Bistro",
 "cc": "US",
 "city": "Ottsville",
-"tier": "mention",
+"tier": "definitive-drink",
 "url": "http://www.fieldstonecoffeeroasters.com/",
-"ev": "https://fieldstonecoffeeroasters.com/collections/fieldstone-tea-leaf",
-"quote": "ide variety of Black Tea, Herbal and Fruit Tea, GreenTea, Oolong Tea, Matcha, Chai Tea, Organics and our brand new line of Wellness Teas. Teas are packed in eit"
+"ev": "https://fieldstonecoffeeroasters.square.site/",
+"quote": "ted Coffee swirled together. Contains milk and sugar.  $4.50 - $4.95  Matcha Tea  A Tad sweet Matcha Tea with steamed milk. New Matcha add ons are now available!  $4.35  "
 },
 {
 "id": "1a58238b45",
@@ -14180,16 +14250,6 @@
 "quote": "s Chelazos - Chalatenango, El Salvador From $15.00 ( / ) View options Matcha $6.00 ( / ) Add to cart Mixteca (community lot) - San Pedro Yosotatu, Oaxaca, Mexic"
 },
 {
-"id": "65ba7828e8",
-"name": "Cyclelogical Coffee",
-"cc": "US",
-"city": "Pinetop-Lakeside",
-"tier": "mention",
-"url": "http://Cyclelogicalgear.com/",
-"ev": "https://cyclelogicalgear.com/pages/cyclelogical-coffee",
-"quote": "the mountain town of Pinetop, Arizona delicious espresso drinks, tea, matcha, smoothies, and more, all crafted by our talented baristas with high quality ingred"
-},
-{
 "id": "02556676b1",
 "name": "Savoy Tea Co.",
 "cc": "US",
@@ -14198,16 +14258,6 @@
 "url": "http://savoytea.com",
 "ev": "https://savoytea.com/",
 "quote": "Savoy Tea Co. | Handcrafted Loose Leaf Tea, Chai & Matcha Skip to content Black Friday is Steeping | 20% OFF Sitewide Happening Now Black Fri"
-},
-{
-"id": "6d7fccd307",
-"name": "Dripp",
-"cc": "US",
-"city": "Chino Hills",
-"tier": "definitive-drink",
-"url": "http://www.dripp.com",
-"ev": "https://dripp.coffee/collections",
-"quote": "Classic Espresso® $16.00 Tea View all › Green Gold Ceremonial Matcha $24.95 Andalusia $14.95 Moroccan Mint $14.95 Dragons Punch Tea $14.95 Gifts View al"
 },
 {
 "id": "25b749b276",
@@ -14964,10 +15014,10 @@
 "name": "Fieldstone Coffee Roasters",
 "cc": "US",
 "city": "Easton",
-"tier": "mention",
+"tier": "definitive-drink",
 "url": "https://fieldstonecoffeeroasters.com",
-"ev": "https://fieldstonecoffeeroasters.com/collections/fieldstone-tea-leaf",
-"quote": "ide variety of Black Tea, Herbal and Fruit Tea, GreenTea, Oolong Tea, Matcha, Chai Tea, Organics and our brand new line of Wellness Teas. Teas are packed in eit"
+"ev": "https://fieldstonecoffeeroasters.square.site/",
+"quote": "ted Coffee swirled together. Contains milk and sugar.  $4.50 - $4.95  Matcha Tea  A Tad sweet Matcha Tea with steamed milk. New Matcha add ons are now available!  $4.35  "
 },
 {
 "id": "445ea3c704",
@@ -15568,6 +15618,16 @@
 "url": "http://www.macadons.com",
 "ev": "https://macadons.com/products/green-tea-matcha",
 "quote": "s & Cream $3.75 Double Chocolate $3.75 Fruity Pebbles $3.75 Green Tea Matcha $3.75 Guava $3.75 Lemon $3.75 Nutella $3.75 Chevron Chevron Digital Gift card | 20%"
+},
+{
+"id": "d74132eec5",
+"name": "The Bagelry",
+"cc": "US",
+"city": "Ogdensburg",
+"tier": "definitive-drink",
+"url": "http://nybagelry.com",
+"ev": "https://www.toasttab.com/parkbros-potsdam",
+"quote": "milk $6.25+ Strawberry Smoothie strawberry, banana, whole milk $6.25+ Matcha Smoothie powdered green tea, cane sugar, banana, whole milk $7.25+ Tea Blueberry Lemonade Spritz H"
 },
 {
 "id": "766437c342",
@@ -22990,6 +23050,16 @@
 "quote": "Matcha Tea (Hot or Cold)"
 },
 {
+"id": "fsq6921eed",
+"name": "Jinx Coffee Co.",
+"cc": "US",
+"city": "Sun Prairie",
+"tier": "definitive-price",
+"url": "http://jinxcoffeeco.com",
+"ev": "https://jinxcoffeeco.square.site/",
+"quote": "ith maple cold foam or whip. Available as a latte, cold brew, chai or matcha.  $7.20 - $8.00  Apple Pie  House-made apple pie syrup, topped with vanilla cold foam or whip,"
+},
+{
 "id": "fsq56585cd",
 "name": "All The Tea In China",
 "cc": "US",
@@ -23688,6 +23758,16 @@
 "url": "https://www.currito.com",
 "ev": "https://www.currito.com/menu/",
 "quote": "ergy scoop to your smoothie. *calories may vary. nutrition calculator Matcha Mango (new!) calories: 450* ingredients: unsweetened vanilla almond milk, natural o"
+},
+{
+"id": "fsq553650b",
+"name": "The Marketplace at Guilford Food Center",
+"cc": "US",
+"city": "Guilford",
+"tier": "definitive-drink",
+"url": "https://www.marketplaceguilford.com",
+"ev": "https://www.clover.com/online-ordering/the-marketplace-at-gfc-guilford",
+"quote": "og $0.50  Tea latte with Earl Grey Tea, Steamed Milk & Vanilla Syrup  Matcha Green Tea $7.50  Hot Chai Latte $0.00  House-Made Chai Syrup with Steamed Milk of Choice & Cinnamon"
 },
 {
 "id": "fsq0cb97a9",
@@ -25200,6 +25280,16 @@
 "quote": "onade 3 add Raspberry 3.5 Night Rider Cold Brew 6 Smoothies Green Tea Matcha 7 Fresh Juices Carrot Juice 5 Carrot-Orange Juice 6 Carrot-Apple 6 The Energizer 6."
 },
 {
+"id": "fsq6a36f9b",
+"name": "Spoonlickers",
+"cc": "US",
+"city": "Campbellsport",
+"tier": "definitive-price",
+"url": "https://spoonlickers.com",
+"ev": "https://order.toasttab.com/online/armstrong-apples-llc-w853-county-road-b",
+"quote": "ng boba, cold foam, & brown sugar topping. $5.99 Iced Vanilla Oatmilk Matcha $5.99 Pumpkin Spice Caramel Latte $5.99 Drinks Tea $3.50 Chai Tea $3.50 Chai Latte $5.50 Ref"
+},
+{
 "id": "fsq4c816ce",
 "name": "Fruitflowers",
 "cc": "US",
@@ -25258,6 +25348,16 @@
 "url": "http://www.marktwendell.com/",
 "ev": "https://marktwendell.com/collections/organically-cultivated-teas",
 "quote": "Regular price Sale price $8.00 --> Out Of Stock Out Of Stock Organic Matcha Green & Nettle (20 Teabags) Organic Matcha Green & Nettle (20 Teabags) View & Order"
+},
+{
+"id": "fsq6af8ac6",
+"name": "Roots Natural Foods",
+"cc": "US",
+"city": "Fitchburg",
+"tier": "mention",
+"url": "https://www.rootsnaturalfoods.com/location/roots-natural",
+"ev": "https://order.toasttab.com/online/rootsnaturalfoods",
+"quote": "a. cinnamon. organic espresso. your choice of milk $5.50 THE BOTANIST MATCHA Organic matcha. Earl Grey simple syrup. your choice of milk. OUT OF STOCK $5.50 HOT TEA +"
 },
 {
 "id": "fsq5a2d348",
@@ -25654,10 +25754,10 @@
 "name": "Roosevelt Coffeehouse",
 "cc": "US",
 "city": "Lewis Center",
-"tier": "mention",
+"tier": "definitive-price",
 "url": "https://rooseveltcoffee.org",
 "ev": "https://the-roosevelt-coffeehouse.square.site/",
-"quote": "Coffee/Tea/Matcha"
+"quote": "z  $6.00  Frozen - 16oz  $6.00  Teas -16oz  $3.75 - $4.50  Sale  Chai/Matcha  $6.00 - $8.00  Hot Chocolate  $2.75 - $4.25  Vietnamese  $6.00  Food  Assorted Food Options "
 },
 {
 "id": "fsq55d876d",
@@ -25848,6 +25948,16 @@
 "url": "http://puerteacoffee.com",
 "ev": "https://puerteacoffee.com/",
 "quote": "autiful texture. Tiramisu Collection: - Tiramisu Espresso - ⁠Tiramisu Matcha Gift Card By giving this gift card away, we are sending tons of love away by cateri"
+},
+{
+"id": "fsq440031e",
+"name": "Fireroast Cafe",
+"cc": "US",
+"city": "Minneapolis",
+"tier": "definitive-drink",
+"url": "http://www.fireroastcafe.com",
+"ev": "https://fireroast-coffee-and-wine.square.site/s/order",
+"quote": "Latte  $6.25  Steamer  $5.00  Milk  $4.00  Chai Latte  $5.00 - $6.00  Matcha Tea Latte  $6.00 - $7.00  Drink Specials  ROSEMARY SALTED CARAMEL WHITE LATTE  $6.75 - $7.25 "
 },
 {
 "id": "fsq4c1b72e",
@@ -26190,6 +26300,16 @@
 "quote": "Collagen Pink Salt Vanilla Turmeric Ashwagandha Mushrooms Coconut MCT Matcha Whey Ingredient 01 / 13 Magnesium U.S.A. Seven forms in Magnesium Complex. Glycinat"
 },
 {
+"id": "fsq691f508",
+"name": "Danny Boy",
+"cc": "US",
+"city": "Cincinnati",
+"tier": "definitive-price",
+"url": "https://www.dannyboycincy.com",
+"ev": "https://order.toasttab.com/online/danny-boy",
+"quote": "on Mule $8.00 Social Hour Yuzu Sunset Fizz $8.00 Social Hour Cucumber Matcha Mojito $8.00 Social Hour Paloma $8.00 Social Hour Bourbon Mule 4 Pack $22.00 Social Hour Yuzu Sunse"
+},
+{
 "id": "fsq6ebe520",
 "name": "Churchill’s Fine Teas",
 "cc": "US",
@@ -26378,6 +26498,16 @@
 "url": "https://www.jsweetsstore.com",
 "ev": "https://jsweetsstore.com/pages/bulk-corporate-order-inquiry",
 "quote": "hop by Category View all Best Seller Cake Cookie Japanese Fruit Jelly Matcha Mochi Mooncake Wagashi Rice Cracker Others About Locations Bulk & Corporate Order I"
+},
+{
+"id": "fsq6084974",
+"name": "Scoop N’ Buns",
+"cc": "US",
+"city": "Garland",
+"tier": "definitive-price",
+"url": "https://www.scoopnbuns.com",
+"ev": "https://scoop-n-buns.square.site/",
+"quote": "S GIFT CARDS Featured Items  BITES MENU  $6.00 - $13.00  FOAM SERIES- MATCHA DRINKS  $8.00  SIGNATURE MATCHA- NO FOAM  $7.50  FOAM SERIES-LATTE  $7.75  SIGNATURE LATTE - NO FOAM"
 },
 {
 "id": "fsq6a78841",
@@ -27600,6 +27730,16 @@
 "quote": ",{\"gId\":\"gid://shopify/Product/15740977971574\",\"title\":\"PRALINENKUGEL MATCHA-ERDBEERE\",\"handle\":\"pralinenkugel-matcha-erdbeere\",\"shortId\":\"15740977971574\"},{\"gI"
 },
 {
+"id": "fsq576c9fc",
+"name": "Park Brother's",
+"cc": "US",
+"city": "Potsdam",
+"tier": "definitive-drink",
+"url": "http://nybagelry.com",
+"ev": "https://www.toasttab.com/parkbros-potsdam",
+"quote": "milk $6.25+ Strawberry Smoothie strawberry, banana, whole milk $6.25+ Matcha Smoothie powdered green tea, cane sugar, banana, whole milk $7.25+ Tea Blueberry Lemonade Spritz H"
+},
+{
 "id": "fsq4b0586d",
 "name": "Zoé's Lounge",
 "cc": "CA",
@@ -27818,6 +27958,16 @@
 "url": "http://www.latourcafe.com",
 "ev": "https://latourcafe.com/french-macarons",
 "quote": "Order Online Vanilla Strawberry Cheesecake Salted Caramel Red Velvet Matcha Lilikoi Mango Guava Fruity Pebbles Coffee Cookies and Cream Chocolate Birthday Cake"
+},
+{
+"id": "fsq531f7d1",
+"name": "Koko Head Cafe",
+"cc": "US",
+"city": "Honolulu",
+"tier": "definitive-price",
+"url": "http://www.kokoheadcafe.com",
+"ev": "https://order.toasttab.com/online/kokoheadcafe",
+"quote": " Affogato $7.50 illy Cortado $5.50 illy Flat White $5.50 illy Red Eye $8.00 Matcha $8.50 Hoku Cold Brew $8.50 Koko Head Custom Pour Over $8.50 Iced Tea $5.00 Shangri La Tea"
 },
 {
 "id": "fsq573bc4f",
@@ -29020,6 +29170,16 @@
 "quote": "om $15.00 Sold Out Gunpowder from $13.00 Jade Cloud from $11.50 Sweet Matcha $55.00 Sold Out Jasmine from $10.50 Facebook Instagram Powered by WeConekt Search P"
 },
 {
+"id": "fsq5567b58",
+"name": "Moss Café",
+"cc": "US",
+"city": "Bronx",
+"tier": "definitive-drink",
+"url": "http://www.mosscafeny.com",
+"ev": "https://mosscafeny.square.site/",
+"quote": "emonade  house made rosemary infused organic lemonade  $5.25 - $5.75  matcha latte  matchafull matcha powder whisked with steamed milk  $5.00 - $5.50  apple cider  local ap"
+},
+{
 "id": "fsq6a6441c",
 "name": "차지",
 "cc": "KR",
@@ -29678,6 +29838,16 @@
 "url": "https://kahon.co.jp/shop/yokohama-kodomonokuni",
 "ev": "https://kahon.co.jp/",
 "quote": "シフォンに、厳選した果物や野菜、甘味等を混ぜ込んで作ったシフォンは、 とても華やかでエレガントな味わいを提供します。 紅茶、チョコマーブル、抹茶、バナナ、かぼちゃ、ホワイトチョコ、クランベリーヨーグルト etc. 好きな味を見つけ出す楽しさに思わず夢中になります。 実績のリピーター 美味しいシフォンは、独占もいいけど、"
+},
+{
+"id": "fsq60e9341",
+"name": "Joliet Cafe & Bar",
+"cc": "US",
+"city": "Los Angeles",
+"tier": "definitive-price",
+"url": "http://jolietplaya.com",
+"ev": "https://order.toasttab.com/online/joliet-cafe-bar-playa-vista-12751-millennium-drive-5-165?diningOption=takeout",
+"quote": "d with dates and oat milk, topped with fresh seasonal berries [vegan] $8.50 Matcha Chia Pudding Creamy chia pudding infused with matcha, dates and oat milk, topped with fre"
 },
 {
 "id": "fsqf0e54c1",
@@ -31357,7 +31527,7 @@
 "tier": "definitive-price",
 "url": "http://www.lemmacoffeeco.com",
 "ev": "https://lemma-order-ahead.square.site/",
-"quote": " $6.00 - $7.50  Toffee Pretzel Cold Brew  $6.50 - $7.50  Apple Ginger Matcha  $6.50 - $7.50  Bourbon Pecan Latte  $6.00 - $7.50  FEATURED PASTRIES  Dulce de Leche Cruffin"
+"quote": "Mocha  $6.00 - $7.50  Cherry Pie Cold Brew  $6.50 - $7.50  Cherry Pie Matcha  $6.50 - $7.50  Gingersnap Latte  $6.00 - $7.50  FEATURED PASTRIES  Dulce de Leche Cruffin - "
 },
 {
 "id": "c8c3da2d54",
@@ -33078,16 +33248,6 @@
 "url": "https://thelooseleaftea.com/",
 "ev": "https://thelooseleaftea.com/shop-all-teas",
 "quote": "a from $18.00 View Options Jasmine Green Tea from $18.00 View Options Matcha Green Tea from $20.00 View Options Oolong Tea from $18.00 View Options Chai from $2"
-},
-{
-"id": "9a4d049491",
-"name": "Dripp",
-"cc": "US",
-"city": "Chino",
-"tier": "definitive-drink",
-"url": "https://dripp.com/pages/terms-of-service",
-"ev": "https://dripp.coffee/collections",
-"quote": "Classic Espresso® $16.00 Tea View all › Green Gold Ceremonial Matcha $24.95 Andalusia $14.95 Moroccan Mint $14.95 Dragons Punch Tea $14.95 Gifts View al"
 },
 {
 "id": "ab2f156463",
