@@ -4,6 +4,7 @@ import Link from "@/i18n/Link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { Comments } from "@/components/Comments";
 import { FavoriteCafeButton } from "@/components/FavoriteCafeButton";
+import { ShareButton } from "@/components/ShareButton";
 import { ReportNoMatchaButton } from "@/components/ReportNoMatchaButton";
 import { CafeMenuManager } from "@/components/CafeMenuManager";
 import { JsonLd } from "@/components/JsonLd";
@@ -222,6 +223,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
                 {t("cafe.directions")}
               </a>
               <FavoriteCafeButton cafeId={c.id} name={c.name} />
+              <ShareButton name={c.name} />
               {!claimed && c.id !== DEMO_CAFE_ID && <ClaimButton kind="cafe" id={c.id} name={c.name} />}
               {c.id !== DEMO_CAFE_ID && <BusinessMessageButton handle={`cafe:${c.id}`} />}
               {siteUrl && (
