@@ -22,6 +22,7 @@ import { getCommunityPopularIds } from "@/lib/popular";
 import { JsonLd } from "@/components/JsonLd";
 import { SITE_URL, SITE_NAME, CONTACT_EMAIL } from "@/lib/site";
 import { getPlaceIndex } from "@/lib/cafe-places";
+import { AboutMatchaDB } from "@/components/AboutMatchaDB";
 import { getCafeSlimIndex } from "@/lib/cafes";
 import { GUIDES } from "@/lib/guides";
 import { SiteSearch } from "@/components/SiteSearch";
@@ -318,6 +319,7 @@ export default async function Home({
         </div>
       </section>
 
+      {lang === "en" && <AboutMatchaDB />}
     </main>
   );
 }

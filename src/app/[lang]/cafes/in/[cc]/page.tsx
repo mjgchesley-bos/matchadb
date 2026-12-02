@@ -33,8 +33,15 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (!n) return { title: t("cafe.notFound"), robots: { index: false } };
   const place = countryName(up, lang);
   const alternates = pageAlternates(lang, `/cafes/in/${cc.toLowerCase()}`);
-  const title = t("pl.country.h1", { place });
-  const description = t("pl.country.desc", { n: n.toLocaleString("en-US"), place });
+  let title = t("pl.country.h1", { place });
+  let description = t("pl.country.desc", { n: n.toLocaleString("en-US"), place });
+  if (lang === "en") {
+    // say how many, and name the cities people search for
+    const top = [...(getPlaceIndex().byCountry.get(up) ?? [])].sort((a, b) => b.cafes.length - a.cafes.length).slice(0, 4).map((e) => e.city);
+    const the = up === "US" || up === "GB" || up === "NL" || up === "PH" || up === "CZ" ? "the " : "";
+    title = `Matcha Cafés in ${the}${place}: ${n.toLocaleString("en-US")} Places by City`;
+    description = `${n.toLocaleString("en-US")} cafés serve matcha in ${the}${place}${top.length ? `, including ${top.join(", ")}` : ""}. Browse by city: every listing shows the café's own menu evidence, with directions and member ratings.`;
+  }
   return { title, description, alternates, openGraph: { title, description, url: alternates.canonical } };
 }
 
