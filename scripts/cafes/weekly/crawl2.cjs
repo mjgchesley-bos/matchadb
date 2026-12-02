@@ -47,7 +47,7 @@ async function getOnce(url, ms, max) {
       n += value.length;
       if (n > max) { try { ctl.abort(); } catch {} break; }
     }
-    return { status: r.status, url: r.url, ct, body: Buffer.concat(chunks).toString("utf8") };
+    return { status: r.status, url: r.url, ct, body: Buffer.concat(chunks).toString("utf8").replace(/MatchaDBBot[^\s"'<]*/gi, "").replace(/(?:www\.)?matchadb\.com/gi, "") };      // our own name echoed back by a site is not matcha evidence
   } catch (e) {
     return { status: 0, url, ct: "", body: "", err: String(e.name || e).slice(0, 40) };
   } finally {

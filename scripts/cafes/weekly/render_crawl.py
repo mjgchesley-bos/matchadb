@@ -83,6 +83,7 @@ async def one(ctx, it, fout):
             r = await pg.goto(url, wait_until="domcontentloaded", timeout=30000)
             await pg.wait_for_timeout(6500)
             txt = await pg.inner_text("body")
+            txt = re.sub(r"MatchaDBBot[^\s\"'<]*|(?:www\.)?matchadb\.com", "", txt, flags=re.I)      # our own name echoed back is not matcha evidence
             status = r.status if r else 0
             if status in (403, 429, 503) or CHALLENGE.search(txt[:600]) and len(txt) < 1500:
                 rec["status"] = "blocked"; stats["blocked"] += 1
