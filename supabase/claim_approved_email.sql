@@ -12,7 +12,7 @@ declare
   cafe_html text;
   login_url text := 'https://www.matchadb.com/business';               -- asks the reader to log in if they aren't
   hi text := 'Hello! ' || U&'\+01F44B';                                   -- waving hand
-  l1b text := ' has been reviewed by our team and approved. Thank you for claiming your cafe! ' || U&'\+01F64F';      -- folded hands
+  l1b text := ' has been reviewed by our team and approved. Thank you for claiming your business! ' || U&'\+01F64F';      -- folded hands
   l2 text := 'Your user account with this email address has now been converted to a business account. Please login below to customize your profile.';
   l3 text := 'Thank you for being a part of our community.';
 begin
