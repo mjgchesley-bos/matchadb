@@ -20,7 +20,8 @@ import { MatchTool } from "@/components/MatchTool";
 import { PopularRail } from "@/components/PopularRail";
 import { getCommunityPopularIds } from "@/lib/popular";
 import { JsonLd } from "@/components/JsonLd";
-import { SITE_URL, SITE_NAME } from "@/lib/site";
+import { SITE_URL, SITE_NAME, CONTACT_EMAIL } from "@/lib/site";
+import { getPlaceIndex } from "@/lib/cafe-places";
 import { getCafeSlimIndex } from "@/lib/cafes";
 import { GUIDES } from "@/lib/guides";
 import { SiteSearch } from "@/components/SiteSearch";
@@ -36,7 +37,13 @@ const RAIL_SIZE = 4;
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang } = await params;
-  return { alternates: pageAlternates(isLocale(lang) ? lang : "en", "/") };
+  const l = isLocale(lang) ? lang : "en";
+  if (l !== "en") return { alternates: pageAlternates(l, "/") };
+  // The English home page says, by name, what MatchaDB is: its café count comes from the live data.
+  const cafes = [...getPlaceIndex().countries.values()].reduce((a, b) => a + b, 0);
+  const countries = getPlaceIndex().countries.size;
+  const description = `MatchaDB is a free map of ${cafes.toLocaleString("en-US")} cafés that serve matcha in ${countries} countries, and a comparison database of matcha products, brands and wholesale suppliers.`;
+  return { alternates: pageAlternates(l, "/"), description, openGraph: { description, url: SITE_URL, siteName: SITE_NAME, title: "MatchaDB: matcha café map and product database" } };
 }
 
 export default async function Home({
@@ -135,14 +142,34 @@ export default async function Home({
       <JsonLd
         data={{
           "@context": "https://schema.org",
-          "@type": "WebSite",
-          name: SITE_NAME,
-          url: SITE_URL,
-          potentialAction: {
-            "@type": "SearchAction",
-            target: `${SITE_URL}/browse?q={search_term_string}`,
-            "query-input": "required name=search_term_string",
-          },
+          "@graph": [
+            {
+              "@type": "Organization",
+              "@id": `${SITE_URL}/#organization`,
+              name: SITE_NAME,
+              alternateName: ["Matcha DB", "MatchaDB.com", "Matcha Database"],
+              url: SITE_URL,
+              logo: { "@type": "ImageObject", url: `${SITE_URL}/logo.png`, width: 512, height: 512 },
+              image: `${SITE_URL}/logo.png`,
+              email: CONTACT_EMAIL,
+              description: "MatchaDB is a free directory of cafés that serve matcha and a comparison database of matcha products, brands and wholesale suppliers.",
+              knowsAbout: ["Matcha", "Japanese green tea", "Matcha cafés", "Matcha wholesale"],
+            },
+            {
+              "@type": "WebSite",
+              "@id": `${SITE_URL}/#website`,
+              name: SITE_NAME,
+              alternateName: ["Matcha DB", "MatchaDB.com"],
+              url: SITE_URL,
+              inLanguage: ["en", "ja", "ko", "zh", "es", "fr", "de"],
+              publisher: { "@id": `${SITE_URL}/#organization` },
+              potentialAction: {
+                "@type": "SearchAction",
+                target: { "@type": "EntryPoint", urlTemplate: `${SITE_URL}/search?q={search_term_string}` },
+                "query-input": "required name=search_term_string",
+              },
+            },
+          ],
         }}
       />
       <section className="relative overflow-hidden">

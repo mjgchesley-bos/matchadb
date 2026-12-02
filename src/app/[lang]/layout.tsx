@@ -57,6 +57,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   const t = getT(l);
   return {
     metadataBase: new URL(SITE_URL),
+    applicationName: SITE_NAME,
     title: {
       default: t("meta.title.default"),
       template: `%s | ${SITE_NAME}`,
