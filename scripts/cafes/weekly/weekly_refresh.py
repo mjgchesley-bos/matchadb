@@ -129,18 +129,30 @@ def crawl_results():
                 best[h] = s
     return best, matcha
 
+# How often a site that showed NO matcha last time is read again, by the kind of business (owner, 2026-12-01: "we don't need to be checking if a
+# BBQ place has matcha every month, maybe never; but maybe we should check a café that hasn't listed it before"). Until then every such site was
+# re-read every 6 weeks alike. Listed cafés and never-read sites are not affected: they are read every week / at once.
+ROTATE_WEEKS = {**{c: 6 for c in ("cafe", "coffee_shop", "tea_room", "bubble_tea_shop", "coffee_roastery", "dessert_shop", "smoothie_juice_bar", "juice_bar",
+                                  "hong_kong_style_cafe", "cat_cafe", "dog_cafe", None)},      # cafés, tea and drink places: the likely ones
+                **{c: 26 for c in ("bakery", "ice_cream_shop", "gelato_shop", "donut_shop", "creperie", "bagel_shop", "breakfast_and_brunch_restaurant",
+                                   "vegan_restaurant", "health_food_restaurant")},            # food places that sometimes add a matcha drink: twice a year
+                "japanese_restaurant": 52}                                                    # once a year; every other kind (sandwich shops, food trucks, chocolatiers ...) is not re-read
+HOST_CAT = {}
+
 def place_hosts():
     import duckdb
     con = duckdb.connect()
     urls, cnt = {}, collections.Counter()
+    cats = collections.defaultdict(collections.Counter)
     for pq in ("us_cafes", "intl_cafes", "ext_cands", "fsq_cands", "fsq_all_cands", "au_cafes", "au_ext", "fsq_au_cafes", "nz_cafes", "nz_ext", "fsq_nz_cafes"):
         p = f"{WORK}/{pq}.parquet"
         if not os.path.exists(p): continue
-        for (w,) in con.execute(f"select website from '{p}' where website is not null").fetchall():
+        for (w, c) in con.execute(f"select website, cat from '{p}' where website is not null").fetchall():
             h = host_of(w)
             if not h or AGG.search(h): continue
-            cnt[h] += 1
+            cnt[h] += 1; cats[h][c] += 1
             urls.setdefault(h, w if re.match(r"https?://", w) else "http://" + w)
+    HOST_CAT.update({h: c.most_common(1)[0][0] for h, c in cats.items()})
     return {h: u for h, u in urls.items() if cnt[h] < 25}      # a site shared by 25+ places is a chain: not listed
 
 def listed_hosts():
@@ -159,7 +171,8 @@ def pick_hosts(max_hosts):
     for h, u in urls.items():
         s = best.get(h)
         fails = state.get(h, {}).get("fails", 0)
-        slice6 = zlib.crc32(h.encode()) % 6 == WEEK % 6
+        cyc = ROTATE_WEEKS.get(HOST_CAT.get(h), 0)
+        slice6 = bool(cyc) and zlib.crc32(h.encode()) % cyc == WEEK % cyc      # its turn in its own cycle (6, 26 or 52 weeks; 0 = not re-read)
         slice8 = zlib.crc32(h.encode()) % 8 == WEEK % 8
         if fails >= MAX_FAILS:
             why["dropped: failed twice"] += 1
@@ -169,7 +182,9 @@ def pick_hosts(max_hosts):
         elif s in RETRY and fails < MAX_FAILS: r = "retry"
         elif s == "ok" and slice6: r = "rotate"
         elif s in ("http404", "http403", "http410") and slice8 and fails < MAX_FAILS: r = "retry-slow"
-        else: continue
+        else:
+            if s == "ok" and not cyc: why["not re-read: unlikely kind of business"] += 1
+            continue
         pick[h] = u; why[r] += 1
     log("crawl set (and skipped):", dict(why), "total", len(pick))
     items = [{"host": h, "url": u} for h, u in pick.items()]
