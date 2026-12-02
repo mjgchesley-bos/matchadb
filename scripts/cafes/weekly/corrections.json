@@ -2955,6 +2955,21 @@
    },
    "why": "The business now trades as Medici Roasting (its own site, mediciroasting.com/pages/locations, read 2026-12-01: six cafés, all listed); the owner searched for 'Medici Roasting - Guadalupe' and did not find it under the old name Caffe Medici",
    "at": "2026-12-01"
+  },
+  "fsq61eeb60": {
+   "set": {
+    "name": "TEEin (Innsbruck)",
+    "address": "Maximilianstraße 2a"
+   },
+   "why": "The shop's own site (teein.at, read 2026-12-01) writes its name TEEin and gives Maximilianstraße 2a, 6020 Innsbruck and Franz-Josef-Straße 1, 6130 Schwaz",
+   "at": "2026-12-01"
+  },
+  "125f7fb634": {
+   "set": {
+    "name": "TEEin (Schwaz)"
+   },
+   "why": "The shop's own site (teein.at, read 2026-12-01) writes its name TEEin and gives Maximilianstraße 2a, 6020 Innsbruck and Franz-Josef-Straße 1, 6130 Schwaz",
+   "at": "2026-12-01"
   }
  }
 }
