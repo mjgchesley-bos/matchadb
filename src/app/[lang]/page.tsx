@@ -25,6 +25,7 @@ import { getPlaceIndex } from "@/lib/cafe-places";
 import { AboutMatchaDB } from "@/components/AboutMatchaDB";
 import { getCafeSlimIndex } from "@/lib/cafes";
 import { GUIDES } from "@/lib/guides";
+import { SUPPLIERS } from "@/lib/suppliers";
 import { SiteSearch } from "@/components/SiteSearch";
 import { getT } from "@/i18n/server";
 import { isLocale, fmtNum, type Locale } from "@/i18n/config";
@@ -60,7 +61,7 @@ export default async function Home({
   const t = getT(lang);
   const n = (x: number) => fmtNum(lang, x);
   const sp = await searchParams;
-  const { brandCount, productCount, retailerCount } = await getStats();
+  const { brandCount, productCount } = await getStats();
   const cafeCount = getCafeSlimIndex().size;
 
   // Home is a matching tool, not a database search -- only grade/use/flavor
@@ -112,31 +113,25 @@ export default async function Home({
   }
   const seeAllHref = seeAllParams.toString() ? `/browse?${seeAllParams.toString()}` : "/browse";
 
+  const countryCount = getPlaceIndex().countries.size;
   const stats = [
-    { value: n(productCount), label: t("h.stats.products") },
-    { value: n(brandCount), label: t("h.stats.brands") },
-    { value: n(retailerCount), label: t("h.stats.retailers") },
-    { value: n(cafeCount), label: t("h.stats.cafes") },
+    { value: n(cafeCount), label: t("h2.s.cafes") },
+    { value: n(countryCount), label: t("h2.s.countries") },
+    { value: n(productCount), label: t("h2.s.products") },
+    { value: n(SUPPLIERS.length), label: t("h2.s.suppliers") },
+  ];
+  // The three ways in, and how the directory is built (chosen design, 2026-12-02). Every number is read from the live data.
+  const doors = [
+    { title: t("h2.c1.t"), text: t("h2.c1.d"), cta: t("h2.c1.b"), href: "/matcha-map" },
+    { title: t("h2.c2.t"), text: t("h2.c2.d", { brands: n(brandCount) }), cta: t("h2.c2.b"), href: "/browse" },
+    { title: t("h2.c3.t"), text: t("h2.c3.d", { suppliers: n(SUPPLIERS.length) }), cta: t("h2.c3.b"), href: "/wholesale" },
+  ];
+  const how: [string, string][] = [
+    [t("h2.how1.t"), t("h2.how1.d")],
+    [t("h2.how2.t"), t("h2.how2.d")],
+    [t("h2.how3.t"), t("h2.how3.d")],
   ];
 
-
-  const photoStrip = [
-    {
-      label: "harvest",
-      src: "/images/strip-the-harvest.jpg",
-      alt: t("h.photo.harvest"),
-    },
-    {
-      label: "afternoon",
-      src: "/images/strip-the-afternoon-break.jpg",
-      alt: t("h.photo.afternoon"),
-    },
-    {
-      label: "ingredient",
-      src: "/images/strip-the-ingredient.jpg",
-      alt: t("h.photo.ingredient"),
-    },
-  ];
 
   return (
     <main className="flex-1">
@@ -173,46 +168,52 @@ export default async function Home({
           ],
         }}
       />
-      <section className="relative overflow-hidden">
-        <div className="max-w-3xl mx-auto px-6 pt-10 pb-10 sm:pt-16 text-center">
-          <SiteSearch variant="hero" />
-          <p className="mt-3 flex flex-wrap items-center justify-center gap-2 text-sm">
-            <Link href="/matcha-map" className="rounded-full border border-line-strong bg-paper-raised px-4 py-1.5 text-ink hover:border-matcha hover:bg-matcha-soft">{t("h.hero.near")}</Link>
-            <Link href="/browse" className="rounded-full border border-line-strong bg-paper-raised px-4 py-1.5 text-ink hover:border-matcha hover:bg-matcha-soft">{t("h.hero.browse")}</Link>
-          </p>
-          <h1 className="mt-12 font-display text-[2.75rem] leading-[1.05] sm:text-[4.25rem] sm:leading-[1.02] font-semibold tracking-tight text-ink text-balance">
-            {t("h.hero.title")}
-          </h1>
-          <p className="mt-7 text-lg text-ink-muted max-w-xl mx-auto leading-relaxed">
-            {t("h.hero.lede", { products: n(productCount), brands: n(brandCount), cafes: n(cafeCount) })}
-          </p>
-        </div>
-        <div className="max-w-4xl mx-auto px-6 pb-16">
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-            {photoStrip.map((item, i) => (
-              <div key={item.label} className="relative aspect-[4/3] w-full overflow-hidden rounded-sm border border-line">
-                <Image
-                  src={item.src}
-                  alt={item.alt}
-                  fill
-                  priority={i === 0}
-                  sizes="(min-width: 640px) 33vw, 100vw"
-                  className="object-cover"
-                />
-              </div>
-            ))}
+      <section className="mx-auto max-w-[74rem] px-6 pt-10 pb-10 sm:pt-14">
+        <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-12">
+          <div>
+            <p className="text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-forest">MatchaDB</p>
+            <h1 className="mt-3 text-[2.6rem] font-semibold leading-[1.04] tracking-[-0.035em] text-ink text-balance sm:text-6xl">{t("h2.title")}</h1>
+            <p className="mt-5 max-w-[30em] text-lg leading-relaxed text-ink-muted sm:text-[1.2rem]">
+              {t("h2.lede", { cafes: n(cafeCount), countries: n(countryCount), products: n(productCount), brands: n(brandCount), suppliers: n(SUPPLIERS.length) })}
+            </p>
+            <p className="mt-7 flex flex-wrap gap-3">
+              <Link href="/matcha-map" className="rounded-full bg-matcha px-5 py-2.5 text-[0.95rem] font-semibold text-paper transition-colors hover:bg-forest">{t("h2.cta.near")}</Link>
+              <Link href="/browse" className="rounded-full border border-matcha px-5 py-2.5 text-[0.95rem] font-medium text-matcha transition-colors hover:bg-matcha-soft">{t("h2.cta.compare")}</Link>
+            </p>
+            <div className="mt-7 max-w-md"><SiteSearch variant="hero" /></div>
+          </div>
+          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl">
+            <Image src="/images/hero-matcha-garden.jpg" alt={t("h.photo.harvest")} fill priority sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
           </div>
         </div>
       </section>
 
-      <section className="bg-matcha">
-        <div className="max-w-5xl mx-auto px-6 py-12 grid grid-cols-2 sm:grid-cols-4 gap-8 sm:gap-6">
+      <section className="mx-auto max-w-[74rem] px-6">
+        <div className="grid gap-4 border-t border-line pt-8 md:grid-cols-3">
+          {doors.map((d) => (
+            <div key={d.href} className="flex flex-col rounded-[10px] border border-line bg-paper-raised p-6">
+              <h2 className="text-[1.35rem] font-semibold tracking-[-0.02em] text-ink">{d.title}</h2>
+              <p className="mt-2 mb-5 text-ink-muted">{d.text}</p>
+              <Link href={d.href} className="mt-auto w-fit rounded-full border border-matcha px-4 py-2 text-[0.95rem] font-medium text-matcha transition-colors hover:bg-matcha-soft">{d.cta}</Link>
+            </div>
+          ))}
+        </div>
+        <div className="mt-8 border-t border-line pt-8">
+          <p className="text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-forest">{t("h2.how.k")}</p>
+          <div className="mt-3 grid gap-7 md:grid-cols-3">
+            {how.map(([title, text]) => (
+              <div key={title}>
+                <h3 className="text-[1.2rem] font-semibold tracking-[-0.02em] text-ink">{title}</h3>
+                <p className="mt-2 text-ink-muted">{text}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+        <div className="mt-9 grid grid-cols-2 gap-6 rounded-xl bg-matcha px-7 py-7 text-paper sm:grid-cols-4 sm:px-9">
           {stats.map((s) => (
             <div key={s.label}>
-              <div className="font-display text-4xl sm:text-5xl font-semibold text-paper tabular-nums">
-                {s.value}
-              </div>
-              <div className="mt-2 text-sm text-paper/75">{s.label}</div>
+              <div className="text-[2.1rem] font-bold leading-tight tracking-[-0.03em] tabular-nums">{s.value}</div>
+              <div className="text-sm text-paper/85">{s.label}</div>
             </div>
           ))}
         </div>

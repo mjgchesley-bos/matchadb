@@ -34,6 +34,7 @@ import { getT } from "@/i18n/server";
 import { INTL_LANG, isLocale, localePath, type Locale } from "@/i18n/config";
 import { pageAlternates } from "@/i18n/seo";
 import { rich } from "@/i18n/rich";
+import type { Key } from "@/i18n/dictionaries";
 
 const fmtDate = (iso: string, lang: Locale) => new Date(iso + "T12:00:00").toLocaleDateString(INTL_LANG[lang], { year: "numeric", month: "short", day: "numeric" });
 // Café pages are built the first time someone asks for them, then kept for a day.
@@ -45,6 +46,8 @@ export function generateStaticParams() {
 }
 
 type Params = { lang: string; slug: string };
+// Section label: small, spaced capitals over a hairline (the restrained look).
+const KICK = "text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-forest";
 
 const hostOf = (u: string) => {
   try {
@@ -104,7 +107,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   // A venue renamed with its place in brackets keeps working at its old address, which now forwards to the current one (one page for Google, not two).
   if (slug !== cafeSlug(c)) permanentRedirect(localePath(lang, `/cafes/${cafeSlug(c)}`));
   const where = formatPlace(c, lang);
-  const near = nearbyCafes(c, 5);
+  const near = nearbyCafes(c, 6);
   const cc = (c.cc || "US").toUpperCase();
   const cityEntry = c.city ? getPlaceIndex().cities.get(`${cc}/${citySlug(c.city, cc === "US" ? c.state : "")}`) : undefined;
   const cityHub = cityEntry && cityEntry.cafes.length >= MIN_CAFES_FOR_CITY_PAGE ? cityEntry : null;
@@ -138,6 +141,19 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   const phone = visiblePhone(owner?.page.phone) ?? publishedPhone(c.id, c.phone) ?? publishedPhone(c.id, extra?.phone);
   const ownerHours = owner ? DAYS.filter(([k]) => owner.page.hours[k]).map(([k, name]) => `${name}: ${owner.page.hours[k]}`) : [];
   const hours = ownerHours.length ? ownerHours : (profile?.hours ?? extra?.hours ?? null);
+  // "Matcha served": item names from the researched menu, else the menu items read from the café's own site, else one clean priced item. Never invented.
+  const fromProfile = (profile?.menu ?? []).map((m) => m.name);
+  const fromSite = c.ev.filter((e) => e.st === 1).flatMap((e) => e.s).map((q) => q.replace(/\s+/g, " ").trim()).filter((q) => q.length > 0 && q.length <= 40);
+  const oneItem = matchaItem(c);
+  const served = [...new Set(fromProfile.length ? fromProfile : fromSite.length ? fromSite : oneItem ? [oneItem.name] : [])].slice(0, 8);
+  const why = t(c.via === "name" ? "cafe.why.name" : c.via === "reported" ? "cafe.why.reported" : c.via === "owner" ? "cafe.why.owner" : "cafe.why.web");
+  const catKey = `cafe.cat.${c.cat}` as Key;
+  const know: [string, string][] = [
+    ...(t(catKey) !== catKey ? [[t("cafe.k.type"), t(catKey)] as [string, string]] : []),
+    [t("cafe.k.listed"), why],
+    ...(/^\d{4}-\d{2}-\d{2}$/.test(c.checked ?? "") ? [[t("cafe.k.checked"), fmtDate(c.checked, lang)] as [string, string]] : []),
+  ];
+  const specialist = c.focus || c.via === "name";
 
   return (
     <main style={owner ? accentStyle(owner.page.accent) : undefined} className="flex-1 max-w-5xl mx-auto w-full px-6 py-10">
@@ -189,13 +205,13 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
 
       {owner?.page.cover_path && (
         // eslint-disable-next-line @next/next/no-img-element -- owner cover photo from storage
-        <img src={cafeMediaUrl(owner.page.cover_path)} alt={`${c.name}`} className="mt-3 h-40 w-full rounded-sm border-2 border-line-strong object-cover sm:h-64" />
+        <img src={cafeMediaUrl(owner.page.cover_path)} alt={`${c.name}`} className="mt-3 h-40 w-full rounded-[10px] border border-line object-cover sm:h-64" />
       )}
       {owner?.page.announcement && (
-        <p className="mt-3 rounded-sm border-2 border-matcha bg-matcha-soft px-4 py-3 text-sm font-medium text-forest" role="status">{owner.page.announcement}</p>
+        <p className="mt-3 rounded-[10px] border border-matcha bg-matcha-soft px-4 py-3 text-sm font-medium text-forest" role="status">{owner.page.announcement}</p>
       )}
-      <header className="mt-3 rounded-md border-2 border-matcha bg-gradient-to-br from-matcha-soft via-paper-raised to-paper-raised p-5 shadow-sm sm:p-6">
-        <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_22rem]">
+      <header className="mt-5">
+        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_22rem]">
           <div className="min-w-0">
             <div className="flex items-center gap-4">
               {owner?.page.logo_path && (
@@ -206,13 +222,14 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
             </div>
             <p className="mt-2 text-ink-muted">{where}</p>
             {owner?.page.tagline && <p className="mt-2 font-display text-lg text-forest">{owner.page.tagline}</p>}
-            {(owner || isTakeHome(c.id)) && (
-              <p className="mt-2 flex flex-wrap gap-2">
+            {(owner || specialist || isTakeHome(c.id)) && (
+              <p className="mt-3 flex flex-wrap gap-2">
+                {specialist && <span className="inline-flex items-center rounded-full bg-matcha px-3 py-0.5 text-xs font-semibold text-paper">{t("cafe.chip.specialist")}</span>}
                 {owner && <span className="inline-flex items-center gap-1.5 rounded-full border border-matcha bg-matcha-soft px-3 py-0.5 text-xs font-medium text-forest">✓ Verified owner</span>}
                 {isTakeHome(c.id) && <span className="inline-flex items-center gap-1.5 rounded-full border border-gold bg-gold-soft px-3 py-0.5 text-xs font-medium text-ink">{t("cafe.takehome")}</span>}
               </p>
             )}
-            <ProductRating key={c.id} cafeId={c.id} productName={c.name} className="mt-4 rounded-sm border border-line bg-paper px-4 py-3 max-w-md" />
+            <ProductRating key={c.id} cafeId={c.id} productName={c.name} className="mt-4 rounded-[10px] border border-line bg-paper-raised px-4 py-3 max-w-md" />
             {extra?.desc && !profile?.about && (
               <p className="mt-4 max-w-prose text-sm italic leading-relaxed text-ink-muted">
                 &ldquo;{extra.desc}&rdquo; <span className="not-italic text-ink-faint">· {ownHost}</span>
@@ -263,36 +280,63 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
             </div>
             <div className="mt-4"><SocialIcons links={socialLinks} /></div>
           </div>
-          <div className="flex flex-col gap-4">
-            <div className="overflow-hidden rounded-md border-2 border-matcha bg-paper-raised shadow-md">
+          <div>
+            <div className="overflow-hidden rounded-[10px] border border-line bg-paper-raised">
               <MiniMap lat={c.lat} lng={c.lng} label={`Map of ${c.name}`} />
-              <a href={directionsUrl(c)} target="_blank" rel="noopener noreferrer" className="flex items-center justify-between gap-3 border-t-2 border-matcha bg-matcha-soft px-4 py-2.5 text-sm hover:bg-matcha hover:text-paper transition-colors group">
-                <span className="min-w-0 truncate font-medium text-ink group-hover:text-paper">{c.address || loc(c, lang)}</span>
-                <span className="shrink-0 font-mono text-xs uppercase tracking-[0.15em] text-forest group-hover:text-paper">{t("cafe.directions")} →</span>
+              <a href={directionsUrl(c)} target="_blank" rel="noopener noreferrer" className="group flex items-center justify-between gap-3 border-t border-line px-4 py-2.5 text-sm transition-colors hover:bg-matcha-soft">
+                <span className="min-w-0 truncate font-medium text-ink">{c.address || loc(c, lang)}</span>
+                <span className="shrink-0 font-medium text-matcha">{t("cafe.directions")} →</span>
               </a>
             </div>
-            {hours && hours.length > 0 && (
-              <div className="overflow-hidden rounded-md border-2 border-matcha bg-paper-raised shadow-md">
-                <h2 className="flex items-center gap-2 bg-matcha px-4 py-2.5 font-mono text-xs uppercase tracking-[0.2em] text-paper">
-                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
-                  Hours
-                </h2>
-                <dl className="divide-y divide-line px-4">
+          </div>
+        </div>
+
+        {/* The field guide: what a visitor decides on, in three columns. Every line is a fact we hold or the owner set. */}
+        <div className={`mt-8 grid gap-8 border-t border-line pt-7 ${served.length > 0 ? "md:grid-cols-3" : "md:grid-cols-2"}`}>
+          <div>
+            <h2 className={KICK}>{t("cafe.k.hours")}</h2>
+            {hours && hours.length > 0 ? (
+              <>
+                <dl className="mt-3">
                   {formatHours(hours, c.cc).map((h) => (
-                    <div key={h.days + h.time} className="flex items-baseline justify-between gap-4 py-2 text-sm">
-                      {h.days && <dt className="font-semibold text-ink">{h.days}</dt>}
+                    <div key={h.days + h.time} className="flex items-baseline justify-between gap-4 border-t border-line py-2 text-[0.95rem]">
+                      {h.days && <dt className="font-medium text-ink">{h.days}</dt>}
                       <dd className={`tabular-nums text-ink ${h.days ? "text-right" : ""}`}>{h.time}</dd>
                     </div>
                   ))}
                 </dl>
-                <p className="border-t border-line bg-paper px-4 py-2 text-xs text-ink-faint">{ownerHours.length ? "Set by the owner." : profile?.hours ? "As reported at opening; check before you go." : "From their website; check before you go."}</p>
-              </div>
+                <p className="mt-2 text-xs text-ink-faint">{ownerHours.length ? "Set by the owner." : profile?.hours ? "As reported at opening; check before you go." : "From their website; check before you go."}</p>
+              </>
+            ) : (
+              <p className="mt-3 text-sm text-ink-muted">{t("cafe.hours.none")}</p>
             )}
+          </div>
+          {/* shown only when we hold item names; the reason a café is listed is already in "Good to know" */}
+          {served.length > 0 && (
+            <div>
+              <h2 className={KICK}>{t("cafe.k.served")}</h2>
+              <p className="mt-3 flex flex-wrap gap-1.5">
+                {served.map((x) => (
+                  <span key={x} className="rounded-full bg-matcha-soft px-3 py-0.5 text-[0.85rem] font-medium text-forest">{x}</span>
+                ))}
+              </p>
+            </div>
+          )}
+          <div>
+            <h2 className={KICK}>{t("cafe.k.know")}</h2>
+            <dl className="mt-3">
+              {know.map(([k, v]) => (
+                <div key={k} className="grid grid-cols-[38%_1fr] gap-3 border-t border-line py-2 text-[0.95rem]">
+                  <dt className="pt-0.5 text-[0.7rem] font-semibold uppercase tracking-[0.1em] text-ink-faint">{k}</dt>
+                  <dd className="text-ink">{v}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
         </div>
       </header>
 
-      {/* The cards below the header, in the owner's order (standard: photos, menu, shop, reviews, web links, about). */}
+      {/* The cards below the header, in the owner's order (standard: photos, reviews, menu, shop, about). */}
       {(() => {
         const cards: Record<CafeSection, React.ReactNode> = {
           photos: (
@@ -401,9 +445,9 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
       })()}
 
       {near.length > 0 && (
-        <section className="mt-8 rounded-sm border-2 border-line bg-paper-raised p-5 sm:p-6" aria-labelledby="cafe-near">
+        <section className="mt-10 border-t border-line pt-7" aria-labelledby="cafe-near">
           <div className="flex flex-wrap items-baseline justify-between gap-3">
-            <h2 id="cafe-near" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">
+            <h2 id="cafe-near" className={KICK}>
               {t("cafe.near")}
             </h2>
             {/* the city page is what people searching "matcha near me" land on: link every café to its own town's list */}
@@ -413,26 +457,30 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               </Link>
             )}
           </div>
-          <ul className="mt-3 grid gap-2 sm:grid-cols-2">
-            {near.map((n) => (
-              <li key={n.id} className="flex items-baseline justify-between gap-3 rounded-sm border border-line bg-paper px-4 py-2.5 hover:border-matcha hover:bg-matcha-soft">
-                <Link href={`/cafes/${cafeSlug(n)}`} className="min-w-0 text-ink hover:text-matcha">
-                  <span className="font-medium">{n.name}</span>
-                  <span className="block text-xs text-ink-faint">{loc(n, lang)}</span>
-                </Link>
-                <span className="text-xs tabular-nums text-ink-muted whitespace-nowrap rounded-full bg-matcha-soft px-2 py-0.5">
-                  {(() => {
-                    const d = !n.cc || n.cc === "US" ? n.miles : n.miles * 1.609344;
-                    return `${d < 10 ? d.toFixed(1) : Math.round(d)} ${!n.cc || n.cc === "US" ? "mi" : "km"}`;
-                  })()}
-                </span>
-              </li>
-            ))}
+          <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {near.map((n) => {
+              const d = !n.cc || n.cc === "US" ? n.miles : n.miles * 1.609344;
+              const it = matchaItem(n);
+              return (
+                <li key={n.id} className="rounded-[10px] border border-line bg-paper-raised p-5 transition-colors hover:border-matcha">
+                  <Link href={`/cafes/${cafeSlug(n)}`} className="font-semibold text-ink hover:text-matcha">{n.name}</Link>
+                  <span className="mt-0.5 block text-[0.8rem] tabular-nums text-ink-faint">
+                    {`${d < 10 ? d.toFixed(1) : Math.round(d)} ${!n.cc || n.cc === "US" ? "mi" : "km"}`} · {loc(n, lang)}
+                  </span>
+                  {(n.focus || n.via === "name" || it) && (
+                    <span className="mt-3 flex flex-wrap gap-1.5">
+                      {(n.focus || n.via === "name") && <span className="rounded-full bg-matcha px-3 py-0.5 text-[0.8rem] font-semibold text-paper">{t("cafe.chip.specialist")}</span>}
+                      {it && <span className="rounded-full bg-matcha-soft px-3 py-0.5 text-[0.8rem] font-medium text-forest">{it.name}, {it.price}</span>}
+                    </span>
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </section>
       )}
 
-      <p className="mt-8 rounded-sm border border-line bg-paper-raised px-5 py-4 text-sm text-ink-muted">
+      <p className="mt-10 border-t border-line pt-5 text-sm text-ink-muted">
         {rich(t("cafe.correct", { link: "{link}" }), {
           link: (
             <a href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`MatchaDB café correction: ${c.name}`)}`} className={link}>

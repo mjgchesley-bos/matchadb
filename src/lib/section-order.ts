@@ -1,5 +1,6 @@
 // The cards a business owner can rearrange on their page, in the standard order (supabase/section_order.sql allows these, plus the retired "web" card, which is ignored).
-export const CAFE_SECTIONS = ["photos", "menu", "shop", "reviews", "about"] as const;
+// Standard order since 2026-12-02: photos and reviews sit above the menu (owner: "keep ratings, reviews, and photos towards the top"). An owner's saved order still wins.
+export const CAFE_SECTIONS = ["photos", "reviews", "menu", "shop", "about"] as const;
 export type CafeSection = (typeof CAFE_SECTIONS)[number];
 
 export const SUPPLIER_SECTIONS = ["about", "terms", "products", "photos", "files", "contact", "offer", "catalog", "details"] as const;

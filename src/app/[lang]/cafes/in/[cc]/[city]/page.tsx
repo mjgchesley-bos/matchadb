@@ -10,6 +10,8 @@ import { JsonLd } from "@/components/JsonLd";
 import { SITE_URL } from "@/lib/site";
 import { cafeSlug, countryName, formatPlace } from "@/lib/cafe-types";
 import type { Cafe } from "@/lib/cafe-types";
+import { CityCafeGrid } from "@/components/CityCafeGrid";
+import type { Key } from "@/i18n/dictionaries";
 import { isLocale, localePath, type Locale } from "@/i18n/config";
 import { getT } from "@/i18n/server";
 import { pageAlternates } from "@/i18n/seo";
@@ -22,6 +24,8 @@ export function generateStaticParams() {
 }
 
 type Params = { lang: string; cc: string; city: string };
+// Section label: small, spaced capitals over a hairline (the restrained look).
+const KICK = "text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-forest";
 
 function find(cc: string, city: string) {
   const slug = decodeURIComponent(city);
@@ -143,7 +147,7 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
       ]
     : [];
   return (
-    <main className="flex-1 max-w-4xl mx-auto w-full px-6 py-10">
+    <main className="flex-1 max-w-6xl mx-auto w-full px-6 py-10">
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -180,14 +184,14 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
         ] as [string, string][]) : undefined}
       />
       {en && picks.length > 0 && (
-        <section className="mt-6 rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm sm:p-6" aria-labelledby="picks">
-          <h2 id="picks" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Best places for matcha in {label}</h2>
+        <section className="mt-8 border-t border-line pt-7" aria-labelledby="picks">
+          <h2 id="picks" className={KICK}>Best places for matcha in {label}</h2>
           <p className="mt-1 text-sm text-ink-muted">Cafés where matcha is front and centre, or where we found a priced matcha item on their own menu.</p>
           <ul className="mt-3 grid gap-3 sm:grid-cols-2">
             {picks.map((c) => {
               const it = itemOf.get(c.id);
               return (
-                <li key={c.id} className="rounded-sm border-2 border-line bg-paper p-4 hover:border-matcha hover:bg-matcha-soft">
+                <li key={c.id} className="rounded-[10px] border border-line bg-paper-raised p-4 transition-colors hover:border-matcha">
                   <Link href={`/cafes/${cafeSlug(c)}`} className="font-medium text-ink hover:text-matcha">{c.name}</Link>
                   <span className="block text-sm text-ink-faint">{formatPlace(c, lang)}</span>
                   {it && <span className="mt-1 block text-sm text-ink-muted">{it.name}, {it.price}</span>}
@@ -197,27 +201,32 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
           </ul>
         </section>
       )}
-      <section className="mt-6 rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm sm:p-6" aria-labelledby="all-cafes">
-      <h2 id="all-cafes" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">{en ? `All ${cafes.length} matcha cafés in ${label}` : t("pl.city.h1", { place })}</h2>
-      <ul className="mt-3 divide-y-2 divide-line">
-        {cafes.map((c) => {
-          const it = itemOf.get(c.id);
-          return (
-            <li key={c.id} className="py-3">
-              <Link href={`/cafes/${cafeSlug(c)}`} className="font-medium text-ink hover:text-matcha">{c.name}</Link>
-              {en && (c.focus || c.via === "name") && <span className="ml-2 rounded-full border border-matcha bg-matcha-soft px-2 py-0.5 align-middle text-[0.7rem] font-medium text-forest">Matcha specialist</span>}
-              {en && it && <span className="ml-2 text-sm text-ink-muted">{it.name}, {it.price}</span>}
-              <span className="block text-sm text-ink-faint">{formatPlace(c, lang)}</span>
-              {hoursOf.get(c.id) && <span className="block text-sm text-ink-muted">{hoursOf.get(c.id)!.map((h) => `${h.days ? h.days + " " : ""}${h.time}`).join(" · ")}</span>}
-            </li>
-          );
-        })}
-      </ul>
+      <section className="mt-8 border-t border-line pt-7" aria-labelledby="all-cafes">
+        <h2 id="all-cafes" className={KICK}>{en ? `All ${cafes.length} matcha cafés in ${label}` : t("pl.city.h1", { place })}</h2>
+        <CityCafeGrid
+          labels={{ all: t("city.f.all"), specialist: t("cafe.chip.specialist"), menu: t("city.f.menu"), hours: t("city.f.hours"), price: t("city.f.price"), none: t("city.none") }}
+          cafes={cafes.map((c) => {
+            const it = itemOf.get(c.id);
+            const h = hoursOf.get(c.id);
+            const catKey = `cafe.cat.${c.cat}` as Key;
+            const cat = t(catKey);
+            return {
+              slug: cafeSlug(c),
+              name: c.name,
+              place: formatPlace(c, lang),
+              specialist: c.focus || c.via === "name",
+              menu: !!c.menu,
+              item: it ? `${it.name}, ${it.price}` : null,
+              hours: h ? h.map((x) => `${x.days ? x.days + " " : ""}${x.time}`).join(" · ") : null,
+              cat: cat === catKey ? null : cat,
+            };
+          })}
+        />
       </section>
       {faq.length > 0 && (
-        <section className="mt-6 rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm sm:p-6" aria-labelledby="city-faq">
-          <h2 id="city-faq" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Matcha in {label}: quick answers</h2>
-          <dl className="mt-3 divide-y-2 divide-line">
+        <section className="mt-8 border-t border-line pt-7" aria-labelledby="city-faq">
+          <h2 id="city-faq" className={KICK}>Matcha in {label}: quick answers</h2>
+          <dl className="mt-3 divide-y divide-line">
             {faq.map(([q, a]) => (
               <div key={q} className="py-3">
                 <dt className="font-medium text-ink">{q}</dt>
@@ -228,11 +237,11 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
         </section>
       )}
       {en && nearby.length > 0 && (
-        <section className="mt-6 rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm sm:p-6" aria-labelledby="nearby">
-          <h2 id="nearby" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Matcha in nearby cities</h2>
+        <section className="mt-8 border-t border-line pt-7" aria-labelledby="nearby">
+          <h2 id="nearby" className={KICK}>Matcha in nearby cities</h2>
           <p className="mt-3 flex flex-wrap gap-2 text-sm">
             {nearby.map((x) => (
-              <Link key={x.slug} href={cityPath(x)} className="rounded-full border-2 border-line-strong px-3 py-1 text-ink hover:bg-matcha-soft">
+              <Link key={x.slug} href={cityPath(x)} className="rounded-full border border-line-strong bg-paper-raised px-3 py-1 text-ink hover:border-matcha">
                 {cityLabel(x, lang)} ({x.cafes.length})
               </Link>
             ))}
