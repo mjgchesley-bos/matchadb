@@ -116,7 +116,7 @@ export default async function NewsPage({ params }: { params: Promise<{ lang: str
         <aside aria-labelledby="n-latest" className="rounded-sm border border-line border-t-4 border-t-matcha bg-paper-raised p-5 lg:sticky lg:top-6 lg:self-start">
           <h2 id="n-latest" className="font-display text-xl font-semibold text-ink">Latest, in order</h2>
           <p className="text-xs text-ink-faint">Newest first, by day</p>
-          <div className="mt-4 max-h-[70vh] overflow-y-auto pr-2">
+          <div className="mt-4 max-h-[70vh] overflow-y-auto pl-2 pr-2">
             <ol className="border-l-2 border-line pl-5">
               {groups.map((g) => (
                 <li key={g.date} className="relative pb-5">

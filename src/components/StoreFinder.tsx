@@ -419,7 +419,7 @@ export function StoreFinder({
           )}
         </div>
 
-        <section aria-label={t("c.st.listLabel")} className="lg:h-[640px] lg:overflow-y-auto">
+        <section aria-label={t("c.st.listLabel")} className="lg:h-[640px] lg:overflow-y-auto lg:-ml-1.5 lg:pl-1.5 lg:pr-1">
           <p className="text-sm text-ink-muted mb-3" aria-live="polite">
             {origin
               ? radius > 0

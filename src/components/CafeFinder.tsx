@@ -741,7 +741,7 @@ export function CafeFinder({ contactEmail, initialRegion = "us", explicitRegion 
           </div>
         </div>
 
-        <section aria-label={t("c.cf.listLabel")} className="lg:h-[648px] lg:overflow-y-auto">
+        <section aria-label={t("c.cf.listLabel")} className="lg:h-[648px] lg:overflow-y-auto lg:-ml-1.5 lg:pl-1.5 lg:pr-1">
           {loadError ? (
             <p className="text-sm text-ink-muted">{t("c.cf.loadError")}</p>
           ) : all === null ? (
