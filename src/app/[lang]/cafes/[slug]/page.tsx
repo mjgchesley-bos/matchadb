@@ -20,6 +20,7 @@ import { Fragment } from "react";
 import { CAFE_SECTIONS, sectionOrder, type CafeSection } from "@/lib/section-order";
 import { getCafeProfile, getCafeExtras, isTakeHome } from "@/lib/cafe-profiles";
 import { MiniMap } from "@/components/MiniMap";
+import { DrinkIcon } from "@/components/DrinkIcon";
 import { OwnerCafeSections } from "@/components/OwnerCafeSections";
 import { cafeHasOwner, getOwnerData, ownedPageFreshness } from "@/lib/cafe-owner-page-server";
 import { accentStyle, cafeMediaUrl, DAYS } from "@/lib/cafe-owner-page";
@@ -203,6 +204,12 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
         // eslint-disable-next-line @next/next/no-img-element -- owner cover photo from storage
         <img src={cafeMediaUrl(owner.page.cover_path)} alt={`${c.name}`} className="mt-3 h-40 w-full rounded-[10px] border border-line object-cover sm:h-64" />
       )}
+      {/* No cover photo: the page opens on a wide map of the café's street instead of a blank top (2026-12-03). */}
+      {!owner?.page.cover_path && (
+        <div className="mt-3 overflow-hidden rounded-[10px] border border-line bg-paper-raised">
+          <MiniMap wide lat={c.lat} lng={c.lng} label={`Map of ${c.name}`} />
+        </div>
+      )}
       {owner?.page.announcement && (
         <p className="mt-3 rounded-[10px] border border-matcha bg-matcha-soft px-4 py-3 text-sm font-medium text-forest" role="status">{owner.page.announcement}</p>
       )}
@@ -297,8 +304,8 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
           </div>
           <div>
             <div className="overflow-hidden rounded-[10px] border border-line bg-paper-raised">
-              <MiniMap lat={c.lat} lng={c.lng} label={`Map of ${c.name}`} />
-              <a href={directionsUrl(c)} target="_blank" rel="noopener noreferrer" className="group flex items-center justify-between gap-3 border-t border-line px-4 py-2.5 text-sm transition-colors hover:bg-matcha-soft">
+              {owner?.page.cover_path && <MiniMap lat={c.lat} lng={c.lng} label={`Map of ${c.name}`} />}
+              <a href={directionsUrl(c)} target="_blank" rel="noopener noreferrer" className={`group flex items-center justify-between gap-3 px-4 py-3 text-sm transition-colors hover:bg-matcha-soft ${owner?.page.cover_path ? "border-t border-line" : ""}`}>
                 <span className="min-w-0 truncate font-medium text-ink">{c.address || loc(c, lang)}</span>
                 <span className="shrink-0 font-medium text-matcha">{t("cafe.directions")} →</span>
               </a>
@@ -356,7 +363,24 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
                 {c.via === "name" ? t("cafe.menu.name") : c.via === "reported" ? t("cafe.menu.reported") : c.via === "owner" ? t("cafe.menu.owner") : t("cafe.menu.web", { date: fmtDate(c.checked, lang) })}
               </p>
             )}
-            {profile?.menu && profile.menu.length > 0 && (
+            {/* a short menu is drawn as tiles, each with a small picture of the kind of drink; a long one stays a compact list */}
+            {profile?.menu && profile.menu.length > 0 && profile.menu.length <= 8 && (
+              <ul className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+                {profile.menu.map((m) => (
+                  <li key={m.name} className="flex items-start gap-3.5 rounded-[10px] border border-line bg-paper p-3.5">
+                    <DrinkIcon name={m.name} />
+                    <div className="min-w-0 flex-1">
+                      <div className="flex items-baseline justify-between gap-4">
+                        <span className="font-semibold leading-snug text-ink">{m.name}</span>
+                        {(m.price ?? null) !== null && <span className="shrink-0 text-sm tabular-nums text-ink-muted">{m.price}</span>}
+                      </div>
+                      {m.note && <p className="mt-0.5 text-[0.85rem] leading-relaxed text-ink-muted">{m.note}</p>}
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {profile?.menu && profile.menu.length > 8 && (
               <ul className="mt-4 grid max-w-4xl grid-cols-1 gap-x-10 border-t border-line sm:grid-cols-2">
                 {/* a compact menu list: name and price on one line, the café's own note under it */}
                 {profile.menu.map((m) => (
