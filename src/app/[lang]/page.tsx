@@ -121,16 +121,11 @@ export default async function Home({
     { value: n(productCount), label: t("h2.s.products") },
     { value: n(SUPPLIERS.length), label: t("h2.s.suppliers") },
   ];
-  // The three ways in, and how the directory is built (chosen design, 2026-12-02). Every number is read from the live data.
+  // The three ways in (chosen design, 2026-12-02). Every number is read from the live data.
   const doors = [
     { title: t("h2.c1.t"), text: t("h2.c1.d"), cta: t("h2.c1.b"), href: "/matcha-map", art: "map" as const },
     { title: t("h2.c2.t"), text: t("h2.c2.d", { brands: n(brandCount) }), cta: t("h2.c2.b"), href: "/browse", art: "compare" as const },
     { title: t("h2.c3.t"), text: t("h2.c3.d", { suppliers: n(SUPPLIERS.length) }), cta: t("h2.c3.b"), href: "/wholesale", art: "wholesale" as const },
-  ];
-  const how: [string, string][] = [
-    [t("h2.how1.t"), t("h2.how1.d")],
-    [t("h2.how2.t"), t("h2.how2.d")],
-    [t("h2.how3.t"), t("h2.how3.d")],
   ];
 
 
@@ -209,17 +204,6 @@ export default async function Home({
               <div className="text-sm text-paper/85">{s.label}</div>
             </div>
           ))}
-        </div>
-        <div className="mt-8 border-t border-line pt-8">
-          <p className="text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-forest">{t("h2.how.k")}</p>
-          <div className="mt-3 grid gap-7 md:grid-cols-3">
-            {how.map(([title, text]) => (
-              <div key={title}>
-                <h3 className="text-[1.2rem] font-semibold tracking-[-0.02em] text-ink">{title}</h3>
-                <p className="mt-2 text-ink-muted">{text}</p>
-              </div>
-            ))}
-          </div>
         </div>
       </section>
 
