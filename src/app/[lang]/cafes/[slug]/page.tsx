@@ -48,6 +48,8 @@ export function generateStaticParams() {
 type Params = { lang: string; slug: string };
 // Section label: small, spaced capitals over a hairline (the restrained look).
 const KICK = "text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-forest";
+// One look for every link-out under the name (website, menu, order, reserve): an outlined button. Directions alone is filled.
+const BTN = "self-center rounded-full border border-matcha px-4 py-1.5 font-medium text-matcha transition-colors hover:bg-matcha-soft";
 
 const hostOf = (u: string) => {
   try {
@@ -235,7 +237,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
                 &ldquo;{extra.desc}&rdquo; <span className="not-italic text-ink-faint">· {ownHost}</span>
               </p>
             )}
-            <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+            <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2.5 text-sm">
               <a href={directionsUrl(c)} target="_blank" rel="noopener noreferrer" className="rounded-full bg-matcha px-5 py-2 font-medium text-paper hover:bg-forest transition-colors">
                 {t("cafe.directions")}
               </a>
@@ -244,40 +246,49 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               {!claimed && c.id !== DEMO_CAFE_ID && <ClaimButton kind="cafe" id={c.id} name={c.name} />}
               {c.id !== DEMO_CAFE_ID && <BusinessMessageButton handle={`cafe:${c.id}`} />}
               {siteUrl && (
-                <a href={siteUrl} target="_blank" rel="noopener noreferrer" className="self-center rounded-full border border-matcha px-4 py-1.5 font-medium text-matcha hover:bg-matcha-soft">
+                <a href={siteUrl} target="_blank" rel="noopener noreferrer" className={BTN}>
                   {t("cafe.website", { host: hostOf(siteUrl) })}
                 </a>
               )}
               {c.menu && (
-                <a href={c.menu} target="_blank" rel="noopener noreferrer" className="self-center text-matcha hover:text-forest underline">
+                <a href={c.menu} target="_blank" rel="noopener noreferrer" className={BTN}>
                   {t("cafe.fullMenu")}
                 </a>
               )}
               {c.platform && !owner?.page.order_url && (
-                <a href={c.platform} target="_blank" rel="noopener noreferrer" className="self-center text-matcha hover:text-forest underline">
+                <a href={c.platform} target="_blank" rel="noopener noreferrer" className={BTN}>
                   {t("cafe.order")}
                 </a>
               )}
               {c.pdf && (
-                <a href={c.pdf} target="_blank" rel="noopener noreferrer" className="self-center text-matcha hover:text-forest underline">
+                <a href={c.pdf} target="_blank" rel="noopener noreferrer" className={BTN}>
                   {t("cafe.pdf")}
                 </a>
               )}
               {owner?.page.order_url && (
-                <a href={owner.page.order_url} target="_blank" rel="noopener noreferrer" className="self-center rounded-full border border-matcha px-4 py-1.5 font-medium text-matcha hover:bg-matcha-soft">Order online</a>
+                <a href={owner.page.order_url} target="_blank" rel="noopener noreferrer" className={BTN}>Order online</a>
               )}
               {owner?.page.reservation_url && (
-                <a href={owner.page.reservation_url} target="_blank" rel="noopener noreferrer" className="self-center rounded-full border border-matcha px-4 py-1.5 font-medium text-matcha hover:bg-matcha-soft">Reserve a table</a>
-              )}
-              {owner?.page.public_email && (
-                <a href={`mailto:${owner.page.public_email}`} className="self-center text-matcha hover:text-forest underline">{owner.page.public_email}</a>
-              )}
-              {phone && (
-                <a href={`tel:${phone.replace(/[^\d+]/g, "")}`} className="self-center text-matcha hover:text-forest underline">
-                  {phone.replace(/^\+?1?[\s-]*(\d{3})[\s.-]*(\d{3})[\s.-]*(\d{4})$/, "($1) $2-$3")}
-                </a>
+                <a href={owner.page.reservation_url} target="_blank" rel="noopener noreferrer" className={BTN}>Reserve a table</a>
               )}
             </div>
+            {/* contact details read as plain lines with an icon, the way the sites we model list them; every link-out above is the same outlined button */}
+            {(phone || owner?.page.public_email) && (
+              <p className="mt-4 flex flex-wrap items-center gap-x-6 gap-y-2 text-[0.95rem]">
+                {phone && (
+                  <a href={`tel:${phone.replace(/[^\d+]/g, "")}`} className="inline-flex items-center gap-2 text-ink hover:text-matcha">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="text-matcha"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" /></svg>
+                    {phone.replace(/^\+?1?[\s-]*(\d{3})[\s.-]*(\d{3})[\s.-]*(\d{4})$/, "($1) $2-$3")}
+                  </a>
+                )}
+                {owner?.page.public_email && (
+                  <a href={`mailto:${owner.page.public_email}`} className="inline-flex items-center gap-2 text-ink hover:text-matcha">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="text-matcha"><path d="M3 6h18v12H3zM3 7l9 6 9-6" /></svg>
+                    {owner.page.public_email}
+                  </a>
+                )}
+              </p>
+            )}
             <div className="mt-4"><SocialIcons links={socialLinks} /></div>
           </div>
           <div>
