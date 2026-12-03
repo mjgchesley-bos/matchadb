@@ -9,7 +9,9 @@ import { getT } from "@/i18n/server";
 import { pageAlternates } from "@/i18n/seo";
 
 // Built the first time someone asks for it, then kept for a day.
-export const revalidate = 86400;
+// A week: this page's data only changes when the site is rebuilt, and a rebuild clears the cache anyway. Shorter lifetimes just made
+// the host re-render every crawled page daily (hosting bill). Pages a business owns still lower themselves to 5 minutes.
+export const revalidate = 604800;
 export const dynamicParams = true;
 export function generateStaticParams() {
   return [];

@@ -33,7 +33,9 @@ function clip(text: string, n: number) {
 
 // Cached at the CDN for a day, rebuilt in the background: without generateStaticParams Next renders this page from scratch on EVERY request
 // (each crawler hit cost compute time; AWS Amplify bill Nov 2026). Built the first time someone asks, then kept; owners' saves refresh their page at once.
-export const revalidate = 86400;
+// A week: this page's data only changes when the site is rebuilt, and a rebuild clears the cache anyway. Shorter lifetimes just made
+// the host re-render every crawled page daily (hosting bill). Pages a business owns still lower themselves to 5 minutes.
+export const revalidate = 604800;
 export const dynamicParams = true;
 export function generateStaticParams() {
   return [];

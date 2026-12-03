@@ -8,7 +8,9 @@ import { isLocale, type Locale } from "@/i18n/config";
 import { getT } from "@/i18n/server";
 import { pageAlternates } from "@/i18n/seo";
 
-export const revalidate = 86400;
+// A week: this page's data only changes when the site is rebuilt, and a rebuild clears the cache anyway. Shorter lifetimes just made
+// the host re-render every crawled page daily (hosting bill). Pages a business owns still lower themselves to 5 minutes.
+export const revalidate = 604800;
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang: raw } = await params;

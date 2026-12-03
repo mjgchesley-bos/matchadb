@@ -122,7 +122,10 @@ export function MatchTool({
   options,
   clearHref,
   compact,
+  target = "/",
 }: {
+  // Where a choice is sent. The home page sends it to the Product database so the home page can stay cached.
+  target?: string;
   filters: BrowseFilters;
   options: { grades: string[]; flavors: string[]; uses: string[] };
   clearHref: string;
@@ -194,7 +197,7 @@ export function MatchTool({
     }
     const query = params.toString();
     startTransition(() => {
-      router.push(localePath(lang, query ? `/?${query}` : "/"), { scroll: false });
+      router.push(localePath(lang, query ? `${target === "/" ? "/" : target}?${query}` : target), { scroll: target === "/" ? false : true });
     });
   }
 

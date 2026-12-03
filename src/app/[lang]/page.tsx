@@ -49,19 +49,22 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   return { title: { absolute: "MatchaDB: Matcha Café Map and Matcha Product Database" }, alternates: pageAlternates(l, "/"), description, openGraph: { description, url: SITE_URL, siteName: SITE_NAME, title: "MatchaDB: matcha café map and product database" } };
 }
 
+// Prerendered and served from the CDN, refreshed hourly. The page must not read the request (query string, cookies, headers):
+// doing so makes the host render it on every visit, which is what ran up the hosting bill.
+export const revalidate = 3600;
+
 export default async function Home({
   params,
-  searchParams,
 }: {
   params: Promise<{ lang: string }>;
-  searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
   const { lang: rawLang } = await params;
   if (!isLocale(rawLang)) notFound();
   const lang: Locale = rawLang;
   const t = getT(lang);
   const n = (x: number) => fmtNum(lang, x);
-  const sp = await searchParams;
+  // The match tool opens the Product database with the visitor's choice, so the home page itself never has filters.
+  const sp: Record<string, string | string[] | undefined> = {};
   const { brandCount, productCount } = await getStats();
   const cafeCount = getCafeSlimIndex().size;
 
@@ -232,7 +235,7 @@ export default async function Home({
         <div className="flex flex-col gap-10 lg:flex-row lg:items-start lg:gap-12">
           <aside className="lg:w-72 lg:shrink-0 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto">
             <p className="font-mono text-sm tracking-[0.2em] uppercase text-forest mb-6">{t("h.match.eyebrow")}</p>
-            <MatchTool filters={filters} options={filterOptions} clearHref="/" compact />
+            <MatchTool filters={filters} options={filterOptions} clearHref="/" target="/browse" compact />
           </aside>
 
           <div className="min-w-0 flex-1">

@@ -38,7 +38,9 @@ import type { Key } from "@/i18n/dictionaries";
 
 const fmtDate = (iso: string, lang: Locale) => new Date(iso + "T12:00:00").toLocaleDateString(INTL_LANG[lang], { year: "numeric", month: "short", day: "numeric" });
 // Café pages are built the first time someone asks for them, then kept for a day.
-export const revalidate = 86400;
+// A week: this page's data only changes when the site is rebuilt, and a rebuild clears the cache anyway. Shorter lifetimes just made
+// the host re-render every crawled page daily (hosting bill). Pages a business owns still lower themselves to 5 minutes.
+export const revalidate = 604800;
 export const dynamicParams = true;
 // Needed for the line above to take effect: a dynamic route with no generateStaticParams is rendered on every request and never cached.
 export function generateStaticParams() {

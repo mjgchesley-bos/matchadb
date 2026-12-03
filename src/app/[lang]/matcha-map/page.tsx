@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "@/i18n/Link";
-import { CafeFinder } from "@/components/CafeFinder";
-import { REGIONS, regionByKey } from "@/lib/cafe-regions";
+import { CafeFinderFromUrl } from "@/components/CafeFinderFromUrl";
+import { REGIONS } from "@/lib/cafe-regions";
 import { getAllCafes } from "@/lib/cafes";
 import { cityPath, getPlaceIndex } from "@/lib/cafe-places";
 import { CONTACT_EMAIL } from "@/lib/site";
@@ -21,14 +21,14 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   return { title, description, alternates, openGraph: { title, description, url: alternates.canonical } };
 }
 
-export default async function MatchaMapPage({ params, searchParams }: { params: Promise<{ lang: string }>; searchParams: Promise<Record<string, string | string[] | undefined>> }) {
+// Prerendered: the page must not read the request. The map reads "?region=" in the browser (CafeFinderFromUrl).
+export const revalidate = 604800;
+
+export default async function MatchaMapPage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang: rawLang } = await params;
   if (!isLocale(rawLang)) notFound();
   const lang: Locale = rawLang;
   const t = getT(lang);
-  const sp = await searchParams;
-  const wanted = Array.isArray(sp.region) ? sp.region[0] : sp.region;
-  const initial = regionByKey(wanted).key;
   const cafes = getAllCafes();
   const topCities = [...getPlaceIndex().cities.values()].filter((x) => x.cafes.length >= 3).sort((a, b) => b.cafes.length - a.cafes.length).slice(0, 40);
   const countries = new Set(cafes.map((c) => c.cc ?? "US")).size;
@@ -49,7 +49,7 @@ export default async function MatchaMapPage({ params, searchParams }: { params: 
         </p>
       </header>
 
-      <CafeFinder contactEmail={CONTACT_EMAIL} initialRegion={initial} explicitRegion={!!wanted} />
+      <CafeFinderFromUrl contactEmail={CONTACT_EMAIL} />
 
       {lang === "en" && (
         <section className="mt-14 max-w-4xl" aria-labelledby="by-city">
