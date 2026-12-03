@@ -26,6 +26,7 @@ import { AboutMatchaDB } from "@/components/AboutMatchaDB";
 import { getCafeSlimIndex } from "@/lib/cafes";
 import { GUIDES } from "@/lib/guides";
 import { SUPPLIERS } from "@/lib/suppliers";
+import { HomeCardArt } from "@/components/HomeCardArt";
 import { SiteSearch } from "@/components/SiteSearch";
 import { getT } from "@/i18n/server";
 import { isLocale, fmtNum, type Locale } from "@/i18n/config";
@@ -122,9 +123,9 @@ export default async function Home({
   ];
   // The three ways in, and how the directory is built (chosen design, 2026-12-02). Every number is read from the live data.
   const doors = [
-    { title: t("h2.c1.t"), text: t("h2.c1.d"), cta: t("h2.c1.b"), href: "/matcha-map" },
-    { title: t("h2.c2.t"), text: t("h2.c2.d", { brands: n(brandCount) }), cta: t("h2.c2.b"), href: "/browse" },
-    { title: t("h2.c3.t"), text: t("h2.c3.d", { suppliers: n(SUPPLIERS.length) }), cta: t("h2.c3.b"), href: "/wholesale" },
+    { title: t("h2.c1.t"), text: t("h2.c1.d"), cta: t("h2.c1.b"), href: "/matcha-map", art: "map" as const },
+    { title: t("h2.c2.t"), text: t("h2.c2.d", { brands: n(brandCount) }), cta: t("h2.c2.b"), href: "/browse", art: "compare" as const },
+    { title: t("h2.c3.t"), text: t("h2.c3.d", { suppliers: n(SUPPLIERS.length) }), cta: t("h2.c3.b"), href: "/wholesale", art: "wholesale" as const },
   ];
   const how: [string, string][] = [
     [t("h2.how1.t"), t("h2.how1.d")],
@@ -191,10 +192,13 @@ export default async function Home({
       <section className="mx-auto max-w-[74rem] px-6">
         <div className="grid gap-4 border-t border-line pt-8 md:grid-cols-3">
           {doors.map((d) => (
-            <div key={d.href} className="flex flex-col rounded-[10px] border border-line bg-paper-raised p-6">
-              <h2 className="text-[1.35rem] font-semibold tracking-[-0.02em] text-ink">{d.title}</h2>
-              <p className="mt-2 mb-5 text-ink-muted">{d.text}</p>
-              <Link href={d.href} className="mt-auto w-fit rounded-full border border-matcha px-4 py-2 text-[0.95rem] font-medium text-matcha transition-colors hover:bg-matcha-soft">{d.cta}</Link>
+            <div key={d.href} className="flex flex-col overflow-hidden rounded-[10px] border border-line bg-paper-raised">
+              <Link href={d.href} tabIndex={-1} aria-hidden="true" className="block border-b border-line"><HomeCardArt kind={d.art} /></Link>
+              <div className="flex flex-1 flex-col p-6">
+                <h2 className="text-[1.35rem] font-semibold tracking-[-0.02em] text-ink">{d.title}</h2>
+                <p className="mt-2 mb-5 text-ink-muted">{d.text}</p>
+                <Link href={d.href} className="mt-auto w-fit rounded-full border border-matcha px-4 py-2 text-[0.95rem] font-medium text-matcha transition-colors hover:bg-matcha-soft">{d.cta}</Link>
+              </div>
             </div>
           ))}
         </div>
