@@ -60,12 +60,18 @@ export function CafeMenuManager({ cafeId, children, fallbackTitle }: { cafeId: s
       </div>
       {items.length > 0 ? (
         <>
-          <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+          {/* a compact menu list: name and price on one line, the owner's description under it (nothing is cut off) */}
+          <ul className="mt-3 grid max-w-4xl grid-cols-1 gap-x-10 border-t border-line sm:grid-cols-2">
             {items.map((i) => (
-              <li key={i.id} className="flex aspect-square flex-col overflow-hidden rounded-md border-2 border-matcha bg-matcha-soft p-4 shadow-sm">
-                <span className="font-display text-base font-semibold leading-snug text-ink">{i.name}</span>
-                {i.description && <span title={i.description} className="mt-1.5 line-clamp-4 text-xs leading-relaxed text-ink-muted">{i.description}</span>}
-                <span className="mt-auto flex items-center justify-between gap-2 pt-2 text-sm font-medium tabular-nums text-forest">{i.price}{owner && editing && <button type="button" onClick={() => void remove(i.id)} className="text-xs font-normal text-ink-faint underline hover:text-ink">{t("c.mn.remove")}</button>}</span>
+              <li key={i.id} className="border-b border-line py-2.5">
+                <div className="flex items-baseline justify-between gap-4">
+                  <span className="text-[0.95rem] font-semibold leading-snug text-ink">{i.name}</span>
+                  <span className="flex shrink-0 items-baseline gap-3 text-sm tabular-nums text-ink-muted">
+                    {i.price}
+                    {owner && editing && <button type="button" onClick={() => void remove(i.id)} className="text-xs text-ink-faint underline hover:text-ink">{t("c.mn.remove")}</button>}
+                  </span>
+                </div>
+                {i.description && <p className="mt-0.5 text-[0.8rem] leading-relaxed text-ink-muted">{i.description}</p>}
               </li>
             ))}
           </ul>

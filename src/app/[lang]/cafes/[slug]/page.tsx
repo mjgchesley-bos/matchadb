@@ -350,12 +350,15 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               </p>
             )}
             {profile?.menu && profile.menu.length > 0 && (
-              <ul className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
+              <ul className="mt-4 grid max-w-4xl grid-cols-1 gap-x-10 border-t border-line sm:grid-cols-2">
+                {/* a compact menu list: name and price on one line, the café's own note under it */}
                 {profile.menu.map((m) => (
-                  <li key={m.name} className="flex aspect-square flex-col overflow-hidden rounded-md border-2 border-matcha bg-matcha-soft p-4 shadow-sm">
-                    <span className="font-display text-base font-semibold leading-snug text-ink">{m.name}</span>
-                    {m.note && m.price == null && <span title={m.note} className="mt-1.5 line-clamp-4 text-xs leading-relaxed text-ink-muted">{m.note}</span>}
-                    {(m.price ?? null) !== null && <span className="mt-auto pt-2 text-sm font-medium tabular-nums text-forest">{m.price}</span>}
+                  <li key={m.name} className="border-b border-line py-2.5">
+                    <div className="flex items-baseline justify-between gap-4">
+                      <span className="text-[0.95rem] font-semibold leading-snug text-ink">{m.name}</span>
+                      {(m.price ?? null) !== null && <span className="shrink-0 text-sm tabular-nums text-ink-muted">{m.price}</span>}
+                    </div>
+                    {m.note && <p className="mt-0.5 text-[0.8rem] leading-relaxed text-ink-muted">{m.note}</p>}
                   </li>
                 ))}
               </ul>
