@@ -1,4 +1,4 @@
-// The pictures on the three home page cards (owner's brief, 2026-12-02): a map with a pin, an "A vs B" comparison, and a large bag
+// The pictures on the three home page cards (owner's brief, 2026-12-02): a map with a pin, a tin of matcha vs a bag of matcha, and a large bag
 // of matcha arriving at a café. Drawn here in the site's own cream and green so there are no third-party images. Decorative only.
 const M = "var(--color-matcha)";
 const F = "var(--color-forest)";
@@ -49,15 +49,32 @@ function MapArt() {
   );
 }
 
-function tin(x: number, letter: string, lid: string, body: string, ink: string) {
+// Owner, 2026-12-03: the card must read as matcha you BUY (a tin, a bag of powder), never as a drink. So: a squat lidded tin and a
+// sealed stand-up bag, each with a "MATCHA" label and a weight, and nothing round that could pass for a cup.
+function tin(x: number) {
   return (
     <g>
-      <ellipse cx={x} cy="122" rx="34" ry="5" fill={F} opacity="0.15" />
-      <rect x={x - 30} y="44" width="60" height="78" rx="7" fill={body} stroke={F} strokeWidth="1.5" />
-      <rect x={x - 32} y="34" width="64" height="16" rx="5" fill={lid} stroke={F} strokeWidth="1.5" />
-      <circle cx={x} cy="80" r="15" fill={R} stroke={F} strokeWidth="1.2" />
-      <text x={x} y="86" textAnchor="middle" fontSize="18" fontWeight="700" fill={ink} fontFamily="inherit">{letter}</text>
-      <rect x={x - 16} y="104" width="32" height="3.500" rx="1.750" fill={R} opacity="0.75" />
+      <ellipse cx={x} cy="124" rx="40" ry="5" fill={F} opacity="0.15" />
+      <rect x={x - 34} y="54" width="68" height="70" rx="6" fill={M} stroke={F} strokeWidth="1.5" />
+      <rect x={x - 37} y="42" width="74" height="15" rx="4" fill={F} stroke={F} strokeWidth="1.5" />
+      <rect x={x - 26} y="70" width="52" height="38" rx="3" fill={R} stroke={F} strokeWidth="1.2" />
+      <text x={x} y="87" textAnchor="middle" fontSize="9.500" fontWeight="700" fill={F} fontFamily="inherit" letterSpacing="0.8">MATCHA</text>
+      <text x={x} y="100" textAnchor="middle" fontSize="9" fontWeight="600" fill={F} fontFamily="inherit">30 g</text>
+    </g>
+  );
+}
+
+function bag(x: number) {
+  return (
+    <g>
+      <ellipse cx={x} cy="126" rx="40" ry="5" fill={F} opacity="0.15" />
+      <path d={`M${x - 27} 40 H ${x + 27} L ${x + 34} 122 Q ${x} 129 ${x - 34} 122 Z`} fill={P} stroke={F} strokeWidth="1.5" strokeLinejoin="round" />
+      {/* the heat-sealed top and the zip line under it */}
+      <rect x={x - 28} y="30" width="56" height="11" rx="2" fill={G} stroke={F} strokeWidth="1.5" />
+      <path d={`M${x - 26} 48 H ${x + 26}`} stroke={F} strokeWidth="1.2" strokeDasharray="3 3" opacity="0.6" />
+      <rect x={x - 23} y="60" width="46" height="30" rx="3" fill={M} />
+      <text x={x} y="79" textAnchor="middle" fontSize="8.500" fontWeight="700" fill={R} fontFamily="inherit" letterSpacing="0.8">MATCHA</text>
+      <text x={x} y="108" textAnchor="middle" fontSize="9" fontWeight="600" fill={F} fontFamily="inherit">100 g</text>
     </g>
   );
 }
@@ -67,14 +84,14 @@ function CompareArt() {
     <svg viewBox="0 0 320 150" className={frame} aria-hidden="true" preserveAspectRatio="xMidYMid slice">
       <rect width="320" height="150" fill={S} />
       <rect x="0" y="0" width="160" height="150" fill={M} opacity="0.1" />
-      {tin(84, "A", F, M, F)}
-      {tin(236, "B", G, P, F)}
-      {/* what is being compared: three short bars a side */}
+      {tin(84)}
+      {bag(236)}
+      {/* what is being compared: two short bars a side */}
       <g fill={F} opacity="0.5">
-        <rect x="18" y="20" width="26" height="4" rx="2" />
-        <rect x="18" y="29" width="18" height="4" rx="2" />
-        <rect x="276" y="20" width="26" height="4" rx="2" />
-        <rect x="284" y="29" width="18" height="4" rx="2" />
+        <rect x="14" y="16" width="26" height="4" rx="2" />
+        <rect x="14" y="25" width="18" height="4" rx="2" />
+        <rect x="280" y="16" width="26" height="4" rx="2" />
+        <rect x="288" y="25" width="18" height="4" rx="2" />
       </g>
       <line x1="160" y1="12" x2="160" y2="52" stroke={L} strokeWidth="1.5" />
       <line x1="160" y1="98" x2="160" y2="138" stroke={L} strokeWidth="1.5" />
