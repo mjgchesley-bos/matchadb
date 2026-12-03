@@ -1667,5 +1667,22 @@ export const es: Partial<Record<Key, string>> = {
   "c.ws.serves.kr": "Corea del Sur",
   "c.ws.serves.sea": "Sudeste Asiático",
   "c.ws.serves.hktw": "Hong Kong y Taiwán",
+  // Product database: sort control, applied filters, seller ratings (2026-12-03)
+  "sort.label": "Ordenar por",
+  "sort.recommended": "Recomendados",
+  "sort.price-asc": "Precio por 30 g: de menor a mayor",
+  "sort.price-desc": "Precio por 30 g: de mayor a menor",
+  "sort.rated": "Mejor valorados",
+  "sort.reviewed": "Más reseñados",
+  "sort.newest": "Más recientes",
+  "sort.note.price": "Se compara el precio de 30 g, calculado a partir del tamaño que indica el vendedor. Los productos sin tamaño o precio indicado aparecen al final.",
+  "sort.note.rated": "Las valoraciones son las que cada vendedor publica en su propia página de producto, ponderadas por el número de valoraciones. Los productos cuyo vendedor no publica valoración aparecen al final.",
+  "sort.note.reviewed": "Ordenados por el número de valoraciones de clientes en la página de producto de cada vendedor, el indicio público más cercano a lo que más se vende. Los vendedores no publican cifras de ventas.",
+  "sort.note.newest": "Ordenados por la fecha en que cada vendedor publicó el producto en su propio sitio. Los productos sin fecha pública aparecen al final.",
+  "af.label": "Filtros aplicados",
+  "af.remove": "Quitar filtro: {name}",
+  "af.contradictions": "Solo con información contradictoria",
+  "pc.sellerRating": "Valorado con {rating} de 5 según {count} valoraciones en el sitio del vendedor",
+  "pc.sellerSite": "en el sitio del vendedor",
   // @@END
 };

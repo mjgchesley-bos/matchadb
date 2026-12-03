@@ -5,6 +5,7 @@ import { usd30 } from "@/lib/unit-price";
 import { getExternalLinkInfo } from "@/lib/links";
 import { ShippingChip } from "./ShippingNote";
 import { BrandLogo } from "./product-cards";
+import { SellerStars } from "./SellerStars";
 import { getT, getTV } from "@/i18n/server";
 import type { Locale } from "@/i18n/config";
 
@@ -23,6 +24,7 @@ export function ProductCard({ product: p, lang = "en" }: { product: ProductRow; 
           <span className="text-[0.7rem] font-semibold uppercase tracking-[0.1em] text-ink-faint">{p.brand_name}</span>
         </span>
         <span className="mt-1.5 text-[1.05rem] font-semibold leading-snug text-ink">{p.product_name}</span>
+        <SellerStars productId={p.id} lang={lang} />
         <div className="mt-3 mb-3 flex flex-wrap gap-1.5 text-xs">
           {p.grade && <span className="rounded-full bg-matcha px-2.5 py-0.5 font-semibold text-paper">{tv("grade", p.grade)}</span>}
           {p.region && <span className={soft}>{tv("region", p.region)}</span>}
@@ -57,7 +59,7 @@ export function ProductCard({ product: p, lang = "en" }: { product: ProductRow; 
         </span>
       </Link>
       {link && (
-        <a href={link.url} target="_blank" rel="noopener noreferrer" className="mt-2.5 text-xs text-matcha transition-colors hover:text-forest">
+        <a href={link.url} target="_blank" rel="noopener noreferrer" className="mt-1 inline-flex min-h-10 flex-wrap items-center gap-x-1 text-xs text-matcha transition-colors hover:text-forest sm:mt-2.5 sm:min-h-0">
           {linkLabel} &rarr; <span className="text-ink-faint">{link.hostname}</span>
         </a>
       )}

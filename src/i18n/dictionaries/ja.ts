@@ -1683,5 +1683,22 @@ export const ja: Partial<Record<Key, string>> = {
   "c.ws.serves.kr": "韓国",
   "c.ws.serves.sea": "東南アジア",
   "c.ws.serves.hktw": "香港・台湾",
+  // Product database: sort control, applied filters, seller ratings (2026-12-03)
+  "sort.label": "並び替え",
+  "sort.recommended": "おすすめ順",
+  "sort.price-asc": "30gあたりの価格：安い順",
+  "sort.price-desc": "30gあたりの価格：高い順",
+  "sort.rated": "評価の高い順",
+  "sort.reviewed": "レビューの多い順",
+  "sort.newest": "新着順",
+  "sort.note.price": "販売元が記載する内容量から算出した30gあたりの価格で比較しています。内容量または価格の記載がない商品は最後に表示されます。",
+  "sort.note.rated": "評価は各販売元が自社の商品ページで公開しているもので、評価件数も加味して並べています。評価を公開していない販売元の商品は最後に表示されます。",
+  "sort.note.reviewed": "各販売元の商品ページにある評価件数の多い順です。売れ筋を示す公開情報として最も近いものです。販売元は販売数を公開していません。",
+  "sort.note.newest": "各販売元が自社サイトに商品を掲載した日付の新しい順です。掲載日が公開されていない商品は最後に表示されます。",
+  "af.label": "適用中の絞り込み",
+  "af.remove": "絞り込みを解除：{name}",
+  "af.contradictions": "情報に食い違いがある商品のみ",
+  "pc.sellerRating": "販売元サイトでの評価：5点中{rating}点（{count}件）",
+  "pc.sellerSite": "販売元サイト",
   // @@END
 };

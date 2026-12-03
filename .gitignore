@@ -55,3 +55,4 @@ data/liveness-check.json
 .cache/
 
 __pycache__/
+data/seller-signals.state.json

@@ -1683,5 +1683,22 @@ export const zh: Partial<Record<Key, string>> = {
   "c.ws.serves.kr": "韩国",
   "c.ws.serves.sea": "东南亚",
   "c.ws.serves.hktw": "香港和台湾",
+  // Product database: sort control, applied filters, seller ratings (2026-12-03)
+  "sort.label": "排序",
+  "sort.recommended": "推荐",
+  "sort.price-asc": "每30克价格：从低到高",
+  "sort.price-desc": "每30克价格：从高到低",
+  "sort.rated": "评分最高",
+  "sort.reviewed": "评价最多",
+  "sort.newest": "最新",
+  "sort.note.price": "按卖家标明的规格换算成每30克的价格进行比较。未标明规格或价格的产品排在最后。",
+  "sort.note.rated": "评分来自各卖家在自己产品页面上公布的数据，并结合评分数量加权排序。卖家未公布评分的产品排在最后。",
+  "sort.note.reviewed": "按各卖家产品页面上的顾客评分数量排序，这是最接近销量的公开指标。卖家不公布销售数据。",
+  "sort.note.newest": "按各卖家在自己网站上架该产品的日期排序。没有公开上架日期的产品排在最后。",
+  "af.label": "已选筛选条件",
+  "af.remove": "移除筛选条件：{name}",
+  "af.contradictions": "仅显示信息不一致的产品",
+  "pc.sellerRating": "卖家网站评分：{rating} 分（满分 5 分），共 {count} 条评分",
+  "pc.sellerSite": "卖家网站",
   // @@END
 };

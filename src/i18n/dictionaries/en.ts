@@ -1761,6 +1761,23 @@ export const en = {
   "c.ws.serves.kr": "South Korea",
   "c.ws.serves.sea": "Southeast Asia",
   "c.ws.serves.hktw": "Hong Kong & Taiwan",
+  // Product database: sort control, applied filters, seller ratings (2026-12-03)
+  "sort.label": "Sort by",
+  "sort.recommended": "Recommended",
+  "sort.price-asc": "Price per 30 g: low to high",
+  "sort.price-desc": "Price per 30 g: high to low",
+  "sort.rated": "Highest rated",
+  "sort.reviewed": "Most reviewed",
+  "sort.newest": "Newest",
+  "sort.note.price": "Compared at the price of 30 g, worked out from the size the seller states. Products without a stated size or price come last.",
+  "sort.note.rated": "Ratings are the ones each seller publishes on its own product page, weighed by how many ratings stand behind the average. Products whose seller publishes no rating come last.",
+  "sort.note.reviewed": "Ordered by the number of customer ratings on each seller's own product page, the closest public sign of what sells most. Sellers do not publish sales figures.",
+  "sort.note.newest": "Ordered by the date each seller listed the product on its own site. Products without a public listing date come last.",
+  "af.label": "Applied filters",
+  "af.remove": "Remove filter: {name}",
+  "af.contradictions": "Conflicting information only",
+  "pc.sellerRating": "Rated {rating} out of 5 from {count} ratings on the seller's own site",
+  "pc.sellerSite": "on seller's site",
   // @@END
 } as const;
 

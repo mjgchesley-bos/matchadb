@@ -1665,5 +1665,22 @@ export const de: Partial<Record<Key, string>> = {
   "c.ws.serves.kr": "Südkorea",
   "c.ws.serves.sea": "Südostasien",
   "c.ws.serves.hktw": "Hongkong & Taiwan",
+  // Product database: sort control, applied filters, seller ratings (2026-12-03)
+  "sort.label": "Sortieren nach",
+  "sort.recommended": "Empfohlen",
+  "sort.price-asc": "Preis pro 30 g: aufsteigend",
+  "sort.price-desc": "Preis pro 30 g: absteigend",
+  "sort.rated": "Beste Bewertung",
+  "sort.reviewed": "Meiste Bewertungen",
+  "sort.newest": "Neueste",
+  "sort.note.price": "Verglichen wird der Preis für 30 g, berechnet aus der vom Händler angegebenen Größe. Produkte ohne Größen- oder Preisangabe stehen am Ende.",
+  "sort.note.rated": "Die Bewertungen stammen von der Produktseite des jeweiligen Händlers und werden nach der Anzahl der Bewertungen gewichtet. Produkte, deren Händler keine Bewertung veröffentlicht, stehen am Ende.",
+  "sort.note.reviewed": "Sortiert nach der Anzahl der Kundenbewertungen auf der Produktseite des jeweiligen Händlers, dem nächstliegenden öffentlichen Hinweis darauf, was sich am besten verkauft. Händler veröffentlichen keine Verkaufszahlen.",
+  "sort.note.newest": "Sortiert nach dem Datum, an dem der Händler das Produkt auf seiner eigenen Website eingestellt hat. Produkte ohne öffentliches Datum stehen am Ende.",
+  "af.label": "Aktive Filter",
+  "af.remove": "Filter entfernen: {name}",
+  "af.contradictions": "Nur mit widersprüchlichen Angaben",
+  "pc.sellerRating": "Bewertet mit {rating} von 5 aus {count} Bewertungen auf der Website des Händlers",
+  "pc.sellerSite": "auf der Händler-Website",
   // @@END
 };

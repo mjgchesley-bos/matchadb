@@ -1,3 +1,4 @@
+import { sortProducts, type SortKey } from "./seller-signals";
 import initSqlJs, { type Database } from "sql.js";
 import fs from "node:fs";
 import path from "node:path";
@@ -139,6 +140,8 @@ export type BrowseFilters = {
   // Hide products from brands that are verified not to ship to this region
   // (see shipping.ts). Undefined = show everything.
   shipsTo?: ShipRegion;
+  // Order of the results. Undefined = the recommended order (brand recognition). See seller-signals.ts.
+  sort?: SortKey;
   page?: number;
   pageSize?: number;
 };
@@ -291,11 +294,14 @@ export async function getProducts(filters: BrowseFilters) {
      JOIN brands b ON p.brand_id = b.id
      ${whereSql}
      ORDER BY ${recognitionCaseSql} DESC, b.name COLLATE NOCASE, p.product_name COLLATE NOCASE
-     LIMIT ? OFFSET ?`,
-    [...params, ...recognitionParams, pageSize, offset]
+     ${filters.sort ? "" : "LIMIT ? OFFSET ?"}`,
+    filters.sort ? [...params, ...recognitionParams] : [...params, ...recognitionParams, pageSize, offset]
   );
 
-  const products = rowsToObjects<ProductRow>(dataRes);
+  // A chosen sort uses figures that live outside the database (seller ratings and listing dates), so the whole matching set
+  // (at most the full catalogue, about 1,200 rows) is ordered here and then cut to the page.
+  const all = rowsToObjects<ProductRow>(dataRes);
+  const products = filters.sort ? sortProducts(all, filters.sort).slice(offset, offset + pageSize) : all;
 
   return { products, total, page, pageSize, totalPages: Math.max(1, Math.ceil(total / pageSize)) };
 }

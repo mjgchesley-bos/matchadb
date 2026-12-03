@@ -42,9 +42,9 @@ export type FilterOptions = {
 
 function Tick({ name, value, label, checked, count }: { name: string; value: string; label: string; checked: boolean; count?: number }) {
   return (
-    <label className="flex cursor-pointer items-center justify-between gap-3 py-1 text-[0.95rem] text-ink hover:text-matcha">
+    <label className="flex min-h-10 cursor-pointer items-center justify-between gap-3 py-1 text-[0.95rem] text-ink hover:text-matcha md:min-h-0">
       <span className="flex items-center gap-2.5">
-        <input type="checkbox" name={name} value={value} defaultChecked={checked} className="h-4 w-4 shrink-0 accent-matcha" />
+        <input type="checkbox" name={name} value={value} defaultChecked={checked} className="h-5 w-5 shrink-0 accent-matcha md:h-4 md:w-4" />
         {label}
       </span>
       {count != null && <span className="text-xs tabular-nums text-ink-faint">{count}</span>}
@@ -57,12 +57,15 @@ export function FilterForm({
   options,
   counts,
   clearHref,
+  sort,
   lang = "en",
 }: {
   filters: BrowseFilters;
   options: FilterOptions;
   counts?: FacetCounts;
   clearHref: string;
+  // The chosen sort order rides along, so changing a filter does not reset it.
+  sort?: string;
   lang?: Locale;
 }) {
   const t = getT(lang);
@@ -70,6 +73,7 @@ export function FilterForm({
   const grades = (order: string[]) => sortByOrder(options.grades.filter((g) => order.includes(g)), order);
   return (
     <AutoFilterForm className="text-sm">
+      {sort && <input type="hidden" name="sort" value={sort} />}
       <div className={groupClass}>
         <label className={labelClass} htmlFor="q">{t("f.search")}</label>
         <input id="q" name="q" defaultValue={filters.q} placeholder={t("f.searchPh")} className={fieldClass} />
@@ -149,7 +153,7 @@ export function FilterForm({
         <noscript>
           <button type="submit" className="mb-3 w-full rounded-full bg-matcha py-2 text-sm font-medium text-paper">{t("f.apply")}</button>
         </noscript>
-        <Link href={clearHref} className="text-sm text-ink-faint underline underline-offset-2 transition-colors hover:text-matcha">{t("f.clear")}</Link>
+        <Link href={clearHref} className="inline-flex min-h-10 items-center text-sm text-ink-faint underline md:min-h-0 underline-offset-2 transition-colors hover:text-matcha">{t("f.clear")}</Link>
       </div>
     </AutoFilterForm>
   );
