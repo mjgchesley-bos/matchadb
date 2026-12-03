@@ -1675,5 +1675,6 @@ export const ja: Partial<Record<Key, string>> = {
   "city.f.hours": "営業時間あり",
   "city.f.price": "価格あり",
   "city.none": "条件に合うカフェがありません。",
+  "b.lede": "{brands}ブランド・{products}点の製品を、各ブランドの公式サイトに記載されたグレード、産地、味わい、30gあたりの価格で比較できます。",
   // @@END
 };

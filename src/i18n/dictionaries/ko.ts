@@ -1675,5 +1675,6 @@ export const ko: Partial<Record<Key, string>> = {
   "city.f.hours": "영업시간 있음",
   "city.f.price": "가격 있음",
   "city.none": "조건에 맞는 카페가 없습니다.",
+  "b.lede": "{brands}개 브랜드의 {products}개 제품을 각 브랜드 공식 사이트에 표시된 등급, 산지, 맛, 30g당 가격으로 비교하세요.",
   // @@END
 };

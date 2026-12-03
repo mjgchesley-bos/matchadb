@@ -1753,6 +1753,7 @@ export const en = {
   "city.f.hours": "Hours listed",
   "city.f.price": "Price listed",
   "city.none": "No cafés match that filter.",
+  "b.lede": "{products} products from {brands} brands, with grade, region, taste and price per 30 g as each brand's own site lists them.",
   // @@END
 } as const;
 

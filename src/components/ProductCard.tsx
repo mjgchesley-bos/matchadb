@@ -1,6 +1,7 @@
 import Link from "@/i18n/Link";
 import type { ProductRow } from "@/lib/db";
 import { formatPrice } from "@/lib/price";
+import { usd30 } from "@/lib/unit-price";
 import { getExternalLinkInfo } from "@/lib/links";
 import { ShippingChip } from "./ShippingNote";
 import { BrandLogo } from "./product-cards";
@@ -12,74 +13,52 @@ export function ProductCard({ product: p, lang = "en" }: { product: ProductRow; 
   const t = getT(lang);
   const tv = getTV(lang);
   const linkLabel = link ? (link.hostname.includes("amazon.") ? t("pc.viewAmazon") : t("pc.viewProduct")) : "";
+  const price = formatPrice(p, t("price.converted"));
+  const soft = "rounded-full bg-matcha-soft px-2.5 py-0.5 font-medium text-forest";
   return (
-    <div className="border border-line rounded-sm p-4 hover:border-matcha bg-paper-raised hover:bg-matcha-soft transition-colors flex flex-col gap-1">
-      <Link href={`/products/${p.id}`} className="flex flex-col gap-1">
+    <div className="flex flex-col rounded-[10px] border border-line bg-paper-raised p-5 transition-colors hover:border-matcha">
+      <Link href={`/products/${p.id}`} className="flex flex-1 flex-col">
         <span className="flex items-center gap-2">
           <BrandLogo brandName={p.brand_name} logoAlt={t("pc.logoAlt", { brand: p.brand_name })} />
-          <span className="text-base font-bold text-ink">{p.brand_name}</span>
+          <span className="text-[0.7rem] font-semibold uppercase tracking-[0.1em] text-ink-faint">{p.brand_name}</span>
         </span>
-        <span className="text-sm text-ink-muted leading-snug">{p.product_name}</span>
-        {link && <span className="text-xs text-ink-faint truncate">{link.hostname}</span>}
-        <div className="flex flex-wrap gap-1.5 mt-1.5 text-xs">
-          {p.grade && (
-            <span className="rounded-full bg-matcha-soft text-matcha-ink px-2 py-0.5">{tv("grade", p.grade)}</span>
-          )}
-          {p.region && (
-            <span className="rounded-full bg-paper-raised border border-line text-ink-muted px-2 py-0.5">
-              {tv("region", p.region)}
-            </span>
-          )}
-          {p.cultivar && (
-            <span className="rounded-full bg-paper-raised border border-line text-ink-muted px-2 py-0.5">{p.cultivar}</span>
-          )}
-          {p.organic_certified === 1 && (
-            <span className="rounded-full bg-gold-soft text-gold px-2 py-0.5">{t("pc.organic")}</span>
-          )}
-          <ShippingChip brand={p.brand_name} lang={lang} />
+        <span className="mt-1.5 text-[1.05rem] font-semibold leading-snug text-ink">{p.product_name}</span>
+        <div className="mt-3 mb-3 flex flex-wrap gap-1.5 text-xs">
+          {p.grade && <span className="rounded-full bg-matcha px-2.5 py-0.5 font-semibold text-paper">{tv("grade", p.grade)}</span>}
+          {p.region && <span className={soft}>{tv("region", p.region)}</span>}
+          {p.cultivar && <span className={soft}>{p.cultivar}</span>}
           {(JSON.parse(p.flavor_tags) as string[]).slice(0, 2).map((tag) => (
-            <span
-              key={tag}
-              className="rounded-full bg-paper-raised border border-line-strong text-ink-muted px-2 py-0.5"
-            >
-              {tv("flavor", tag)}
-            </span>
+            <span key={tag} className={soft}>{tv("flavor", tag)}</span>
           ))}
-          {p.provided_by_brand === 1 && <span className="rounded-full border border-matcha text-forest px-2 py-0.5 font-medium">{p.owner_seller ? t("pc.bySeller", { name: p.owner_seller }) : t("pc.byBrand")}</span>}
+          {p.organic_certified === 1 && <span className="rounded-full bg-gold-soft px-2.5 py-0.5 text-gold">{t("pc.organic")}</span>}
+          <ShippingChip brand={p.brand_name} lang={lang} />
+          {p.provided_by_brand === 1 && <span className="rounded-full border border-matcha px-2.5 py-0.5 font-medium text-forest">{p.owner_seller ? t("pc.bySeller", { name: p.owner_seller }) : t("pc.byBrand")}</span>}
           {p.not_found === 1 && (
-            <span className="rounded-full bg-red-50 border border-red-200 text-red-700 dark:bg-red-950/60 dark:border-red-800 dark:text-red-200 font-medium px-2 py-0.5">
+            <span className="rounded-full border border-red-200 bg-red-50 px-2.5 py-0.5 font-medium text-red-700 dark:border-red-800 dark:bg-red-950/60 dark:text-red-200">
               {t("pc.unverifiable")}
             </span>
           )}
         </div>
-        {(() => {
-          const price = formatPrice(p, t("price.converted"));
-          if (price.kind === "unresolved") {
-            return (
-              <span className="text-sm mt-1.5 text-ink-faint italic">
-                {p.source_url ? t("pc.seeWebsite") : t("pc.priceNotConfirmed")}
+        <span className="mt-auto flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5 border-t border-line pt-3 text-sm">
+          {price.kind === "unresolved" ? (
+            <span className="italic text-ink-faint">{p.source_url ? t("pc.seeWebsite") : t("pc.priceNotConfirmed")}</span>
+          ) : price.kind === "linkOnly" ? (
+            <span className="italic text-ink-faint">{t("pc.pricingOnPage")}</span>
+          ) : (
+            <>
+              <span className="font-semibold tabular-nums text-ink">
+                {price.text}
+                {price.caution && <span className="ml-1 text-amber-600">&#9888;</span>}
               </span>
-            );
-          }
-          if (price.kind === "linkOnly") {
-            return <span className="text-sm mt-1.5 text-ink-faint italic">{t("pc.pricingOnPage")}</span>;
-          }
-          return (
-            <span className="text-sm mt-1.5 tabular-nums text-ink">
-              {price.text}
-              {price.caution && <span className="text-amber-600 ml-1">&#9888;</span>}
-            </span>
-          );
-        })()}
+              {/* only from a size the seller states, the same rule as everywhere else on the site */}
+              {!price.caution && p.price_per_gram != null && <span className="text-[0.8rem] tabular-nums text-ink-faint">{t("prod.price.per30", { price: usd30(p.price_per_gram) })}</span>}
+            </>
+          )}
+        </span>
       </Link>
       {link && (
-        <a
-          href={link.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-xs text-matcha hover:text-forest transition-colors mt-1.5"
-        >
-          {linkLabel} &rarr;
+        <a href={link.url} target="_blank" rel="noopener noreferrer" className="mt-2.5 text-xs text-matcha transition-colors hover:text-forest">
+          {linkLabel} &rarr; <span className="text-ink-faint">{link.hostname}</span>
         </a>
       )}
     </div>
@@ -94,7 +73,7 @@ export function TieredPickCard({ label, product: p, lang = "en" }: { label: stri
   const link = getExternalLinkInfo(p.source_url);
   const linkLabel = link ? (link.hostname.includes("amazon.") ? t("pc.viewAmazon") : t("pc.viewProduct")) : "";
   return (
-    <div className="border-2 border-matcha rounded-sm p-4 bg-paper hover:bg-matcha-soft transition-colors flex flex-col gap-1">
+    <div className="flex flex-col gap-1 rounded-[10px] border border-matcha bg-paper-raised p-5 transition-colors hover:bg-matcha-soft">
       <Link href={`/products/${p.id}`} className="flex flex-col gap-1">
         <span className="inline-block self-start rounded-full bg-matcha text-paper px-2.5 py-0.5 text-xs font-medium tracking-wide mb-1">
           {label}

@@ -451,6 +451,27 @@ export async function getTieredPicks(filters: BrowseFilters) {
   return { cheap, mid, premium };
 }
 
+// How many products carry each grade, use and flavour tag, among those that ship to `shipsTo` (all products when it is not set).
+// Shown beside the tick boxes in the Product database's filter rail.
+export type FacetCounts = { grades: Record<string, number>; uses: Record<string, number>; flavors: Record<string, number> };
+export async function getFacetCounts(shipsTo?: ShipRegion): Promise<FacetCounts> {
+  const db = await getDb();
+  const shipping = notShippedClause(shipsTo);
+  const rows = rowsToObjects<{ grade: string | null; use_tags: string; flavor_tags: string }>(
+    db.exec(`SELECT p.grade, p.use_tags, p.flavor_tags FROM products p JOIN brands b ON b.id = p.brand_id${shipping ? ` WHERE ${shipping.sql}` : ""}`, shipping?.params ?? [])
+  );
+  const out: FacetCounts = { grades: {}, uses: {}, flavors: {} };
+  const add = (m: Record<string, number>, k: string) => {
+    m[k] = (m[k] ?? 0) + 1;
+  };
+  for (const r of rows) {
+    if (r.grade) add(out.grades, r.grade);
+    for (const u of JSON.parse(r.use_tags || "[]") as string[]) add(out.uses, u);
+    for (const f of JSON.parse(r.flavor_tags || "[]") as string[]) add(out.flavors, f);
+  }
+  return out;
+}
+
 export async function getFilterOptions() {
   const db = await getDb();
   const brands = rowsToObjects<{ name: string }>(

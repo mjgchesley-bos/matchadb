@@ -1675,5 +1675,6 @@ export const zh: Partial<Record<Key, string>> = {
   "city.f.hours": "有营业时间",
   "city.f.price": "有价格",
   "city.none": "没有符合筛选条件的咖啡馆。",
+  "b.lede": "{brands}个品牌的{products}款产品，按各品牌官网标注的等级、产地、风味和每30克价格进行比较。",
   // @@END
 };

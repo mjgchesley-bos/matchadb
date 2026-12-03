@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
-import { PageHero } from "@/components/PageUI";
 import { notFound } from "next/navigation";
 import Link from "@/i18n/Link";
-import { getProducts, getFilterOptions, getTieredPicks, getHiddenMatches, getPopularProducts, getProductsByIds, type BrowseFilters } from "@/lib/db";
+import { getProducts, getFilterOptions, getFacetCounts, getStats, getTieredPicks, getHiddenMatches, getPopularProducts, getProductsByIds, type BrowseFilters } from "@/lib/db";
 import { getCommunityPopularIds } from "@/lib/popular";
 import { PopularRail } from "@/components/PopularRail";
 import { headers } from "next/headers";
@@ -13,6 +12,7 @@ import { isLocale, fmtNum, type Locale } from "@/i18n/config";
 import { pageAlternates } from "@/i18n/seo";
 import { toStr, toArr, toNum } from "@/lib/searchParams";
 import { ProductCard, TieredPickCard } from "@/components/ProductCard";
+import { MobileCollapse } from "@/components/MobileCollapse";
 import { FilterForm } from "@/components/FilterForm";
 
 // The full search experience: every filter, the largest page size on the
@@ -76,13 +76,15 @@ export default async function BrowsePage({
     filters.grades!.length === 0 && filters.flavors!.length === 0 && filters.uses!.length === 0;
   const wantPage = filters.page || 1;
 
-  const [{ products: plainProducts, total, page, totalPages }, filterOptions, tieredPicks, hiddenByShipping, popularPool, communityIds] = await Promise.all([
+  const [{ products: plainProducts, total, page, totalPages }, filterOptions, tieredPicks, hiddenByShipping, popularPool, communityIds, facetCounts, { productCount, brandCount }] = await Promise.all([
     getProducts(filters),
     getFilterOptions(),
     getTieredPicks(filters),
     filters.shipsTo ? getHiddenMatches(filters) : Promise.resolve({ count: 0, brands: [] as string[] }),
     noFiltersSelected ? getPopularProducts(wantPage * PAGE_SIZE + RAIL_SIZE, filters.shipsTo) : Promise.resolve(null),
     noFiltersSelected && wantPage === 1 ? getCommunityPopularIds() : Promise.resolve([] as number[]),
+    getFacetCounts(filters.shipsTo),
+    getStats(),
   ]);
   const mixed = popularPool ? popularPool.slice((wantPage - 1) * PAGE_SIZE, wantPage * PAGE_SIZE) : [];
   const products = mixed.length > 0 ? mixed : plainProducts;
@@ -122,12 +124,19 @@ export default async function BrowsePage({
   }
 
   return (
-    <main className="flex-1 max-w-6xl mx-auto w-full px-6 py-10">
-      <div className="mb-8"><PageHero eyebrow={t("b.eyebrow")} title={t("b.h1")} /></div>
+    <main className="flex-1 max-w-[82rem] mx-auto w-full px-6 py-10">
+      <header className="border-b border-line pb-7">
+        <p className="text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-forest">{t("nav.search.long")}</p>
+        <h1 className="mt-2.5 text-[2.4rem] font-semibold leading-[1.05] tracking-[-0.03em] text-ink text-balance sm:text-5xl">{t("b.h1")}</h1>
+        <p className="mt-3 max-w-[42em] text-lg leading-relaxed text-ink-muted">{t("b.lede", { products: n(productCount), brands: n(brandCount) })}</p>
+      </header>
 
-      <div className="grid grid-cols-1 md:grid-cols-[380px_1fr] gap-10">
-        <aside className="md:sticky md:top-24 md:self-start md:max-h-[calc(100vh-7rem)] md:overflow-y-auto md:overscroll-contain md:pr-2">
-          <FilterForm filters={filters} options={filterOptions} clearHref="/browse" lang={lang} />
+      <div className="mt-7 grid grid-cols-1 gap-10 md:grid-cols-[15rem_minmax(0,1fr)]">
+        <aside className="md:sticky md:top-24 md:self-start md:max-h-[calc(100vh-7rem)] md:overflow-y-auto md:overscroll-contain md:pr-3">
+          {/* keyed on the address so "Clear all" and the back button reset the boxes */}
+          <MobileCollapse label={noFiltersSelected ? t("f.title") : `${t("f.title")} · ${n(total)}`}>
+            <FilterForm key={JSON.stringify(sp)} filters={filters} options={filterOptions} counts={facetCounts} clearHref="/browse" lang={lang} />
+          </MobileCollapse>
         </aside>
 
         <section>
@@ -138,7 +147,7 @@ export default async function BrowsePage({
           )}
           {tieredPicks && (
             <div className="mb-10">
-              <p className="font-mono text-sm tracking-[0.2em] uppercase text-forest mb-4">
+              <p className="mb-4 text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-forest">
                 {t("pick.eyebrow")}
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -149,7 +158,7 @@ export default async function BrowsePage({
             </div>
           )}
 
-          <p className="text-sm text-ink-muted mb-2">
+          <p className="mb-2 font-semibold text-ink">
             {t(total === 1 ? "b.found.one" : "b.found.other", { total: n(total) })}
           </p>
           {filters.shipsTo && hiddenCount > 0 && total === 0 && (
@@ -175,7 +184,7 @@ export default async function BrowsePage({
           )}
           {!(filters.shipsTo && hiddenCount > 0) && <div className="mb-3" />}
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-3">
             {products.map((p) => (
               <ProductCard key={p.id} product={p} lang={lang} />
             ))}

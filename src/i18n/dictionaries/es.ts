@@ -1659,5 +1659,6 @@ export const es: Partial<Record<Key, string>> = {
   "city.f.hours": "Con horario",
   "city.f.price": "Con precio",
   "city.none": "Ninguna cafetería coincide con ese filtro.",
+  "b.lede": "{products} productos de {brands} marcas, con grado, región, sabor y precio por 30 g tal como los indica la web de cada marca.",
   // @@END
 };
