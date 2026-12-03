@@ -20,7 +20,7 @@ import { MatchTool } from "@/components/MatchTool";
 import { PopularRail } from "@/components/PopularRail";
 import { getCommunityPopularIds } from "@/lib/popular";
 import { JsonLd } from "@/components/JsonLd";
-import { SITE_URL, SITE_NAME, CONTACT_EMAIL } from "@/lib/site";
+import { SITE_URL, SITE_NAME, CONTACT_EMAIL, SOCIAL_PROFILES } from "@/lib/site";
 import { getPlaceIndex } from "@/lib/cafe-places";
 import { AboutMatchaDB } from "@/components/AboutMatchaDB";
 import { getCafeSlimIndex } from "@/lib/cafes";
@@ -144,6 +144,7 @@ export default async function Home({
               logo: { "@type": "ImageObject", url: `${SITE_URL}/logo.png`, width: 512, height: 512 },
               image: `${SITE_URL}/logo.png`,
               email: CONTACT_EMAIL,
+              sameAs: SOCIAL_PROFILES.map((p) => p.url),
               description: "MatchaDB is a free directory of cafés that serve matcha and a comparison database of matcha products, brands and wholesale suppliers.",
               knowsAbout: ["Matcha", "Japanese green tea", "Matcha cafés", "Matcha wholesale"],
             },

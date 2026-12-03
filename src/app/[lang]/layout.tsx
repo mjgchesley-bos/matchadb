@@ -12,7 +12,7 @@ import { CompareProvider } from "@/components/CompareProvider";
 import { CompareTray } from "@/components/CompareTray";
 import { AccountTypeWelcome } from "@/components/AccountTypeWelcome";
 import { OwnerHome } from "@/components/OwnerHome";
-import { SITE_URL, SITE_NAME } from "@/lib/site";
+import { SITE_URL, SITE_NAME, SOCIAL_PROFILES } from "@/lib/site";
 import { I18nProvider } from "@/i18n/client";
 import { LOCALES, LOCALE_NAMES, HTML_LANG, OG_LOCALE, isLocale, localePath, type Locale } from "@/i18n/config";
 import { getT, clientMessages } from "@/i18n/server";
@@ -189,6 +189,9 @@ export default async function RootLayout({
                 <Link href="/badge" className="hover:text-ink-muted transition-colors">Badge</Link>
                 <Link href="/privacy" className="hover:text-ink-muted transition-colors">{t("footer.privacy")}</Link>
                 <Link href="/terms" className="hover:text-ink-muted transition-colors">{t("footer.terms")}</Link>
+                {SOCIAL_PROFILES.map((p) => (
+                  <a key={p.url} href={p.url} target="_blank" rel="me noopener" className="hover:text-ink-muted transition-colors">{p.label}</a>
+                ))}
                 <CookieSettingsButton />
               </nav>
             </div>
