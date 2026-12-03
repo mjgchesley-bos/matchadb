@@ -12,7 +12,7 @@ export function CompareTray() {
   return (
     <aside
       aria-label={t("c.cmpp.tray.title", { n: items.length, max: COMPARE_MAX })}
-      className="fixed bottom-4 right-4 z-30 w-64 max-w-[calc(100vw-2rem)] rounded-md border border-line-strong bg-paper-raised p-3 shadow-lg sm:bottom-auto sm:top-1/3"
+      className="fixed bottom-[calc(var(--tabbar)+1rem)] right-4 z-30 w-64 max-w-[calc(100vw-2rem)] rounded-md border border-line-strong bg-paper-raised p-3 shadow-lg sm:bottom-auto sm:top-1/3"
     >
       <div className="flex items-center justify-between gap-2">
         <p className="font-mono text-[0.7rem] uppercase tracking-[0.18em] text-forest">{t("c.cmpp.tray.title", { n: items.length, max: COMPARE_MAX })}</p>

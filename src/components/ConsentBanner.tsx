@@ -58,9 +58,9 @@ export function ConsentBanner() {
     <div
       role="dialog"
       aria-label={t("c.consent.label")}
-      className="fixed inset-x-0 bottom-0 z-50 border-t border-line-strong bg-paper-raised"
+      className="fixed inset-x-0 bottom-[var(--tabbar)] z-50 border-t border-line-strong bg-paper-raised sm:bottom-0"
     >
-      <div className="max-w-6xl mx-auto px-6 py-4 flex flex-col sm:flex-row sm:items-center gap-4">
+      <div className="max-w-6xl mx-auto px-4 py-3 sm:px-6 sm:py-4 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4">
         <p className="text-sm text-ink-muted flex-1">
           {t("c.consent.text")}{" "}
           <Link href="/privacy" className="text-matcha hover:text-forest underline">

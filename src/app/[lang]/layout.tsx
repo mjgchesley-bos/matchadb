@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Fraunces, Manrope, Geist_Mono, Inter } from "next/font/google";
 import Link from "@/i18n/Link";
 import Script from "next/script";
@@ -10,6 +10,7 @@ import { HeaderMenu } from "@/components/HeaderMenu";
 import { SiteSearch } from "@/components/SiteSearch";
 import { CompareProvider } from "@/components/CompareProvider";
 import { CompareTray } from "@/components/CompareTray";
+import { MobileTabBar } from "@/components/MobileTabBar";
 import { AccountTypeWelcome } from "@/components/AccountTypeWelcome";
 import { OwnerHome } from "@/components/OwnerHome";
 import { SITE_URL, SITE_NAME, SOCIAL_PROFILES } from "@/lib/site";
@@ -47,6 +48,9 @@ const geistMono = Geist_Mono({
 // in the list is a 404 (see the check in the layout below).
 export const dynamicParams = true;
 
+// Phones: draw under the notch/home bar (the header and tab bar pad themselves with the safe-area insets) and tint the browser bar green.
+export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover", themeColor: "#3c7a2a" };
+
 export function generateStaticParams() {
   return [{ lang: "en" }];
 }
@@ -58,6 +62,9 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   return {
     metadataBase: new URL(SITE_URL),
     applicationName: SITE_NAME,
+    // Lets a phone add the site to its home screen and open it full-screen like an app.
+    manifest: "/manifest.webmanifest",
+    appleWebApp: { capable: true, title: SITE_NAME, statusBarStyle: "default" },
     title: {
       default: t("meta.title.default"),
       template: `%s | ${SITE_NAME}`,
@@ -125,8 +132,8 @@ export default async function RootLayout({
         <I18nProvider lang={lang} messages={clientMessages(lang)}>
         <AuthProvider>
         <CompareProvider>
-        <header className="sticky top-0 z-30 bg-matcha">
-          <div className="mx-auto w-full max-w-[90rem] px-4 sm:px-6 py-3.5 sm:py-4 flex flex-wrap items-center gap-x-4 lg:gap-x-12 gap-y-2">
+        <header className="sticky top-0 z-30 bg-matcha pt-[env(safe-area-inset-top)]">
+          <div className="mx-auto w-full max-w-[90rem] px-4 sm:px-6 py-2.5 sm:py-4 flex flex-wrap items-center gap-x-4 lg:gap-x-12 gap-y-2">
             <Link href="/" className="flex items-baseline group">
               <span className="font-display text-[1.4rem] sm:text-[1.5rem] font-semibold tracking-tight text-paper">MatchaDB</span>
               <span className="h-1.5 w-1.5 rounded-full bg-paper ml-0.5 mb-0.5 transition-transform duration-200 group-hover:scale-[1.8]" />
@@ -139,28 +146,28 @@ export default async function RootLayout({
             <nav className="order-3 flex w-full flex-wrap items-center gap-x-5 gap-y-1 sm:gap-x-8 text-base lg:order-2 lg:w-auto lg:min-w-0 lg:flex-1 lg:justify-start">
               <Link
                 href="/matcha-map"
-                className="inline-flex items-center py-2 text-[0.9375rem] sm:text-base font-medium text-paper decoration-2 underline-offset-8 hover:underline focus-visible:underline"
+                className="hidden sm:inline-flex items-center py-2 text-base font-medium text-paper decoration-2 underline-offset-8 hover:underline focus-visible:underline"
               >
                 <span className="sm:hidden">{t("nav.cafes.short")}</span>
                 <span className="hidden sm:inline">{t("nav.cafes.long")}</span>
               </Link>
               <Link
                 href="/review"
-                className="inline-flex items-center py-2 text-[0.9375rem] sm:text-base font-medium text-paper decoration-2 underline-offset-8 hover:underline focus-visible:underline"
+                className="hidden sm:inline-flex items-center py-2 text-base font-medium text-paper decoration-2 underline-offset-8 hover:underline focus-visible:underline"
               >
                 <span className="sm:hidden">{t("nav.review.short")}</span>
                 <span className="hidden sm:inline">{t("nav.review.long")}</span>
               </Link>
               <Link
                 href="/browse"
-                className="inline-flex items-center py-2 text-[0.9375rem] sm:text-base font-medium text-paper decoration-2 underline-offset-8 hover:underline focus-visible:underline"
+                className="hidden sm:inline-flex items-center py-2 text-base font-medium text-paper decoration-2 underline-offset-8 hover:underline focus-visible:underline"
               >
                 <span className="sm:hidden">{t("nav.search.short")}</span>
                 <span className="hidden sm:inline">{t("nav.search.long")}</span>
               </Link>
               <Link
                 href="/wholesale"
-                className="inline-flex items-center py-2 text-[0.9375rem] sm:text-base font-medium text-paper decoration-2 underline-offset-8 hover:underline focus-visible:underline"
+                className="hidden sm:inline-flex items-center py-2 text-base font-medium text-paper decoration-2 underline-offset-8 hover:underline focus-visible:underline"
               >
                 <span className="sm:hidden">{t("nav.wholesale.short")}</span>
                 <span className="hidden sm:inline">{t("nav.wholesale.long")}</span>
@@ -170,6 +177,7 @@ export default async function RootLayout({
           </div>
         </header>
         {children}
+        <MobileTabBar labels={{ map: t("nav.cafes.short"), products: t("nav.search.short"), review: t("nav.review.short"), wholesale: t("nav.wholesale.short") }} />
         <footer className="border-t border-line bg-paper-raised mt-auto">
           <div className="max-w-6xl mx-auto px-6 py-8 flex flex-col gap-3 text-xs text-ink-faint">
             <div className="flex flex-col sm:flex-row items-center justify-between gap-3">

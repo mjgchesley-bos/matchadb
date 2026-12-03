@@ -105,3 +105,30 @@ h1.font-display { letter-spacing: -0.035em; }
 .font-mono { letter-spacing: 0.08em; font-weight: 500; }
 .border-2 { border-width: 1px; }
 .shadow-sm { box-shadow: 0 1px 2px rgba(14, 23, 18, 0.05); }
+
+/* ---- Phones: the site should feel like an app in the browser (2026-12-03) ----
+   --tabbar is the height of the bottom tab bar (MobileTabBar) including the phone's home-bar inset; 0 on larger screens. */
+:root { --tabbar: 0px; }
+html { -webkit-text-size-adjust: 100%; }
+a, button, select, summary, label, input[type="checkbox"], input[type="radio"] { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+@media (max-width: 639px) {
+  :root { --tabbar: calc(3.5rem + env(safe-area-inset-bottom, 0px)); }
+  /* room for the tab bar under the last thing on the page */
+  body { padding-bottom: var(--tabbar); }
+  .mobile-tabbar { padding-bottom: env(safe-area-inset-bottom, 0px); }
+  /* iPhones zoom the whole page when a field's text is under 16px, and stay zoomed. Every field is 16px on phones. */
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]), select, textarea { font-size: 16px !important; }
+  /* finger-sized targets: footer links, breadcrumb links, pill links and pill buttons */
+  footer nav a, footer nav button, footer div > a { display: inline-flex; align-items: center; min-height: 2.25rem; }
+  main nav[aria-label] a, main a.rounded-full, main button.rounded-full { min-height: 2.25rem; }
+  main a.rounded-full, main button.rounded-full { display: inline-flex; align-items: center; }
+  /* pressed feedback, since there is no hover on a touch screen */
+  a:active, button:active { opacity: 0.72; }
+}
+
+/* Phones: a row of pills becomes one line you swipe sideways (like an app's filter chips) instead of wrapping into several rows. */
+@media (max-width: 639px) {
+  .swipe-row { flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; margin-inline: -1rem; padding-inline: 1rem; scroll-padding-inline: 1rem; -webkit-overflow-scrolling: touch; }
+  .swipe-row::-webkit-scrollbar { display: none; }
+  .swipe-row > * { flex-shrink: 0; white-space: nowrap; }
+}

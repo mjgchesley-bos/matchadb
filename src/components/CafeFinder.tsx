@@ -610,7 +610,7 @@ export function CafeFinder({ contactEmail, initialRegion = "us", explicitRegion 
 
   return (
     <div>
-      <div role="tablist" aria-label={t("c.region.label")} className="mb-4 flex flex-wrap gap-2">
+      <div role="tablist" aria-label={t("c.region.label")} className="swipe-row mb-4 flex flex-wrap gap-2">
         {REGIONS.map((r) => (
           <button
             key={r.key}
@@ -625,7 +625,7 @@ export function CafeFinder({ contactEmail, initialRegion = "us", explicitRegion 
         ))}
       </div>
 
-      <div className="mb-4 flex flex-wrap items-center gap-2" role="group" aria-label={t("c.mm.showLabel")}>
+      <div className="swipe-row mb-4 flex flex-wrap items-center gap-2" role="group" aria-label={t("c.mm.showLabel")}>
         {(["all", "drinks", "sweets", "shop"] as const).map((k) => (
           <button
             key={k}

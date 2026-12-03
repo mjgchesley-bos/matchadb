@@ -347,7 +347,7 @@ export function StoreFinder({
 
   return (
     <div>
-      <div role="tablist" aria-label={t("c.region.label")} className="mb-4 flex flex-wrap gap-2">
+      <div role="tablist" aria-label={t("c.region.label")} className="swipe-row mb-4 flex flex-wrap gap-2">
         {REGIONS.filter((r) => (counts.get(r.key) ?? 0) > 0 || r.key === regionKey).map((r) => (
           <button
             key={r.key}

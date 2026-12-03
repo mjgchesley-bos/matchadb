@@ -1,0 +1,38 @@
+{
+  "name": "MatchaDB",
+  "short_name": "MatchaDB",
+  "description": "Matcha cafe map and matcha product database.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f6f1e4",
+  "theme_color": "#3c7a2a",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Matcha map",
+      "url": "/matcha-map"
+    },
+    {
+      "name": "Product database",
+      "url": "/browse"
+    },
+    {
+      "name": "Leave a review",
+      "url": "/review"
+    }
+  ]
+}
