@@ -10,13 +10,13 @@ const h2 = "font-mono text-xs uppercase tracking-[0.2em] text-forest";
 
 
 // part: "shop" renders only the Shop (the café page puts it right under the header), "rest" everything else; leave it out for everything in one go.
-export function OwnerCafeSections({ name, page, photos, files, products = [], part }: { name: string; page: OwnerPage; photos: OwnerPhoto[]; files: OwnerMenuFile[]; products?: PublicProduct[]; part?: "photos" | "menu" | "shop" | "about"}) {
+export function OwnerCafeSections({ name, page, photos, files, products = [], part, aboutSplit }: { aboutSplit?: "story" | "matcha"; name: string; page: OwnerPage; photos: OwnerPhoto[]; files: OwnerMenuFile[]; products?: PublicProduct[]; part?: "photos" | "menu" | "shop" | "about"}) {
   const hasAbout = page.bio || page.matcha_info || page.amenities.length > 0;
   const on = (x: "photos" | "menu" | "shop" | "about") => !part || part === x;
   return (
     <>
       {on("about") && hasAbout && (
-        <AboutCard id="own-about" name={name} story={page.bio} matcha={page.matcha_info} offers={page.amenities} logo={page.logo_path ? cafeMediaUrl(page.logo_path) : null} />
+        <AboutCard id="own-about" name={name} story={page.bio} matcha={page.matcha_info} offers={page.amenities} logo={page.logo_path ? cafeMediaUrl(page.logo_path) : null} split={aboutSplit} />
       )}
 
       {on("shop") && products.length > 0 && (

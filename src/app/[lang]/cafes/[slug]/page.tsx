@@ -155,7 +155,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
     (!!profile && !!(profile.about || profile.matcha || (profile.facts?.length ?? 0) > 0) && !owner?.page.bio);
 
   return (
-    <main style={owner ? accentStyle(owner.page.accent) : undefined} className="flex-1 max-w-5xl mx-auto w-full px-6 py-10">
+    <main style={owner ? accentStyle(owner.page.accent) : undefined} className="flex-1 max-w-6xl mx-auto w-full px-6 py-10">
       {!claimed && c.id !== DEMO_CAFE_ID && <OwnerFreshness kind="cafe" id={c.id} />}
       <JsonLd
         data={{
@@ -210,7 +210,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
         <p className="mt-3 rounded-[10px] border border-matcha bg-matcha-soft px-4 py-3 text-sm font-medium text-forest" role="status">{owner.page.announcement}</p>
       )}
       <header className="mt-5">
-        <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_22rem]">
+        <div className="grid gap-x-12 gap-y-8 lg:grid-cols-[minmax(0,1fr)_23rem]">
           <div className="min-w-0">
             <div className="flex items-center gap-4">
               {owner?.page.logo_path && (
@@ -287,6 +287,15 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               </p>
             )}
             <div className="mt-4"><SocialIcons links={socialLinks} /></div>
+            {hasAbout && (
+              <div className="mt-8 [&>section]:mt-0">
+          {owner && <OwnerCafeSections part="about" aboutSplit="story" name={c.name} page={owner.page} photos={owner.photos} files={owner.files} products={owner.products} />}
+
+          {profile && (profile.about || profile.matcha || (profile.facts?.length ?? 0) > 0) && !owner?.page.bio && (
+            <AboutCard id="cafe-about" split="story" name={c.name} story={profile.about} matcha={profile.matcha} matchaLabel="The matcha" facts={(profile.facts ?? []) as [string, string][]} />
+          )}
+              </div>
+            )}
           </div>
           <div>
             <div className="overflow-hidden rounded-[10px] border border-line bg-paper-raised">
@@ -296,13 +305,8 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
                 <span className="shrink-0 font-medium text-matcha">{t("cafe.directions")} →</span>
               </a>
             </div>
-          </div>
-        </div>
-
-        {/* The field guide: what a visitor decides on, in three columns. Every line is a fact we hold or the owner set. */}
-        <div className={`mt-8 grid gap-8 border-t border-line pt-7 ${hasAbout ? "lg:grid-cols-[minmax(0,21rem)_minmax(0,1fr)]" : served.length > 0 ? "md:grid-cols-2" : "max-w-xl"}`}>
-          {/* with an About card: hours and items stack on the left, the card fills the right */}
-          <div className={hasAbout ? "flex flex-col gap-8" : "contents"}>
+            {/* under the map: what a visitor decides on. Every line is a fact we hold or the owner set. */}
+            <div className="mt-7 flex flex-col gap-7">
           <div>
             <h2 className={KICK}>{t("cafe.k.hours")}</h2>
             {hours && hours.length > 0 ? (
@@ -332,17 +336,17 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               </p>
             </div>
           )}
-          </div>
-          {hasAbout && (
-            <div className="min-w-0 [&>section]:mt-0">
-          {owner && <OwnerCafeSections part="about" name={c.name} page={owner.page} photos={owner.photos} files={owner.files} products={owner.products} />}
+              {hasAbout && <div className="[&>div]:w-full">
+          {owner && <OwnerCafeSections part="about" aboutSplit="matcha" name={c.name} page={owner.page} photos={owner.photos} files={owner.files} products={owner.products} />}
 
           {profile && (profile.about || profile.matcha || (profile.facts?.length ?? 0) > 0) && !owner?.page.bio && (
-            <AboutCard id="cafe-about" name={c.name} story={profile.about} matcha={profile.matcha} matchaLabel="The matcha" facts={(profile.facts ?? []) as [string, string][]} />
+            <AboutCard id="cafe-matcha" split="matcha" name={c.name} story={profile.about} matcha={profile.matcha} matchaLabel="The matcha" facts={(profile.facts ?? []) as [string, string][]} />
           )}
+              </div>}
             </div>
-          )}
+          </div>
         </div>
+
       </header>
 
       {/* The cards below the header, in the owner's order (standard: photos, reviews, menu, shop, about). */}

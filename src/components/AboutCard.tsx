@@ -36,7 +36,7 @@ const OFFER_ICONS: [RegExp, React.ReactNode][] = [
 ];
 const CHECK = <path d="M5 12.500l4.500 4.500L19 7.500" />;
 
-export function AboutCard({ id, name, story, matcha, matchaLabel = "Our matcha", offers = [], facts = [], logo, className = "mt-6" }: Props) {
+export function AboutCard({ id, name, story, matcha, matchaLabel = "Our matcha", offers = [], facts = [], logo, className = "mt-6", split }: Props & { split?: "story" | "matcha" }) {
   const mono = "font-mono text-xs uppercase tracking-[0.2em] text-forest";
   const text = (story ?? "").trim();
   // the first sentence carries the card; the rest reads underneath it
@@ -44,7 +44,25 @@ export function AboutCard({ id, name, story, matcha, matchaLabel = "Our matcha",
   const lead = end >= 0 && end < 260 ? text.slice(0, end + 1) : text.length <= 200 ? text : "";
   const rest = text.slice(lead.length).trim();
   const chips = matcha ? TERMS.filter(([, re]) => re.test(matcha)).map(([w]) => w) : [];
-  const side = !!matcha && !!text;
+  const matchaBox = matcha ? (
+    <div className="self-start rounded-md border-2 border-matcha/40 bg-gradient-to-b from-matcha-soft to-paper p-5">
+      <div className="flex items-center gap-3">
+        <span aria-hidden="true" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-matcha font-display text-lg text-paper shadow-sm">抹</span>
+        <h3 className={mono}>{matchaLabel}</h3>
+      </div>
+      {chips.length > 0 && (
+        <ul className="mt-4 flex flex-wrap gap-1.5">
+          {chips.map((c) => <li key={c} className="rounded-full bg-matcha px-3 py-1 text-xs font-medium text-paper">{c}</li>)}
+        </ul>
+      )}
+      <p className="mt-4 whitespace-pre-line text-sm leading-relaxed text-ink">{matcha}</p>
+    </div>
+  ) : null;
+  // split: the café page shows the story in its main column and the matcha box in its side column
+  if (split === "matcha") return matchaBox;
+  if (split === "story" && !text && facts.length === 0 && offers.length === 0) return null;
+  const showMatcha = split !== "story" && !!matcha;
+  const side = showMatcha && !!text;
   return (
     <section aria-labelledby={id} className={`${className} overflow-hidden rounded-md border-2 border-matcha bg-paper-raised shadow-sm`}>
       <div className="relative overflow-hidden border-b-2 border-matcha/30 bg-gradient-to-br from-matcha-soft via-matcha-soft to-paper-raised px-5 py-6 sm:px-8 sm:py-7">
@@ -61,7 +79,7 @@ export function AboutCard({ id, name, story, matcha, matchaLabel = "Our matcha",
         </div>
       </div>
 
-      {(text || matcha) && (
+      {(text || showMatcha) && (
         <div className={`grid gap-6 p-5 sm:p-8 ${side ? "lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] lg:gap-8" : ""}`}>
           {text && (
             <div className="min-w-0">
@@ -69,25 +87,12 @@ export function AboutCard({ id, name, story, matcha, matchaLabel = "Our matcha",
               {rest && <p className={`max-w-prose whitespace-pre-line text-base leading-relaxed text-ink-muted ${lead ? "mt-5" : ""}`}>{rest}</p>}
             </div>
           )}
-          {matcha && (
-            <div className="self-start rounded-md border-2 border-matcha/40 bg-gradient-to-b from-matcha-soft to-paper p-5">
-              <div className="flex items-center gap-3">
-                <span aria-hidden="true" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-matcha font-display text-lg text-paper shadow-sm">抹</span>
-                <h3 className={mono}>{matchaLabel}</h3>
-              </div>
-              {chips.length > 0 && (
-                <ul className="mt-4 flex flex-wrap gap-1.5">
-                  {chips.map((c) => <li key={c} className="rounded-full bg-matcha px-3 py-1 text-xs font-medium text-paper">{c}</li>)}
-                </ul>
-              )}
-              <p className="mt-4 whitespace-pre-line text-sm leading-relaxed text-ink">{matcha}</p>
-            </div>
-          )}
+          {showMatcha && matchaBox}
         </div>
       )}
 
       {facts.length > 0 && (
-        <dl className={`grid gap-3 px-5 pb-5 sm:grid-cols-2 sm:px-8 sm:pb-8 lg:grid-cols-3 ${text || matcha ? "" : "pt-5 sm:pt-8"}`}>
+        <dl className={`grid gap-3 px-5 pb-5 sm:grid-cols-2 sm:px-8 sm:pb-8 lg:grid-cols-3 ${text || showMatcha ? "" : "pt-5 sm:pt-8"}`}>
           {facts.map(([k, v]) => (
             <div key={k} className="rounded-md border-2 border-line bg-paper px-4 py-3">
               <dt className={mono}>{k}</dt>
