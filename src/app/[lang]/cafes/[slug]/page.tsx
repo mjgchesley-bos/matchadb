@@ -28,7 +28,7 @@ import { formatHours } from "@/lib/hours-format";
 import { goneCafe } from "@/lib/cafe-gone";
 import { CafeGone } from "@/components/CafeGone";
 import { OwnerFreshness } from "@/components/OwnerFreshness";
-import { matchaItem } from "@/lib/cafe-snippet";
+import { matchaItem, menuLines } from "@/lib/cafe-snippet";
 import { CONTACT_EMAIL, SITE_URL } from "@/lib/site";
 import { getT } from "@/i18n/server";
 import { INTL_LANG, isLocale, localePath, type Locale } from "@/i18n/config";
@@ -380,23 +380,43 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
             )}
             {!(profile?.menu && profile.menu.length > 0) && c.ev.length > 0 && (<ul className="mt-4 flex flex-col gap-3">
               {c.ev.map((e) => (
-                <li key={e.u} className="rounded-sm border-2 border-matcha bg-matcha-soft px-4 py-3">
-                  {e.s.map((q) =>
-                    e.st === 1 ? (
-                      <p key={q} className="text-sm text-ink leading-relaxed [&:not(:first-of-type)]:mt-2">
-                        {rich(t("cafe.menuItem", { item: "{item}" }), { item: <strong>{q}</strong> })}
-                      </p>
-                    ) : (
-                    <p key={q} className="text-sm text-ink leading-relaxed [&:not(:first-of-type)]:mt-2">
-                      &ldquo;&hellip;
-                      {q
-                        .replace(/\s+/g, " ")
-                        .split(/(\bmatchas?\b|\bmaccha\b|抹茶|まっちゃ|マッチャ|말차)/i)
-                        .map((part, i) => (/^(matchas?|maccha|抹茶|まっちゃ|マッチャ|말차)$/i.test(part) ? <strong key={i}>{part}</strong> : part))}
-                      &hellip;&rdquo;
-                    </p>
-                    )
-                  )}
+                <li key={e.u} className="max-w-2xl rounded-[10px] border border-line bg-paper-raised px-4 py-3">
+                  {(() => {
+                    // Short form: the item and its price when both can be read with certainty, else only the few words around "matcha".
+                    // (Menu text we could not shorten safely is shown as saved.)
+                    const lines = e.st === 1 ? [] : menuLines(e.s);
+                    const bold = (q: string) =>
+                      q.split(/(\bmatchas?\b|\bmaccha\b|抹茶|まっちゃ|マッチャ|말차)/i).map((part, i) => (/^(matchas?|maccha|抹茶|まっちゃ|マッチャ|말차)$/i.test(part) ? <strong key={i}>{part}</strong> : part));
+                    if (e.st === 1)
+                      return e.s.map((q) => (
+                        <p key={q} className="text-sm text-ink leading-relaxed [&:not(:first-of-type)]:mt-2">
+                          {rich(t("cafe.menuItem", { item: "{item}" }), { item: <strong>{q}</strong> })}
+                        </p>
+                      ));
+                    if (lines.length === 0)
+                      return e.s.slice(0, 2).map((q) => (
+                        <p key={q} className="text-sm text-ink leading-relaxed [&:not(:first-of-type)]:mt-2">
+                          &ldquo;&hellip;{bold(q.replace(/\s+/g, " "))}&hellip;&rdquo;
+                        </p>
+                      ));
+                    return (
+                      <ul className="flex flex-col gap-1.5">
+                        {lines.map((l) =>
+                          "name" in l ? (
+                            <li key={l.name} className="flex items-baseline justify-between gap-4 text-[0.95rem] text-ink">
+                              <span className="font-semibold">{l.name}</span>
+                              {/* a shared site's prices may belong to another location, so they are left off */}
+                              {l.price && c.shared <= 1 && <span className="tabular-nums text-ink-muted">{l.price}</span>}
+                            </li>
+                          ) : (
+                            <li key={l.excerpt} className="text-[0.95rem] leading-relaxed text-ink">
+                              &ldquo;&hellip;{bold(l.excerpt)}&hellip;&rdquo;
+                            </li>
+                          )
+                        )}
+                      </ul>
+                    );
+                  })()}
                   <p className="mt-1.5 text-xs text-ink-faint">
                     {rich(t(e.k === "menu" ? "cafe.from.menu" : e.k === "home" ? "cafe.from.home" : "cafe.from.other", { link: "{link}" }), {
                       link: (

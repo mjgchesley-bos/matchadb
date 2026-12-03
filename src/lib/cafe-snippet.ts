@@ -29,3 +29,56 @@ export function matchaItem(c: Pick<Cafe, "ev" | "shared">): MatchaItem | null {
   }
   return null;
 }
+
+// ---- "Matcha on the menu", kept short (2026-12-03) ----
+// What we hold for most cafés is not their whole menu but short runs of text around the word "matcha" on their own pages.
+// Shown in full those read as noise, so the page shows either the item itself, when it can be read with certainty
+// (a name followed straight away by its price), or only the few words either side of "matcha". Nothing is reworded.
+const MATCHA = /^[^\p{L}]*(matchas?|maccha)[^\p{L}]*$/iu;
+const CJK = /(抹茶|まっちゃ|マッチャ|말차)/;
+const ITEM_ANY = new RegExp(`((?:${WORD}\\s){0,2}Matcha(?:\\s(?:${WORD}|&|and|with)){0,3})\\s*[-–:·.]?\\s*((?:US)?[$€£]\\s?\\d{1,2}(?:[.,]\\d{2})?|\\d{1,2}(?:[.,]\\d{1,2})?\\s?€)(?![\\d.])`, "g");
+const CHROME = /^(add|cart|menu|order|show|more|view|select|login|share|regular|price|sale|unit|shop|home|search|skip|close)$/i;
+
+export type MenuLine = { name: string; price?: string } | { excerpt: string };
+
+export function menuLines(quotes: string[], max = 4): MenuLine[] {
+  const items: MenuLine[] = [];
+  const shorts: MenuLine[] = [];
+  const seen = new Set<string>();
+  const add = (list: MenuLine[], key: string, v: MenuLine) => {
+    const k = key.toLowerCase();
+    if (seen.has(k) || [...seen].some((s) => s.includes(k))) return;
+    seen.add(k);
+    list.push(v);
+  };
+  for (const raw of quotes) {
+    const q = raw.replace(/\s+/g, " ").trim();
+    let found = false;
+    for (const m of q.matchAll(ITEM_ANY)) {
+      const name = m[1].trim();
+      if (BAD.test(name) || !END.test(name) || name.length > 40 || (name.match(/matcha/gi) ?? []).length > 1) continue;
+      add(items, name, { name, price: m[2].replace(/\s/g, "") });
+      found = true;
+    }
+    if (found) continue;
+    if (CJK.test(q) && !/\s\S+\s\S+\s/.test(q.slice(0, 40))) {
+      const i = q.search(CJK);
+      const ex = q.slice(Math.max(0, i - 10), i + 14).trim();
+      add(shorts, ex, { excerpt: ex });
+      continue;
+    }
+    // drop the first and last word: the saved text is cut mid-word at both ends
+    const w = q.split(" ").slice(1, -1);
+    for (let i = 0; i < w.length; i++) {
+      if (!MATCHA.test(w[i]) && !CJK.test(w[i])) continue;
+      let a = Math.max(0, i - 3);
+      let b = Math.min(w.length, i + 4);
+      while (a < i && CHROME.test(w[a])) a++;
+      while (b > i + 1 && CHROME.test(w[b - 1])) b--;
+      const ex = w.slice(a, b).join(" ").replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}€$£)]+$/gu, "");
+      if (ex.length >= 6 && ex.length <= 70) add(shorts, ex, { excerpt: ex });
+      i = b; // one line per mention; skip past this window
+    }
+  }
+  return [...items, ...shorts].slice(0, max);
+}
