@@ -44,7 +44,7 @@ function Tick({ name, value, label, checked, count }: { name: string; value: str
   return (
     <label className="flex cursor-pointer items-center justify-between gap-3 py-1 text-[0.95rem] text-ink hover:text-matcha">
       <span className="flex items-center gap-2.5">
-        <input type="checkbox" name={name} value={value} defaultChecked={checked} className="h-4 w-4 accent-matcha" />
+        <input type="checkbox" name={name} value={value} defaultChecked={checked} className="h-4 w-4 shrink-0 accent-matcha" />
         {label}
       </span>
       {count != null && <span className="text-xs tabular-nums text-ink-faint">{count}</span>}

@@ -233,7 +233,7 @@ export default async function Home({
 
       <section className={`${rail ? "max-w-[88rem]" : "max-w-7xl"} mx-auto px-6 pt-12 pb-16`}>
         <div className="flex flex-col gap-10 lg:flex-row lg:items-start lg:gap-12">
-          <aside className="lg:w-72 lg:shrink-0 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto">
+          <aside className="lg:w-72 lg:shrink-0 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto lg:-ml-1.5 lg:pl-1.5">
             <p className="font-mono text-sm tracking-[0.2em] uppercase text-forest mb-6">{t("h.match.eyebrow")}</p>
             <MatchTool filters={filters} options={filterOptions} clearHref="/" target="/browse" compact />
           </aside>

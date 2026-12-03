@@ -132,7 +132,7 @@ export default async function BrowsePage({
       </header>
 
       <div className="mt-7 grid grid-cols-1 gap-10 md:grid-cols-[15rem_minmax(0,1fr)]">
-        <aside className="md:sticky md:top-24 md:self-start md:max-h-[calc(100vh-7rem)] md:overflow-y-auto md:overscroll-contain md:pr-3">
+        <aside className="md:sticky md:top-24 md:self-start md:max-h-[calc(100vh-7rem)] md:overflow-y-auto md:overscroll-contain md:pr-3 md:-ml-1.5 md:pl-1.5">
           {/* keyed on the address so "Clear all" and the back button reset the boxes */}
           <MobileCollapse label={noFiltersSelected ? t("f.title") : `${t("f.title")} · ${n(total)}`}>
             <FilterForm key={JSON.stringify(sp)} filters={filters} options={filterOptions} counts={facetCounts} clearHref="/browse" lang={lang} />
