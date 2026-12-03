@@ -317,7 +317,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
                     </div>
                   ))}
                 </dl>
-                <p className="mt-2 text-xs text-ink-faint">{ownerHours.length ? "Set by the owner." : profile?.hours ? "As reported at opening; check before you go." : "From their website; check before you go."}</p>
+                <p className="mt-2 text-xs text-ink-faint">{ownerHours.length ? "Set by the owner." : profile?.hours && profile.hoursFrom !== "website" ? "As reported at opening; check before you go." : "From their website; check before you go."}</p>
               </>
             ) : (
               <p className="mt-3 text-sm text-ink-muted">{t("cafe.hours.none")}</p>

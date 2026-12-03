@@ -10,6 +10,8 @@ export type CafeProfile = {
   matcha?: string;
   menu?: { name: string; note?: string; price?: string }[];
   hours?: string[];
+  // "website": the hours were read from the café's own site (the page then says so, not "as reported at opening").
+  hoursFrom?: "website";
   facts?: [string, string][];
   links?: { label: string; url: string }[];
   // Things the café sells in its own shop (name, price as the shop shows it, a short note, the product page). Text and links only: product photos stay on the café's own site.

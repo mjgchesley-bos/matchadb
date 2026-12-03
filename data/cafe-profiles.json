@@ -12805,5 +12805,41 @@
         "name": "Strawberry matcha latte"
       }
     ]
+  },
+  "1fb5650034": {
+    "menu": [
+      {
+        "name": "Matcha",
+        "note": "mantoku (smooth, light), tekiro (strong, bold) or supreme (rich, intense)."
+      },
+      {
+        "name": "Matcha latte",
+        "note": "Also mango, strawberry, blueberry, salted caramel, lychee, vanilla and white chocolate-pistachio."
+      },
+      {
+        "name": "Matcha cloud",
+        "note": "Mango, strawberry, coconut water, Earl Grey tea or jasmine tea."
+      },
+      {
+        "name": "Matcha refresher",
+        "note": "Matcha tonic, matcha orange, cherry matcha soda, passion fruit matcha soda."
+      }
+    ],
+    "hours": [
+      "Monday to Sunday, 11:00 to 19:00"
+    ],
+    "links": [
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/kumo_hungary/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "KUMO Matcha (the café's own site, read 3 Dec 2026)",
+        "url": "https://kumohungary.com/"
+      }
+    ],
+    "hoursFrom": "website"
   }
 }
