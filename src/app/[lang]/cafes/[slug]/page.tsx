@@ -240,6 +240,8 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               </a>
               <FavoriteCafeButton cafeId={c.id} name={c.name} />
               <ShareButton name={c.name} />
+              {/* social profiles sit on the same line as the main buttons */}
+              <span className="contents [&_a]:h-9 [&_a]:w-9 [&_svg]:scale-90"><SocialIcons links={socialLinks} /></span>
               {!claimed && c.id !== DEMO_CAFE_ID && <ClaimButton kind="cafe" id={c.id} name={c.name} />}
               {c.id !== DEMO_CAFE_ID && <BusinessMessageButton handle={`cafe:${c.id}`} />}
               {siteUrl && (
@@ -286,7 +288,6 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
                 )}
               </p>
             )}
-            <div className="mt-4"><SocialIcons links={socialLinks} /></div>
             {hasAbout && (
               <div className="mt-8 [&>section]:mt-0">
           {owner && <OwnerCafeSections part="about" aboutSplit="story" name={c.name} page={owner.page} photos={owner.photos} files={owner.files} products={owner.products} />}
