@@ -3,7 +3,7 @@
 export const CAFE_SECTIONS = ["photos", "reviews", "menu", "shop", "about"] as const;
 export type CafeSection = (typeof CAFE_SECTIONS)[number];
 
-export const SUPPLIER_SECTIONS = ["about", "terms", "products", "photos", "files", "contact", "offer", "catalog", "details"] as const;
+export const SUPPLIER_SECTIONS = ["about", "terms", "products", "photos", "files", "contact", "catalog", "offer", "details"] as const;
 export type SupplierSection = (typeof SUPPLIER_SECTIONS)[number];
 
 // The owner's saved order, made safe: unknown or repeated names are dropped, and a card that did not exist when they saved
