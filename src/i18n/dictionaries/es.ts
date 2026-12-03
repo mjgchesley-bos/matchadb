@@ -1631,7 +1631,7 @@ export const es: Partial<Record<Key, string>> = {
   "h2.c1.t": "Encuentra una cafetería",
   "h2.c1.d": "Matcha cerca de ti, en un mapa. Cuando pudimos leer la carta de la cafetería, la página cita la línea.",
   "h2.c1.b": "Abrir el mapa",
-  "h2.c2.t": "Compara matcha en lata y en bolsa",
+  "h2.c2.t": "Compara matcha",
   "h2.c2.d": "Precio, grado, cultivar y región de {brands} marcas.",
   "h2.c2.b": "Ver productos",
   "h2.c3.t": "Compra al por mayor",

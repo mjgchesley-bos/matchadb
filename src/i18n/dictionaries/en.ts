@@ -1725,7 +1725,7 @@ export const en = {
   "h2.c1.t": "Find a café",
   "h2.c1.d": "Matcha near you, on a map. Where we could read the café's own menu, the page quotes the line.",
   "h2.c1.b": "Open the map",
-  "h2.c2.t": "Compare matcha tins and bags",
+  "h2.c2.t": "Compare matcha",
   "h2.c2.d": "Price, grade, cultivar and region across {brands} brands.",
   "h2.c2.b": "Browse products",
   "h2.c3.t": "Buy wholesale",

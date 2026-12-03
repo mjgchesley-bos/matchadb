@@ -1629,7 +1629,7 @@ export const de: Partial<Record<Key, string>> = {
   "h2.c1.t": "Café finden",
   "h2.c1.d": "Matcha in deiner Nähe, auf einer Karte. Wo wir die Speisekarte des Cafés lesen konnten, zitiert die Seite die Zeile.",
   "h2.c1.b": "Karte öffnen",
-  "h2.c2.t": "Matcha in Dose und Beutel vergleichen",
+  "h2.c2.t": "Matcha vergleichen",
   "h2.c2.d": "Preis, Qualität, Kultivar und Region von {brands} Marken.",
   "h2.c2.b": "Produkte ansehen",
   "h2.c3.t": "Im Großhandel kaufen",
