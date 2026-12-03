@@ -148,13 +148,6 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   const fromSite = c.ev.filter((e) => e.st === 1).flatMap((e) => e.s).map((q) => q.replace(/\s+/g, " ").trim()).filter((q) => q.length > 0 && q.length <= 40);
   const oneItem = matchaItem(c);
   const served = [...new Set(fromProfile.length ? fromProfile : fromSite.length ? fromSite : oneItem ? [oneItem.name] : [])].slice(0, 8);
-  const why = t(c.via === "name" ? "cafe.why.name" : c.via === "reported" ? "cafe.why.reported" : c.via === "owner" ? "cafe.why.owner" : "cafe.why.web");
-  const catKey = `cafe.cat.${c.cat}` as Key;
-  const know: [string, string][] = [
-    ...(t(catKey) !== catKey ? [[t("cafe.k.type"), t(catKey)] as [string, string]] : []),
-    [t("cafe.k.listed"), why],
-    ...(/^\d{4}-\d{2}-\d{2}$/.test(c.checked ?? "") ? [[t("cafe.k.checked"), fmtDate(c.checked, lang)] as [string, string]] : []),
-  ];
   const specialist = c.focus || c.via === "name";
 
   return (
@@ -303,7 +296,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
         </div>
 
         {/* The field guide: what a visitor decides on, in three columns. Every line is a fact we hold or the owner set. */}
-        <div className={`mt-8 grid gap-8 border-t border-line pt-7 ${served.length > 0 ? "md:grid-cols-3" : "md:grid-cols-2"}`}>
+        <div className={`mt-8 grid gap-8 border-t border-line pt-7 ${served.length > 0 ? "md:grid-cols-2" : "max-w-xl"}`}>
           <div>
             <h2 className={KICK}>{t("cafe.k.hours")}</h2>
             {hours && hours.length > 0 ? (
@@ -322,7 +315,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               <p className="mt-3 text-sm text-ink-muted">{t("cafe.hours.none")}</p>
             )}
           </div>
-          {/* shown only when we hold item names; the reason a café is listed is already in "Good to know" */}
+          {/* shown only when we hold item names */}
           {served.length > 0 && (
             <div>
               <h2 className={KICK}>{t("cafe.k.served")}</h2>
@@ -333,17 +326,6 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               </p>
             </div>
           )}
-          <div>
-            <h2 className={KICK}>{t("cafe.k.know")}</h2>
-            <dl className="mt-3">
-              {know.map(([k, v]) => (
-                <div key={k} className="grid grid-cols-[38%_1fr] gap-3 border-t border-line py-2 text-[0.95rem]">
-                  <dt className="pt-0.5 text-[0.7rem] font-semibold uppercase tracking-[0.1em] text-ink-faint">{k}</dt>
-                  <dd className="text-ink">{v}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
         </div>
       </header>
 
