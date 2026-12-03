@@ -172,7 +172,7 @@ export default async function Home({
         <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_1fr] lg:gap-12">
           <div>
             <p className="text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-forest">MatchaDB</p>
-            <h1 className="mt-3 text-[2.6rem] font-semibold leading-[1.04] tracking-[-0.035em] text-ink text-balance sm:text-6xl">{t("h2.title")}</h1>
+            <h1 className="mt-3 text-[2.6rem] font-semibold leading-[1.04] tracking-[-0.035em] text-ink text-balance sm:text-6xl">{t("h.hero.title")}</h1>
             <p className="mt-5 max-w-[30em] text-lg leading-relaxed text-ink-muted sm:text-[1.2rem]">
               {t("h2.lede", { cafes: n(cafeCount), countries: n(countryCount), products: n(productCount), brands: n(brandCount), suppliers: n(SUPPLIERS.length) })}
             </p>

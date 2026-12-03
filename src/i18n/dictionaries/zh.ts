@@ -1641,7 +1641,6 @@ export const zh: Partial<Record<Key, string>> = {
   "cafe.meta.desc.reported": "当地人称，{name}（{where}）供应抹茶。查看位置、获取路线，并阅读会员评分、评论和照片。",
   "cafe.menu.reported": "我们未能在这家咖啡店自己的网站上读到菜单，但有当地人告诉我们它供应抹茶。请查看菜单或提前致电确认。",
   // Chosen designs, 2026-12-02: home statement, cafe field guide, city tag cards
-  "h2.title": "全世界的抹茶，尽在一处。",
   "h2.lede": "{countries}个国家的{cafes}家咖啡馆。{brands}个品牌的{products}款产品。{suppliers}家批发供应商。全部在源头核实。",
   "h2.cta.near": "查找附近的抹茶",
   "h2.cta.compare": "比较产品",

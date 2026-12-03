@@ -1623,7 +1623,6 @@ export const de: Partial<Record<Key, string>> = {
   "cafe.meta.desc.reported": "Laut Einheimischen serviert {name} ({where}) Matcha. Sieh dir Standort, Route sowie Bewertungen, Rezensionen und Fotos der Mitglieder an.",
   "cafe.menu.reported": "Auf der eigenen Website dieses Cafés konnten wir keine Karte lesen, aber jemand vor Ort hat uns gesagt, dass es Matcha serviert. Prüfe die Karte oder ruf vorher an.",
   // Chosen designs, 2026-12-02: home statement, cafe field guide, city tag cards
-  "h2.title": "Das Matcha der Welt, an einem Ort.",
   "h2.lede": "{cafes} Cafés in {countries} Ländern. {products} Produkte von {brands} Marken. {suppliers} Großhändler. Alles an der Quelle geprüft.",
   "h2.cta.near": "Matcha in meiner Nähe finden",
   "h2.cta.compare": "Produkte vergleichen",

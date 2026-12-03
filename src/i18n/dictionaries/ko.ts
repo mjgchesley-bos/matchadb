@@ -1641,7 +1641,6 @@ export const ko: Partial<Record<Key, string>> = {
   "cafe.meta.desc.reported": "{name}({where})은(는) 현지 분들에 의해 말차를 판매한다고 알려졌습니다. 위치와 길찾기, 회원 평점·리뷰·사진을 확인해 보세요.",
   "cafe.menu.reported": "이 카페의 공식 웹사이트에서는 메뉴를 확인하지 못했지만, 현지 분이 말차를 판매한다고 알려주셨습니다. 메뉴를 확인하거나 미리 전화해 보세요.",
   // Chosen designs, 2026-12-02: home statement, cafe field guide, city tag cards
-  "h2.title": "세계의 말차를 한곳에.",
   "h2.lede": "{countries}개국 {cafes}곳의 카페. {brands}개 브랜드 {products}개 제품. 도매 공급업체 {suppliers}곳. 모두 출처에서 확인했습니다.",
   "h2.cta.near": "내 주변 말차 찾기",
   "h2.cta.compare": "제품 비교하기",

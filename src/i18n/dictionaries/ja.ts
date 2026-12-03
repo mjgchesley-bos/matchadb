@@ -1641,7 +1641,6 @@ export const ja: Partial<Record<Key, string>> = {
   "cafe.meta.desc.reported": "{name}（{where}）は、地元の方々から抹茶を提供していると報告されています。場所や道順、会員の評価・レビュー・写真をご覧ください。",
   "cafe.menu.reported": "このお店の公式サイトでメニューは確認できませんでしたが、地元の方から抹茶を提供していると教えていただきました。メニューを確認するか、事前にお電話ください。",
   // Chosen designs, 2026-12-02: home statement, cafe field guide, city tag cards
-  "h2.title": "世界の抹茶を、ひとつの場所に。",
   "h2.lede": "{countries}か国・{cafes}軒のカフェ。{brands}ブランド・{products}点の製品。卸売業者{suppliers}社。すべて情報源で確認しています。",
   "h2.cta.near": "近くの抹茶を探す",
   "h2.cta.compare": "製品を比較する",

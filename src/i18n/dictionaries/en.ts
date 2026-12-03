@@ -1719,7 +1719,6 @@ export const en = {
   "cafe.meta.desc.reported": "{name} at {where} is reported by locals to serve matcha. See where, get directions, and read member ratings, reviews and photos.",
   "cafe.menu.reported": "We couldn't read a menu on this café's own website, but a local told us it serves matcha. Check the menu or call ahead.",
   // Chosen designs, 2026-12-02: home statement, cafe field guide, city tag cards
-  "h2.title": "The world's matcha, in one place.",
   "h2.lede": "{cafes} cafés in {countries} countries. {products} products from {brands} brands. {suppliers} wholesale suppliers. All checked at the source.",
   "h2.cta.near": "Find matcha near me",
   "h2.cta.compare": "Compare products",
