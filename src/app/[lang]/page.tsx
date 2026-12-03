@@ -202,6 +202,14 @@ export default async function Home({
             </div>
           ))}
         </div>
+        <div className="mt-8 grid grid-cols-2 gap-6 rounded-xl bg-matcha px-7 py-7 text-paper sm:grid-cols-4 sm:px-9">
+          {stats.map((s) => (
+            <div key={s.label}>
+              <div className="text-[2.1rem] font-bold leading-tight tracking-[-0.03em] tabular-nums">{s.value}</div>
+              <div className="text-sm text-paper/85">{s.label}</div>
+            </div>
+          ))}
+        </div>
         <div className="mt-8 border-t border-line pt-8">
           <p className="text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-forest">{t("h2.how.k")}</p>
           <div className="mt-3 grid gap-7 md:grid-cols-3">
@@ -212,14 +220,6 @@ export default async function Home({
               </div>
             ))}
           </div>
-        </div>
-        <div className="mt-9 grid grid-cols-2 gap-6 rounded-xl bg-matcha px-7 py-7 text-paper sm:grid-cols-4 sm:px-9">
-          {stats.map((s) => (
-            <div key={s.label}>
-              <div className="text-[2.1rem] font-bold leading-tight tracking-[-0.03em] tabular-nums">{s.value}</div>
-              <div className="text-sm text-paper/85">{s.label}</div>
-            </div>
-          ))}
         </div>
       </section>
 
