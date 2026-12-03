@@ -149,6 +149,10 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   const oneItem = matchaItem(c);
   const served = [...new Set(fromProfile.length ? fromProfile : fromSite.length ? fromSite : oneItem ? [oneItem.name] : [])].slice(0, 8);
   const specialist = c.focus || c.via === "name";
+  // The About card (the owner's own, else the researched profile) sits beside the opening hours.
+  const hasAbout =
+    (!!owner && !!(owner.page.bio || owner.page.matcha_info || owner.page.amenities.length > 0)) ||
+    (!!profile && !!(profile.about || profile.matcha || (profile.facts?.length ?? 0) > 0) && !owner?.page.bio);
 
   return (
     <main style={owner ? accentStyle(owner.page.accent) : undefined} className="flex-1 max-w-5xl mx-auto w-full px-6 py-10">
@@ -296,7 +300,9 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
         </div>
 
         {/* The field guide: what a visitor decides on, in three columns. Every line is a fact we hold or the owner set. */}
-        <div className={`mt-8 grid gap-8 border-t border-line pt-7 ${served.length > 0 ? "md:grid-cols-2" : "max-w-xl"}`}>
+        <div className={`mt-8 grid gap-8 border-t border-line pt-7 ${hasAbout ? "lg:grid-cols-[minmax(0,21rem)_minmax(0,1fr)]" : served.length > 0 ? "md:grid-cols-2" : "max-w-xl"}`}>
+          {/* with an About card: hours and items stack on the left, the card fills the right */}
+          <div className={hasAbout ? "flex flex-col gap-8" : "contents"}>
           <div>
             <h2 className={KICK}>{t("cafe.k.hours")}</h2>
             {hours && hours.length > 0 ? (
@@ -324,6 +330,16 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
                   <span key={x} className="rounded-full bg-matcha-soft px-3 py-0.5 text-[0.85rem] font-medium text-forest">{x}</span>
                 ))}
               </p>
+            </div>
+          )}
+          </div>
+          {hasAbout && (
+            <div className="min-w-0 [&>section]:mt-0">
+          {owner && <OwnerCafeSections part="about" name={c.name} page={owner.page} photos={owner.photos} files={owner.files} products={owner.products} />}
+
+          {profile && (profile.about || profile.matcha || (profile.facts?.length ?? 0) > 0) && !owner?.page.bio && (
+            <AboutCard id="cafe-about" name={c.name} story={profile.about} matcha={profile.matcha} matchaLabel="The matcha" facts={(profile.facts ?? []) as [string, string][]} />
+          )}
             </div>
           )}
         </div>
@@ -449,11 +465,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
           ),
           about: (
             <>
-          {owner && <OwnerCafeSections part="about" name={c.name} page={owner.page} photos={owner.photos} files={owner.files} products={owner.products} />}
-
-          {profile && (profile.about || profile.matcha || (profile.facts?.length ?? 0) > 0) && !owner?.page.bio && (
-            <AboutCard id="cafe-about" name={c.name} story={profile.about} matcha={profile.matcha} matchaLabel="The matcha" facts={(profile.facts ?? []) as [string, string][]} />
-          )}
+          {/* shown beside the opening hours at the top of the page */}
             </>
           ),
         };
