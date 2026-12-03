@@ -451,7 +451,7 @@ export const en = {
   "c.cm.reason.photo": "Inappropriate photo",
   "c.cm.reason.other": "Other",
   "c.cm.onlyImages": "Only JPG, PNG or WebP photos can be added.",
-  "c.cm.writeFirst": "Write something first.",
+  "c.cm.writeFirst": "Write something or add a photo first.",
   "c.cm.thanksPending": "Thanks! Reviews with photos appear once they have been approved.",
   "c.cm.thanks": "Thanks, your review is posted.",
   "c.cm.tooMany": "You've posted a lot today. Try again tomorrow.",
@@ -1754,6 +1754,8 @@ export const en = {
   "city.f.price": "Price listed",
   "city.none": "No cafés match that filter.",
   "b.lede": "{products} products from {brands} brands, with grade, region, taste and price per 30 g as each brand's own site lists them.",
+  "c.cm.rateTitle": "How would you rate {subject}?",
+  "c.cm.rateSkip": "Don't leave a rating",
   // @@END
 } as const;
 

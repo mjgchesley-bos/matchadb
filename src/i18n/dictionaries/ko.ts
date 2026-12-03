@@ -422,7 +422,7 @@ export const ko: Partial<Record<Key, string>> = {
   "c.cm.reason.photo": "부적절한 사진",
   "c.cm.reason.other": "기타",
   "c.cm.onlyImages": "JPG, PNG, WebP 사진만 추가할 수 있습니다.",
-  "c.cm.writeFirst": "먼저 내용을 입력해 주세요.",
+  "c.cm.writeFirst": "글을 쓰거나 사진을 추가해 주세요.",
   "c.cm.thanksPending": "감사합니다! 사진이 있는 리뷰는 승인 후 표시됩니다.",
   "c.cm.thanks": "감사합니다. 리뷰가 게시되었습니다.",
   "c.cm.tooMany": "오늘 너무 많이 작성하셨어요. 내일 다시 시도해 주세요.",
@@ -1676,5 +1676,7 @@ export const ko: Partial<Record<Key, string>> = {
   "city.f.price": "가격 있음",
   "city.none": "조건에 맞는 카페가 없습니다.",
   "b.lede": "{brands}개 브랜드의 {products}개 제품을 각 브랜드 공식 사이트에 표시된 등급, 산지, 맛, 30g당 가격으로 비교하세요.",
+  "c.cm.rateTitle": "{subject}에 별점을 준다면?",
+  "c.cm.rateSkip": "별점 남기지 않기",
   // @@END
 };

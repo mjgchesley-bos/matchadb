@@ -422,7 +422,7 @@ export const zh: Partial<Record<Key, string>> = {
   "c.cm.reason.photo": "不当照片",
   "c.cm.reason.other": "其他",
   "c.cm.onlyImages": "只能添加 JPG、PNG 或 WebP 格式的照片。",
-  "c.cm.writeFirst": "请先写点内容。",
+  "c.cm.writeFirst": "请先写点内容或添加照片。",
   "c.cm.thanksPending": "谢谢！带照片的评价通过审核后显示。",
   "c.cm.thanks": "谢谢，您的评价已发布。",
   "c.cm.tooMany": "你今天发布得有点多，请明天再试。",
@@ -1676,5 +1676,7 @@ export const zh: Partial<Record<Key, string>> = {
   "city.f.price": "有价格",
   "city.none": "没有符合筛选条件的咖啡馆。",
   "b.lede": "{brands}个品牌的{products}款产品，按各品牌官网标注的等级、产地、风味和每30克价格进行比较。",
+  "c.cm.rateTitle": "您会给{subject}打几星？",
+  "c.cm.rateSkip": "不留评分",
   // @@END
 };

@@ -129,7 +129,7 @@ export default async function RootLayout({
           <div className="mx-auto w-full max-w-[90rem] px-4 sm:px-6 py-3.5 sm:py-4 flex flex-wrap items-center gap-x-4 lg:gap-x-12 gap-y-2">
             <Link href="/" className="flex items-baseline group">
               <span className="font-display text-[1.4rem] sm:text-[1.5rem] font-semibold tracking-tight text-paper">MatchaDB</span>
-              <span className="h-1.5 w-1.5 rounded-full bg-paper ml-0.5 mb-0.5" />
+              <span className="h-1.5 w-1.5 rounded-full bg-paper ml-0.5 mb-0.5 transition-transform duration-200 group-hover:scale-[1.8]" />
             </Link>
             {/* Sign in and the menu sit together in the far top-right corner at every screen size. The language list lives in the footer. */}
             <div className="order-2 ml-auto flex items-center gap-2 lg:order-3 lg:shrink-0">

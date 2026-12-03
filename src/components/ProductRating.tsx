@@ -56,6 +56,18 @@ export function ProductRating({ productId, cafeId, productName, className }: { p
     };
   }, [view, col, key]);
 
+  // A rating given from the pop-up that follows "Post" in the comment box: show it here without a reload.
+  useEffect(() => {
+    const on = (e: Event) => {
+      const d = (e as CustomEvent<{ table: string; key: string; score: number; uid: string }>).detail;
+      if (!d || d.table !== table || d.key !== String(key)) return;
+      setMineState({ uid: d.uid, score: d.score });
+      void loadStats();
+    };
+    window.addEventListener("mdb-rated", on);
+    return () => window.removeEventListener("mdb-rated", on);
+  }, [table, key, loadStats]);
+
   const uid = user?.id ?? null;
   useEffect(() => {
     if (!uid) return;

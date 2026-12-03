@@ -406,7 +406,7 @@ export const fr: Partial<Record<Key, string>> = {
   "c.cm.reason.photo": "Photo inappropriée",
   "c.cm.reason.other": "Autre",
   "c.cm.onlyImages": "Seules les photos JPG, PNG ou WebP peuvent être ajoutées.",
-  "c.cm.writeFirst": "Écrivez d'abord quelque chose.",
+  "c.cm.writeFirst": "Écrivez quelque chose ou ajoutez d'abord une photo.",
   "c.cm.thanksPending": "Merci ! Les avis avec photos apparaissent après validation.",
   "c.cm.thanks": "Merci, votre avis est publié.",
   "c.cm.tooMany": "Vous avez beaucoup publié aujourd'hui. Réessayez demain.",
@@ -1660,5 +1660,7 @@ export const fr: Partial<Record<Key, string>> = {
   "city.f.price": "Prix indiqué",
   "city.none": "Aucun café ne correspond à ce filtre.",
   "b.lede": "{products} produits de {brands} marques, avec le grade, la région, le goût et le prix pour 30 g tels que les indique le site de chaque marque.",
+  "c.cm.rateTitle": "Quelle note donnez-vous à {subject} ?",
+  "c.cm.rateSkip": "Ne pas laisser de note",
   // @@END
 };

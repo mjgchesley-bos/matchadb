@@ -277,19 +277,20 @@ const REDUNDANT_DISCLOSED_KEYS = new Set([
   "related_sku_noted",
 ]);
 
-// One bordered section with a pale-green title bar, the same look as the wholesale supplier pages.
-// Reviews and comments are shared components with their own plain headings; this frames them like the other sections
-// (border, pale-green title bar) without changing them for the pages that use them elsewhere.
-const FRAMED =
-  "mt-6 overflow-hidden rounded-sm border border-line bg-paper-raised p-5 [&>section]:mt-0 [&>section>h2]:-mx-5 [&>section>h2]:-mt-5 [&>section>h2]:mb-4 [&>section>h2]:border-b [&>section>h2]:border-line [&>section>h2]:bg-matcha-soft [&>section>h2]:px-5 [&>section>h2]:py-3";
+// One section of the page (chosen design, 2026-12-02): a thin line above, a small heading, no box.
+const KICK = "text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-forest";
+const BTN = "inline-flex items-center justify-center rounded-full border border-line-strong bg-paper-raised px-5 py-2 text-sm font-medium text-ink transition-colors hover:border-matcha hover:bg-matcha-soft";
+const CHIP = "rounded-full bg-matcha-soft px-3 py-1 text-xs font-medium text-forest";
+// Ratings and reviews are shared components; this only gives them the same thin line above as the other sections.
+const FRAMED = "mt-8 border-t border-line pt-7 [&>section]:mt-0";
 
-function SectionCard({ id, title, children, flush = false }: { id: string; title: React.ReactNode; children: React.ReactNode; flush?: boolean }) {
+function SectionCard({ id, title, children }: { id: string; title: React.ReactNode; children: React.ReactNode; flush?: boolean }) {
   return (
-    <section aria-labelledby={id} className="mt-6 overflow-hidden rounded-sm border border-line bg-paper-raised">
-      <h2 id={id} className="border-b border-line bg-matcha-soft px-5 py-3 font-display text-xl font-semibold text-ink">
+    <section aria-labelledby={id} className="mt-8 border-t border-line pt-7">
+      <h2 id={id} className="mb-4 text-2xl font-semibold tracking-[-0.02em] text-ink">
         {title}
       </h2>
-      {flush ? children : <div className="p-5">{children}</div>}
+      {children}
     </section>
   );
 }
@@ -358,6 +359,7 @@ export default async function ProductDetailPage({
   const egcgNote = brandStated(product.egcg_note);
   const hasCompounds = Boolean(theanineNote || egcgNote);
   const taste = product.tasting_notes ? parseTasting(product.tasting_notes) : null;
+  const hasTaste = Boolean(taste && (taste.chips.length > 0 || taste.rows.length > 0));
   const regionInfo = getRegionInfo(product.region);
   const insight = getPriceInsight(product.id, await getComparablePrices(), lang, t, tv);
 
@@ -384,13 +386,13 @@ export default async function ProductDetailPage({
   ];
 
   const [relatedProducts, brandProducts] = await Promise.all([
-    getRelatedProducts({ id: product.id, region: product.region, grade: product.grade }, 4),
+    getRelatedProducts({ id: product.id, region: product.region, grade: product.grade }, 3),
     getBrandProducts(product.brand_name),
   ]);
-  const moreFromBrand = brandProducts.filter((p) => p.id !== product.id).slice(0, 4);
+  const moreFromBrand = brandProducts.filter((p) => p.id !== product.id).slice(0, 3);
 
   return (
-    <main className="flex-1 max-w-4xl mx-auto w-full px-6 py-10">
+    <main className="flex-1 max-w-6xl mx-auto w-full px-6 py-10">
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -428,92 +430,147 @@ export default async function ProductDetailPage({
           ],
         }}
       />
-      <nav aria-label={t("prod.crumb.aria")} className="flex items-center gap-1.5 text-sm text-ink-muted">
+      <nav aria-label={t("prod.crumb.aria")} className="flex flex-wrap items-center gap-1.5 text-sm text-ink-muted">
         <Link href="/" className="hover:text-matcha transition-colors">
           MatchaDB
         </Link>
         <span aria-hidden="true">/</span>
-        <Link
-          href={`/brands/${encodeURIComponent(product.brand_name)}`}
-          className="hover:text-matcha transition-colors"
-        >
+        <Link href="/browse" className="hover:text-matcha transition-colors">
+          {t("nav.search.long")}
+        </Link>
+        <span aria-hidden="true">/</span>
+        <Link href={`/brands/${encodeURIComponent(product.brand_name)}`} className="hover:text-matcha transition-colors">
           {product.brand_name}
         </Link>
         <span aria-hidden="true">/</span>
         <span className="text-ink-faint truncate">{product.product_name}</span>
       </nav>
 
-      {/* Hero: a brand-identity panel (never a fabricated product photo --
-          we don't have real photography for any of these 714 products) plus
-          title, price, and the primary action, in place of the old flat
-          badge row. */}
-      <div className="mt-6 rounded-sm border border-line bg-paper-raised p-5 sm:p-7">
-      <div className="grid grid-cols-1 md:grid-cols-[260px_1fr] gap-8 items-start">
-        {/* The logo sits directly on the page (no big framed box), as large as its shape allows. */}
-        <div className="flex flex-col items-center gap-3 text-center md:items-start md:text-left">
-          {product.owner_photo && (
-            <figure className="w-full max-w-[260px]">
-              <Photo index={0} photos={[{ src: product.owner_photo, alt: product.product_name }]} className="block w-full" imgClass="aspect-square w-full rounded-sm border border-line object-cover" />
-              <figcaption className="mt-1 text-xs text-ink-faint">{product.owner_seller ? t("prod.owner.photoSeller", { name: product.owner_seller }) : t("prod.owner.photo")}</figcaption>
-            </figure>
-          )}
-          {logoPath ? (
-            <BrandLogo brandName={product.brand_name} size={product.owner_photo ? 72 : 132} maxWidth={260} allowTallerThanSize plain />
-          ) : (
-            <span className="font-display text-2xl font-semibold text-ink leading-snug">{product.brand_name}</span>
-          )}
-          {product.grade && (
-            <span className="rounded-full border border-line-strong px-3 py-0.5 font-mono text-[0.7rem] tracking-[0.2em] uppercase text-matcha-ink/80">
-              {gradeLabel(product.grade, tv)}
-            </span>
-          )}
-        </div>
-
+      {/* Header: name and actions on the left; the brand's logo (or the seller's own photo) on the right.
+          Never a made-up product photo. */}
+      <header className="mt-6 grid grid-cols-1 items-start gap-8 md:grid-cols-[minmax(0,1fr)_13rem]">
         <div>
-          <div className="flex flex-wrap items-center justify-between gap-3">
-            <p className="text-sm text-ink-muted">
-              <Link
-                href={`/brands/${encodeURIComponent(product.brand_name)}`}
-                className="hover:text-matcha transition-colors"
-              >
-                {product.brand_name}
-              </Link>
-            </p>
-            <div className="flex items-center gap-3">
-              <FavoriteButton compact productId={product.id} productName={product.product_name} />
-              <CompareButton productId={product.id} productName={product.product_name} brand={product.brand_name} />
+          <p className={KICK}>
+            <Link href={`/brands/${encodeURIComponent(product.brand_name)}`} className="hover:text-matcha transition-colors">
+              {product.brand_name}
+            </Link>
+          </p>
+          <h1 className="mt-2.5 text-[2.2rem] font-semibold leading-[1.05] tracking-[-0.03em] text-ink text-balance sm:text-5xl">{product.product_name}</h1>
+          {factsLine && <p className="mt-3 max-w-[42em] text-lg leading-relaxed text-ink-muted">{factsLine}</p>}
+          {(product.grade || product.region || product.cultivar || product.flavorTags.length > 0 || product.organic_certified === 1) && (
+            <div className="mt-4 flex flex-wrap gap-1.5">
+              {product.grade && <span className="rounded-full bg-matcha px-3 py-1 text-xs font-semibold text-paper">{gradeLabel(product.grade, tv)}</span>}
+              {product.region && <span className={CHIP}>{tv("region", product.region)}</span>}
+              {product.cultivar && <span className={CHIP}>{product.cultivar}</span>}
+              {product.flavorTags.map((tag) => (
+                <span key={tag} className={CHIP}>{tv("flavor", tag)}</span>
+              ))}
+              {product.organic_certified === 1 && <span className="rounded-full bg-gold-soft px-3 py-1 text-xs font-medium text-gold">{t("prod.stat.organic")}</span>}
             </div>
+          )}
+          <div className="mt-5 flex flex-wrap items-center gap-3">
+            {externalLink && (
+              <a href={externalLink.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-full bg-matcha px-6 py-2.5 text-sm font-medium text-paper transition-colors hover:bg-forest">
+                {externalLink.amazon ? t("prod.link.amazon") : t("prod.link.view")} &rarr;
+              </a>
+            )}
+            <CompareButton productId={product.id} productName={product.product_name} brand={product.brand_name} />
+            <FavoriteButton compact productId={product.id} productName={product.product_name} />
           </div>
-          <div className="mt-1 flex flex-wrap items-start justify-between gap-x-6 gap-y-3">
-            <h1 className="min-w-0 flex-1 basis-60 font-display text-3xl sm:text-4xl font-semibold text-ink leading-tight">
-              {product.product_name}
-            </h1>
-            <ProductRating productId={product.id} productName={product.product_name} className="shrink-0 rounded-sm border border-line bg-paper-raised px-4 py-3 max-w-md" />
-          </div>
-          {factsLine && <p className="text-ink-muted mt-2">{factsLine}</p>}
+          <ShelfButtons productId={product.id} productName={product.product_name} />
+          <ShippingNote brand={product.brand_name} lang={lang} />
           {product.provided_by_brand === 1 && (
-            <div className="mt-3 rounded-md border-2 border-matcha bg-matcha-soft px-4 py-3">
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-forest">{product.owner_seller ? t("pc.bySeller", { name: product.owner_seller }) : t("pc.byBrand")}</p>
+            <div className="mt-4 max-w-[42em] rounded-[10px] border border-matcha bg-matcha-soft px-4 py-3">
+              <p className={KICK}>{product.owner_seller ? t("pc.bySeller", { name: product.owner_seller }) : t("pc.byBrand")}</p>
               {product.owner_description && <p className="mt-1.5 whitespace-pre-line text-sm leading-relaxed text-ink">{product.owner_description}</p>}
               <p className="mt-1.5 text-xs text-ink-muted">{product.owner_seller ? t("prod.owner.noteSeller", { name: product.owner_seller }) : t("prod.owner.note")}</p>
             </div>
           )}
-          <ShelfButtons productId={product.id} productName={product.product_name} />
-          <ShippingNote brand={product.brand_name} lang={lang} />
-
-          {product.flavorTags.length > 0 && (
-            <div className="flex flex-wrap gap-1.5 mt-4">
-              {product.flavorTags.map((tag) => (
-                <span
-                  key={tag}
-                  className="rounded-full bg-paper-raised border border-line-strong text-ink-muted px-2.5 py-0.5 text-xs"
-                >
-                  {tv("flavor", tag)}
-                </span>
-              ))}
-            </div>
+        </div>
+        <div className="flex flex-col items-start gap-3 md:items-end">
+          {product.owner_photo && (
+            <figure className="w-full max-w-[13rem]">
+              <Photo index={0} photos={[{ src: product.owner_photo, alt: product.product_name }]} className="block w-full" imgClass="aspect-square w-full rounded-[10px] border border-line object-cover" />
+              <figcaption className="mt-1 text-xs text-ink-faint">{product.owner_seller ? t("prod.owner.photoSeller", { name: product.owner_seller }) : t("prod.owner.photo")}</figcaption>
+            </figure>
           )}
+          {logoPath && <BrandLogo brandName={product.brand_name} size={product.owner_photo ? 64 : 112} maxWidth={208} allowTallerThanSize plain />}
+        </div>
+      </header>
 
+      {product.not_found === 1 && (
+        <div className="mt-6 rounded-[10px] border border-red-200 bg-red-50 p-4 text-sm text-red-900 dark:border-red-800 dark:bg-red-950/60 dark:text-red-100">
+          <strong>{t("prod.unverifiable.label")}</strong> {t("prod.unverifiable.body")}
+        </div>
+      )}
+
+      {/* The band: what it is, how it tastes, what it costs. The taste column appears only when the brand describes the taste. */}
+      <div className={`mt-8 grid grid-cols-1 gap-x-10 gap-y-8 border-t border-line pt-7 ${hasTaste ? "md:grid-cols-3" : "md:grid-cols-2"}`}>
+        <section aria-labelledby="facts-h">
+          <h2 id="facts-h" className={KICK}>{t("prod.sec.facts")}</h2>
+          <dl className="mt-3">
+            {facts.map((r) => (
+              <div key={r.label} className="grid grid-cols-[38%_1fr] gap-3 border-t border-line py-2.5 text-[0.95rem] first:border-t-0">
+                <dt className="pt-0.5 text-[0.7rem] font-semibold uppercase tracking-[0.1em] text-ink-faint">{r.label}</dt>
+                <dd className="min-w-0 break-words text-ink">
+                  {r.href && r.external ? (
+                    <a href={r.href} target="_blank" rel="noopener noreferrer" className="text-matcha underline decoration-line-strong underline-offset-2 hover:text-forest">
+                      {r.value} &#8599;
+                    </a>
+                  ) : r.href ? (
+                    <Link href={r.href} className="text-matcha underline decoration-line-strong underline-offset-2 hover:text-forest">
+                      {r.value}
+                    </Link>
+                  ) : (
+                    r.value
+                  )}
+                </dd>
+              </div>
+            ))}
+          </dl>
+        </section>
+        {hasTaste && taste && (
+          <section aria-labelledby="tasting-h">
+            <h2 id="tasting-h" className={KICK}>{t("prod.sec.tasting")}</h2>
+            <div className="mt-3">
+            {taste.chips.length > 0 && (
+              <ul className="flex flex-wrap gap-2">
+                {taste.chips.map((c) => (
+                  <li key={c} className="rounded-full bg-matcha-soft px-3.5 py-1.5 text-sm font-medium text-forest">
+                    {c}
+                  </li>
+                ))}
+              </ul>
+            )}
+            {taste.rows.length > 0 && (
+              <dl className={`${taste.chips.length > 0 ? "mt-4 " : ""}grid gap-x-6 gap-y-4 grid-cols-1`}>
+                {taste.rows.map((r) => (
+                  <Fragment key={r.key}>
+                    <dt className="text-xs font-semibold uppercase tracking-wider text-matcha sm:pt-1">{t(`prod.taste.${r.key}` as "prod.taste.flavor")}</dt>
+                    <dd className="text-[0.95rem] leading-relaxed text-ink">
+                      {r.items.length === 1 ? (
+                        r.items[0]
+                      ) : (
+                        <ul className="flex flex-col gap-1.5">
+                          {r.items.map((it) => (
+                            <li key={it} className="flex gap-2.5">
+                              <span aria-hidden="true" className="mt-[0.6rem] h-1.5 w-1.5 shrink-0 rounded-full bg-matcha" />
+                              <span>{it}</span>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </dd>
+                  </Fragment>
+                ))}
+              </dl>
+            )}
+            </div>
+          </section>
+        )}
+        <section aria-labelledby="price-h">
+          <h2 id="price-h" className={KICK}>{t("f.price")}</h2>
+          <div className="[&>*:first-child]:mt-3">
           {(() => {
             const price = formatPrice(product, t("price.converted"));
             const hasMultipleSizes = product.priceVariants.length > 1;
@@ -565,50 +622,15 @@ export default async function ProductDetailPage({
               </p>
             )
           )}
-
-          {externalLink && (
-            <a
-              href={externalLink.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-5 inline-flex items-center justify-center rounded-full bg-matcha text-paper px-6 py-2.5 text-sm font-medium tracking-wide transition-all hover:-translate-y-0.5 hover:shadow-md"
-            >
-              {externalLink.amazon ? t("prod.link.amazon") : t("prod.link.view")} &rarr;
-            </a>
-          )}
-
-        </div>
-      </div>
+          </div>
+        </section>
       </div>
 
-      <SectionCard id="facts-h" title={t("prod.sec.facts")} flush>
-        <dl className="divide-y divide-line px-5">
-          {facts.map((r) => (
-            <div key={r.label} className="grid grid-cols-1 sm:grid-cols-[11rem_1fr] gap-x-6 gap-y-1 py-3.5">
-              <dt className="text-sm text-ink-faint">{r.label}</dt>
-              <dd className="text-ink leading-relaxed">
-                {r.href && r.external ? (
-                  <a href={r.href} target="_blank" rel="noopener noreferrer" className="text-matcha underline decoration-line-strong underline-offset-2 hover:text-forest">
-                    {r.value} &#8599;
-                  </a>
-                ) : r.href ? (
-                  <Link href={r.href} className="text-matcha underline decoration-line-strong underline-offset-2 hover:text-forest">
-                    {r.value}
-                  </Link>
-                ) : (
-                  r.value
-                )}
-              </dd>
-            </div>
-          ))}
-        </dl>
-      </SectionCard>
-
-      {product.not_found === 1 && (
-        <div className="mt-8 rounded-sm border border-red-200 bg-red-50 p-4 text-sm text-red-900 dark:border-red-800 dark:bg-red-950/60 dark:text-red-100">
-          <strong>{t("prod.unverifiable.label")}</strong> {t("prod.unverifiable.body")}
-        </div>
-      )}
+      {/* Ratings and reviews stay near the top, as on cafe pages. */}
+      <div className={FRAMED}>
+        <ProductRating productId={product.id} productName={product.product_name} className="mb-5 max-w-md" />
+        <Comments alwaysOpen targetType="product" targetKey={String(product.id)} subject={product.product_name} />
+      </div>
 
       {insight && (
         <SectionCard id="context-h" title={t("prod.sec.context")}>
@@ -650,45 +672,6 @@ export default async function ProductDetailPage({
         </SectionCard>
       )}
 
-      {taste && (taste.chips.length > 0 || taste.rows.length > 0) && (
-        <SectionCard id="tasting-h" title={t("prod.sec.tasting")}>
-          <div>
-            {taste.chips.length > 0 && (
-              <ul className="flex flex-wrap gap-2">
-                {taste.chips.map((c) => (
-                  <li key={c} className="rounded-full bg-matcha-soft px-3.5 py-1.5 text-sm font-medium text-forest">
-                    {c}
-                  </li>
-                ))}
-              </ul>
-            )}
-            {taste.rows.length > 0 && (
-              <dl className={`${taste.chips.length > 0 ? "mt-5 border-t border-line pt-5 " : ""}grid gap-x-6 gap-y-4 sm:grid-cols-[7.5rem_1fr]`}>
-                {taste.rows.map((r) => (
-                  <Fragment key={r.key}>
-                    <dt className="text-xs font-semibold uppercase tracking-wider text-matcha sm:pt-1">{t(`prod.taste.${r.key}` as "prod.taste.flavor")}</dt>
-                    <dd className="text-base leading-relaxed text-ink">
-                      {r.items.length === 1 ? (
-                        r.items[0]
-                      ) : (
-                        <ul className="flex flex-col gap-1.5">
-                          {r.items.map((it) => (
-                            <li key={it} className="flex gap-2.5">
-                              <span aria-hidden="true" className="mt-[0.6rem] h-1.5 w-1.5 shrink-0 rounded-full bg-matcha" />
-                              <span>{it}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      )}
-                    </dd>
-                  </Fragment>
-                ))}
-              </dl>
-            )}
-          </div>
-        </SectionCard>
-      )}
-
       {hasCompounds && (
         <SectionCard id="composition-h" title={t("prod.sec.composition")}>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -708,13 +691,13 @@ export default async function ProductDetailPage({
 
       {product.priceVariants.length > 0 && (
         <SectionCard id="pricing-h" title={t("prod.sec.pricing")} flush>
-          <div className="divide-y divide-line">
+          <div className="max-w-2xl divide-y divide-line border-y border-line">
             {product.priceVariants.map((v) => {
               const { text, caution } = formatPriceVariant(v, { or: t("prod.var.or"), multi: t("prod.var.multi"), inferred: t("prod.var.inferred"), usd: t("prod.var.usd") });
               return (
                 <div
                   key={v.id}
-                  className={`px-5 py-3 text-sm tabular-nums ${
+                  className={`px-1 py-3 text-sm tabular-nums ${
                     caution ? "text-amber-700 dark:text-amber-400 bg-amber-50 dark:bg-amber-950/30" : "text-ink"
                   }`}
                 >
@@ -729,7 +712,7 @@ export default async function ProductDetailPage({
       {disclosedEntries.length > 0 && (
         <SectionCard id="details-h" title={t("prod.sec.details")} flush>
           <details className="group">
-            <summary className="flex cursor-pointer select-none list-none items-center justify-between gap-4 px-5 py-4 text-sm font-medium text-ink transition-colors hover:bg-matcha-soft focus-visible:outline-2 focus-visible:outline-matcha [&::-webkit-details-marker]:hidden">
+            <summary className="flex cursor-pointer select-none list-none items-center justify-between gap-4 rounded-[10px] border border-line bg-paper-raised px-5 py-4 text-sm font-medium text-ink transition-colors hover:bg-matcha-soft focus-visible:outline-2 focus-visible:outline-matcha [&::-webkit-details-marker]:hidden">
               <span>
                 {t(disclosedEntries.length === 1 ? "prod.details.summary.one" : "prod.details.summary.other", { n: disclosedEntries.length })}
               </span>
@@ -758,13 +741,9 @@ export default async function ProductDetailPage({
         </SectionCard>
       )}
 
-      <div className={FRAMED}>
-        <Comments alwaysOpen targetType="product" targetKey={String(product.id)} subject={product.product_name} />
-      </div>
-
       {moreFromBrand.length > 0 && (
         <SectionCard id="brand-h" title={t("prod.more.brand", { brand: product.brand_name })}>
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {moreFromBrand.map((p) => (
               <ProductCard key={p.id} product={p} lang={lang} />
             ))}
@@ -789,7 +768,7 @@ export default async function ProductDetailPage({
                 : t("prod.more.grade", { grade: tv("grade", product.grade ?? "") })
           }
         >
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {relatedProducts.map((p) => (
               <ProductCard key={p.id} product={p} lang={lang} />
             ))}

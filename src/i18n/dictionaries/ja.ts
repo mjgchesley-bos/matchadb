@@ -422,7 +422,7 @@ export const ja: Partial<Record<Key, string>> = {
   "c.cm.reason.photo": "不適切な写真",
   "c.cm.reason.other": "その他",
   "c.cm.onlyImages": "追加できる写真はJPG、PNG、WebPのみです。",
-  "c.cm.writeFirst": "先に内容を入力してください。",
+  "c.cm.writeFirst": "コメントを書くか、写真を追加してください。",
   "c.cm.thanksPending": "ありがとうございます。写真付きのレビューは承認後に表示されます。",
   "c.cm.thanks": "ありがとうございます。レビューを投稿しました。",
   "c.cm.tooMany": "本日の投稿回数が上限に達しました。明日もう一度お試しください。",
@@ -1676,5 +1676,7 @@ export const ja: Partial<Record<Key, string>> = {
   "city.f.price": "価格あり",
   "city.none": "条件に合うカフェがありません。",
   "b.lede": "{brands}ブランド・{products}点の製品を、各ブランドの公式サイトに記載されたグレード、産地、味わい、30gあたりの価格で比較できます。",
+  "c.cm.rateTitle": "{subject}の評価は？",
+  "c.cm.rateSkip": "評価をつけない",
   // @@END
 };

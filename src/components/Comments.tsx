@@ -6,6 +6,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
 import { TierBadge } from "@/components/TierBadge";
 import { Avatar } from "@/components/Avatar";
+import { Stars } from "@/components/Stars";
 import { supabase } from "@/lib/supabase";
 import { useLang, useT } from "@/i18n/client";
 import { INTL_LANG } from "@/i18n/config";
@@ -23,7 +24,7 @@ const PAGE = 15; // comments shown at first, and added by each "Load more"
 const MIN_OWN = 5; // a location with fewer reviews of its own also shows some from the chain's other locations
 const FROM_OTHERS = 10; // how many of those
 
-type Pub = { target_key?: string; id: string; body: string; photos: string[]; created_at: string; display_name: string; tier?: string | null; public_profile?: boolean; hearts?: number; avatar?: string | null; avatar_path?: string | null };
+type Pub = { target_key?: string; id: string; body: string; photos: string[]; created_at: string; display_name: string; tier?: string | null; public_profile?: boolean; hearts?: number; avatar?: string | null; avatar_path?: string | null; rating?: number | string | null };
 type Mine = { id: string; body: string; photos: string[]; status: "pending" | "approved" | "hidden"; created_at: string };
 
 export const commentPhotoUrl = (path: string): string => supabase().storage.from(COMMENT_BUCKET).getPublicUrl(path).data.publicUrl;
@@ -249,10 +250,44 @@ export function Comments({
     if (picker.current) picker.current.value = "";
   };
 
+  // Products and cafés have star ratings (brands do not). A member who posts without having rated is asked once, in a pop-up,
+  // for their stars; "Don't leave a rating" posts the comment or photo alone.
+  const rateTable = targetType === "cafe" ? "cafe_ratings" : targetType === "product" ? "ratings" : null;
+  const rateCol = targetType === "cafe" ? "cafe_id" : "product_id";
+  const rateKey: string | number = targetType === "product" ? Number(targetKey) : targetKey;
+  const [askRating, setAskRating] = useState(false);
+  const [hoverStar, setHoverStar] = useState(0);
+
+  const startPost = async () => {
+    if (!user) return signIn(t("c.cm.signInPrompt", { subject }));
+    if (!text.trim() && files.length === 0) return setMessage(t("c.cm.writeFirst"));
+    if (!rateTable) return post();
+    setBusy(true);
+    const { data, error } = await supabase().from(rateTable).select("score").eq(rateCol, rateKey).maybeSingle();
+    setBusy(false);
+    if (error || data) return post(); // already rated (or ratings unreachable): post straight away
+    setHoverStar(0);
+    setAskRating(true);
+  };
+
+  const rateThenPost = async (score: number | null) => {
+    setAskRating(false);
+    if (score != null && user && rateTable) {
+      const { error } = await supabase()
+        .from(rateTable)
+        .upsert({ user_id: user.id, [rateCol]: rateKey, score, updated_at: new Date().toISOString() }, { onConflict: `user_id,${rateCol}` });
+      if (!error) {
+        window.gtag?.("event", "rating_submit", { [rateCol]: rateKey, rating: score, from: "comment" });
+        window.dispatchEvent(new CustomEvent("mdb-rated", { detail: { table: rateTable, key: String(rateKey), score, uid: user.id } }));
+      }
+    }
+    await post();
+  };
+
   const post = async () => {
     if (!user) return signIn(t("c.cm.signInPrompt", { subject }));
     const body = text.trim();
-    if (!body) return setMessage(t("c.cm.writeFirst"));
+    if (!body && files.length === 0) return setMessage(t("c.cm.writeFirst"));
     setBusy(true);
     setMessage(null);
     const sb = supabase();
@@ -362,6 +397,11 @@ export function Comments({
               ) : (
                 <span className="text-base font-semibold text-matcha">{c.display_name}</span>
               )}
+              {c.rating != null && Number(c.rating) > 0 && (
+                <span className="inline-flex items-center" role="img" aria-label={t("c.rt.valuetext", { n: String(Number(c.rating)) })}>
+                  <Stars value={Number(c.rating)} size={16} />
+                </span>
+              )}
               <TierBadge tier={c.tier} />
               <span className="text-xs text-ink-faint">{dateFmt.format(new Date(c.created_at))}</span>
               {from && (
@@ -380,7 +420,7 @@ export function Comments({
                 onClick={() => void toggleHeart(c.id)}
               />
             </div>
-            <p className="mt-2 whitespace-pre-line text-sm text-ink leading-relaxed">{c.body}</p>
+            {c.body.trim() && <p className="mt-2 whitespace-pre-line text-sm text-ink leading-relaxed">{c.body}</p>}
             <Photos paths={c.photos} who={c.display_name} />
             <div className="mt-2 text-xs text-ink-faint">
               {mineIds.has(c.id) ? (
@@ -489,8 +529,8 @@ export function Comments({
             </label>
             <button
               type="button"
-              onClick={post}
-              disabled={busy || !text.trim()}
+              onClick={() => void startPost()}
+              disabled={busy || (!text.trim() && files.length === 0)}
               className="rounded-full bg-matcha px-5 py-2 text-sm font-medium text-paper transition-colors hover:bg-forest disabled:opacity-50"
             >
               {busy ? t("c.cm.posting") : t("c.cm.post")}
@@ -507,6 +547,34 @@ export function Comments({
           )}
         </div>
       )}
+      {askRating && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center bg-ink/50 p-4" onClick={() => setAskRating(false)}>
+          <div role="dialog" aria-modal="true" aria-labelledby={`rate-ask-${targetType}`} onClick={(e) => e.stopPropagation()} className="w-full max-w-sm rounded-[10px] border border-line bg-paper-raised p-7 text-center shadow-lg">
+            <h3 id={`rate-ask-${targetType}`} className="text-lg font-semibold text-ink text-balance">{t("c.cm.rateTitle", { subject })}</h3>
+            <div className="mt-5 inline-flex gap-1" onMouseLeave={() => setHoverStar(0)}>
+              {[1, 2, 3, 4, 5].map((n) => (
+                <button
+                  key={n}
+                  type="button"
+                  autoFocus={n === 1}
+                  aria-label={t("c.rt.valuetext", { n: String(n) })}
+                  onMouseEnter={() => setHoverStar(n)}
+                  onFocus={() => setHoverStar(n)}
+                  onClick={() => void rateThenPost(n)}
+                  className="rounded-sm p-0.5 transition-transform hover:scale-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-matcha"
+                >
+                  <Stars value={n <= hoverStar ? 1 : 0} size={40} count={1} />
+                </button>
+              ))}
+            </div>
+            <p className="mt-5">
+              <button type="button" onClick={() => void rateThenPost(null)} className="text-xs text-ink-faint underline underline-offset-2 hover:text-ink-muted">
+                {t("c.cm.rateSkip")}
+              </button>
+            </p>
+          </div>
+        </div>
+      )}
       {message && (
         <p className="mt-3 text-sm text-ink-muted" aria-live="polite">
           {message}
@@ -516,7 +584,7 @@ export function Comments({
       {waiting.map((c) => (
         <article key={c.id} className="mt-4 rounded-sm border border-line bg-paper-raised px-4 py-3">
           <p className="text-xs font-medium uppercase tracking-wide text-ink-faint">{t("c.cm.awaiting")}</p>
-          <p className="mt-1 whitespace-pre-line text-sm text-ink">{c.body}</p>
+          {c.body.trim() && <p className="mt-1 whitespace-pre-line text-sm text-ink">{c.body}</p>}
           <Photos paths={c.photos} who={t("c.cm.you")} />
           <button type="button" onClick={() => void remove(c)} className="mt-2 text-sm text-ink-muted underline hover:text-ink">
             {t("c.cm.delete")}
