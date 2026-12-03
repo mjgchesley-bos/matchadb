@@ -1678,5 +1678,10 @@ export const ja: Partial<Record<Key, string>> = {
   "b.lede": "{brands}ブランド・{products}点の製品を、各ブランドの公式サイトに記載されたグレード、産地、味わい、30gあたりの価格で比較できます。",
   "c.cm.rateTitle": "{subject}の評価は？",
   "c.cm.rateSkip": "評価をつけない",
+  "c.ws.serves.nz": "ニュージーランド",
+  "c.ws.serves.jp": "日本",
+  "c.ws.serves.kr": "韓国",
+  "c.ws.serves.sea": "東南アジア",
+  "c.ws.serves.hktw": "香港・台湾",
   // @@END
 };

@@ -24,12 +24,18 @@ export const TAG_HINTS: Record<Tag, string> = {
 };
 
 // Where a supplier says it sells or ships, only when its own wholesale page states it.
-export type Serves = "us" | "ca" | "eu" | "au" | "intl";
+// The list covers every region the café map does, so a café anywhere we list can filter for suppliers that reach it.
+export type Serves = "us" | "ca" | "eu" | "au" | "nz" | "jp" | "kr" | "sea" | "hktw" | "intl";
 export const SERVES_LABELS: Record<Serves, string> = {
   us: "United States",
   ca: "Canada",
   eu: "UK & Europe",
   au: "Australia",
+  nz: "New Zealand",
+  jp: "Japan",
+  kr: "South Korea",
+  sea: "Southeast Asia",
+  hktw: "Hong Kong & Taiwan",
   intl: "Ships internationally",
 };
 

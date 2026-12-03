@@ -15,7 +15,7 @@ import { HOW_LABELS, type Serves, type SupplierView } from "@/lib/suppliers";
 // Grades and growing regions come from the products we list for a supplier's brands; the rest is what its own wholesale page states.
 type Grade = "ceremonial" | "culinary";
 type Must = "organic" | "samples" | "prices" | "lowMin" | "privateLabel";
-const SHIP: Exclude<Serves, "intl">[] = ["us", "ca", "eu", "au"];
+const SHIP: Exclude<Serves, "intl">[] = ["us", "ca", "eu", "au", "nz", "jp", "kr", "sea", "hktw"];
 const MUSTS: Must[] = ["organic", "samples", "prices", "lowMin", "privateLabel"];
 
 const has = (s: SupplierView, m: Must): boolean =>

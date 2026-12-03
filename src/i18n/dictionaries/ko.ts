@@ -1678,5 +1678,10 @@ export const ko: Partial<Record<Key, string>> = {
   "b.lede": "{brands}개 브랜드의 {products}개 제품을 각 브랜드 공식 사이트에 표시된 등급, 산지, 맛, 30g당 가격으로 비교하세요.",
   "c.cm.rateTitle": "{subject}에 별점을 준다면?",
   "c.cm.rateSkip": "별점 남기지 않기",
+  "c.ws.serves.nz": "뉴질랜드",
+  "c.ws.serves.jp": "일본",
+  "c.ws.serves.kr": "대한민국",
+  "c.ws.serves.sea": "동남아시아",
+  "c.ws.serves.hktw": "홍콩·대만",
   // @@END
 };

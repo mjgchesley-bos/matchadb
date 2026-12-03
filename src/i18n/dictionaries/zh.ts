@@ -1678,5 +1678,10 @@ export const zh: Partial<Record<Key, string>> = {
   "b.lede": "{brands}个品牌的{products}款产品，按各品牌官网标注的等级、产地、风味和每30克价格进行比较。",
   "c.cm.rateTitle": "您会给{subject}打几星？",
   "c.cm.rateSkip": "不留评分",
+  "c.ws.serves.nz": "新西兰",
+  "c.ws.serves.jp": "日本",
+  "c.ws.serves.kr": "韩国",
+  "c.ws.serves.sea": "东南亚",
+  "c.ws.serves.hktw": "香港和台湾",
   // @@END
 };

@@ -143,11 +143,6 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   const phone = visiblePhone(owner?.page.phone) ?? publishedPhone(c.id, c.phone) ?? publishedPhone(c.id, extra?.phone);
   const ownerHours = owner ? DAYS.filter(([k]) => owner.page.hours[k]).map(([k, name]) => `${name}: ${owner.page.hours[k]}`) : [];
   const hours = ownerHours.length ? ownerHours : (profile?.hours ?? extra?.hours ?? null);
-  // "Matcha served": item names from the researched menu, else the menu items read from the café's own site, else one clean priced item. Never invented.
-  const fromProfile = (profile?.menu ?? []).map((m) => m.name);
-  const fromSite = c.ev.filter((e) => e.st === 1).flatMap((e) => e.s).map((q) => q.replace(/\s+/g, " ").trim()).filter((q) => q.length > 0 && q.length <= 40);
-  const oneItem = matchaItem(c);
-  const served = [...new Set(fromProfile.length ? fromProfile : fromSite.length ? fromSite : oneItem ? [oneItem.name] : [])].slice(0, 8);
   const specialist = c.focus || c.via === "name";
   // The About card (the owner's own, else the researched profile) sits beside the opening hours.
   const hasAbout =
@@ -326,17 +321,6 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               <p className="mt-3 text-sm text-ink-muted">{t("cafe.hours.none")}</p>
             )}
           </div>
-          {/* shown only when we hold item names */}
-          {served.length > 0 && (
-            <div>
-              <h2 className={KICK}>{t("cafe.k.served")}</h2>
-              <p className="mt-3 flex flex-wrap gap-1.5">
-                {served.map((x) => (
-                  <span key={x} className="rounded-full bg-matcha-soft px-3 py-0.5 text-[0.85rem] font-medium text-forest">{x}</span>
-                ))}
-              </p>
-            </div>
-          )}
               {hasAbout && <div className="[&>div]:w-full">
           {owner && <OwnerCafeSections part="about" aboutSplit="matcha" name={c.name} page={owner.page} photos={owner.photos} files={owner.files} products={owner.products} />}
 

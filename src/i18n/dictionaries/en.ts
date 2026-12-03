@@ -1756,6 +1756,11 @@ export const en = {
   "b.lede": "{products} products from {brands} brands, with grade, region, taste and price per 30 g as each brand's own site lists them.",
   "c.cm.rateTitle": "How would you rate {subject}?",
   "c.cm.rateSkip": "Don't leave a rating",
+  "c.ws.serves.nz": "New Zealand",
+  "c.ws.serves.jp": "Japan",
+  "c.ws.serves.kr": "South Korea",
+  "c.ws.serves.sea": "Southeast Asia",
+  "c.ws.serves.hktw": "Hong Kong & Taiwan",
   // @@END
 } as const;
 

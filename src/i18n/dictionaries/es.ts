@@ -1662,5 +1662,10 @@ export const es: Partial<Record<Key, string>> = {
   "b.lede": "{products} productos de {brands} marcas, con grado, región, sabor y precio por 30 g tal como los indica la web de cada marca.",
   "c.cm.rateTitle": "¿Qué puntuación le das a {subject}?",
   "c.cm.rateSkip": "No dejar puntuación",
+  "c.ws.serves.nz": "Nueva Zelanda",
+  "c.ws.serves.jp": "Japón",
+  "c.ws.serves.kr": "Corea del Sur",
+  "c.ws.serves.sea": "Sudeste Asiático",
+  "c.ws.serves.hktw": "Hong Kong y Taiwán",
   // @@END
 };
