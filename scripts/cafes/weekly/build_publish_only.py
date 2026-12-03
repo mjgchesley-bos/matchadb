@@ -1,6 +1,6 @@
 import sys, json
 sys.argv = ["weekly_refresh.py"]
-sys.path.insert(0, "C:/temp/weekly")
+sys.path.insert(0, "C:/Users/mjgch/projects/matchadb/scripts/cafes/weekly")
 import weekly_refresh as w
 report = {"date": str(w.TODAY), "ok": False, "note": "build+publish only, source refresh skipped (Hugging Face 429)"}
 tmp_d, tmp_p, new, old, problems, missing = w.build_and_verify(None)

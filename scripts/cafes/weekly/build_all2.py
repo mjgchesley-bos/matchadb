@@ -227,7 +227,13 @@ print("select chains:", sorted(SELECT_HOSTS))
 SITE_OVERRIDES = {"fsq6a36b1e826853143d41f3bfe": "https://www.matchariacafe.com/"}      # Matcharia (Malta): Foursquare has no website; menu verified by hand
 _PUBURL = {}
 _PUBIDS = set()          # every id on the published map
-for _f in _glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "data", "cafes", "*.json")):
+# The published map (data/cafes in the repo). It used to be found relative to this file, so a copy of the script run from another folder
+# (C:/temp/weekly) found nothing and the add gate switched itself off without a word: a dry run on 2026-12-03 let 3,489 held venues through.
+# Now: a fixed path, and the build stops if the published map is missing unless MATCHADB_FRESH_BUILD=1 says that is expected.
+PUB_DIR = "C:/Users/mjgch/projects/matchadb/data/cafes"
+if len(_glob.glob(os.path.join(PUB_DIR, "*.json"))) < 20 and os.environ.get("MATCHADB_FRESH_BUILD") != "1":
+    raise SystemExit("build_all2: no published map at " + PUB_DIR + " (the add gate and id-keeping need it). Set MATCHADB_FRESH_BUILD=1 only for a first-ever build.")
+for _f in _glob.glob(os.path.join(PUB_DIR, "*.json")):
     try:
         for _x in json.load(open(_f, encoding="utf-8")):
             _PUBIDS.add(_x["id"])
@@ -489,7 +495,7 @@ print("restaurant rule removed", _b4 - len(cafes), "venues")
 # page address, their ratings and their audit record). A café on the published map that is missing from this build, with a not-yet-published
 # venue of the same name within 150 m, is that venue: it takes the published id back.
 def _idkeep():
-    _pub_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "data", "cafes")
+    _pub_dir = PUB_DIR
     pub = {}
     for _f in _glob.glob(os.path.join(_pub_dir, "*.json")):
         try:
@@ -523,7 +529,7 @@ print("listed cafés that kept their id through a source id change:", _idkeep())
 # Hand-reviewed leads (name / reported / owner / audit), member-rated cafés and already-listed cafés are not gated.
 import add_gate as _AG
 def _gate():
-    _pub_dir = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "data", "cafes")
+    _pub_dir = PUB_DIR
     pub = set()
     for _f in _glob.glob(os.path.join(_pub_dir, "*.json")):
         try: pub |= {x["id"] for x in json.load(open(_f, encoding="utf-8"))}
