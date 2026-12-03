@@ -1684,5 +1684,7 @@ export const fr: Partial<Record<Key, string>> = {
   "af.contradictions": "Informations contradictoires uniquement",
   "pc.sellerRating": "Noté {rating} sur 5 d'après {count} avis sur le site du vendeur",
   "pc.sellerSite": "sur le site du vendeur",
+  "pc.source": "Source : {host}",
+  "pc.listed": "Mis en ligne le {date}",
   // @@END
 };

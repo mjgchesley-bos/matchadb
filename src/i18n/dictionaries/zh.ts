@@ -1700,5 +1700,7 @@ export const zh: Partial<Record<Key, string>> = {
   "af.contradictions": "仅显示信息不一致的产品",
   "pc.sellerRating": "卖家网站评分：{rating} 分（满分 5 分），共 {count} 条评分",
   "pc.sellerSite": "卖家网站",
+  "pc.source": "来源：{host}",
+  "pc.listed": "上架日期 {date}",
   // @@END
 };

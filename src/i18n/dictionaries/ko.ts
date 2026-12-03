@@ -1700,5 +1700,7 @@ export const ko: Partial<Record<Key, string>> = {
   "af.contradictions": "정보가 서로 다른 제품만",
   "pc.sellerRating": "판매처 사이트 평점: 5점 만점에 {rating}점 (평가 {count}개)",
   "pc.sellerSite": "판매처 사이트",
+  "pc.source": "출처: {host}",
+  "pc.listed": "등록일 {date}",
   // @@END
 };

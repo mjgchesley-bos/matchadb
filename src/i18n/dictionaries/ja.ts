@@ -1700,5 +1700,7 @@ export const ja: Partial<Record<Key, string>> = {
   "af.contradictions": "情報に食い違いがある商品のみ",
   "pc.sellerRating": "販売元サイトでの評価：5点中{rating}点（{count}件）",
   "pc.sellerSite": "販売元サイト",
+  "pc.source": "出典：{host}",
+  "pc.listed": "掲載日 {date}",
   // @@END
 };

@@ -1778,6 +1778,8 @@ export const en = {
   "af.contradictions": "Conflicting information only",
   "pc.sellerRating": "Rated {rating} out of 5 from {count} ratings on the seller's own site",
   "pc.sellerSite": "on seller's site",
+  "pc.source": "Source: {host}",
+  "pc.listed": "Listed {date}",
   // @@END
 } as const;
 

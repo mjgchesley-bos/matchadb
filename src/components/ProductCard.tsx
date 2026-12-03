@@ -9,7 +9,8 @@ import { SellerStars } from "./SellerStars";
 import { getT, getTV } from "@/i18n/server";
 import type { Locale } from "@/i18n/config";
 
-export function ProductCard({ product: p, lang = "en" }: { product: ProductRow; lang?: Locale }) {
+// showListed: also print the date the seller listed the product (used when the list is sorted by newest).
+export function ProductCard({ product: p, lang = "en", showListed = false }: { product: ProductRow; lang?: Locale; showListed?: boolean }) {
   const link = getExternalLinkInfo(p.source_url);
   const t = getT(lang);
   const tv = getTV(lang);
@@ -24,7 +25,7 @@ export function ProductCard({ product: p, lang = "en" }: { product: ProductRow; 
           <span className="text-[0.7rem] font-semibold uppercase tracking-[0.1em] text-ink-faint">{p.brand_name}</span>
         </span>
         <span className="mt-1.5 text-[1.05rem] font-semibold leading-snug text-ink">{p.product_name}</span>
-        <SellerStars productId={p.id} lang={lang} />
+        <SellerStars productId={p.id} source={link?.hostname} showListed={showListed} lang={lang} />
         <div className="mt-3 mb-3 flex flex-wrap gap-1.5 text-xs">
           {p.grade && <span className="rounded-full bg-matcha px-2.5 py-0.5 font-semibold text-paper">{tv("grade", p.grade)}</span>}
           {p.region && <span className={soft}>{tv("region", p.region)}</span>}

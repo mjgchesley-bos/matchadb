@@ -1682,5 +1682,7 @@ export const de: Partial<Record<Key, string>> = {
   "af.contradictions": "Nur mit widersprüchlichen Angaben",
   "pc.sellerRating": "Bewertet mit {rating} von 5 aus {count} Bewertungen auf der Website des Händlers",
   "pc.sellerSite": "auf der Händler-Website",
+  "pc.source": "Quelle: {host}",
+  "pc.listed": "Eingestellt am {date}",
   // @@END
 };
