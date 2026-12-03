@@ -610,7 +610,14 @@ export function CafeFinder({ contactEmail, initialRegion = "us", explicitRegion 
 
   return (
     <div>
-      <div role="tablist" aria-label={t("c.region.label")} className="swipe-row mb-4 flex flex-wrap gap-2">
+      {/* Phones: one dropdown instead of rows of pills (nothing scrolls sideways, and the map is reached sooner). */}
+      <label className="mb-3 block sm:hidden">
+        <span className="font-mono text-xs uppercase tracking-[0.12em] text-ink-faint">{t("c.region.label")}</span>
+        <select value={regionKey} onChange={(e) => changeRegion(e.target.value as RegionKey)} className="mt-1.5 w-full rounded-sm border border-line-strong bg-paper-raised px-3 py-2.5 text-ink focus:border-matcha focus:outline-none">
+          {REGIONS.map((r) => <option key={r.key} value={r.key}>{regionLabel(r.key)}</option>)}
+        </select>
+      </label>
+      <div role="tablist" aria-label={t("c.region.label")} className="mb-4 hidden flex-wrap gap-2 sm:flex">
         {REGIONS.map((r) => (
           <button
             key={r.key}
@@ -625,7 +632,7 @@ export function CafeFinder({ contactEmail, initialRegion = "us", explicitRegion 
         ))}
       </div>
 
-      <div className="swipe-row mb-4 flex flex-wrap items-center gap-2" role="group" aria-label={t("c.mm.showLabel")}>
+      <div className="mb-4 flex flex-wrap items-center gap-2" role="group" aria-label={t("c.mm.showLabel")}>
         {(["all", "drinks", "sweets", "shop"] as const).map((k) => (
           <button
             key={k}

@@ -27,11 +27,11 @@ export function PopularRail({
         {t("pop.title")}
       </h2>
       <p className="mt-1.5 mb-4 text-xs text-ink-faint">{sub}</p>
-      <ul className={layout === "column" ? "flex flex-col gap-3" : "flex snap-x gap-3 overflow-x-auto pb-2 sm:grid sm:grid-cols-2 sm:overflow-visible sm:pb-0 lg:grid-cols-4"}>
+      <ul className={layout === "column" ? "flex flex-col gap-3" : "grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4"}>
         {products.map((p, i) => {
           const price = formatPrice(p, t("price.converted"));
           return (
-            <li key={p.id} className={layout === "strip" ? "w-60 shrink-0 snap-start sm:w-auto" : undefined}>
+            <li key={p.id} >
               <Link
                 href={`/products/${p.id}`}
                 className="flex h-full flex-col gap-1 rounded-sm border border-line bg-paper-raised p-3.5 transition-colors hover:border-matcha hover:bg-matcha-soft"

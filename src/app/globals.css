@@ -126,9 +126,8 @@ a, button, select, summary, label, input[type="checkbox"], input[type="radio"] {
   a:active, button:active { opacity: 0.72; }
 }
 
-/* Phones: a row of pills becomes one line you swipe sideways (like an app's filter chips) instead of wrapping into several rows. */
+/* Phones scroll up and down only (owner rule, 2026-12-03): no sideways scrolling anywhere, so no swipe rows or carousels.
+   Rows of pills wrap; long sets of choices (map regions) are a dropdown on phones. */
 @media (max-width: 639px) {
-  .swipe-row { flex-wrap: nowrap; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; margin-inline: -1rem; padding-inline: 1rem; scroll-padding-inline: 1rem; -webkit-overflow-scrolling: touch; }
-  .swipe-row::-webkit-scrollbar { display: none; }
-  .swipe-row > * { flex-shrink: 0; white-space: nowrap; }
+  html, body { overflow-x: clip; }
 }

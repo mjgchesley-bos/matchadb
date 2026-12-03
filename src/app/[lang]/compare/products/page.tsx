@@ -69,7 +69,23 @@ export default async function CompareProducts({ params, searchParams }: { params
   return (
     <main className="flex-1 max-w-6xl mx-auto w-full px-6 py-10">
       <PageHero title={t("cmpp.h1")} />
-      <div className="mt-6 overflow-x-auto rounded-md border-2 border-line bg-paper-raised p-4 shadow-sm sm:p-6">
+      {/* Phones: nothing scrolls sideways, so each fact is a block with one line per product. Larger screens get the side-by-side table. */}
+      <div className="mt-6 rounded-md border-2 border-line bg-paper-raised p-4 shadow-sm sm:hidden">
+        {rows.map((r) => (
+          <section key={r.label} className="border-b border-line py-3 first:pt-0 last:border-b-0 last:pb-0">
+            <h2 className="font-mono text-[0.7rem] font-medium uppercase tracking-[0.14em] text-forest">{r.label}</h2>
+            <dl className="mt-1.5 flex flex-col gap-1.5">
+              {r.cells.map((c, i) => (
+                <div key={i}>
+                  <dt className="text-xs text-ink-faint">{found[i]?.product_name}</dt>
+                  <dd className="text-sm text-ink">{c}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        ))}
+      </div>
+      <div className="mt-6 hidden rounded-md border-2 border-line bg-paper-raised p-4 shadow-sm sm:block sm:p-6 sm:overflow-x-auto">
         <table className="w-full min-w-[40rem] border-collapse text-sm">
           <thead>
             <tr className="align-bottom">
