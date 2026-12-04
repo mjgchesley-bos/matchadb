@@ -5,7 +5,8 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: { "/[lang]/cafes/[slug]": ["./data/cafes/**/*"], "/sitemap.xml": ["./data/cafes/**/*"], "/[lang]/cafes": ["./data/cafes/**/*"] },
   // Needed because the root layout lives under the [lang] segment: unmatched URLs get src/app/global-not-found.tsx.
   // cpus: the build prerenders every page in all seven languages; fewer parallel workers keeps it from running out of steam on small machines.
-  experimental: { globalNotFound: true, cpus: 6 },
+  // serverSourceMaps off: the server bundle's source maps were 41 MB of the deploy, which sits right at Amplify's 220 MB limit.
+  experimental: { globalNotFound: true, cpus: 6, serverSourceMaps: false },
   // The site lives at www.matchadb.com. Sign-in keeps its secret handshake in the browser for ONE
   // address, so someone who starts on matchadb.com (no www) would come back from Google as a
   // stranger. Send every apex visit to www first.
