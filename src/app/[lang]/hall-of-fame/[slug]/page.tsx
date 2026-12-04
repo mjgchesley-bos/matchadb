@@ -12,8 +12,12 @@ import { getT } from "@/i18n/server";
 import { pageAlternates } from "@/i18n/seo";
 
 // One person's full page in the Matcha Hall of Fame: everything we hold on them, with sources and every picture.
+// Built on first visit and then kept for a day, like the wholesale pages: prebuilding every page family pushes the deploy
+// over Amplify's size limit.
+export const revalidate = 86400;
+export const dynamicParams = true;
 export function generateStaticParams() {
-  return PEOPLE.map((p) => ({ slug: p.slug }));
+  return [];
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string; slug: string }> }): Promise<Metadata> {
