@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 /** Homepage photo loop. One photo every 6 seconds, each fading in slowly over the one before.
  *  Files come from scripts/hero_photos.py (public/images/hero-loop/<name>-1200.webp and -700.webp, all 4:3).
+ *  The wide powder-on-slate photo is the banner under the numbers bar, so it is not in this loop.
  *  The order is hand-set so that two alike photos never follow each other (also across the wrap from last to first):
  *  dark still life, tea field, café pour, powder close-up, and so on. Keep that when adding or removing a photo.
  *  Only the first photo is in the server HTML; the next one is fetched while the current one shows, so a visitor
@@ -12,7 +13,6 @@ const HERO_LOOP = [
   "bowl-whisk",
   "farmhouse-terraces",
   "pour-iced-latte",
-  "powder-on-slate",
   "picking-basket",
   "sifting-powder",
   "fuji-tea-rows",

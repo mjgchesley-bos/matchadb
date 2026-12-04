@@ -17,7 +17,6 @@ PHOTOS = [
     ("bowl-whisk", 332771700, None),
     ("farmhouse-terraces", 293901645, None),
     ("pour-iced-latte", 286045485, None),
-    ("powder-on-slate", 448930250, (0.26, 0.0, 0.75, 1.0)),
     ("picking-basket", 109498395, None),
     ("sifting-powder", 2082431948, None),
     ("fuji-tea-rows", 494541199, None),
@@ -52,6 +51,12 @@ if __name__ == "__main__":
             out.save(p, "WEBP", quality=78, method=6)
             print(f"{name}-{wpx}.webp", os.path.getsize(p) // 1024, "KB")
         thumbs.append((name, im.resize((400, 300))))
+    # the one wide photo, uncropped, as the homepage banner under the numbers bar
+    wide = Image.open(f"{SRC}/AdobeStock_448930250.jpeg").convert("RGB")
+    for wpx in (1800, 900):
+        p = os.path.join(OUT, f"banner-powder-on-slate-{wpx}.webp")
+        wide.resize((wpx, round(wpx * wide.height / wide.width)), Image.LANCZOS).save(p, "WEBP", quality=78, method=6)
+        print(os.path.basename(p), os.path.getsize(p) // 1024, "KB")
     if "--sheet" in sys.argv:
         sheet = Image.new("RGB", (400 * 5, 320 * 2), "white"); d = ImageDraw.Draw(sheet)
         for i, (name, t) in enumerate(thumbs):

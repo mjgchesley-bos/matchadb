@@ -183,7 +183,7 @@ export default async function Home({
             </p>
             <div className="mt-7 max-w-md"><SiteSearch variant="hero" /></div>
           </div>
-          <HeroLoop alts={(["h.loop.1", "h.loop.2", "h.loop.3", "h.loop.4", "h.loop.5", "h.loop.6", "h.loop.7", "h.loop.8", "h.loop.9", "h.loop.10"] as const).map((k) => t(k))} />
+          <HeroLoop alts={(["h.loop.1", "h.loop.2", "h.loop.3", "h.loop.5", "h.loop.6", "h.loop.7", "h.loop.8", "h.loop.9", "h.loop.10"] as const).map((k) => t(k))} />
         </div>
       </section>
 
@@ -208,6 +208,21 @@ export default async function Home({
             </div>
           ))}
         </div>
+      </section>
+
+      <section className="mx-auto max-w-[74rem] px-6 pt-8">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/images/hero-loop/banner-powder-on-slate-1800.webp"
+          srcSet="/images/hero-loop/banner-powder-on-slate-900.webp 900w, /images/hero-loop/banner-powder-on-slate-1800.webp 1800w"
+          sizes="(min-width: 1184px) 1136px, 100vw"
+          alt={t("h.loop.4")}
+          width={1800}
+          height={662}
+          loading="lazy"
+          decoding="async"
+          className="block h-auto w-full rounded-xl object-cover lg:aspect-[21/5]"
+        />
       </section>
 
       <section className="max-w-6xl mx-auto px-6 pt-14 pb-2 text-center">
