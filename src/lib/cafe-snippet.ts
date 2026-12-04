@@ -1,4 +1,5 @@
 import type { Cafe } from "@/lib/cafe-types";
+import { jaExcerpts, jaItems } from "@/lib/cafe-snippet-ja";
 
 // A clean "Matcha Latte $7" pulled from the quotes we saved from a café's own menu, for its search snippet.
 // Deliberately strict: an item name of 1-4 capitalised words that includes "matcha", followed straight away by a
@@ -25,6 +26,13 @@ export function matchaItem(c: Pick<Cafe, "ev" | "shared">): MatchaItem | null {
       const price = Number(m[2]);
       if (!(price >= 2 && price <= 15)) continue;
       return { name, price: `$${m[2].includes(".") ? price.toFixed(2).replace(/\.00$/, "") : price}` };
+    }
+  }
+  // Japanese menus: "抹茶ミルク …… 630円" (see cafe-snippet-ja.ts)
+  for (const e of evs) {
+    for (const s of e.s) {
+      const ja = CJK.test(s) ? jaItems(s)[0] : undefined;
+      if (ja) return ja;
     }
   }
   return null;
@@ -62,6 +70,13 @@ export function menuLines(quotes: string[], max = 4): MenuLine[] {
       found = true;
     }
     if (found) continue;
+    if (/(抹茶|まっちゃ|マッチャ)/.test(q)) {
+      // Japanese: the item with its yen price when both can be read with certainty, else the whole word that holds 抹茶
+      const ja = jaItems(q);
+      for (const it of ja) add(items, it.name, it);
+      if (!ja.length) for (const ex of jaExcerpts(q).slice(0, 3)) add(shorts, ex, { excerpt: ex });
+      continue;
+    }
     if (CJK.test(q) && !/\s\S+\s\S+\s/.test(q.slice(0, 40))) {
       const i = q.search(CJK);
       const ex = q.slice(Math.max(0, i - 10), i + 14).trim();

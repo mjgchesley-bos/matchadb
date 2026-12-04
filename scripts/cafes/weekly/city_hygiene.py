@@ -107,6 +107,12 @@ def apply(cafes):
     """Normalise c["city"] in place. Returns a Counter of what changed."""
     stats = collections.Counter()
     key = lambda c: ((c.get("cc") or "US").upper(), (c.get("state") or "") if (c.get("cc") or "US").upper() == "US" else "")
+    # pass 0 (Japan): prefecture and municipality from the postcode, see jp_places.py. The passes below then only tidy what the postcode could not settle.
+    try:
+        import jp_places
+        stats.update(jp_places.apply(cafes))
+    except ImportError:
+        pass
     # pass 1: cleaning that needs no look-up
     for c in cafes:
         if not c.get("city"): continue
@@ -159,6 +165,7 @@ if __name__ == "__main__":
     files = {f: json.load(open(f, encoding="utf-8")) for f in glob.glob(os.path.join(REPO, "data", "cafes", "*.json"))}
     cafes = [c for v in files.values() for c in v]
     before = {c["id"]: c.get("city") for c in cafes}
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     st = apply(cafes)
     changed = {c["id"]: (before[c["id"]], c["city"]) for c in cafes if before[c["id"]] != c.get("city")}
     print(dict(st), "| cafés changed:", len(changed))
@@ -167,10 +174,12 @@ if __name__ == "__main__":
     if "--apply-data" in sys.argv:
         for f, v in files.items(): json.dump(v, open(f, "w", encoding="utf8"), separators=(",", ":"), ensure_ascii=False)
         byid = {c["id"]: c["city"] for c in cafes}; n = 0
+        jpst = {c["id"]: c.get("state") or "" for c in cafes if (c.get("cc") or "").upper() == "JP"}
         for f in glob.glob(os.path.join(REPO, "public", "data", "cafes-slim-*.json")):
             rows = json.load(open(f, encoding="utf-8"))
             for r in rows:
                 if r[0] in byid and r[3] != byid[r[0]]: r[3] = byid[r[0]]; n += 1
+                if r[0] in jpst and r[4] != jpst[r[0]]: r[4] = jpst[r[0]]
             json.dump(rows, open(f, "w", encoding="utf8"), separators=(",", ":"), ensure_ascii=False)
         print("data files written; slim rows updated:", n)
         # city pages that no longer exist forward to the page their cafés moved to (data/city-redirects.json: "CC/old-slug" -> "new-slug"; entries are only ever added)

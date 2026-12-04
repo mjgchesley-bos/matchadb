@@ -19,6 +19,7 @@ import { BusinessMessageButton } from "@/components/BusinessMessageButton";
 import { Fragment } from "react";
 import { CAFE_SECTIONS, sectionOrder, type CafeSection } from "@/lib/section-order";
 import { getCafeProfile, getCafeExtras, isTakeHome } from "@/lib/cafe-profiles";
+import { jpHours, prefLabel, prefPath } from "@/lib/jp-places";
 import { MiniMap } from "@/components/MiniMap";
 import { DrinkIcon } from "@/components/DrinkIcon";
 import { OwnerCafeSections } from "@/components/OwnerCafeSections";
@@ -154,6 +155,9 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   const phone = visiblePhone(owner?.page.phone) ?? publishedPhone(c.id, c.phone) ?? publishedPhone(c.id, extra?.phone);
   const ownerHours = owner ? DAYS.filter(([k]) => owner.page.hours[k]).map(([k, name]) => `${name}: ${owner.page.hours[k]}`) : [];
   const hours = ownerHours.length ? ownerHours : (profile?.hours ?? extra?.hours ?? null);
+  // Japan: the hours as the café's own website writes them, when no other source has them (scripts/cafes/weekly/jp_hours.py)
+  const siteHours = !(hours && hours.length) && cc === "JP" ? jpHours(c.id) : null;
+  const prefHref = cc === "JP" ? prefPath(c.state) : null;
   const specialist = c.focus || c.via === "name";
   // The About card (the owner's own, else the researched profile) sits beside the opening hours.
   const hasAbout =
@@ -200,6 +204,11 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
           {t("cafe.crumb")}
         </Link>{" "}
         / <Link href={`/cafes/in/${cc.toLowerCase()}`} className="hover:text-ink-muted">{countryName(cc, lang)}</Link>
+        {prefHref && (
+          <>
+            {" "}/ <Link href={prefHref} className="hover:text-ink-muted">{prefLabel(c.state, lang, false)}</Link>
+          </>
+        )}
         {cityHub && (
           <>
             {" "}/ <Link href={cityPath(cityHub)} className="hover:text-ink-muted">{cityLabel(cityHub, lang)}</Link>
@@ -330,7 +339,27 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
             <div className="mt-7 flex flex-col gap-7">
           <div>
             <h2 className={KICK}>{t("cafe.k.hours")}</h2>
-            {hours && hours.length > 0 ? (
+            {siteHours ? (
+              <>
+                <dl className="mt-3" lang="ja">
+                  {siteHours.h.map((h) => (
+                    <div key={h} className="border-t border-line py-2 text-[0.95rem]">
+                      <dd className="tabular-nums text-ink">{h}</dd>
+                    </div>
+                  ))}
+                  {siteHours.c && (
+                    <div className="flex items-baseline justify-between gap-4 border-t border-line py-2 text-[0.95rem]">
+                      <dt className="font-medium text-ink">{t("pref.closed")}</dt>
+                      <dd className="text-right text-ink">{siteHours.c}</dd>
+                    </div>
+                  )}
+                </dl>
+                <p className="mt-2 text-xs text-ink-faint">
+                  {t("cafe.hours.site", { date: siteHours.d })}{" "}
+                  <a href={siteHours.u} target="_blank" rel="noopener nofollow" className="underline hover:text-ink-muted">{t("cafe.hours.source", { host: hostOf(siteHours.u) })}</a>
+                </p>
+              </>
+            ) : hours && hours.length > 0 ? (
               <>
                 <dl className="mt-3">
                   {formatHours(hours, c.cc).map((h) => (

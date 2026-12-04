@@ -1,3 +1,4 @@
+import { getPrefectures } from "@/lib/jp-places";
 import type { MetadataRoute } from "next";
 import { getSitemapEntries, getRegionSummary } from "@/lib/db";
 import { MIN_PRODUCTS_FOR_PAGE, REGION_CONTENT } from "@/lib/region-content";
@@ -39,6 +40,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...[...getPlaceIndex().countries.keys()].map((cc) => ({ url: `${SITE_URL}/cafes/in/${cc.toLowerCase()}`, changeFrequency: "weekly" as const, priority: 0.7 })),
     ...[...getPlaceIndex().countries.keys()].flatMap((cc) => Array.from({ length: otherPages(cc) }, (_, i) => ({ url: `${SITE_URL}/cafes/in/${cc.toLowerCase()}/other-${i + 1}`, changeFrequency: "weekly" as const, priority: 0.5 }))),
     ...[...getPlaceIndex().byCountry.values()].flat().map((e) => ({ url: `${SITE_URL}${cityPath(e)}`, changeFrequency: "weekly" as const, priority: 0.6 })),
+    ...[...getPrefectures().values()].filter((p) => p.cafes.length > 0).flatMap((p) => multilingual(`/cafes/in/jp/prefecture/${p.slug}`, "weekly", 0.7)),
     { url: `${SITE_URL}/guides`, changeFrequency: "weekly", priority: 0.8 },
     ...GUIDES.map((g) => ({ url: `${SITE_URL}/guides/${g.slug}`, changeFrequency: "weekly" as const, priority: 0.8 })),
     { url: `${SITE_URL}/guides/what-is-ceremonial-matcha`, changeFrequency: "monthly", priority: 0.8 },

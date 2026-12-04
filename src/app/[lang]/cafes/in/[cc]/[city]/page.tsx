@@ -4,6 +4,7 @@ import Link from "@/i18n/Link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { MIN_CAFES_FOR_CITY_PAGE, OTHER_CHUNK, cityLabel, cityPath, cityRedirect, getPlaceIndex, otherCafes, otherPages } from "@/lib/cafe-places";
 import { getCafeExtras, getCafeProfile } from "@/lib/cafe-profiles";
+import { jpHours, prefLabel, prefPath } from "@/lib/jp-places";
 import { formatHours } from "@/lib/hours-format";
 import { matchaItem } from "@/lib/cafe-snippet";
 import { JsonLd } from "@/components/JsonLd";
@@ -39,7 +40,9 @@ const median = (xs: number[]) => {
   const s = [...xs].sort((a, b) => a - b);
   return s.length % 2 ? s[(s.length - 1) / 2] : (s[s.length / 2 - 1] + s[s.length / 2]) / 2;
 };
-const money = (n: number) => `$${Number.isInteger(n) ? n : n.toFixed(2)}`;
+// Prices are shown in the currency the café's own menu uses ($ or ¥); the sign comes from the menu item itself.
+const amount = (price: string) => Number(price.replace(/[^\d.]/g, ""));
+const moneyIn = (sym: string) => (n: number) => `${sym}${Number.isInteger(n) ? n.toLocaleString("en-US") : n.toFixed(2)}`;
 
 // Matcha-focused cafés first (matcha in the name or all over the menu), then those with a priced matcha item, then the rest.
 function pickCafes(list: Cafe[]): Cafe[] {
@@ -121,7 +124,10 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
   const en = lang === "en";
   const itemOf = new Map(cafes.map((c) => [c.id, matchaItem(c)]));
   const picks = pickCafes(e.cafes).filter((c) => c.focus || c.via === "name" || itemOf.get(c.id)).slice(0, 8);
-  const prices = [...itemOf.values()].flatMap((x) => (x ? [Number(x.price.slice(1))] : []));
+  const prices = [...itemOf.values()].flatMap((x) => (x ? [amount(x.price)] : []));
+  // Japanese menus are read for any matcha item with a price (a latte, a parfait), Latin-script menus for drinks and bakes: say what was counted.
+  const thing = e.cc === "JP" ? "matcha item" : "matcha drink";
+  const money = moneyIn([...itemOf.values()].find(Boolean)?.price[0] ?? "$");
   const nearby = [...(getPlaceIndex().byCountry.get(e.cc) ?? [])]
     .filter((x) => x.slug !== e.slug && (e.cc !== "US" || x.state === e.state))
     .map((x) => ({ x, d: Math.hypot(x.cafes[0].lat - e.cafes[0].lat, x.cafes[0].lng - e.cafes[0].lng) }))
@@ -129,12 +135,18 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
     .slice(0, 8)
     .map((v) => v.x);
   const url = `${SITE_URL}${cityPath(e)}`;
+  // Japan: the prefecture most of this town's cafés are in, for the link to its prefecture page
+  const prefCount = new Map<string, number>();
+  if (e.cc === "JP") for (const c of e.cafes) if (c.state) prefCount.set(c.state, (prefCount.get(c.state) ?? 0) + 1);
+  const jpPref = [...prefCount.entries()].sort((a, b) => b[1] - a[1])[0]?.[0] ?? null;
   // Facts for the summary, the rows and the questions below: all from the cafés' own menus and websites, nothing estimated.
   const label = cityLabel(e, lang);
   const specialists = pickCafes(e.cafes).filter((c) => c.focus || c.via === "name");
   const hoursOf = new Map(
     cafes.map((c) => {
       const h = getCafeProfile(c.id)?.hours ?? getCafeExtras(c.id)?.hours ?? null;
+      const site = !(h && h.length) && c.cc === "JP" ? jpHours(c.id) : null; // as written on the café's own site
+      if (site) return [c.id, site.h.slice(0, 2).map((time) => ({ days: "", time }))] as const;
       return [c.id, h && h.length ? formatHours(h, c.cc).slice(0, 3) : null] as const;
     }),
   );
@@ -144,7 +156,7 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
     ? [
         [`How many cafés serve matcha in ${label}?`, `${cafes.length} cafés in ${place} are on the MatchaDB map as of ${asOf}. Each one lists matcha on its own menu or website, has matcha in its name, or was confirmed by its owner or by locals.`],
         ...(specialists.length ? [[`Which cafés in ${label} specialise in matcha?`, `${specialists.slice(0, 8).map((c) => c.name).join(", ")}${specialists.length > 8 ? ` and ${specialists.length - 8} more` : ""}. These put matcha at the centre of the menu or carry it in their name.`] as [string, string]] : []),
-        ...(prices.length >= 3 ? [[`How much does a matcha drink cost in ${label}?`, `On the ${prices.length} menus that show a price, a matcha drink costs ${money(Math.min(...prices))} to ${money(Math.max(...prices))}, with ${money(median(prices))} in the middle. Prices are the cafés' own and can change.`] as [string, string]] : []),
+        ...(prices.length >= 3 ? [[`How much does a ${thing} cost in ${label}?`, `On the ${prices.length} menus that show a price, a ${thing} costs ${money(Math.min(...prices))} to ${money(Math.max(...prices))}, with ${money(median(prices))} in the middle. Prices are the cafés' own and can change.`] as [string, string]] : []),
         [`How does a café get on this list?`, `We read each café's own menu or website and list it when matcha is on it. Large chains are left out, and a café is removed if it closes or stops serving matcha. Owners can claim their page and add their menu, hours and photos.`],
       ]
     : [];
@@ -176,12 +188,12 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
         eyebrow={t("pl.backCountry", { place: countryName(e.cc, lang) })}
         title={t("pl.city.h1", { place })}
         lede={<>{en
-          ? `${cafes.length} cafés in ${place} list matcha on their own menu or website${prices.length >= 3 ? `; where a price is shown, matcha drinks run about $${Math.min(...prices)}–$${Math.max(...prices)}` : ""}. Each entry links to the café's page with its menu evidence, directions, and member ratings and reviews.`
+          ? `${cafes.length} cafés in ${place} list matcha on their own menu or website${prices.length >= 3 ? `; where a price is shown, matcha items run about ${money(Math.min(...prices))}–${money(Math.max(...prices))}` : ""}. Each entry links to the café's page with its menu evidence, directions, and member ratings and reviews.`
           : t("pl.city.desc", { n: cafes.length, place })}</>}
         tiles={en ? ([
           ["cafés with matcha", String(cafes.length)],
           ...(specialists.length ? [["matcha specialists", String(specialists.length)] as [string, string]] : []),
-          ...(prices.length >= 3 ? [["matcha drink price", `${money(Math.min(...prices))}–${money(Math.max(...prices))}`] as [string, string]] : []),
+          ...(prices.length >= 3 ? [[`${thing} price`, `${money(Math.min(...prices))}–${money(Math.max(...prices))}`] as [string, string]] : []),
           ...(withHours ? [["with hours listed", String(withHours)] as [string, string]] : []),
         ] as [string, string][]) : undefined}
       />
@@ -237,6 +249,11 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
             ))}
           </dl>
         </section>
+      )}
+      {jpPref && prefPath(jpPref) && (
+        <p className="mt-8 border-t border-line pt-7 text-sm">
+          <Link href={prefPath(jpPref)!} className="font-medium text-matcha underline hover:text-forest">{t("pref.h1", { place: prefLabel(jpPref, lang) })} →</Link>
+        </p>
       )}
       {en && nearby.length > 0 && (
         <section className="mt-8 border-t border-line pt-7" aria-labelledby="nearby">

@@ -230,10 +230,12 @@ def build_and_verify(allow_drop=None):
     tmp_d, tmp_p = f"{WORK}/out_weekly/d", f"{WORK}/out_weekly/p"
     shutil.rmtree(f"{WORK}/out_weekly", ignore_errors=True)
     os.makedirs(tmp_d); os.makedirs(tmp_p)
+    if datetime.date.today().day <= 7: run([sys.executable, "-X", "utf8", f"{HERE}/jp_places.py", "--build", "--download"], timeout=900, check=False)      # Japan Post updates its postcode table monthly
     run([sys.executable, f"{HERE}/osm_new_cafes.py"], timeout=5400)      # new cafés from OpenStreetMap daily changes: leads only if their own site shows matcha
     run([sys.executable, f"{HERE}/fetch_member_cafes.py"], timeout=300)      # cafés members used: audits never remove these
     run([sys.executable, "-X", "utf8", "-I", f"{HERE}/build_all2.py", tmp_d, tmp_p], cwd=WORK, timeout=7200)
     run([sys.executable, f"{HERE}/verify_facts.py", "--data", tmp_d], timeout=60 * 60 * 6, check=False)      # phones, hours etc. are published only if the café shows them on its own site
+    run([sys.executable, "-X", "utf8", f"{HERE}/jp_hours.py", "--no-bar"], timeout=60 * 60 * 3, check=False)      # Japan: opening hours as written on the café's own site (re-read every 60 days)
     run([sys.executable, f"{HERE}/export_removed.py"], timeout=900)      # names + reasons of venues taken off, for the staff log
     run([sys.executable, f"{HERE}/removed_geo.py"], timeout=900, check=False)      # where each removed venue was, so a removal follows the venue when a source re-issues its id
     new, old = count_slim(tmp_p), count_slim(f"{REPO}/public/data")

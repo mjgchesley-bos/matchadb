@@ -4,6 +4,7 @@ import Link from "@/i18n/Link";
 import { notFound } from "next/navigation";
 import { cityPath, getPlaceIndex, otherPages, otherCafes, cityLabel } from "@/lib/cafe-places";
 import { countryName } from "@/lib/cafe-types";
+import { getPrefectures, prefLabel } from "@/lib/jp-places";
 import { isLocale, type Locale } from "@/i18n/config";
 import { getT } from "@/i18n/server";
 import { pageAlternates } from "@/i18n/seo";
@@ -64,6 +65,17 @@ export default async function CafeCountry({ params }: { params: Promise<Params> 
   return (
     <main className="flex-1 max-w-4xl mx-auto w-full px-6 py-10">
       <PageHero eyebrow={t("pl.back")} title={t("pl.country.h1", { place })} lede={t("pl.country.desc", { n: total.toLocaleString("en-US"), place })} />
+      {up === "JP" && (
+        <Panel id="prefectures" title={t("pref.by")} className="mt-6">
+          <p className="flex flex-wrap gap-2 text-sm">
+            {[...getPrefectures().values()].filter((x) => x.cafes.length > 0).sort((a, b) => b.cafes.length - a.cafes.length).map((x) => (
+              <Link key={x.slug} href={`/cafes/in/jp/prefecture/${x.slug}`} className="rounded-full border-2 border-line-strong px-3 py-1 text-ink hover:bg-matcha-soft">
+                {prefLabel(x.ja, lang, false)} <span className="tabular-nums text-ink-faint">{x.cafes.length}</span>
+              </Link>
+            ))}
+          </p>
+        </Panel>
+      )}
       {up === "US" && states.length > 0 ? (
         <>
           {/* 1,100 US cities in one flat list was unusable; grouped by state, biggest first, with a jump list */}
