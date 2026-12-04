@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "@/i18n/Link";
-import { getProducts, getFilterOptions, getFacetCounts, getStats, getTieredPicks, getHiddenMatches, getPopularProducts, getProductsByIds, type BrowseFilters } from "@/lib/db";
+import { getProducts, getFilterOptions, getFacetCounts, getStats, getHiddenMatches, getPopularProducts, getProductsByIds, type BrowseFilters } from "@/lib/db";
 import { getCommunityPopularIds } from "@/lib/popular";
 import { PopularRail } from "@/components/PopularRail";
 import { headers } from "next/headers";
@@ -11,7 +11,7 @@ import { getT, getTV } from "@/i18n/server";
 import { isLocale, fmtNum, type Locale } from "@/i18n/config";
 import { pageAlternates } from "@/i18n/seo";
 import { toStr, toArr, toNum } from "@/lib/searchParams";
-import { ProductCard, TieredPickCard } from "@/components/ProductCard";
+import { ProductCard } from "@/components/ProductCard";
 import { MobileCollapse } from "@/components/MobileCollapse";
 import { FilterForm } from "@/components/FilterForm";
 import { SortSelect } from "@/components/SortSelect";
@@ -82,10 +82,9 @@ export default async function BrowsePage({
   // The brand-by-brand mix and the "popular" strip belong to the recommended order only; a chosen sort shows the plain sorted list.
   const defaultList = noFiltersSelected && !filters.sort;
 
-  const [{ products: plainProducts, total, page, totalPages }, filterOptions, tieredPicks, hiddenByShipping, popularPool, communityIds, facetCounts, { productCount, brandCount }] = await Promise.all([
+  const [{ products: plainProducts, total, page, totalPages }, filterOptions, hiddenByShipping, popularPool, communityIds, facetCounts, { productCount, brandCount }] = await Promise.all([
     getProducts(filters),
     getFilterOptions(),
-    getTieredPicks(filters),
     filters.shipsTo ? getHiddenMatches(filters) : Promise.resolve({ count: 0, brands: [] as string[] }),
     defaultList ? getPopularProducts(wantPage * PAGE_SIZE + RAIL_SIZE, filters.shipsTo) : Promise.resolve(null),
     defaultList && wantPage === 1 ? getCommunityPopularIds() : Promise.resolve([] as number[]),
@@ -181,18 +180,6 @@ export default async function BrowsePage({
           {rail && (
             <div className="mb-10">
               <PopularRail products={rail.products} fromMembers={rail.fromMembers} layout="strip" lang={lang} />
-            </div>
-          )}
-          {tieredPicks && (
-            <div className="mb-10">
-              <p className="mb-4 text-[0.7rem] font-semibold uppercase tracking-[0.12em] text-forest">
-                {t("pick.eyebrow")}
-              </p>
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                <TieredPickCard label={t("pick.budget")} product={tieredPicks.cheap} lang={lang} />
-                <TieredPickCard label={t("pick.mid")} product={tieredPicks.mid} lang={lang} />
-                <TieredPickCard label={t("pick.premium")} product={tieredPicks.premium} lang={lang} />
-              </div>
             </div>
           )}
 
