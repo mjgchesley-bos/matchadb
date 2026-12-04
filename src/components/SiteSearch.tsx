@@ -23,7 +23,9 @@ export function SiteSearch({ variant = "header" }: { variant?: "header" | "hero"
   const pathname = usePathname();
   const hero = variant === "hero";
   // The home page has its own big search bar, so the small one in the header steps aside there.
-  const onHome = /^\/(ja|ko|zh|es|fr|de)?\/?$/.test(pathname || "/");
+  // "en" is in the list because the English home page is built ahead of time at /en and shown at "/": while it is built the
+  // path reads "/en", in the browser "/". Without it the server HTML had this bar and the browser did not (React error #418).
+  const onHome = /^\/(en|ja|ko|zh|es|fr|de)?\/?$/.test(pathname || "/");
   const [q, setQ] = useState("");
   const [res, setRes] = useState<Result | null>(null);
   const [open, setOpen] = useState(false);
