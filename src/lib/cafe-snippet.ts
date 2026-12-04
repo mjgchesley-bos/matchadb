@@ -49,13 +49,34 @@ const CHROME = /^(add|cart|menu|order|show|more|view|select|login|share|regular|
 
 export type MenuLine = { name: string; price?: string } | { excerpt: string };
 
+// Quotes that say nothing (2026-12-04, first seen on Japanese pages): a shop's navigation gives lines like "…抹茶…" or
+// "…抹茶入り緑茶…" (a product category), which tell a visitor nothing about the menu. Two rules, both about what the line
+// is, never about the café: (1) a line that is only the word itself is not shown; (2) a quote that is a run of shop
+// navigation words (two or more of NAV) gives no lines unless an item with its price was read from it.
+// When every line of a quote goes this way, saysNothing() is true and the page shows the source link without a quote.
+const BARE = /^[^\p{L}]*(matchas?|maccha|抹茶|まっちゃ|マッチャ|말차)[^\p{L}]*$/iu;
+const NAV = /(カテゴリ|詳細検索|商品一覧|商品・|送料|カート|ログイン|会員登録|マイページ|お買い物|ショッピング|定期購入|ポストイン|ギフト|ランキング|ティーバッグ|のし|お気に入り|新規登録|買い物かご)/gu;
+const isNav = (q: string) => new Set(q.match(NAV) ?? []).size >= 2;
+
 export function menuLines(quotes: string[], max = 4): MenuLine[] {
+  return shorten(quotes, max).lines;
+}
+
+/** True when the saved quotes held a mention of matcha but nothing worth quoting (see BARE and NAV above). */
+export function saysNothing(quotes: string[]): boolean {
+  const r = shorten(quotes, 4);
+  return r.lines.length === 0 && r.dropped;
+}
+
+function shorten(quotes: string[], max: number): { lines: MenuLine[]; dropped: boolean } {
+  let dropped = false;
   const items: MenuLine[] = [];
   const shorts: MenuLine[] = [];
   const seen = new Set<string>();
   const add = (list: MenuLine[], key: string, v: MenuLine) => {
     const k = key.toLowerCase();
     if (seen.has(k) || [...seen].some((s) => s.includes(k))) return;
+    if ("excerpt" in v && BARE.test(v.excerpt)) { dropped = true; return; }
     seen.add(k);
     list.push(v);
   };
@@ -74,6 +95,7 @@ export function menuLines(quotes: string[], max = 4): MenuLine[] {
       // Japanese: the item with its yen price when both can be read with certainty, else the whole word that holds 抹茶
       const ja = jaItems(q);
       for (const it of ja) add(items, it.name, it);
+      if (!ja.length && isNav(q)) { dropped = true; continue; }
       if (!ja.length) for (const ex of jaExcerpts(q).slice(0, 3)) add(shorts, ex, { excerpt: ex });
       continue;
     }
@@ -96,5 +118,5 @@ export function menuLines(quotes: string[], max = 4): MenuLine[] {
       i = b; // one line per mention; skip past this window
     }
   }
-  return [...items, ...shorts].slice(0, max);
+  return { lines: [...items, ...shorts].slice(0, max), dropped };
 }

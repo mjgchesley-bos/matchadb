@@ -55,6 +55,8 @@ export const zh: Partial<Record<Key, string>> = {
   "pref.others": "其他都道府县",
   "pref.back": "日本全国",
   "pref.closed": "定休日",
+  "pref.visit": "游客常去的区域",
+  "pref.visit.note": "仅列出地址位于该区域内的咖啡馆，不按距离推测。",
   "pref.by": "按都道府县",
   "cafe.hours.site": "照店铺官网原文显示（{date} 读取）。出发前请确认。",
   "cafe.hours.source": "来源：{host}",

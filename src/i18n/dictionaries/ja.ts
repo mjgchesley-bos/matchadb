@@ -56,6 +56,8 @@ export const ja: Partial<Record<Key, string>> = {
   "pref.others": "他の都道府県",
   "pref.back": "日本全国",
   "pref.closed": "定休日",
+  "pref.visit": "観光で人気のエリア",
+  "pref.visit.note": "住所がそのエリア内にあるカフェを掲載しています。距離による推定はしていません。",
   "pref.by": "都道府県から探す",
   "cafe.hours.site": "お店の公式サイトの表記のまま掲載（{date}確認）。お出かけ前にご確認ください。",
   "cafe.hours.source": "出典：{host}",

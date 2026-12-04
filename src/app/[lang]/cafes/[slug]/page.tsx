@@ -31,7 +31,7 @@ import { formatHours } from "@/lib/hours-format";
 import { goneCafe } from "@/lib/cafe-gone";
 import { CafeGone } from "@/components/CafeGone";
 import { OwnerFreshness } from "@/components/OwnerFreshness";
-import { matchaItem, menuLines } from "@/lib/cafe-snippet";
+import { matchaItem, menuLines, saysNothing } from "@/lib/cafe-snippet";
 import { CONTACT_EMAIL, SITE_URL } from "@/lib/site";
 import { getT } from "@/i18n/server";
 import { INTL_LANG, isLocale, localePath, type Locale } from "@/i18n/config";
@@ -106,8 +106,17 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
 // What a saved menu quote looks like once shortened for the page; used to show the same lines only once.
 function evKey(e: { s: string[]; st?: number }): string {
   if (e.st === 1) return e.s.join("|");
+  if (saysNothing(e.s)) return "says-nothing";
   const lines = menuLines(e.s);
   return lines.length ? JSON.stringify(lines) : e.s.slice(0, 2).join("|");
+}
+
+// The saved quotes to show: each distinct one once; quotes that say nothing (a bare "抹茶" from a shop's navigation) are left
+// out when another quote has something to show, and otherwise one of them stays as a source link with no quote.
+function evShown<E extends { s: string[]; st?: number }>(ev: E[]): E[] {
+  const distinct = ev.filter((e, i, all) => all.findIndex((x) => evKey(x) === evKey(e)) === i);
+  const useful = distinct.filter((e) => evKey(e) !== "says-nothing");
+  return useful.length ? useful : distinct.slice(0, 1);
 }
 
 export default async function CafePage({ params }: { params: Promise<Params> }) {
@@ -449,11 +458,12 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
             {!(profile?.menu && profile.menu.length > 0) && c.ev.length > 0 && (<ul className="mt-4 flex flex-col gap-3">
               {/* two pages of one site often carry the same words (its navigation); the same quote is shown once */}
               {/* compared as shown: two different saved quotes can shorten to the same lines (seen on Japanese pages, 2026-12-04) */}
-              {c.ev.filter((e, i, all) => all.findIndex((x) => evKey(x) === evKey(e)) === i).map((e) => (
+              {evShown(c.ev).map((e) => (
                 <li key={e.u} className="max-w-2xl rounded-[10px] border border-line bg-paper-raised px-4 py-3">
                   {(() => {
                     // Short form: the item and its price when both can be read with certainty, else only the few words around "matcha".
                     // (Menu text we could not shorten safely is shown as saved.)
+                    if (e.st !== 1 && saysNothing(e.s)) return null;
                     const lines = e.st === 1 ? [] : menuLines(e.s);
                     const bold = (q: string) =>
                       q.split(/(\bmatchas?\b|\bmaccha\b|抹茶|まっちゃ|マッチャ|말차)/i).map((part, i) => (/^(matchas?|maccha|抹茶|まっちゃ|マッチャ|말차)$/i.test(part) ? <strong key={i}>{part}</strong> : part));
@@ -487,7 +497,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
                       </ul>
                     );
                   })()}
-                  <p className="mt-1.5 text-xs text-ink-faint">
+                  <p className={`${e.st !== 1 && saysNothing(e.s) ? "" : "mt-1.5 "}text-xs text-ink-faint`}>
                     {rich(t(e.k === "menu" ? "cafe.from.menu" : e.k === "home" ? "cafe.from.home" : "cafe.from.other", { link: "{link}" }), {
                       link: (
                         <a href={e.u} target="_blank" rel="noopener noreferrer" className={link}>

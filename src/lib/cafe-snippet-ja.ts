@@ -40,6 +40,7 @@ export function jaItems(quote: string): JaItem[] {
 }
 
 const HAS = /(抹茶|まっちゃ|マッチャ)/u;
+const ALONE = /^(抹茶|まっちゃ|マッチャ)$/u;
 const EDGE = /^[・「『【(\-–~〜:]+|[・」』】)\-–~〜:,.]+$/gu;
 
 export function jaExcerpts(quote: string): string[] {
@@ -58,6 +59,15 @@ export function jaExcerpts(quote: string): string[] {
       if (!cut && w.length <= 40) ex = w.replace(EDGE, "");
     }
     if (ex.includes("(") && !ex.includes(")")) ex = ex.slice(0, ex.indexOf("(")).trim(); // "抹茶ラテ(HOT" -> "抹茶ラテ"
+    // The word alone ("抹茶" in a list of flavours: "カシス ピーチ 抹茶 カンパリ") says nothing by itself, so its neighbours in the
+    // list are shown with it, as written. The first and last word of the saved text are cut mid-word and are never used.
+    if (ALONE.test(ex) && !cut) {
+      const lo = Math.max(1, i - 2);
+      const hi = Math.min(words.length - 1, i + 3);
+      const near = words.slice(lo, hi).map((x) => x.replace(EDGE, "")).filter(Boolean);
+      while (near.join(" ").length > 34 && near.length > 1) (near[0] === ex ? near.pop() : near.shift());
+      if (near.length > 1) ex = near.join(" ");
+    }
     if (ex.length >= 2 && !out.includes(ex)) out.push(ex);
   });
   return out;

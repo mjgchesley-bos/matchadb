@@ -4,7 +4,7 @@ import Link from "@/i18n/Link";
 import { notFound } from "next/navigation";
 import { cityPath, getPlaceIndex, otherPages, otherCafes, cityLabel } from "@/lib/cafe-places";
 import { countryName } from "@/lib/cafe-types";
-import { getPrefectures, prefLabel } from "@/lib/jp-places";
+import { districtLabel, getPrefectures, prefLabel, visitorAreas } from "@/lib/jp-places";
 import { isLocale, type Locale } from "@/i18n/config";
 import { getT } from "@/i18n/server";
 import { pageAlternates } from "@/i18n/seo";
@@ -73,6 +73,14 @@ export default async function CafeCountry({ params }: { params: Promise<Params> 
                 {prefLabel(x.ja, lang, false)} <span className="tabular-nums text-ink-faint">{x.cafes.length}</span>
               </Link>
             ))}
+          </p>
+          <h3 className="mt-5 font-mono text-xs uppercase tracking-[0.2em] text-forest">{t("pref.visit")}</h3>
+          <p className="mt-3 flex flex-wrap gap-2 text-sm">
+            {[...getPrefectures().values()].flatMap((x) => visitorAreas(x).map((a) => (
+              <Link key={a.key} href={`/cafes/in/jp/prefecture/${x.slug}#visit-${a.key}`} className="rounded-full border-2 border-line-strong px-3 py-1 text-ink hover:bg-matcha-soft">
+                {districtLabel(a, lang, false)} <span className="tabular-nums text-ink-faint">{a.cafes.length}</span>
+              </Link>
+            )))}
           </p>
         </Panel>
       )}

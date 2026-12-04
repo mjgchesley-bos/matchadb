@@ -4,7 +4,7 @@ import Link from "@/i18n/Link";
 import { PageHero, Panel } from "@/components/PageUI";
 import { JsonLd } from "@/components/JsonLd";
 import { cityPath } from "@/lib/cafe-places";
-import { getPrefectures, jpHours, muniLabel, prefLabel, type PrefArea } from "@/lib/jp-places";
+import { districtLabel, getPrefectures, jpHours, muniLabel, prefLabel, visitorAreas, type PrefArea } from "@/lib/jp-places";
 import { matchaItem } from "@/lib/cafe-snippet";
 import { cafeSlug, countryName, type Cafe } from "@/lib/cafe-types";
 import { SITE_URL } from "@/lib/site";
@@ -44,8 +44,9 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   let description = t("pref.desc", { n, m: p.areas.length, place: prefLabel(p.ja, lang) });
   if (lang === "en") {
     const names = areaNames(p.areas, lang, 3);
+    const visit = visitorAreas(p).slice(0, 4).map((a) => a.en.replace(/ and .*/, ""));
     title = `Matcha Cafés in ${prefLabel(p.ja, lang, false)}, Japan: ${n} Places by Area`;
-    description = `${n} cafés serve matcha in ${prefLabel(p.ja, lang)}${names.length ? `, in ${names.join(", ")} and ${Math.max(0, p.areas.length - names.length)} more areas` : ""}. Matcha specialists first, with each café's own menu items, prices and opening hours where its website shows them.`;
+    description = `${n} cafés serve matcha in ${prefLabel(p.ja, lang)}${names.length ? `, in ${names.join(", ")} and ${Math.max(0, p.areas.length - names.length)} more areas` : ""}. ${visit.length ? `Includes ${visit.join(", ")}. ` : ""}Matcha specialists first, with each café's own menu items, prices and opening hours where its website shows them.`;
   }
   if (lang === "ja") description = `${p.ja}で抹茶を出すカフェ${n}軒を市区町村別に掲載。抹茶専門店、お店のメニューにある抹茶メニューと価格、営業時間、地図。`;
   return { title, description, alternates, openGraph: { title, description, url: alternates.canonical } };
@@ -62,6 +63,7 @@ export default async function CafePrefecture({ params }: { params: Promise<Param
   const short = prefLabel(p.ja, lang, false);
   const specialists = order(p.cafes.filter(isSpecialist));
   const withHours = p.cafes.filter((c) => jpHours(c.id)).length;
+  const visit = visitorAreas(p);
   const big = p.areas.filter((a) => a.city && a.cafes.length >= 3);
   const small = p.areas.filter((a) => !a.city || a.cafes.length < 3);
   const smallCafes = small.flatMap((a) => a.cafes.map((c) => ({ c, city: a.city })));
@@ -74,6 +76,10 @@ export default async function CafePrefecture({ params }: { params: Promise<Param
           [`How many cafés serve matcha in ${short}?`, `${p.cafes.length.toLocaleString("en-US")} cafés in ${place} are on the MatchaDB map as of ${asOf}, across ${p.areas.length} cities, wards and towns. Each one lists matcha on its own menu or website, or has matcha in its name.`],
           ...(big.length ? [[`Where in ${short} are the most matcha cafés?`, `${big.slice(0, 5).map((a) => `${muniLabel(a.city, lang)}: ${a.cafes.length}`).join("; ")}.`] as [string, string]] : []),
           ...(specialists.length ? [[`Which cafés in ${short} specialise in matcha?`, `${specialists.slice(0, 8).map((c) => c.name).join(", ")}${specialists.length > 8 ? ` and ${specialists.length - 8} more` : ""}. These put matcha at the centre of the menu or carry it in their name.`] as [string, string]] : []),
+          ...visit.slice(0, 6).map((a) => {
+            const top = order(a.cafes);
+            return [`Where can I find matcha in ${a.en}?`, `${a.cafes.length} cafés on the MatchaDB map have a street address in ${a.en} (${a.ja}), including ${top.slice(0, 5).map((c) => c.name).join(", ")}. The list is by address only; a café nearby in another district is not counted.`] as [string, string];
+          }),
           [`Where do the menu items, prices and hours come from?`, `From each café's own website, as written there. A price or opening time is shown only when the café's site states it; check with the café before you go.`],
         ]
       : [];
@@ -153,6 +159,33 @@ export default async function CafePrefecture({ params }: { params: Promise<Param
               <Row key={c.id} c={c} city={c.city} />
             ))}
           </ul>
+        </Panel>
+      )}
+
+      {visit.length > 0 && (
+        <Panel id="visit" title={t("pref.visit")} sub={t("pref.visit.note")} className="mt-6 scroll-mt-24">
+          <p className="flex flex-wrap gap-2 text-sm">
+            {visit.map((a) => (
+              <a key={a.key} href={`#visit-${a.key}`} className="rounded-full border-2 border-line-strong px-3 py-1 text-ink hover:bg-matcha-soft">
+                {districtLabel(a, lang, false)} <span className="tabular-nums text-ink-faint">{a.cafes.length}</span>
+              </a>
+            ))}
+          </p>
+          <div className="mt-4 grid gap-x-8 gap-y-6 lg:grid-cols-2">
+            {visit.map((a) => (
+              <section key={a.key} id={`visit-${a.key}`} aria-labelledby={`visit-h-${a.key}`} className="scroll-mt-24 border-t border-line pt-3">
+                <h3 id={`visit-h-${a.key}`} className="flex items-baseline justify-between gap-3 font-semibold text-ink">
+                  <span>{lang === "en" ? `Matcha in ${districtLabel(a, lang)}` : districtLabel(a, lang)}</span>
+                  <span className="text-sm font-normal tabular-nums text-ink-faint">{a.cafes.length}</span>
+                </h3>
+                <ul className="mt-1 divide-y divide-line">
+                  {order(a.cafes).slice(0, TOP).map((c) => (
+                    <Row key={c.id} c={c} />
+                  ))}
+                </ul>
+              </section>
+            ))}
+          </div>
         </Panel>
       )}
 

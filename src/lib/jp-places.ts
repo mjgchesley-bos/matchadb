@@ -71,6 +71,39 @@ export function getPrefectures(): Map<string, Prefecture> {
   return out;
 }
 
+// Districts visitors search for by name ("matcha asakusa", "gion matcha"), which are smaller than a ward and so had no place
+// on the prefecture pages (2026-12-04). A café belongs to one only when its own street address names the district's town
+// (町名) inside the right ward or city: nothing is taken from coordinates, and a café with a bare or foreign-format address
+// is simply not listed. Latin spellings are matched too, because some addresses are stored romanised ("Jingumae, 3 Chome").
+// Uji is the whole city. Add a district only with town names checked against real addresses in the data.
+type District = { key: string; en: string; ja: string; pref: string; city: string; town: RegExp };
+const DISTRICTS: District[] = [
+  { key: "asakusa", en: "Asakusa", ja: "浅草", pref: "東京都", city: "台東区", town: /浅草(?!橋)|雷門|花川戸|Asakusa(?!bashi)|Kaminarimon/i },
+  { key: "ginza", en: "Ginza", ja: "銀座", pref: "東京都", city: "中央区", town: /銀座|Ginza/i },
+  { key: "shibuya", en: "Shibuya", ja: "渋谷", pref: "東京都", city: "渋谷区", town: /渋谷(?!区)|道玄坂|宇田川町|神南|Dogenzaka|Udagawa|Jinnan/i },
+  { key: "harajuku", en: "Harajuku and Omotesando", ja: "原宿・表参道", pref: "東京都", city: "渋谷区", town: /神宮前|Jingumae/i },
+  { key: "shinjuku", en: "Shinjuku", ja: "新宿", pref: "東京都", city: "新宿区", town: /新宿(?!区)|歌舞伎町|Kabukicho/i },
+  { key: "ueno", en: "Ueno", ja: "上野", pref: "東京都", city: "台東区", town: /上野|Ueno/i },
+  { key: "gion", en: "Gion", ja: "祇園", pref: "京都府", city: "京都市", town: /東山区.*祇園町/ },
+  { key: "kiyomizu", en: "Kiyomizu and Higashiyama", ja: "清水・東山", pref: "京都府", city: "京都市", town: /東山区.*(清水|五条橋東|八坂)/ },
+  { key: "arashiyama", en: "Arashiyama", ja: "嵐山・嵯峨", pref: "京都府", city: "京都市", town: /右京区嵯峨|西京区嵐山/ },
+  { key: "kyoto-station", en: "Kyoto Station", ja: "京都駅", pref: "京都府", city: "京都市", town: /下京区.*(東塩小路|烏丸通塩小路)/ },
+  { key: "uji", en: "Uji", ja: "宇治", pref: "京都府", city: "宇治市", town: /./ },
+  { key: "namba", en: "Namba and Dotonbori", ja: "難波・道頓堀", pref: "大阪府", city: "大阪市", town: /中央区.*(難波|道頓堀|千日前)|浪速区難波中/ },
+  { key: "shinsaibashi", en: "Shinsaibashi", ja: "心斎橋", pref: "大阪府", city: "大阪市", town: /中央区.*心斎橋/ },
+  { key: "umeda", en: "Umeda", ja: "梅田", pref: "大阪府", city: "大阪市", town: /北区.*(梅田|角田町|芝田)/ },
+];
+export type VisitorArea = { key: string; en: string; ja: string; cafes: Cafe[] };
+/** The visitor districts of a prefecture that have at least three cafés, in the order above. */
+export function visitorAreas(p: Prefecture): VisitorArea[] {
+  return DISTRICTS.filter((d) => d.pref === p.ja)
+    .map((d) => ({ key: d.key, en: d.en, ja: d.ja, cafes: p.cafes.filter((c) => c.city === d.city && d.town.test(c.address)) }))
+    .filter((a) => a.cafes.length >= 3);
+}
+/** "Asakusa (浅草)" for readers of Latin scripts, "浅草" for Japanese, Chinese and Korean readers. */
+export const districtLabel = (a: { en: string; ja: string }, lang: string, both = true): string =>
+  ["ja", "zh", "ko"].includes(lang) ? a.ja : both ? `${a.en} (${a.ja})` : a.en;
+
 // Opening hours as the café's own website writes them (data/jp-hours.json, read by scripts/cafes/weekly/jp_hours.py from the text a visitor
 // can see): h = the words after 営業時間, c = the words after 定休日, u = the page they were read on, d = the day we read it.
 export type JpHours = { h: string[]; c?: string; u: string; d: string };

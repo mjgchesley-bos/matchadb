@@ -55,6 +55,8 @@ export const ko: Partial<Record<Key, string>> = {
   "pref.others": "다른 도도부현",
   "pref.back": "일본 전체",
   "pref.closed": "정기휴일",
+  "pref.visit": "여행자에게 인기 있는 지역",
+  "pref.visit.note": "주소가 해당 지역에 있는 카페만 실었습니다. 거리로 추정하지 않습니다.",
   "pref.by": "도도부현별",
   "cafe.hours.site": "카페 공식 사이트에 적힌 그대로입니다({date} 확인). 방문 전에 확인하세요.",
   "cafe.hours.source": "출처: {host}",

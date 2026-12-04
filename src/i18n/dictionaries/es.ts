@@ -55,6 +55,8 @@ export const es: Partial<Record<Key, string>> = {
   "pref.others": "Otras prefecturas",
   "pref.back": "Todo Japón",
   "pref.closed": "Cerrado",
+  "pref.visit": "Zonas populares entre visitantes",
+  "pref.visit.note": "Cafés cuya dirección está en la zona. No se ubica nada por distancia, así que un café justo fuera no aparece aquí.",
   "pref.by": "Por prefectura",
   "cafe.hours.site": "Tal como aparece en la web de la cafetería, leído el {date}. Compruébalo antes de ir.",
   "cafe.hours.source": "Fuente: {host}",
