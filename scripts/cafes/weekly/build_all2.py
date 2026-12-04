@@ -300,6 +300,15 @@ if os.path.exists(LEADS_FILE):
     for _l in leads:  # a lead with no ZIP/phone must show blank, never the text "null"
         for _k in ("zip", "address", "city", "state"):
             if _l.get(_k) is None: _l[_k] = ""
+    # Leads the OpenStreetMap pass found by itself (via "osm") have had no person look at them, so they get the same chain test as place
+    # rows: a single outlet of a chain is never listed on its own (owner rule: a brand is listed with every location or none).
+    # Hand-reviewed leads and the owner's select chains are untouched. 2026-12-03: Paris Baguette and Sunright Tea Studio outlets arrived this way.
+    _osm_chain = [_l for _l in leads if _l.get("via") == "osm" and host_of(_l.get("url")) not in SELECT_HOSTS
+                  and (host_of(_l.get("url")) in CHAIN_HOSTS or _chain_key(_l["name"], _l.get("city")) in NAME_CHAINS)]
+    if _osm_chain:
+        _drop = {_l["id"] for _l in _osm_chain}
+        leads = [_l for _l in leads if _l["id"] not in _drop]
+    print("OpenStreetMap leads dropped as chain outlets:", len(_osm_chain), [(_l["name"], _l.get("city")) for _l in _osm_chain][:20])
     cafes.extend(leads)
     stats["leads"] = len(leads)
 
@@ -537,7 +546,10 @@ def _gate():
     if len(pub) < 1000: return cafes, []            # no published map to compare with (fresh checkout): do not gate
     keep, held = [], []
     for c in cafes:
-        if c["id"] in pub or c["id"] in _LEDGER or c.get("via") or c["id"] in _MEMBER or c["id"] in _LEADIDS: keep.append(c); continue
+        # Leads the OpenStreetMap pass found by itself (via "osm") are machine finds, not hand-reviewed, so they meet the same standard as any
+        # other new venue (2026-12-03: a clothing shop with a "matcha green" sweater and two tea retailers arrived as osm leads).
+        _hand = (c.get("via") and c.get("via") != "osm") or (c["id"] in _LEADIDS and c.get("via") != "osm")
+        if c["id"] in pub or c["id"] in _LEDGER or _hand or c["id"] in _MEMBER: keep.append(c); continue
         _sn = [x for e in (c.get("ev") or []) for x in (e.get("s") or [])]
         t, q = _AG.classify(_sn)
         if _AG.may_add(_sn): keep.append(c)          # a made matcha drink, no shop wording or shop-sized price around it
