@@ -35,7 +35,18 @@ function find(cc: string, city: string) {
   const e = getPlaceIndex().cities.get(`${cc.toUpperCase()}/${slug}`);
   return e && e.cafes.length >= MIN_CAFES_FOR_CITY_PAGE ? e : null;
 }
-const placeOf = (e: { city: string; state: string; cc: string }, lang: Locale) => `${cityLabel(e, lang)}, ${e.cc === "US" ? e.state : countryName(e.cc, lang)}`.replace(/, $/, "");
+// "Nagoya, Japan" reads naturally in European languages; a Japanese reader expects 愛知県名古屋市 for a place in Japan and
+// イギリス・ロンドン abroad ("名古屋市, 日本" was what every Japanese city page said until 2026-12-04).
+// The prefecture is the one its cafés carry (from their postcodes), and is left off when they do not all agree.
+const placeOf = (e: { city: string; state: string; cc: string; cafes?: { state?: string }[] }, lang: Locale) => {
+  if (lang === "ja" && e.cc === "JP") {
+    const prefs = new Set((e.cafes ?? []).map((c) => c.state).filter(Boolean));
+    const pref = prefs.size === 1 ? [...prefs][0]! : "";
+    return `${/[都道府県]$/.test(pref) ? pref : ""}${cityLabel(e, lang)}`;
+  }
+  if (lang === "ja" && e.cc !== "US") return `${countryName(e.cc, lang)}・${cityLabel(e, lang)}`;
+  return `${cityLabel(e, lang)}, ${e.cc === "US" ? e.state : countryName(e.cc, lang)}`.replace(/, $/, "");
+};
 const median = (xs: number[]) => {
   const s = [...xs].sort((a, b) => a - b);
   return s.length % 2 ? s[(s.length - 1) / 2] : (s[s.length / 2 - 1] + s[s.length / 2]) / 2;
@@ -62,8 +73,9 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const on = otherN(city);
   if (on !== null) {
     if (on < 1 || on > otherPages(cc)) return { title: t("cafe.notFound"), robots: { index: false } };
-    const title = `Matcha cafés in smaller towns of ${countryName(cc.toUpperCase(), lang)} (page ${on})`;
-    const description = `Matcha cafés in ${countryName(cc.toUpperCase(), lang)} towns with fewer than three listings, with their menus, directions and ratings.`;
+    const cn = countryName(cc.toUpperCase(), lang);
+    const title = lang === "ja" ? `${cn}のその他の町の抹茶カフェ（${on}ページ目）` : `Matcha cafés in smaller towns of ${cn} (page ${on})`;
+    const description = lang === "ja" ? `掲載が3軒未満の町にある${cn}の抹茶カフェ。各店の抹茶メニュー、地図、評価をご覧いただけます。` : `Matcha cafés in ${cn} towns with fewer than three listings, with their menus, directions and ratings.`;
     const alternates = pageAlternates(lang, `/cafes/in/${cc.toLowerCase()}/other-${on}`);
     return { title, description, alternates, openGraph: { title, description, url: alternates.canonical } };
   }
@@ -78,6 +90,12 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     const names = pickCafes(e.cafes).slice(0, 3).map((c) => c.name);
     title = `Matcha in ${place}: ${e.cafes.length} Cafés That Serve It`;
     description = `${e.cafes.length} cafés in ${place} serve matcha${names.length ? `, including ${names.join(", ")}` : ""}. Menus, matcha prices where listed, and directions.`;
+  }
+  if (lang === "ja" && e.cc === "JP") {
+    // what people in Japan search with a place name: 抹茶 カフェ, メニュー, 営業時間
+    const names = pickCafes(e.cafes).slice(0, 3).map((c) => c.name);
+    title = `${place}の抹茶カフェ${e.cafes.length}軒｜抹茶メニュー・営業時間・地図`;
+    description = `${place}で抹茶を出すカフェ${e.cafes.length}軒${names.length ? `（${names.join("、")}など）` : ""}。各店の公式サイトに載っている抹茶メニューと価格、営業時間、住所と地図をまとめています。`;
   }
   return { title, description, alternates, openGraph: { title, description, url: alternates.canonical } };
 }
@@ -94,7 +112,7 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
     const cname = countryName(cc.toUpperCase(), lang);
     return (
       <main className="flex-1 max-w-4xl mx-auto w-full px-6 py-10">
-        <PageHero eyebrow={t("pl.backCountry", { place: cname })} title={`Matcha cafés in smaller towns of ${cname} (page ${on})`} lede={`${list.length} cafés in towns with fewer than three listings. Each links to its own page with menu evidence, directions and member ratings.`} />
+        <PageHero eyebrow={t("pl.backCountry", { place: cname })} title={lang === "ja" ? `${cname}のその他の町の抹茶カフェ（${on}ページ目）` : `Matcha cafés in smaller towns of ${cname} (page ${on})`} lede={lang === "ja" ? `掲載が3軒未満の町にあるカフェ${list.length}軒。各店のページで抹茶メニュー、地図、評価をご覧いただけます。` : `${list.length} cafés in towns with fewer than three listings. Each links to its own page with menu evidence, directions and member ratings.`} />
         <section className="mt-6 rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm sm:p-6">
           <ul className="divide-y-2 divide-line">
             {list.map((c) => (

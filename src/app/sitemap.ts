@@ -40,6 +40,11 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...[...getPlaceIndex().countries.keys()].map((cc) => ({ url: `${SITE_URL}/cafes/in/${cc.toLowerCase()}`, changeFrequency: "weekly" as const, priority: 0.7 })),
     ...[...getPlaceIndex().countries.keys()].flatMap((cc) => Array.from({ length: otherPages(cc) }, (_, i) => ({ url: `${SITE_URL}/cafes/in/${cc.toLowerCase()}/other-${i + 1}`, changeFrequency: "weekly" as const, priority: 0.5 }))),
     ...[...getPlaceIndex().byCountry.values()].flat().map((e) => ({ url: `${SITE_URL}${cityPath(e)}`, changeFrequency: "weekly" as const, priority: 0.6 })),
+    // Japan's own pages are also listed in Japanese (2026-12-04): Google had found almost none of them through hreflang alone,
+    // so people in Japan were shown the English page. Plain entries, not multilingual(): 440 cities in 7 languages would be too heavy.
+    { url: `${SITE_URL}/ja/cafes/in/jp`, changeFrequency: "weekly" as const, priority: 0.7 },
+    ...(getPlaceIndex().byCountry.get("JP") ?? []).map((e) => ({ url: `${SITE_URL}/ja${cityPath(e)}`, changeFrequency: "weekly" as const, priority: 0.6 })),
+    ...Array.from({ length: otherPages("JP") }, (_, i) => ({ url: `${SITE_URL}/ja/cafes/in/jp/other-${i + 1}`, changeFrequency: "weekly" as const, priority: 0.5 })),
     ...[...getPrefectures().values()].filter((p) => p.cafes.length > 0).flatMap((p) => multilingual(`/cafes/in/jp/prefecture/${p.slug}`, "weekly", 0.7)),
     { url: `${SITE_URL}/guides`, changeFrequency: "weekly", priority: 0.8 },
     ...GUIDES.map((g) => ({ url: `${SITE_URL}/guides/${g.slug}`, changeFrequency: "weekly" as const, priority: 0.8 })),
