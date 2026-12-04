@@ -28,6 +28,7 @@ import { GUIDES } from "@/lib/guides";
 import { SUPPLIERS } from "@/lib/suppliers";
 import { HomeCardArt } from "@/components/HomeCardArt";
 import { SiteSearch } from "@/components/SiteSearch";
+import { HeroLoop } from "@/components/HeroLoop";
 import { getT } from "@/i18n/server";
 import { isLocale, fmtNum, type Locale } from "@/i18n/config";
 import { pageAlternates } from "@/i18n/seo";
@@ -182,9 +183,7 @@ export default async function Home({
             </p>
             <div className="mt-7 max-w-md"><SiteSearch variant="hero" /></div>
           </div>
-          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-xl">
-            <Image src="/images/hero-matcha-garden.jpg" alt={t("h.photo.harvest")} fill priority sizes="(min-width: 1024px) 45vw, 100vw" className="object-cover" />
-          </div>
+          <HeroLoop alts={(["h.loop.1", "h.loop.2", "h.loop.3", "h.loop.4", "h.loop.5", "h.loop.6", "h.loop.7", "h.loop.8", "h.loop.9", "h.loop.10"] as const).map((k) => t(k))} />
         </div>
       </section>
 
