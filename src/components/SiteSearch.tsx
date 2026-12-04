@@ -27,20 +27,28 @@ export function SiteSearch({ variant = "header" }: { variant?: "header" | "hero"
   const [q, setQ] = useState("");
   const [res, setRes] = useState<Result | null>(null);
   const [open, setOpen] = useState(false);
+  const [busy, setBusy] = useState(false);   // a search is on its way: the box says so instead of sitting empty
   const rootRef = useRef<HTMLDivElement | null>(null);
 
   useEffect(() => {
     const v = q.trim();
     if (v.length < 2) {
       setRes(null);
+      setBusy(false);
       return;
     }
     const ctl = new AbortController();
+    setBusy(true);
     const id = setTimeout(() => {
       fetch(`/api/search?q=${encodeURIComponent(v)}&geo=1`, { signal: ctl.signal })
         .then((r) => (r.ok ? r.json() : null))
-        .then((j) => setRes(nearFirst(j)))
-        .catch(() => {});
+        .then((j) => {
+          setRes(nearFirst(j));
+          setBusy(false);
+        })
+        .catch((e) => {
+          if ((e as Error)?.name !== "AbortError") setBusy(false);   // a newer search replaced this one: it is still busy
+        });
     }, 200);
     return () => {
       clearTimeout(id);
@@ -93,8 +101,22 @@ export function SiteSearch({ variant = "header" }: { variant?: "header" | "hero"
           className={hero ? "w-full rounded-full border border-line-strong bg-paper-raised px-6 py-4 text-base sm:text-lg text-ink shadow-sm placeholder:text-ink-faint focus:border-matcha focus:outline-2 focus:outline-matcha" : "w-full rounded-full bg-paper px-4 py-2 sm:py-2.5 text-sm text-ink placeholder:text-ink-faint focus:outline-2 focus:outline-offset-2 focus:outline-paper"}
         />
       </form>
+      {open && busy && !res && (
+        <div className="absolute left-0 right-0 top-full z-40 mt-2 rounded-md border border-line bg-paper-raised shadow-lg" role="status">
+          <p className="flex items-center gap-2.5 px-4 py-3 text-sm text-ink-muted">
+            <span className="h-3.5 w-3.5 shrink-0 animate-spin rounded-full border-2 border-line-strong border-t-matcha motion-reduce:animate-none" aria-hidden="true" />
+            {t("c.search.loading")}
+          </p>
+        </div>
+      )}
       {open && res && (
         <div className="absolute left-0 right-0 top-full z-40 mt-2 max-h-[70vh] overflow-y-auto rounded-md border border-line bg-paper-raised pb-2 shadow-lg">
+          {busy && (
+            <p className="flex items-center gap-2.5 border-b border-line px-4 py-2 text-sm text-ink-muted" role="status">
+              <span className="h-3.5 w-3.5 shrink-0 animate-spin rounded-full border-2 border-line-strong border-t-matcha motion-reduce:animate-none" aria-hidden="true" />
+              {t("c.search.loading")}
+            </p>
+          )}
           {res.closest && res.groups.length > 0 && <p className="px-4 pt-3 text-sm text-ink-muted">{t("c.search.closest")}</p>}
           {res.groups.length === 0 && <p className="px-4 pt-3 text-sm text-ink-muted">{t("c.search.popular")}</p>}
           {res.groups.map((g) => (

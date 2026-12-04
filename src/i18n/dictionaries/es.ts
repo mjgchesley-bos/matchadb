@@ -16,6 +16,7 @@ export const es: Partial<Record<Key, string>> = {
   "c.search.products": "Productos",
   "c.search.brands": "Marcas",
   "c.search.cafes": "Cafeterías",
+  "c.search.loading": "Buscando…",
   "c.search.none": "Nada encontrado. Pulsa Intro para buscar en toda la base de datos.",
   "nav.wholesale.short": "Mayoristas",
   "nav.wholesale.long": "Mayoristas",

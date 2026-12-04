@@ -16,6 +16,7 @@ export const zh: Partial<Record<Key, string>> = {
   "c.search.products": "产品",
   "c.search.brands": "品牌",
   "c.search.cafes": "咖啡馆",
+  "c.search.loading": "搜索中…",
   "c.search.none": "没有找到。按回车搜索整个数据库。",
   "nav.wholesale.short": "批发",
   "nav.wholesale.long": "批发",

@@ -38,6 +38,7 @@ export const en = {
   "c.mm.show.shop": "Matcha to take home",
   "c.mm.brand": "Brand: {brand}",
   "c.mm.details": "Details",
+  "c.search.loading": "Searching…",
   "c.search.none": "Nothing found. Press Enter to search the full database.",
   "c.search.places": "Cities and countries",
   "c.search.regions": "Growing regions",

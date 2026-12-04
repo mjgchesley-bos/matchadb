@@ -17,19 +17,25 @@ export function ReviewFinder() {
   const t = useT();
   const [q, setQ] = useState("");
   const [groups, setGroups] = useState<Group[] | null>(null);
+  const [busy, setBusy] = useState(false);
 
   useEffect(() => {
     const v = q.trim();
     if (v.length < 2) {
       setGroups(null);
+      setBusy(false);
       return;
     }
     const ctl = new AbortController();
+    setBusy(true);
     const id = setTimeout(() => {
       fetch(`/api/search?q=${encodeURIComponent(v)}&geo=1`, { signal: ctl.signal })
         .then((r) => (r.ok ? r.json() : null))
         .then((j) => setGroups(j ? (j.groups as Group[]).filter((g) => ORDER.includes(g.key)).map((g) => (g.key === "cafes" ? { ...g, hits: nearestFirst(g.hits) } : g)).sort((a, b) => ORDER.indexOf(a.key) - ORDER.indexOf(b.key)) : null))
-        .catch(() => {});
+        .then(() => setBusy(false))
+        .catch((e) => {
+          if ((e as Error)?.name !== "AbortError") setBusy(false);
+        });
     }, 200);
     return () => {
       clearTimeout(id);
@@ -53,7 +59,13 @@ export function ReviewFinder() {
         placeholder={t("c.review.ph")}
         className="mt-2 w-full rounded-md border-2 border-line-strong bg-paper-raised px-4 py-3 text-base text-ink placeholder:text-ink-faint focus:border-matcha focus:outline-none"
       />
-      {groups && groups.length === 0 && <p className="mt-4 text-sm text-ink-muted">{t("c.review.none")}</p>}
+      {busy && (
+        <p className="mt-4 flex items-center gap-2.5 text-sm text-ink-muted" role="status">
+          <span className="h-3.5 w-3.5 shrink-0 animate-spin rounded-full border-2 border-line-strong border-t-matcha motion-reduce:animate-none" aria-hidden="true" />
+          {t("c.search.loading")}
+        </p>
+      )}
+      {!busy && groups && groups.length === 0 && <p className="mt-4 text-sm text-ink-muted">{t("c.review.none")}</p>}
       {groups?.map((g) => (
         <section key={g.key} className="mt-5" aria-label={title[g.key]}>
           <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">{title[g.key]}</h2>
@@ -72,7 +84,7 @@ export function ReviewFinder() {
           </ul>
         </section>
       ))}
-      {!groups && <p className="mt-4 text-sm text-ink-faint">{t("c.review.hint")}</p>}
+      {!groups && !busy && <p className="mt-4 text-sm text-ink-faint">{t("c.review.hint")}</p>}
     </div>
   );
 }

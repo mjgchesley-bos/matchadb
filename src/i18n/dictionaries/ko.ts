@@ -16,6 +16,7 @@ export const ko: Partial<Record<Key, string>> = {
   "c.search.products": "제품",
   "c.search.brands": "브랜드",
   "c.search.cafes": "카페",
+  "c.search.loading": "검색 중…",
   "c.search.none": "결과가 없습니다. Enter를 누르면 전체 데이터베이스를 검색합니다.",
   "nav.wholesale.short": "도매",
   "nav.wholesale.long": "도매",

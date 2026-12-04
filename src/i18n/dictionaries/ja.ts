@@ -16,6 +16,7 @@ export const ja: Partial<Record<Key, string>> = {
   "c.search.products": "製品",
   "c.search.brands": "ブランド",
   "c.search.cafes": "カフェ",
+  "c.search.loading": "検索中…",
   "c.search.none": "見つかりません。Enterで全データベースを検索します。",
   "nav.wholesale.short": "卸売",
   "nav.wholesale.long": "卸売",
