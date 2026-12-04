@@ -6,6 +6,9 @@
 export type Era = "china" | "japan" | "west" | "today";
 export const ERAS: Era[] = ["china", "japan", "west", "today"];
 
+// A place in a person's story, for the map on their page. "view" groups places into the parts of the world the map can jump to.
+export type PersonPlace = { name: string; tag: string; text: string; lat: number; lng: number; view: string };
+
 export type Person = {
   slug: string;
   name: string;
@@ -18,6 +21,9 @@ export type Person = {
   bio: string;
   contributions: string[];
   note?: string; // a caution about the record
+  facts?: { label: string; value: string }[]; // "at a glance" tiles
+  timeline?: { when: string; text: string }[];
+  places?: PersonPlace[];
   sources: { label: string; url: string }[];
 };
 
@@ -221,8 +227,37 @@ export const PEOPLE: Person[] = [
       "The company says it works directly with tea-farming families in regions including Uji, Wazuka and Kawane, and publishes how it tests its tea",
     ],
     note: "These details come from the company's own pages and its 2019 announcement. Both founders are living. The entry is about their part in matcha's story and is not a rating of the company's products.",
+    facts: [
+      { label: "Company", value: "Matcha Kari, selling at Matcha.com" },
+      { label: "Opened", value: "Early 2017" },
+      { label: "Based in", value: "Tucson, Arizona" },
+      { label: "Roles", value: "Fasciola: co-founder and chief executive. Weil: co-founder" },
+      { label: "Tea from", value: "Uji, Wazuka and Kawane, among other regions" },
+      { label: "First taste of matcha", value: "Weil, 1959, in Japan" },
+    ],
+    timeline: [
+      { when: "1959", text: "Weil lives with families in Tokyo and Kobe, where he says he first learned about Japanese tea and had his first taste of matcha." },
+      { when: "1964", text: "Weil earns an A.B. in botany from Harvard." },
+      { when: "1968", text: "Weil earns an M.D. from Harvard Medical School." },
+      { when: "1970s", text: "Studying medicinal plants and travelling through Japan, Weil begins the friendships with tea-farming families that the company says it is built on." },
+      { when: "Early 2017", text: "Weil and his longtime friend André Fasciola open Matcha Kari quietly online." },
+      { when: "January 2019", text: "Weil announces himself publicly as a founder of the company." },
+      { when: "Today", text: "The company sells at Matcha.com from Tucson, Arizona, with Fasciola as chief executive." },
+    ],
+    places: [
+      { name: "Tokyo", tag: "1959", text: "Weil lived with families here, where he says he first learned about Japanese tea.", lat: 35.6812, lng: 139.7671, view: "Japan" },
+      { name: "Kobe", tag: "1959", text: "The second city where Weil stayed with a family that year.", lat: 34.6901, lng: 135.1955, view: "Japan" },
+      { name: "Uji, Kyoto", tag: "Tea farms", text: "One of the regions where the company says it works directly with tea-farming families.", lat: 34.8843, lng: 135.7997, view: "Japan" },
+      { name: "Wazuka, Kyoto", tag: "Tea farms", text: "A tea town in the hills south-east of Uji, also named by the company.", lat: 34.796, lng: 135.905, view: "Japan" },
+      { name: "Kawane, Shizuoka", tag: "Tea farms", text: "The third growing region the company names.", lat: 34.95, lng: 138.08, view: "Japan" },
+      { name: "Tucson, Arizona", tag: "Home base", text: "Where Matcha Kari is based. Also home to the University of Arizona, where Weil founded his center for integrative medicine and Fasciola studied psychology.", lat: 32.2226, lng: -110.9747, view: "United States" },
+      { name: "Harvard, Massachusetts", tag: "1964 and 1968", text: "Where Weil took his botany degree and then his medical degree.", lat: 42.377, lng: -71.1167, view: "United States" },
+    ],
     sources: [
       { label: "Matcha.com: Story", url: "https://matcha.com/pages/our-story" },
+      { label: "Matcha.com: Dr. Andrew Weil", url: "https://matcha.com/pages/dr-andrew-weil" },
+      { label: "Matcha.com: André Fasciola", url: "https://matcha.com/pages/andre-fasciola" },
+      { label: "Matcha Kari wholesale: contact (Tucson)", url: "https://bulk.matcha.com/pages/japan-team" },
       { label: "World Tea News, May 20, 2019", url: "https://www.worldteanews.com/Features/dr-andrew-weil-revealed-himself-co-founder-matchakari" },
     ],
   },
@@ -241,6 +276,18 @@ export const PEOPLE: Person[] = [
       "Buy from a family farm in Nishio, Japan, and travel there each year for the spring harvest, according to Whole Foods Market's 2018 profile",
     ],
     note: "“America's first matcha café” is the company's own description. We could not check it independently.",
+    facts: [
+      { label: "Company", value: "MatchaBar" },
+      { label: "First café", value: "Williamsburg, Brooklyn, 2014" },
+      { label: "Founders", value: "Brothers Max and Graham Fortgang" },
+      { label: "Tea from", value: "A family farm in Nishio, Japan" },
+    ],
+    places: [
+      { name: "Williamsburg, Brooklyn", tag: "2014", text: "Where the brothers opened the first MatchaBar café.", lat: 40.7142, lng: -73.9614, view: "United States" },
+      { name: "Los Angeles", tag: "Second café", text: "The brothers took MatchaBar west with a café here.", lat: 34.0522, lng: -118.2437, view: "United States" },
+      { name: "Nishio, Aichi", tag: "Tea farm", text: "Home of the family farm MatchaBar buys from; the brothers visit each spring harvest, according to Whole Foods Market's 2018 profile.", lat: 34.8621, lng: 137.0617, view: "Japan" },
+      { name: "Kagoshima", tag: "Blending", text: "Where Graham Fortgang described working with family farmers and a master tea blender (Whole Foods Market, 2018).", lat: 31.5966, lng: 130.5571, view: "Japan" },
+    ],
     sources: [
       { label: "MatchaBar: About us", url: "https://www.matchabar.co/pages/about-us" },
       { label: "Whole Foods Market, January 3, 2018", url: "https://www.wholefoodsmarket.com/tips-and-ideas/archive/how-matchabar-reinvigorating-livelihoods-and-energy-levels" },

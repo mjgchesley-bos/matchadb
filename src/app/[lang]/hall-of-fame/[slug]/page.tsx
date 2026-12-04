@@ -3,6 +3,7 @@ import Link from "@/i18n/Link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
 import { Figure, Nameplate, Niche } from "@/components/HallOfFame";
+import { PersonMap } from "@/components/PersonMap";
 import { PEOPLE, personBySlug, type Era } from "@/lib/matcha-people";
 import { PERSON_IMAGES } from "@/lib/matcha-people-images";
 import { SITE_URL } from "@/lib/site";
@@ -86,6 +87,17 @@ export default async function HallOfFamePersonPage({ params }: { params: Promise
         </div>
       </header>
 
+      {p.facts && (
+        <dl className="mt-6 grid grid-cols-2 gap-3 lg:grid-cols-3">
+          {p.facts.map((f) => (
+            <div key={f.label} className="rounded-md border-2 border-line bg-paper-raised px-4 py-3 shadow-sm">
+              <dt className="font-mono text-[0.68rem] uppercase tracking-[0.14em] text-forest">{f.label}</dt>
+              <dd className="mt-1 text-sm font-medium leading-snug text-ink sm:text-base">{f.value}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
+
       <section className={panel} aria-labelledby="hof-story">
         <h2 id="hof-story" className={head}>{t("hof.about")}</h2>
         <p className="max-w-3xl p-4 text-base leading-relaxed text-ink-muted sm:p-6 sm:text-lg">{p.bio}</p>
@@ -99,6 +111,33 @@ export default async function HallOfFamePersonPage({ params }: { params: Promise
           ))}
         </ul>
       </section>
+
+      {p.timeline && (
+        <section className={panel} aria-labelledby="hof-timeline">
+          <h2 id="hof-timeline" className={head}>{t("hof.timeline")}</h2>
+          <ol className="p-4 sm:p-6">
+            {p.timeline.map((e, n) => (
+              <li key={e.when} className="grid grid-cols-[1.25rem_1fr] gap-x-3 sm:grid-cols-[7.5rem_1.25rem_1fr] sm:gap-x-4">
+                <p className="col-start-2 font-mono text-xs uppercase tracking-[0.12em] tabular-nums text-forest sm:col-start-1 sm:row-start-1 sm:pt-0.5 sm:text-right sm:text-sm">{e.when}</p>
+                <div className="col-start-1 row-span-2 row-start-1 flex flex-col items-center sm:col-start-2 sm:row-span-1" aria-hidden="true">
+                  <span className="mt-1 h-3.5 w-3.5 shrink-0 rounded-full border-2 border-[#7a5a2c] bg-[linear-gradient(160deg,#d9b877,#a07a40)]" />
+                  {n < p.timeline!.length - 1 && <span className="w-0.5 flex-1 bg-line-strong" />}
+                </div>
+                <p className="col-start-2 pb-5 leading-relaxed text-ink-muted sm:col-start-3 sm:row-start-1">{e.text}</p>
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+
+      {p.places && (
+        <section className={panel} aria-labelledby="hof-places">
+          <h2 id="hof-places" className={head}>{t("hof.places")}</h2>
+          <div className="p-4 sm:p-6">
+            <PersonMap places={p.places} allLabel={t("hof.places.all")} label={t("hof.places")} />
+          </div>
+        </section>
+      )}
 
       {p.note && (
         <section className={panel} aria-labelledby="hof-record">
