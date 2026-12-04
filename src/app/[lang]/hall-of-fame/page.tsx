@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/JsonLd";
-import { PEOPLE, type Era } from "@/lib/matcha-people";
-import { PERSON_IMAGES, SECTION_IMAGES, type HofImage } from "@/lib/matcha-people-images";
+import { Figure, PersonPlinth, Rafters } from "@/components/HallOfFame";
+import { ERAS, PEOPLE, type Era } from "@/lib/matcha-people";
+import { PERSON_IMAGES, SECTION_IMAGES } from "@/lib/matcha-people-images";
 import { SITE_URL } from "@/lib/site";
 import { langOf } from "@/i18n/params";
 import { isLocale, type Locale } from "@/i18n/config";
@@ -18,31 +19,16 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   return { title, description, alternates, openGraph: { title, description, url: alternates.canonical } };
 }
 
-const ERAS: Era[] = ["china", "japan", "west"];
-
-// A picture with its caption and credit; every image is public domain or freely licensed.
-function Figure({ img, className = "" }: { img: HofImage; className?: string }) {
-  return (
-    <figure className={className}>
-      {/* eslint-disable-next-line @next/next/no-img-element -- fixed, pre-sized files in /public */}
-      <img src={img.src} width={img.w} height={img.h} alt={img.alt} loading="lazy" className="h-auto w-full rounded-sm border border-line bg-paper" />
-      <figcaption className="mt-1.5 text-xs leading-snug text-ink-faint">
-        {img.caption}.{" "}
-        <a href={img.page} target="_blank" rel="noopener noreferrer" className="underline hover:text-ink-muted">
-          {img.credit}
-        </a>
-      </figcaption>
-    </figure>
-  );
-}
-
+// The hall itself: banners in the rafters, then a compact niche for each person by era. The full story of each person
+// lives on its own page (/hall-of-fame/<slug>).
 export default async function HallOfFamePage({ params }: { params: Promise<{ lang: string }> }) {
   const lang = await langOf(params);
   const t = getT(lang);
   const eraLabel = (e: Era) => t(`hof.era.${e}` as "hof.era.china");
   const eraNote = (e: Era) => t(`hof.era.${e}.note` as "hof.era.china.note");
+  const archive = Object.values(SECTION_IMAGES);
   return (
-    <main className="flex-1 max-w-4xl mx-auto w-full px-6 py-10">
+    <main className="flex-1 max-w-5xl mx-auto w-full px-4 py-8 sm:px-6 sm:py-10">
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -52,74 +38,52 @@ export default async function HallOfFamePage({ params }: { params: Promise<{ lan
           description: t("hof.desc"),
           mainEntity: {
             "@type": "ItemList",
-            itemListElement: PEOPLE.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.name, url: `${SITE_URL}/hall-of-fame#${p.slug}` })),
+            itemListElement: PEOPLE.map((p, i) => ({ "@type": "ListItem", position: i + 1, name: p.name, url: `${SITE_URL}/hall-of-fame/${p.slug}` })),
           },
         }}
       />
-      <header className="rounded-md border-2 border-matcha bg-gradient-to-br from-matcha-soft to-paper-raised p-5 shadow-sm sm:p-8">
-        <p className="font-mono text-xs tracking-[0.2em] uppercase text-forest mb-2">{t("hof.eyebrow")}</p>
+      <header className="rounded-md border-2 border-matcha bg-gradient-to-br from-matcha-soft to-paper-raised p-5 text-center shadow-sm sm:p-8">
+        <p className="font-mono text-xs tracking-[0.3em] uppercase text-forest mb-2">{t("hof.eyebrow")}</p>
         <h1 className="font-display text-3xl sm:text-5xl font-semibold text-ink leading-tight text-balance">{t("hof.h1")}</h1>
-        <p className="mt-4 max-w-3xl text-lg text-ink-muted leading-relaxed">{t("hof.lead")}</p>
-        <p className="mt-3 text-sm text-ink-faint leading-relaxed">{t("hof.how")}</p>
+        <p className="mx-auto mt-3 max-w-2xl text-base text-ink-muted leading-relaxed sm:text-lg">{t("hof.lead")}</p>
       </header>
+
+      <section className="mt-6 rounded-md border-2 border-line bg-paper-raised p-4 shadow-sm sm:p-6" aria-labelledby="hof-rafters">
+        <h2 id="hof-rafters" className="font-mono text-xs tracking-[0.2em] uppercase text-forest">{t("hof.rafters")}</h2>
+        <p className="mt-1 mb-4 text-sm text-ink-muted">{t("hof.rafters.note")}</p>
+        <Rafters people={PEOPLE} label={t("hof.rafters")} />
+      </section>
 
       {ERAS.map((e) => {
         const list = PEOPLE.filter((p) => p.era === e);
         return (
-          <section key={e} className="mt-6 rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm sm:p-6 [&_p]:max-w-3xl" aria-labelledby={`era-${e}`}>
-            <h2 id={`era-${e}`} className="font-display text-2xl font-semibold text-ink">{eraLabel(e)}</h2>
-            <p className="mt-1 text-sm text-ink-muted">{eraNote(e)}</p>
-            {SECTION_IMAGES[e] && <Figure img={SECTION_IMAGES[e]} className="mt-5 max-w-xl" />}
-            <div className="mt-6 flex flex-col gap-6">
+          <section key={e} className="mt-6 overflow-hidden rounded-md border-2 border-line bg-paper-raised shadow-sm" aria-labelledby={`era-${e}`}>
+            <div className="border-b border-line bg-matcha-soft px-4 py-3 sm:px-6">
+              <h2 id={`era-${e}`} className="font-display text-xl font-semibold text-ink sm:text-2xl">{eraLabel(e)}</h2>
+              <p className="mt-0.5 text-sm text-ink-muted">{eraNote(e)}</p>
+            </div>
+            <div className="grid grid-cols-2 gap-x-4 gap-y-8 p-4 sm:grid-cols-3 sm:gap-x-6 sm:p-6 lg:grid-cols-4">
               {list.map((p) => (
-                <article key={p.slug} id={p.slug} className="scroll-mt-24 rounded-sm border border-line bg-paper-raised p-5 sm:p-6">
-                  <div className={(PERSON_IMAGES[p.slug] ?? []).length ? "sm:grid sm:grid-cols-[13rem_1fr] sm:gap-6" : ""}>
-                  {(PERSON_IMAGES[p.slug] ?? [])[0] && <Figure img={PERSON_IMAGES[p.slug][0]} className="mb-4 max-w-[13rem] sm:mb-0" />}
-                  <div>
-                  <header>
-                    <h3 className="font-display text-xl sm:text-2xl font-semibold text-ink">
-                      {p.name}
-                      {p.native && <span className="ml-3 text-base font-normal text-ink-faint">{p.native}</span>}
-                    </h3>
-                    <p className="mt-1 text-sm text-ink-faint tabular-nums">{p.years}</p>
-                    <p className="mt-2 text-base font-medium text-matcha">{p.title}</p>
-                  </header>
-                  <p className="mt-3 text-ink-muted leading-relaxed">{p.bio}</p>
-                  <h4 className="mt-4 text-xs font-medium tracking-wide uppercase text-ink-faint">{t("hof.contrib")}</h4>
-                  <ul className="mt-2 list-disc pl-5 flex flex-col gap-1.5 text-ink-muted leading-relaxed">
-                    {p.contributions.map((c) => (
-                      <li key={c}>{c}</li>
-                    ))}
-                  </ul>
-                  {p.note && <p className="mt-4 rounded-sm bg-matcha-soft px-3 py-2 text-sm text-ink-muted leading-relaxed">{p.note}</p>}
-                  <p className="mt-4 text-xs text-ink-faint">
-                    {t("hof.sources")}{" "}
-                    {p.sources.map((s, i) => (
-                      <span key={s.url}>
-                        {i > 0 && ", "}
-                        <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-matcha underline hover:text-forest">
-                          {s.label}
-                        </a>
-                      </span>
-                    ))}
-                  </p>
-                  {(PERSON_IMAGES[p.slug] ?? []).length > 1 && (
-                    <div className="mt-5 grid gap-4 sm:grid-cols-2">
-                      {PERSON_IMAGES[p.slug].slice(1).map((img) => (
-                        <Figure key={img.src} img={img} />
-                      ))}
-                    </div>
-                  )}
-                  </div>
-                  </div>
-                </article>
+                <PersonPlinth key={p.slug} p={p} img={(PERSON_IMAGES[p.slug] ?? [])[0]} read={t("hof.read")} />
               ))}
             </div>
           </section>
         );
       })}
 
-      <p className="mt-12 text-sm text-ink-muted leading-relaxed">{t("hof.outro")}</p>
+      {archive.length > 0 && (
+        <section className="mt-6 rounded-md border-2 border-line bg-paper-raised p-4 shadow-sm sm:p-6" aria-labelledby="hof-archive">
+          <h2 id="hof-archive" className="font-mono text-xs tracking-[0.2em] uppercase text-forest">{t("hof.archive")}</h2>
+          <div className="mt-4 grid gap-5 sm:grid-cols-2">
+            {archive.map((img) => (
+              <Figure key={img.src} img={img} />
+            ))}
+          </div>
+        </section>
+      )}
+
+      <p className="mt-8 text-sm text-ink-faint leading-relaxed">{t("hof.how")}</p>
+      <p className="mt-2 text-sm text-ink-muted leading-relaxed">{t("hof.outro")}</p>
     </main>
   );
 }

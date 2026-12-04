@@ -6,6 +6,7 @@ import { getAllStudyIds } from "@/lib/studies";
 import { TOPICS } from "@/lib/research-topics";
 import { GUIDES } from "@/lib/guides";
 import { CULTIVARS } from "@/lib/cultivars";
+import { PEOPLE } from "@/lib/matcha-people";
 import { PRODUCERS } from "@/lib/producers";
 import { PAIRS, pairSlug } from "@/lib/compare";
 import { SUPPLIERS } from "@/lib/suppliers";
@@ -51,6 +52,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...PAIRS.map(([a, b]) => ({ url: `${SITE_URL}/compare/${pairSlug(a, b)}`, changeFrequency: "weekly" as const, priority: 0.7 })),
     { url: `${SITE_URL}/wholesale`, changeFrequency: "weekly", priority: 0.7 },
     ...multilingual("/hall-of-fame", "monthly", 0.6),
+    ...PEOPLE.map((p) => ({ url: `${SITE_URL}/hall-of-fame/${p.slug}`, changeFrequency: "monthly" as const, priority: 0.5 })),
     ...getStores().filter((x) => x.commentsFrom).map((x) => ({ url: `${SITE_URL}/stores/${x.id}`, changeFrequency: "monthly" as const, priority: 0.4 })),
     ...SUPPLIERS.map((s) => ({ url: `${SITE_URL}/wholesale/${s.slug}`, changeFrequency: "monthly" as const, priority: 0.6 })),
     ...multilingual("/about", "monthly", 0.5),

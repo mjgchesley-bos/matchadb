@@ -1,13 +1,16 @@
-// The "Matcha Hall of Fame": ten people who shaped matcha, in order of when they lived.
+// The "Matcha Hall of Fame": the people who shaped matcha, in order of when they lived (the last two entries are living founders).
 // Every fact below was checked against the sources listed for that person. Where the record rests on
 // tradition or the sources disagree, the text says so. Japanese names follow the usual order
 // (family name first).
 
-export type Era = "china" | "japan" | "west";
+export type Era = "china" | "japan" | "west" | "today";
+export const ERAS: Era[] = ["china", "japan", "west", "today"];
 
 export type Person = {
   slug: string;
   name: string;
+  banner: string; // short name for the banner in the rafters
+  bannerYears?: string; // shown on the banner when "years" is too long for it
   native?: string;
   years: string;
   era: Era;
@@ -21,6 +24,8 @@ export type Person = {
 export const PEOPLE: Person[] = [
   {
     slug: "lu-yu",
+    banner: "Lu Yu",
+    bannerYears: "733–804",
     name: "Lu Yu",
     native: "陸羽",
     years: "733–804",
@@ -37,6 +42,8 @@ export const PEOPLE: Person[] = [
   },
   {
     slug: "emperor-huizong",
+    banner: "Huizong",
+    bannerYears: "1082–1135",
     name: "Emperor Huizong of Song",
     native: "宋徽宗",
     years: "1082–1135",
@@ -52,6 +59,8 @@ export const PEOPLE: Person[] = [
   },
   {
     slug: "eisai",
+    banner: "Eisai",
+    bannerYears: "1141–1215",
     name: "Eisai",
     native: "栄西",
     years: "1141–1215",
@@ -71,6 +80,7 @@ export const PEOPLE: Person[] = [
   },
   {
     slug: "myoe",
+    banner: "Myōe",
     name: "Myōe",
     native: "明恵",
     years: "1173–1232",
@@ -90,6 +100,7 @@ export const PEOPLE: Person[] = [
   },
   {
     slug: "murata-juko",
+    banner: "Jukō",
     name: "Murata Jukō",
     native: "村田珠光",
     years: "1423–1502",
@@ -106,6 +117,7 @@ export const PEOPLE: Person[] = [
   },
   {
     slug: "takeno-joo",
+    banner: "Jōō",
     name: "Takeno Jōō",
     native: "武野紹鷗",
     years: "1502–1555",
@@ -121,6 +133,7 @@ export const PEOPLE: Person[] = [
   },
   {
     slug: "sen-no-rikyu",
+    banner: "Rikyū",
     name: "Sen no Rikyū",
     native: "千利休",
     years: "1522–1591",
@@ -137,6 +150,7 @@ export const PEOPLE: Person[] = [
   },
   {
     slug: "okakura-kakuzo",
+    banner: "Okakura",
     name: "Okakura Kakuzō",
     native: "岡倉覚三",
     years: "1863–1913",
@@ -152,6 +166,8 @@ export const PEOPLE: Person[] = [
   },
   {
     slug: "sosei-shizuye-matsumoto",
+    banner: "Matsumoto",
+    bannerYears: "1951",
     name: "Sosei Shizuye Matsumoto",
     years: "active from 1951",
     era: "west",
@@ -170,6 +186,8 @@ export const PEOPLE: Person[] = [
   },
   {
     slug: "sen-genshitsu",
+    banner: "Genshitsu",
+    bannerYears: "1923–2025",
     name: "Sen Genshitsu (Sen Sōshitsu XV)",
     native: "千玄室",
     years: "1923–2025",
@@ -187,4 +205,47 @@ export const PEOPLE: Person[] = [
       { label: "AP obituary, via The Week", url: "https://www.theweek.in/wire-updates/international/2025/08/14/fes32-japan-obit-sen.html" },
     ],
   },
+  {
+    slug: "andrew-weil-andre-fasciola",
+    name: "Andrew Weil & André Fasciola",
+    banner: "Weil & Fasciola",
+    bannerYears: "2017",
+    years: "Matcha Kari, from 2017",
+    era: "today",
+    title: "The founders of Matcha.com",
+    bio: "Dr. Andrew Weil is a physician and botanist (A.B. in botany from Harvard, 1964; M.D. from Harvard Medical School, 1968) who says he first learned about Japanese tea while living with families in Tokyo and Kobe in 1959. With his longtime friend André Fasciola, now the chief executive, he founded Matcha Kari, the company behind Matcha.com. It opened quietly in early 2017, and Weil announced himself as a founder in January 2019.",
+    contributions: [
+      "Founded Matcha Kari, which sells Japanese matcha straight to drinkers at Matcha.com",
+      "Weil is the author of 15 books and the founder of the Andrew Weil Center for Integrative Medicine at the University of Arizona; his name brought matcha to readers who knew him from that work",
+      "Fasciola, who has trained in Aikido for more than 25 years, came to matcha through Japanese culture and runs the company",
+      "The company says it works directly with tea-farming families in regions including Uji, Wazuka and Kawane, and publishes how it tests its tea",
+    ],
+    note: "These details come from the company's own pages and its 2019 announcement. Both founders are living. The entry is about their part in matcha's story and is not a rating of the company's products.",
+    sources: [
+      { label: "Matcha.com: Story", url: "https://matcha.com/pages/our-story" },
+      { label: "World Tea News, May 20, 2019", url: "https://www.worldteanews.com/Features/dr-andrew-weil-revealed-himself-co-founder-matchakari" },
+    ],
+  },
+  {
+    slug: "max-graham-fortgang",
+    name: "Max & Graham Fortgang",
+    banner: "Fortgang",
+    bannerYears: "2014",
+    years: "MatchaBar, from 2014",
+    era: "today",
+    title: "Opened a café built around matcha in Brooklyn",
+    bio: "Brothers Max and Graham Fortgang came across matcha by chance in a New York tea shop while looking for something other than coffee and energy drinks. In 2014 they opened MatchaBar in Williamsburg, Brooklyn, which the company describes as America's first matcha café.",
+    contributions: [
+      "Opened MatchaBar in Williamsburg, Brooklyn, in 2014, and later a café in Los Angeles",
+      "Put bottled matcha on Whole Foods Market shelves, first in three New York-area stores and then nationwide",
+      "Buy from a family farm in Nishio, Japan, and travel there each year for the spring harvest, according to Whole Foods Market's 2018 profile",
+    ],
+    note: "“America's first matcha café” is the company's own description. We could not check it independently.",
+    sources: [
+      { label: "MatchaBar: About us", url: "https://www.matchabar.co/pages/about-us" },
+      { label: "Whole Foods Market, January 3, 2018", url: "https://www.wholefoodsmarket.com/tips-and-ideas/archive/how-matchabar-reinvigorating-livelihoods-and-energy-levels" },
+    ],
+  },
 ];
+
+export const personBySlug = (slug: string) => PEOPLE.find((p) => p.slug === slug);

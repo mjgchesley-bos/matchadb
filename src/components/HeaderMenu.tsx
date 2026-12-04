@@ -8,13 +8,13 @@ import type { Key } from "@/i18n/dictionaries";
 // The three-dots menu in the site header (like the one in Chrome): secondary
 // destinations that don't need a permanent button in the bar.
 const ITEMS: { href: string; label: Key; note: Key }[] = [
+  { href: "/cultivars", label: "c.menu.cultivars.label", note: "c.menu.cultivars.note" },
   { href: "/map", label: "c.menu.map.label", note: "c.menu.map.note" },
+  { href: "/producers", label: "c.menu.producers.label", note: "c.menu.producers.note" },
   { href: "/hall-of-fame", label: "c.menu.hof.label", note: "c.menu.hof.note" },
-  { href: "/research", label: "c.menu.research.label", note: "c.menu.research.note" },
   { href: "/news", label: "c.menu.news.label", note: "c.menu.news.note" },
   { href: "/events", label: "c.menu.events.label", note: "c.menu.events.note" },
-  { href: "/producers", label: "c.menu.producers.label", note: "c.menu.producers.note" },
-  { href: "/cultivars", label: "c.menu.cultivars.label", note: "c.menu.cultivars.note" },
+  { href: "/research", label: "c.menu.research.label", note: "c.menu.research.note" },
 ];
 
 export function HeaderMenu() {
