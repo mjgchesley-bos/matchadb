@@ -33,6 +33,17 @@ export async function getOwnerData(cafeId: string): Promise<OwnerData | null> {
   }
 }
 
+// The wholesalers a café's owner says it buys its matcha from (supabase/supplier_requests.sql). Empty until that has been run.
+export async function getCafeSuppliers(cafeId: string): Promise<string[]> {
+  if (cafeId === DEMO_CAFE_ID) return [];
+  try {
+    const { data, error } = await supabaseAnon().from("cafe_suppliers").select("slug").eq("cafe_id", cafeId).order("created_at");
+    return error ? [] : (data as { slug: string }[]).map((r) => r.slug);
+  } catch {
+    return [];
+  }
+}
+
 // How long the public page of a café that has an owner may be served from cache. Hosting keeps a cached page for as long as the page says
 // (a day for ordinary café pages) and cannot be told to drop it early, so an owner's edits used to take up to a day to show.
 // One cached read with a short lifetime lowers the whole page's lifetime to match; only pages with an owner pay for the extra renders.

@@ -22,7 +22,8 @@ import { getCafeProfile, getCafeExtras, isTakeHome } from "@/lib/cafe-profiles";
 import { MiniMap } from "@/components/MiniMap";
 import { DrinkIcon } from "@/components/DrinkIcon";
 import { OwnerCafeSections } from "@/components/OwnerCafeSections";
-import { cafeHasOwner, getOwnerData, ownedPageFreshness } from "@/lib/cafe-owner-page-server";
+import { cafeHasOwner, getCafeSuppliers, getOwnerData, ownedPageFreshness } from "@/lib/cafe-owner-page-server";
+import { supplierBySlug } from "@/lib/suppliers";
 import { accentStyle, cafeMediaUrl, DAYS } from "@/lib/cafe-owner-page";
 import { SocialIcons } from "@/components/SocialIcons";
 import { formatHours } from "@/lib/hours-format";
@@ -120,6 +121,8 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   const profile = getCafeProfile(c.id);
   const owner = await getOwnerData(c.id);  // set when the verified owner has customised the page
   const claimed = !!owner || (await cafeHasOwner(c.id));  // an account already owns this café: no "claim" prompt
+  // "Matcha supplied by": only a café's own account can name its wholesalers
+  const suppliedBy = claimed ? (await getCafeSuppliers(c.id)).flatMap((x) => { const w = supplierBySlug(x); return w ? [w] : []; }) : [];
   if (claimed) await ownedPageFreshness(c.id);  // an owner edits this page: keep its cached copy for minutes, not a day
   const link = "text-matcha hover:text-forest underline";
   // The café's other pages and handles (Instagram, Yelp, TikTok...): every source host that is not its own website.
@@ -290,6 +293,14 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
                     {owner.page.public_email}
                   </a>
                 )}
+              </p>
+            )}
+            {suppliedBy.length > 0 && (
+              <p className="mt-6 flex flex-wrap items-center gap-x-2 gap-y-2 rounded-md border border-line bg-paper-raised px-4 py-3 text-sm text-ink-muted">
+                <span className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Matcha supplied by</span>
+                {suppliedBy.map((w) => (
+                  <Link key={w.slug} href={`/wholesale/${w.slug}`} className="rounded-full border border-matcha bg-matcha-soft px-3 py-1 font-medium text-forest transition-colors hover:bg-matcha hover:text-paper">{w.name}</Link>
+                ))}
               </p>
             )}
             {hasAbout && (

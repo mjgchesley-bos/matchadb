@@ -1,6 +1,7 @@
 "use client";
 
 import { AboutCard } from "@/components/AboutCard";
+import { CafeSuppliersEditor } from "@/components/CafeSuppliers";
 import Link from "@/i18n/Link";
 import { useCallback, useContext, useEffect, useRef, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
@@ -539,6 +540,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
         <label className={lbl}>Tagline (one line under your name)<input maxLength={140} value={page.tagline ?? ""} onChange={(e) => set("tagline", e.target.value)} placeholder="Ceremonial matcha, made to order" className={input} /></label>
         <label className={`${lbl} mt-3`}>Your story (up to 2,500 characters)<textarea rows={6} maxLength={2500} value={page.bio ?? ""} onChange={(e) => set("bio", e.target.value)} className={input} /></label>
         <label className={`${lbl} mt-3`}>The matcha you use: farm, region, grade (optional)<textarea rows={3} maxLength={800} value={page.matcha_info ?? ""} onChange={(e) => set("matcha_info", e.target.value)} placeholder="Ceremonial grade from Uji, Kyoto, whisked to order" className={input} /></label>
+        <CafeSuppliersEditor cafeId={cafe.id} />
         <p className={`${lbl} mt-4`}>Colour theme</p>
         <div className="mt-1 flex flex-wrap gap-2" role="radiogroup" aria-label="Colour theme">
           {(Object.keys(ACCENTS) as AccentKey[]).map((k) => (

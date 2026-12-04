@@ -112,7 +112,7 @@ export function SupplierPageEditor() {
     for (const [k, v] of Object.entries(page.links)) if (v && v.trim()) links[k] = v.trim();
     const row = {
       slug: sup.slug, tagline: clean(page.tagline), bio: clean(page.bio), minimum_order: clean(page.minimum_order), samples: clean(page.samples), shipping: clean(page.shipping),
-      certifications: clean(page.certifications), private_label: clean(page.private_label), pricing: clean(page.pricing), customers: clean(page.customers),
+      certifications: clean(page.certifications), private_label: clean(page.private_label), pricing: clean(page.pricing), customers: clean(page.customers), lead_time: clean(page.lead_time ?? null), availability: clean(page.availability ?? null),
       phone: clean(page.phone), public_email: clean(page.public_email), website_url: clean(page.website_url), order_url: clean(page.order_url), links,
     };
     const { error } = await supabase().from("supplier_pages").upsert(row, { onConflict: "slug" });

@@ -44,6 +44,8 @@ import { OwnerFreshness } from "@/components/OwnerFreshness";
 import { SupplierOwnerSections } from "@/components/SupplierOwnerSections";
 import { ClaimButton } from "@/components/ClaimButton";
 import { WholesaleMessageButton } from "@/components/WholesaleMessageButton";
+import { ShortlistButton, WholesaleShortlistTray } from "@/components/WholesaleShortlist";
+import { ServedAt } from "@/components/CafeSuppliers";
 import { Fragment } from "react";
 import { SUPPLIER_SECTIONS, sectionOrder, type SupplierSection } from "@/lib/section-order";
 import { WholesaleOffer } from "@/components/WholesaleOffer";
@@ -141,6 +143,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
           >
             {t("ws.slug.visit", { name: s.name })}
           </a>
+          {s.slug !== DEMO_SUPPLIER_SLUG && <ShortlistButton slug={s.slug} name={s.name} className="px-5 py-2.5" />}
           {!hasOwner && s.slug !== DEMO_SUPPLIER_SLUG && <OwnerFreshness kind="supplier" id={s.slug} />}
           {!hasOwner && s.slug !== DEMO_SUPPLIER_SLUG && <ClaimButton kind="wholesale" id={s.slug} name={s.name} className="bg-paper-raised px-5 py-2.5" />}
           {(s.links ?? []).map((l) => (
@@ -282,6 +285,9 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
         };
         return sectionOrder(owner?.page.section_order, SUPPLIER_SECTIONS).map((k) => <Fragment key={k}>{cards[k]}</Fragment>);
       })()}
+
+      {s.slug !== DEMO_SUPPLIER_SLUG && <ServedAt slug={s.slug} name={s.name} />}
+      {s.slug !== DEMO_SUPPLIER_SLUG && <WholesaleShortlistTray />}
 
       <section className="mt-6 rounded-sm border border-dashed border-line-strong px-5 py-4 text-sm text-ink-muted leading-relaxed">
         <p>

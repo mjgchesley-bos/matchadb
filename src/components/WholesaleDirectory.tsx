@@ -6,6 +6,7 @@ import { BrandLogo } from "@/components/product-cards";
 import { useLang, useT, useTV } from "@/i18n/client";
 import { INTL_LANG } from "@/i18n/config";
 import { HOW_LABELS, type Serves, type SupplierView } from "@/lib/suppliers";
+import { ShortlistButton, WholesaleShortlistTray } from "@/components/WholesaleShortlist";
 
 // The wholesale directory, built around what a café owner asks first (2026-12-01 redesign): can they ship to me, do they have the grade I
 // pour, where is it grown, and can I start small (samples, a low minimum, prices I can see). The old "program type" row (bulk / cafés /
@@ -264,6 +265,7 @@ export function WholesaleDirectory({ suppliers, regionOrder }: { suppliers: Supp
                 <Link href={`/wholesale/${s.slug}`} className="inline-flex items-center rounded-full bg-matcha px-4 py-2 text-sm font-medium text-paper transition-colors hover:bg-forest">
                   {t("c.ws.profile")}
                 </Link>
+                <ShortlistButton slug={s.slug} name={s.name} />
                 <a href={s.url} target="_blank" rel="noopener noreferrer" className="text-sm text-matcha underline hover:text-forest">
                   {t("c.ws.page")}
                   <span className="sr-only">{t("c.ws.pageSr", { name: s.name })}</span>
@@ -285,6 +287,7 @@ export function WholesaleDirectory({ suppliers, regionOrder }: { suppliers: Supp
         </p>
       )}
       <p className="mt-6 text-xs text-ink-faint">{t("c.ws.f.note")}</p>
+      <WholesaleShortlistTray />
     </div>
   );
 }

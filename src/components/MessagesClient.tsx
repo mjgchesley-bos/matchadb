@@ -6,6 +6,7 @@ import { useSearchParams } from "next/navigation";
 import { Avatar } from "@/components/Avatar";
 import { useAuth } from "@/components/AuthProvider";
 import { MessageSettings } from "@/components/MessageSettings";
+import { ClaimInbox } from "@/components/ClaimInbox";
 import { supabase } from "@/lib/supabase";
 import { useT } from "@/i18n/client";
 
@@ -19,7 +20,9 @@ const ERRORS = ["length", "no_such_member", "blocked", "closed", "rate", "sign_i
 export function MessagesClient() {
   const t = useT();
   const { user, ready, signIn } = useAuth();
-  const withName = useSearchParams().get("with") ?? "";
+  const search = useSearchParams();
+  const withName = search.get("with") ?? "";
+  const claim = search.get("claim") ?? "";   // from a wholesaler's "View request" email: a listing with requests waiting
   const [convos, setConvos] = useState<Convo[] | null>(null);
   const [msgs, setMsgs] = useState<Msg[]>([]);
   const [text, setText] = useState("");
@@ -75,6 +78,7 @@ export function MessagesClient() {
   }, [handle, username]);
 
   if (!ready) return null;
+  if (!user && claim) return <ClaimInbox slug={claim} onOwned={() => {}} />;
   if (!user) {
     return (
       <div className="mt-6">
@@ -113,6 +117,7 @@ export function MessagesClient() {
 
   return (
     <>
+    {claim && <ClaimInbox slug={claim} onOwned={() => void loadInbox()} />}
     <div className="mt-6 grid grid-cols-1 gap-6 md:grid-cols-[17rem_1fr]">
       <aside>
         {convos && convos.length === 0 && <p className="text-sm text-ink-muted">{t("c.msg.none")}</p>}

@@ -120,15 +120,29 @@ def supplier(s):
             full = urllib.parse.urljoin(u, href).split("#")[0]
             if registrable(host_of(full)) == site and re.search(r"contact|wholesale|inquir|enquir|trade|b2b|お問|問い合わせ|卸", urllib.parse.unquote(full) + " " + label, re.I): queue.append(full)
     company = re.findall(r"\(([^)]*)\)", s.get("hq") or "")
+    own = []          # addresses that are the business's own, for the request email (see trade_address)
     for m in mails:
         d = registrable(m.split("@")[1])
         if set(d.split(".")[:-1]) & PLATFORM: continue                        # a platform's own address, not the business's
         if usable(d) and d != site and not resembles(d, s["name"], *company): continue   # somebody else's company (web designer, agency)
         rows.append(("email", digest(m)))
+        own.append(m)
         if usable(d): rows.append(("domain", d))
     out = [{"kind": "wholesaler", "key": s["slug"], "type": t, "value": v, "source": "auto"} for t, v in dict.fromkeys(rows)]
     # a site only partly read today must not cost it addresses found earlier
-    return out, read == len(seen)
+    return out, read == len(seen), trade_address(own)
+
+# The one address a café's request is announced to: the most trade-like of the addresses the wholesaler shows on its own site.
+# Personal-looking mailboxes are passed over when a role address exists; "no-reply" and privacy/legal/press mailboxes are never used.
+NEVER = re.compile(r"^(no-?reply|do-?not-?reply|privacy|legal|dpo|gdpr|abuse|press|media|pr|careers?|jobs|hr|recruit\w*|billing|invoices?|accounts?|webmaster|postmaster)@")
+ROLES = ["wholesale", "b2b", "trade", "bulk", "sales", "business", "partner", "order", "info", "hello", "contact", "enquir", "inquir", "support", "office", "mail", "shop", "team"]
+def trade_address(mails):
+    ok = sorted(m for m in set(mails) if not NEVER.match(m) and len(m) <= 120)
+    if not ok: return None
+    def rank(m):
+        local = m.split("@")[0]
+        return next((i for i, w in enumerate(ROLES) if w in local), len(ROLES))
+    return min(ok, key=lambda m: (rank(m), len(m), m))
 
 # ------------------------------------------------------------------ database
 def env():
@@ -152,16 +166,22 @@ def main():
         api("POST", "business_contacts", [{"kind": "cafe_owner" if kind == "cafe" else "wholesaler", "key": key, "type": "email", "value": digest(mail), "source": "manual"}],
             "resolution=merge-duplicates,return=minimal")
         print("that address is now approved automatically for", key); return
+    if sys.argv[1:2] == ["contact"]:          # contact <wholesale slug> <email>: the address requests are announced to, set by hand
+        slug, mail = sys.argv[2:4]
+        api("POST", "supplier_contact_emails?on_conflict=slug", [{"slug": slug, "email": mail.strip().lower(), "source": "manual"}], "resolution=merge-duplicates,return=minimal")
+        print("requests for", slug, "are now announced to that address"); return
     cafes = cafe_rows()
     suppliers = json.load(open(ROOT / "data/suppliers.json", encoding="utf-8"))
     with cf.ThreadPoolExecutor(6) as pool:
         results = list(pool.map(supplier, suppliers))
-    wholesale = [r for rows, _ in results for r in rows]
-    complete = [s["slug"] for s, (_, ok) in zip(suppliers, results) if ok]
+    wholesale = [r for rows, _, _ in results for r in rows]
+    complete = [s["slug"] for s, (_, ok, _) in zip(suppliers, results) if ok]
+    trade = [{"slug": s["slug"], "email": m, "source": "auto"} for s, (_, _, m) in zip(suppliers, results) if m]
     rows = cafes + wholesale
     json.dump(rows, open("C:/temp/business_contacts.json", "w", encoding="utf-8"))
     print(f"cafés with a provable domain: {len({r['key'] for r in cafes}):,} | wholesalers: {len({r['key'] for r in wholesale})} of {len(suppliers)} "
-          f"({sum(r['type'] == 'domain' for r in wholesale)} domains, {sum(r['type'] == 'email' for r in wholesale)} published addresses)")
+          f"({sum(r['type'] == 'domain' for r in wholesale)} domains, {sum(r['type'] == 'email' for r in wholesale)} published addresses) | "
+          f"wholesalers with a trade address for request emails: {len(trade)}")
     if "apply" in sys.argv:
         # cafés are worked out from our own files, so they are replaced whole; a wholesaler is replaced only if all its pages were read
         api("DELETE", "business_contacts?source=eq.auto&kind=eq.cafe_owner", prefer="return=minimal")
@@ -169,6 +189,13 @@ def main():
         for i in range(0, len(rows), 2000):
             api("POST", "business_contacts?on_conflict=kind,key,type,value", rows[i:i + 2000], "resolution=ignore-duplicates,return=minimal")
         print(f"database updated: {len(rows):,} rows")
+        try:    # hand-set addresses are never replaced; the stop-emails switch and its link stay as they are
+            manual = {r["slug"] for r in json.loads(api("GET", "supplier_contact_emails?select=slug&source=eq.manual"))}
+            send = [r for r in trade if r["slug"] not in manual]
+            if send: api("POST", "supplier_contact_emails?on_conflict=slug", send, "resolution=merge-duplicates,return=minimal")
+            print(f"trade addresses stored: {len(send)}")
+        except urllib.error.HTTPError as e:
+            print("trade addresses not stored (run supabase/supplier_requests.sql first):", e.code)
 
 if __name__ == "__main__":
     main()

@@ -14,6 +14,8 @@ export type SupplierPage = {
   private_label: string | null;
   pricing: string | null;
   customers: string | null;
+  lead_time?: string | null;       // added 2026-12-03 (supabase/supplier_requests.sql)
+  availability?: string | null;
   phone: string | null;
   public_email: string | null;
   website_url: string | null;
@@ -42,6 +44,8 @@ export const SUPPLIER_TERMS: { key: keyof SupplierPage; label: string; hint: str
   { key: "minimum_order", label: "Minimum order", hint: "e.g. 1 kg per grade, 5 kg per order" },
   { key: "pricing", label: "Pricing", hint: "e.g. published per kg; volume quotes on request" },
   { key: "samples", label: "Samples", hint: "e.g. paid 30 g tasting kits, shipping included" },
+  { key: "lead_time", label: "Lead time", hint: "e.g. ships within 3 business days; 4 weeks for private label" },
+  { key: "availability", label: "Availability", hint: "e.g. all grades in stock; 2026 first harvest from June" },
   { key: "shipping", label: "Shipping", hint: "e.g. ships worldwide from Tokyo by DHL or FedEx" },
   { key: "certifications", label: "Certifications and documents", hint: "e.g. JAS organic, certificate of analysis on request" },
   { key: "private_label", label: "Private label / OEM", hint: "e.g. your brand on cans from 100 units" },
