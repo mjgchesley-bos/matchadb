@@ -84,11 +84,11 @@ export function PersonMap({ places, allLabel, label }: { places: PersonPlace[]; 
   }, [places]);
 
   const chip = (on: boolean) =>
-    `rounded-full border px-3.5 py-1.5 text-sm font-medium transition-colors ${on ? "border-matcha bg-matcha text-paper" : "border-line-strong bg-paper text-ink-muted hover:border-matcha hover:text-forest"}`;
+    `rounded-full border px-3 py-1 text-sm font-medium transition-colors ${on ? "border-matcha bg-matcha text-paper" : "border-line-strong bg-paper text-ink-muted hover:border-matcha hover:text-forest"}`;
   return (
     <div>
       {views.length > 1 && (
-        <div className="mb-3 flex flex-wrap gap-2" role="group" aria-label={label}>
+        <div className="mb-2.5 flex flex-wrap gap-2" role="group" aria-label={label}>
           {views.map((v) => (
             <button key={v} type="button" aria-pressed={view === v} onClick={() => show(v)} className={chip(view === v)}>
               {v}
@@ -99,24 +99,25 @@ export function PersonMap({ places, allLabel, label }: { places: PersonPlace[]; 
           </button>
         </div>
       )}
-      <div className="grid gap-4 lg:grid-cols-[1.35fr_1fr]">
-        <div ref={box} role="region" aria-label={label} className="h-72 w-full overflow-hidden rounded-sm border border-line bg-matcha-soft sm:h-96 lg:h-full lg:min-h-[26rem]" />
-        <ol className="flex flex-col gap-2">
+      <div className="flex flex-col gap-3">
+        <div ref={box} role="region" aria-label={label} className="h-64 w-full overflow-hidden rounded-sm border border-line bg-matcha-soft sm:h-80" />
+        <ol className="grid gap-2 sm:grid-cols-2">
           {places.map((p, i) => (
             <li key={p.name}>
               <button
                 type="button"
                 onClick={() => pick(i)}
                 aria-pressed={picked === i}
-                className={`flex w-full items-start gap-3 rounded-md border px-3 py-2.5 text-left transition-colors ${picked === i ? "border-matcha bg-matcha-soft" : "border-line bg-paper hover:border-matcha"}`}
+                className={`flex h-full w-full items-start gap-2.5 rounded-md border px-2.5 py-2 text-left transition-colors ${picked === i ? "border-matcha bg-matcha-soft" : "border-line bg-paper hover:border-matcha"}`}
               >
                 <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[linear-gradient(160deg,#c9a56a,#7a5a2c)] text-xs font-bold text-[#fff8e6]" aria-hidden="true">
                   {i + 1}
                 </span>
                 <span className="min-w-0">
-                  <span className="block font-medium text-ink">{p.name}</span>
-                  <span className="block font-mono text-[0.68rem] uppercase tracking-[0.12em] text-forest">{p.tag}</span>
-                  <span className="mt-0.5 block text-sm leading-snug text-ink-muted">{p.text}</span>
+                  <span className="block text-sm font-medium text-ink">
+                    {p.name} <span className="font-mono text-[0.65rem] font-normal uppercase tracking-[0.1em] text-forest">· {p.tag}</span>
+                  </span>
+                  <span className="mt-0.5 block text-xs leading-snug text-ink-muted">{p.text}</span>
                 </span>
               </button>
             </li>
