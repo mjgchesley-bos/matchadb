@@ -189,14 +189,14 @@ export default async function RootLayout({
                 <Link href="/cafes/in" className="hover:text-ink-muted transition-colors">{t("footer.places")}</Link>
                 <Link href="/guides" className="hover:text-ink-muted transition-colors">{t("footer.guides")}</Link>
                 <Link href="/wholesale" className="hover:text-ink-muted transition-colors">{t("footer.wholesale")}</Link>
-                <Link href="/producers" className="hover:text-ink-muted transition-colors">Producers</Link>
+                <Link href="/producers" className="hover:text-ink-muted transition-colors">{t("footer.producers")}</Link>
                 <Link href="/cultivars" className="hover:text-ink-muted transition-colors">{t("footer.cultivars")}</Link>
                 <Link href="/compare" className="hover:text-ink-muted transition-colors">{t("footer.compare")}</Link>
                 <Link href="/regions" className="hover:text-ink-muted transition-colors">{t("footer.regions")}</Link>
                 <Link href="/research" className="hover:text-ink-muted transition-colors">{t("footer.research")}</Link>
                 <Link href="/about" className="hover:text-ink-muted transition-colors">{t("footer.about")}</Link>
                 <Link href="/contact" className="hover:text-ink-muted transition-colors">{t("footer.contact")}</Link>
-                <Link href="/badge" className="hover:text-ink-muted transition-colors">Badge</Link>
+                <Link href="/badge" className="hover:text-ink-muted transition-colors">{t("footer.badge")}</Link>
                 <Link href="/privacy" className="hover:text-ink-muted transition-colors">{t("footer.privacy")}</Link>
                 <Link href="/terms" className="hover:text-ink-muted transition-colors">{t("footer.terms")}</Link>
                 {SOCIAL_PROFILES.map((p) => (

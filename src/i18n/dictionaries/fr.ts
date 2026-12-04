@@ -76,6 +76,8 @@ export const fr: Partial<Record<Key, string>> = {
   "footer.cultivars": "Cultivars",
   "footer.compare": "Comparer",
   "footer.regions": "Régions",
+  "footer.producers": "Producteurs",
+  "footer.badge": "Badge",
   "footer.research": "Recherche",
   "footer.about": "À propos",
   "footer.contact": "Contact",

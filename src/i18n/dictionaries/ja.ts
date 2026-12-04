@@ -77,6 +77,8 @@ export const ja: Partial<Record<Key, string>> = {
   "footer.cultivars": "品種",
   "footer.compare": "比較",
   "footer.regions": "産地",
+  "footer.producers": "生産者",
+  "footer.badge": "バッジ",
   "footer.research": "研究",
   "footer.about": "MatchaDBについて",
   "footer.contact": "お問い合わせ",

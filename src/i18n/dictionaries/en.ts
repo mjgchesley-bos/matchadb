@@ -111,6 +111,8 @@ export const en = {
   "footer.cultivars": "Cultivars",
   "footer.compare": "Compare",
   "footer.regions": "Regions",
+  "footer.producers": "Producers",
+  "footer.badge": "Badge",
   "footer.research": "Research",
   "footer.about": "About",
   "footer.contact": "Contact",

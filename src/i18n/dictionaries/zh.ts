@@ -76,6 +76,8 @@ export const zh: Partial<Record<Key, string>> = {
   "footer.cultivars": "品种",
   "footer.compare": "对比",
   "footer.regions": "产区",
+  "footer.producers": "生产者",
+  "footer.badge": "徽章",
   "footer.research": "研究",
   "footer.about": "关于",
   "footer.contact": "联系我们",

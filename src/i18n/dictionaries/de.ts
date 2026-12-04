@@ -76,6 +76,8 @@ export const de: Partial<Record<Key, string>> = {
   "footer.cultivars": "Sorten",
   "footer.compare": "Vergleichen",
   "footer.regions": "Regionen",
+  "footer.producers": "Erzeuger",
+  "footer.badge": "Badge",
   "footer.research": "Forschung",
   "footer.about": "Über uns",
   "footer.contact": "Kontakt",

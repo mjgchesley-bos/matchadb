@@ -103,6 +103,13 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   return { title, description, alternates, openGraph: { title, description, url: alternates.canonical }, ...(c.id === DEMO_CAFE_ID ? { robots: { index: false, follow: false } } : {}) };
 }
 
+// What a saved menu quote looks like once shortened for the page; used to show the same lines only once.
+function evKey(e: { s: string[]; st?: number }): string {
+  if (e.st === 1) return e.s.join("|");
+  const lines = menuLines(e.s);
+  return lines.length ? JSON.stringify(lines) : e.s.slice(0, 2).join("|");
+}
+
 export default async function CafePage({ params }: { params: Promise<Params> }) {
   const { lang: rawLang, slug } = await params;
   if (!isLocale(rawLang)) notFound();
@@ -441,7 +448,8 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
             )}
             {!(profile?.menu && profile.menu.length > 0) && c.ev.length > 0 && (<ul className="mt-4 flex flex-col gap-3">
               {/* two pages of one site often carry the same words (its navigation); the same quote is shown once */}
-              {c.ev.filter((e, i, all) => all.findIndex((x) => x.s.join("|") === e.s.join("|")) === i).map((e) => (
+              {/* compared as shown: two different saved quotes can shorten to the same lines (seen on Japanese pages, 2026-12-04) */}
+              {c.ev.filter((e, i, all) => all.findIndex((x) => evKey(x) === evKey(e)) === i).map((e) => (
                 <li key={e.u} className="max-w-2xl rounded-[10px] border border-line bg-paper-raised px-4 py-3">
                   {(() => {
                     // Short form: the item and its price when both can be read with certainty, else only the few words around "matcha".

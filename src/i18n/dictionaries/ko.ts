@@ -76,6 +76,8 @@ export const ko: Partial<Record<Key, string>> = {
   "footer.cultivars": "품종",
   "footer.compare": "비교",
   "footer.regions": "산지",
+  "footer.producers": "생산자",
+  "footer.badge": "배지",
   "footer.research": "연구",
   "footer.about": "소개",
   "footer.contact": "문의",
