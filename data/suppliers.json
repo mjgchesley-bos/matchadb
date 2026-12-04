@@ -6006,5 +6006,461 @@
       }
     ],
     "verified": "2026-11-30"
+  },
+  {
+    "slug": "au-matcha",
+    "name": "AU Matcha",
+    "website": "https://aumatcha.com.au",
+    "url": "https://aumatcha.com.au/pages/matcha-wholesale-australia",
+    "brands": [],
+    "tags": [
+      "cafe",
+      "bulk",
+      "ingredient"
+    ],
+    "how": [
+      "form"
+    ],
+    "serves": [
+      "au"
+    ],
+    "summary": "Melbourne supplier of Japanese matcha to cafés, restaurants, bakeries and food manufacturers across Australia, with stock kept in local cold storage.",
+    "facts": [
+      "Says it buys directly from tea farmers in Uji (Kyoto), Shizuoka and Kagoshima",
+      "Holds stock in a 0°C cold-storage facility in Melbourne and dispatches Australia-wide, typically within 5 business days",
+      "Direct wholesale pricing starts from a combined 10 kg order; grades can be mixed to reach it",
+      "Lists more than 30 matcha varieties, including single-cultivar Saemidori, Tsuyuhikari and Okumidori",
+      "Offers samples before a wholesale order"
+    ],
+    "hq": "Melbourne, Australia",
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://aumatcha.com.au/pages/matcha-wholesale-australia"
+      }
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "slug": "azencha",
+    "name": "AzenCha",
+    "website": "https://azencha.com",
+    "url": "https://azencha.com/",
+    "brands": [],
+    "tags": [
+      "bulk",
+      "private-label",
+      "ingredient"
+    ],
+    "how": [
+      "form",
+      "email"
+    ],
+    "serves": [
+      "intl"
+    ],
+    "summary": "Matcha manufacturer in Hue, Vietnam, selling bulk matcha and private-label (OEM) production to brands, cafés and distributors.",
+    "facts": [
+      "Describes itself as a manufacturer sourcing leaves from tea estates in Vietnam and Japan",
+      "Bulk supply in 20 kg cartons, and private label down to retail-ready 30 g tins",
+      "Offers custom packaging and design for private-label brands",
+      "Says certificates and analysis documents can be downloaded, and a free sample can be requested"
+    ],
+    "hq": "Hue, Vietnam",
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://azencha.com/"
+      },
+      {
+        "label": "Contact page",
+        "url": "https://azencha.com/contact"
+      }
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "slug": "dolce-superfoods",
+    "name": "Dolce Superfoods",
+    "website": "https://dolcesuperfoods.com",
+    "url": "https://dolcesuperfoods.com/pages/wholesale",
+    "brands": [],
+    "tags": [
+      "cafe",
+      "retail",
+      "bulk",
+      "private-label"
+    ],
+    "how": [
+      "portal"
+    ],
+    "summary": "Organic superfood supplier whose range includes ceremonial matcha, with a wholesale membership for cafés, retailers, supplement and wellness businesses.",
+    "facts": [
+      "Wholesale members get 10% off and bulk sizing, for qualified businesses",
+      "Describes the program as for supplements, cafés, retailers and wellness businesses",
+      "Also offers private label (from 100 units), co-manufacturing and fulfilment",
+      "Matcha is one line among many (cacao, coconut, mushroom and other powders)"
+    ],
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://dolcesuperfoods.com/pages/wholesale"
+      },
+      {
+        "label": "Private label page",
+        "url": "https://dolcesuperfoods.com/pages/private-label"
+      }
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "slug": "genuine-tea",
+    "name": "Genuine Tea",
+    "website": "https://www.genuinetea.ca",
+    "url": "https://www.genuinetea.ca/pages/wholesale",
+    "brands": [],
+    "tags": [
+      "cafe",
+      "retail",
+      "bulk",
+      "private-label"
+    ],
+    "how": [
+      "form"
+    ],
+    "serves": [
+      "ca"
+    ],
+    "summary": "Canadian organic tea company with wholesale tea and matcha programs for cafés, restaurants, offices and hotels.",
+    "facts": [
+      "Describes wholesale tea and matcha programs for cafés, restaurants, offices and hotels",
+      "Range includes ceremonial Japanese matcha, microground teas, chai, herbal blends and bulk tea",
+      "Businesses apply for a wholesale account on the page",
+      "Has a separate private-label page"
+    ],
+    "hq": "Canada",
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://www.genuinetea.ca/pages/wholesale"
+      },
+      {
+        "label": "Private label page",
+        "url": "https://www.genuinetea.ca/pages/private-label"
+      }
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "slug": "kokoro-life",
+    "name": "Kokoro Life",
+    "website": "https://kokorolife.co",
+    "url": "https://kokorolife.co/pages/wholesale",
+    "brands": [],
+    "tags": [
+      "cafe"
+    ],
+    "how": [
+      "portal"
+    ],
+    "serves": [
+      "us"
+    ],
+    "summary": "Monterrey-based matcha company with a wholesale program for cafés, holding stock in the US and Mexico.",
+    "facts": [
+      "Says its Japanese matcha has come from the same producers since 2017",
+      "Businesses register and, once approved, see wholesale prices on the site",
+      "States it keeps stock in the US and Mexico, so orders arrive in days",
+      "Offers a sample set for cafés and partner prices on whisks, bowls and other accessories"
+    ],
+    "hq": "Monterrey, Mexico",
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://kokorolife.co/pages/wholesale"
+      },
+      {
+        "label": "Wholesale for cafés",
+        "url": "https://kokorolife.co/collections/wholesale-for-cafes"
+      }
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "slug": "matcha-wholesale-uk",
+    "name": "Matcha Wholesale",
+    "website": "https://matchawholesale.co.uk",
+    "url": "https://matchawholesale.co.uk/",
+    "brands": [],
+    "tags": [
+      "cafe",
+      "retail",
+      "bulk",
+      "private-label"
+    ],
+    "how": [
+      "online",
+      "portal"
+    ],
+    "summary": "UK wholesaler of Japanese matcha and hojicha for cafés, bubble tea shops, bakeries and food service, shipping from UK stock.",
+    "facts": [
+      "Says every batch comes from one fifth-generation family farm in Shizuoka",
+      "Minimum wholesale order is 1 kg of matcha or 250 g of hojicha",
+      "Ceremonial and premium grades; culinary matcha and other teas are sourced to order",
+      "30 g samples are sold, with the cost returned as store credit",
+      "Private label is offered with a separate minimum",
+      "Matcha Wholesale Ltd, registered in England & Wales"
+    ],
+    "hq": "Aylesbury, England",
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://matchawholesale.co.uk/"
+      },
+      {
+        "label": "FAQ",
+        "url": "https://matchawholesale.co.uk/pages/faq"
+      }
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "slug": "nakai",
+    "name": "NAKAI",
+    "website": "https://nakaimatcha.com",
+    "url": "https://nakaimatcha.com/pages/wholesale",
+    "brands": [],
+    "tags": [
+      "cafe",
+      "bulk"
+    ],
+    "how": [
+      "online",
+      "form"
+    ],
+    "serves": [
+      "intl"
+    ],
+    "summary": "Kyoto matcha company supplying cafés and restaurants, with a published wholesale catalogue and a sample kit sent from Kyoto.",
+    "facts": [
+      "Wholesale powders are sold from 2 kg, teabags from one pack of 100, up to 20 kg online",
+      "A café sample kit is sent from Kyoto; its shipping fee is credited on a first order of $300 or more",
+      "Says it ships from Kyoto at one rate to 15 countries",
+      "First orders ship one to one and a half months after ordering, then monthly",
+      "Catalogue lists matcha, hojicha powder and teabags, organic and conventional"
+    ],
+    "hq": "Kyoto, Japan",
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://nakaimatcha.com/pages/wholesale"
+      },
+      {
+        "label": "Wholesale catalogue",
+        "url": "https://nakaimatcha.com/pages/wholesale-catalog"
+      }
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "slug": "rebel-bunny",
+    "name": "Rebel Bunny",
+    "website": "https://rebelbunny.com",
+    "url": "https://rebelbunny.com/partners",
+    "brands": [],
+    "tags": [
+      "cafe"
+    ],
+    "how": [
+      "form"
+    ],
+    "summary": "New York matcha brand with partner pricing for pop-ups, carts, cafés and hospitality groups.",
+    "facts": [
+      "Partner program is aimed at pop-ups, carts, cafés, hospitality groups and higher-volume operators",
+      "Says its team in Yame and Kagoshima sources tencha for single-estate lots directly from farmers, tea masters and mills",
+      "Says it runs its own cold chain"
+    ],
+    "hq": "New York City, USA",
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://rebelbunny.com/partners"
+      },
+      {
+        "label": "Sourcing page",
+        "url": "https://rebelbunny.com/sourcing"
+      }
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "slug": "ritual-matcha-co",
+    "name": "Ritual Matcha Co.",
+    "website": "https://ritualmatcha.ph",
+    "url": "https://ritualmatcha.ph/pages/wholesale",
+    "brands": [],
+    "tags": [
+      "cafe",
+      "retail",
+      "bulk",
+      "private-label"
+    ],
+    "how": [
+      "form"
+    ],
+    "serves": [
+      "sea"
+    ],
+    "summary": "Metro Manila matcha company supplying cafés and private-label brands in the Philippines with matcha and hojicha from Japan.",
+    "facts": [
+      "Minimum of 2 kg of matcha for wholesale pricing; smaller amounts for sampling and R&D on request",
+      "Says orders ship within 3 to 5 days from stock kept in freezers below -19°C",
+      "White labelling and custom packaging for bulk orders above 20 kg a month",
+      "Sells matcha and hojicha in unsweetened and sweetened versions",
+      "Says it works with more than 300 café locations and brands nationwide"
+    ],
+    "hq": "San Juan, Metro Manila, Philippines",
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://ritualmatcha.ph/pages/wholesale"
+      }
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "slug": "salmatcha",
+    "name": "Salmatcha",
+    "website": "https://salmatcha.com",
+    "url": "https://salmatcha.com/pages/wholesale",
+    "brands": [],
+    "tags": [
+      "cafe",
+      "bulk"
+    ],
+    "how": [
+      "form",
+      "email"
+    ],
+    "summary": "Sharjah-based matcha brand supplying cafés, hotels and restaurants in the Gulf with ceremonial matcha in bulk formats.",
+    "facts": [
+      "Says it supplies partners with ceremonial-grade, first-harvest matcha from single-origin Japanese farms, air-freighted to the Gulf",
+      "Formats: bulk powder, bags, tins and single-serve packets",
+      "Partner pricing is on request; says it replies within 24 hours with pricing, formats and samples",
+      "States delivery in 1 to 2 days within the UAE and 2 to 4 days in the Gulf states"
+    ],
+    "hq": "Sharjah, United Arab Emirates",
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://salmatcha.com/pages/wholesale"
+      }
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "slug": "shiro-matcha",
+    "name": "Shiro Matcha",
+    "website": "https://shiromatcha.com",
+    "url": "https://shiromatcha.com/pages/wholesale",
+    "brands": [],
+    "tags": [
+      "cafe"
+    ],
+    "how": [
+      "form",
+      "portal"
+    ],
+    "serves": [
+      "au"
+    ],
+    "summary": "Japanese-run matcha company in Australia supplying cafés with matcha from growers at the foot of Mt. Fuji.",
+    "facts": [
+      "Says it works directly with farmers at the foot of Mt. Fuji and manages its own logistics",
+      "Wholesale orders are placed through Ordermentum after an enquiry form",
+      "Lists JAS, HACCP and FSSC 22000 certification on its site",
+      "Ships Australia-wide"
+    ],
+    "hq": "Australia",
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://shiromatcha.com/pages/wholesale"
+      }
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "slug": "sokyo",
+    "name": "SOKYO",
+    "website": "https://sokyojapan.com",
+    "url": "https://sokyojapan.com/pages/wholesale",
+    "brands": [],
+    "tags": [
+      "cafe",
+      "retail",
+      "bulk",
+      "private-label"
+    ],
+    "how": [
+      "form"
+    ],
+    "serves": [
+      "intl"
+    ],
+    "summary": "Japan-based matcha seller offering bulk supply, wholesale of its own SOKYO packs and OEM, shipped by air or sea.",
+    "facts": [
+      "Wholesale range runs from entry-level to premium matcha, plus organic matcha and hojicha powder",
+      "Says its matcha is selected from regions across Japan",
+      "Offers bulk supply, resale of SOKYO-brand retail packs, and OEM (your own brand)",
+      "Ships by air or sea; enquiries go through the contact form"
+    ],
+    "hq": "Japan",
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://sokyojapan.com/pages/wholesale"
+      }
+    ],
+    "verified": "2026-12-03"
+  },
+  {
+    "slug": "tangmist-matcha",
+    "name": "TangMist Matcha",
+    "website": "https://tangmistmatcha.com",
+    "url": "https://tangmistmatcha.com/bulk-matcha-powder-supplier/",
+    "brands": [],
+    "tags": [
+      "cafe",
+      "bulk",
+      "private-label",
+      "ingredient"
+    ],
+    "how": [
+      "form"
+    ],
+    "serves": [
+      "intl"
+    ],
+    "summary": "Chinese-origin matcha supplier selling bulk and private-label matcha to cafés, food brands, supplement makers and distributors.",
+    "facts": [
+      "States its matcha is grown in China",
+      "Supplies cafés, beverage brands, food manufacturers, supplement brands, distributors and private-label programs",
+      "Says specifications, certificates of analysis and test reports are available for the selected product",
+      "Organic options offered for selected products; certification depends on product, batch and destination",
+      "Minimums for private label depend on the matcha, packaging and scope"
+    ],
+    "hq": "China",
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://tangmistmatcha.com/bulk-matcha-powder-supplier/"
+      },
+      {
+        "label": "Private label page",
+        "url": "https://tangmistmatcha.com/private-label-matcha/"
+      }
+    ],
+    "verified": "2026-12-03"
   }
 ]
