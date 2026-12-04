@@ -13,7 +13,7 @@ import { cityLabel, cityPath, citySlug, MIN_CAFES_FOR_CITY_PAGE, getPlaceIndex }
 import { DEMO_CAFE_ID } from "@/lib/demo-cafe-data";
 import { publishedPhone, visiblePhone } from "@/lib/blocked-phones";
 import { chainSiblings, getCafeBySlug, nearbyCafes, redirectedCafeSlug } from "@/lib/cafes";
-import { countryName, cafeSlug, directionsUrl, formatPlace } from "@/lib/cafe-types";
+import { countryName, cafeSlug, directionsUrl, formatPlace, japanPhone } from "@/lib/cafe-types";
 import { ClaimButton } from "@/components/ClaimButton";
 import { BusinessMessageButton } from "@/components/BusinessMessageButton";
 import { Fragment } from "react";
@@ -63,7 +63,7 @@ const hostOf = (u: string) => {
   }
 };
 // "Austin, TX" in the US, "Kyoto, Japan" elsewhere.
-const loc = (c: { city: string; state: string; cc?: string }, lang: Locale) => (!c.cc || c.cc === "US" ? [c.city, c.state] : [c.city, countryName(c.cc, lang)]).filter(Boolean).join(", ");
+const loc = (c: { city: string; state: string; cc?: string }, lang: Locale) => c.cc === "JP" && lang === "ja" ? c.city || countryName("JP", lang) : (!c.cc || c.cc === "US" ? [c.city, c.state] : [c.city, countryName(c.cc, lang)]).filter(Boolean).join(", ");
 
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const { lang: raw, slug } = await params;
@@ -92,6 +92,11 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
       title = `${c.name} メニュー・抹茶 | Matcha menu in ${c.city || "Japan"}`;
       description = `${c.name}の抹茶メニュー、住所、地図。${description}`;
     }
+  }
+  // People in Japan search "{店名} メニュー" (2026-12-04: most Japanese searches that reach the site are a shop's name, often with メニュー).
+  if (lang === "ja") {
+    title = `${c.name} メニュー・抹茶｜${loc(c, lang)}`;
+    description = `${c.name}の抹茶メニュー、住所、地図。${description}`;
   }
   const alternates = pageAlternates(lang, `/cafes/${cafeSlug(c)}`);
   return { title, description, alternates, openGraph: { title, description, url: alternates.canonical }, ...(c.id === DEMO_CAFE_ID ? { robots: { index: false, follow: false } } : {}) };
@@ -284,7 +289,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
                 {phone && (
                   <a href={`tel:${phone.replace(/[^\d+]/g, "")}`} className="inline-flex items-center gap-2 text-ink hover:text-matcha">
                     <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" className="text-matcha"><path d="M5 4h4l2 5-2.5 1.500a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" /></svg>
-                    {phone.replace(/^\+?1?[\s-]*(\d{3})[\s.-]*(\d{3})[\s.-]*(\d{4})$/, "($1) $2-$3")}
+                    {cc === "JP" && lang === "ja" ? japanPhone(phone) : phone.replace(/^\+?1?[\s-]*(\d{3})[\s.-]*(\d{3})[\s.-]*(\d{4})$/, "($1) $2-$3")}
                   </a>
                 )}
                 {owner?.page.public_email && (
@@ -406,7 +411,8 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               </ul>
             )}
             {!(profile?.menu && profile.menu.length > 0) && c.ev.length > 0 && (<ul className="mt-4 flex flex-col gap-3">
-              {c.ev.map((e) => (
+              {/* two pages of one site often carry the same words (its navigation); the same quote is shown once */}
+              {c.ev.filter((e, i, all) => all.findIndex((x) => x.s.join("|") === e.s.join("|")) === i).map((e) => (
                 <li key={e.u} className="max-w-2xl rounded-[10px] border border-line bg-paper-raised px-4 py-3">
                   {(() => {
                     // Short form: the item and its price when both can be read with certainty, else only the few words around "matcha".
@@ -423,7 +429,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
                     if (lines.length === 0)
                       return e.s.slice(0, 2).map((q) => (
                         <p key={q} className="text-sm text-ink leading-relaxed [&:not(:first-of-type)]:mt-2">
-                          &ldquo;&hellip;{bold(q.replace(/\s+/g, " "))}&hellip;&rdquo;
+                          &ldquo;&hellip;{bold(q.replace(/<!--|-->/g, " ").replace(/\s+/g, " ").trim())}&hellip;&rdquo;
                         </p>
                       ));
                     return (

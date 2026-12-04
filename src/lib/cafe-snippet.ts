@@ -52,7 +52,8 @@ export function menuLines(quotes: string[], max = 4): MenuLine[] {
     list.push(v);
   };
   for (const raw of quotes) {
-    const q = raw.replace(/\s+/g, " ").trim();
+    // leftovers of HTML comments in saved page text ("-->") are not part of any menu
+    const q = raw.replace(/<!--|-->/g, " ").replace(/\s+/g, " ").trim();
     let found = false;
     for (const m of q.matchAll(ITEM_ANY)) {
       const name = m[1].trim();

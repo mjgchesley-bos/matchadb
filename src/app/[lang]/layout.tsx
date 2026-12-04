@@ -15,6 +15,7 @@ import { AccountTypeWelcome } from "@/components/AccountTypeWelcome";
 import { OwnerHome } from "@/components/OwnerHome";
 import { SITE_URL, SITE_NAME, SOCIAL_PROFILES } from "@/lib/site";
 import { I18nProvider } from "@/i18n/client";
+import { LangSuggest } from "@/components/LangSuggest";
 import { LOCALES, LOCALE_NAMES, HTML_LANG, OG_LOCALE, isLocale, localePath, type Locale } from "@/i18n/config";
 import { getT, clientMessages } from "@/i18n/server";
 import { notFound } from "next/navigation";
@@ -176,6 +177,7 @@ export default async function RootLayout({
             </nav>
           </div>
         </header>
+        <LangSuggest lang={lang} />
         {children}
         <MobileTabBar labels={{ map: t("nav.cafes.short"), products: t("nav.search.short"), review: t("nav.review.short"), wholesale: t("nav.wholesale.short") }} />
         <footer className="border-t border-line bg-paper-raised mt-auto">

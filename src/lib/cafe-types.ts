@@ -178,12 +178,30 @@ export function parseCafeSlug(slug: string): { key: string; id: string } | null 
 // leaving out any part the address already contains.
 export function formatPlace(c: { address: string; city: string; state: string; zip: string; cc?: string }, lang: Locale = "en"): string {
   if (!c.cc || c.cc === "US") return [c.address, c.city, `${c.state} ${c.zip}`.trim()].filter(Boolean).join(", ");
+  // A Japanese address for a Japanese reader: postal mark, then the place from large to small, no country.
+  if (c.cc === "JP" && lang === "ja") {
+    const a = (c.address ?? "").trim();
+    const where = [c.state, c.city].map((x) => (x ?? "").trim()).filter((x) => x && !a.includes(x)).join("") + a;
+    return [c.zip ? `〒${c.zip}` : "", where].filter(Boolean).join(" ") || countryName(c.cc, lang);
+  }
   const parts: string[] = [];
   for (const p of [c.address, c.city, c.zip]) {
     const t = (p ?? "").trim();
     if (t && !parts.some((x) => x.includes(t))) parts.push(t);
   }
   return [...parts, countryName(c.cc, lang)].join(", ");
+}
+
+// A Japanese number as it is written in Japan: +81 3 1234 5678 -> 03-1234-5678. Only the splits that are certain get hyphens
+// (mobile, toll-free, Tokyo and Osaka); other area codes vary in length, so those are shown unbroken rather than split wrongly.
+export function japanPhone(phone: string): string {
+  if (/^0\d+-\d+-\d+$/.test(phone.trim())) return phone.trim(); // already written the Japanese way
+  const d = phone.replace(/[^\d+]/g, "").replace(/^\+81/, "0");
+  if (!/^0\d{9,10}$/.test(d)) return phone;
+  if (/^0[5789]0\d{8}$/.test(d)) return `${d.slice(0, 3)}-${d.slice(3, 7)}-${d.slice(7)}`;
+  if (/^0120\d{6}$/.test(d)) return `${d.slice(0, 4)}-${d.slice(4, 7)}-${d.slice(7)}`;
+  if (/^0[36]\d{8}$/.test(d)) return `${d.slice(0, 2)}-${d.slice(2, 6)}-${d.slice(6)}`;
+  return d;
 }
 
 export const directionsUrl = (c: { name: string; address: string; city: string; state: string; zip: string; cc?: string }): string =>
