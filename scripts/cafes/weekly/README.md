@@ -56,3 +56,14 @@ python -X utf8 jp_hours.py --finish               # rewrite data/jp-hours.json f
 
 What is shown and what is not is decided in `finish()` (trust check, same-brand check for shared websites); the rules are listed at
 the top of the script. After any change, read a random sample of the result before publishing.
+
+## Europe: menus and opening hours (2026-12-04)
+
+`eu_pages.py` reads each European café's own website (own site only, visible text only) for menu items with prices and for the
+week's opening hours, as written. Runs in the weekly refresh; a site is re-read after 60 days. Log: `C:/temp/eu/pages.jsonl`.
+
+    python eu_pages.py                      # crawl what is due, then write data/eu-menus.json and data/eu-hours.json
+    python eu_pages.py --finish             # re-score the log, no fetching
+    python eu_pages.py --url https://... --cc DE
+
+`src/lib/eu-pages.ts` LOCAL_LANG lists the countries whose German / French / Spanish pages are in the sitemaps.

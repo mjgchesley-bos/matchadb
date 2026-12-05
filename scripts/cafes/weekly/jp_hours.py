@@ -47,7 +47,7 @@ _last, _robots = {}, {}
 _lock = threading.Lock()
 
 
-def fetch(url):
+def fetch(url, lang="ja"):
     """HTML of a page, or None. Raises PermissionError when the site refuses us."""
     o = urllib.parse.urlparse(url)
     k = o.netloc.lower()
@@ -58,7 +58,7 @@ def fetch(url):
         if wait > 0: time.sleep(wait)
         _last[k] = time.time()
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html", "Accept-Language": "ja"}), timeout=15) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html", "Accept-Language": lang}), timeout=15) as r:
                 if "html" not in r.headers.get("Content-Type", "html"): return None
                 raw = r.read(1500000)
                 enc = r.headers.get_content_charset()

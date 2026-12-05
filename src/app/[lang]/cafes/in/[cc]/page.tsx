@@ -5,7 +5,8 @@ import { notFound } from "next/navigation";
 import { cityPath, getPlaceIndex, otherPages, otherCafes, cityLabel } from "@/lib/cafe-places";
 import { countryName } from "@/lib/cafe-types";
 import { districtLabel, getPrefectures, prefLabel, visitorAreas } from "@/lib/jp-places";
-import { lattePrices, latteSummary, yenLabel } from "@/lib/jp-prices";
+import { lattePrices, latteSummary, moneyLabel, yenLabel } from "@/lib/jp-prices";
+import { LattePrices } from "@/components/LattePrices";
 import { isLocale, type Locale } from "@/i18n/config";
 import { getT } from "@/i18n/server";
 import { pageAlternates } from "@/i18n/seo";
@@ -62,6 +63,9 @@ export default async function CafeCountry({ params }: { params: Promise<Params> 
   const cities = idx.byCountry.get(up) ?? [];
   const byState = new Map<string, typeof cities>();
   for (const e of cities) byState.set(e.state, [...(byState.get(e.state) ?? []), e]);
+  // Europe: what a matcha latte costs, from the cafés' own menus: the country, then every city with five or more.
+  const euLatte = up === "JP" ? [] : lattePrices([...cities.flatMap((e) => e.cafes), ...otherCafes(up)]);
+  const euCities = euLatte.length ? cities.map((e) => ({ e, s: latteSummary(lattePrices(e.cafes)) })).filter((r) => r.s).sort((a, b) => b.s!.n - a.s!.n) : [];
   const states = [...byState.entries()].filter(([st]) => st).sort((x, y) => y[1].reduce((n, e) => n + e.cafes.length, 0) - x[1].reduce((n, e) => n + e.cafes.length, 0));
   return (
     <main className="flex-1 max-w-4xl mx-auto w-full px-6 py-10">
@@ -105,6 +109,16 @@ export default async function CafeCountry({ params }: { params: Promise<Params> 
             );
           })()}
         </Panel>
+      )}
+      {latteSummary(euLatte) && <LattePrices list={euLatte} place={place} lang={lang} t={t as unknown as (k: string, v?: Record<string, string | number>) => string} />}
+      {euCities.length > 0 && (
+        <p className="mt-3 flex flex-wrap gap-2 text-sm">
+          {euCities.map(({ e, s }) => (
+            <Link key={e.slug} href={`${cityPath(e)}#latte`} className="rounded-full border-2 border-line-strong px-3 py-1 text-ink hover:bg-matcha-soft">
+              {cityLabel(e, lang)} <span className="font-semibold tabular-nums text-forest">{moneyLabel(s!.median, s!.cur, lang)}</span> <span className="tabular-nums text-ink-faint">{s!.n}</span>
+            </Link>
+          ))}
+        </p>
       )}
       {up === "US" && states.length > 0 ? (
         <>

@@ -1,5 +1,6 @@
 import type { Cafe } from "@/lib/cafe-types";
 import { jpMenu } from "@/lib/jp-places";
+import { euMenu } from "@/lib/eu-pages";
 
 // What a matcha latte costs (Japan, 2026-12-04). Read from the menus in data/jp-menus.json, which hold item names and prices as each
 // café's own website writes them. One price per café: the first item on its menu that is a matcha latte (抹茶ラテ, 抹茶オレ, 抹茶ミルク).
@@ -9,7 +10,32 @@ import { jpMenu } from "@/lib/jp-places";
 //   * prices marked 税抜 / 税別 with no tax-included figure beside them (most menus show the price a customer pays)
 //   * prices outside 250-1,500 yen (an add-on to a meal, or a tasting set)
 // The summary is a median, never an average, and is given only from five cafés up.
-export type LattePrice = { cafe: Cafe; item: string; price: string; yen: number; source: string; read: string };
+export type LattePrice = { cafe: Cafe; item: string; price: string; amount: number; cur: string; source: string; read: string };
+
+// Europe (same day, data/eu-menus.json): the same rule, in the country's own currency. [currency, lowest and highest price that can be one cup]
+const EUR: [string, number, number] = ["EUR", 2.5, 9.5];
+const MONEY: Record<string, [string, number, number]> = {
+  AT: EUR, BE: EUR, CY: EUR, DE: EUR, EE: EUR, ES: EUR, FI: EUR, FR: EUR, GR: EUR, HR: EUR, IE: EUR, IT: EUR, LT: EUR, LU: EUR, LV: EUR, MT: EUR, NL: EUR, PT: EUR, SI: EUR, SK: EUR,
+  GB: ["GBP", 2.5, 8.5], CH: ["CHF", 4, 12], CZ: ["CZK", 60, 220], PL: ["PLN", 12, 40], HU: ["HUF", 800, 3200], DK: ["DKK", 30, 80], SE: ["SEK", 30, 95], NO: ["NOK", 40, 110],
+};
+// a price written in another currency than the country's is left out
+const SIGNS: Record<string, RegExp> = { EUR: /€|EUR/, GBP: /£|GBP/, CHF: /CHF|Fr\./, CZK: /Kč|CZK/, PLN: /zł|PLN/, HUF: /Ft|HUF/, DKK: /DKK|kr/, SEK: /SEK|kr/, NOK: /NOK|kr/ };
+const EU_LATTE = /matcha[\s-]?latt[eéè]|latt[eéè]\s(?:al\s|de\s)?matcha|matcha au lait/i;
+const EU_NOT = /affogato|cake|gâteau|cheesecake|tiramisu|frapp|smoothie|shake|float|mix\b|powder|set\b|extra|topping/i;
+function euLatte(c: Cafe): LattePrice | null {
+  const money = MONEY[c.cc ?? ""];
+  const m = money ? euMenu(c.id) : null;
+  if (!money || !m) return null;
+  const [cur, lo, hi] = money;
+  for (const [head, name, price] of m.i) {
+    if (!EU_LATTE.test(name) || EU_NOT.test(name) || BOOZE.test(head)) continue;
+    if (Object.entries(SIGNS).some(([k, re]) => re.test(price)) && !SIGNS[cur].test(price)) return null;
+    const first = price.match(/\d{1,3}(?:[ .]\d{3})(?!\d)|\d+(?:[.,]\d{1,2})?/)?.[0];
+    const amount = first ? Number(/^\d{1,3}[ .]\d{3}$/.test(first) ? first.replace(/[ .]/, "") : first.replace(",", ".")) : NaN;
+    return amount >= lo && amount <= hi ? { cafe: c, item: name, price, amount, cur, source: m.u, read: m.d } : null; // the first one decides
+  }
+  return null;
+}
 
 const LATTE = /抹茶\s?(?:ラテ|ラッテ|オレ(?!オ)|オーレ|ミルク|みるく)|まっちゃラテ|matcha\s?(?:latte|au lait|milk)/i;
 const NOT_DRINK =
@@ -27,7 +53,7 @@ function yenOf(price: string): number | null {
 const cache = new Map<string, LattePrice | null>();
 function latteOf(c: Cafe): LattePrice | null {
   if (cache.has(c.id)) return cache.get(c.id) ?? null;
-  let out: LattePrice | null = null;
+  let out: LattePrice | null = c.cc === "JP" ? null : euLatte(c);
   const m = c.cc === "JP" ? jpMenu(c.id) : null;
   if (m && !m.sh) {
     for (const [head, name, price] of m.i) {
@@ -35,7 +61,7 @@ function latteOf(c: Cafe): LattePrice | null {
       const bare = name.replace(/[(（][^)）]*[)）]?/g, "");
       if (!LATTE.test(name) || NOT_DRINK.test(name) || BOOZE.test(head) || /[・\/／、,]/.test(bare)) continue;
       const yen = yenOf(price);
-      if (yen !== null && yen >= 250 && yen <= 1500) out = { cafe: c, item: name, price, yen, source: m.u, read: m.d };
+      if (yen !== null && yen >= 250 && yen <= 1500) out = { cafe: c, item: name, price, amount: yen, cur: "JPY", source: m.u, read: m.d };
       break; // the first matcha latte on the menu decides; a second size or a seasonal one is not shopped for
     }
   }
@@ -53,17 +79,21 @@ export function lattePrices(cafes: Cafe[]): LattePrice[] {
 
 export const MIN_LATTE = 5;
 /** Median (and the middle half from eight cafés up) of the prices, or null when fewer than five cafés have one. */
-export function latteSummary(list: LattePrice[]): { n: number; median: number; q1: number | null; q3: number | null; read: string } | null {
+export function latteSummary(list: LattePrice[]): { n: number; median: number; q1: number | null; q3: number | null; cur: string; read: string } | null {
   if (list.length < MIN_LATTE) return null;
-  const xs = list.map((x) => x.yen).sort((a, b) => a - b);
+  const xs = list.map((x) => x.amount).sort((a, b) => a - b);
   const at = (p: number) => {
     const i = (xs.length - 1) * p;
     const lo = Math.floor(i);
-    return Math.round(xs[lo] + (xs[Math.min(lo + 1, xs.length - 1)] - xs[lo]) * (i - lo));
+    return Math.round((xs[lo] + (xs[Math.min(lo + 1, xs.length - 1)] - xs[lo]) * (i - lo)) * 100) / 100;
   };
   const wide = xs.length >= 8;
-  return { n: xs.length, median: at(0.5), q1: wide ? at(0.25) : null, q3: wide ? at(0.75) : null, read: list.map((x) => x.read).sort().at(-1) ?? "" };
+  return { n: xs.length, median: at(0.5), q1: wide ? at(0.25) : null, q3: wide ? at(0.75) : null, cur: list[0].cur, read: list.map((x) => x.read).sort().at(-1) ?? "" };
 }
+
+/** "€4.50" / "4,50 €" as the reader's language writes it; yen as before. */
+export const moneyLabel = (n: number, cur: string, lang: string): string =>
+  cur === "JPY" ? yenLabel(Math.round(n), lang) : new Intl.NumberFormat(lang === "en" ? "en-GB" : lang, { style: "currency", currency: cur, ...(Number.isInteger(n) ? { minimumFractionDigits: 0 } : {}) }).format(n);
 
 /** "600円" for Japanese readers, "¥600" for everyone else. */
 export const yenLabel = (n: number, lang: string): string => (lang === "ja" ? `${n.toLocaleString("en-US")}円` : `¥${n.toLocaleString("en-US")}`);

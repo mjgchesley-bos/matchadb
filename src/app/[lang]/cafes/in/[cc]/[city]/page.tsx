@@ -5,6 +5,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { MIN_CAFES_FOR_CITY_PAGE, OTHER_CHUNK, cityLabel, cityPath, cityRedirect, getPlaceIndex, otherCafes, otherPages } from "@/lib/cafe-places";
 import { getCafeExtras, getCafeProfile } from "@/lib/cafe-profiles";
 import { jpHours, prefLabel, prefPath } from "@/lib/jp-places";
+import { euHours, LOCAL_LANG } from "@/lib/eu-pages";
 import { formatHours } from "@/lib/hours-format";
 import { matchaItem } from "@/lib/cafe-snippet";
 import { lattePrices, latteSummary } from "@/lib/jp-prices";
@@ -99,6 +100,15 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     title = `${place}の抹茶カフェ${e.cafes.length}軒｜抹茶メニュー・営業時間・地図`;
     description = `${place}で抹茶を出すカフェ${e.cafes.length}軒${names.length ? `（${names.join("、")}など）` : ""}。各店の公式サイトに載っている抹茶メニューと価格、営業時間、住所と地図をまとめています。`;
   }
+  // Europe: the local-language page says what people there search with a town name.
+  if (lang !== "en" && LOCAL_LANG[e.cc] === lang) {
+    const names = pickCafes(e.cafes).slice(0, 3).map((c) => c.name).join(", ");
+    const n = e.cafes.length;
+    const town = cityLabel(e, lang);
+    if (lang === "de") [title, description] = [`Matcha in ${town}: ${n} Cafés mit Speisekarte und Öffnungszeiten`, `${n} Cafés in ${town} mit Matcha, zum Beispiel ${names}. Speisekarten, Preise, Öffnungszeiten und Karte, soweit auf der Website der Cafés angegeben.`];
+    if (lang === "fr") [title, description] = [`Matcha à ${town} : ${n} cafés, cartes et horaires`, `${n} cafés à ${town} servent du matcha, dont ${names}. Cartes, prix, horaires et plan, tels qu'indiqués sur les sites des cafés.`];
+    if (lang === "es") [title, description] = [`Matcha en ${town}: ${n} cafeterías con carta y horario`, `${n} cafeterías en ${town} sirven matcha, como ${names}. Cartas, precios, horarios y mapa, según la web de cada local.`];
+  }
   return { title, description, alternates, openGraph: { title, description, url: alternates.canonical } };
 }
 
@@ -143,7 +153,7 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
   const cafes = [...e.cafes].sort((a, b) => a.name.localeCompare(b.name));
   const en = lang === "en";
   // Japan: what a matcha latte costs in this town, from the cafés' own menus (src/lib/jp-prices.ts); shown from five cafés up.
-  const latte = e.cc === "JP" ? lattePrices(e.cafes) : [];
+  const latte = lattePrices(e.cafes);
   const itemOf = new Map(cafes.map((c) => [c.id, matchaItem(c)]));
   const picks = pickCafes(e.cafes).filter((c) => c.focus || c.via === "name" || itemOf.get(c.id)).slice(0, 8);
   const prices = [...itemOf.values()].flatMap((x) => (x ? [amount(x.price)] : []));
@@ -167,7 +177,7 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
   const hoursOf = new Map(
     cafes.map((c) => {
       const h = getCafeProfile(c.id)?.hours ?? getCafeExtras(c.id)?.hours ?? null;
-      const site = !(h && h.length) && c.cc === "JP" ? jpHours(c.id) : null; // as written on the café's own site
+      const site = !(h && h.length) ? (c.cc === "JP" ? jpHours(c.id) : euHours(c.id)) : null; // as written on the café's own site
       if (site) return [c.id, site.h.slice(0, 2).map((time) => ({ days: "", time }))] as const;
       return [c.id, h && h.length ? formatHours(h, c.cc).slice(0, 3) : null] as const;
     }),

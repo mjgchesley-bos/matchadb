@@ -1,7 +1,7 @@
 import Link from "@/i18n/Link";
 import { Panel } from "@/components/PageUI";
 import { cafeSlug } from "@/lib/cafe-types";
-import { latteSummary, yenLabel, type LattePrice } from "@/lib/jp-prices";
+import { latteSummary, moneyLabel, type LattePrice } from "@/lib/jp-prices";
 
 // What a matcha latte costs in one place (Japan, 2026-12-04): the middle price, then every café behind it with the item and price
 // exactly as its own menu writes them and a link to that menu. Shown only from five cafés up, so one shop never stands for a town.
@@ -18,7 +18,7 @@ const hostOf = (u: string) => {
 export function LattePrices({ list, place, lang, t, className = "mt-6" }: { list: LattePrice[]; place: string; lang: string; t: T; className?: string }) {
   const s = latteSummary(list);
   if (!s) return null;
-  const rows = [...list].sort((a, b) => a.yen - b.yen || a.cafe.name.localeCompare(b.cafe.name));
+  const rows = [...list].sort((a, b) => a.amount - b.amount || a.cafe.name.localeCompare(b.cafe.name));
   const OPEN = 10;
   const date = new Date(s.read + "T00:00:00Z").toLocaleDateString(lang, { year: "numeric", month: "long", timeZone: "UTC" });
   const row = (r: LattePrice) => (
@@ -35,10 +35,10 @@ export function LattePrices({ list, place, lang, t, className = "mt-6" }: { list
   return (
     <Panel id="latte" title={t("latte.h", { place })} className={`${className} scroll-mt-24`}>
       <p className="text-ink">
-        <span className="font-display text-3xl font-semibold tabular-nums text-forest">{yenLabel(s.median, lang)}</span>{" "}
+        <span className="font-display text-3xl font-semibold tabular-nums text-forest">{moneyLabel(s.median, s.cur, lang)}</span>{" "}
         <span className="text-sm text-ink-muted">
           {t("latte.sum", { n: s.n })}
-          {s.q1 !== null && s.q3 !== null && s.q1 !== s.q3 ? ` ${t("latte.mid", { q1: yenLabel(s.q1, lang), q3: yenLabel(s.q3, lang) })}` : ""}
+          {s.q1 !== null && s.q3 !== null && s.q1 !== s.q3 ? ` ${t("latte.mid", { q1: moneyLabel(s.q1, s.cur, lang), q3: moneyLabel(s.q3, s.cur, lang) })}` : ""}
         </span>
       </p>
       <p className="mt-1.5 text-xs leading-relaxed text-ink-faint">{t("latte.note", { date })}</p>

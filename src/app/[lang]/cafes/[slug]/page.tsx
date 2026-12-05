@@ -19,7 +19,8 @@ import { BusinessMessageButton } from "@/components/BusinessMessageButton";
 import { Fragment } from "react";
 import { CAFE_SECTIONS, sectionOrder, type CafeSection } from "@/lib/section-order";
 import { getCafeProfile, getCafeExtras, isTakeHome } from "@/lib/cafe-profiles";
-import { jpHours, jpMenu, prefLabel, prefPath, type JpMenu } from "@/lib/jp-places";
+import { jpHours, jpMenu, prefLabel, prefPath, type JpHours, type JpMenu } from "@/lib/jp-places";
+import { euHours, euMenu, LOCAL_LANG } from "@/lib/eu-pages";
 import { MiniMap } from "@/components/MiniMap";
 import { DrinkIcon } from "@/components/DrinkIcon";
 import { OwnerCafeSections } from "@/components/OwnerCafeSections";
@@ -104,6 +105,15 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
       title = m.sh ? `${c.name} メニュー一覧・抹茶｜${loc(c, lang)}` : `${c.name} メニュー・値段・抹茶｜${loc(c, lang)}`;
       description = `${c.name}のメニュー${m.i.length}品${m.sh ? "" : "と値段"}（公式サイトの表記のまま）、抹茶メニュー、住所、地図。${m.i.slice(0, 3).map((x) => x[1]).join("、")}など。`;
     }
+  }
+  // Europe (2026-12-04): when we hold the café's own menu or hours, the title and snippet say so, in the local language where we have it.
+  const eu = euMenu(c.id);
+  if (lang === "en" && eu) description = `${c.name} in ${c.city || loc(c, lang)}: ${eu.i.length} menu items with prices${euHours(c.id) ? ", opening hours" : ""}, as on its own website, plus directions and member ratings.`;
+  if (lang !== "en" && LOCAL_LANG[c.cc ?? ""] === lang) {
+    const h = !!euHours(c.id);
+    if (lang === "de") title = `${c.name}: ${eu ? "Speisekarte, Preise" : h ? "Öffnungszeiten" : "Infos"} & Matcha | ${loc(c, lang)}`;
+    if (lang === "fr") title = `${c.name} : ${eu ? "carte, prix" : h ? "horaires" : "infos"} et matcha | ${loc(c, lang)}`;
+    if (lang === "es") title = `${c.name}: ${eu ? "carta, precios" : h ? "horario" : "información"} y matcha | ${loc(c, lang)}`;
   }
   const alternates = pageAlternates(lang, `/cafes/${cafeSlug(c)}`);
   return { title, description, alternates, openGraph: { title, description, url: alternates.canonical }, ...(c.id === DEMO_CAFE_ID ? { robots: { index: false, follow: false } } : {}) };
@@ -230,10 +240,10 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   const ownerHours = owner ? DAYS.filter(([k]) => owner.page.hours[k]).map(([k, name]) => `${name}: ${owner.page.hours[k]}`) : [];
   const hours = ownerHours.length ? ownerHours : (profile?.hours ?? extra?.hours ?? null);
   // Japan: the hours as the café's own website writes them, when no other source has them (scripts/cafes/weekly/jp_hours.py)
-  const siteHours = !(hours && hours.length) && cc === "JP" ? jpHours(c.id) : null;
+  const siteHours: JpHours | null = !(hours && hours.length) ? (cc === "JP" ? jpHours(c.id) : euHours(c.id)) : null;
   // Japan: the café's own menu, item names and prices as its website writes them (scripts/cafes/weekly/jp_menus.py).
   // An owner's page and a researched profile menu come first: ours is only shown when neither has one.
-  const siteMenu = cc === "JP" && !owner && !(profile?.menu && profile.menu.length > 0) ? jpMenu(c.id) : null;
+  const siteMenu: JpMenu | null = !owner && !(profile?.menu && profile.menu.length > 0) ? (cc === "JP" ? jpMenu(c.id) : euMenu(c.id)) : null;
   const prefHref = cc === "JP" ? prefPath(c.state) : null;
   const specialist = c.focus || c.via === "name";
   // The About card (the owner's own, else the researched profile) sits beside the opening hours.
@@ -418,7 +428,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
             <h2 className={KICK}>{t("cafe.k.hours")}</h2>
             {siteHours ? (
               <>
-                <dl className="mt-3" lang="ja">
+                <dl className="mt-3" lang={cc === "JP" ? "ja" : undefined}>
                   {siteHours.h.map((h) => (
                     <div key={h} className="border-t border-line py-2 text-[0.95rem]">
                       <dd className="tabular-nums text-ink">{h}</dd>
