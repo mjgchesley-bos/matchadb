@@ -110,10 +110,22 @@ def _after(lines, i, at, want_range):
 # A line that starts mid-clock ("00~19:00 ...") was cut by the page layout; closed-day words that start with a particle are the tail of a sentence.
 BROKEN = re.compile(r"^[0-9]{1,2}[ ]*[~〜-]")
 TAIL = re.compile(r"^[のはをがにもでと※・]")
+CUT = re.compile(r"(?:[のはをがにと、]|(?<!ま)で)$")      # "…まで" is a whole phrase, not a cut
+MID = re.compile(r"^[のはをがにもでと]")                 # an hours line that starts with a particle is the tail of a sentence
+TEMP = re.compile(r"再開|未定|当面|しばらく|当分")       # temporary hours are a notice, not the normal hours
 def sound(h, c):
     """(hours lines, closed-day words) with malformed parts taken out; hours None when a line is broken."""
-    if any(BROKEN.search(x) for x in h): return None, None
-    return h, (None if not c or TAIL.search(c) or SEASON.search(c) else c)
+    if any(BROKEN.search(x) or MID.search(x) or TEMP.search(x) for x in h): return None, None      # starts mid-clock or mid-sentence
+    fixed = []
+    for x in h:
+        x = x.replace("()", "").strip().lstrip("》〉>】").rstrip("[(【「『").strip()
+        if CUT.search(x):                                   # ends mid-sentence ("... / 百貨店の"): keep what stands before the last slash
+            x = x.rsplit("/", 1)[0].strip() if "/" in x else ""
+        if not x or not RANGE.search(x):
+            if not fixed: return None, None
+            continue
+        fixed.append(x)
+    return fixed, (None if not c or TAIL.search(c) or SEASON.search(c) else c)
 
 
 def tidy(g):
@@ -199,8 +211,21 @@ def finish():
         if r["s"] != "ok" or k not in live or any(SEASON.search(x) for x in r["h"]): continue
         h, c = sound(r["h"], r.get("c"))
         if h: out[k] = {"h": h, **({"c": c} if c else {}), "u": r["u"], "d": r["d"]}
+    # Branches of a brand (a website shared by several listings): jp_hours_branches.py ties hours to a shop by its phone number.
+    br, n_br = "C:/temp/jp/hours_br.jsonl", 0
+    shared = {c["id"] for c in json.load(io.open(f"{REPO}/data/cafes/JPN.json", encoding="utf-8")) if (c.get("shared") or 1) > 1}
+    if os.path.exists(br):
+        last = {}
+        for l in io.open(br, encoding="utf-8"):
+            try: r = json.loads(l)
+            except ValueError: continue
+            last[r["id"]] = r
+        for k, r in sorted(last.items()):
+            if r["s"] != "ok" or k not in shared or not r.get("h"): continue
+            h, c = sound(r["h"], r.get("c"))
+            if h: out[k] = {"h": h, **({"c": c} if c else {}), "u": r["u"], "d": r["d"]}; n_br += 1
     json.dump(out, io.open(OUT, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-    print("jp-hours.json:", len(out), "cafés with hours |", dict(collections.Counter(r["s"].split(":")[0] for r in best.values())))
+    print("jp-hours.json:", len(out), "cafés with hours (", n_br, "branches by phone) |", dict(collections.Counter(r["s"].split(":")[0] for r in best.values())))
 
 
 def bar(detail, done=False):

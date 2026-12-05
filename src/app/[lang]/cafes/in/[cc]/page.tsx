@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { cityPath, getPlaceIndex, otherPages, otherCafes, cityLabel } from "@/lib/cafe-places";
 import { countryName } from "@/lib/cafe-types";
 import { districtLabel, getPrefectures, prefLabel, visitorAreas } from "@/lib/jp-places";
+import { lattePrices, latteSummary, yenLabel } from "@/lib/jp-prices";
 import { isLocale, type Locale } from "@/i18n/config";
 import { getT } from "@/i18n/server";
 import { pageAlternates } from "@/i18n/seo";
@@ -82,6 +83,27 @@ export default async function CafeCountry({ params }: { params: Promise<Params> 
               </Link>
             )))}
           </p>
+          {(() => {
+            // What a matcha latte costs, prefecture by prefecture (one price per café from its own menu; five cafés or more).
+            const all = lattePrices([...getPrefectures().values()].flatMap((x) => x.cafes));
+            const sum = latteSummary(all);
+            const rows = [...getPrefectures().values()].map((x) => ({ x, s: latteSummary(lattePrices(x.cafes)) })).filter((r) => r.s).sort((a, b) => b.s!.n - a.s!.n);
+            if (!sum || !rows.length) return null;
+            return (
+              <div id="latte" className="scroll-mt-24">
+                <h3 className="mt-5 font-mono text-xs uppercase tracking-[0.2em] text-forest">{t("latte.jp.h")}</h3>
+                <p className="mt-2 text-sm text-ink-muted">{t("latte.jp.sum", { median: yenLabel(sum.median, lang), n: sum.n })}</p>
+                <p className="mt-3 flex flex-wrap gap-2 text-sm">
+                  {rows.map(({ x, s }) => (
+                    <Link key={x.slug} href={`/cafes/in/jp/prefecture/${x.slug}#latte`} className="rounded-full border-2 border-line-strong px-3 py-1 text-ink hover:bg-matcha-soft">
+                      {prefLabel(x.ja, lang, false)} <span className="font-semibold tabular-nums text-forest">{yenLabel(s!.median, lang)}</span> <span className="tabular-nums text-ink-faint">{s!.n}</span>
+                    </Link>
+                  ))}
+                </p>
+                <p className="mt-2 text-xs text-ink-faint">{t("latte.jp.note")}</p>
+              </div>
+            );
+          })()}
         </Panel>
       )}
       {up === "US" && states.length > 0 ? (

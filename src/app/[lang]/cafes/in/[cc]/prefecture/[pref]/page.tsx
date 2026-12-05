@@ -6,6 +6,8 @@ import { JsonLd } from "@/components/JsonLd";
 import { cityPath } from "@/lib/cafe-places";
 import { districtLabel, getPrefectures, jpHours, muniLabel, prefLabel, visitorAreas, type PrefArea } from "@/lib/jp-places";
 import { matchaItem } from "@/lib/cafe-snippet";
+import { lattePrices, latteSummary, yenLabel } from "@/lib/jp-prices";
+import { LattePrices } from "@/components/LattePrices";
 import { cafeSlug, countryName, type Cafe } from "@/lib/cafe-types";
 import { SITE_URL } from "@/lib/site";
 import { isLocale, type Locale } from "@/i18n/config";
@@ -64,6 +66,9 @@ export default async function CafePrefecture({ params }: { params: Promise<Param
   const specialists = order(p.cafes.filter(isSpecialist));
   const withHours = p.cafes.filter((c) => jpHours(c.id)).length;
   const visit = visitorAreas(p);
+  // What a matcha latte costs here: one price per café, from its own menu (src/lib/jp-prices.ts); shown from five cafés up.
+  const latte = lattePrices(p.cafes);
+  const latteSum = latteSummary(latte);
   const big = p.areas.filter((a) => a.city && a.cafes.length >= 3);
   const small = p.areas.filter((a) => !a.city || a.cafes.length < 3);
   const smallCafes = small.flatMap((a) => a.cafes.map((c) => ({ c, city: a.city })));
@@ -80,6 +85,7 @@ export default async function CafePrefecture({ params }: { params: Promise<Param
             const top = order(a.cafes);
             return [`Where can I find matcha in ${a.en}?`, `${a.cafes.length} cafés on the MatchaDB map have a street address in ${a.en} (${a.ja}), including ${top.slice(0, 5).map((c) => c.name).join(", ")}. The list is by address only; a café nearby in another district is not counted.`] as [string, string];
           }),
+          ...(latteSum ? [[`How much is a matcha latte in ${short}?`, `The middle price is ${yenLabel(latteSum.median, "en")} across ${latteSum.n} cafés in ${short} whose own menu lists a matcha latte with its price${latteSum.q1 !== null && latteSum.q3 !== null && latteSum.q1 !== latteSum.q3 ? `; half of them charge between ${yenLabel(latteSum.q1, "en")} and ${yenLabel(latteSum.q3, "en")}` : ""}. Each price is as written on the café's own website, and every café is listed on this page with a link to its menu.`] as [string, string]] : []),
           [`Where do the menu items, prices and hours come from?`, `From each café's own website, as written there. A price or opening time is shown only when the café's site states it; check with the café before you go.`],
         ]
       : [];
@@ -131,6 +137,7 @@ export default async function CafePrefecture({ params }: { params: Promise<Param
           ...(specialists.length ? [[t("pref.tile.spec"), String(specialists.length)] as [string, string]] : []),
           [t("pref.tile.areas"), String(p.areas.filter((a) => a.city).length)],
           ...(withHours ? [[t("pref.tile.hours"), String(withHours)] as [string, string]] : []),
+          ...(latteSum ? [[t("latte.tile"), yenLabel(latteSum.median, lang)] as [string, string]] : []),
         ]}
       />
 
@@ -161,6 +168,8 @@ export default async function CafePrefecture({ params }: { params: Promise<Param
           </ul>
         </Panel>
       )}
+
+      {latteSum && <LattePrices list={latte} place={short} lang={lang} t={t as unknown as (k: string, v?: Record<string, string | number>) => string} />}
 
       {visit.length > 0 && (
         <Panel id="visit" title={t("pref.visit")} sub={t("pref.visit.note")} className="mt-6 scroll-mt-24">

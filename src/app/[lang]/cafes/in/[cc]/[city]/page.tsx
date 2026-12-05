@@ -7,6 +7,8 @@ import { getCafeExtras, getCafeProfile } from "@/lib/cafe-profiles";
 import { jpHours, prefLabel, prefPath } from "@/lib/jp-places";
 import { formatHours } from "@/lib/hours-format";
 import { matchaItem } from "@/lib/cafe-snippet";
+import { lattePrices, latteSummary } from "@/lib/jp-prices";
+import { LattePrices } from "@/components/LattePrices";
 import { JsonLd } from "@/components/JsonLd";
 import { SITE_URL } from "@/lib/site";
 import { cafeSlug, countryName, formatPlace } from "@/lib/cafe-types";
@@ -140,6 +142,8 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
   const place = placeOf(e, lang);
   const cafes = [...e.cafes].sort((a, b) => a.name.localeCompare(b.name));
   const en = lang === "en";
+  // Japan: what a matcha latte costs in this town, from the cafés' own menus (src/lib/jp-prices.ts); shown from five cafés up.
+  const latte = e.cc === "JP" ? lattePrices(e.cafes) : [];
   const itemOf = new Map(cafes.map((c) => [c.id, matchaItem(c)]));
   const picks = pickCafes(e.cafes).filter((c) => c.focus || c.via === "name" || itemOf.get(c.id)).slice(0, 8);
   const prices = [...itemOf.values()].flatMap((x) => (x ? [amount(x.price)] : []));
@@ -233,6 +237,7 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
           </ul>
         </section>
       )}
+      {latteSummary(latte) && <LattePrices list={latte} place={lang === "ja" ? place : label} lang={lang} t={t as unknown as (k: string, v?: Record<string, string | number>) => string} className="mt-8" />}
       <section className="mt-8 border-t border-line pt-7" aria-labelledby="all-cafes">
         <h2 id="all-cafes" className={KICK}>{en ? `All ${cafes.length} matcha cafés in ${label}` : t("pl.city.h1", { place })}</h2>
         <CityCafeGrid

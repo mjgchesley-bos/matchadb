@@ -50,6 +50,8 @@ running. Both resume from their log in `C:/temp/jp` and skip sites read in the l
 python -X utf8 jp_menus.py --workers 24      # about 25 minutes for ~6,600 sites; stop and start again at will
 python -X utf8 jp_menus.py --finish          # rewrite data/jp-menus.json from the log after a rule change (no fetching)
 python -X utf8 jp_menus.py --url https://...  # what would be kept from one page
+python -X utf8 jp_hours_branches.py --workers 24   # hours for shops on a shared website, matched by phone (about 7 minutes)
+python -X utf8 jp_hours.py --finish               # rewrite data/jp-hours.json from both hours logs
 ```
 
 What is shown and what is not is decided in `finish()` (trust check, same-brand check for shared websites); the rules are listed at
