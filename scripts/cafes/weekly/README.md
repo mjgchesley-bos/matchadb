@@ -67,3 +67,5 @@ week's opening hours, as written. Runs in the weekly refresh; a site is re-read 
     python eu_pages.py --url https://... --cc DE
 
 `src/lib/eu-pages.ts` LOCAL_LANG lists the countries whose German / French / Spanish pages are in the sitemaps.
+
+- `asia_pages.py` (2026-12-05): Asia and Oceania menus and hours -> `data/ap-menus.json`, `data/ap-hours.json`. Built on `eu_pages.py` (same rules) with this region's currencies, day names and menu words; shop pages are left out. Test one page with `--url ... --cc AU`.

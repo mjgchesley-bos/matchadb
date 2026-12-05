@@ -109,10 +109,13 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   // Europe (2026-12-04): when we hold the café's own menu or hours, the title and snippet say so, in the local language where we have it.
   const eu = euMenu(c.id);
   if (lang === "en" && eu) description = `${c.name} in ${c.city || loc(c, lang)}: ${eu.i.length} menu items with prices${euHours(c.id) ? ", opening hours" : ""}, as on its own website, plus directions and member ratings.`;
+  // Asia and Oceania (2026-12-05): "<café> menu" is what people there search, so the English title says menu when we hold it.
+  if (lang === "en" && eu && AP.includes(c.cc ?? "")) title = `${c.name} menu, prices & matcha | ${loc(c, lang)}`;
   if (lang !== "en" && LOCAL_LANG[c.cc ?? ""] === lang) {
     const h = !!euHours(c.id);
     if (lang === "de") title = `${c.name}: ${eu ? "Speisekarte, Preise" : h ? "Öffnungszeiten" : "Infos"} & Matcha | ${loc(c, lang)}`;
     if (lang === "fr") title = `${c.name} : ${eu ? "carte, prix" : h ? "horaires" : "infos"} et matcha | ${loc(c, lang)}`;
+    if (lang === "ko") title = `${c.name} ${eu ? "메뉴·가격" : h ? "영업시간" : "정보"} · 말차 | ${loc(c, lang)}`;
     if (lang === "es") title = `${c.name}: ${eu ? "carta, precios" : h ? "horario" : "información"} y matcha | ${loc(c, lang)}`;
   }
   const alternates = pageAlternates(lang, `/cafes/${cafeSlug(c)}`);
@@ -122,6 +125,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
 // The café's own menu (Japan): item names and prices exactly as its website writes them, under its own headings.
 // The first groups are open; a long menu continues inside a fold, still in the page for search engines.
 // Matcha items are marked, since that is what this site is about. A shared website's prices are left off.
+const AP = ["AU", "NZ", "SG", "MY", "TH", "PH", "VN", "ID", "KH", "KR"];
 const MATCHA_WORD = /抹茶|まっちゃ|マッチャ|matcha|maccha/i;
 function SiteMenu({ m, t, host, date }: { m: JpMenu; t: (k: never, v?: Record<string, string | number>) => string; host: string; date: string }) {
   const tt = t as unknown as (k: string, v?: Record<string, string | number>) => string;

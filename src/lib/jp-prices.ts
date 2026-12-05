@@ -16,11 +16,13 @@ export type LattePrice = { cafe: Cafe; item: string; price: string; amount: numb
 const EUR: [string, number, number] = ["EUR", 2.5, 9.5];
 const MONEY: Record<string, [string, number, number]> = {
   AT: EUR, BE: EUR, CY: EUR, DE: EUR, EE: EUR, ES: EUR, FI: EUR, FR: EUR, GR: EUR, HR: EUR, IE: EUR, IT: EUR, LT: EUR, LU: EUR, LV: EUR, MT: EUR, NL: EUR, PT: EUR, SI: EUR, SK: EUR,
+  // Asia and Oceania (2026-12-05, data/ap-menus.json)
+  AU: ["AUD", 3.5, 12], NZ: ["NZD", 3.5, 12], SG: ["SGD", 3.5, 12], MY: ["MYR", 7, 30], TH: ["THB", 45, 250], PH: ["PHP", 80, 350], VN: ["VND", 20000, 130000], ID: ["IDR", 15000, 100000], KR: ["KRW", 3000, 10000],
   GB: ["GBP", 2.5, 8.5], CH: ["CHF", 4, 12], CZ: ["CZK", 60, 220], PL: ["PLN", 12, 40], HU: ["HUF", 800, 3200], DK: ["DKK", 30, 80], SE: ["SEK", 30, 95], NO: ["NOK", 40, 110],
 };
 // a price written in another currency than the country's is left out
-const SIGNS: Record<string, RegExp> = { EUR: /€|EUR/, GBP: /£|GBP/, CHF: /CHF|Fr\./, CZK: /Kč|CZK/, PLN: /zł|PLN/, HUF: /Ft|HUF/, DKK: /DKK|kr/, SEK: /SEK|kr/, NOK: /NOK|kr/ };
-const EU_LATTE = /matcha[\s-]?latt[eéè]|latt[eéè]\s(?:al\s|de\s)?matcha|matcha au lait/i;
+const SIGNS: Record<string, RegExp> = { EUR: /€|EUR/, GBP: /£|GBP/, CHF: /CHF|Fr\./, CZK: /Kč|CZK/, PLN: /zł|PLN/, HUF: /Ft|HUF/, DKK: /DKK|kr/, SEK: /SEK|kr/, NOK: /NOK|kr/, AUD: /A\$|AU\$|AUD|^\$/, NZD: /NZ\$|NZD|^\$/, SGD: /S\$|SGD|SG\$|^\$/, MYR: /RM|MYR/, THB: /฿|THB|บาท|\.-/, PHP: /₱|PHP|Php|^P/, VND: /₫|đ|VND|VNĐ|[kK]$/, IDR: /Rp|IDR|[kK]$/, KRW: /₩|원|KRW/ };
+const EU_LATTE = /matcha[\s-]?latt[eéè]|latt[eéè]\s(?:al\s|de\s)?matcha|matcha au lait|말차\s?라[떼테]/i;
 const EU_NOT = /affogato|cake|gâteau|cheesecake|tiramisu|frapp|smoothie|shake|float|mix\b|powder|set\b|extra|topping/i;
 function euLatte(c: Cafe): LattePrice | null {
   const money = MONEY[c.cc ?? ""];
@@ -30,8 +32,9 @@ function euLatte(c: Cafe): LattePrice | null {
   for (const [head, name, price] of m.i) {
     if (!EU_LATTE.test(name) || EU_NOT.test(name) || BOOZE.test(head)) continue;
     if (Object.entries(SIGNS).some(([k, re]) => re.test(price)) && !SIGNS[cur].test(price)) return null;
-    const first = price.match(/\d{1,3}(?:[ .]\d{3})(?!\d)|\d+(?:[.,]\d{1,2})?/)?.[0];
-    const amount = first ? Number(/^\d{1,3}[ .]\d{3}$/.test(first) ? first.replace(/[ .]/, "") : first.replace(",", ".")) : NaN;
+    const first = price.match(/(\d{1,3}(?:[ .,]\d{3})+(?!\d)|\d+(?:[.,]\d{1,2})?)(\s?[kK](?![A-Za-z]))?/);
+    const thousands = first && /^\d{1,3}(?:[ .,]\d{3})+$/.test(first[1]);
+    const amount = first ? Number(thousands ? first[1].replace(/[ .,]/g, "") : first[1].replace(",", ".")) * (first[2] ? 1000 : 1) : NaN;
     return amount >= lo && amount <= hi ? { cafe: c, item: name, price, amount, cur, source: m.u, read: m.d } : null; // the first one decides
   }
   return null;

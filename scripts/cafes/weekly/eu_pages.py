@@ -338,7 +338,7 @@ def finish():
     for path, data in ((OUT_MENU, menus), (OUT_HOURS, hours)):
         with io.open(path, "w", encoding="utf-8", newline="\n") as f:
             json.dump(data, f, ensure_ascii=False, separators=(",", ":"), sort_keys=True)
-    print(f"data/eu-menus.json: {len(menus)} cafés, {sum(len(v['i']) for v in menus.values())} items | data/eu-hours.json: {len(hours)} cafés")
+    print(f"{os.path.basename(OUT_MENU)}: {len(menus)} cafés, {sum(len(v['i']) for v in menus.values())} items | {os.path.basename(OUT_HOURS)}: {len(hours)} cafés")
 
 
 def bar(detail):

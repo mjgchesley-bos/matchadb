@@ -107,6 +107,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     const town = cityLabel(e, lang);
     if (lang === "de") [title, description] = [`Matcha in ${town}: ${n} Cafés mit Speisekarte und Öffnungszeiten`, `${n} Cafés in ${town} mit Matcha, zum Beispiel ${names}. Speisekarten, Preise, Öffnungszeiten und Karte, soweit auf der Website der Cafés angegeben.`];
     if (lang === "fr") [title, description] = [`Matcha à ${town} : ${n} cafés, cartes et horaires`, `${n} cafés à ${town} servent du matcha, dont ${names}. Cartes, prix, horaires et plan, tels qu'indiqués sur les sites des cafés.`];
+    if (lang === "ko") [title, description] = [`${town} 말차 카페 ${n}곳: 메뉴와 영업시간`, `${town}에서 말차를 파는 카페 ${n}곳 (${names} 등). 카페 웹사이트에 나온 메뉴, 가격, 영업시간과 지도.`];
     if (lang === "es") [title, description] = [`Matcha en ${town}: ${n} cafeterías con carta y horario`, `${n} cafeterías en ${town} sirven matcha, como ${names}. Cartas, precios, horarios y mapa, según la web de cada local.`];
   }
   return { title, description, alternates, openGraph: { title, description, url: alternates.canonical } };
