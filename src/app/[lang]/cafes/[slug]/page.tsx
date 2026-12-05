@@ -19,7 +19,7 @@ import { BusinessMessageButton } from "@/components/BusinessMessageButton";
 import { Fragment } from "react";
 import { CAFE_SECTIONS, sectionOrder, type CafeSection } from "@/lib/section-order";
 import { getCafeProfile, getCafeExtras, isTakeHome } from "@/lib/cafe-profiles";
-import { jpHours, prefLabel, prefPath } from "@/lib/jp-places";
+import { jpHours, jpMenu, prefLabel, prefPath, type JpMenu } from "@/lib/jp-places";
 import { MiniMap } from "@/components/MiniMap";
 import { DrinkIcon } from "@/components/DrinkIcon";
 import { OwnerCafeSections } from "@/components/OwnerCafeSections";
@@ -98,9 +98,67 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   if (lang === "ja") {
     title = `${c.name} メニュー・抹茶｜${loc(c, lang)}`;
     description = `${c.name}の抹茶メニュー、住所、地図。${description}`;
+    // When we hold the café's own menu (jp_menus.py), the title and snippet say what the page now has. No price words for a shared website.
+    const m = c.cc === "JP" ? jpMenu(c.id) : null;
+    if (m) {
+      title = m.sh ? `${c.name} メニュー一覧・抹茶｜${loc(c, lang)}` : `${c.name} メニュー・値段・抹茶｜${loc(c, lang)}`;
+      description = `${c.name}のメニュー${m.i.length}品${m.sh ? "" : "と値段"}（公式サイトの表記のまま）、抹茶メニュー、住所、地図。${m.i.slice(0, 3).map((x) => x[1]).join("、")}など。`;
+    }
   }
   const alternates = pageAlternates(lang, `/cafes/${cafeSlug(c)}`);
   return { title, description, alternates, openGraph: { title, description, url: alternates.canonical }, ...(c.id === DEMO_CAFE_ID ? { robots: { index: false, follow: false } } : {}) };
+}
+
+// The café's own menu (Japan): item names and prices exactly as its website writes them, under its own headings.
+// The first groups are open; a long menu continues inside a fold, still in the page for search engines.
+// Matcha items are marked, since that is what this site is about. A shared website's prices are left off.
+const MATCHA_WORD = /抹茶|まっちゃ|マッチャ|matcha|maccha/i;
+function SiteMenu({ m, t, host, date }: { m: JpMenu; t: (k: never, v?: Record<string, string | number>) => string; host: string; date: string }) {
+  const tt = t as unknown as (k: string, v?: Record<string, string | number>) => string;
+  const groups: { head: string; items: [string, string, string][] }[] = [];
+  for (const it of m.i) {
+    const g = groups[groups.length - 1];
+    if (g && g.head === it[0]) g.items.push(it);
+    else groups.push({ head: it[0], items: [it] });
+  }
+  const OPEN = 24;
+  const open: typeof groups = [];
+  const rest: typeof groups = [];
+  let n = 0;
+  for (const g of groups) {
+    (n < OPEN ? open : rest).push(g);
+    n += g.items.length;
+  }
+  const list = (gs: typeof groups) =>
+    gs.map((g, gi) => (
+      <div key={`${g.head}-${gi}`} className="mt-4 first:mt-3">
+        {g.head && <h4 className="text-[0.8rem] font-semibold tracking-wide text-ink-muted">{g.head}</h4>}
+        <ul className="mt-1 grid grid-cols-1 gap-x-10 sm:grid-cols-2">
+          {g.items.map(([, name, price]) => (
+            <li key={name} className="flex items-baseline justify-between gap-4 border-b border-line py-2">
+              <span className={`min-w-0 break-words text-[0.95rem] leading-snug ${MATCHA_WORD.test(name) ? "font-semibold text-forest" : "text-ink"}`}>{name}</span>
+              {!m.sh && <span className="max-w-[55%] text-right text-sm tabular-nums text-ink-muted">{price}</span>}
+            </li>
+          ))}
+        </ul>
+      </div>
+    ));
+  return (
+    <section aria-labelledby="cafe-site-menu" className="mt-6 max-w-4xl rounded-[10px] border border-line bg-paper-raised p-4 sm:p-5">
+      <h3 id="cafe-site-menu" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">{tt(m.sh ? "cafe.sitemenu.h.shared" : "cafe.sitemenu.h")}</h3>
+      <p className="mt-1.5 text-xs leading-relaxed text-ink-faint">
+        {tt(m.sh ? "cafe.sitemenu.note.shared" : "cafe.sitemenu.note", { n: m.i.length, date })}{" "}
+        <a href={m.u} target="_blank" rel="noopener nofollow" className="underline hover:text-ink-muted">{tt("cafe.hours.source", { host })}</a>
+      </p>
+      {list(open)}
+      {rest.length > 0 && (
+        <details className="mt-4">
+          <summary className="cursor-pointer text-sm font-medium text-matcha hover:underline">{tt("cafe.sitemenu.more", { n: m.i.length })}</summary>
+          {list(rest)}
+        </details>
+      )}
+    </section>
+  );
 }
 
 // What a saved menu quote looks like once shortened for the page; used to show the same lines only once.
@@ -173,6 +231,9 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   const hours = ownerHours.length ? ownerHours : (profile?.hours ?? extra?.hours ?? null);
   // Japan: the hours as the café's own website writes them, when no other source has them (scripts/cafes/weekly/jp_hours.py)
   const siteHours = !(hours && hours.length) && cc === "JP" ? jpHours(c.id) : null;
+  // Japan: the café's own menu, item names and prices as its website writes them (scripts/cafes/weekly/jp_menus.py).
+  // An owner's page and a researched profile menu come first: ours is only shown when neither has one.
+  const siteMenu = cc === "JP" && !owner && !(profile?.menu && profile.menu.length > 0) ? jpMenu(c.id) : null;
   const prefHref = cc === "JP" ? prefPath(c.state) : null;
   const specialist = c.focus || c.via === "name";
   // The About card (the owner's own, else the researched profile) sits beside the opening hours.
@@ -510,6 +571,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               ))}
             </ul>)}
             {c.shared > 1 && <p className="mt-3 text-xs text-ink-faint">{t("cafe.shared", { count: c.shared })}</p>}
+            {siteMenu && <SiteMenu m={siteMenu} t={t} host={hostOf(siteMenu.u)} date={fmtDate(siteMenu.d, lang)} />}
             </>
           </CafeMenuManager>
             </>

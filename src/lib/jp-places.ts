@@ -118,3 +118,19 @@ export function jpHours(id: string): JpHours | null {
   }
   return hours[id] ?? null;
 }
+
+// The café's menu as its own website writes it (data/jp-menus.json, read by scripts/cafes/weekly/jp_menus.py, 2026-12-04):
+// i = [heading, item name, price] in page order, nothing reworded and no descriptions; u = the page it was read on; d = the day;
+// sh = the website is used by several listings, so the menu is the brand's and prices are not shown (they can differ by shop).
+export type JpMenu = { i: [string, string, string][]; u: string; d: string; sh?: 1 };
+let menus: Record<string, JpMenu> | null = null;
+export function jpMenu(id: string): JpMenu | null {
+  if (!menus) {
+    try {
+      menus = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "jp-menus.json"), "utf8")) as Record<string, JpMenu>;
+    } catch {
+      menus = {};
+    }
+  }
+  return menus[id] ?? null;
+}

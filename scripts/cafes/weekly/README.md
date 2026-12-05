@@ -39,3 +39,18 @@ Cafés with no website of their own (about a third of all cafés) cannot be chec
 automated readers, show the menu only as an image, or use a login-only ordering app are also missed. New cafés appear when
 Overture / Foursquare add them (monthly releases). The weekly web spot-check (a person or Claude searching "best matcha in
 &lt;city&gt;" and comparing with the map) finds what these sources miss; add anything it finds to `gold_cafes.json`.
+
+## Japan: menus and hours from the café's own site
+
+`jp_hours.py` (opening hours) and `jp_menus.py` (item names and prices) read the text a visitor can see on a Japanese café's own
+website and keep it as written. They are not part of the weekly run: run one at a time, in the foreground, when no other crawl is
+running. Both resume from their log in `C:/temp/jp` and skip sites read in the last 60 days.
+
+```
+python -X utf8 jp_menus.py --workers 24      # about 25 minutes for ~6,600 sites; stop and start again at will
+python -X utf8 jp_menus.py --finish          # rewrite data/jp-menus.json from the log after a rule change (no fetching)
+python -X utf8 jp_menus.py --url https://...  # what would be kept from one page
+```
+
+What is shown and what is not is decided in `finish()` (trust check, same-brand check for shared websites); the rules are listed at
+the top of the script. After any change, read a random sample of the result before publishing.
