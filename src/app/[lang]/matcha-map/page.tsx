@@ -2,12 +2,11 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "@/i18n/Link";
 import { CafeFinderFromUrl } from "@/components/CafeFinderFromUrl";
-import { REGIONS } from "@/lib/cafe-regions";
 import { getAllCafes } from "@/lib/cafes";
 import { cityPath, getPlaceIndex } from "@/lib/cafe-places";
 import { CONTACT_EMAIL } from "@/lib/site";
 import { getT } from "@/i18n/server";
-import { INTL_LANG, fmtNum, isLocale, type Locale } from "@/i18n/config";
+import { isLocale, type Locale } from "@/i18n/config";
 import { pageAlternates } from "@/i18n/seo";
 import { rich } from "@/i18n/rich";
 
@@ -31,22 +30,11 @@ export default async function MatchaMapPage({ params }: { params: Promise<{ lang
   const t = getT(lang);
   const cafes = getAllCafes();
   const topCities = [...getPlaceIndex().cities.values()].filter((x) => x.cafes.length >= 3).sort((a, b) => b.cafes.length - a.cafes.length).slice(0, 40);
-  const countries = new Set(cafes.map((c) => c.cc ?? "US")).size;
-  const regionNames = REGIONS.map((r) => t(`c.region.${r.key}` as "c.region.us"));
-  // English keeps its plain "A, B and C" wording; other languages use their own list style.
-  const covered = lang === "en" ? `${regionNames.slice(0, -1).join(", ")} and ${regionNames[regionNames.length - 1]}` : new Intl.ListFormat(INTL_LANG[lang], { type: "conjunction" }).format(regionNames);
 
   return (
     <main className="flex-1 max-w-6xl mx-auto w-full px-4 py-3 sm:px-6 sm:py-6">
       <header className="mb-4 rounded-md border-2 border-matcha bg-gradient-to-br from-matcha-soft to-paper-raised px-5 py-3 shadow-sm max-sm:sr-only">
-        <p className="font-mono text-xs tracking-[0.2em] uppercase text-forest mb-1">{t("cafes.eyebrow")}</p>
         <h1 className="font-display text-2xl sm:text-3xl font-semibold text-ink leading-tight text-balance">{t("cafes.h1")}</h1>
-        <p className="mt-2 max-w-4xl text-sm text-ink-muted leading-snug">
-          {t("cafes.lede")}
-        </p>
-        <p className="mt-1 text-xs text-ink-faint">
-          {t("cafes.count", { count: fmtNum(lang, cafes.length), countries, regions: covered })}
-        </p>
       </header>
 
       <CafeFinderFromUrl contactEmail={CONTACT_EMAIL} />
