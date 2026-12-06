@@ -35,6 +35,7 @@ import { OwnerFreshness } from "@/components/OwnerFreshness";
 import { matchaItem, menuLines, saysNothing } from "@/lib/cafe-snippet";
 import { CONTACT_EMAIL, SITE_URL } from "@/lib/site";
 import { getT } from "@/i18n/server";
+import { getCafeMatchaBrands } from "@/lib/cafe-matcha-brands";
 import { INTL_LANG, isLocale, localePath, type Locale } from "@/i18n/config";
 import { pageAlternates } from "@/i18n/seo";
 import { rich } from "@/i18n/rich";
@@ -588,6 +589,27 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
             {siteMenu && <SiteMenu m={siteMenu} t={t} host={hostOf(siteMenu.u)} date={fmtDate(siteMenu.d, lang)} />}
             </>
           </CafeMenuManager>
+
+          {getCafeMatchaBrands(c.id).length > 0 && (
+            <section aria-labelledby="cafe-matcha-used" className="mt-6 overflow-hidden rounded-md border-2 border-line bg-paper-raised shadow-sm">
+              <div className="border-b-2 border-line px-5 py-4 sm:px-7">
+                <h2 id="cafe-matcha-used" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">The matcha they use</h2>
+                <p className="mt-1 text-sm text-ink-muted">Named on their own website. Tap through to see the matcha itself.</p>
+              </div>
+              <ul className="grid gap-3 p-5 sm:p-7">
+                {getCafeMatchaBrands(c.id).map((m) => (
+                  <li key={m.brand} className="rounded-md border-2 border-line bg-paper px-4 py-3">
+                    <p className="font-display text-lg font-semibold text-ink">
+                      <Link href={`/brands/${encodeURIComponent(m.brand)}`} className="text-matcha underline hover:text-forest">{m.brand}</Link>
+                      {m.product && <> &middot; <Link href={`/products/${m.product}`} className="text-matcha underline hover:text-forest">see the matcha</Link></>}
+                    </p>
+                    <p className="mt-1 text-sm text-ink-muted">&ldquo;{m.quote}&rdquo;</p>
+                    <p className="mt-1 text-xs text-ink-muted">Source: <a href={m.page} target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-forest">their website ↗</a>{m.locations > 1 ? ` · their site covers ${m.locations} locations` : ""}</p>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
             </>
           ),
           shop: (
