@@ -10,14 +10,26 @@ import menu_pass as mp
 EXCLUDE = set("""aoimatcha.com canmoreteaco.com teaembassy.com tigernutplanet.com usaginy.com grand-cafe.cz julies-bezobalu.cz tea.gr tasteoftea.com nashersculpturecenter.org stanley.cafe
 ateliermatcha.com thejuiceryworld.com marimbaworld.com noybern.ch mamawangspantry.com matchamatcha.ca teamastermatcha.com lunamatcha.com leramatcha.com kissabo.com kasamachocolate.com
 cafes-querry.com freshietea.com hikarilife.com.au sabaibrew.com gotchafreshtea.com bobagarden.cafe thehiveglasgow.com revcoffee.com coffeestoretruck.gr thecoffeestore.gr telyorganics.com
-onefolddenver.com cafejen.cz ooika.co isshikimatcha.com kaffee-welt24.de macbeeners.ca justmatcha.com milone.com ayelada.com smallbatchcoffeeroasters.co.uk""".split())
+onefolddenver.com christchurchnz.com cafejen.cz ooika.co isshikimatcha.com kaffee-welt24.de macbeeners.ca justmatcha.com milone.com ayelada.com smallbatchcoffeeroasters.co.uk""".split())
 PRODUCT = {"terriblelovecoffee.com": 1209, "weekendsbrooklyn.com": 563, "sirwaltercoffee.com": 562, "zingermansroadhouse.com": 553, "cadinhobakery.com": 553,
            "roxycafenyc.com": 410, "bklynmacs.com": 411, "miffiescoffee.com": 410, "elaichico.com": 410, "roomgroningen.nl": 406, "mizumizu.coffee": 334}
+# second look (2026-12-06): sentences the strict filter dropped because the page also had shop words; read by hand, these are cafés saying they use the brand
+ADD = {tuple(x.strip().split("|")) for x in """Matchaeologist|bean-there.com;Matchaeologist|drinksaints.com;Matchaful|buenas.coffee;Matchaful|palominocoffee.com;Mizuba Tea Co|archivecoffeeandbar.com;Mizuba Tea Co|brassbirdcoffee.com;
+Mizuba Tea Co|cafeconarte.org;Mizuba Tea Co|cafezionj.com;Mizuba Tea Co|orangeblossomco.com;Mizuba Tea Co|stillvibrato.com;Nekohama|greatwhite.cafe;Nekohama|greatwhitebrentwood.com;
+Nekohama|huckleberrycafe.com;Nekohama|miloandolive.com;Nekohama|soft-bar.com;Rishi Tea|7amsomewhere.com;Rishi Tea|brimcafe.com;Rishi Tea|cafewrenmilford.com;Rishi Tea|charmerscafe.com;
+Rishi Tea|inattesocafe.com;Rishi Tea|kinsleychicago.com;Rishi Tea|mightyoakroasters.com;Rishi Tea|oyevida.com;Rishi Tea|1215vine.com;Rocky's|asecoffee.com;Rocky's|enjoycoffee.co;
+Spirit Tea|cfcoffeecompany.com;Spirit Tea|horizonlinecoffee.com;Spirit Tea|swadesicafe.com;Marukyu|milocafe.fr;Marukyu Koyamaen|milocafe.fr;Marukyu Koyamaen|muskcafeandbar.com.au;Yamamasa|muskcafeandbar.com.au;
+Jade Leaf Matcha|thebuoysf.com;Jade Leaf Matcha|whiterabbitcoffee.com;Osada Tea|duchesscoffeeco.com;Ippodo|coffeeuproastery.com;Ito En|mokeskitchen.com;Matcha Maiden|1in20.com.au;
+Wabi Matcha|cabletop.co.nz;Wabi Matcha|shirogelato.com;Tenzo Tea|coraltreecafe.com;Teapigs|stamfordcoffeecompany.co.uk""".replace(chr(10), "").split(";") if x.strip()}
+ALIAS = {"Hug The Tea": "Hug the Tea", "Yamamasa": "Yamamasa Koyamaen", "Marukyu": "Marukyu Koyamaen"}
 NOT_IN_DB = {"Thunder Thunder Tea", "Hug The Tea", "Michi Usucha", "Wabi Matcha", "Isshiki Matcha", "Eli Tea Bar", "Wazuka", "Matcha Nude"}
 
 
 def main():
     rows = json.load(io.open("C:/temp/brandscan/cand3.json", encoding="utf-8"))
+    have = {(r[0], r[1]) for r in rows}
+    rows += [r for r in json.load(io.open("C:/temp/brandscan/cand2.json", encoding="utf-8")) if (r[0], r[1]) in ADD and (r[0], r[1]) not in have]
+    rows = [[ALIAS.get(r[0], r[0])] + list(r[1:]) for r in rows]
     db = sqlite3.connect(ROOT + "/data/matcha.db")
     prods = {}
     for pid, bn, pn in db.execute("select p.id,b.name,p.product_name from products p join brands b on b.id=p.brand_id"): prods.setdefault(bn, []).append((pid, pn))
