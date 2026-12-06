@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-11-29T16:00:05.312Z",
- "count": 781,
+ "generatedAt": "2026-12-06T16:08:24.938Z",
+ "count": 813,
  "studies": [
   {
    "id": 3,
@@ -485,7 +485,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://journal.untar.ac.id/index.php/koneksi/article/download/36384/23868",
-   "citedBy": 0,
+   "citedBy": 1,
    "sources": [
     "openalex"
    ],
@@ -601,7 +601,7 @@
    ],
    "journal": "Macedonian Pharmaceutical Bulletin",
    "year": 2026,
-   "doi": "10.33320/maced.pharm.bull.2026.72.03.288",
+   "doi": null,
    "pmid": null,
    "pmcid": null,
    "language": "en",
@@ -836,7 +836,7 @@
    "mesh": [],
    "pubTypes": [],
    "isOa": true,
-   "oaUrl": "https://doi.org/10.58578/mikailalsys.v4i2.10040",
+   "oaUrl": "https://ejournal.yasin-alsys.org/mikailalsys/article/download/10040/7281/10040.pdf",
    "citedBy": 1,
    "sources": [
     "openalex"
@@ -1037,7 +1037,7 @@
     "review-article"
    ],
    "isOa": true,
-   "oaUrl": "https://doi.org/10.3390/dj14060363",
+   "oaUrl": "https://www.mdpi.com/2304-6767/14/6/363/pdf",
    "citedBy": 0,
    "sources": [
     "pubmed",
@@ -1547,6 +1547,39 @@
    "kind": "article"
   },
   {
+   "id": 983,
+   "title": "Data-Driven Economics: Measuring and Modeling Networks · The Economics of Interdependence, Chapter Twelve",
+   "authors": [
+    "Ammanuel Santa Anna"
+   ],
+   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+   "year": 2026,
+   "doi": "10.5281/zenodo.24863231",
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Observational (human)",
+   "relevance": "mention",
+   "mentions": 1,
+   "topics": [
+    "Market, culture and sustainability",
+    "L-theanine and caffeine",
+    "Food products and applications"
+   ],
+   "matchaIn": "abstract",
+   "abstract": "Imagine Agnes, a barista extraordinaire known for her latte art so intricate it looked like miniature Renaissance paintings. Agnes loved her job, the camaraderie with her colleagues, and the endless stream of caffeine-craving humans she fueled daily. But lately, something had been nagging at her. The café was facing a slump, customers dwindling faster than frothed milk in an unattended cappuccino. The owner, bless his optimistic soul, kept attributing it to \"seasonal fluctuations\" and muttering about \"the fickle nature of the modern coffee consumer.\" Agnes, however, wasn't buying it. She suspected something deeper, a shift in the city's caffeine landscape. Whispers of new cafes popping up like dandelions after spring rain had reached her ears. A trendy matcha spot just down the street was drawing crowds with promises of zen-like tranquility and Instagrammable green drinks. In this chapter: The Story · The Living-Systems Idea · The Math — Spelled Out · In the Markets · Operationalize It · The Luminous Lens · Reflection Prompts · References. Chapter Twelve of The Economics of Interdependence, Volume 4 of the Living Systems Textbooks, a thirty-six-volume arc from economics to finance read through living-systems and complexity science, by Ammanuel Santa Anna (Luminous Prosperity Inc., 2026). The chapter is deposited on its own and as part of the book (doi:10.5281/zenodo.24862910). Read about it at https://economics.hautelumiere.life/. The house: hautelumiere.life. Part of the Luminous Library, held as a public trust: free to read, for everyone, for ever, under the Luminous Library Licence 1.0 (https://hautelumiere.life/library-licence). Every right is reserved to the Author.",
+   "keywords": [],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://doi.org/10.5281/zenodo.24863231",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "book"
+  },
+  {
    "id": 921,
    "title": "Decoding Matcha: a deep dive into its phenolic and flavonoid secrets",
    "authors": [
@@ -1561,7 +1594,7 @@
    ],
    "journal": "Macedonian Pharmaceutical Bulletin",
    "year": 2026,
-   "doi": "10.33320/maced.pharm.bull.2026.72.03.277",
+   "doi": null,
    "pmid": null,
    "pmcid": null,
    "language": "en",
@@ -1908,7 +1941,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://syadani.onlinelibrary.id/index.php/JS/article/download/990/829",
-   "citedBy": 0,
+   "citedBy": 1,
    "sources": [
     "openalex"
    ],
@@ -2240,7 +2273,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 2,
+   "citedBy": 4,
    "sources": [
     "pubmed",
     "openalex",
@@ -2811,6 +2844,54 @@
    "kind": "article"
   },
   {
+   "id": 984,
+   "title": "Fluoride concentrations in commercially available ready-to-drink high-protein beverages in Thailand",
+   "authors": [
+    "Nutsiree Smutkeeree",
+    "Tipparat Parakaw",
+    "Pornpen Dararat",
+    "Sawanya Prutthithaworn"
+   ],
+   "journal": "Mahidol Dental Journal",
+   "year": 2026,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Randomized controlled trial",
+   "relevance": "subject",
+   "mentions": 3,
+   "topics": [
+    "Safety, contaminants and toxicity",
+    "Food products and applications",
+    "Aroma, flavor and sensory"
+   ],
+   "matchaIn": "keywords",
+   "abstract": "Objectives: To determine fluoride concentrations in commercially available ready-to-drink high-protein dairy and plant-based beverages in Bangkok, Thailand, and to compare them by milk type and flavoring source. Materials and Methods: 53 ready-to-drink high-protein beverages from 15 brands; 23 lactose-free, 9 cow’s milk-based, and 21 plant-based were purchased in Bangkok between March and May 2026. Three production batches of each product were analyzed in triplicate using a fluoride ion-selective electrode. Product means (n = 53) were compared by milk type and flavoring source using Kruskal–Wallis tests followed by Dunn pairwise comparisons with Bonferroni correction, and separate linear mixed models for milk type and flavoring source, with brand as a random intercept, were used to account for clustering of products within brands (significance level, p < .05). Results: Fluoride concentrations ranged from non-detectable to 1.17 mg/L, and 18 products (34.0%) were nondetectable in all three batches. Concentrations differed among milk types (χ²(2) = 10.157, p = .006); plant-based products exceeded cow’s milk-based products (p = .010), but not after accounting for brand (p = .187). Concentrations also differed among flavoring sources (χ²(3) = 13.762, p = .003); tea-containing products exceeded cocoa- or coffee-containing (p = .001) and plain products (p = .023), and after accounting for brand, tea-containing products exceeded all other flavoring sources (all adjusted p < .001). Only matcha–containing products exceeded 0.50 mg/L, at 1.17 and 0.87 mg/L. None of the products declared fluoride content on the label. Conclusion: Fluoride concentrations in ready-to-drink high-protein beverages in Thailand were generally low but varied widely. Tea-containing products had the highest concentrations; the highest values were observed in two matcha-containing products. Although plant-based products showed higher fluoride concentrations than cow’s milk-based products, this difference was not statistically significant after accounting for brand. Because fluoride content is not labeled, these beverages should be considered when assessing total fluoride intake in young children during tooth development.",
+   "keywords": [
+    "fluoride",
+    "ready-to-drink beverages",
+    "high-protein beverages",
+    "plant-based milk",
+    "cow's milk",
+    "matcha",
+    "fluoride intake",
+    "tooth development",
+    "young children",
+    "food labeling",
+    "Bangkok"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://he02.tci-thaijo.org/index.php/mdentjournal/article/download/285407/193017",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
    "id": 904,
    "title": "From Buffers to Food Matrices: tKeima-Based Fluorescent Biosensing of Metal Ions in Beverages.",
    "authors": [
@@ -2983,8 +3064,8 @@
    "pubTypes": [
     "Review"
    ],
-   "isOa": true,
-   "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jsfa.70492",
+   "isOa": false,
+   "oaUrl": null,
    "citedBy": 1,
    "sources": [
     "pubmed",
@@ -3331,7 +3412,7 @@
    "authors": [
     "Forever Healthy Foundation"
    ],
-   "journal": "",
+   "journal": "evipedia.ai",
    "year": 2026,
    "doi": "10.83333/evipedia.9109-1346",
    "pmid": null,
@@ -3870,6 +3951,47 @@
    "kind": "article"
   },
   {
+   "id": 706,
+   "title": "INCREASING THE COMPETITIVENESS OF WET CAKE SMEs THROUGH PRODUCT DIVERSIFICATION AND PACKAGING RE-BRANDING IN PANDANSARI VILLAGE",
+   "authors": [
+    "Hari Muharam",
+    "Ramlan Ramlan",
+    "May Mulyaningsih"
+   ],
+   "journal": "International Journal of Engagement and Empowerment (IJE2)",
+   "year": 2026,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Sensory / consumer",
+   "relevance": "mention",
+   "mentions": 1,
+   "topics": [
+    "Aroma, flavor and sensory",
+    "Market, culture and sustainability"
+   ],
+   "matchaIn": "abstract",
+   "abstract": "The micro-scale culinary sector in Pandansari Village, Bogor Regency, has promising economic potential. However, nine small and medium-sized cake-making small and medium-sized enterprises (SMEs) in this region are experiencing stagnation due to a lack of product innovation, both in terms of flavor variants, shapes, and conventional packaging. This condition reduces product competitiveness and hinders penetration into modern markets and the digital marketing ecosystem. This Community Service (PKM) activity aims to increase the capacity of SME partners in diversifying products andre-brandingpackaging to increase added value (perceived value) and product competitiveness. The approach used isParticipatory Action Research (PAR) which includes the observation stage, education (product management training), production assistance (prototyping), and evaluation. This activity resulted in a significant increase in partners' understanding of the strategy.line fillingand packaging. Practically, 100% of partners succeeded in creating innovative new flavor variants (matcha, premium cheese, red velvet) and modify the shape of the cake intobite-size. In addition, partners have successfully implemented packagingfood gradevariouswindow boxcomplete with informative labeling as brand identity (brandingProduct diversification and packaging standardization interventions have proven effective in transforming SME products into high-value products that meet aesthetic and hygiene standards to compete in modern retail and marketing markets.online.",
+   "keywords": [
+    "product diversification",
+    "product competitiveness",
+    "small and medium-sized enterprises",
+    "culinary industry",
+    "brand identity",
+    "Pandansari village"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://ije2.esc-id.org/index.php/home/article/download/264/259",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
    "id": 708,
    "title": "Inovasi Usaha Es Krim Goreng sebagai Peluang Kewirausahaan Kreatif",
    "authors": [
@@ -4175,6 +4297,49 @@
    "kind": "article"
   },
   {
+   "id": 985,
+   "title": "MATCH: A Global Matcha Market, Quality, and Trade Database",
+   "authors": [
+    "Edward W. Sun",
+    "Wanzhu Zhao",
+    "Yi‐Ting Chen",
+    "Siyuan Lu"
+   ],
+   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+   "year": 2026,
+   "doi": "10.5281/zenodo.24457759",
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Observational (human)",
+   "relevance": "subject",
+   "mentions": 5,
+   "topics": [
+    "Processing, milling and quality",
+    "Market, culture and sustainability"
+   ],
+   "matchaIn": "title",
+   "abstract": "Research on matcha draws on product listings, consumer reviews, analytical reports, and tea-sector statistics that differ in format and scope. We introduce MATCH (Matcha Archive of Tasting, Commerce, and Heritage), a curated database that organizes these sources. This version of MATCH contains 447,387 records across 15 tables, including 5,149 quoted prices, 31,115 complete captured reviews, and 29,570 matcha laboratory results. We also include product descriptions, production statistics, competition results, and selected source texts to provide additional context. The collection also includes 370,980 monthly green-tea trade records. MATCH provides a basis for studying product positioning, consumer evaluations, measured composition, and tea-sector change, while preserving distinctions between observation types.",
+   "keywords": [
+    "matcha",
+    "green tea",
+    "tea trade",
+    "consumer reviews",
+    "product quality",
+    "tea composition",
+    "product positioning"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://doi.org/10.5281/zenodo.24457759",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
    "id": 58,
    "title": "Matcha – an ordinary tea or a superfood with remarkable health benefits? A review of human and animal studies",
    "authors": [
@@ -4267,7 +4432,7 @@
    "mesh": [],
    "pubTypes": [],
    "isOa": true,
-   "oaUrl": "https://doi.org/10.5281/zenodo.22071625",
+   "oaUrl": "https://zenodo.org/records/22071626/files/118-Rohit%20Chavan.pdf",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -4313,7 +4478,7 @@
    "mesh": [],
    "pubTypes": [],
    "isOa": true,
-   "oaUrl": "https://doi.org/10.5281/zenodo.24542376",
+   "oaUrl": "https://zenodo.org/records/24542377/files/matcha-green-tea-camellia-sinensis-evidence__zenodo__1795636833.pdf",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -4471,6 +4636,39 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 986,
+   "title": "Matcha and the possibility of inducing hepatotoxicity.",
+   "authors": [
+    "Mohamed Tamer Khamis Ahmed"
+   ],
+   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+   "year": 2026,
+   "doi": "10.5281/zenodo.24692241",
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Not classified (no abstract)",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [],
+   "matchaIn": "title",
+   "abstract": "",
+   "keywords": [
+    "matcha",
+    "hepatotoxicity",
+    "green tea"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://doi.org/10.5281/zenodo.24692241",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -4688,36 +4886,36 @@
    "authors": [
     "Forever Healthy Foundation"
    ],
-   "journal": "",
+   "journal": "evipedia.ai",
    "year": 2026,
    "doi": "10.83333/evipedia.9858-7000",
    "pmid": null,
    "pmcid": null,
    "language": "en",
-   "design": "Agronomy / cultivation",
+   "design": "Food science / processing",
    "relevance": "subject",
-   "mentions": 7,
+   "mentions": 8,
    "topics": [
+    "Cognition, mood and stress",
     "Metabolism and weight",
     "Cardiovascular and blood pressure",
-    "L-theanine and caffeine",
-    "Cancer"
+    "Antioxidants and polyphenols"
    ],
    "matchaIn": "title",
-   "abstract": "Matcha is whole green tea leaf, shade-grown, powdered and swallowed rather than steeped. That format decision explains both sides of its profile: a larger delivered dose of the tea compounds that have been studied for decades, and a larger delivered dose of whatever the leaf absorbed from the soil. What holds up best is unglamorous. Pooled trial evidence shows small, reliable reductions in cholesterol and blood pressure, though almost all of it comes from ordinary green tea rather than matcha itself. Large population studies link long-term tea drinking to living longer, but the people who drink tea differ in many other ways, and the apparent benefit stops growing past about two cups a day. The claims that draw people in — sharper thinking, better sleep, cancer protection — rest on small, short studies, and the cancer evidence points in opposite directions depending on study design. The risks are mostly manageable and mostly about timing. Matcha reliably blocks absorption of iron and of a long list of common medications, and it carries real caffeine. The liver concern belongs to concentrated capsules taken on an empty stomach, not to tea. Almost all matcha-specific human research was run by the tea company ITO EN, and the product testing behind the sourcing information is sold by subscription. For someone already doing the fundamentals well, matcha is a pleasant habit with a modest, honestly small measurable return — not a lever that changes the trajectory.",
+   "abstract": "Matcha is powdered, shade-grown green tea eaten as a whole leaf, which delivers more of green tea's antioxidant compounds, its calming amino acid and caffeine than steeped tea. For health-focused adults willing to build daily habits, the best-supported benefit is a short-lived sharpening of attention, shown by two independent research teams, overlapping with caffeine's effect and not seen in a year-long study of older adults with memory decline. A calmer response to stress has been shown in one small study and depends on the product's makeup. Claims of better memory in older age, better sleep, weight loss and lower cholesterol, blood pressure or blood sugar rest on mixed results or on studies of brewed green tea and extracts rather than matcha. The strongest longevity signal, lower death rates among heavy green tea drinkers in Japan, comes from population data that cannot prove cause and does not test matcha. Risks at usual beverage amounts appear small. Liver injury is documented mainly with concentrated green tea extracts, but rare reactions to green tea occur and recur on re-exposure. Caffeine can disturb sleep when taken late, tea compounds reduce plant iron absorption, and green tea lowers blood levels of some heart and blood-pressure medicines. The evidence base for matcha itself is small, short and in large part produced or sponsored by a leading matcha maker or an industry research group, conflicts of interest that temper its positive findings. Matcha is best understood as a pleasant caffeinated habit with plausible but unproven long-term benefits.",
    "keywords": [
     "matcha",
     "green tea",
-    "health benefits",
+    "caffeine",
+    "antioxidants",
+    "attention",
+    "stress response",
     "longevity",
-    "cholesterol",
-    "blood pressure",
-    "cancer risk",
+    "liver injury",
     "iron absorption",
     "drug interactions",
-    "caffeine",
-    "hepatotoxicity",
-    "tea consumption"
+    "sleep",
+    "weight loss"
    ],
    "mesh": [],
    "pubTypes": [],
@@ -4889,6 +5087,41 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://apcz.umk.pl/QS/article/download/74051/47315",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 987,
+   "title": "Matcha grüne Energie für jeden Tag",
+   "authors": [
+    "Samira Dang",
+    "Hoang Dang",
+    "Gräfe und Unzer"
+   ],
+   "journal": "",
+   "year": 2026,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "de",
+   "design": "Not classified (no abstract)",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [],
+   "matchaIn": "title",
+   "abstract": "",
+   "keywords": [
+    "matcha",
+    "green tea",
+    "energy"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -5496,7 +5729,7 @@
     "review-article"
    ],
    "isOa": true,
-   "oaUrl": "https://doi.org/10.3390/foods15101810",
+   "oaUrl": "https://www.mdpi.com/2304-8158/15/10/1810/pdf",
    "citedBy": 10,
    "sources": [
     "pubmed",
@@ -6069,6 +6302,55 @@
    "kind": "article"
   },
   {
+   "id": 988,
+   "title": "Phytochemical Profiling of Commercial Green Tea, Matcha, and Green Tea Dietary Supplements and In Vitro Antifungal Activity of Tea Extracts",
+   "authors": [
+    "Özge Deniz Yılmaz",
+    "Alev Önder",
+    "Suna Sibel Rızvanoğlu",
+    "Müjde Eryılmaz",
+    "Mustafa Abdullah Yılmaz"
+   ],
+   "journal": "Plants",
+   "year": 2026,
+   "doi": "10.3390/plants15233816",
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "In vitro / cell study",
+   "relevance": "subject",
+   "mentions": 5,
+   "topics": [
+    "Antioxidants and polyphenols",
+    "Food products and applications"
+   ],
+   "matchaIn": "title",
+   "abstract": "Green tea products from Camellia sinensis (L.) Kuntze are widely consumed because of their phenolic-rich composition and associated health-promoting properties. However, commercial green tea products, including matcha and dietary supplements, vary considerably in phytochemical composition owing to differences in raw materials, processing, and formulation. In this study, the phenolic profiles of commercial green tea, matcha, and green tea-containing dietary supplements available in Türkiye were comparatively evaluated, while in vitro antifungal activity was investigated particularly for green and matcha tea extracts. Tea samples were prepared by aqueous infusion, lyophilized, and analyzed using a previously validated LC-ESI-MS/MS method targeting 53 phytochemicals. Concentrations were expressed per gram of dry aqueous extract for tea samples and per gram of capsule contents for supplements; however, these reporting bases are not directly equivalent. Antifungal activity was evaluated against Candida albicans ATCC 10231, C. krusei RSKK 3016, C. parapsilosis ATCC 22019, C. parapsilosis RSKK 994, and C. glabrata RSKK 4019 using the broth microdilution method. Commercial products exhibited substantial differences in their phenolic composition, particularly in catechin derivatives, indicating variability in the composition of the tested products. In particular, epigallocatechin gallate (EGCG), epigallocatechin (EGC), epicatechin (EC), and epicatechin gallate (ECG) were the predominant catechin derivatives detected in standardized dietary supplements. Eight of the ten tea extracts inhibited the tested C. parapsilosis and C. glabrata strains at minimum inhibitory concentrations (MICs) of 6.25–25 mg/mL. GT2 exhibited the lowest MIC against C. glabrata RSKK 4019, at 6.25 mg/mL. None of the extracts completely inhibited the growth of the tested C. albicans or C. krusei strains at concentrations up to 25 mg/mL. The interpretation of the findings is limited, as the results reflect only the chemical variability of the tested products, and the in vitro antifungal activity of the selected tea extracts in this study. Consequently, these findings do not provide definitive evidence of causal relationships or synergistic interactions between the aforementioned compounds and the observed antifungal activity.",
+   "keywords": [
+    "green tea",
+    "matcha",
+    "Camellia sinensis",
+    "dietary supplements",
+    "phenolic compounds",
+    "catechins",
+    "epigallocatechin gallate",
+    "epigallocatechin",
+    "epicatechin",
+    "epicatechin gallate",
+    "antifungal activity",
+    "Candida parapsilosis"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://www.mdpi.com/2223-7747/15/23/3816/pdf",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
    "id": 935,
    "title": "Popular Beverage Matcha Tea: Phenolic Compound Phytochemistry and Effects on Cognitive Function",
    "authors": [
@@ -6279,6 +6561,43 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://ejournal.upnb-journal.com/index.php/abdima/article/download/318/361",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 989,
+   "title": "PRODUCTION, COMPOSITION, AND BIOLOGICAL PROPERTIES OF MATCHA TEA",
+   "authors": [
+    "Alara Kanici",
+    "İlkay Koca"
+   ],
+   "journal": "Ondokuz Mayıs University - AVESIS",
+   "year": 2026,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Not classified (no abstract)",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [],
+   "matchaIn": "title",
+   "abstract": "",
+   "keywords": [
+    "matcha tea",
+    "tea production",
+    "tea composition",
+    "biological characteristics",
+    "Camellia sinensis",
+    "green tea"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -6538,7 +6857,7 @@
    "authors": [
     "Nourh A. M. Aleid",
     "Rehab F. M. Ali",
-    "Raghad M. Alhomaid",
+    "Raghad Mohammad Alhomaid",
     "Hend F. Alharbi",
     "Sami A. Althwab"
    ],
@@ -7412,7 +7731,7 @@
    "mesh": [],
    "pubTypes": [],
    "isOa": true,
-   "oaUrl": "https://doi.org/10.5281/zenodo.21440267",
+   "oaUrl": "https://zenodo.org/records/21440268/files/Maintenance_Repair_Theory_of_Aging_RU.pdf",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -7604,7 +7923,7 @@
    "title": "The Price of Premium: A Case Study of “Ceremonial Matcha” and Social Media Myth-Making",
    "authors": [
     "Stephanie Stephanie",
-    "Tan Gia Bao Huynh"
+    "Huynh Tan Gia Bao"
    ],
    "journal": "IAFOR Journal of Cultural Studies",
    "year": 2026,
@@ -8114,8 +8433,8 @@
    ],
    "mesh": [],
    "pubTypes": [],
-   "isOa": false,
-   "oaUrl": null,
+   "isOa": true,
+   "oaUrl": "https://doi.org/10.64628/aao.q5tgaymsd",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -8555,9 +8874,9 @@
     "Chlorophyll"
    ],
    "pubTypes": [],
-   "isOa": true,
-   "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/pce.70000",
-   "citedBy": 14,
+   "isOa": false,
+   "oaUrl": null,
+   "citedBy": 15,
    "sources": [
     "pubmed",
     "openalex",
@@ -9442,7 +9761,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.biorxiv.org/content/biorxiv/early/2025/02/03/2025.01.29.635473.full.pdf",
-   "citedBy": 1,
+   "citedBy": 2,
    "sources": [
     "openalex",
     "europepmc"
@@ -9763,6 +10082,42 @@
     "Yabukita",
     "cultivar selection"
    ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 990,
+   "title": "Comparative Bioaccessibility and Bioactivity of Matcha and Sencha Green Tea During Simulated Digestion",
+   "authors": [
+    "Gordana Rusak",
+    "Ivana Šola",
+    "Valerija Vujčić  Bok"
+   ],
+   "journal": "CROSBI - Croatian Scientific Bibliography (CroRIS)",
+   "year": 2025,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "In vitro / cell study",
+   "relevance": "subject",
+   "mentions": 8,
+   "topics": [
+    "Gut and microbiome",
+    "Metabolism and weight",
+    "Antioxidants and polyphenols",
+    "Processing, milling and quality"
+   ],
+   "matchaIn": "title",
+   "abstract": "Green tea is widely recognized for its health-promoting polyphenols, but the impact of tea type and preparation on their bioaccessibility and functionality remains underexplored. This study compared the polyphenol content, antioxidant capacity, and antidiabetic potential of powdered Matcha and bagged Sencha tea during in vitro digestion. Across all phases of digestion, Matcha consistently exhibited significantly higher levels of total phenols (TP), flavonoids (TF), flavanols (TFLA), antioxidant activity (ABTS, FRAP), and α-glucosidase inhibition compared to Sencha. Following the gastric phase, Matcha showed TP, TF, and TFLA levels that were 2.6-, 1.4-, and 1.2-fold higher (p < 0.05), respectively. Concentrations of key phenolics, including gallic acid, gallocatechin, epigallocatechin, quercetin, and kaempferol, were also significantly elevated in Matcha (1.2–1.8×). Antioxidant potential was 3.2× higher (ABTS) and 1.1× higher (FRAP), while α-glucosidase inhibition was 1.8× stronger. After the intestinal phase, Matcha retained significantly higher TP (3.4×), TFLA (1.7×), antioxidant activity (2.4× ABTS, 2.0× FRAP), and α-glucosidase inhibition (1.7×), though differences in individual phenolics (except gallic acid) diminished. This study is the first to demonstrate that co-digestion of Matcha powder with its water extract enhances the bioaccessibility of polyphenols and results in superior antioxidant and antidiabetic properties compared to Sencha. These findings support the functional superiority of Matcha tea and inform its use in dietary strategies targeting metabolic health.",
+   "keywords": [],
    "mesh": [],
    "pubTypes": [],
    "isOa": false,
@@ -10324,7 +10679,7 @@
    "authors": [
     "Ayşe Nur Zambak",
     "Sema Samatya Yılmaz",
-    "Bedriye Uçpinar",
+    "Bedriye Ucpinar",
     "Hüseyin Uzuner",
     "Ayşe Aytaç"
    ],
@@ -10419,7 +10774,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 4,
+   "citedBy": 5,
    "sources": [
     "openalex"
    ],
@@ -11408,8 +11763,8 @@
    ],
    "mesh": [],
    "pubTypes": [],
-   "isOa": false,
-   "oaUrl": null,
+   "isOa": true,
+   "oaUrl": "https://doi.org/10.64628/aai.k3j9xqt53",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -11426,7 +11781,7 @@
     "Marwa M. El Sayed",
     "Mohammed H Fagir",
     "Dalia K. El Dein",
-    "Dalia Mohsen"
+    "Dalia M Mohsen"
    ],
    "journal": "Polymers and Polymer Composites",
    "year": 2025,
@@ -11473,7 +11828,7 @@
    "authors": [
     "YUKUN, HE",
     "HE, YUZHONG",
-    "Kiyoyama, Yohei",
+    "Yohei Kiyoyama",
     "Ishida, Shigeyuki",
     "Hama-cha Co-Creation Team"
    ],
@@ -11506,7 +11861,7 @@
    "mesh": [],
    "pubTypes": [],
    "isOa": true,
-   "oaUrl": "https://doi.org/10.5281/zenodo.17531993",
+   "oaUrl": "https://zenodo.org/records/17531994/files/hamacha-1-1.pdf",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -11675,7 +12030,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 15,
+   "citedBy": 16,
    "sources": [
     "pubmed",
     "openalex",
@@ -11731,7 +12086,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2304-8158/14/9/1518/pdf?version=1745657933",
-   "citedBy": 9,
+   "citedBy": 10,
    "sources": [
     "pubmed",
     "openalex",
@@ -11873,7 +12228,7 @@
    ],
    "journal": "Proceedings Series on Social Sciences & Humanities",
    "year": 2025,
-   "doi": "10.30595/pssh.v28i.1966",
+   "doi": null,
    "pmid": null,
    "pmcid": null,
    "language": "en",
@@ -11954,8 +12309,8 @@
    "pubTypes": [
     "Evaluation Study"
    ],
-   "isOa": true,
-   "oaUrl": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/jsfa.14385",
+   "isOa": false,
+   "oaUrl": null,
    "citedBy": 14,
    "sources": [
     "pubmed",
@@ -11988,12 +12343,10 @@
    "matchaIn": "abstract",
    "abstract": "This work is a study of philosophy and aesthetics on the notion of waåi in the Japanese Way of Tea, chadô. In the following, in order to understand the historical background and context of this study, a sr¡mmary of the history of Tea is introduced.rThis historical overview as an introduction, focuses on the Mwomachi-Momoyama (1393-1602) period, the period of the Great Tea Masters Shukô, Jô-ô and Rikyû. To consider, in any detail, the historical development of the aesthetics of Tea beyond the limie of this period would broaden the scope of investigation far beyond my purpose. However, in order to explain the subject of this study, the philosophical and aesthetic aspects of wabi in the Way of Tea, some later sources (dated after 1602) have been seen as essential to the study. People had been drinking tea long before 772 when the 8th-centur¡' Chinese sage, Rilcu'u (E ¡¡), wrote the Classic of Tea, Chakyô (* #3F which contains information on the origins of tea' the tea utensils and on the etiquette of drinking, preparing and senring tea. According to Chaþô, tea came from Southern countries, and belongs to the camellia family. The first references to tea-drinking in Japanese records date to the early Heian period when Saichô (767- 822), Kûkai and other Buddhist monks went to China to study. The priest Eichfi , who studied Sanron (Mâdhyamilca) Buddhism in China and lived there for more than thirty years, brought tea back to Japan. The emperor of Japan at that time, Emperor Saga (r.810-823), was highly interested in things Chinese: civilisation in general, customs, manners, poetry and, of cou¡se, tea, which he was served by Eichû during the imperial excursion to Lake Biqa. Thereafter, tea was sewed at imperial banquets, poetry gatherings and after Buddhist ceremonies. Emperor Saga even had a tea garden built inside the imperial palace for the use of the nobility. The summary is based on the studies of Murai Yasuhiko, A Brief Hßtory of Tea in Japan in Chanoyu: the Urasenke Tradition (1988) and Herbert Plutschow, Hßtorical Chanoyu (1986). See Murai 1988, pp.3-35. For fi¡rther information on the history of Tea see, for example, Sadfer 1962 (Cha-no-yu: The Japanese Tea Ceremony): Kuwata 1958 (Nihon Chadô Shi); Kuwata 1987 (Chadô no Rekishí); Kumakura 1990 (Chanoyu no Rekishi: Sen no RilEti made);Tanaka and Tanaka 1998 (The Tea Ceremony); Sen 1998 (I7æ Japanese llay of Tea: From íts Origins in China to Sen Riþi). Chakyô inCKZ I, pp.3-118. See the original classical Chinese version with Japanese translation and some comments on the texl-See also Sen 1998, pp.l-30.z InrnooucuoN when the Heian aristocracy lost interest in tea, the habit of drinking tea continued among the Buddhist monks for its medical properties and alertness in meditation. The priest Eison (1201-1290) ftom saidaiji temple served rea while ravelling on the Tôkaidô road to Kamakura fying to cure the sick by means of tea. Eison is considered the first to introduce tea to ordinary people.3He was also the first to serve tea to a large public gathering in l28l for the celebration of deliverance from the Mongol invasion. This event, called ùhanori, still takes place at The Saidaiji temple in Nara.aThe custom of drinking tea varied during each chinese dynasty: the Tang dynasty preferred dancha tea balls, the song dynasty prefened the powdered te4 *ùile the Ming dynasty favoured the roasted green tea called, sencha in Japanese.A new era in tea culture sta¡ted when the priest Eisai (l l4l-1215), the founder of Rinzai zen in Japan, introduced powdered tea (matcha) to Japan. Eisai wrote the two-volume treatise Kissa YôjôkL 'Preservation of Health Through Drinking Tea',and it is said that he presented a copy to the shogun Minamoto no sanetomo in order to cure his hangovers with tea. Eisai brought some tea seeds from china and presented them to a temple in the northern part of Kyûshû. In 1207 he met the priest Myôe (1173-1232), who, like Eisai, was a rypical medieval eclectic trying to unite va¡ious Buddhist teachings,s and gave him some seeds for planting tea at his temple, Kôzanji, in the hills Northwest of Kyôto. Myôe is said to have established ten virtues oftea and had them inscribed on a tea kettle, which a¡e as follows: Tea has the blessing of all deities. It promotes filial piety and drives away evil spirits. Tea banishes drowsiness and keeps the five intemal organs in harmony. It wards offdiseases and strengthens friendship. In addition, it disciplines body and mind and destroys all passions, but gives a peacefrrl death.óMyôe is said have passed tea seeds to the powerful Konoe clan, who planted them in their lands in Uji, South-east of Kyôto, which established the famous Uji tea, highly esteemed even today, in Japan. Once the cultivation of tea and the custom of drinking was established in Japan, two more factors from the Zen tradition contributed to the development of chanoyu, Tea as an Art: one is the Tea etiquette, sarei, and the other the Tea taste, chasukí (the style of serving tea and selection of the utensils used). The Tea etiquette is based on the monastic codes observed in Chinese temples. Tllre Zen priest Dôgen7 çt200-tZSl), who conveyed the .Sófó school to Japan, wrote what 3 Plut.hoo'198ó, p. 50. Eison also started the custom of serving tea to the Shintô deiry Hachiman, a protector of .Saidaiji temple and this ceremonial service takes place.o S.n 1998, pp.80-82.5 Plut\"\"hot\" 198ó, p.42; Sen 1998,pp.75-78.6 Plutr.hot,1986, p. 43. According to Plutschow, these attributes clearly reveal traces of various traditions: Shinto, Confrrcianism, Taoism and Buddhism. He also sees them as a testimony to the cultural and religious eclecticism typical ofttre feudal period (l 185-1868). HnronrorCnroõ was probably the first monastic code in Japan called Eihei Shingi. Dôgen was so impressed by the use of ceremonial tea in Chinese 7-en temples that he made this custom one of the strictly regulated ceremonial events in monasteries. The Tea taste at that time was based on the Chinses style of the formal tea service at the Zen temples. Ceremonies involved Chinese scrolls of the porraits and calligraphy of high priests, monochrome ink landscapes infr¡sed with Zen spint, tenmoht tea bowls and other ceremonial articles. The tea gatherings, as well as the wakø gatherings, took place in the large banquet halls (called kaishô) of the villas and palatial residences. Early Muromachi penod tatami mats came into use as wall-towall coverings as did the custom of displaying Chinese art objects in the tolconoma. This new way of serving tea was called shoin style of chanoyu. The shoin style of Tea became especially popular among the warrior class and Ashikaga shoguns who had shown a great interest in collecting famous pieces of Chinese Art. Collecting Íeasures from the continent became so extensive that connoisseur attendants called dôbôshûwerc needed to take care ofevaluating the paintings and art objects imported ûom China. The dôbôshû were in charge of the displaying of the objects in a proper way. Those entrusted with such cultural affairs were, in general, artistically talented and discriminating men who were also on intimate terms with the shogunate.sThey were allowed to add the suffix ani (from Amida) to their names, such as Nôami , Geiami (1431-1485), and Sôami (lM5?-1525). This suffrx often appea¡s in the names of the famous Nó dramatists, such as Kanami and Zeami (1363-1443?) who both enjoyed Ashikaga Yoshimitsu favour. It is noted that there is no direct connection between Te4chadô, and Dôgen who was Sdld school of Zen Master, since Tea, chadô, is usually connected with the Ri¡uai school of Zen. However, later in Chapter 2 t shall cite some of Dôgen's texts to show that ideas similar to those in Tea were also taught by Dôgen earlier. Even though there might not have been any ¡nteraction between different schools, these ciations suggest that some of the central themes in Zen or in Tea were quite commonly recognised by the literati and cultural circles in the times of Shukô, Jô-ô and Riþrû. According to another theory, Dôgen would have even studied under lklq¡û, but there is not enough evidence 10 support this claim. Ikþú, on the other hand, did not leave behind written teachings that could be used here. See Matsunaga and Matsunaga 197 6, pp.230-231, 233-235. Varley 1986, pp.ll0-lll.See also Matsunaga and Matsunaga 1976, p. 134; Plutschow 1986, pp.62-64. According to Matsunag4 the suffix ami derives ñom the'Jiskî AniCulture'which has its roots in the early l5th century. The founder of the school was the monk Ippen (1239-1289), and he called his groupTrsåú (7i school). Tbey were originally wandering monks, but by the l5th century they had received protection from the Ashikaga government, which founded temples, and in return for the Ashikaga shogunate, they started to perform rituals for the peace and prosperity ofthe nation. They held an important cultural role during the Muromachi period. In addition, dôbóshús were attired as Buddhist priests and, were probably members of the Jishú. Plutschow remarks that dóbôshtûs were mostly men of the lower classes and had to enter the priesthood in order to s€rvc shoguns so intimately.",
    "keywords": [
+    "wabi",
     "tea ceremony",
     "tea aesthetics",
-    "tea history",
-    "Momoyama period",
-    "Sen no Rikyū",
-    "tea utensils"
+    "Momoyama period"
    ],
    "mesh": [],
    "pubTypes": [],
@@ -12979,7 +13332,7 @@
     "Gabriel da Silva Semione",
     "Isabela Zampirolli Leal",
     "Lídia Cheidde",
-    "Karlos Daniell dos Santos",
+    "Karlos Daniell Araújo dos Santos",
     "Luiz Guilherme Silva Almeida",
     "Matheus Mendonça Pereira"
    ],
@@ -13175,6 +13528,46 @@
    "kind": "article"
   },
   {
+   "id": 762,
+   "title": "Matcha latte for the likes: how ‘performative eating’ is changing our relationship with food",
+   "authors": [
+    "Lauren Ball",
+    "Emily Burch",
+    "Pearl Wong"
+   ],
+   "journal": "The Conversation",
+   "year": 2025,
+   "doi": "10.64628/aa.dstryewmd",
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Other / not stated",
+   "relevance": "subject",
+   "mentions": 1,
+   "topics": [
+    "Food products and applications"
+   ],
+   "matchaIn": "title",
+   "abstract": "Many of us eat differently when we’re around other people, often without realising it. Our food choices shift depending on who’s at the table, who’s watching, or who might see our food if it’s shared online.",
+   "keywords": [
+    "food choice",
+    "social eating",
+    "food and identity",
+    "social media",
+    "food sharing",
+    "eating behaviour"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://doi.org/10.64628/aa.dstryewmd",
+   "citedBy": 1,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
    "id": 196,
    "title": "Matcha Made in Heaven: Potential Recovery of Neural Progenitor Cells Post ROS Destruction",
    "authors": [
@@ -13343,6 +13736,40 @@
     "openalex"
    ],
    "kind": "book"
+  },
+  {
+   "id": 991,
+   "title": "MATCHA VE SAĞLIK İLİŞKİSİ",
+   "authors": [
+    "Gülüzar Nisa YANAR",
+    "Feride Ayyıldız"
+   ],
+   "journal": "Gazi University - AVESIS",
+   "year": 2025,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "tr",
+   "design": "Not classified (no abstract)",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [],
+   "matchaIn": "title",
+   "abstract": "",
+   "keywords": [
+    "matcha",
+    "health benefits",
+    "green tea"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
   },
   {
    "id": 200,
@@ -13601,7 +14028,7 @@
    "title": "Mutu Sensori dan Aktivitas Antioksidan Minuman Matcha Latte dengan Penambahan Kolagen Sapi",
    "authors": [
     "Salsabila Syifa Gusrani",
-    "Intan Harnesa Kusumaningrum",
+    "Intan Kusumaningrum",
     "Titi Rohmayanti"
    ],
    "journal": "Karimah Tauhid.",
@@ -13700,7 +14127,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/1422-0067/26/21/10631/pdf?version=1762156056",
-   "citedBy": 29,
+   "citedBy": 30,
    "sources": [
     "pubmed",
     "openalex",
@@ -13992,7 +14419,7 @@
    ],
    "journal": "Jurnal Inovasi Kewirausahaan",
    "year": 2025,
-   "doi": "10.37817/jurnalinovasikewirausahaan.v2i1.4730",
+   "doi": null,
    "pmid": null,
    "pmcid": null,
    "language": "en",
@@ -14015,6 +14442,53 @@
    "isOa": true,
    "oaUrl": "https://journals.upi-yai.ac.id/index.php/inovasikewirausahaan/article/download/4730/3623",
    "citedBy": 1,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 771,
+   "title": "PENERAPAN ALGORITMA K-MEANS CLUSTERING UNTUK ANALISIS POLA PENJUALAN TOKO KUE DENGAN RAPIDMINER",
+   "authors": [
+    "Mariana febri Valentina",
+    "Putri suci guntari",
+    "Sella Jofilla",
+    "Abdul gani",
+    "Ecsa Triyadi Ramadon",
+    "M. Ammar Albarra",
+    "Pujianto"
+   ],
+   "journal": "Jurnal Mahasiswa Ilmu Komputer",
+   "year": 2025,
+   "doi": "10.24127/ilmukomputer.v6i1.7768",
+   "pmid": null,
+   "pmcid": null,
+   "language": "id",
+   "design": "Other / not stated",
+   "relevance": "mention",
+   "mentions": 1,
+   "topics": [
+    "Food products and applications"
+   ],
+   "matchaIn": "abstract",
+   "abstract": "Penetapan harga yang optimal telah menjadi prioritas utama untuk toko kue dalam rangka mengembangkan strategi bisnis yang toko.untuk mengembangkan strategi bisnis yang efektif . Penelitian ini bertujuan untuk menganalisis pola penjualan di toko kue menggunakan algoritma K-Means Clustering. Data penjualan terdiri dari lima jenis produk utama, yaitu Vanilla Cupcakes, Chocolate Cupcakes, Red Velvet Cupcakes, Matcha Cupcakes, dan Banana Cupcakes, dikumpulkan dan dianalisis menggunakan RapidMiner. Proses klasifikasi dilakukan melalui iterasi untuk mendapatkan centroid yang tepat dan mengalokasikan hari berdasarkan volume penjualan, melalui iterasi untuk mendapatkan centroid yang tepat dan mengalokasikan hari berdasarkan volume penjualan. Hasil penelitian menunjukkan bahwa terdapat dua kategori utama: kategori dengan tingkat permintaan tinggi dan rendah. Studi menyimpulkan bahwa ini K-Means Clustering adalah metode yang efektif untuk yang untuk mengidentifikasi pola penjualan dan mendukung pengambilan keputusan berbasis data.",
+   "keywords": [
+    "K-means clustering",
+    "sales pattern analysis",
+    "cake shop",
+    "cupcakes",
+    "sales volume",
+    "demand classification",
+    "optimal pricing",
+    "business strategy",
+    "RapidMiner"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://scholar.ummetro.ac.id/index.php/IlmuKomputer/article/download/7768/3258",
+   "citedBy": 3,
    "sources": [
     "openalex"
    ],
@@ -14522,7 +14996,7 @@
    "mesh": [],
    "pubTypes": [],
    "isOa": true,
-   "oaUrl": "https://doi.org/10.5281/zenodo.17619637",
+   "oaUrl": "https://zenodo.org/records/17619638/files/Dialnet-ClavesDelDesarrolloCientificoYTecnologicoDeAmerica-738165%20(1).pdf",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -14562,7 +15036,7 @@
    "mesh": [],
    "pubTypes": [],
    "isOa": true,
-   "oaUrl": "https://doi.org/10.5281/zenodo.17619716",
+   "oaUrl": "https://zenodo.org/records/17619717/files/PRODUCCI%C3%93N%20DE%20CAF%C3%89%20Y%20MATCHA%20RDT%20Universidad%20las%20Americas%20.pdf",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -14925,7 +15399,7 @@
    "mesh": [],
    "pubTypes": [],
    "isOa": true,
-   "oaUrl": "https://doi.org/10.5281/zenodo.14959739",
+   "oaUrl": "https://zenodo.org/records/14959740/files/Sattoshin%20Ayurvedic%20Research%20Lab%203.pdf",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -14967,7 +15441,7 @@
    "mesh": [],
    "pubTypes": [],
    "isOa": true,
-   "oaUrl": "https://doi.org/10.5281/zenodo.14975879",
+   "oaUrl": "https://zenodo.org/records/14975880/files/Sattoshin%20Ayurvedic%20Research%20Lab%202.pdf",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -15202,7 +15676,7 @@
    "doi": "10.5874/jfsr.25.32.3_2",
    "pmid": null,
    "pmcid": null,
-   "language": "en",
+   "language": "ja",
    "design": "Review",
    "relevance": "subject",
    "mentions": 4,
@@ -15287,6 +15761,47 @@
     "pubmed",
     "openalex",
     "europepmc"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 992,
+   "title": "The Effect of Matcha and Black Tea on the Surface Properties of Two Different Single-Shade Resin Composites",
+   "authors": [
+    "ASİYE PINAR KARAKAŞ TUNCEL",
+    "Gülsüm GÜNANA",
+    "Nese Ezgi Karaoglan",
+    "Gülçin Bilgin Göçmen",
+    "Pınar Yılmaz Atalı"
+   ],
+   "journal": "Marmara University - AVESIS",
+   "year": 2025,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Not classified (no abstract)",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [
+    "Skin, oral and dental"
+   ],
+   "matchaIn": "title",
+   "abstract": "",
+   "keywords": [
+    "matcha",
+    "black tea",
+    "surface properties",
+    "dental composites",
+    "surface roughness"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
+   "citedBy": 0,
+   "sources": [
+    "openalex"
    ],
    "kind": "article"
   },
@@ -15802,7 +16317,7 @@
     "Hayam Atallah Alwabsi",
     "Fahad M Almutairi",
     "Adel I Alalawy",
-    "Mervat Mohamed"
+    "Mervat Sayed Mohamed"
    ],
    "journal": "Indian Journal of Biochemistry and Biophysics",
    "year": 2025,
@@ -15973,6 +16488,46 @@
    "kind": "article"
   },
   {
+   "id": 993,
+   "title": "Właściwości antyproliferacyjne najtańszej na polskim rynku herbaty matcha- model in vitro raka jelita grubego",
+   "authors": [
+    "Gabriela Bielawa",
+    "Alicja Dużyńska",
+    "Aleksandra Czumaj"
+   ],
+   "journal": "Polish Platform of Medical Research",
+   "year": 2025,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "pl",
+   "design": "In vitro / cell study",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [
+    "Cancer"
+   ],
+   "matchaIn": "title",
+   "abstract": "",
+   "keywords": [
+    "matcha",
+    "green tea",
+    "antiproliferative activity",
+    "colon cancer",
+    "in vitro tumor model",
+    "anticancer properties"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "book"
+  },
+  {
    "id": 241,
    "title": "Розробка лінійки косметичних засобів для обличчя з екстрактом зеленого чаю Matcha",
    "authors": [
@@ -16105,7 +16660,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1016/j.fochx.2024.101234",
-   "citedBy": 75,
+   "citedBy": 78,
    "sources": [
     "pubmed",
     "openalex",
@@ -16175,7 +16730,7 @@
    ],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 41,
+   "citedBy": 43,
    "sources": [
     "pubmed",
     "openalex",
@@ -16380,7 +16935,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://academic.oup.com/pcp/advance-article-pdf/doi/10.1093/pcp/pcae060/57974327/pcae060.pdf",
-   "citedBy": 9,
+   "citedBy": 10,
    "sources": [
     "pubmed",
     "openalex",
@@ -16492,9 +17047,9 @@
    ],
    "mesh": [],
    "pubTypes": [],
-   "isOa": false,
-   "oaUrl": null,
-   "citedBy": 13,
+   "isOa": true,
+   "oaUrl": "https://avesis.iuc.edu.tr/publication/details/a225431f-ce0f-40be-9575-e91f99e1f666/oai/document.pdf",
+   "citedBy": 16,
    "sources": [
     "openalex"
    ],
@@ -16804,7 +17359,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1016/j.fochx.2024.101963",
-   "citedBy": 23,
+   "citedBy": 24,
    "sources": [
     "pubmed",
     "openalex",
@@ -16885,7 +17440,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1371/journal.pone.0309287",
-   "citedBy": 43,
+   "citedBy": 44,
    "sources": [
     "pubmed",
     "openalex",
@@ -17189,7 +17744,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://www.ffhdj.com/index.php/DietarySupplementsNutraceuticals/article/download/1230/2035",
-   "citedBy": 7,
+   "citedBy": 8,
    "sources": [
     "openalex"
    ],
@@ -17582,7 +18137,7 @@
    ],
    "journal": "PROCEEDING INTERNATIONAL CONFERENCE ON ECONOMICS BUSINESS AND INFORMATION TECHNOLOGY (ICEBIT)",
    "year": 2024,
-   "doi": "10.31967/prmandala.v5i0.1220",
+   "doi": null,
    "pmid": null,
    "pmcid": null,
    "language": "en",
@@ -18155,7 +18710,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://annpublisher.org/ojs/index.php/legisci/article/download/542/511",
-   "citedBy": 2,
+   "citedBy": 1,
    "sources": [
     "openalex"
    ],
@@ -18255,7 +18810,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1016/j.crfs.2024.100823",
-   "citedBy": 29,
+   "citedBy": 30,
    "sources": [
     "pubmed",
     "openalex",
@@ -18566,7 +19121,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2304-8158/13/8/1167/pdf?version=1712828868",
-   "citedBy": 53,
+   "citedBy": 54,
    "sources": [
     "pubmed",
     "openalex",
@@ -18652,8 +19207,8 @@
    ],
    "mesh": [],
    "pubTypes": [],
-   "isOa": false,
-   "oaUrl": null,
+   "isOa": true,
+   "oaUrl": "https://doi.org/10.64628/aa.5p3capqq5",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -19004,7 +19559,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://doi.org/10.30721/fsab2024.v7.i1.303",
-   "citedBy": 11,
+   "citedBy": 12,
    "sources": [
     "openalex"
    ],
@@ -19259,7 +19814,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://jkn.unitri.ac.id/index.php/jkn/article/download/294/140",
-   "citedBy": 10,
+   "citedBy": 11,
    "sources": [
     "openalex"
    ],
@@ -19269,13 +19824,13 @@
    "id": 975,
    "title": "Phenolic Content and Antifungal Activities of Green Tea and Matcha Tea Products",
    "authors": [
-    "Özge Yılmaz",
-    "ALEV ÖNDER",
     "Suna Sibel Rızvanoğlu",
+    "Müjde Eryılmaz",
     "Mustafa Abdullah Yılmaz",
-    "Müjde Eryılmaz"
+    "Mustafa Abdullah Yılmaz",
+    "Alev Önder"
    ],
-   "journal": "Acıbadem University - AVESIS",
+   "journal": "Ankara University - AVESIS",
    "year": 2024,
    "doi": null,
    "pmid": null,
@@ -19416,7 +19971,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1016/j.heliyon.2024.e31553",
-   "citedBy": 108,
+   "citedBy": 109,
    "sources": [
     "pubmed",
     "openalex",
@@ -19625,7 +20180,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://fppn.biomedcentral.com/counter/pdf/10.1186/s43014-023-00198-1",
-   "citedBy": 17,
+   "citedBy": 18,
    "sources": [
     "openalex"
    ],
@@ -19845,6 +20400,43 @@
    "kind": "article"
   },
   {
+   "id": 994,
+   "title": "Selected nutritional values of Japanese matcha tea",
+   "authors": [
+    "J[oanna] Kika",
+    "K[arolina] Jakubczyk",
+    "K[atarzyna] Janda"
+   ],
+   "journal": "Polish Platform of Medical Research",
+   "year": 2024,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Not classified (no abstract)",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [],
+   "matchaIn": "title",
+   "abstract": "",
+   "keywords": [
+    "matcha tea",
+    "nutritional composition",
+    "green tea",
+    "dietary nutrients",
+    "Japanese tea"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
    "id": 312,
    "title": "Stress-Relieving Effects of Green Tea Depend on the Ratio of Its Special Ingredients and the Infusion Conditions.",
    "authors": [
@@ -20050,6 +20642,84 @@
    "isOa": true,
    "oaUrl": "https://apcz.umk.pl/QS/article/download/55912/40354",
    "citedBy": 3,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 995,
+   "title": "THE ANALYSIS OF CONTENT CHARACTERISTICS ON INSTAGRAM IN THE F&B GREEN TEA INDUSTRY IN JAPAN",
+   "authors": [
+    "Siti Mahdaria",
+    "Raditya Pratama Putra"
+   ],
+   "journal": "Jurnal Ilmu Komunikasi UHO Jurnal Penelitian Kajian Ilmu Komunikasi dan Informasi",
+   "year": 2024,
+   "doi": "10.52423/jikuho.v9i2.188",
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Other / not stated",
+   "relevance": "mention",
+   "mentions": 1,
+   "topics": [
+    "Market, culture and sustainability"
+   ],
+   "matchaIn": "abstract",
+   "abstract": "The popularity of green tea across the globe has brought many foreign visitors to visit Japan, the country where green tea culture develop. It encourages the growth of the green tea business in Japan which led to the high competition in the Japanese green tea industry. Two brands of Green Tea Farms that are popular among tourists include D:matcha Kyoto and Obubu Tea Farms. This paper aims to analyse the content characteristics of Instagram to find out what type of content earns the highest engagement rate in the Green Tea industry in Wazuka, Japan. The data will be collected from social media analytical tools FanPaga Karma, and will be analysed using The Circular Model of SoMe for problem identification for content distribution. The research approach is descriptive analysis. The research found that the type of content on Instagram that mostly earned a high interaction rate from the audience of the F & B green tea industry in Japan are reels and carousels with the theme of human interest and product focus. This study contributes to the understanding of effective content to promote green tea business on Instagram.",
+   "keywords": [
+    "Instagram",
+    "food and drink",
+    "content characteristics",
+    "engagement rate",
+    "Instagram Reels",
+    "social media content strategy",
+    "Circular Model of SOME"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://jurnalilmukomunikasi.uho.ac.id/index.php/journal/article/download/188/121",
+   "citedBy": 2,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 996,
+   "title": "The antioxidant and nutritional potential of matcha teas",
+   "authors": [
+    "K[arolina] Jakubczyk",
+    "J[oanna] Kika"
+   ],
+   "journal": "Polish Platform of Medical Research",
+   "year": 2024,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Not classified (no abstract)",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [
+    "Antioxidants and polyphenols"
+   ],
+   "matchaIn": "title",
+   "abstract": "",
+   "keywords": [
+    "matcha tea",
+    "antioxidants",
+    "nutritional value",
+    "green tea",
+    "polyphenols"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
+   "citedBy": 0,
    "sources": [
     "openalex"
    ],
@@ -20801,11 +21471,51 @@
    ],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 50,
+   "citedBy": 52,
    "sources": [
     "pubmed",
     "openalex",
     "europepmc"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 997,
+   "title": "Activated charcoal cloud bread Brooklyn marxism, claire denis tahini shrub super 8 matcha compost no wave blog angela davis I think you should leave",
+   "authors": [
+    "Jeanie Becker",
+    "Jacquelyn Boyle",
+    "Lynn Pearson"
+   ],
+   "journal": "Demo ePrints (University of Southampton)",
+   "year": 2023,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Food science / processing",
+   "relevance": "subject",
+   "mentions": 3,
+   "topics": [
+    "Food products and applications",
+    "Skin, oral and dental"
+   ],
+   "matchaIn": "title",
+   "abstract": "Activated charcoal cloud bread Brooklyn marxism, claire denis tahini shrub super 8 matcha compost no wave blog angela davis I think you should leave. Stereolab stussy craft beer, bespoke issey miyake yuccie before they sold out nootropic akerman gorpcore pickleback muji. Retro freire spritz ube nootropic sufjan actually eames oyster hour pickleback distillery butcher the bear carhartt. Cacio e pepe trust fund selfies, comme des gar\\u00e7ons koji babitz banh mi lockwood feral chia. Ottessa moshfegh deep v hairpin chicharrones whatever no wave criterion y2k angela davis feral.",
+   "keywords": [
+    "Angela Davis",
+    "nootropic drugs",
+    "craft beer",
+    "Y2K",
+    "matcha"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://pub.demo.eprints-hosting.org/id/eprint/2035/1/document3.pdf",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
    ],
    "kind": "article"
   },
@@ -20859,7 +21569,7 @@
     "Nur Atiqah Arisha Hisam",
     "Masurah Mohamad",
     "Suraya Masrom",
-    "Nurulhuda Zainuddin"
+    "Nurulhuda binti Zainuddin"
    ],
    "journal": "International Conference on Artificial Intelligence and Data Sciences (AiDAS)",
    "year": 2023,
@@ -20986,7 +21696,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 52,
+   "citedBy": 54,
    "sources": [
     "pubmed",
     "openalex",
@@ -21134,9 +21844,9 @@
    ],
    "mesh": [],
    "pubTypes": [],
-   "isOa": false,
-   "oaUrl": null,
-   "citedBy": 8,
+   "isOa": true,
+   "oaUrl": "https://avesis.iuc.edu.tr/publication/details/798abf24-06c1-44a4-a9aa-88ac443a9792/oai/document.pdf",
+   "citedBy": 9,
    "sources": [
     "openalex"
    ],
@@ -21229,6 +21939,62 @@
    "citedBy": 0,
    "sources": [
     "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 812,
+   "title": "Cake of Japonica, Indica and glutinous rice: Effect of matcha powder on the volatile profiles, nutritional properties and optimal production parameters.",
+   "authors": [
+    "Wei R",
+    "Qian L",
+    "Kayama K",
+    "Wu F",
+    "Su Z",
+    "Liu X"
+   ],
+   "journal": "Food chemistry: X",
+   "year": 2023,
+   "doi": "10.1016/j.fochx.2023.100657",
+   "pmid": "37025417",
+   "pmcid": "PMC10070511",
+   "language": "eng",
+   "design": "In vitro / cell study",
+   "relevance": "subject",
+   "mentions": 9,
+   "topics": [
+    "Antioxidants and polyphenols",
+    "Gut and microbiome",
+    "Processing, milling and quality",
+    "Aroma, flavor and sensory"
+   ],
+   "matchaIn": "title",
+   "abstract": "Matcha addition decreased the relative crystallinity and provided with a refreshing flavor for all types of rice cakes. Matcha also significantly enhanced the phenolic content and the oxidant defense of cakes. Compared with the other two types of rice cakes, the one made of glutinous rice are with the lowest starch digestibility. Adding matcha to rice cakes inhibited the in vitro starch digestion, and a significant decrease in the expected glycemic index (eGI) and an increase in resistant starch (RS) were observed. Besides, according to the results of sensory evaluation, an optimized formulation of matcha rice cake was expected to contain 1.6% matcha, 82% water and steamed for 39 min. These findings suggest that matcha could be a favorable food additive to improve both the flavour and nutritional value of steamed rice cake.",
+   "keywords": [
+    "Antioxidative",
+    "Matcha",
+    "Sensory evaluation",
+    "Starch digestion",
+    "Steamed rice cake",
+    "Volatile compounds",
+    "matcha",
+    "rice cake",
+    "glutinous rice",
+    "Oryza sativa subsp. japonica",
+    "Indica rice",
+    "volatile profile"
+   ],
+   "mesh": [],
+   "pubTypes": [
+    "research-article"
+   ],
+   "isOa": true,
+   "oaUrl": "https://doi.org/10.1016/j.fochx.2023.100657",
+   "citedBy": 21,
+   "sources": [
+    "pubmed",
+    "openalex",
+    "europepmc"
    ],
    "kind": "article"
   },
@@ -21334,7 +22100,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://link.springer.com/content/pdf/10.1007/s11130-023-01121-2.pdf",
-   "citedBy": 65,
+   "citedBy": 66,
    "sources": [
     "pubmed",
     "openalex",
@@ -21838,7 +22604,7 @@
    "doi": "10.4165/kapps.65.62",
    "pmid": null,
    "pmcid": null,
-   "language": "en",
+   "language": "ja",
    "design": "Agronomy / cultivation",
    "relevance": "subject",
    "mentions": 3,
@@ -21915,7 +22681,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1021/acsomega.3c02574",
-   "citedBy": 8,
+   "citedBy": 9,
    "sources": [
     "pubmed",
     "openalex",
@@ -21977,8 +22743,7 @@
    "id": 813,
    "title": "Effects of matcha on metabolic disorders, gut dysbiosis and behavior dysfunction in cafeteria diet-induced rat model of non-alcoholic fatty liver disease based on gut-liver-brain axis",
    "authors": [
-    "湯舒婷",
-    "SHU-TING TANG"
+    "湯舒婷"
    ],
    "journal": "Taipei Medical University Repository",
    "year": 2023,
@@ -22132,6 +22897,43 @@
     "pubmed",
     "openalex",
     "europepmc"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 998,
+   "title": "FARKLI SÜTLERE İLE HAZIRLANAN MATCHA LATTELERİN DUYUSALDEĞERLENDİRMESİ: SAW UYGULAMASI",
+   "authors": [
+    "Meryem Göksel Saraç",
+    "Tuğba Dedebaş",
+    "Özlem Pelin Can"
+   ],
+   "journal": "Sivas Cumhuriyet Üniversitesi - AVESIS",
+   "year": 2023,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "tr",
+   "design": "Not classified (no abstract)",
+   "relevance": "subject",
+   "mentions": 1,
+   "topics": [
+    "Aroma, flavor and sensory",
+    "Food products and applications"
+   ],
+   "matchaIn": "title",
+   "abstract": "",
+   "keywords": [
+    "sensory evaluation",
+    "consumer acceptance"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
+   "citedBy": 0,
+   "sources": [
+    "openalex"
    ],
    "kind": "article"
   },
@@ -22485,8 +23287,8 @@
    ],
    "mesh": [],
    "pubTypes": [],
-   "isOa": false,
-   "oaUrl": null,
+   "isOa": true,
+   "oaUrl": "https://doi.org/10.64628/ab.akpnfv4dd",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -22586,7 +23388,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 15,
+   "citedBy": 16,
    "sources": [
     "pubmed",
     "openalex",
@@ -22677,7 +23479,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 109,
+   "citedBy": 110,
    "sources": [
     "pubmed",
     "openalex",
@@ -23122,7 +23924,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/1420-3049/28/20/7018/pdf?version=1696988942",
-   "citedBy": 41,
+   "citedBy": 42,
    "sources": [
     "pubmed",
     "openalex",
@@ -23224,7 +24026,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.sciencedirect.com/science/article/pii/S2665927122002180/pdf",
-   "citedBy": 79,
+   "citedBy": 80,
    "sources": [
     "pubmed",
     "openalex",
@@ -23381,6 +24183,52 @@
    "kind": "article"
   },
   {
+   "id": 999,
+   "title": "Yeşil çay içeren bazı ürünlerde fenolik bileşiklerin miktar tayini ve fırsatçı fungal enfeksiyonlarına karşı etkinliğinin değerlendirilmesi",
+   "authors": [
+    "ÖZGE YILMAZ"
+   ],
+   "journal": "Ankara University - AVESIS",
+   "year": 2023,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "tr",
+   "design": "Other / not stated",
+   "relevance": "subject",
+   "mentions": 4,
+   "topics": [
+    "Inflammation and immunity",
+    "Authenticity and analytical methods",
+    "Market, culture and sustainability"
+   ],
+   "matchaIn": "keywords",
+   "abstract": "Fırsatçı fungal enfeksiyonlar toplumda immün yetmezliği bulunan bireylerin artması ve antifungal ilaçlara karşı gelişen ilaç direncinden dolayı tedavisi zor, maliyetli ve mortalitesi yüksek enfeksiyonlar olarak önemli halk sağlığı problemi olarak ifade edilmektedir. Antifungal etkili fitokimyasalların ilaç direnci ve anti-fungal ilaçların yan etkilerinden dolayı görülen koplikasyonlara karşı adjuvan ajanlar olarak veya profilakside haricen veya dahilen kullanılabilirliğini gösteren çalışmalar çeşitli makalelerde yer almaktadır. Özellikle fenolik bileşikler üzerinde de güçlü antimikrobiyal etkilerinden dolayı antifungal aktivite çalışmaları önem kazanmıştır. Tez çalışmamız kapsamında Camellia sinensis (L.) O. Kuntze bitkisinde elde edilen yeşil çayın ve yeşil çayda bulunan fenolik bileşik içeriklerinin antifungal aktivite ilişkili olduğunu gösteren literatürler esas alınarak, Türkiye'de eczane, market ve internet aracılığıyla temin edilen yeşil çay örneklerinin ve yeşil çay içeren gıda takviyelerinin fenolik madde içerikleri LC-ESI-MS/MS yöntemi ile tespit edilmiş olup C. albicans, C. parapsilosis, C.krusei ve C. glabrata mayalarına karşı antifungal aktivitesi araştırılmıştır. Tez çalışması sonucunda yeşil çay örneklerinin tamamının C. parapsilosis, C. glabrata türlerine etki gösterdiği gözlenirken Matcha çayına ait 3 örnekten hazırlanan ekstrelerde antifungal aktivite gözlenmiştir. Tez çalışması kapsamında Matcha çayının C. glabrata ve C. parapsilosis'e karşı antifungal etki gösterdiğ ilk kez bu çalışmada gösterilmiştir. Gıda takviyesi örnekleri incelendiğinde ise, çay örneklerinden farklı olarak özelllikle fenolik bileşikler üzerinden standardize örneklerin C. krusei'ye karşı antifungal etki gösterdiği gözlenmiştir. Çalışmada kullanılan hiçbir örnek C. albicans'a karşı antifungal etki göstermemiştir. Antifungal etkinin literatür verileriyle uyumlu olarak fenolik bileşik içerikleriyle ilişkili olduğu ancak fenolik bileşikleri benzer oranlarda içerdiği halde antifungal aktivite göstermeyen örneklerde ise analiz kapsamında tespit edilemeyen antagonizmaya neden olan bazı bileşik içeriğinden şüphe duyulmuştur. Ayrıca, yetiştirme veya depolama sırasında fizikokimyasal tepkimeler sonucunda bozunarak antagonist etki gösteren kimyasallar veya antagonizmaya neden olabilecek tağşişat varlığı ile ilişkili olabileceği de düşünülmektedir. Tez çalışması kapsamında yeşil çay, Matcha çayı ve gıda takviyeleri hakkında daha fazla çalışma yapılması gerekliliği ve fırsatçı fungal enfeksiyonların tedavisinde adjuvan veya profilaktik ajan olarak kullanımları hakkında olumlu sonuçlar edildiği görülmüştür.",
+   "keywords": [
+    "green tea",
+    "Camellia sinensis",
+    "phenolic compounds",
+    "opportunistic fungal infection",
+    "antifungal activity",
+    "Candida albicans",
+    "Candida parapsilosis",
+    "Candida glabrata",
+    "Candida krusei",
+    "matcha tea",
+    "dietary supplements",
+    "LC-ESI-MS/MS quantification"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://avesis.ankara.edu.tr/advisingTheses/details/a78f6fe5-fc2e-4f3e-8d81-f29ffcad3b66/oai",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "thesis"
+  },
+  {
    "id": 380,
    "title": "ความแพร่หลายของขนมและเครื่องดื่มที่ทำจากมัทฉะ",
    "authors": [
@@ -23485,7 +24333,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9362463/pdf/",
-   "citedBy": 34,
+   "citedBy": 35,
    "sources": [
     "pubmed",
     "openalex",
@@ -23538,7 +24386,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8364309/pdf/",
-   "citedBy": 32,
+   "citedBy": 36,
    "sources": [
     "pubmed",
     "openalex",
@@ -23588,6 +24436,53 @@
    "isOa": true,
    "oaUrl": "https://www.scielo.br/j/cta/a/nJDMVbLFF84zwjNJYrVZQGR/?lang=en&format=pdf",
    "citedBy": 6,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 824,
+   "title": "Analisis Strategi Pemasaran Produk Roti Ganep’s dengan Metode SWOT dan QSPM pada Masa Pandemi COVID-19",
+   "authors": [
+    "Muhimmatun Nisak",
+    "Heru Irianto",
+    "Setyowati Setyowati"
+   ],
+   "journal": "Journal of Cooperative Small and Medium Enterprise Development",
+   "year": 2022,
+   "doi": "10.20961/cosmed.v1i1.61958",
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Food science / processing",
+   "relevance": "mention",
+   "mentions": 1,
+   "topics": [
+    "Food products and applications",
+    "Market, culture and sustainability",
+    "Processing, milling and quality",
+    "Aroma, flavor and sensory"
+   ],
+   "matchaIn": "abstract",
+   "abstract": "The increasing number of food industries, especially bread, creates marketing competition, this is supported by the development of technology towards a free competitive market. During the COVID-19 pandemic, many industries were unable to deal with this condition. Limited access to distribution hampers product marketing, so an analysis of Ganep's product marketing strategy is needed in order to produce the most effective strategy to implement. The purpose of this study was to determine the appropriate alternative strategies and strategic priorities for marketing Ganep's bread products. The basic method used is descriptive analytical method with purposive. Key informants used in this study were selected purposively and snowball. The analysis used is (1) IFE and EFE Matrix (2) SWOT Diagram and SWOT Matrix (3) QSP Matrix. The results of the study show that there are 4 alternative strategies generated from the SWOT matrix. The strategic priority for Ganep's product marketing is to maintain the quality of existing products and add innovation and variety to the products marketed with a STAS value of 7,761. Suggestions that can be given are to increase the innovation of Ganep's products and expand cooperation with various UMKM in Solo-Raya to increase product variety, developing existing products that are adapted to today's tastes, such as small buns with strawberry, matcha, chocolate, and other toppings.",
+   "keywords": [
+    "marketing strategy",
+    "bread products",
+    "SWOT analysis",
+    "QSPM",
+    "COVID-19 pandemic",
+    "food industry competition",
+    "product innovation",
+    "product variety",
+    "small and medium-sized enterprises",
+    "Solo Raya"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://jurnal.uns.ac.id/cosmed/article/download/61958/37388",
+   "citedBy": 8,
    "sources": [
     "openalex"
    ],
@@ -23843,7 +24738,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 18,
+   "citedBy": 19,
    "sources": [
     "pubmed",
     "openalex",
@@ -24128,7 +25023,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/1422-0067/23/22/14169/pdf?version=1668691029",
-   "citedBy": 55,
+   "citedBy": 57,
    "sources": [
     "pubmed",
     "openalex",
@@ -24300,7 +25195,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.3389/fpls.2022.909765",
-   "citedBy": 31,
+   "citedBy": 32,
    "sources": [
     "pubmed",
     "openalex",
@@ -24684,7 +25579,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/1420-3049/27/19/6171/pdf?version=1663841020",
-   "citedBy": 14,
+   "citedBy": 15,
    "sources": [
     "pubmed",
     "openalex",
@@ -24780,7 +25675,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2076-3921/11/4/752/pdf?version=1649660442",
-   "citedBy": 28,
+   "citedBy": 30,
    "sources": [
     "pubmed",
     "openalex",
@@ -24962,7 +25857,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.frontiersin.org/articles/10.3389/fnut.2022.931060/pdf",
-   "citedBy": 33,
+   "citedBy": 34,
    "sources": [
     "pubmed",
     "openalex",
@@ -24995,6 +25890,42 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://hdl.handle.net/20.500.12259/308275",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 1000,
+   "title": "Matcha Yeşil Çayı (Camellia sinensis) ve Sağlık Üzerine Etkileri",
+   "authors": [
+    "Seda Kaya",
+    "Funda  Pınar Çakıroğlu"
+   ],
+   "journal": "Ankara University - AVESIS",
+   "year": 2022,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "tr",
+   "design": "Not classified (no abstract)",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [],
+   "matchaIn": "title",
+   "abstract": "",
+   "keywords": [
+    "matcha",
+    "green tea",
+    "Camellia sinensis",
+    "health effects",
+    "health benefits"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://avesis.ankara.edu.tr/publication/details/5b6584fd-0f94-46dc-a9b0-10efade08599/oai",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -25239,7 +26170,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 81,
+   "citedBy": 82,
    "sources": [
     "pubmed",
     "openalex",
@@ -25660,7 +26591,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2076-3921/11/5/889/pdf?version=1651286443",
-   "citedBy": 28,
+   "citedBy": 29,
    "sources": [
     "pubmed",
     "openalex",
@@ -25721,7 +26652,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2072-6643/14/6/1197/pdf?version=1647322201",
-   "citedBy": 16,
+   "citedBy": 17,
    "sources": [
     "pubmed",
     "openalex",
@@ -25806,7 +26737,7 @@
    "sources": [
     "openalex"
    ],
-   "kind": "thesis"
+   "kind": "article"
   },
   {
    "id": 432,
@@ -25848,7 +26779,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://jsss.copernicus.org/articles/10/153/2021/jsss-10-153-2021.pdf",
-   "citedBy": 27,
+   "citedBy": 28,
    "sources": [
     "openalex"
    ],
@@ -25933,7 +26864,7 @@
    "mesh": [],
    "pubTypes": [],
    "isOa": true,
-   "oaUrl": "https://soas-repository.worktribe.com/output/381250",
+   "oaUrl": "https://doi.org/10.25501/SOAS.00035824",
    "citedBy": 2,
    "sources": [
     "openalex"
@@ -26199,7 +27130,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.sciencedirect.com/science/article/pii/S2352340921003334/pdf",
-   "citedBy": 9,
+   "citedBy": 10,
    "sources": [
     "pubmed",
     "openalex",
@@ -26451,7 +27382,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 38,
+   "citedBy": 40,
    "sources": [
     "pubmed",
     "openalex",
@@ -26517,7 +27448,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/1420-3049/26/19/5836/pdf?version=1632827888",
-   "citedBy": 97,
+   "citedBy": 99,
    "sources": [
     "pubmed",
     "openalex",
@@ -26566,49 +27497,6 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://hdl.handle.net/1992/55325",
-   "citedBy": 0,
-   "sources": [
-    "openalex"
-   ],
-   "kind": "thesis"
-  },
-  {
-   "id": 445,
-   "title": "Elementna analiza kurkume i mača zelenog čaja atomskom spektrometrijom uz induktivno spregnutu plazmu",
-   "authors": [
-    "Monika Šoltić"
-   ],
-   "journal": "",
-   "year": 2021,
-   "doi": null,
-   "pmid": null,
-   "pmcid": null,
-   "language": "sr",
-   "design": "Chemical / analytical",
-   "relevance": "subject",
-   "mentions": 3,
-   "topics": [
-    "Gut and microbiome",
-    "Antioxidants and polyphenols",
-    "Inflammation and immunity"
-   ],
-   "matchaIn": "abstract",
-   "abstract": "Properties such as antioxidant, anti-inflammatory and antiseptic derive from the rich nutritional composition of curmuma (Curcuma longa L.) and matcha green tea (Camellia sinensis). The content of macro- and microelements of curcuma and matcha green tea was determined by inductively coupled plasma atomic emission spectrometry (ICP-AES) and inductively coupled plasma mass spectrometry (ICP-MS). The samples were digested using nitric acid and hydrogen peroxide in a microwave assisted digestion system. After optimizing the sample preparation method, the element content was determined by ICP-AES and ICP-MS methods: Ag, Al, As, Ba, Be, Bi, Ca, Cd, Co, Cr, Cu, Fe, Ga, K, Li, Mg, Mn, Mo, Na, Ni, Pb, Rb, Se, Sr, Te, Tl, V and Zn. The content of macro- and microelements differs within the same plant species and within turmeric and matcha green tea.",
-   "keywords": [
-    "turmeric",
-    "Camellia sinensis",
-    "elemental composition",
-    "macroelements",
-    "trace elements",
-    "mineral content",
-    "microwave digestion",
-    "ICP-AES",
-    "inductively coupled plasma mass spectrometry"
-   ],
-   "mesh": [],
-   "pubTypes": [],
-   "isOa": false,
-   "oaUrl": null,
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -26733,6 +27621,40 @@
    "kind": "article"
   },
   {
+   "id": 1001,
+   "title": "Fluoride in Japanese green tea matcha",
+   "authors": [
+    "Kinga Szymczykowska",
+    "A[licja] Ligenza",
+    "K[arolina] Jakubczyk",
+    "K[atarzyna] Janda-Milczarek"
+   ],
+   "journal": "Polish Platform of Medical Research",
+   "year": 2021,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "pl",
+   "design": "Not classified (no abstract)",
+   "relevance": "subject",
+   "mentions": 1,
+   "topics": [
+    "Safety, contaminants and toxicity"
+   ],
+   "matchaIn": "title",
+   "abstract": "",
+   "keywords": [],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
    "id": 449,
    "title": "Hepatosplenic Protective Actions of Spirulina platensis and Matcha Green Tea Against Schistosoma mansoni Infection in Mice via Antioxidative and Anti-inflammatory Mechanisms.",
    "authors": [
@@ -26782,7 +27704,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.frontiersin.org/articles/10.3389/fvets.2021.650531/pdf",
-   "citedBy": 19,
+   "citedBy": 20,
    "sources": [
     "pubmed",
     "openalex",
@@ -26803,7 +27725,7 @@
    "doi": "10.5979/cha.2021.131_9",
    "pmid": null,
    "pmcid": null,
-   "language": "en",
+   "language": "ja",
    "design": "Other / not stated",
    "relevance": "subject",
    "mentions": 1,
@@ -26839,8 +27761,7 @@
    "title": "Innovative Value Addition in Tea (Camellia sinensis): A Comparative Analysis between Sri Lanka and Japan",
    "authors": [
     "Chamila Pilapitiya",
-    "Saliya De Silva",
-    "Hideo Miyazaki"
+    "Saliya De Silva"
    ],
    "journal": "International Journal of Innovative Approaches in Agricultural Research",
    "year": 2021,
@@ -26877,7 +27798,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://doi.org/10.29329/ijiaar.2021.339.2",
-   "citedBy": 10,
+   "citedBy": 11,
    "sources": [
     "openalex"
    ],
@@ -27192,7 +28113,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.sciencedirect.com/science/article/pii/S0271531720306084/pdf",
-   "citedBy": 46,
+   "citedBy": 47,
    "sources": [
     "pubmed",
     "openalex",
@@ -27321,7 +28242,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2079-6382/10/12/1550/pdf?version=1640169034",
-   "citedBy": 15,
+   "citedBy": 17,
    "sources": [
     "pubmed",
     "openalex",
@@ -27606,7 +28527,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1016/j.foodchem.2021.129003",
-   "citedBy": 40,
+   "citedBy": 41,
    "sources": [
     "pubmed",
     "openalex",
@@ -27658,7 +28579,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2304-8158/10/11/2531/pdf?version=1635307113",
-   "citedBy": 17,
+   "citedBy": 18,
    "sources": [
     "pubmed",
     "openalex",
@@ -27803,7 +28724,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://ojs.unud.ac.id/index.php/itepa/article/download/82283/42708",
-   "citedBy": 16,
+   "citedBy": 18,
    "sources": [
     "openalex"
    ],
@@ -28039,7 +28960,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2076-3417/11/11/5087/pdf?version=1622437437",
-   "citedBy": 38,
+   "citedBy": 39,
    "sources": [
     "openalex"
    ],
@@ -28098,7 +29019,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 83,
+   "citedBy": 84,
    "sources": [
     "pubmed",
     "openalex",
@@ -28268,7 +29189,7 @@
    ],
    "isOa": true,
    "oaUrl": null,
-   "citedBy": 16,
+   "citedBy": 17,
    "sources": [
     "pubmed",
     "europepmc"
@@ -28390,7 +29311,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1016/j.tifs.2021.10.021",
-   "citedBy": 71,
+   "citedBy": 72,
    "sources": [
     "openalex",
     "europepmc"
@@ -28733,7 +29654,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2304-8158/9/4/483/pdf?version=1586681729",
-   "citedBy": 187,
+   "citedBy": 188,
    "sources": [
     "pubmed",
     "openalex",
@@ -29676,7 +30597,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.sciencedirect.com/science/article/pii/S2213231720309368/pdf",
-   "citedBy": 51,
+   "citedBy": 50,
    "sources": [
     "pubmed",
     "openalex",
@@ -29740,7 +30661,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/1420-3049/26/1/85/pdf?version=1609062695",
-   "citedBy": 444,
+   "citedBy": 448,
    "sources": [
     "pubmed",
     "openalex",
@@ -29794,7 +30715,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2076-0817/9/9/763/pdf?version=1600749582",
-   "citedBy": 11,
+   "citedBy": 12,
    "sources": [
     "pubmed",
     "openalex",
@@ -29833,6 +30754,41 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://doi.org/10.5281/zenodo.10367284",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 1002,
+   "title": "Matcha Çayı Hakkında Güncel Yaklaşımlar",
+   "authors": [
+    "NEDİME GÜNDÜZ",
+    "Melis AKHALİL"
+   ],
+   "journal": "Istanbul Medipol University - AVESIS",
+   "year": 2020,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "tr",
+   "design": "Not classified (no abstract)",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [],
+   "matchaIn": "title",
+   "abstract": "",
+   "keywords": [
+    "matcha tea",
+    "green tea",
+    "Camellia sinensis",
+    "health benefits of tea"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -29899,7 +30855,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 36,
+   "citedBy": 37,
    "sources": [
     "pubmed",
     "openalex",
@@ -30075,7 +31031,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 95,
+   "citedBy": 96,
    "sources": [
     "pubmed",
     "openalex",
@@ -30358,7 +31314,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://e-journal.trisakti.ac.id/index.php/jsrr/article/download/8312/5961",
-   "citedBy": 3,
+   "citedBy": 4,
    "sources": [
     "openalex"
    ],
@@ -30554,20 +31510,20 @@
     "Skin, oral and dental"
    ],
    "matchaIn": "title",
-   "abstract": "O estado obeso, caracterizado pelo excesso de acúmulo de gordura corporal, possui uma elevada incidência na população tornando-se problema de saúde pública. Diante disso, surge a necessidade de adotar estratégias para auxiliar no seu combate e das doenças crônicas não transmissí­veis (DCNT) a ele associadas. Uma alternativa são os alimentos que possuem compostos bioativos como, por exemplo, o chá verde que pode auxiliar na oxidação de gordura, devido a concentração de catequinas. Além do chá verde - consumido apenas a infusão das folhas - outro tipo de chá também originário da Camellia sinensis ganha atenção na oxidação de lipí­deos: o matcha, feito da maceração completa das folhas. Pesquisas mostraram que ele pode ter 137 vezes mais polifenóis, do tipo epigalocatequina-3-galato (EGCG), em relação ao chá verde tradicional. O objetivo desse trabalho é comparar a eficácia do matcha e chá verde como agentes lipolí­ticos, administrados diariamente em não praticantes de atividade fí­sica, sem dieta restrita, por 40 dias. Foram analisados dois grupos chá verde (GCV) e matcha (GM), com dez pessoas cada. Foram realizadas análises bioquí­micas e antropométricas dos participantes. Dentre os resultados, destaca-se a redução dos ní­veis séricos de glicose nos dois grupos, ambos com ní­vel de significância **p < 0,01 para o teste t de student. Acredita-se que a EGCG iniba a atividade do transportador de glicose intestinal, levando a redução da captação de glicose no intestino. Logo, o chá verde e o matcha podem ser utilizados para diminuição de glicemia e outras complicações da obesidade. Em ambos os grupos, houve também diminuição de peso corporal, além de gordura livre, mas sem relevância estatí­stica.",
+   "abstract": "O estado obeso, caracterizado pelo excesso de acúmulo de gordura corporal, possui uma elevada incidência na população tornando-se problema de saúde pública. Diante disso, surge a necessidade de adotar estratégias para auxiliar no seu combate e das doenças crônicas não transmissíveis (DCNT) a ele associadas. Uma alternativa são os alimentos que possuem compostos bioativos como, por exemplo, o chá verde que pode auxiliar na oxidação de gordura, devido a concentração de catequinas. Além do chá verde - consumido apenas a infusão das folhas - outro tipo de chá também originário da Camellia sinensis ganha atenção na oxidação de lipídeos: o matcha, feito da maceração completa das folhas. Pesquisas mostraram que ele pode ter 137 vezes mais polifenóis, do tipo epigalocatequina-3-galato (EGCG), em relação ao chá verde tradicional. O objetivo desse trabalho é comparar a eficácia do matcha e chá verde como agentes lipolíticos, administrados diariamente em não praticantes de atividade física, sem dieta restrita, por 40 dias. Foram analisados dois grupos chá verde (GCV) e matcha (GM), com dez pessoas cada. Foram realizadas análises bioquímicas e antropométricas dos participantes. Dentre os resultados, destaca-se a redução dos níveis séricos de glicose nos dois grupos, ambos com nível de significância **p < 0,01 para o teste t de student. Acredita-se que a EGCG iniba a atividade do transportador de glicose intestinal, levando a redução da captação de glicose no intestino. Logo, o chá verde e o matcha podem ser utilizados para diminuição de glicemia e outras complicações da obesidade. Em ambos os grupos, houve também diminuição de peso corporal, além de gordura livre, mas sem relevância estatística.",
    "keywords": [
     "green tea",
     "matcha",
     "obesity",
-    "lipolysis",
     "catechins",
     "epigallocatechin gallate",
-    "polyphenols",
+    "lipolysis",
+    "lipid oxidation",
     "blood glucose",
     "weight loss",
-    "free fat",
-    "anthropometric profile",
-    "bioactive compounds"
+    "non-communicable diseases",
+    "bioactive compounds",
+    "Camellia sinensis"
    ],
    "mesh": [],
    "pubTypes": [],
@@ -30613,6 +31569,95 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "http://hdl.handle.net/10211.3/214942",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 1003,
+   "title": "8-bit vaporware matcha flexitarian",
+   "authors": [
+    "Marian Vazquez",
+    "Marcus Simpson",
+    "Genaro Franco",
+    "Rickey Carr"
+   ],
+   "journal": "Demo ePrints (University of Southampton)",
+   "year": 2019,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Other / not stated",
+   "relevance": "subject",
+   "mentions": 3,
+   "topics": [
+    "Gut and microbiome",
+    "Market, culture and sustainability"
+   ],
+   "matchaIn": "title",
+   "abstract": "8-bit vaporware matcha flexitarian. Cassavetes polycule metrograph synth dad shoes la croix ketamine therapy forage hot chicken birria biodiesel portra. Heirloom fingerstache whatever marfa, wolf cut coastal grandma angela davis fashion axe didion vaporware. Iykyk subway tile cortado enneagram activated charcoal intermittent fasting offal affogato migas issey miyake bone broth. Band tee muji grain bowl offill gut health letterpress biodynamic hot chicken meggings crochet tonx put a bird on it omakase readymade 3 wolf moon. Mutual aid braun food truck gatekeep, enneagram letterboxd tinned fish blue bottle pinterest. Lion's mane criterion duck fat braun.",
+   "keywords": [
+    "matcha",
+    "flexitarianism",
+    "food culture",
+    "ketamine therapy",
+    "intermittent fasting",
+    "letterpress",
+    "Enneagram",
+    "gut health"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://pub.demo.eprints-hosting.org/id/eprint/2052/1/document10.pdf",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 1004,
+   "title": "Angela davis flannel blundstones hoodie fernet, everyday carry imposter syndrome parasocial cassette man bun",
+   "authors": [
+    "Kyle Calhoun",
+    "Julio Chung"
+   ],
+   "journal": "Demo ePrints (University of Southampton)",
+   "year": 2019,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Other / not stated",
+   "relevance": "mention",
+   "mentions": 1,
+   "topics": [
+    "Cognition, mood and stress"
+   ],
+   "matchaIn": "abstract",
+   "abstract": "Angela davis flannel blundstones hoodie fernet, everyday carry imposter syndrome parasocial cassette man bun. Omakase snackwave red light therapy ashwagandha bode trust fund freegan chronically online tonx ghosting hell of subway tile ayahuasca nineties. Polaroid pork belly dad shoes, lo-fi poke iceland nootropic ceramics doomscroll muji band tee praxis hot chicken. Copper mug post-ironic selfies mumblecore, red light therapy visible mending cacio e pepe heirloom. Gochujang knoll bola\\u00f1o compost fingerstache matcha tousled yuccie gorpcore.",
+   "keywords": [
+    "Angela Davis",
+    "hoodies",
+    "impostor syndrome",
+    "parasocial relationships",
+    "cassette tapes",
+    "red light therapy",
+    "Withania somnifera",
+    "freeganism",
+    "trust funds",
+    "ghosting",
+    "ayahuasca",
+    "Polaroid"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://pub.demo.eprints-hosting.org/id/eprint/2032/1/document10.pdf",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -30916,7 +31961,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 108,
+   "citedBy": 109,
    "sources": [
     "openalex",
     "europepmc"
@@ -31114,7 +32159,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://www.spandidos-publications.com/10.3892/or.2018.6789/download",
-   "citedBy": 95,
+   "citedBy": 96,
    "sources": [
     "pubmed",
     "openalex",
@@ -31278,7 +32323,7 @@
    ],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 117,
+   "citedBy": 118,
    "sources": [
     "pubmed",
     "openalex",
@@ -31466,7 +32511,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://www.pharmacognosyjournal.net/archives/2019/vol1issue2/PartA/4-2-76-405.pdf",
-   "citedBy": 2,
+   "citedBy": 3,
    "sources": [
     "openalex"
    ],
@@ -31709,7 +32754,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 14,
+   "citedBy": 15,
    "sources": [
     "openalex"
    ],
@@ -32002,8 +33047,8 @@
     "Review"
    ],
    "isOa": true,
-   "oaUrl": "https://academic.oup.com/jaoac/article-pdf/102/5/1365/36326494/jaoac1365.pdf",
-   "citedBy": 48,
+   "oaUrl": "https://doi.org/10.5740/jaoacint.19-0129",
+   "citedBy": 49,
    "sources": [
     "pubmed",
     "openalex",
@@ -32061,7 +33106,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.cell.com/article/S2405844019303482/pdf",
-   "citedBy": 52,
+   "citedBy": 53,
    "sources": [
     "pubmed",
     "openalex",
@@ -32321,8 +33366,7 @@
    "id": 556,
    "title": "Acceptance of the tea books of the Ming-Qing dynasties in the sencha tea books of the Edo dynasty",
    "authors": [
-    "文郁 李",
-    "Wenyu LI"
+    "文郁 李"
    ],
    "journal": "比較日本文化学研究",
    "year": 2018,
@@ -32433,7 +33477,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://doi.org/10.12944/crnfsj.6.1.04",
-   "citedBy": 71,
+   "citedBy": 70,
    "sources": [
     "openalex"
    ],
@@ -32627,7 +33671,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://www.jstage.jst.go.jp/article/jarq/52/2/52_143/_pdf",
-   "citedBy": 15,
+   "citedBy": 16,
    "sources": [
     "openalex"
    ],
@@ -32667,7 +33711,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 4,
+   "citedBy": 5,
    "sources": [
     "openalex"
    ],
@@ -32677,7 +33721,6 @@
    "id": 941,
    "title": "Contemporary Japanese Tea Ceremony and its Collective Creativity: Multiple Tea-worlds of Kanazawa City as Venues of Cultural Production",
    "authors": [
-    "Kozue Ito",
     "梢 伊藤"
    ],
    "journal": "Institutional Repositories DataBase (IRDB)",
@@ -32953,7 +33996,7 @@
    "mesh": [],
    "pubTypes": [],
    "isOa": true,
-   "oaUrl": "http://www.theseus.fi/handle/10024/153870",
+   "oaUrl": "https://www.theseus.fi/handle/10024/153870",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -33048,6 +34091,51 @@
     "openalex"
    ],
    "kind": "book"
+  },
+  {
+   "id": 1005,
+   "title": "Gibraltar brunch phoebe bridgers letterpress angela davis vibe check, iPhone japanese breakfast paleo authentic chemex",
+   "authors": [
+    "Rosie Todd",
+    "Miriam Flynn"
+   ],
+   "journal": "Demo ePrints (University of Southampton)",
+   "year": 2018,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Other / not stated",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [
+    "Authenticity and analytical methods"
+   ],
+   "matchaIn": "keywords",
+   "abstract": "Gibraltar brunch phoebe bridgers letterpress angela davis vibe check, iPhone japanese breakfast paleo authentic chemex. Tarot pull try-hard rams third place listening party, koji slugging iykyk small batch. Roof party spritz kinfolk, biohack kitsch helvetica jacobin. Gochujang indie sleaze sartorial tumeric, y2k car seat headrest sriracha soft launch. Granny square sartorial subway tile matcha burrata.",
+   "keywords": [
+    "brunch",
+    "Angela Davis",
+    "letterpress",
+    "iPhone",
+    "paleodiet",
+    "tarot",
+    "koji",
+    "biohacking",
+    "kitsch",
+    "Helvetica",
+    "gochujang",
+    "matcha"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://pub.demo.eprints-hosting.org/id/eprint/2008/1/document6.pdf",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
   },
   {
    "id": 571,
@@ -33216,8 +34304,8 @@
     "Randomized Controlled Trial"
    ],
    "isOa": true,
-   "oaUrl": "https://eprints.worc.ac.uk/6358/1/Willems%20et%20al%20Matcha%20submission%20accepted%20version.pdf",
-   "citedBy": 43,
+   "oaUrl": "https://avesis.hacettepe.edu.tr/publication/details/9de766d6-1e9f-49ff-8c1b-940e4f22d5a7/oai/document.pdf",
+   "citedBy": 44,
    "sources": [
     "pubmed",
     "openalex",
@@ -33279,7 +34367,7 @@
    "doi": "10.5979/cha.2018.126_1",
    "pmid": null,
    "pmcid": null,
-   "language": "en",
+   "language": "ja",
    "design": "Review",
    "relevance": "subject",
    "mentions": 5,
@@ -33300,7 +34388,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://www.jstage.jst.go.jp/article/cha/2018/126/2018_1/_pdf",
-   "citedBy": 2,
+   "citedBy": 3,
    "sources": [
     "openalex"
    ],
@@ -33478,15 +34566,16 @@
     "Market, culture and sustainability"
    ],
    "matchaIn": "title",
-   "abstract": "This study aims to examine the effect of Storytelling Marketing on Brand Equity and its impact on Purchase Decision. The survey was conducted on 100 active netizens who had purchased and consumed Allure Matcha Latte products, besides having an email account so they could watch, comment on the Matcha Latte video ad in the form of a short story entitled ALLURE Matcha Latte Story: A Short Movie of Glenn Alinskie & Chelsea Olivia The results show 1) Storytelling Marketing significant effect of 0.561 or 56.1% on Brand Equity; 2) Brand Equity significantly influence 0,749 or 74,9% to Purchase Decision; 3) Storytelling Marketing directly affects significantly 0,431 or 43,1%, to Purchasing Decision, while its influence indirectly equal to 0,420 or 42% through Brand Equity, with total influence 0,851 or 85,1%. The findings in this study indicate that Storytelling Marketing is one of the effective strategy in forming Brand Equity so that it can influence Purchasing Decision. Keywords : Storytelling Marketing, Brand Equity, Buying Decision Explanatory Research, and Path Analysis. ABSTRAK Penelitian ini dilakukan tujuannya untuk menguji pengaruh Storytelling Marketing terhadap Brand Equity serta dampaknya pada Keputusan Pembelian. Survei dilakukan pada 100 netizen aktif yang pernah membeli dan mengonsumsi produk Allure Matcha Latte, selain itu memiliki akun email sehingga bisa menyaksikan, memberikan komentar pada video iklan Matcha Latte dalam bentuk short story dengan judul “ALLURE Matcha Latte Story: A Short Movie of Glenn Alinskie & Chelsea Olivia”. Hasilnya menunjukkan 1) Storytelling Marketing berpengaruh signifikan sebesar 0,561 atau 56,1% terhadap Brand Equity; 2) Brand Equity berpengaruh signifikan sebesar 0,749 atau 74,9% terhadap Keputusan Pembelian; 3) Storytelling Marketing secara langsung berpengaruh signifikan sebesar 0,431 atau 43,1%, terhadap Keputusan Pembelian, sedangkan pengaruhnya secara tidak langsung sebesar 0,420 atau 42% melalui Brand Equity, dengan total pengaruh 0,851 atau 85,1%. Temuan dalam penelitian ini menunjukkan bahwa Storytelling Marketing merupakan salah satu strategi yang efektif dalam membentuk Brand Equity sehingga dapat mempengaruhi Keputusan Pembelian . Kata Kunci : Storytelling Marketing, Brand Equity , Keputusan Pembelian , Explanatory Research, dan Path Analysis.",
+   "abstract": "This study aims to examine the effect of Storytelling Marketing on Brand Equity and its impact on Purchase Decision. The survey was conducted on 100 active netizens who had purchased and consumed Allure Matcha Latte products, besides having an email account so they could watch, comment on the ALLURE Matcha Latte video ad in the form of a short story entitled ALLURE Matcha Latte Story: A Short Movie of Glenn Alinskie & Chelsea Olivia . The results show 1) Storytelling Marketing significant effect of 0.561 or 56.1% on Brand Equity; 2) Brand Equity significantly influence 0,749 or 74,9% to Purchase Decision; 3) Storytelling Marketing directly affects significantly 0,431 or 43,1%, to Purchasing Decision, while its influence indirectly equal to 0,420 or 42% through Brand Equity, with total influence 0,851 or 85,1%. The findings in this study indicate that Storytelling Marketing is one of the effective strategy in forming Brand Equity so that it can influence Purchasing Decision. Keywords : Storytelling Marketing, Brand Equity, Buying Decision Explanatory Research, and Path Analysis. ABSTRAK Penelitian ini dilakukan tujuannya untuk menguji pengaruh Storytelling Marketing terhadap Brand Equity serta dampaknya pada Keputusan Pembelian. Survei dilakukan pada 100 netizen aktif yang pernah membeli dan mengonsumsi produk Allure Matcha Latte, selain itu memiliki akun email sehingga bisa menyaksikan, memberikan komentar pada video iklan ALLURE Matcha Latte dalam bentuk short story dengan judul “ALLURE Matcha Latte Story: A Short Movie of Glenn Alinskie & Chelsea Olivia”. Hasilnya menunjukkan 1) Storytelling Marketing berpengaruh signifikan sebesar 0,561 atau 56,1% terhadap Brand Equity; 2) Brand Equity berpengaruh signifikan sebesar 0,749 atau 74,9% terhadap Keputusan Pembelian; 3) Storytelling Marketing secara langsung berpengaruh signifikan sebesar 0,431 atau 43,1%, terhadap Keputusan Pembelian, sedangkan pengaruhnya secara tidak langsung sebesar 0,420 atau 42% melalui Brand Equity, dengan total pengaruh 0,851 atau 85,1%. Temuan dalam penelitian ini menunjukkan bahwa Storytelling Marketing merupakan salah satu strategi yang efektif dalam membentuk Brand Equity sehingga dapat mempengaruhi Keputusan Pembelian . Kata Kunci : Storytelling Marketing, Brand Equity , Keputusan Pembelian , Explanatory Research, dan Path Analysis.",
    "keywords": [
     "brand storytelling",
     "brand equity",
     "purchase decision",
-    "short video advertising",
+    "short-form video advertising",
     "YouTube advertising",
     "consumer behavior",
-    "internet users"
+    "brand awareness",
+    "brand associations"
    ],
    "mesh": [],
    "pubTypes": [],
@@ -33744,7 +34833,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2072-6643/10/10/1468/pdf?version=1539162130",
-   "citedBy": 103,
+   "citedBy": 105,
    "sources": [
     "pubmed",
     "openalex",
@@ -33819,7 +34908,7 @@
    "sources": [
     "openalex"
    ],
-   "kind": "thesis"
+   "kind": "article"
   },
   {
    "id": 588,
@@ -33880,7 +34969,7 @@
    ],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 78,
+   "citedBy": 80,
    "sources": [
     "pubmed",
     "openalex",
@@ -34010,7 +35099,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 51,
+   "citedBy": 52,
    "sources": [
     "openalex"
    ],
@@ -34022,7 +35111,7 @@
    "authors": [
     "Jaqueline Saracini"
    ],
-   "journal": "Institutional Repository of the Federal Technological University of Paraná (RIUT) (Federal University of Technology – Paraná)",
+   "journal": "",
    "year": 2017,
    "doi": null,
    "pmid": null,
@@ -34051,8 +35140,8 @@
    ],
    "mesh": [],
    "pubTypes": [],
-   "isOa": true,
-   "oaUrl": "http://repositorio.utfpr.edu.br/jspui/handle/1/23881",
+   "isOa": false,
+   "oaUrl": null,
    "citedBy": 1,
    "sources": [
     "openalex"
@@ -34098,7 +35187,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 33,
+   "citedBy": 34,
    "sources": [
     "openalex"
    ],
@@ -34159,7 +35248,7 @@
    ],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 84,
+   "citedBy": 86,
    "sources": [
     "pubmed",
     "openalex",
@@ -34697,6 +35786,44 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "thesis"
+  },
+  {
+   "id": 862,
+   "title": "Production posibilities of functional bread substitutes at UAB \"Maistas\".",
+   "authors": [
+    "Kapočiūtė, Simona,"
+   ],
+   "journal": "Institutional Repository of Klaipeda State University of Applied Sciences",
+   "year": 2017,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "lt",
+   "design": "Food science / processing",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [
+    "Food products and applications",
+    "Market, culture and sustainability"
+   ],
+   "matchaIn": "keywords",
+   "abstract": "In this bachelor thesis the possibilities of functional bread production substitutes at UAB \"Maistas\" were analyzed: theoretical aspects of \"Duoniukai su matcha\" product, analyzes the current UAB \"Maistas\" company situation, provides economic calculations.",
+   "keywords": [
+    "functional bread",
+    "matcha",
+    "bakery production",
+    "economic feasibility",
+    "product development"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://vb.kvk.lt/KVK:ELABAETD22746946&prefLang=en_US",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -35417,6 +36544,43 @@
    "kind": "article"
   },
   {
+   "id": 864,
+   "title": "Study on the High Fiber and Low Sugar Cake with Pumpkin and Matcha",
+   "authors": [
+    "Lin Ma",
+    "Hong-Tao Li",
+    "Liu Yanyun",
+    "Wentian Shi"
+   ],
+   "journal": "Shipin yanjiu yu kaifa",
+   "year": 2016,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Other / not stated",
+   "relevance": "subject",
+   "mentions": 3,
+   "topics": [
+    "Processing, milling and quality",
+    "Skin, oral and dental"
+   ],
+   "matchaIn": "title",
+   "abstract": "In this paper, a kind of high fiber low sugar with pumpkin and matcha cake was studied, and the op-timal formula and technology which were ascertained by orthogonal experiments and single factor experiments were as follows:cake flour 100%, soybean dietary fiber 10%, yuanzhen sugar 10%, egg 10%, fresh eggs 330%, oil cake 5%, baking powder 4%, pumpkin powder 12%, matcha powder 3%, the time of whisking eggs is 12 minutes, the top temperature 180℃and bottom temperature 200℃were its best baking tempera-ture, the best baking time was 13 minutes.",
+   "keywords": [
+    "pumpkin powder"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
+   "citedBy": 1,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
    "id": 96,
    "title": "Tea Inn",
    "authors": [
@@ -35557,7 +36721,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 44,
+   "citedBy": 45,
    "sources": [
     "pubmed",
     "openalex",
@@ -35607,7 +36771,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://teascience.in/index.php/ijts/article/download/295/239",
-   "citedBy": 2,
+   "citedBy": 3,
    "sources": [
     "openalex"
    ],
@@ -36304,8 +37468,8 @@
    ],
    "mesh": [],
    "pubTypes": [],
-   "isOa": false,
-   "oaUrl": null,
+   "isOa": true,
+   "oaUrl": "https://ci.nii.ac.jp/naid/110009810362",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -36391,8 +37555,8 @@
    ],
    "mesh": [],
    "pubTypes": [],
-   "isOa": false,
-   "oaUrl": null,
+   "isOa": true,
+   "oaUrl": "http://ci.nii.ac.jp/naid/110009900883",
    "citedBy": 1,
    "sources": [
     "openalex"
@@ -36817,7 +37981,7 @@
    ],
    "journal": "The FASEB Journal",
    "year": 2011,
-   "doi": "10.1096/fasebj.25.1_supplement.350.2",
+   "doi": null,
    "pmid": null,
    "pmcid": null,
    "language": "en",
@@ -36860,7 +38024,7 @@
     "Ana Belščak‐Cvitanović",
     "Ksenija Markov"
    ],
-   "journal": "",
+   "journal": "CROSBI - Croatian Scientific Bibliography (CroRIS)",
    "year": 2011,
    "doi": null,
    "pmid": null,
@@ -36974,6 +38138,50 @@
    "kind": "article"
   },
   {
+   "id": 1006,
+   "title": "Volatile constituents of matcha produced from different Turkish tea clones grown under different shading conditions",
+   "authors": [
+    "Ayhan Topuz",
+    "İhsan Burak Çam",
+    "Cüneyt Dinçer",
+    "İsmail Tontul",
+    "Mehmet Torun",
+    "HİLAL ŞAHİN",
+    "Feramuz Özdemir"
+   ],
+   "journal": "Akdeniz University - AVESIS",
+   "year": 2011,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Chemical / analytical",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [
+    "Cultivation and shading",
+    "Aroma, flavor and sensory"
+   ],
+   "matchaIn": "title",
+   "abstract": "",
+   "keywords": [
+    "matcha",
+    "volatile compounds",
+    "tea clones",
+    "shading",
+    "Camellia sinensis"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
    "id": 868,
    "title": "Flans sucrés et salés",
    "authors": [
@@ -37048,8 +38256,8 @@
    ],
    "mesh": [],
    "pubTypes": [],
-   "isOa": false,
-   "oaUrl": null,
+   "isOa": true,
+   "oaUrl": "http://www.csbe-scgab.ca/docs/meetings/2010/CSBE101481.pdf",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -37065,7 +38273,7 @@
     "Draženka Komes",
     "Karin Kovačević Ganić"
    ],
-   "journal": "",
+   "journal": "CROSBI - Croatian Scientific Bibliography (CroRIS)",
    "year": 2009,
    "doi": null,
    "pmid": null,
@@ -37322,6 +38530,38 @@
    "kind": "article"
   },
   {
+   "id": 1007,
+   "title": "Utjecaj različitih uvjeta pripreme na sastav biološki aktivnih sastojaka zelenih čajeva i njihovu antioksidativnu aktivnost",
+   "authors": [
+    "Ivana Vulić"
+   ],
+   "journal": "CROSBI - Croatian Scientific Bibliography (CroRIS)",
+   "year": 2006,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "hr",
+   "design": "Chemical / analytical",
+   "relevance": "mention",
+   "mentions": 1,
+   "topics": [
+    "Antioxidants and polyphenols",
+    "Authenticity and analytical methods"
+   ],
+   "matchaIn": "abstract",
+   "abstract": "Zeleni čaj, dobiven iz lišća biljke Camellia sinensis, jedno je od najpopularnijih pića na svijetu. Razlozi popularnosti su organoleptička svojstva i mogući pozitivni utjecaji na ljudsko zdravlje. Pozitivni učinci vezuju se uz njegov kemijski sastav, posebice visok udjel polifenola koji posjeduju jako antioksidativno djelovanje. Cilj ovog istraživanja bilo je ispitivanje sastava polifenola i metilksantina u 13 zelenih čajeva te određivanje njihove antioksidativne aktivnosti. Četiri zelena čaja (Matcha, Gyokuro, Twinings of London i Longjing), odabrana kao reprezentativni uzorci, razlikovala su se načinom primjene (rinfuza, filter-vrećice) i načinom proizvodnje. Promjene udjela ukupnih fenola i flavonoida ovisno o različitim uvjetima pripreme čajeva (temperatura, duljina trajanja ekstrakcije, višestruko ponovljanje ekstrakcije istog uzorka), kao i tijekom jednodnevnog stajanja pripremljenih čajeva na sobnoj temperaturi, praćene su spektrofotometrijskim metodama. Udjeli pojedinačnih fenolnih sastojaka i metilksantina određeni su primjenom metoda tekućinske kromatografije visoke djelotvornosti (HPLC-PDA). Antioksidativna svojstva čajeva određena su primjenom triju metoda: reakcijom s 1, 1-difenil-2-pikrilhidrazil radikalom (DPPH), reakcijom s 2, 2'-azino-bis(3-etilbenzotiazolin-6-sulfonskom kiselinom) (ABTS- radikal) te reakcijom s Fe3+-2, 4, 6-tripiridil-S-tirazin kompleksom (FRAP). Kod većine čajeva udjel ispitivanih sastojaka povećao se povišenjem temperature, duljim trajanjem ekstrakcije te duljim stajanjem pripremljenih uzoraka na sobnoj temperaturi. Višestrukim ponavljanjem ekstrakcija istog uzorka udjeli istih su se smanjili. Pokazalo se da su najznačajniji fenolni sastojci zelenog čaja katehini posebice (-)-epigalokatehin-galat (EGCG). Od metilksantina najzastupljeniji je kafein. Svi čajevi posjeduju visoku antioksidativnu aktivnost.",
+   "keywords": [],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "thesis"
+  },
+  {
    "id": 665,
    "title": "New tastes in green tea : a novel flavor for familiar drinks, dishes, and desserts",
    "authors": [
@@ -37334,7 +38574,7 @@
    "doi": null,
    "pmid": null,
    "pmcid": null,
-   "language": "ja",
+   "language": "en",
    "design": "Food science / processing",
    "relevance": "subject",
    "mentions": 3,
@@ -37406,7 +38646,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 103,
+   "citedBy": 105,
    "sources": [
     "pubmed",
     "openalex",
@@ -37462,7 +38702,7 @@
    "doi": "10.3136/nskkk.50.468",
    "pmid": null,
    "pmcid": null,
-   "language": "en",
+   "language": "ja",
    "design": "Other / not stated",
    "relevance": "subject",
    "mentions": 2,
@@ -37488,7 +38728,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://www.jstage.jst.go.jp/article/nskkk1995/50/10/50_10_468/_pdf",
-   "citedBy": 20,
+   "citedBy": 21,
    "sources": [
     "openalex"
    ],
@@ -37511,7 +38751,7 @@
    "doi": "10.5979/cha.2002.1",
    "pmid": null,
    "pmcid": null,
-   "language": "en",
+   "language": "ja",
    "design": "Food science / processing",
    "relevance": "subject",
    "mentions": 2,
@@ -37538,6 +38778,55 @@
    "isOa": true,
    "oaUrl": "https://www.jstage.jst.go.jp/article/cha1953/2002/93/2002_93_1/_pdf",
    "citedBy": 3,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 1008,
+   "title": "Letterpress coloring book la jet\\u00e9e monstera, tote bag comme des gar\\u00e7ons skateboard jonas mekas twee cassette VHS nervous system cray muji chronically online",
+   "authors": [
+    "Tommie Winters",
+    "Francine Goodwin",
+    "Tamra Oneal",
+    "Carole Kirby"
+   ],
+   "journal": "Demo ePrints (University of Southampton)",
+   "year": 2001,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Sensory / consumer",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [
+    "Processing, milling and quality",
+    "Market, culture and sustainability",
+    "Cognition, mood and stress"
+   ],
+   "matchaIn": "keywords",
+   "abstract": "Letterpress coloring book la jet\\u00e9e monstera, tote bag comme des gar\\u00e7ons skateboard jonas mekas twee cassette VHS nervous system cray muji chronically online. Austin cray didion brunch sohla el-waylly. Cahiers parasocial master cleanse are.na put a bird on it swag lorde microdosing mushrooms vagus nerve 8-bit situationship claire saffitz lo-fi imposter syndrome. Butcher knoll thrifted pandan chartreuse gochujang delulu, capitalist realism big mood. Super 8 polycule matcha, vibe check are.na danish modern supreme babitz third place.",
+   "keywords": [
+    "letterpress printing",
+    "coloring books",
+    "tote bags",
+    "skateboarding",
+    "Jonas Mekas",
+    "nervous system",
+    "crayons",
+    "Muji",
+    "online culture",
+    "parasocial relationships",
+    "impostor syndrome",
+    "microdosing"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://pub.demo.eprints-hosting.org/id/eprint/2068/1/document6.pdf",
+   "citedBy": 0,
    "sources": [
     "openalex"
    ],
@@ -37663,7 +38952,7 @@
    "doi": "10.3136/nskkk.46.842",
    "pmid": null,
    "pmcid": null,
-   "language": "en",
+   "language": "ja",
    "design": "Other / not stated",
    "relevance": "subject",
    "mentions": 2,
@@ -37689,7 +38978,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://www.jstage.jst.go.jp/article/nskkk1995/46/12/46_12_842/_pdf",
-   "citedBy": 3,
+   "citedBy": 4,
    "sources": [
     "openalex"
    ],
