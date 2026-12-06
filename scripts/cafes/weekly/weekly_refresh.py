@@ -319,6 +319,15 @@ def review_suggestions():
     except Exception as e:
         log("suggestion review skipped:", repr(e))
 
+def brand_pass():
+    """After a publish: read the new café websites for "the matcha they use" and list candidates for a hand check (brand_review.json). Publishes nothing; never fails the run."""
+    try:
+        run([sys.executable, "-X", "utf8", "-I", f"{HERE}/brand_scan.py", "crawl", "1500"], timeout=3600, check=False)
+        run([sys.executable, "-X", "utf8", "-I", f"{HERE}/brand_extract.py"], timeout=600, check=False)
+    except Exception as e:
+        log("brand pass skipped:", repr(e))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-publish", action="store_true"); ap.add_argument("--no-render", action="store_true"); ap.add_argument("--no-crawl", action="store_true"); ap.add_argument("--max-hosts", type=int, default=0); ap.add_argument("--resume", default=None, help="TAG (YYYYMMDD) of an interrupted crawl: keep its results, crawl only what is left, then build and publish"); ap.add_argument("--allow-drop", default=None, help="reason: let a reviewed, deliberate drop of more than 3% through (e.g. a new chain rule)")
@@ -354,6 +363,7 @@ def main():
         else:
             publish(tmp_d, tmp_p, new, old)
             report["ok"] = True
+            brand_pass()
     except SystemExit as e:
         report["error"] = str(e)
     except Exception as e:

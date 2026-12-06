@@ -26,9 +26,10 @@ NOT_IN_DB = {"Thunder Thunder Tea", "Hug The Tea", "Michi Usucha", "Wabi Matcha"
 
 
 def main():
-    rows = json.load(io.open("C:/temp/brandscan/cand3.json", encoding="utf-8"))
-    have = {(r[0], r[1]) for r in rows}
-    rows += [r for r in json.load(io.open("C:/temp/brandscan/cand2.json", encoding="utf-8")) if (r[0], r[1]) in ADD and (r[0], r[1]) not in have]
+    # rows: hand-checked, kept in the repo. brand_rows.json = first reviews (2026-12-06); brand_approved.json = rows approved from later weekly candidates (brand_review.json)
+    rows = json.load(io.open(HERE + "/brand_rows.json", encoding="utf-8"))
+    ap = HERE + "/brand_approved.json"
+    if os.path.exists(ap): rows += json.load(io.open(ap, encoding="utf-8"))
     rows = [[ALIAS.get(r[0], r[0])] + list(r[1:]) for r in rows]
     db = sqlite3.connect(ROOT + "/data/matcha.db")
     prods = {}
