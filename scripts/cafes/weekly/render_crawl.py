@@ -8,7 +8,7 @@ no menu. This renders the page in a headless Chromium, checks the visible text f
   after 3 blocks in a row a platform is paused for the rest of the run
 usage: python render_crawl.py INPUT.json OUTPUT.jsonl [concurrency] [limit]     (INPUT = [{"host","url"}...], url = the ordering-platform page)
 """
-import asyncio, json, os, random, re, sys, time, datetime, urllib.robotparser, urllib.request
+import asyncio, json, os, random, re, sys, time, datetime
 from urllib.parse import urlparse
 from playwright.async_api import async_playwright
 
@@ -32,19 +32,12 @@ items = [i for i in items if i["host"] not in done]
 print("to do", len(items), flush=True)
 
 robots = {}
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import robots_rules          # never urllib.robotparser (it ignores rules after a blank line and wildcards); see LESSONS
 def allowed(u):
     o = urlparse(u); key = o.scheme + "://" + o.netloc
-    rp = robots.get(key)
-    if rp is None:
-        rp = urllib.robotparser.RobotFileParser()
-        try:
-            req = urllib.request.Request(key + "/robots.txt", headers={"User-Agent": UA})
-            body = urllib.request.urlopen(req, timeout=8).read().decode("utf-8", "ignore")
-            rp.parse(body.splitlines())
-        except Exception:
-            rp.parse([])            # no robots.txt reachable = nothing disallowed
-        robots[key] = rp
-    return rp.can_fetch("MatchaDBBot", u)
+    if key not in robots: robots[key] = robots_rules.load(key, UA, timeout=8)
+    return robots_rules.allowed(robots[key], u)
 
 blocked_run = {}          # platform origin -> consecutive blocks
 paused = set()            # platforms given up on for this run (3 cooldowns used)
@@ -59,7 +52,7 @@ def snippets(txt):
     s = []
     for m in M.finditer(txt):
         s.append(txt[max(0, m.start() - 90): m.end() + 110].replace("\n", " ").strip())
-        if len(s) >= 3: break
+        if len(s) >= 12: break
     return s
 
 async def one(ctx, it, fout):
