@@ -34,6 +34,7 @@ def main():
         b0 = re.search(re.escape(brand.split()[0]), q, re.I)
         s = max(0, (b0.start() if b0 else 0) - 70); q = q[s:s + 170]
         if s > 0 and " " in q: q = "…" + q.split(" ", 1)[1]
+        if len(text) > s + 170 and " " in q: q = q.rsplit(" ", 1)[0] + "…"
         q = q.strip(" ,;-|·")
         pid = PRODUCT.get(host)  # a product page is linked only where the sentence itself names the product (checked by hand)
         out.setdefault(host, []).append({"brand": brand, "quote": q, "page": url, "product": pid, "cafes": byhost.get(host, [])})
