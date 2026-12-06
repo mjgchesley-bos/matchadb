@@ -598,7 +598,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
             <section aria-labelledby="cafe-shop" className="mt-6 overflow-hidden rounded-md border-2 border-gold bg-gradient-to-br from-gold-soft to-paper-raised shadow-sm">
               <div className="border-b-2 border-gold/40 px-5 py-4 sm:px-7">
                 <h2 id="cafe-shop" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Shop</h2>
-                <p className="mt-1 text-sm text-ink-muted">Sold in {c.name}&rsquo;s own online shop. Prices and stock are theirs, so check the product page.</p>
+                <p className="mt-1 text-sm text-ink-muted">{profile.shopFrom ? <>Sold in the online shop at {profile.shopFrom}, shared by all of their locations. Prices and stock are theirs, so check the product page.</> : <>Sold in {c.name}&rsquo;s own online shop. Prices and stock are theirs, so check the product page.</>}</p>
               </div>
               <ul className="grid gap-3 p-5 sm:grid-cols-2 sm:p-7 lg:grid-cols-3">
                 {profile.shop.map((x) => (
