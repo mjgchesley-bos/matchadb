@@ -154,9 +154,10 @@ export default async function TermsPage({ params }: { params: Promise<{ lang: st
           the seller.
         </li>
         <li>
-          The fee is earned when the buyer&apos;s payment succeeds and is <strong>not refundable</strong>,
-          including when the order is later refunded, cancelled, returned or disputed, unless we choose to
-          refund it or the law requires it.
+          The fee is earned when the buyer&apos;s payment succeeds.{" "}
+          <strong>If the seller refunds an order in full through Stripe, we return the fee.</strong> It is not
+          returned, in whole or part, for partial refunds, chargebacks or disputes, or refunds made outside
+          Stripe, unless we choose to or the law requires it.
         </li>
         <li>The seller is responsible for any tax on the fee. We may deduct or invoice amounts a seller owes us.</li>
         <li>

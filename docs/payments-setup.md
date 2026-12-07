@@ -40,7 +40,8 @@ The fee is 10% of the goods (not shipping or tax) during the first 12 months a c
 7. Check: https://www.matchadb.com/api/pay/config should say `"enabled":true,"test":true`.
 
 Then do one full run with two of your own test accounts (a wholesaler and a café). Stripe's test card is
-`4242 4242 4242 4242`, any future date, any code. This is the first time the code meets real Stripe, so expect to fix things.
+`4242 4242 4242 4242`, any future date, any code. Then refund that order in full from the wholesaler's test dashboard and check that the order reads "Refunded"
+and the fee shows as refunded under Collected fees. This is the first time the code meets real Stripe, so expect to fix things.
 
 Note: in test mode the buttons are visible to every signed-in wholesaler on the live site, marked "test mode".
 
@@ -81,8 +82,8 @@ update public.supplier_payments set fee_free_until = current_date + 90 where slu
 
 - US dollars only; screens are English only.
 - No sales tax calculation.
-- Only a full refund marks an order "Refunded". The MatchaDB fee is not returned automatically; refund it from your
-  Stripe dashboard if you want to.
+- Only a full refund marks an order "Refunded" and returns the MatchaDB fee (automatically). Partial refunds and
+  chargebacks leave the fee as it is.
 - No invoices or net-30 terms; the café pays when it accepts.
 
 ## Switching it off

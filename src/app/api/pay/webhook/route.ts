@@ -28,7 +28,14 @@ export async function POST(req: Request) {
       case "charge.refunded": {
         const c = event.data.object;
         const intent = typeof c.payment_intent === "string" ? c.payment_intent : c.payment_intent?.id;
-        if (c.refunded && intent) await payRpc("pay_refunded", { p_intent: intent, p_account: account });   // full refunds only
+        if (!c.refunded) break;   // full refunds only
+        // a fully refunded sale gives MatchaDB's fee back to the wholesaler (/terms#orders); a failure here makes Stripe retry
+        const feeId = typeof c.application_fee === "string" ? c.application_fee : c.application_fee?.id;
+        if (feeId) {
+          const fee = await stripe().applicationFees.retrieve(feeId);
+          if (!fee.refunded) await stripe().applicationFees.createRefund(feeId, {}, { idempotencyKey: `fee-back-${feeId}` });
+        }
+        if (intent) await payRpc("pay_refunded", { p_intent: intent, p_account: account });
         break;
       }
       case "account.updated": {

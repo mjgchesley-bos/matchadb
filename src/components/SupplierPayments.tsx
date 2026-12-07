@@ -67,7 +67,7 @@ export function SupplierPayments() {
           </p>
           <div className="mt-3 max-w-2xl">
             <AgreeTerms checked={agreed} onChange={setAgreed}>
-              As the seller we are responsible for our products and sales, and the 10% fee is taken from each payment and is not refundable.
+              As the seller we are responsible for our products and sales, and the 10% fee is taken from each payment and returned only if we refund the order in full.
             </AgreeTerms>
           </div>
           <button type="button" onClick={() => void connect()} disabled={busy || !agreed} className="mt-4 rounded-full bg-matcha px-5 py-2 text-sm font-medium text-paper hover:bg-forest disabled:opacity-50">

@@ -109,7 +109,7 @@ export function OrdersClient() {
               {o.shipping_cents > 0 && <div className="flex justify-between text-ink-muted"><dt>Shipping</dt><dd>{money(o.shipping_cents)}</dd></div>}
               {o.tax_cents > 0 && <div className="flex justify-between text-ink-muted"><dt>Sales tax</dt><dd>{money(o.tax_cents)}</dd></div>}
               <div className="flex justify-between font-semibold"><dt>Total</dt><dd>{money(o.total_cents)}</dd></div>
-              {o.side === "supplier" && o.fee_cents !== null && <div className="flex justify-between text-ink-faint"><dt>MatchaDB fee</dt><dd>{money(o.fee_cents)}</dd></div>}
+              {o.side === "supplier" && o.fee_cents !== null && <div className="flex justify-between text-ink-faint"><dt>{o.status === "refunded" ? "MatchaDB fee (returned)" : "MatchaDB fee"}</dt><dd>{money(o.fee_cents)}</dd></div>}
             </dl>
             {o.note && <p className="mt-2 whitespace-pre-wrap break-words text-ink-muted">{o.note}</p>}
             {o.tracking && <p className="mt-2 break-words text-ink-muted">Tracking: {o.tracking}</p>}
