@@ -1,5 +1,6 @@
 // Matcha-themed avatars members can pick from, so nobody has to upload a photo of themselves (a
 // photo is optional and takes priority when set).
+import { DesignedPortrait } from "@/components/DesignedPortrait";
 import { DESIGN_BG, DESIGN_HAIR, DESIGN_SKIN, parseDesign, type DesignParts } from "@/lib/avatar-design";
 
 const SUPABASE_URL = process.env.NEXT_PUBLIC_SUPABASE_URL || "https://gropvtwigbddfikcujhz.supabase.co";
@@ -246,7 +247,7 @@ export function Avatar({ avatar, name, size = 40, photoPath }: { avatar?: string
     );
   }
   const designed = parseDesign(avatar);
-  if (designed) return <Designed parts={designed} size={size} />;
+  if (designed) return <DesignedPortrait code={avatar!} size={size}><Designed parts={designed} size={size} /></DesignedPortrait>;
   const k = (AVATARS as readonly string[]).includes(avatar ?? "") ? (avatar as AvatarKey) : null;
   if (!k) {
     // No icon chosen: the first letter of the username.
