@@ -8,6 +8,9 @@ Rules (deliberately narrow: anything not proven here waits for a person in /admi
   * website domain: the business's own website domain, never a shared mail provider or a platform (Facebook, Wix, Linktree, delivery apps...);
     for cafés the site must also be where our matcha evidence came from, the domain must resemble the café's name, and at most 3 listings
     of the same name may share it (chains are approved by a person).
+  * cafés: also an address the café SHOWS on its own website (a Gmail is fine), under the same site rules. Pages are read once and the
+    result (hashes only) is remembered in ~/.matchadb-contacts, so a run only reads new or month-old sites:
+        python scripts/sync_business_contacts.py cafe-emails [minutes]     # read more sites, resumable
   * wholesalers: also the exact addresses shown on their own site (stored as hashes), and the domain of such an address when it resembles the
     company's name (RIKYU Matcha publishes @teamfriends.co.jp, its operator FRIENDS CORP.).
 Needs SUPABASE_SECRET_KEY in .env.local (never printed). Honest user agent, robots.txt honoured, 1.5 s between requests to one site."""
@@ -72,6 +75,80 @@ def cafe_rows():
             if not any(registrable(host_of(e.get("u", ""))) == d for e in c.get("ev") or []): continue
             rows.append({"kind": "cafe_owner", "key": c["id"], "type": "domain", "value": d, "source": "auto"})
     return rows
+
+# ------------------------------------------------------------------ the addresses cafés show on their own sites
+CACHE = Path.home() / ".matchadb-contacts" / "cafe_emails.json"      # domain -> {"at": day, "h": [hashes]}; kept off the repository
+
+def load_cache():
+    try: return json.loads(CACHE.read_text(encoding="utf-8"))
+    except (OSError, ValueError): return {}
+
+def save_cache(c):
+    CACHE.parent.mkdir(exist_ok=True)
+    tmp = CACHE.with_suffix(".tmp")
+    tmp.write_text(json.dumps(c, separators=(",", ":")), encoding="utf-8")
+    tmp.replace(CACHE)
+
+def own_sites():
+    """domain -> (a page on it, the café ids): sites that are clearly that café's own."""
+    by_domain = {}
+    for f in glob.glob(str(ROOT / "data/cafes/*.json")):
+        for c in json.load(open(f, encoding="utf-8")):
+            d = registrable(host_of(c.get("url") or "")) if c.get("url") else ""
+            if usable(d): by_domain.setdefault(d, []).append(c)
+    out = {}
+    for d, cs in by_domain.items():
+        names = [re.sub(r"\(.*?\)", "", c["name"]) for c in cs]
+        if len(cs) > 3 or len({" ".join(words(n)[:1]) for n in names}) != 1 or not resembles(d, *names): continue
+        u = cs[0]["url"]
+        out[d] = (u if "//" in u else "https://" + u, [c["id"] for c in cs])
+    return out
+
+def cafe_site(domain, url):
+    """Hashes of the addresses a visitor sees on the café's home and contact pages: a shared-provider address, or one at its own domain."""
+    rules, mails, seen = {}, set(), set()
+    o = urllib.parse.urlsplit(url)
+    queue = [f"{o.scheme}://{o.netloc}/", url]
+    while queue and len(seen) < 3:
+        u = queue.pop(0)
+        if u in seen: continue
+        seen.add(u)
+        page = get(u, rules)
+        if not page: continue
+        found, links = shown_emails(page)
+        mails |= found
+        for href, label in links:
+            full = urllib.parse.urljoin(u, href).split("#")[0]
+            if registrable(host_of(full)) == domain and re.search(r"contact|about|kontakt|contacto|お問|問い合わせ", urllib.parse.unquote(full) + " " + label, re.I): queue.append(full)
+    keep = [m for m in mails if not NEVER.match(m) and (FREE.match(m.split("@")[1]) or registrable(m.split("@")[1]) == domain)]
+    return [digest(m) for m in sorted(keep)[:5]] if len(keep) <= 5 else []        # a page full of addresses is a directory, not one café
+
+def read_cafe_sites(minutes):
+    sites, cache = own_sites(), load_cache()
+    old = time.strftime("%Y-%m-%d", time.gmtime(time.time() - 30 * 86400))
+    todo = [d for d in sites if d not in cache or cache[d]["at"] < old]
+    stop, today, n = time.time() + minutes * 60, time.strftime("%Y-%m-%d", time.gmtime()), 0
+    with cf.ThreadPoolExecutor(24) as pool:
+        for i in range(0, len(todo), 96):
+            if time.time() > stop: break
+            batch = todo[i:i + 96]
+            futures = {pool.submit(cafe_site, d, sites[d][0]): d for d in batch}
+            for f in cf.as_completed(futures):
+                try: hashes = f.result()
+                except Exception: hashes = []
+                cache[futures[f]] = {"at": today, "h": hashes}
+                n += 1
+            save_cache(cache)
+    print(f"café sites: {len(sites):,} | read now: {n:,} | still to read: {len(todo) - n:,} | showing an address: {sum(1 for d in sites if cache.get(d, {}).get('h')):,}")
+
+def cafe_email_rows():
+    sites, cache = own_sites(), load_cache()
+    seen = {}
+    for v in cache.values():
+        for h in v["h"]: seen[h] = seen.get(h, 0) + 1
+    # one address on 3 or more unrelated sites is a template's or a web designer's, never an owner's
+    return [{"kind": "cafe_owner", "key": k, "type": "email", "value": h, "source": "auto"}
+            for d, (_, ids) in sites.items() for h in cache.get(d, {}).get("h", []) if seen[h] < 3 for k in ids]
 
 # ------------------------------------------------------------------ wholesalers
 _last = {}
@@ -170,7 +247,10 @@ def main():
         slug, mail = sys.argv[2:4]
         api("POST", "supplier_contact_emails?on_conflict=slug", [{"slug": slug, "email": mail.strip().lower(), "source": "manual"}], "resolution=merge-duplicates,return=minimal")
         print("requests for", slug, "are now announced to that address"); return
-    cafes = cafe_rows()
+    if sys.argv[1:2] == ["cafe-emails"]:
+        read_cafe_sites(float(sys.argv[2]) if len(sys.argv) > 2 else 9); return
+    if "apply" in sys.argv: read_cafe_sites(15)          # new cafés since the last run
+    cafes = cafe_rows() + cafe_email_rows()
     suppliers = json.load(open(ROOT / "data/suppliers.json", encoding="utf-8"))
     with cf.ThreadPoolExecutor(6) as pool:
         results = list(pool.map(supplier, suppliers))

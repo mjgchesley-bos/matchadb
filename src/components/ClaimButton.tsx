@@ -3,6 +3,7 @@
 import Link from "@/i18n/Link";
 import { useCallback, useEffect, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
+import { ClaimProof } from "@/components/ClaimProof";
 import { useSb } from "@/lib/demo";
 import { useT } from "@/i18n/client";
 import { CLAIM_KEY, claimId, pendingClaim, skipNamePrompt } from "@/lib/claim-intent";
@@ -97,8 +98,9 @@ export function ClaimButton({ kind, id, name, className = "self-center px-4 py-2
       {popup && (
         // above the first-time username box, so a new owner sees this first
         <div className="fixed inset-0 z-[60] flex items-center justify-center bg-ink/50 px-4" onMouseDown={(e) => e.target === e.currentTarget && setPopup(null)}>
-          <div role="dialog" aria-modal="true" aria-labelledby="claim-thanks" className="w-full max-w-sm rounded-md border-2 border-matcha bg-paper-raised p-6 text-center shadow-lg">
+          <div role="dialog" aria-modal="true" aria-labelledby="claim-thanks" className="max-h-[92dvh] w-full max-w-sm overflow-y-auto rounded-md border-2 border-matcha bg-paper-raised p-6 text-center shadow-lg">
             <p id="claim-thanks" className="font-display text-xl font-semibold leading-snug text-ink">{t(popup === "approved" ? "c.cl.approved" : cafe ? "c.cl.thanks" : "c.cl.thanksW")}</p>
+            {popup === "sent" && <ClaimProof kind={cafe ? "cafe_owner" : "wholesaler"} />}
             <div className="mt-5 flex flex-col items-center gap-3">
               {popup === "approved" ? (
                 <>
@@ -106,7 +108,7 @@ export function ClaimButton({ kind, id, name, className = "self-center px-4 py-2
                   <button type="button" onClick={() => setPopup(null)} className="text-sm text-ink-muted underline hover:text-ink">OK</button>
                 </>
               ) : (
-                <button type="button" autoFocus onClick={() => setPopup(null)} className={primary}>OK</button>
+                <button type="button" onClick={() => setPopup(null)} className="text-sm text-ink-muted underline hover:text-ink">OK</button>
               )}
             </div>
           </div>
@@ -115,6 +117,17 @@ export function ClaimButton({ kind, id, name, className = "self-center px-4 py-2
       {note && (
         <div className="order-last flex basis-full flex-wrap items-center gap-3 rounded-sm border border-line bg-paper px-4 py-3">
           <p className="max-w-prose text-sm text-ink-muted" role="status">{note}</p>
+          {!done && state !== "error" && (
+            <div className="basis-full rounded-sm border border-matcha bg-matcha-soft px-4 py-3 text-sm text-ink">
+              <p className="font-medium">{t("c.cl.auto.h")}</p>
+              <ol className="mt-1 list-decimal pl-5 text-ink-muted">
+                <li>{t(cafe ? "c.cl.auto.domain" : "c.cl.auto.domainW")}</li>
+                <li>{t(cafe ? "c.cl.auto.listed" : "c.cl.auto.listedW")}</li>
+              </ol>
+              <p className="mt-1 text-ink-muted">{t("c.cl.auto.else")}</p>
+            </div>
+          )}
+          {done && !popup && <ClaimProof kind={cafe ? "cafe_owner" : "wholesaler"} />}
           {!done && (
             <button type="button" disabled={state === "busy"} onClick={() => void send()} className="rounded-full bg-matcha px-4 py-1.5 text-sm font-medium text-paper hover:bg-forest disabled:opacity-50">{t(cafe ? "c.cl.go" : "c.cl.goW")}</button>
           )}

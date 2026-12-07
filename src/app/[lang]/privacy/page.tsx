@@ -71,7 +71,8 @@ export default async function PrivacyPage({ params }: { params: Promise<{ lang: 
         </li>
         <li>
           <strong>Business requests, orders and payments.</strong> A quote or sample request carries your name, café
-          and town to the wholesalers you send it to. It is held until your café is confirmed. When businesses use
+          and town to the wholesalers you send it to. It is held until your café is confirmed. If you claim a business and send us links, words or photos to show it is yours,
+          only you and our team can see them, and the photos are deleted after we decide. When businesses use
           quotes and payments we store the order (items, amounts, note, status, delivery address, tracking number),
           which the buyer and seller can both see (the seller sees the address once you pay), and a
           record of who accepted our <Link href="/terms">terms</Link> and when. Payments run on Stripe: Stripe

@@ -3,6 +3,7 @@
 import Link from "@/i18n/Link";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
+import { ClaimProof } from "@/components/ClaimProof";
 import { supabase } from "@/lib/supabase";
 import { useT } from "@/i18n/client";
 import { useAccountType } from "@/lib/use-account-type";
@@ -179,7 +180,8 @@ export function SupplierRequestDialog({ suppliers, kind: initial, pickKind = fal
             {sent > 0 && <p className="mt-3 text-sm leading-relaxed text-ink-muted">{t("c.wsr.done.next")}</p>}
           </>
         )}
-        <button type="button" autoFocus onClick={onClose} className={`${primary} mt-5`}>OK</button>
+        {done.held && <ClaimProof kind="cafe_owner" />}
+        <button type="button" onClick={onClose} className={`${primary} mt-5`}>OK</button>
       </div>
     );
   } else if (draft && !err) {

@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
+import { ClaimProof } from "@/components/ClaimProof";
 import { supabase } from "@/lib/supabase";
 import { CLAIM_KEY, claimId, pendingClaim, skipNamePrompt } from "@/lib/claim-intent";
 import { useT } from "@/i18n/client";
@@ -97,7 +98,10 @@ export function ClaimInbox({ slug, onOwned }: { slug: string; onOwned: () => voi
         {count > 0 ? t(count === 1 ? "c.ci.count.one" : "c.ci.count.other", { n: count, name: who }) : t("c.ci.h", { name: who })}
       </h2>
       {state === "waiting" ? (
-        <p className="mt-2 max-w-prose text-sm leading-relaxed text-ink-muted" role="status">{t("c.ci.waiting", { name: who })}</p>
+        <>
+          <p className="mt-2 max-w-prose text-sm leading-relaxed text-ink-muted" role="status">{t("c.ci.waiting", { name: who })}</p>
+          <ClaimProof kind="wholesaler" />
+        </>
       ) : (
         <>
           <p className="mt-2 max-w-prose text-sm leading-relaxed text-ink-muted">{t("c.ci.confirm", { name: who })}</p>

@@ -10,7 +10,7 @@ import { supabase } from "@/lib/supabase";
 // The staff approvals queue: everything waiting for a decision, pre-reviewed automatically so the common case is one click.
 // Verdicts: "valid" (green) = the checks that can be made automatically all agree; "look" (amber) = nothing wrong, but it cannot be proved
 // automatically; "flag" (red) = something does not add up. The reasons are always shown.
-type Req = {
+type Req = { proof?: string | null; proof_files?: string[] | null;
   id: string; created_at: string; kind: "cafe_owner" | "wholesaler"; business: string; website: string | null; cafe_id: string | null; note: string | null;
   supplier_slug?: string | null; user_id: string; member: string; member_since: string; email: string | null; provider: string | null; full_name: string | null;
   ratings: number; comments: number; cafe_has_owner: boolean;
@@ -89,6 +89,33 @@ async function review(r: Req): Promise<Verdict> {
   return { level, reasons, matches, cafeId };
 }
 
+// What the person sent to show the business is theirs. Their words are shown as plain text (never as links to click); photos open from private storage.
+function Proof({ text, files }: { text?: string | null; files: string[] }) {
+  const [urls, setUrls] = useState<string[]>([]);
+  const key = files.join("|");
+  useEffect(() => {
+    let live = true;
+    if (key) void supabase().storage.from("claim-proofs").createSignedUrls(key.split("|"), 3600).then(({ data }) => live && setUrls((data ?? []).flatMap((d) => (d.signedUrl ? [d.signedUrl] : []))));
+    return () => { live = false; };
+  }, [key]);
+  return (
+    <div className="mt-2 rounded-sm border border-matcha bg-matcha-soft p-3 text-sm text-ink">
+      <p className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Their proof</p>
+      {text && <p className="mt-1 whitespace-pre-line break-words">{text}</p>}
+      {urls.length > 0 && (
+        <p className="mt-2 flex flex-wrap gap-2">
+          {urls.map((u, i) => (
+            <a key={u} href={u} target="_blank" rel="noopener noreferrer">
+              {/* eslint-disable-next-line @next/next/no-img-element -- private, short-lived link */}
+              <img src={u} alt={`Proof photo ${i + 1}`} className="h-28 w-28 rounded-sm border border-line object-cover" />
+            </a>
+          ))}
+        </p>
+      )}
+    </div>
+  );
+}
+
 function RequestCard({ r, onDone }: { r: Req; onDone: () => void }) {
   const [v, setV] = useState<Verdict | null>(null);
   const [cafe, setCafe] = useState<string>("");
@@ -120,8 +147,10 @@ function RequestCard({ r, onDone }: { r: Req; onDone: () => void }) {
     setMsg(null);
     const { data, error } = await supabase().rpc("admin_decide_request", { p_id: r.id, p_approve: approve, p_cafe_id: approve && r.kind === "cafe_owner" ? cafe || null : null, p_supplier_slug: approve && r.kind === "wholesaler" ? supplier || null : null });
     setBusy(false);
-    if (error || !data) setMsg("That didn't go through. Reload and try again.");
-    else onDone();
+    if (error || !data) return setMsg("That didn't go through. Reload and try again.");
+    // decided: the photos they sent to prove it are no longer needed
+    if (r.proof_files?.length) await supabase().storage.from("claim-proofs").remove(r.proof_files);
+    onDone();
   };
   return (
     <li className="rounded-sm border-2 border-line bg-paper-raised p-4">
@@ -147,6 +176,7 @@ function RequestCard({ r, onDone }: { r: Req; onDone: () => void }) {
           {r.note && <>· Note: “{r.note}”</>}
         </p>
       )}
+      {(r.proof || r.proof_files?.length) && <Proof text={r.proof} files={r.proof_files ?? []} />}
       {v === null ? <p className="mt-3 text-sm text-ink-faint">Reviewing…</p> : (
         <ul className="mt-3 flex flex-col gap-1 text-sm text-ink-muted">
           {v.reasons.map((x) => <li key={x} className="flex gap-2"><span aria-hidden="true">•</span><span>{x}</span></li>)}
