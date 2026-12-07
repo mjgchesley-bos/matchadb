@@ -10,21 +10,21 @@ import { useAccountType } from "@/lib/use-account-type";
 import { useLang, useT } from "@/i18n/client";
 import { localePath } from "@/i18n/config";
 
-// At the top of every wholesale page, a café owner gets "Send message to this wholesaler", "Request a quote" and "Request a sample".
-// A wholesaler with a MatchaDB account gets these in its inbox; one without gets an email at its own published trade address with a link to
-// its inbox (supabase/supplier_requests.sql), so a café can write to any listing. Other businesses see the ordinary "Message this business"
-// button where messaging is possible; wholesalers can't open conversations with cafés (supabase/messages_cafes_first.sql).
+// At the top of every wholesale page: "Request a quote" and "Request a sample" for everyone (the form sorts out who they are,
+// SupplierRequestDialog), plus "Send message" for café owners. A wholesaler with a MatchaDB account gets these in its inbox; one without
+// gets an email at its own published trade address (supabase/b2b_flow.sql). Wholesalers can't open conversations with cafés.
 export function WholesaleMessageButton({ slug, name, website }: { slug: string; name: string; website: string }) {
   const type = useAccountType();
+  const { user, ready } = useAuth();
   if (type === "wholesaler") return <BusinessMessageButton handle={`wholesale:${slug}`} />;
-  return type === "cafe_owner" ? <CafeButtons slug={slug} name={name} website={website} /> : null;
+  if (!ready || (user && type === null)) return null;   // still finding out who this is
+  return <CafeButtons slug={slug} name={name} website={website} cafe={type === "cafe_owner"} />;
 }
 
-function CafeButtons({ slug, name, website }: { slug: string; name: string; website: string }) {
+function CafeButtons({ slug, name, website, cafe }: { slug: string; name: string; website: string; cafe: boolean }) {
   const t = useT();
   const lang = useLang();
   const router = useRouter();
-  const { user } = useAuth();
   const [busy, setBusy] = useState(false);
   const [closed, setClosed] = useState(false);
   const [ask, setAsk] = useState<RequestKind | null>(null);
@@ -34,8 +34,6 @@ function CafeButtons({ slug, name, website }: { slug: string; name: string; webs
     document.addEventListener("keydown", onKey);
     return () => document.removeEventListener("keydown", onKey);
   }, [closed]);
-  if (!user) return null;
-
   // asked at the moment of the press, so a page cached before the supplier joined is never wrong
   async function message() {
     setBusy(true);
@@ -52,11 +50,11 @@ function CafeButtons({ slug, name, website }: { slug: string; name: string; webs
   return (
     <>
       <div className="flex w-full flex-col gap-2 sm:w-auto sm:flex-row sm:flex-wrap sm:justify-end">
-        <button type="button" disabled={busy} onClick={() => void message()} className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-matcha px-5 py-2.5 text-sm font-medium text-paper shadow-sm transition-colors hover:bg-forest disabled:opacity-60 sm:w-auto">
+        {cafe && <button type="button" disabled={busy} onClick={() => void message()} className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-matcha px-5 py-2.5 text-sm font-medium text-paper shadow-sm transition-colors hover:bg-forest disabled:opacity-60 sm:w-auto">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 5h16v12H9l-5 4V5z" /></svg>
           {t("c.wsmsg.btn")}
-        </button>
-        <button type="button" onClick={() => setAsk("quote")} className={quiet}>{t("c.wsr.quote.btn")}</button>
+        </button>}
+        <button type="button" onClick={() => setAsk("quote")} className={cafe ? quiet : `${quiet} !bg-matcha !text-paper hover:!bg-forest`}>{t("c.wsr.quote.btn")}</button>
         <button type="button" onClick={() => setAsk("sample")} className={quiet}>{t("c.wsr.sample.btn")}</button>
       </div>
       {ask && <SupplierRequestDialog suppliers={[{ slug, name }]} kind={ask} onClose={() => setAsk(null)} />}

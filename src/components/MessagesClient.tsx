@@ -176,7 +176,7 @@ export function MessagesClient() {
               ))}
               <div ref={endRef} />
             </div>
-            <QuoteForm key={withName} withName={withName} onSent={() => { void loadThread(); void loadInbox(); }} />
+            <QuoteForm key={withName} withName={withName} from={search.get("quote")} handle={contact?.handle ?? withName} onSent={() => { void loadThread(); void loadInbox(); }} />
             {contact?.refusal ? (
               <p className="border-t border-line p-4 text-sm text-ink-muted" role="status">{errText(contact.refusal)}</p>
             ) : (

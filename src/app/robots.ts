@@ -11,7 +11,7 @@ export default function robots(): MetadataRoute.Robots {
       userAgent,
       allow: "/",
       // /research?q=… search-result pages (about 8,000 seen by Google, all pointing at /research as canonical) only waste its crawl, so they are skipped (2026-12-07)
-      disallow: ["/account", "/admin", "/messages", "/orders", "/api/", "/research?q=", ...LOCALES.filter((l) => l !== "en").flatMap((l) => [`/${l}/account`, `/${l}/admin`, `/${l}/messages`, `/${l}/orders`, `/${l}/research?q=`])],
+      disallow: ["/account", "/admin", "/messages", "/orders", "/dashboard", "/api/", "/research?q=", ...LOCALES.filter((l) => l !== "en").flatMap((l) => [`/${l}/account`, `/${l}/admin`, `/${l}/messages`, `/${l}/orders`, `/${l}/dashboard`, `/${l}/research?q=`])],
     })),
     sitemap: [`${SITE_URL}/sitemap.xml`, ...Array.from({ length: cafeSitemapCount() }, (_, i) => `${SITE_URL}/cafes-sitemap/sitemap/${i}.xml`)],
   };

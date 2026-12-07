@@ -6,13 +6,14 @@ import { useSearchParams } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
 import { supabase } from "@/lib/supabase";
 import { payPost, usePayConfig } from "@/lib/use-pay";
-import { TERMS_VERSION, money, type Item } from "@/lib/pay-money";
+import { TERMS_VERSION, addressLines, money, type Address, type Item } from "@/lib/pay-money";
+import { AddressForm, addressReady } from "@/components/AddressForm";
 import { AgreeTerms } from "@/components/AgreeTerms";
 
 type Order = {
   id: string; number: number; side: "cafe" | "supplier"; other: string; other_handle: string; items: Item[];
   goods_cents: number; shipping_cents: number; tax_cents: number; total_cents: number; fee_cents: number | null;
-  note: string | null; status: string; tracking: string | null; created_at: string;
+  note: string | null; status: string; tracking: string | null; created_at: string; ship_to: Address | null; reorder_asked_at: string | null;
 };
 
 const STATUS: Record<string, string> = {
@@ -35,6 +36,7 @@ export function OrdersClient() {
   const [tracking, setTracking] = useState<Record<string, string>>({});
   const [asked, setAsked] = useState<string | null>(null);
   const [agreed, setAgreed] = useState<Record<string, boolean>>({});
+  const [address, setAddress] = useState<Record<string, Address>>({});
 
   const load = useCallback(async () => {
     const { data, error } = await supabase().rpc("orders_mine");
@@ -59,9 +61,17 @@ export function OrdersClient() {
   if (!orders) return null;
   if (!orders.length) return <p className="mt-6 text-ink-muted">No quotes or orders yet.</p>;
 
+  // the address on this order, else the last one this café used
+  const lastAddress = orders.find((o) => o.side === "cafe" && o.ship_to)?.ship_to ?? null;
+  const addressFor = (o: Order): Address => address[o.id] ?? o.ship_to ?? lastAddress ?? { name: "", line1: "", line2: "", city: "", state: "", postal: "", country: "US" };
   async function pay(o: Order) {
     setBusy(o.id);
     setError(null);
+    const saved = await supabase().rpc("order_set_address", { p_id: o.id, p_addr: addressFor(o) });
+    if (saved.error || !saved.data) {
+      setBusy(null);
+      return setError({ id: o.id, text: "Please check the delivery address." });
+    }
     const r = await payPost<{ ok: boolean; url?: string; error?: string }>("/api/pay/checkout", { order: o.id, terms: TERMS_VERSION });
     if (r?.url) return window.location.assign(r.url);
     setBusy(null);
@@ -112,10 +122,20 @@ export function OrdersClient() {
               {o.side === "supplier" && o.fee_cents !== null && <div className="flex justify-between text-ink-faint"><dt>{o.status === "refunded" ? "MatchaDB fee (returned)" : "MatchaDB fee"}</dt><dd>{money(o.fee_cents)}</dd></div>}
             </dl>
             {o.note && <p className="mt-2 whitespace-pre-wrap break-words text-ink-muted">{o.note}</p>}
+            {o.ship_to && o.status !== "sent" && o.status !== "failed" && (
+              <p className="mt-2 break-words text-ink-muted"><span className="font-medium text-ink">Deliver to:</span> {addressLines(o.ship_to).join(" · ")}</p>
+            )}
+            {o.side === "supplier" && o.reorder_asked_at && (
+              <p className="mt-3 flex flex-wrap items-center gap-3 rounded-sm border border-matcha bg-matcha-soft px-3 py-2">
+                <span className="font-medium text-forest">{o.other} wants to reorder.</span>
+                <Link href={`/messages?with=${encodeURIComponent(o.other_handle)}&quote=${o.id}`} className={main}>Review and send quote</Link>
+              </p>
+            )}
             {o.tracking && <p className="mt-2 break-words text-ink-muted">Tracking: {o.tracking}</p>}
 
             {o.side === "cafe" && enabled && (o.status === "sent" || o.status === "failed") && (
-              <div className="mt-3">
+              <div className="mt-3 flex flex-col gap-3">
+                <AddressForm value={addressFor(o)} onChange={(a) => setAddress({ ...address, [o.id]: a })} />
                 <AgreeTerms checked={!!agreed[o.id]} onChange={(v) => setAgreed({ ...agreed, [o.id]: v })}>
                   This purchase is from {o.other}, not MatchaDB. {o.other} is responsible for the goods, delivery and refunds.
                 </AgreeTerms>
@@ -123,7 +143,7 @@ export function OrdersClient() {
             )}
             <div className="mt-3 flex flex-wrap items-center gap-3">
               {o.side === "cafe" && enabled && (o.status === "sent" || o.status === "failed") && (
-                <button type="button" disabled={busy === o.id || !agreed[o.id]} onClick={() => void pay(o)} className={main}>Accept and pay {money(o.total_cents)}</button>
+                <button type="button" disabled={busy === o.id || !agreed[o.id] || !addressReady(addressFor(o))} onClick={() => void pay(o)} className={main}>Accept and pay {money(o.total_cents)}</button>
               )}
               {(o.status === "sent" || o.status === "failed") && (
                 <button type="button" disabled={busy === o.id} onClick={() => void act(o, "order_close")} className="text-xs text-ink-faint underline">

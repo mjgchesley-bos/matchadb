@@ -52,7 +52,7 @@ export default async function WholesalePage({ params }: { params: Promise<{ lang
         <h1 className="mt-1 font-display text-2xl sm:text-3xl font-semibold text-ink leading-tight text-balance">
           {t("ws.h1")}
         </h1>
-        <p className="mt-2 text-sm sm:text-base text-ink-muted leading-snug">
+        <p className="mt-2 text-sm sm:text-base text-ink-muted leading-snug line-clamp-2 sm:line-clamp-none">
           {t(independent === 1 ? "ws.lead.one" : "ws.lead.other", { from: fromBrands, brands: brandCount, n: independent })}
         </p>
         {/* the caveats stay on the page (and in its HTML), one tap away */}

@@ -12,6 +12,7 @@ import { CompareProvider } from "@/components/CompareProvider";
 import { CompareTray } from "@/components/CompareTray";
 import { MobileTabBar } from "@/components/MobileTabBar";
 import { AccountTypeWelcome } from "@/components/AccountTypeWelcome";
+import { RequestResume } from "@/components/RequestResume";
 import { OwnerHome } from "@/components/OwnerHome";
 import { SITE_URL, SITE_NAME, SOCIAL_PROFILES } from "@/lib/site";
 import { I18nProvider } from "@/i18n/client";
@@ -221,6 +222,7 @@ export default async function RootLayout({
         <ConsentBanner />
         <CompareTray />
         <AccountTypeWelcome />
+        <RequestResume />
         <OwnerHome />
         </CompareProvider>
         </AuthProvider>

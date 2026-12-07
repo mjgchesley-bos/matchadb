@@ -62,15 +62,18 @@ export default async function PrivacyPage({ params }: { params: Promise<{ lang: 
           handled for us by Supabase. Signing in keeps a session token in your browser&apos;s local
           storage so you stay signed in; it is separate from the analytics and advertising cookies above.
           Messages you send can be read by you and the person or business you send them to. When someone sends you a message we may
-          email you a short notice, from hello@matchadb.com, that a new message is waiting; it never includes the message or who sent it.
+          email you a short notice, from hello@matchadb.com, that a new message is waiting; it never includes the message. When the sender is a business, the notice names the business, its town and the
+          contact name they gave; for personal accounts it does not say who sent it.
           The email is delivered by Resend, and you can
           switch these notices off in your message settings.
           You can delete your own reviews and ratings at any time. To delete your account and everything
           linked to it, email us at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
         </li>
         <li>
-          <strong>Business orders and payments.</strong> When businesses use quotes and payments we store the
-          order (items, amounts, note, status, tracking number), which the buyer and seller can both see, and a
+          <strong>Business requests, orders and payments.</strong> A quote or sample request carries your name, café
+          and town to the wholesalers you send it to. It is held until your café is confirmed. When businesses use
+          quotes and payments we store the order (items, amounts, note, status, delivery address, tracking number),
+          which the buyer and seller can both see (the seller sees the address once you pay), and a
           record of who accepted our <Link href="/terms">terms</Link> and when. Payments run on Stripe: Stripe
           collects card, bank and identity details directly, and we send it the email address on your account.
           See{" "}

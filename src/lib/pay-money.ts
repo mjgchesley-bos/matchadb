@@ -2,6 +2,9 @@
 // The date of the order terms on /terms#orders. Change it when those terms change: it is stored with each acceptance.
 export const TERMS_VERSION = "2026-12-07.3";
 
+export type Address = { name: string; line1: string; line2?: string | null; city: string; state?: string | null; postal: string; country: string };
+export const addressLines = (a: Address) => [a.name, a.line1, a.line2, [a.city, a.state, a.postal].filter(Boolean).join(", "), a.country].filter(Boolean) as string[];
+
 export type Item = { name: string; qty: number; unit_cents: number };
 
 export const money = (cents: number) => `$${(cents / 100).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;

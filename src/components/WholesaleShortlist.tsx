@@ -2,7 +2,6 @@
 
 import Link from "@/i18n/Link";
 import { useState } from "react";
-import { useAuth } from "@/components/AuthProvider";
 import { SupplierRequestDialog } from "@/components/SupplierRequestDialog";
 import { useAccountType } from "@/lib/use-account-type";
 import { SHORTLIST_MAX, useShortlist, type ShortlistItem } from "@/lib/ws-shortlist";
@@ -32,18 +31,16 @@ export function ShortlistButton({ slug, name, className = "" }: ShortlistItem & 
   );
 }
 
-// One request to every supplier given. Café owners get the form; everyone else is told who it is for.
+// One request to every supplier given. Anyone but a wholesaler gets the form, which finds out which café they are.
 export function RequestQuotesButton({ suppliers, className = "" }: { suppliers: ShortlistItem[]; className?: string }) {
   const t = useT();
-  const { user, signIn } = useAuth();
   const type = useAccountType();
   const [open, setOpen] = useState(false);
   const [note, setNote] = useState(false);
   if (suppliers.length === 0) return null;
   function press() {
-    if (!user) return signIn(t("c.wsl.signin"));
-    if (type === "cafe_owner") return setOpen(true);
-    setNote(true);
+    if (type === "wholesaler") return setNote(true);
+    setOpen(true);
   }
   return (
     <>

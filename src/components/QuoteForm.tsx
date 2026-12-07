@@ -7,10 +7,11 @@ import { goodsCents, money, toCents, type Item } from "@/lib/pay-money";
 
 type Row = { name: string; qty: string; price: string };
 const EMPTY: Row = { name: "", qty: "1", price: "" };
+type Past = { id: string; items: Item[]; shipping_cents: number; tax_cents: number };
 
 // "Send a quote" inside a conversation, for a wholesaler with Stripe connected writing to a café that wrote first.
 // The database decides whether the button shows at all (order_quote_slug).
-export function QuoteForm({ withName, onSent }: { withName: string; onSent: () => void }) {
+export function QuoteForm({ withName, handle, from, onSent }: { withName: string; handle: string; from: string | null; onSent: () => void }) {
   const { enabled, test } = usePayConfig();
   const [allowed, setAllowed] = useState(false);
   const [open, setOpen] = useState(false);
@@ -21,12 +22,43 @@ export function QuoteForm({ withName, onSent }: { withName: string; onSent: () =
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
+  const [products, setProducts] = useState<{ name: string; price: string }[]>([]);
+  const [last, setLast] = useState<Past | null>(null);
+
   useEffect(() => {
     if (!enabled) return;
     let live = true;
-    void supabase().rpc("order_quote_slug", { p_with: withName }).then(({ data, error }) => live && setAllowed(!error && !!data));
+    void (async () => {
+      const sb = supabase();
+      const { data, error } = await sb.rpc("order_quote_slug", { p_with: withName });
+      if (!live || error || !data) return;
+      setAllowed(true);
+      // one tap instead of retyping: their listed products, and the last quote to this café
+      const [mine, past] = await Promise.all([sb.from("business_products").select("name, price").order("created_at"), sb.rpc("orders_mine")]);
+      if (!live) return;
+      setProducts((mine.data as { name: string; price: string }[] | null) ?? []);
+      const sent = ((past.data as (Past & { side: string; other_handle: string })[] | null) ?? []).filter((o) => o.side === "supplier");
+      const asked = from ? sent.find((o) => o.id === from) : undefined;
+      setLast(asked ?? sent.find((o) => o.other_handle === handle) ?? null);
+      if (asked) {   // arrived from "wants to reorder": ready to check and send
+        copy(asked);
+        setOpen(true);
+      }
+    })();
     return () => { live = false; };
-  }, [enabled, withName]);
+  }, [enabled, withName, handle, from]);
+
+  function copy(o: Past) {
+    setRows(o.items.map((i) => ({ name: i.name, qty: String(i.qty), price: (i.unit_cents / 100).toFixed(2) })));
+    setShipping(o.shipping_cents ? (o.shipping_cents / 100).toFixed(2) : "");
+    setTax(o.tax_cents ? (o.tax_cents / 100).toFixed(2) : "");
+  }
+  function addProduct(p: { name: string; price: string }) {
+    // a listed price is free text; only a plain amount is carried over
+    const cents = toCents(p.price.trim().replace(/^\$/, ""));
+    const row = { name: p.name.slice(0, 120), qty: "1", price: cents ? (cents / 100).toFixed(2) : "" };
+    setRows((r) => (r.length === 1 && !r[0].name.trim() ? [row] : r.length < 20 ? [...r, row] : r));
+  }
 
   if (!enabled || !allowed) return null;
 
@@ -67,9 +99,17 @@ export function QuoteForm({ withName, onSent }: { withName: string; onSent: () =
       ) : (
         <form onSubmit={send} className="flex flex-col gap-3">
           <p className="font-mono text-xs uppercase tracking-[0.2em] text-forest">New quote (USD){test ? " · test mode" : ""}</p>
+          {(products.length > 0 || last) && (
+            <div className="flex flex-wrap gap-2">
+              {last && <button type="button" onClick={() => copy(last)} className="rounded-full border border-matcha bg-matcha-soft px-3 py-1 text-xs font-medium text-forest">Same as last time</button>}
+              {products.slice(0, 12).map((p, i) => (
+                <button key={i} type="button" onClick={() => addProduct(p)} className="max-w-full truncate rounded-full border border-line-strong bg-paper px-3 py-1 text-xs text-ink hover:bg-matcha-soft">+ {p.name}</button>
+              ))}
+            </div>
+          )}
           {rows.map((r, i) => (
-            <div key={i} className="grid grid-cols-[1fr_4rem_6rem] gap-2">
-              <input value={r.name} onChange={(e) => set(i, "name", e.target.value)} maxLength={120} placeholder="Item, e.g. Ceremonial matcha 1 kg" aria-label="Item" className={`${box} min-w-0`} />
+            <div key={i} className="grid grid-cols-2 gap-2 sm:grid-cols-[1fr_4rem_6rem]">
+              <input value={r.name} onChange={(e) => set(i, "name", e.target.value)} maxLength={120} placeholder="Item, e.g. Ceremonial matcha 1 kg" aria-label="Item" className={`${box} col-span-2 min-w-0 sm:col-span-1`} />
               <input value={r.qty} onChange={(e) => set(i, "qty", e.target.value)} inputMode="numeric" aria-label="Quantity" className={`${box} min-w-0`} />
               <input value={r.price} onChange={(e) => set(i, "price", e.target.value)} inputMode="decimal" placeholder="Price each" aria-label="Price each" className={`${box} min-w-0`} />
             </div>

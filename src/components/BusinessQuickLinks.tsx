@@ -26,7 +26,8 @@ export function BusinessQuickLinks({ kind }: { kind: "cafe" | "wholesale" }) {
 
   return (
     <nav aria-label="Business shortcuts" className="mb-5 flex flex-wrap gap-2 border-b border-line pb-3">
-      {kind === "cafe" && <Link href="/wholesale" className={`${link} bg-matcha text-paper hover:bg-forest`}>Source matcha from wholesalers <span aria-hidden="true">→</span></Link>}
+      <Link href="/dashboard" className={`${link} bg-matcha text-paper hover:bg-forest`}>Dashboard <span aria-hidden="true">→</span></Link>
+      {kind === "cafe" && <Link href="/wholesale" className={plain}>Source matcha from wholesalers <span aria-hidden="true">→</span></Link>}
       <Link href="/messages" className={plain}>
         Messages
         {unread > 0 && <span className="rounded-full bg-matcha px-2 text-xs text-paper">{unread}</span>}

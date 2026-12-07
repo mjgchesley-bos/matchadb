@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "@/i18n/Link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { BrandLogo } from "@/components/product-cards";
 import { useLang, useT, useTV } from "@/i18n/client";
 import { INTL_LANG } from "@/i18n/config";
@@ -44,6 +44,15 @@ export function WholesaleDirectory({ suppliers, regionOrder }: { suppliers: Supp
   const [must, setMust] = useState<Must[]>([]);
   const [q, setQ] = useState("");
   const [sort, setSort] = useState<"info" | "az">("info");
+  const [limit, setLimit] = useState(12);
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  // a link straight to one supplier (#slug) must find its card
+  useEffect(() => {
+    if (window.location.hash.length > 1) {
+      setLimit(suppliers.length);
+      setTimeout(() => document.getElementById(window.location.hash.slice(1))?.scrollIntoView(), 50);
+    }
+  }, [suppliers.length]);
 
   const regionCounts = useMemo(() => {
     const m = new Map<string, number>();
@@ -97,8 +106,12 @@ export function WholesaleDirectory({ suppliers, regionOrder }: { suppliers: Supp
   return (
     <div>
       <div className="rounded-md border-2 border-line bg-paper-raised p-4 shadow-sm sm:p-5">
-        <p className="font-mono text-[0.65rem] uppercase tracking-[0.2em] text-forest">{t("c.ws.f.title")}</p>
+        <button type="button" onClick={() => setFiltersOpen((v) => !v)} aria-expanded={filtersOpen} className="flex w-full items-center justify-between font-mono text-[0.65rem] uppercase tracking-[0.2em] text-forest sm:pointer-events-none">
+          {t("c.ws.f.title")}
+          <span aria-hidden="true" className="text-base sm:hidden">{filtersOpen ? "−" : "+"}</span>
+        </button>
 
+        <div className={filtersOpen ? "" : "hidden sm:block"}>
         <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-3">
           <div>
             <label className={label} htmlFor="ws-ship">{t("c.ws.f.shipsTo")}</label>
@@ -173,6 +186,7 @@ export function WholesaleDirectory({ suppliers, regionOrder }: { suppliers: Supp
             </select>
           </div>
         </div>
+        </div>
       </div>
 
       <div className="mt-4 flex flex-wrap items-baseline gap-x-4 gap-y-1" aria-live="polite">
@@ -193,12 +207,12 @@ export function WholesaleDirectory({ suppliers, regionOrder }: { suppliers: Supp
       </div>
 
       <ul className="mt-3 grid grid-cols-1 gap-4 md:grid-cols-2">
-        {shown.map((s) => {
+        {shown.map((s, index) => {
           const ships = (s.serves ?? []).map(servesLabel).join(sep);
           const grades = (["ceremonial", "culinary"] as Grade[]).filter((g) => s.types.includes(g)).map(gradeLabel).join(sep);
           const marks = MUSTS.filter((m) => has(s, m));
           return (
-            <li key={s.slug} id={s.slug} className="scroll-mt-24 flex flex-col rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm">
+            <li key={s.slug} id={s.slug} hidden={index >= limit} className="scroll-mt-24 [&:not([hidden])]:flex flex-col rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm">
               <div className="flex items-center gap-3">
                 <BrandLogo brandName={s.name} size={44} maxWidth={132} />
                 <h3 className="font-display text-xl font-semibold leading-tight text-ink">{s.name}</h3>
@@ -277,6 +291,13 @@ export function WholesaleDirectory({ suppliers, regionOrder }: { suppliers: Supp
           );
         })}
       </ul>
+      {shown.length > limit && (
+        <p className="mt-5 text-center">
+          <button type="button" onClick={() => setLimit((n) => n + 24)} className="w-full rounded-full border border-matcha bg-paper-raised px-6 py-3 text-sm font-medium text-forest hover:bg-matcha-soft sm:w-auto">
+            Show more suppliers ({shown.length - limit} left)
+          </button>
+        </p>
+      )}
       {shown.length === 0 && (
         <p className="mt-6 text-ink-muted">
           {t("c.ws.noMatch")}{" "}

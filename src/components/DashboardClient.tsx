@@ -1,0 +1,170 @@
+"use client";
+
+import Link from "@/i18n/Link";
+import { useEffect, useState } from "react";
+import { useAuth } from "@/components/AuthProvider";
+import { supabase } from "@/lib/supabase";
+import { useAccountType } from "@/lib/use-account-type";
+import { usePayConfig } from "@/lib/use-pay";
+import { money } from "@/lib/pay-money";
+
+// One screen for a business: finish the public page first, then what needs doing today. It only reads; every action lives on
+// the page it links to.
+type Order = { id: string; number: number; side: "cafe" | "supplier"; other: string; other_handle: string; total_cents: number; status: string; reorder_asked_at: string | null };
+type Convo = { handle?: string; name: string; last: string; unread: number };
+type Check = { label: string; done: boolean };
+type Sent = { id: number; slug: string; kind: string; created_at: string };
+type Data = { checks: Check[]; orders: Order[]; convos: Convo[]; sent: Sent[] };
+
+type Row = { key: string; title: string; sub: string; href: string; action: string };
+
+function Panel({ title, rows, empty }: { title: string; rows: Row[]; empty: string }) {
+  return (
+    <section className="rounded-sm border border-line bg-paper-raised">
+      <h2 className="flex items-center justify-between border-b border-line px-4 py-2.5 font-mono text-xs uppercase tracking-[0.2em] text-forest">
+        {title}
+        {rows.length > 0 && <span className="rounded-full bg-matcha px-2 text-paper">{rows.length}</span>}
+      </h2>
+      {rows.length === 0 ? (
+        <p className="px-4 py-3 text-sm text-ink-faint">{empty}</p>
+      ) : (
+        <ul className="divide-y divide-line">
+          {rows.slice(0, 6).map((r) => (
+            <li key={r.key}>
+              <Link href={r.href} className="flex items-center justify-between gap-3 px-4 py-3 hover:bg-matcha-soft">
+                <span className="min-w-0">
+                  <span className="block truncate text-sm font-medium text-ink">{r.title}</span>
+                  <span className="block truncate text-xs text-ink-faint">{r.sub}</span>
+                </span>
+                <span className="shrink-0 text-xs font-medium text-forest">{r.action} →</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
+    </section>
+  );
+}
+
+export function DashboardClient() {
+  const { user, ready, signIn } = useAuth();
+  const uid = user?.id ?? null;
+  const type = useAccountType();
+  const { enabled: payments } = usePayConfig();
+  const [data, setData] = useState<Data | null>(null);
+
+  useEffect(() => {
+    if (!uid || (type !== "cafe_owner" && type !== "wholesaler")) return;
+    let live = true;
+    void (async () => {
+      const sb = supabase();
+      const wholesale = type === "wholesaler";
+      const own = await sb.from(wholesale ? "supplier_owners" : "cafe_owners").select(wholesale ? "slug" : "cafe_id").eq("user_id", uid).limit(1).maybeSingle();
+      const key = Object.values((own.data as Record<string, string> | null) ?? {})[0] ?? "";
+      const column = wholesale ? "slug" : "cafe_id";
+      const [page, photos, products, orders, inbox, sent] = await Promise.all([
+        sb.from(wholesale ? "supplier_pages" : "cafe_pages").select("*").eq(column, key).maybeSingle(),
+        sb.from(wholesale ? "supplier_photos" : "cafe_photos").select("id").eq(column, key).limit(3),
+        sb.from("business_products").select("id").eq("user_id", uid).limit(1),
+        sb.rpc("orders_mine"),
+        sb.rpc("inbox"),
+        wholesale ? Promise.resolve({ data: [] }) : sb.from("supplier_requests").select("id, slug, kind, created_at").order("created_at", { ascending: false }).limit(6),
+      ]);
+      if (!live) return;
+      const p = (page.data as Record<string, unknown> | null) ?? {};
+      setData({
+        checks: [
+          { label: "Add a logo", done: !!p.logo_path },
+          { label: "Add a cover photo", done: !!p.cover_path },
+          { label: "Tell your story", done: !!p.bio },
+          { label: "Add at least 3 photos", done: (photos.data?.length ?? 0) >= 3 },
+          wholesale
+            ? { label: "List what you sell (it fills your quotes)", done: (products.data?.length ?? 0) > 0 }
+            : { label: "Add your hours", done: Object.keys((p.hours as object) ?? {}).length > 0 },
+          wholesale
+            ? { label: "State your minimum, samples and shipping", done: !!(p.minimum_order || p.samples || p.shipping) }
+            : { label: "Say which matcha you use", done: !!p.matcha_info },
+        ],
+        orders: (orders.data as Order[] | null) ?? [],
+        convos: (inbox.data as Convo[] | null) ?? [],
+        sent: (sent.data as Sent[] | null) ?? [],
+      });
+    })();
+    return () => { live = false; };
+  }, [uid, type]);
+
+  if (!ready) return null;
+  if (!user) {
+    return (
+      <div className="mt-6">
+        <p className="text-ink-muted">Sign in to see your dashboard.</p>
+        <button type="button" onClick={() => signIn()} className="mt-4 rounded-full bg-matcha px-5 py-2.5 text-sm font-medium text-paper hover:bg-forest">Sign in</button>
+      </div>
+    );
+  }
+  if (type === "general") {
+    return <p className="mt-6 text-ink-muted">The dashboard is for cafés and wholesalers. Find your business and press &ldquo;Are you the owner?&rdquo; on its page. <Link href="/business" className="text-forest underline">More</Link></p>;
+  }
+  if (!data) return <p className="mt-6 text-sm text-ink-faint">Loading…</p>;
+
+  const wholesale = type === "wholesaler";
+  const talk = (handle: string) => `/messages?with=${encodeURIComponent(handle)}`;
+  const orderRow = (o: Order, action: string): Row => ({ key: o.id, title: o.other, sub: `#${o.number} · ${money(o.total_cents)}`, href: `/orders?id=${o.id}`, action });
+  const left = data.checks.filter((c) => !c.done);
+  const unread = data.convos.filter((c) => c.unread > 0).map((c): Row => ({ key: c.handle ?? c.name, title: c.name, sub: c.last, href: talk(c.handle ?? c.name), action: "Read" }));
+  const mine = data.orders.filter((o) => o.side === (wholesale ? "supplier" : "cafe"));
+
+  const panels = wholesale ? (
+    <>
+      <Panel title="Requests to answer" empty="No requests waiting. A complete page gets more of them."
+        rows={data.convos.filter((c) => /^(Quote|Sample) request/.test(c.last)).map((c) => ({ key: c.handle ?? c.name, title: c.name, sub: c.last.replace(/\s+/g, " "), href: talk(c.handle ?? c.name), action: "Reply" }))} />
+      {payments && (
+        <>
+          <Panel title="Reorders" empty="No reorders waiting."
+            rows={mine.filter((o) => o.reorder_asked_at).map((o) => ({ ...orderRow(o, "Quote"), href: `${talk(o.other_handle)}&quote=${o.id}` }))} />
+          <Panel title="To ship" empty="Nothing to ship." rows={mine.filter((o) => o.status === "paid").map((o) => orderRow(o, "Ship"))} />
+          <Panel title="Quotes awaiting payment" empty="No open quotes." rows={mine.filter((o) => ["sent", "failed", "processing"].includes(o.status)).map((o) => orderRow(o, "View"))} />
+        </>
+      )}
+    </>
+  ) : (
+    <>
+      {payments && (
+        <>
+          <Panel title="Quotes to pay" empty="No quotes waiting." rows={mine.filter((o) => o.status === "sent" || o.status === "failed").map((o) => orderRow(o, "Review"))} />
+          <Panel title="Your orders" empty="No orders yet." rows={mine.filter((o) => ["processing", "paid", "shipped"].includes(o.status)).map((o) => orderRow(o, "View"))} />
+        </>
+      )}
+      <Panel title="Requests you sent" empty="Nothing sent yet. Find a supplier below."
+        rows={data.sent.map((s) => ({ key: String(s.id), title: s.slug.replace(/-/g, " "), sub: `${s.kind} · ${new Date(s.created_at).toLocaleDateString("en-US", { dateStyle: "medium" })}`, href: `/wholesale/${s.slug}`, action: "View" }))} />
+    </>
+  );
+
+  const button = "rounded-full border border-matcha bg-paper-raised px-4 py-2 text-sm font-medium text-forest hover:bg-matcha-soft";
+  return (
+    <div className="mt-6 flex flex-col gap-4">
+      {left.length > 0 && (
+        <section className="rounded-md border-2 border-matcha bg-matcha-soft p-4">
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Finish your page · {data.checks.length - left.length} of {data.checks.length}</p>
+          <div className="mt-2 h-2 overflow-hidden rounded-full bg-paper">
+            <div className="h-full bg-matcha" style={{ width: `${((data.checks.length - left.length) / data.checks.length) * 100}%` }} />
+          </div>
+          <ul className="mt-3 grid grid-cols-1 gap-1 text-sm sm:grid-cols-2">
+            {data.checks.map((c) => (
+              <li key={c.label} className={c.done ? "text-ink-faint line-through" : "text-ink"}>{c.done ? "✓" : "○"} {c.label}</li>
+            ))}
+          </ul>
+          <Link href="/business" className="mt-3 inline-block rounded-full bg-matcha px-5 py-2 text-sm font-medium text-paper hover:bg-forest">Edit your page</Link>
+        </section>
+      )}
+      <Panel title="Unread messages" empty="You're all caught up." rows={unread} />
+      <div className="grid grid-cols-1 gap-4 md:grid-cols-2">{panels}</div>
+      <p className="flex flex-wrap gap-2">
+        {!wholesale && <Link href="/wholesale" className={button}>Find a supplier</Link>}
+        <Link href="/messages" className={button}>All messages</Link>
+        {payments && <Link href="/orders" className={button}>All orders</Link>}
+        <Link href="/business" className={button}>Your public page</Link>
+      </p>
+    </div>
+  );
+}
