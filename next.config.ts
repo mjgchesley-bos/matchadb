@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Amplify only gives environment variables to the build, not to the running server, so the payment secrets are written into the
+  // SERVER bundle here. Only src/lib/pay-server.ts (marked "server-only") reads them, so they never reach a browser.
+  env: Object.fromEntries(["STRIPE_SECRET_KEY", "STRIPE_WEBHOOK_SECRET", "ORDERS_SERVER_SECRET", "STRIPE_ALLOW_LIVE"].filter((k) => process.env[k]).map((k) => [k, process.env[k] as string])),
   // The café pages read their state's data file at request time.
   outputFileTracingIncludes: { "/[lang]/cafes/[slug]": ["./data/cafes/**/*"], "/sitemap.xml": ["./data/cafes/**/*"], "/[lang]/cafes": ["./data/cafes/**/*"] },
   // Needed because the root layout lives under the [lang] segment: unmatched URLs get src/app/global-not-found.tsx.

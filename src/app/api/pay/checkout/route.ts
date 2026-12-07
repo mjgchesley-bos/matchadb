@@ -1,0 +1,42 @@
+import { SITE, caller, isTestKey, payEnabled, payRpc, stripe } from "@/lib/pay-server";
+import { checkoutLines, type Item } from "@/lib/pay-money";
+
+type Info = { number: number; items: Item[]; shipping_cents: number; tax_cents: number; total_cents: number; fee_cents: number; stripe_account: string; livemode: boolean; open_sessions: string[] };
+
+// The café pays a quote: a Stripe Checkout page made ON the wholesaler's account, with MatchaDB's fee taken from it.
+// Every amount comes from the database; the browser only says which order.
+export async function POST(req: Request) {
+  if (!payEnabled) return Response.json({ ok: false }, { status: 404 });
+  const me = await caller(req);
+  const body = (await req.json().catch(() => ({}))) as { order?: string };
+  const order = body.order ?? "";
+  if (!me || !/^[0-9a-f-]{36}$/.test(order)) return Response.json({ ok: false }, { status: 400 });
+  try {
+    const info = await payRpc<Info | null>("pay_checkout_info", { p_order: order, p_user: me.id });
+    if (!info || info.livemode !== !isTestKey) return Response.json({ ok: false, error: "unavailable" }, { status: 409 });
+    const on = { stripeAccount: info.stripe_account };
+    // never two payable pages for one order: close the earlier ones first
+    for (const id of info.open_sessions) {
+      const s = await stripe().checkout.sessions.retrieve(id, {}, on);
+      if (s.status === "complete") return Response.json({ ok: false, error: "already_paying" }, { status: 409 });
+      if (s.status === "open") await stripe().checkout.sessions.expire(id, {}, on);
+    }
+    const session = await stripe().checkout.sessions.create(
+      {
+        mode: "payment",
+        line_items: checkoutLines(info.items, info.shipping_cents, info.tax_cents),
+        payment_intent_data: { description: `MatchaDB order #${info.number}`, metadata: { order }, ...(info.fee_cents > 0 ? { application_fee_amount: info.fee_cents } : {}) },
+        metadata: { order },
+        customer_email: me.email,
+        success_url: `${SITE}/orders?id=${order}&paid=1`,
+        cancel_url: `${SITE}/orders?id=${order}`,
+      },
+      on,
+    );
+    await payRpc("pay_session_add", { p_order: order, p_session: session.id, p_amount: info.total_cents, p_fee: info.fee_cents });
+    return Response.json({ ok: true, url: session.url });
+  } catch (e) {
+    console.error("pay/checkout", e instanceof Error ? e.message : e);
+    return Response.json({ ok: false }, { status: 502 });
+  }
+}

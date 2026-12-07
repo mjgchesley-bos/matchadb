@@ -1,0 +1,143 @@
+"use client";
+
+import Link from "@/i18n/Link";
+import { useCallback, useEffect, useState } from "react";
+import { useSearchParams } from "next/navigation";
+import { useAuth } from "@/components/AuthProvider";
+import { supabase } from "@/lib/supabase";
+import { payPost, usePayConfig } from "@/lib/use-pay";
+import { money, type Item } from "@/lib/pay-money";
+
+type Order = {
+  id: string; number: number; side: "cafe" | "supplier"; other: string; other_handle: string; items: Item[];
+  goods_cents: number; shipping_cents: number; tax_cents: number; total_cents: number; fee_cents: number | null;
+  note: string | null; status: string; tracking: string | null; created_at: string;
+};
+
+const STATUS: Record<string, string> = {
+  sent: "Awaiting payment", processing: "Payment processing", paid: "Paid", failed: "Payment failed", shipped: "Shipped",
+  refunded: "Refunded", declined: "Declined by café", cancelled: "Withdrawn",
+};
+
+// Quotes and orders, for the café and for the wholesaler (supabase/orders.sql). Paying happens on Stripe; an order only
+// reads "Paid" once Stripe has told the server.
+export function OrdersClient() {
+  const { user, ready, signIn } = useAuth();
+  const { enabled, test } = usePayConfig();
+  const uid = user?.id ?? null;
+  const search = useSearchParams();
+  const focus = search.get("id");
+  const justPaid = search.get("paid") === "1";
+  const [orders, setOrders] = useState<Order[] | null>(null);
+  const [busy, setBusy] = useState<string | null>(null);
+  const [error, setError] = useState<{ id: string; text: string } | null>(null);
+  const [tracking, setTracking] = useState<Record<string, string>>({});
+  const [asked, setAsked] = useState<string | null>(null);
+
+  const load = useCallback(async () => {
+    const { data, error } = await supabase().rpc("orders_mine");
+    setOrders(error ? [] : ((data as Order[]) ?? []));
+  }, []);
+  useEffect(() => {
+    if (!uid) return;
+    void load();
+    const t = setInterval(() => void load(), justPaid ? 4000 : 30000);
+    return () => clearInterval(t);
+  }, [uid, load, justPaid]);
+
+  if (!ready) return null;
+  if (!user) {
+    return (
+      <div className="mt-6">
+        <p className="text-ink-muted">Sign in to see your quotes and orders.</p>
+        <button type="button" onClick={() => signIn()} className="mt-4 rounded-full bg-matcha px-5 py-2.5 text-sm font-medium text-paper hover:bg-forest">Sign in</button>
+      </div>
+    );
+  }
+  if (!orders) return null;
+  if (!orders.length) return <p className="mt-6 text-ink-muted">No quotes or orders yet.</p>;
+
+  async function pay(o: Order) {
+    setBusy(o.id);
+    setError(null);
+    const r = await payPost<{ ok: boolean; url?: string; error?: string }>("/api/pay/checkout", { order: o.id });
+    if (r?.url) return window.location.assign(r.url);
+    setBusy(null);
+    setError({ id: o.id, text: r?.error === "already_paying" ? "A payment for this order is already going through." : "Payment could not be started. Please try again." });
+  }
+  async function act(o: Order, fn: "order_close" | "order_shipped" | "order_reorder") {
+    setBusy(o.id);
+    setError(null);
+    const args = fn === "order_shipped" ? { p_id: o.id, p_tracking: tracking[o.id] ?? "" } : { p_id: o.id };
+    const { data, error } = await supabase().rpc(fn, args);
+    setBusy(null);
+    if (error || !data) setError({ id: o.id, text: "That did not work. Please reload and try again." });
+    else if (fn === "order_reorder") setAsked(o.id);
+    await load();
+  }
+
+  const main = "rounded-full bg-matcha px-5 py-2 text-sm font-medium text-paper hover:bg-forest disabled:opacity-50";
+  const sorted = focus ? [...orders].sort((a, b) => Number(b.id === focus) - Number(a.id === focus)) : orders;
+
+  return (
+    <div className="mt-6 flex flex-col gap-5">
+      {test && <p className="text-sm text-ink-muted">Test mode: no real money moves.</p>}
+      {sorted.map((o) => (
+        <article key={o.id} className={`rounded-sm border bg-paper-raised ${o.id === focus ? "border-matcha" : "border-line"}`}>
+          <header className="flex flex-wrap items-center justify-between gap-2 border-b border-line px-4 py-3">
+            <p className="text-sm font-medium text-ink">
+              {o.side === "cafe" ? "From " : "To "}
+              <Link href={`/messages?with=${encodeURIComponent(o.other_handle)}`} className="underline hover:text-matcha">{o.other}</Link>
+              <span className="ml-2 font-mono text-xs text-ink-faint">#{o.number} · {new Date(o.created_at).toLocaleDateString("en-US", { dateStyle: "medium" })}</span>
+            </p>
+            <span className="rounded-full border border-line-strong px-3 py-0.5 font-mono text-xs uppercase tracking-wider text-forest">
+              {justPaid && o.id === focus && o.status === "sent" ? "Confirming payment…" : (STATUS[o.status] ?? o.status)}
+            </span>
+          </header>
+          <div className="px-4 py-3 text-sm text-ink">
+            <ul className="divide-y divide-line">
+              {o.items.map((i, n) => (
+                <li key={n} className="flex justify-between gap-3 py-1.5">
+                  <span className="min-w-0 break-words">{i.qty} × {i.name}</span>
+                  <span className="tabular-nums">{money(i.qty * i.unit_cents)}</span>
+                </li>
+              ))}
+            </ul>
+            <dl className="mt-2 flex flex-col gap-0.5 border-t border-line-strong pt-2 tabular-nums">
+              {o.shipping_cents > 0 && <div className="flex justify-between text-ink-muted"><dt>Shipping</dt><dd>{money(o.shipping_cents)}</dd></div>}
+              {o.tax_cents > 0 && <div className="flex justify-between text-ink-muted"><dt>Sales tax</dt><dd>{money(o.tax_cents)}</dd></div>}
+              <div className="flex justify-between font-semibold"><dt>Total</dt><dd>{money(o.total_cents)}</dd></div>
+              {o.side === "supplier" && o.fee_cents !== null && <div className="flex justify-between text-ink-faint"><dt>MatchaDB fee</dt><dd>{money(o.fee_cents)}</dd></div>}
+            </dl>
+            {o.note && <p className="mt-2 whitespace-pre-wrap break-words text-ink-muted">{o.note}</p>}
+            {o.tracking && <p className="mt-2 break-words text-ink-muted">Tracking: {o.tracking}</p>}
+
+            <div className="mt-3 flex flex-wrap items-center gap-3">
+              {o.side === "cafe" && enabled && (o.status === "sent" || o.status === "failed") && (
+                <button type="button" disabled={busy === o.id} onClick={() => void pay(o)} className={main}>Accept and pay {money(o.total_cents)}</button>
+              )}
+              {(o.status === "sent" || o.status === "failed") && (
+                <button type="button" disabled={busy === o.id} onClick={() => void act(o, "order_close")} className="text-xs text-ink-faint underline">
+                  {o.side === "cafe" ? "Decline" : "Withdraw quote"}
+                </button>
+              )}
+              {o.side === "supplier" && o.status === "paid" && (
+                <>
+                  <input value={tracking[o.id] ?? ""} onChange={(e) => setTracking({ ...tracking, [o.id]: e.target.value })} maxLength={200} placeholder="Tracking number (optional)" aria-label="Tracking number" className="min-w-0 flex-1 rounded-sm border border-line-strong bg-paper px-2.5 py-2 text-sm" />
+                  <button type="button" disabled={busy === o.id} onClick={() => void act(o, "order_shipped")} className={main}>Mark shipped</button>
+                </>
+              )}
+              {o.side === "cafe" && (o.status === "paid" || o.status === "shipped") &&
+                (asked === o.id ? (
+                  <span className="text-sm text-forest" role="status">Reorder request sent.</span>
+                ) : (
+                  <button type="button" disabled={busy === o.id} onClick={() => void act(o, "order_reorder")} className="rounded-full border border-matcha px-4 py-1.5 text-sm font-medium text-forest hover:bg-matcha-soft">Reorder</button>
+                ))}
+              {error?.id === o.id && <span className="text-sm text-red-700" role="alert">{error.text}</span>}
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+  );
+}

@@ -4,6 +4,7 @@ import Link from "@/i18n/Link";
 import { useEffect, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
 import { useSb } from "@/lib/demo";
+import { usePayConfig } from "@/lib/use-pay";
 
 // The slim shortcuts across the top of a business's page editor. Cafés get the way to wholesalers; both get their messages. Wholesalers get no
 // "find cafés" link: they can only reply to cafés that write to them first.
@@ -12,6 +13,7 @@ export function BusinessQuickLinks({ kind }: { kind: "cafe" | "wholesale" }) {
   const { user } = useAuth();
   const uid = user?.id ?? null;
   const [unread, setUnread] = useState(0);
+  const { enabled: payments } = usePayConfig();
   useEffect(() => {
     if (!uid) return;
     let live = true;
@@ -30,6 +32,7 @@ export function BusinessQuickLinks({ kind }: { kind: "cafe" | "wholesale" }) {
         {unread > 0 && <span className="rounded-full bg-matcha px-2 text-xs text-paper">{unread}</span>}
         <span aria-hidden="true">→</span>
       </Link>
+      {payments && <Link href="/orders" className={plain}>Orders <span aria-hidden="true">→</span></Link>}
     </nav>
   );
 }

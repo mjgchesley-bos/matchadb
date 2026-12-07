@@ -7,6 +7,7 @@ import { Avatar } from "@/components/Avatar";
 import { useAuth } from "@/components/AuthProvider";
 import { MessageSettings } from "@/components/MessageSettings";
 import { ClaimInbox } from "@/components/ClaimInbox";
+import { QuoteForm } from "@/components/QuoteForm";
 import { supabase } from "@/lib/supabase";
 import { useT } from "@/i18n/client";
 
@@ -14,6 +15,11 @@ type Convo = { handle?: string; name: string; account_type?: string; avatar: str
 type Contact = { handle: string; name: string; account_type: string; avatar: string | null; avatar_path: string | null; username: string | null; refusal: string | null; blocked: boolean };
 type Msg = { id: number; mine: boolean; body: string; at: string };
 const ERRORS = ["length", "no_such_member", "blocked", "closed", "rate", "sign_in", "cafes_first"];
+
+// Only our own order links become clickable (quotes and order updates, supabase/orders.sql); any other address stays plain text.
+const ORDER_LINK = /(https:\/\/www\.matchadb\.com\/orders\?id=[0-9a-f-]{36})/;
+const withOrderLinks = (body: string) =>
+  body.split(ORDER_LINK).map((part, i) => (i % 2 ? <Link key={i} href={part.slice("https://www.matchadb.com".length)} className="font-medium underline">View order</Link> : part));
 
 // Direct messages between members and between businesses (supabase/business_messages.sql). A conversation is addressed by a handle:
 // cafe:<id>, wholesale:<slug>, a username or id:<uuid>. The database decides who may write to whom.
@@ -164,12 +170,13 @@ export function MessagesClient() {
               {msgs.length === 0 && <p className="text-sm text-ink-faint">{t("c.msg.first")}</p>}
               {msgs.map((m) => (
                 <div key={m.id} className={`max-w-[85%] rounded-md px-3 py-2 text-sm ${m.mine ? "ml-auto bg-matcha text-paper" : "bg-paper text-ink"}`}>
-                  <p className="whitespace-pre-wrap break-words">{m.body}</p>
+                  <p className="whitespace-pre-wrap break-words">{withOrderLinks(m.body)}</p>
                   <p className={`mt-1 text-[0.65rem] ${m.mine ? "text-paper/70" : "text-ink-faint"}`}>{fmt(m.at)}</p>
                 </div>
               ))}
               <div ref={endRef} />
             </div>
+            <QuoteForm key={withName} withName={withName} onSent={() => { void loadThread(); void loadInbox(); }} />
             {contact?.refusal ? (
               <p className="border-t border-line p-4 text-sm text-ink-muted" role="status">{errText(contact.refusal)}</p>
             ) : (
