@@ -10,7 +10,8 @@ export default function robots(): MetadataRoute.Robots {
     rules: ["*", "OAI-SearchBot", "ChatGPT-User", "GPTBot", "PerplexityBot", "Perplexity-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "Google-Extended", "bingbot", "Applebot", "Applebot-Extended"].map((userAgent) => ({
       userAgent,
       allow: "/",
-      disallow: ["/account", "/admin", "/messages", "/api/", ...LOCALES.filter((l) => l !== "en").flatMap((l) => [`/${l}/account`, `/${l}/admin`, `/${l}/messages`])],
+      // /research?q=… search-result pages (about 8,000 seen by Google, all pointing at /research as canonical) only waste its crawl, so they are skipped (2026-12-07)
+      disallow: ["/account", "/admin", "/messages", "/api/", "/research?q=", ...LOCALES.filter((l) => l !== "en").flatMap((l) => [`/${l}/account`, `/${l}/admin`, `/${l}/messages`, `/${l}/research?q=`])],
     })),
     sitemap: [`${SITE_URL}/sitemap.xml`, ...Array.from({ length: cafeSitemapCount() }, (_, i) => `${SITE_URL}/cafes-sitemap/sitemap/${i}.xml`)],
   };
