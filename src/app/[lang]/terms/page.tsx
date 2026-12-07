@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { LegalPage } from "@/components/LegalPage";
 import { isLocale, type Locale } from "@/i18n/config";
-import { SITE_URL } from "@/lib/site";
+import { CONTACT_EMAIL, SITE_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Terms of Use",
-  description: "Terms for using MatchaDB, including data accuracy, trademark notices, and our affiliate, advertising and sponsorship disclosures.",
+  description: "Terms for using MatchaDB: data accuracy, trademarks, disclosures, and the rules for wholesale orders, payments and fees.",
   alternates: { canonical: `${SITE_URL}/terms` },
 };
 
@@ -15,7 +15,7 @@ export default async function TermsPage({ params }: { params: Promise<{ lang: st
   if (!isLocale(raw)) notFound();
   const lang: Locale = raw;
   return (
-    <LegalPage lang={lang} englishOnly eyebrow="Legal" title="Terms of Use" updated="November 11, 2026">
+    <LegalPage lang={lang} englishOnly eyebrow="Legal" title="Terms of Use" updated="December 7, 2026">
       <p>By using matchadb.com you agree to these terms. If you don&apos;t agree, please don&apos;t use the site.</p>
 
       <h2>Informational use only</h2>
@@ -90,14 +90,151 @@ export default async function TermsPage({ params }: { params: Promise<{ lang: st
         it, or republish its compiled dataset wholesale without permission.
       </p>
 
-      <h2>Limitation of liability</h2>
+      <h2 id="orders">Business connections, wholesale orders and payments</h2>
       <p>
-        To the extent the law allows, MatchaDB and its owner are not liable for any indirect or
-        consequential loss arising from your use of the site or reliance on its information.
+        This part applies to cafés and other buyers (&ldquo;buyers&rdquo;) and to wholesalers and other
+        sellers (&ldquo;sellers&rdquo;) who use MatchaDB to find each other, exchange messages, request
+        quotes or samples, or send and pay quotes. These features are for businesses only. By using them
+        you confirm that you act for a business, not as a consumer, and have authority to bind it.
       </p>
 
-      <h2>Changes</h2>
-      <p>We may update these terms; continued use after a change means you accept it.</p>
+      <h3>What MatchaDB is, and is not</h3>
+      <p>
+        MatchaDB only makes it easier for buyers and sellers to connect, talk and pay.{" "}
+        <strong>
+          Every sale is a contract between the buyer and the seller alone. MatchaDB is not a party to it,
+          and is not the seller, buyer, reseller, distributor, importer, manufacturer, shipper, broker,
+          escrow holder, lender, guarantor or agent of either side.
+        </strong>{" "}
+        We do not own, hold, inspect, test, certify, store or ship any product, and we do not set prices
+        or terms. We do not vet or guarantee any buyer or seller. A listing, a claimed page, a quote or a
+        connected payment account is not an endorsement or a verification of quality, licensing,
+        insurance, solvency or honesty. Do your own checks before you buy or sell.
+      </p>
+
+      <h3>The seller is responsible for the sale</h3>
+      <p>The seller alone is responsible and liable for:</p>
+      <ul>
+        <li>the products, including their description, quality, safety, contamination, allergens, freshness, origin and grade;</li>
+        <li>food, health, labelling, import, export, licensing and registration laws, duties and recalls;</li>
+        <li>prices, quotes, samples, stock, packing, shipping, delivery, loss or damage in transit and delays;</li>
+        <li>warranties, returns, refunds, cancellations, chargebacks, disputes and customer service;</li>
+        <li>its own taxes and invoices, and the sales or use tax on its sales, except where the law requires a marketplace to collect or remit it;</li>
+        <li>keeping insurance suited to its business, including product liability insurance.</li>
+      </ul>
+      <p>
+        The buyer is responsible for checking the quote before paying, inspecting goods on arrival,
+        raising problems with the seller, and using and reselling the products lawfully.
+      </p>
+
+      <h3>Payments</h3>
+      <p>
+        Payments are processed by Stripe, an independent company, into the seller&apos;s own Stripe
+        account. Sellers must accept the{" "}
+        <a href="https://stripe.com/legal/connect-account" rel="noopener noreferrer" target="_blank">
+          Stripe Connected Account Agreement
+        </a>{" "}
+        and buyers pay on Stripe&apos;s checkout page. The seller is the merchant of record. MatchaDB does
+        not receive or hold the sale money (only its own fee) and does not store card or bank account
+        numbers. We are not responsible for Stripe&apos;s acts, outages, fees, holds, reserves, reversals,
+        declines or payout timing, or for fraud by a buyer or seller. Payment made outside MatchaDB is
+        entirely between the buyer and seller.
+      </p>
+
+      <h3>MatchaDB&apos;s fee</h3>
+      <ul>
+        <li>
+          The seller pays MatchaDB a referral and service fee of <strong>10% of the price of the goods</strong>{" "}
+          (not shipping or tax) on each order a buyer pays through MatchaDB during the 12 months starting
+          with that buyer&apos;s first paid order with that seller. Buyers pay MatchaDB no separate fee.
+        </li>
+        <li>
+          By connecting a payment account, the seller authorizes MatchaDB and Stripe to deduct the fee
+          automatically from each payment. Stripe&apos;s own processing fees are separate and are paid by
+          the seller.
+        </li>
+        <li>
+          The fee is earned when the buyer&apos;s payment succeeds and is <strong>not refundable</strong>,
+          including when the order is later refunded, cancelled, returned or disputed, unless we choose to
+          refund it or the law requires it.
+        </li>
+        <li>The seller is responsible for any tax on the fee. We may deduct or invoice amounts a seller owes us.</li>
+        <li>
+          We may waive or reduce the fee for a stated period. We may change it by posting new terms at
+          least 30 days ahead; a change does not affect orders already paid.
+        </li>
+      </ul>
+
+      <h3>Disputes between buyers and sellers</h3>
+      <p>
+        Buyers and sellers resolve disputes with each other. We may help or share records, but have no duty
+        to, and we do not decide disputes or refund money we did not receive.{" "}
+        <strong>
+          You release MatchaDB from every claim, demand and loss arising from a dealing, product, payment
+          or dispute with another user, including claims that MatchaDB&apos;s own negligence contributed.
+        </strong>
+      </p>
+
+      <h2>Disclaimer of warranties</h2>
+      <p>
+        <strong>
+          THE SITE AND ALL ITS FEATURES, INCLUDING MESSAGES, QUOTES AND PAYMENTS, ARE PROVIDED &ldquo;AS
+          IS&rdquo; AND &ldquo;AS AVAILABLE.&rdquo; TO THE FULLEST EXTENT THE LAW ALLOWS, MATCHADB DISCLAIMS
+          ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+          TITLE, NON-INFRINGEMENT AND ACCURACY. MATCHADB MAKES NO WARRANTY ABOUT ANY PRODUCT, BUYER OR
+          SELLER, OR THAT THE SITE WILL BE UNINTERRUPTED, SECURE OR FREE OF ERRORS.
+        </strong>
+      </p>
+
+      <h2>Limitation of liability</h2>
+      <p>
+        In these terms &ldquo;MatchaDB&rdquo; includes the site&apos;s owner and operator, any company that
+        operates it, and their owners, members, managers, employees and contractors.
+      </p>
+      <p>
+        <strong>
+          TO THE FULLEST EXTENT THE LAW ALLOWS, MATCHADB IS NOT LIABLE FOR ANY PRODUCT, SALE, PAYMENT,
+          SHIPMENT, INJURY, ILLNESS, PROPERTY DAMAGE OR ACT OF ANY BUYER, SELLER OR THIRD PARTY, OR FOR ANY
+          INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR PUNITIVE DAMAGES, OR LOST PROFITS, BUSINESS,
+          GOODWILL OR DATA, ARISING FROM THE SITE OR RELIANCE ON IT. MATCHADB&apos;S TOTAL LIABILITY FOR ALL
+          CLAIMS IS LIMITED TO THE GREATER OF US $100 OR THE FEES MATCHADB KEPT FROM THE ORDER THAT GAVE
+          RISE TO THE CLAIM. THESE LIMITS APPLY TO EVERY LEGAL THEORY, INCLUDING CONTRACT, STRICT LIABILITY
+          AND MATCHADB&apos;S OWN NEGLIGENCE.
+        </strong>
+      </p>
+      <p>Nothing in these terms excludes liability that the law does not allow to be excluded.</p>
+
+      <h2>Indemnity</h2>
+      <p>
+        <strong>
+          You will defend, indemnify and hold harmless MatchaDB from all claims, losses, fines, taxes and
+          costs, including reasonable attorneys&apos; fees, arising from your products, sales, purchases,
+          content or dealings with other users, your breach of these terms or of any law, or your violation
+          of anyone&apos;s rights. For sellers this includes any claim about a product they sold. This
+          applies even if MatchaDB&apos;s own negligence is alleged to have contributed.
+        </strong>
+      </p>
+
+      <h2>Law and disputes with MatchaDB</h2>
+      <p>
+        Texas law governs these terms, and claims against MatchaDB are brought only in the state or federal
+        courts located in Texas. A claim must be filed within two years and one day after it arises.{" "}
+        <strong>
+          YOU AND MATCHADB WAIVE TRIAL BY JURY, AND CLAIMS MAY BE BROUGHT ONLY INDIVIDUALLY, NOT AS PART OF
+          A CLASS OR REPRESENTATIVE ACTION.
+        </strong>
+      </p>
+
+      <h2>Changes and general terms</h2>
+      <p>
+        We may update these terms; continued use after a change means you accept it. We may suspend or end
+        any account or feature at any time. We may transfer these terms to a company that takes over the
+        site. If part of these terms cannot be enforced, the rest stays in effect. The disclaimers, fee,
+        release, limits and indemnity continue after an account is closed.
+      </p>
+      <p>
+        Questions: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+      </p>
     </LegalPage>
   );
 }

@@ -5,6 +5,8 @@ import { useEffect, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
 import { supabase } from "@/lib/supabase";
 import { payPost, usePayConfig } from "@/lib/use-pay";
+import { TERMS_VERSION } from "@/lib/pay-money";
+import { AgreeTerms } from "@/components/AgreeTerms";
 
 // On a wholesaler's business page: connect Stripe so cafés can pay quotes here. Hidden until payments are set up on the site.
 export function SupplierPayments() {
@@ -15,6 +17,7 @@ export function SupplierPayments() {
   const [state, setState] = useState<"loading" | "none" | "unfinished" | "ready">("loading");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState(false);
+  const [agreed, setAgreed] = useState(false);
 
   useEffect(() => {
     if (!enabled || !uid) return;
@@ -40,7 +43,7 @@ export function SupplierPayments() {
   async function connect() {
     setBusy(true);
     setError(false);
-    const r = await payPost<{ ok: boolean; url?: string }>("/api/pay/onboard", { slug });
+    const r = await payPost<{ ok: boolean; url?: string }>("/api/pay/onboard", { slug, terms: TERMS_VERSION });
     if (r?.url) window.location.assign(r.url);
     else {
       setBusy(false);
@@ -62,7 +65,12 @@ export function SupplierPayments() {
             Connect Stripe to send quotes that cafés can pay here. You are the seller: the money goes to your Stripe account, and refunds and disputes are handled there.
             MatchaDB takes 10% of the goods (not shipping or tax) during the first 12 months a café buys from you.
           </p>
-          <button type="button" onClick={() => void connect()} disabled={busy} className="mt-4 rounded-full bg-matcha px-5 py-2 text-sm font-medium text-paper hover:bg-forest disabled:opacity-50">
+          <div className="mt-3 max-w-2xl">
+            <AgreeTerms checked={agreed} onChange={setAgreed}>
+              As the seller we are responsible for our products and sales, and the 10% fee is taken from each payment and is not refundable.
+            </AgreeTerms>
+          </div>
+          <button type="button" onClick={() => void connect()} disabled={busy || !agreed} className="mt-4 rounded-full bg-matcha px-5 py-2 text-sm font-medium text-paper hover:bg-forest disabled:opacity-50">
             {state === "unfinished" ? "Finish Stripe setup" : "Connect Stripe"}
           </button>
           {error && <p className="mt-2 text-sm text-red-700" role="alert">Stripe could not be opened. Please try again.</p>}

@@ -48,7 +48,9 @@ Note: in test mode the buttons are visible to every signed-in wholesaler on the 
 
 - [ ] Texas LLC filed (Form 205), EIN, business bank account
 - [ ] Stripe account activated in the LLC's name
-- [ ] Order terms reviewed by a lawyer and published (draft: `docs/orders-terms-draft.md`)
+- [ ] A lawyer has reviewed the order terms, now published at https://www.matchadb.com/terms#orders
+      (if they change, also change `TERMS_VERSION` in `src/lib/pay-money.ts`)
+- [ ] After forming the LLC, name it in those terms
 - [ ] An accountant's answer on Texas sales tax. Texas treats a marketplace that processes payments as the party that
       collects and remits ([Comptroller](https://comptroller.texas.gov/taxes/sales/marketplace-providers-sellers.php)).
       The site does **not** calculate tax today: the wholesaler types a tax line. Do not go live until this is settled.

@@ -1,5 +1,5 @@
 import { SITE, caller, isTestKey, payEnabled, payRpc, stripe } from "@/lib/pay-server";
-import { checkoutLines, type Item } from "@/lib/pay-money";
+import { TERMS_VERSION, checkoutLines, type Item } from "@/lib/pay-money";
 
 type Info = { number: number; items: Item[]; shipping_cents: number; tax_cents: number; total_cents: number; fee_cents: number; stripe_account: string; livemode: boolean; open_sessions: string[] };
 
@@ -8,12 +8,15 @@ type Info = { number: number; items: Item[]; shipping_cents: number; tax_cents: 
 export async function POST(req: Request) {
   if (!payEnabled) return Response.json({ ok: false }, { status: 404 });
   const me = await caller(req);
-  const body = (await req.json().catch(() => ({}))) as { order?: string };
+  const body = (await req.json().catch(() => ({}))) as { order?: string; terms?: string };
   const order = body.order ?? "";
   if (!me || !/^[0-9a-f-]{36}$/.test(order)) return Response.json({ ok: false }, { status: 400 });
+  if (body.terms !== TERMS_VERSION) return Response.json({ ok: false, error: "terms" }, { status: 400 });
   try {
     const info = await payRpc<Info | null>("pay_checkout_info", { p_order: order, p_user: me.id });
     if (!info || info.livemode !== !isTestKey) return Response.json({ ok: false, error: "unavailable" }, { status: 409 });
+    const agreed = await me.sb.rpc("terms_accept", { p_version: TERMS_VERSION, p_context: `pay:${order}` });
+    if (agreed.error || !agreed.data) throw new Error("terms not recorded");
     const on = { stripeAccount: info.stripe_account };
     // never two payable pages for one order: close the earlier ones first
     for (const id of info.open_sessions) {

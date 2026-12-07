@@ -1,11 +1,12 @@
 import { SITE, caller, isTestKey, payEnabled, payRpc, stripe } from "@/lib/pay-server";
+import { TERMS_VERSION } from "@/lib/pay-money";
 
 // A wholesaler connects its own Stripe account ("standard": Stripe collects its identity and bank details, it gets its own
 // dashboard, and it is the seller). POST {slug} returns a Stripe link; {slug, check: true} re-reads the account's status.
 export async function POST(req: Request) {
   if (!payEnabled) return Response.json({ ok: false }, { status: 404 });
   const me = await caller(req);
-  const body = (await req.json().catch(() => ({}))) as { slug?: string; check?: boolean };
+  const body = (await req.json().catch(() => ({}))) as { slug?: string; check?: boolean; terms?: string };
   const slug = body.slug ?? "";
   if (!me || !/^[a-z0-9-]{2,80}$/.test(slug)) return Response.json({ ok: false }, { status: 400 });
   const { data: own } = await me.sb.from("supplier_owners").select("slug").eq("slug", slug).eq("user_id", me.id).maybeSingle();
@@ -20,6 +21,10 @@ export async function POST(req: Request) {
       await payRpc("pay_account_set", { p_slug: slug, p_account: account, p_charges: !!a.charges_enabled, p_details: !!a.details_submitted, p_live: !isTestKey });
       return Response.json({ ok: true, ready: !!a.charges_enabled });
     }
+    // no Stripe link without a recorded "I agree"
+    if (body.terms !== TERMS_VERSION) return Response.json({ ok: false, error: "terms" }, { status: 400 });
+    const agreed = await me.sb.rpc("terms_accept", { p_version: TERMS_VERSION, p_context: `connect:${slug}` });
+    if (agreed.error || !agreed.data) throw new Error("terms not recorded");
     if (!account) {
       const a = await stripe().accounts.create({ type: "standard", email: me.email, metadata: { matchadb_slug: slug } });
       account = a.id;

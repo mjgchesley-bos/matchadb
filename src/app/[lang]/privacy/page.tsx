@@ -16,7 +16,7 @@ export default async function PrivacyPage({ params }: { params: Promise<{ lang: 
   if (!isLocale(raw)) notFound();
   const lang: Locale = raw;
   return (
-    <LegalPage lang={lang} englishOnly eyebrow="Legal" title="Privacy Policy" updated="November 30, 2026">
+    <LegalPage lang={lang} englishOnly eyebrow="Legal" title="Privacy Policy" updated="December 7, 2026">
       <p>
         MatchaDB (&ldquo;we,&rdquo; &ldquo;us&rdquo;) is a research database of matcha products. This
         policy explains what information is collected when you use matchadb.com and the choices you
@@ -67,6 +67,18 @@ export default async function PrivacyPage({ params }: { params: Promise<{ lang: 
           switch these notices off in your message settings.
           You can delete your own reviews and ratings at any time. To delete your account and everything
           linked to it, email us at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
+        </li>
+        <li>
+          <strong>Business orders and payments.</strong> When businesses use quotes and payments we store the
+          order (items, amounts, note, status, tracking number), which the buyer and seller can both see, and a
+          record of who accepted our <Link href="/terms">terms</Link> and when. Payments run on Stripe: Stripe
+          collects card, bank and identity details directly, and we send it the email address on your account.
+          See{" "}
+          <a href="https://stripe.com/privacy" rel="noopener noreferrer" target="_blank">
+            Stripe&apos;s privacy policy
+          </a>
+          . We may keep order and acceptance records after an account is closed where we need them for taxes,
+          disputes or legal duties.
         </li>
         <li>
           <strong>Your cookie choice,</strong> stored in your browser&apos;s local storage so we
@@ -121,9 +133,9 @@ export default async function PrivacyPage({ params }: { params: Promise<{ lang: 
       <h2>Your rights</h2>
       <p>
         Depending on where you live (for example the EEA, UK, or California), you may have the right to
-        access, correct, delete, or object to the use of personal data about you. Because we don&apos;t
-        keep accounts, most of this data sits with the analytics and advertising providers above;
-        you can also contact us and we&apos;ll help where we can.
+        access, correct, delete, or object to the use of personal data about you. If you have an account,
+        contact us about the data stored with it. If you don&apos;t, most data about your visit sits with the
+        analytics and advertising providers above; you can still contact us and we&apos;ll help where we can.
       </p>
 
       <h2>Children</h2>

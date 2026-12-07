@@ -1,4 +1,7 @@
 // Money for orders is always whole cents. Shared by the quote form, the order list and the Checkout route.
+// The date of the order terms on /terms#orders. Change it when those terms change: it is stored with each acceptance.
+export const TERMS_VERSION = "2026-12-07";
+
 export type Item = { name: string; qty: number; unit_cents: number };
 
 export const money = (cents: number) => `$${(cents / 100).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;

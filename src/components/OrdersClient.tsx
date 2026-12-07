@@ -6,7 +6,8 @@ import { useSearchParams } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
 import { supabase } from "@/lib/supabase";
 import { payPost, usePayConfig } from "@/lib/use-pay";
-import { money, type Item } from "@/lib/pay-money";
+import { TERMS_VERSION, money, type Item } from "@/lib/pay-money";
+import { AgreeTerms } from "@/components/AgreeTerms";
 
 type Order = {
   id: string; number: number; side: "cafe" | "supplier"; other: string; other_handle: string; items: Item[];
@@ -33,6 +34,7 @@ export function OrdersClient() {
   const [error, setError] = useState<{ id: string; text: string } | null>(null);
   const [tracking, setTracking] = useState<Record<string, string>>({});
   const [asked, setAsked] = useState<string | null>(null);
+  const [agreed, setAgreed] = useState<Record<string, boolean>>({});
 
   const load = useCallback(async () => {
     const { data, error } = await supabase().rpc("orders_mine");
@@ -60,7 +62,7 @@ export function OrdersClient() {
   async function pay(o: Order) {
     setBusy(o.id);
     setError(null);
-    const r = await payPost<{ ok: boolean; url?: string; error?: string }>("/api/pay/checkout", { order: o.id });
+    const r = await payPost<{ ok: boolean; url?: string; error?: string }>("/api/pay/checkout", { order: o.id, terms: TERMS_VERSION });
     if (r?.url) return window.location.assign(r.url);
     setBusy(null);
     setError({ id: o.id, text: r?.error === "already_paying" ? "A payment for this order is already going through." : "Payment could not be started. Please try again." });
@@ -112,9 +114,16 @@ export function OrdersClient() {
             {o.note && <p className="mt-2 whitespace-pre-wrap break-words text-ink-muted">{o.note}</p>}
             {o.tracking && <p className="mt-2 break-words text-ink-muted">Tracking: {o.tracking}</p>}
 
+            {o.side === "cafe" && enabled && (o.status === "sent" || o.status === "failed") && (
+              <div className="mt-3">
+                <AgreeTerms checked={!!agreed[o.id]} onChange={(v) => setAgreed({ ...agreed, [o.id]: v })}>
+                  This purchase is from {o.other}, not MatchaDB. {o.other} is responsible for the goods, delivery and refunds.
+                </AgreeTerms>
+              </div>
+            )}
             <div className="mt-3 flex flex-wrap items-center gap-3">
               {o.side === "cafe" && enabled && (o.status === "sent" || o.status === "failed") && (
-                <button type="button" disabled={busy === o.id} onClick={() => void pay(o)} className={main}>Accept and pay {money(o.total_cents)}</button>
+                <button type="button" disabled={busy === o.id || !agreed[o.id]} onClick={() => void pay(o)} className={main}>Accept and pay {money(o.total_cents)}</button>
               )}
               {(o.status === "sent" || o.status === "failed") && (
                 <button type="button" disabled={busy === o.id} onClick={() => void act(o, "order_close")} className="text-xs text-ink-faint underline">
