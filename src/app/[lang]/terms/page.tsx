@@ -144,6 +144,10 @@ export default async function TermsPage({ params }: { params: Promise<{ lang: st
       <h3>MatchaDB&apos;s fee</h3>
       <ul>
         <li>
+          <strong>There is no fee to join, list or send quotes.</strong> Stripe&apos;s processing fees are
+          separate.
+        </li>
+        <li>
           The seller pays MatchaDB a referral and service fee of <strong>10% of the price of the goods</strong>{" "}
           (not shipping or tax) on each order a buyer pays through MatchaDB during the 12 months starting
           with that buyer&apos;s first paid order with that seller. Buyers pay MatchaDB no separate fee.
@@ -162,7 +166,8 @@ export default async function TermsPage({ params }: { params: Promise<{ lang: st
         <li>The seller is responsible for any tax on the fee. We may deduct or invoice amounts a seller owes us.</li>
         <li>
           We may waive or reduce the fee for a stated period. We may change it by posting new terms at
-          least 30 days ahead; a change does not affect orders already paid.
+          least 30 days ahead. A change does not affect orders already paid, and never raises the fee or extends
+          the 12 months for a buyer whose 12 months with that seller have already started.
         </li>
       </ul>
 
