@@ -75,7 +75,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const c = getCafeBySlug(slug);
   if (!c) {
     const gone = redirectedCafeSlug(slug) ? null : goneCafe(slug);
-    if (gone) return { title: `${gone.name ?? "This café"}: no longer on the matcha map`, description: gone.hub ? `Matcha cafés in ${gone.hub.city} that are on the map.` : undefined, robots: { index: false, follow: true } };
+    if (gone) return { title: `${gone.name ?? (gone.hub ? `A café in ${gone.hub.city}` : "This café")}${gone.name && gone.hub ? ` (${gone.hub.city})` : ""}: no longer on the matcha map`, description: gone.hub ? `Matcha cafés in ${gone.hub.city} that are on the map.` : undefined, robots: { index: false, follow: true } };
     return { title: t("cafe.notFound"), robots: { index: false } };
   }
   let title = t("cafe.meta.title", { name: c.name, loc: loc(c, lang) });
