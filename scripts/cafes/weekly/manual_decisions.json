@@ -24265,9 +24265,9 @@
 "at": "2026-11-12"
 },
 "fb597ff1dd": {
-"d": "REMOVE",
-"r": "name-only web check: Only a Facebook page found, selling fruit/cheese teas; no confirmation of matcha",
-"at": "2026-11-12"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq5dcfd1e": {
 "d": "REMOVE",
@@ -24295,9 +24295,9 @@
 "at": "2026-11-12"
 },
 "78867beebd": {
-"d": "REMOVE",
-"r": "name-only web check: Facebook/Tripadvisor stub only; no menu, reviews or evidence it is open or serve",
-"at": "2026-11-12"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq69085a4": {
 "d": "REMOVE",
@@ -24910,9 +24910,9 @@
 "at": "2026-11-12"
 },
 "fsq6abe7a3": {
-"d": "REMOVE",
-"r": "name-only web check: No evidence found of any Matcha Coffe at Streitgasse 6, Basel.",
-"at": "2026-11-12"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq6a119c2": {
 "d": "KEEP",
@@ -25163,9 +25163,9 @@
 "at": "2026-11-12"
 },
 "fsq688c5a3": {
-"d": "REMOVE",
-"r": "name-only web check: Maxim Cafe has no Karl-Liebknecht-Str. site (Potsdamer Platz, Tacheles, Hamburg)",
-"at": "2026-11-12"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq6ab9070": {
 "d": "KEEP",
@@ -25188,9 +25188,9 @@
 "at": "2026-11-12"
 },
 "cb76529fc3": {
-"d": "REMOVE",
-"r": "name-only web check: No evidence of a Midorimatcha venue in Crailsheim after two searches",
-"at": "2026-11-12"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "1d8f542dff": {
 "d": "KEEP",
@@ -26183,9 +26183,9 @@
 "at": "2026-11-12"
 },
 "fsq697afaa": {
-"d": "REMOVE",
-"r": "name-only web check: No matcha venue named Chosei Matcha found; only a sweets cafe",
-"at": "2026-11-12"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq6acb0ea": {
 "d": "KEEP",
@@ -26223,9 +26223,9 @@
 "at": "2026-11-12"
 },
 "fsq50a9ae8": {
-"d": "REMOVE",
-"r": "name-only web check: Only a MatchaDB listing; no independent source found after searches",
-"at": "2026-11-12"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq6472eb5": {
 "d": "KEEP",
@@ -26338,9 +26338,9 @@
 "at": "2026-11-12"
 },
 "fsq5d6a216": {
-"d": "REMOVE",
-"r": "name-only web check: No evidence this matcha sweets shop exists at Oshiage",
-"at": "2026-11-12"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq690feb4": {
 "d": "KEEP",
@@ -26933,9 +26933,9 @@
 "at": "2026-11-12"
 },
 "446a507249": {
-"d": "REMOVE",
-"r": "name-only web check: No listing or evidence found for 抹茶茶房 at this Nishi-Shinjuku address",
-"at": "2026-11-12"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq6638683": {
 "d": "REMOVE",
@@ -28008,19 +28008,19 @@
 "at": "2026-11-14"
 },
 "c9fb99939b": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Name says Matcha Drinki but unverified. No own menu or open status found",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq688c8da": {
-"d": "REMOVE",
-"r": "Poland audit: Dessert shop. Name matches Lokal Eklerownia x Matcha, but no matcha drink. Wajde",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq69dbcc8": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Own menu PDF 404; .eu site rate-limited. Matcha drinks not confirmed on ",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq68d66bf": {
 "d": "REMOVE",
@@ -28028,19 +28028,19 @@
 "at": "2026-11-12"
 },
 "c3d189b1fa": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Cannot verify open status, menu or address",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq68fcab8": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: No hours on site, city not stated on page. Could not check drink menu, s",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq69d12ac": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Cannot verify open status or matcha drink; no URL. Find a source before ",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq686033a": {
 "d": "REMOVE",
@@ -28063,9 +28063,9 @@
 "at": "2026-12-08"
 },
 "fsq6a59009": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Homepage shows no matcha; menu subpages 404 (grande-coffee.pl). Listing ",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq6a6618e": {
 "d": "REMOVE",
@@ -28073,9 +28073,9 @@
 "at": "2026-11-12"
 },
 "fsq687fc55": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Matcha bar at Wilcza 19, 00-544 Warszawa; daily hours listed; drink list",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq69a0841": {
 "d": "KEEP",
@@ -28093,19 +28093,19 @@
 "at": "2026-11-14"
 },
 "fsq68de79e": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Skolimowska not found; listing address incomplete (4 Skolimowska). Could",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq683c23f": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Wilcza 43 address unconfirmed; venue site not reachable.",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq693c18f": {
-"d": "REMOVE",
-"r": "name-only web check: Only a directory listing found; no website, menu, reviews or social page",
-"at": "2026-11-12"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq6a0241c": {
 "d": "REMOVE",
@@ -28123,9 +28123,9 @@
 "at": "2026-11-14"
 },
 "fsq68a9c2f": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: No URL. Matcha bar (DOT. Coffee). Sources conflict: Leszczynska 1A vs Wi",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq6a023d8": {
 "d": "REMOVE",
@@ -28133,19 +28133,19 @@
 "at": "2026-11-14"
 },
 "fsq6a023a3": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: no web presence at this address",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq6a1c122": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: No web presence found for this venue or address. Cannot verify it exists",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq6a9583d": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Address '11 Widok' is not a usable street address. Cannot verify it exis",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq683ca51": {
 "d": "REMOVE",
@@ -28153,19 +28153,19 @@
 "at": "2026-11-12"
 },
 "fsq6a67858": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Cannot load own site and no third-party listing found. Cannot verify it ",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq6a82e27": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Cannot load own site. Street Szeroki Dunaj not found in Warsaw; address ",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq6a79a33": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Address '2 Prymasa Augusta Hlonda' not verified. Cannot verify it exists",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "4b3adfacae": {
 "d": "REMOVE",
@@ -28183,14 +28183,14 @@
 "at": "2026-11-14"
 },
 "fsq69f9f0f": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Could not verify open status or menu; tried one search only.",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq67e1773": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Takeaway stand in Pasaż Grunwaldzki; hours and open status not confirmed",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "fsq6a7a49c": {
 "d": "REMOVE",
@@ -28428,9 +28428,9 @@
 "at": "2026-11-12"
 },
 "fsq67c24dd": {
-"d": "REMOVE",
-"r": "name-only web check: Only Mira Matcha location found is 1931 N New Braunfels; no Broadway site",
-"at": "2026-11-12"
+"d": "KEEP",
+"r": "owner rule 2026-12-08; moved: own site miramatcha.com gives 1931 N New Braunfels Ave",
+"at": "2026-12-08"
 },
 "fsq6983be9": {
 "d": "KEEP",
@@ -32538,9 +32538,9 @@
 "at": "2026-11-12"
 },
 "34b3829f80": {
-"d": "REMOVE",
-"r": "name-only web check: No Classic Matcha venue found in Malta after two searches",
-"at": "2026-11-12"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "ccada9a764": {
 "d": "KEEP",
@@ -37060,9 +37060,9 @@
 "at": "2026-11-13"
 },
 "b9478a76bb": {
-"d": "REMOVE",
-"r": "Boston audit: matcha only an ingredient in a smoothie; drink menu 'updating'",
-"at": "2026-11-13"
+"d": "KEEP",
+"r": "owner: menu lists Iced or Hot Matcha",
+"at": "2026-12-08"
 },
 "44c9642b21": {
 "d": "KEEP",
@@ -39683,9 +39683,9 @@
 "at": "2026-11-14"
 },
 "b9da2e32a8": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Own site has no usable content on fetch. Warsaw Insider has a Matcha Tea",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "13c6695ca9": {
 "d": "KEEP",
@@ -39913,9 +39913,9 @@
 "at": "2026-11-14"
 },
 "b04cd32351": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Menu not loaded, so 'BLACK SESAME MATCHA LATTE' unverified; open status ",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"at": "2026-12-08"
 },
 "9df9f821f4": {
 "d": "KEEP",
@@ -82034,6 +82034,51 @@
 "210a705fb1": {
 "d": "KEEP",
 "r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
+"at": "2026-12-08"
+},
+"c10ef33537": {
+"d": "KEEP",
+"r": "owner: Straight Up Greens smoothie has matcha",
+"at": "2026-12-08"
+},
+"c9dd9a6f05": {
+"d": "REMOVE",
+"r": "owner checked 2026-12-08: no",
+"at": "2026-12-08"
+},
+"fsq63371a0": {
+"d": "REMOVE",
+"r": "owner checked 2026-12-08: no",
+"at": "2026-12-08"
+},
+"f42b57acfa": {
+"d": "REMOVE",
+"r": "owner checked 2026-12-08: no",
+"at": "2026-12-08"
+},
+"34a91bf258": {
+"d": "REMOVE",
+"r": "owner checked 2026-12-08: no",
+"at": "2026-12-08"
+},
+"6ca4975d39": {
+"d": "REMOVE",
+"r": "owner checked 2026-12-08: no",
+"at": "2026-12-08"
+},
+"261df8ff51": {
+"d": "REMOVE",
+"r": "owner checked 2026-12-08: no",
+"at": "2026-12-08"
+},
+"7d46a60e7e": {
+"d": "REMOVE",
+"r": "owner checked 2026-12-08: no",
+"at": "2026-12-08"
+},
+"e068b6f049": {
+"d": "REMOVE",
+"r": "owner checked 2026-12-08: no",
 "at": "2026-12-08"
 }
 }
