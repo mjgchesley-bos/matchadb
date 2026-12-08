@@ -1,4 +1,4 @@
-import { SITE, caller, isTestKey, payEnabled, payRpc, stripe } from "@/lib/pay-server";
+import { SITE, caller, isTestKey, mayPay, payEnabled, payRpc, stripe } from "@/lib/pay-server";
 import { TERMS_VERSION } from "@/lib/pay-money";
 
 // A wholesaler connects its own Stripe account ("standard": Stripe collects its identity and bank details, it gets its own
@@ -6,6 +6,7 @@ import { TERMS_VERSION } from "@/lib/pay-money";
 export async function POST(req: Request) {
   if (!payEnabled) return Response.json({ ok: false }, { status: 404 });
   const me = await caller(req);
+  if (me && !(await mayPay(me))) return Response.json({ ok: false }, { status: 404 });
   const body = (await req.json().catch(() => ({}))) as { slug?: string; check?: boolean; terms?: string };
   const slug = body.slug ?? "";
   if (!me || !/^[a-z0-9-]{2,80}$/.test(slug)) return Response.json({ ok: false }, { status: 400 });

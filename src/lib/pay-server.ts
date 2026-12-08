@@ -32,7 +32,19 @@ export async function caller(req: Request) {
   if (!auth.startsWith("Bearer ")) return null;
   const sb = anon(auth);
   const { data } = await sb.auth.getUser(auth.slice(7));
-  return data.user ? { id: data.user.id, email: data.user.email ?? undefined, sb } : null;
+  // pay_tester lives in app_metadata, which only the server key can write: a person cannot give it to themselves
+  return data.user ? { id: data.user.id, email: data.user.email ?? undefined, tester: data.user.app_metadata?.pay_tester === true, sb } : null;
+}
+
+// May THIS person see and use payments? With a test key only the site's own staff (and accounts marked as testers) may:
+// nothing about test mode is ever shown to a real business or visitor.
+export async function mayPay(me: Awaited<ReturnType<typeof caller>>): Promise<boolean> {
+  if (!payEnabled) return false;
+  if (!isTestKey) return true;
+  if (!me) return false;
+  if (me.tester) return true;
+  const { data } = await me.sb.rpc("is_staff");
+  return data === true;
 }
 
 // A database function only the server may use (it checks the shared secret).

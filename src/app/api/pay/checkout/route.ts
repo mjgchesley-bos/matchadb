@@ -1,4 +1,4 @@
-import { SITE, caller, isTestKey, payEnabled, payRpc, stripe } from "@/lib/pay-server";
+import { SITE, caller, isTestKey, mayPay, payEnabled, payRpc, stripe } from "@/lib/pay-server";
 import { TERMS_VERSION, checkoutLines, type Address, type Item } from "@/lib/pay-money";
 
 type Info = { number: number; items: Item[]; shipping_cents: number; tax_cents: number; total_cents: number; fee_cents: number; stripe_account: string; livemode: boolean; ship_to: Address | null; open_sessions: string[] };
@@ -8,6 +8,7 @@ type Info = { number: number; items: Item[]; shipping_cents: number; tax_cents: 
 export async function POST(req: Request) {
   if (!payEnabled) return Response.json({ ok: false }, { status: 404 });
   const me = await caller(req);
+  if (me && !(await mayPay(me))) return Response.json({ ok: false }, { status: 404 });
   const body = (await req.json().catch(() => ({}))) as { order?: string; terms?: string };
   const order = body.order ?? "";
   if (!me || !/^[0-9a-f-]{36}$/.test(order)) return Response.json({ ok: false }, { status: 400 });
