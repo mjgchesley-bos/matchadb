@@ -1295,9 +1295,9 @@
 "at": "2026-11-12"
 },
 "fb660fc014": {
-"d": "REMOVE",
-"r": "restaurant: matcha only in food/desserts/cocktails, no matcha tea or latte (owner rule 2026-11-12)",
-"at": "2026-11-12"
+"d": "KEEP",
+"r": "re-check of removed pages: own menu: matcha green tea milk tea",
+"at": "2026-12-08"
 },
 "fsq4b48cac": {
 "d": "REMOVE",
@@ -3188,9 +3188,9 @@
 "at": "2026-11-12"
 },
 "62e41a3edb": {
-"d": "REMOVE",
-"r": "restaurant: matcha only in food/desserts/cocktails, no matcha tea or latte (owner rule 2026-11-12)",
-"at": "2026-11-12"
+"d": "KEEP",
+"r": "re-check of removed pages: own drinks menu (PDF) lists a cold matcha latte",
+"at": "2026-12-08"
 },
 "f70c52d413": {
 "d": "REMOVE",
@@ -4188,9 +4188,9 @@
 "at": "2026-11-12"
 },
 "1b766c829e": {
-"d": "REMOVE",
-"r": "restaurant: matcha only in food/desserts/cocktails, no matcha tea or latte (owner rule 2026-11-12)",
-"at": "2026-11-12"
+"d": "KEEP",
+"r": "re-check of removed pages: own menu: matcha listed with the iced coffees",
+"at": "2026-12-08"
 },
 "5f35a0c11f": {
 "d": "REMOVE",
@@ -21518,9 +21518,9 @@
 "at": "2026-11-12"
 },
 "0c35fd092d": {
-"d": "REMOVE",
-"r": "restaurant: matcha only in food/desserts/cocktails, no matcha tea or latte (owner rule 2026-11-12)",
-"at": "2026-11-12"
+"d": "KEEP",
+"r": "re-check of removed pages: own ordering page: strawberry matcha milk",
+"at": "2026-12-08"
 },
 "8aa5ee3b37": {
 "d": "REMOVE",
@@ -32993,9 +32993,9 @@
 "at": "2026-11-12"
 },
 "9eb153bd31": {
-"d": "REMOVE",
-"r": "second pass: Navigation text of wine shop; no matcha item shown",
-"at": "2026-11-12"
+"d": "KEEP",
+"r": "re-check of removed pages: own site: matcha latte served at their cafes",
+"at": "2026-12-08"
 },
 "4c653f6065": {
 "d": "KEEP",
@@ -37483,9 +37483,9 @@
 "at": "2026-11-13"
 },
 "0b88880770": {
-"d": "REMOVE",
-"r": "Boston audit: Dessert shop (Ice Cream, Sweet Treats). Latte Series and Tea Lover unnamed; no matcha drin",
-"at": "2026-11-13"
+"d": "KEEP",
+"r": "re-check of removed pages: Kyo Matcha branch; the brand's other branches are listed (all locations or none)",
+"at": "2026-12-08"
 },
 "bd8ad55209": {
 "d": "REMOVE",
@@ -37848,9 +37848,9 @@
 "at": "2026-11-13"
 },
 "881e21b29d": {
-"d": "REMOVE",
-"r": "Boston audit: No matcha drink on own menu; only a build-your-own add-in appears in stored text. Address ",
-"at": "2026-11-13"
+"d": "KEEP",
+"r": "re-check of removed pages: own menu: Matcha Green Tea drink",
+"at": "2026-12-08"
 },
 "fsq52532ee": {
 "d": "KEEP",
@@ -81943,5 +81943,10 @@
 "d": "KEEP",
 "r": "menu pass 2026-12-06: matcha drink on own menu, https://andytown-order-ahead.square.site/",
 "at": "2026-12-06"
+},
+"03f7bc8368": {
+"d": "KEEP",
+"r": "re-check of removed pages: own site: matcha latte in all three shops, Francesc Macia named",
+"at": "2026-12-08"
 }
 }
