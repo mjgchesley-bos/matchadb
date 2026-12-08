@@ -2970,6 +2970,14 @@
    },
    "why": "The shop's own site (teein.at, read 2026-12-01) writes its name TEEin and gives Maximilianstraße 2a, 6020 Innsbruck and Franz-Josef-Straße 1, 6130 Schwaz",
    "at": "2026-12-01"
+  },
+  "2ebd89404d": {
+   "set": {
+    "lat": -37.87591,
+    "lng": 145.16501
+   },
+   "why": "pin was about 4 km from The Glen, 235 Springvale Rd; moved to the shopping centre",
+   "at": "2026-12-08"
   }
  }
 }

@@ -24265,8 +24265,8 @@
 "at": "2026-11-12"
 },
 "fb597ff1dd": {
-"d": "KEEP",
-"r": "owner rule 2026-12-08: matcha in the name stays listed; only 'could not confirm' stood against it",
+"d": "REMOVE",
+"r": "duplicate of 2ebd89404d (same name and address)",
 "at": "2026-12-08"
 },
 "fsq5dcfd1e": {
