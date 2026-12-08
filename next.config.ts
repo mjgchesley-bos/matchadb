@@ -15,7 +15,9 @@ const nextConfig: NextConfig = {
   // stranger. Send every apex visit to www first.
   // The café map's data file changes only when the list is rebuilt.
   async headers() {
-    return [{ source: "/data/:path*", headers: [{ key: "Cache-Control", value: "public, max-age=3600, s-maxage=86400" }] }];
+    const day = [{ key: "Cache-Control", value: "public, max-age=3600, s-maxage=86400" }];
+    // the page lists for search engines take seconds of server time to build, so the CDN keeps each for a day
+    return [{ source: "/data/:path*", headers: day }, { source: "/sitemap.xml", headers: day }, { source: "/cafes-sitemap/:path*", headers: day }];
   },
   // Languages: English keeps its plain URLs (/browse) and is served from the hidden /en/ folder; the other
   // languages are real prefixes (/ja/browse). Files in public/ and real route handlers (/api, /robots.txt, ...)
