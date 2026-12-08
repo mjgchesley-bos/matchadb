@@ -21,7 +21,7 @@ import { PopularRail } from "@/components/PopularRail";
 import { getCommunityPopularIds } from "@/lib/popular";
 import { JsonLd } from "@/components/JsonLd";
 import { SITE_URL, SITE_NAME, CONTACT_EMAIL, SOCIAL_PROFILES } from "@/lib/site";
-import { getPlaceIndex } from "@/lib/cafe-places";
+import { MIN_CAFES_FOR_CITY_PAGE, cityLabel, cityPath, getPlaceIndex } from "@/lib/cafe-places";
 import { AboutMatchaDB } from "@/components/AboutMatchaDB";
 import { getCafeSlimIndex } from "@/lib/cafes";
 import { GUIDES } from "@/lib/guides";
@@ -119,6 +119,8 @@ export default async function Home({
   const seeAllHref = seeAllParams.toString() ? `/browse?${seeAllParams.toString()}` : "/browse";
 
   const countryCount = getPlaceIndex().countries.size;
+  // the towns with the most matcha cafés, linked from the home page (a way in for people and for search engines)
+  const topCities = lang === "en" ? [...getPlaceIndex().cities.values()].filter((c) => c.cafes.length >= MIN_CAFES_FOR_CITY_PAGE).sort((a, b) => b.cafes.length - a.cafes.length).slice(0, 18) : [];
   const stats = [
     { value: n(cafeCount), label: t("h2.s.cafes") },
     { value: n(countryCount), label: t("h2.s.countries") },
@@ -305,6 +307,22 @@ export default async function Home({
           )}
         </div>
       </section>
+
+      {topCities.length > 0 && (
+        <section className="max-w-5xl mx-auto px-6 pb-12" aria-labelledby="home-cities">
+          <div className="flex items-baseline justify-between gap-4 mb-4">
+            <h2 id="home-cities" className="font-display text-2xl sm:text-3xl font-semibold text-ink">Matcha by city</h2>
+            <Link href="/cafes/in" className="text-matcha hover:text-forest text-sm whitespace-nowrap">All cities &rarr;</Link>
+          </div>
+          <div className="flex flex-wrap gap-2.5">
+            {topCities.map((c) => (
+              <Link key={`${c.cc}/${c.slug}`} href={cityPath(c)} className="rounded-full border-2 border-line-strong px-4 py-2 text-sm font-medium text-ink-muted hover:border-matcha hover:text-matcha transition-colors">
+                {cityLabel(c, lang)} ({c.cafes.length})
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="max-w-5xl mx-auto px-6 pb-12">
         <div className="flex items-baseline justify-between gap-4 mb-4">

@@ -252,7 +252,8 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
       <section className="mt-8 border-t border-line pt-7" aria-labelledby="all-cafes">
         <h2 id="all-cafes" className={KICK}>{en ? `All ${cafes.length} matcha cafés in ${label}` : t("pl.city.h1", { place })}</h2>
         <CityCafeGrid
-          labels={{ all: t("city.f.all"), specialist: t("cafe.chip.specialist"), menu: t("city.f.menu"), hours: t("city.f.hours"), price: t("city.f.price"), none: t("city.none") }}
+          labels={{ all: t("city.f.all"), specialist: t("cafe.chip.specialist"), menu: t("city.f.menu"), hours: t("city.f.hours"), price: t("city.f.price"), none: t("city.none"), near: t("city.near"), nearFail: t("city.nearFail") }}
+          miles={e.cc === "US" || e.cc === "GB"}
           cafes={cafes.map((c) => {
             const it = itemOf.get(c.id);
             const h = hoursOf.get(c.id);
@@ -267,6 +268,7 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
               item: it ? `${it.name}, ${it.price}` : null,
               hours: h ? h.map((x) => `${x.days ? x.days + " " : ""}${x.time}`).join(" · ") : null,
               cat: cat === catKey ? null : cat,
+              ll: [c.lat, c.lng] as [number, number],
             };
           })}
         />

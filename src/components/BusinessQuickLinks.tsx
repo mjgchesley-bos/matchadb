@@ -33,6 +33,7 @@ export function BusinessQuickLinks({ kind }: { kind: "cafe" | "wholesale" }) {
         {unread > 0 && <span className="rounded-full bg-matcha px-2 text-xs text-paper">{unread}</span>}
         <span aria-hidden="true">→</span>
       </Link>
+      <Link href="/badge" className={plain}>Link to your page from your website <span aria-hidden="true">→</span></Link>
       {payments && <Link href="/orders" className={plain}>Orders <span aria-hidden="true">→</span></Link>}
     </nav>
   );

@@ -12,8 +12,8 @@ function load<T>(name: "eu-hours" | "eu-menus"): Record<string, T> {
   if (!cache[name]) {
     try {
       const kind = name === "eu-hours" ? "hours" : "menus";
-      const read = (region: "eu" | "ap") => JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", `${region}-${kind}.json`), "utf8"));
-      cache[name] = { ...read("eu"), ...read("ap") };
+      const read = (region: "eu" | "ap" | "us") => JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", `${region}-${kind}.json`), "utf8"));
+      cache[name] = { ...read("eu"), ...read("ap"), ...(kind === "hours" ? read("us") : {}) };  // the US has hours only (us_hours.py)
     } catch {
       cache[name] = {};
     }

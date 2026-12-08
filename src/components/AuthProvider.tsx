@@ -1,5 +1,6 @@
 "use client";
 
+import { deviceSaves, setDeviceSaves } from "@/lib/device-saves";
 import { randomAvatarCode } from "@/lib/avatar-design";
 import Link from "@/i18n/Link";
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
@@ -182,6 +183,39 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     };
   }, [uid]);
   const displayName = profile && profile.uid === uid ? profile.name : null;
+
+  // Cafés saved before signing in move to the account (and stay on the device if that fails, to try again).
+  useEffect(() => {
+    if (!uid) return;
+    const ids = deviceSaves();
+    if (!ids.length) return;
+    supabase()
+      .from("favorite_cafes")
+      .upsert(ids.map((cafe_id) => ({ user_id: uid, cafe_id })), { onConflict: "user_id,cafe_id", ignoreDuplicates: true })
+      .then(({ error }) => {
+        if (!error) setDeviceSaves([]);
+      });
+  }, [uid]);
+
+  // Measuring: a new account counts once; staff browsers stop being counted at all (see the analytics script in the layout).
+  const createdAt = user?.created_at ?? null;
+  useEffect(() => {
+    if (!uid) return;
+    try {
+      if (createdAt && Date.now() - Date.parse(createdAt) < 15 * 60 * 1000 && !localStorage.getItem(`mdb-signup-${uid}`)) {
+        localStorage.setItem(`mdb-signup-${uid}`, "1");
+        window.gtag?.("event", "sign_up", { method: "google" });
+      }
+      if (!localStorage.getItem("mdb-notrack"))
+        supabase()
+          .rpc("is_staff")
+          .then(({ data }) => {
+            if (data === true) localStorage.setItem("mdb-notrack", "1");
+          });
+    } catch {
+      /* storage unavailable: nothing to remember */
+    }
+  }, [uid, createdAt]);
 
   // Record today as a visit (once per day per member), then load tier and counts.
   const [statsState, setStatsState] = useState<{ uid: string; value: MemberStats | null } | null>(null);

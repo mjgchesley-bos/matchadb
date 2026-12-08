@@ -237,6 +237,7 @@ def build_and_verify(allow_drop=None):
     run([sys.executable, f"{HERE}/verify_facts.py", "--data", tmp_d], timeout=60 * 60 * 6, check=False)      # phones, hours etc. are published only if the café shows them on its own site
     run([sys.executable, "-X", "utf8", f"{HERE}/jp_hours.py", "--no-bar"], timeout=60 * 60 * 3, check=False)      # Japan: opening hours as written on the café's own site (re-read every 60 days)
     run([sys.executable, "-X", "utf8", f"{HERE}/eu_pages.py", "--no-bar"], timeout=60 * 60 * 3, check=False)      # Europe: menus and opening hours from the cafés' own sites (re-read every 60 days)
+    run([sys.executable, "-X", "utf8", f"{HERE}/us_hours.py"], timeout=60 * 60 * 3, check=False)      # US: opening hours from the cafés' own sites (re-read every 60 days)
     run([sys.executable, "-X", "utf8", f"{HERE}/asia_pages.py", "--no-bar"], timeout=60 * 60 * 2, check=False)      # Asia and Oceania: the same
     run([sys.executable, f"{HERE}/export_removed.py"], timeout=900)      # names + reasons of venues taken off, for the staff log
     run([sys.executable, f"{HERE}/removed_geo.py"], timeout=900, check=False)      # where each removed venue was, so a removal follows the venue when a source re-issues its id

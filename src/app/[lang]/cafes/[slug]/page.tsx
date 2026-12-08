@@ -82,9 +82,11 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   let description = t(c.via === "name" ? "cafe.meta.desc.name" : c.via === "reported" ? "cafe.meta.desc.reported" : c.via === "owner" ? "cafe.meta.desc.owner" : "cafe.meta.desc.web", { name: c.name, where: formatPlace(c, lang) });
   if (lang === "en") {
     // People search "{café} menu"; say so in the title, and when the café's own menu shows a clean matcha item with a price, quote it.
-    title = `${c.name} Menu: Matcha in ${loc(c, lang)}`;
+    // 2026-12-08: only where the page has a menu or a link to one. Titles promised it on every café and visitors found none.
+    const hasMenu = !!(c.menu || c.pdf || c.platform || c.ev.some((e) => e.k === "menu") || getCafeProfile(c.id)?.menu?.length || euMenu(c.id) || jpMenu(c.id));
+    title = hasMenu ? `${c.name} Menu: Matcha in ${loc(c, lang)}` : `${c.name}: Matcha in ${loc(c, lang)}`;
     const item = c.via === "web" || !c.via ? matchaItem(c) : null;
-    const tail = "Menu, directions, and member ratings and reviews.";
+    const tail = hasMenu ? "Menu, directions, and member ratings and reviews." : "Address, directions, and member ratings and reviews.";
     if (item) description = `${c.name} in ${c.city || loc(c, lang)} lists ${item.name} at ${item.price} on its own menu. ${tail}`;
     else if (c.via === "name") description = `${c.name} at ${formatPlace(c, lang)} is named for matcha. ${tail}`;
     else if (c.via === "owner") description = `${c.name} at ${formatPlace(c, lang)} told us it serves matcha. ${tail}`;
@@ -92,8 +94,8 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
     else description = `${c.name} at ${formatPlace(c, lang)} lists matcha on its own website. ${tail}`;
     // Japanese cafés are searched for by their Japanese name, so the title and snippet carry the Japanese words too.
     if (c.cc === "JP" && /[぀-ヿ一-鿿]/.test(c.name)) {
-      title = `${c.name} メニュー・抹茶 | Matcha menu in ${c.city || "Japan"}`;
-      description = `${c.name}の抹茶メニュー、住所、地図。${description}`;
+      title = hasMenu ? `${c.name} メニュー・抹茶 | Matcha menu in ${c.city || "Japan"}` : `${c.name} 抹茶 | Matcha in ${c.city || "Japan"}`;
+      description = `${c.name}の${hasMenu ? "抹茶メニュー、" : ""}住所、地図。${description}`;
     }
   }
   // People in Japan search "{店名} メニュー" (2026-12-04: most Japanese searches that reach the site are a shop's name, often with メニュー).
@@ -323,7 +325,8 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
         <p className="mt-3 rounded-[10px] border border-matcha bg-matcha-soft px-4 py-3 text-sm font-medium text-forest" role="status">{owner.page.announcement}</p>
       )}
       <header className="mt-5">
-        <div className="grid gap-x-12 gap-y-8 lg:grid-cols-[minmax(0,1fr)_23rem]">
+        {/* On a phone the order is: name and buttons, hours, then rating and story. On a wide screen the hours stand at the right. */}
+        <div className="grid gap-x-12 gap-y-7 lg:grid-cols-[minmax(0,1fr)_23rem] lg:grid-rows-[auto_1fr] lg:gap-y-0">
           <div className="min-w-0">
             <div className="flex items-center gap-4">
               {owner?.page.logo_path && (
@@ -333,18 +336,19 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               <h1 className="font-display text-3xl sm:text-4xl font-semibold text-ink leading-tight text-balance">{c.name}</h1>
             </div>
             <p className="mt-2 text-ink-muted">{where}</p>
+            {cityHub && (
+              <p className="mt-1 text-sm">
+                <Link href={cityPath(cityHub)} className="font-medium text-matcha underline hover:text-forest">
+                  {lang === "en" ? `See all ${cityHub.cafes.length} matcha cafés in ${cityLabel(cityHub, lang)}` : `${cityLabel(cityHub, lang)} (${cityHub.cafes.length})`}
+                </Link>
+              </p>
+            )}
             {owner?.page.tagline && <p className="mt-2 font-display text-lg text-forest">{owner.page.tagline}</p>}
             {(owner || specialist || isTakeHome(c.id)) && (
               <p className="mt-3 flex flex-wrap gap-2">
                 {specialist && <span className="inline-flex items-center rounded-full bg-matcha px-3 py-0.5 text-xs font-semibold text-paper">{t("cafe.chip.specialist")}</span>}
                 {owner && <span className="inline-flex items-center gap-1.5 rounded-full border border-matcha bg-matcha-soft px-3 py-0.5 text-xs font-medium text-forest">✓ Verified owner</span>}
                 {isTakeHome(c.id) && <span className="inline-flex items-center gap-1.5 rounded-full border border-gold bg-gold-soft px-3 py-0.5 text-xs font-medium text-ink">{t("cafe.takehome")}</span>}
-              </p>
-            )}
-            <ProductRating key={c.id} cafeId={c.id} productName={c.name} className="mt-4 rounded-[10px] border border-line bg-paper-raised px-4 py-3 max-w-md" />
-            {extra?.desc && !profile?.about && (
-              <p className="mt-4 max-w-prose text-sm italic leading-relaxed text-ink-muted">
-                &ldquo;{extra.desc}&rdquo; <span className="not-italic text-ink-faint">· {ownHost}</span>
               </p>
             )}
             <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2.5 text-sm">
@@ -401,6 +405,14 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
                 )}
               </p>
             )}
+          </div>
+          <div className="order-3 min-w-0 lg:order-none lg:col-start-1 lg:row-start-2">
+            <ProductRating key={c.id} cafeId={c.id} productName={c.name} className="mt-4 rounded-[10px] border border-line bg-paper-raised px-4 py-3 max-w-md" />
+            {extra?.desc && !profile?.about && (
+              <p className="mt-4 max-w-prose text-sm italic leading-relaxed text-ink-muted">
+                &ldquo;{extra.desc}&rdquo; <span className="not-italic text-ink-faint">· {ownHost}</span>
+              </p>
+            )}
             {suppliedBy.length > 0 && (
               <p className="mt-6 flex flex-wrap items-center gap-x-2 gap-y-2 rounded-md border border-line bg-paper-raised px-4 py-3 text-sm text-ink-muted">
                 <span className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Matcha supplied by</span>
@@ -419,8 +431,9 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               </div>
             )}
           </div>
-          <div>
-            <div className="overflow-hidden rounded-[10px] border border-line bg-paper-raised">
+          <div className="order-2 lg:order-none lg:col-start-2 lg:row-span-2 lg:row-start-1">
+            {/* on a phone the Directions button above already does this, so the address bar is kept for wide screens and cover-photo pages */}
+            <div className={`overflow-hidden rounded-[10px] border border-line bg-paper-raised ${owner?.page.cover_path ? "" : "hidden lg:block"}`}>
               {owner?.page.cover_path && <MiniMap lat={c.lat} lng={c.lng} label={`Map of ${c.name}`} />}
               <a href={directionsUrl(c)} target="_blank" rel="noopener noreferrer" className={`group flex items-center justify-between gap-3 px-4 py-3 text-sm transition-colors hover:bg-matcha-soft ${owner?.page.cover_path ? "border-t border-line" : ""}`}>
                 <span className="min-w-0 truncate font-medium text-ink">{c.address || loc(c, lang)}</span>
@@ -428,7 +441,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               </a>
             </div>
             {/* under the map: what a visitor decides on. Every line is a fact we hold or the owner set. */}
-            <div className="mt-7 flex flex-col gap-7">
+            <div className={`flex flex-col gap-7 ${owner?.page.cover_path ? "mt-7" : "lg:mt-7"}`}>
           <div>
             <h2 className={KICK}>{t("cafe.k.hours")}</h2>
             {siteHours ? (
@@ -646,7 +659,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
             </>
           ),
         };
-        return sectionOrder(owner?.page.section_order, CAFE_SECTIONS).map((k) => <Fragment key={k}>{cards[k]}</Fragment>);
+        return sectionOrder(owner?.page.section_order ?? (claimed ? undefined : ["photos", "menu", "shop", "reviews", "about"]), CAFE_SECTIONS).map((k) => <Fragment key={k}>{cards[k]}</Fragment>);
       })()}
 
       {near.length > 0 && (

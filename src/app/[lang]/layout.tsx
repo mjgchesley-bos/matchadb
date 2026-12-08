@@ -126,6 +126,13 @@ export default async function RootLayout({
                 });
               }
             } catch (e) {}
+            // our own visits are not counted: staff browsers are marked at sign-in; ?notrack=1 marks any other device (?notrack=0 undoes it)
+            try {
+              var n = new URLSearchParams(location.search).get('notrack');
+              if (n === '1') localStorage.setItem('mdb-notrack', '1');
+              if (n === '0') localStorage.removeItem('mdb-notrack');
+              if (localStorage.getItem('mdb-notrack')) window['ga-disable-${GA_MEASUREMENT_ID}'] = true;
+            } catch (e) {}
             gtag('js', new Date());
             gtag('config', '${GA_MEASUREMENT_ID}', { send_page_view: false });
           `}

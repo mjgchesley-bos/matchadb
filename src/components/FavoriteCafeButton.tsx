@@ -1,17 +1,29 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
+import Link from "@/i18n/Link";
+import { DEVICE_SAVES_EVENT, deviceSaves, setDeviceSaves } from "@/lib/device-saves";
 import { useAuth } from "@/components/AuthProvider";
 import { SaveCount } from "@/components/SaveCount";
 import { supabase } from "@/lib/supabase";
 import { useT } from "@/i18n/client";
 
 // Heart button on a café page: save it to My matcha (and to your public profile, if you have one).
+// Without an account it is saved in this browser, and moves to the account at sign-in.
+const watch = (f: () => void) => {
+  window.addEventListener(DEVICE_SAVES_EVENT, f);
+  window.addEventListener("storage", f);
+  return () => {
+    window.removeEventListener(DEVICE_SAVES_EVENT, f);
+    window.removeEventListener("storage", f);
+  };
+};
 export function FavoriteCafeButton({ cafeId, name }: { cafeId: string; name: string }) {
   const { user, ready, signIn } = useAuth();
   const t = useT();
   const [state, setState] = useState<{ uid: string; saved: boolean } | null>(null);
-  const saved = !!user && state?.uid === user.id && state.saved;
+  const onDevice = useSyncExternalStore(watch, () => deviceSaves().includes(cafeId), () => false);
+  const saved = user ? state?.uid === user.id && state.saved : onDevice;
   const [busy, setBusy] = useState(false);
   const [failed, setFailed] = useState(false);
   const [bump, setBump] = useState(0);
@@ -33,7 +45,10 @@ export function FavoriteCafeButton({ cafeId, name }: { cafeId: string; name: str
 
   const toggle = async () => {
     if (!user) {
-      signIn(t("c.fav.cafe.signIn", { name }));
+      const rest = deviceSaves().filter((x) => x !== cafeId);
+      const kept = setDeviceSaves(saved ? rest : [cafeId, ...rest]);
+      if (!kept) signIn(t("c.fav.cafe.signIn", { name }));
+      else if (!saved) window.gtag?.("event", "favorite_cafe_add", { cafe_id: cafeId, signed_in: "no" });
       return;
     }
     const next = !saved;
@@ -72,6 +87,14 @@ export function FavoriteCafeButton({ cafeId, name }: { cafeId: string; name: str
       </button>
       <SaveCount kind="cafe" itemKey={cafeId} refresh={bump} />
       {failed && <span className="text-xs text-red-700">{t("c.fav.failed")}</span>}
+      {!user && saved && (
+        <span className="basis-full text-xs text-ink-muted" role="status">
+          {t("c.fav.cafe.onDevice")}{" "}
+          <button type="button" onClick={() => signIn(t("c.fav.cafe.signIn", { name }))} className="cursor-pointer text-matcha underline hover:text-forest">{t("c.fav.cafe.keep")}</button>
+          {" · "}
+          <Link href="/account" className="text-matcha underline hover:text-forest">{t("c.fav.cafe.list")}</Link>
+        </span>
+      )}
     </div>
   );
 }

@@ -1,5 +1,6 @@
 "use client";
 
+import { DeviceSavedCafes } from "@/components/DeviceSavedCafes";
 import { Photo } from "@/components/PhotoViewer";
 import Link from "@/i18n/Link";
 import { useEffect, useState } from "react";
@@ -194,6 +195,7 @@ export function AccountClient() {
         <button type="button" onClick={() => signIn(t("c.acct.signInMsg"))} className="mt-5 rounded-full bg-matcha px-6 py-2.5 text-sm font-medium text-paper hover:bg-forest">
           {t("c.rv.signInLink")}
         </button>
+        <DeviceSavedCafes />
       </main>
     );
   }

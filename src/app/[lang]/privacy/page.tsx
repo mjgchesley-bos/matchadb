@@ -88,6 +88,10 @@ export default async function PrivacyPage({ params }: { params: Promise<{ lang: 
           <strong>Your cookie choice,</strong> stored in your browser&apos;s local storage so we
           remember it.
         </li>
+        <li>
+          <strong>Cafés you save without signing in,</strong> stored in your browser&apos;s local storage on that device
+          only. If you sign in later, they are moved to your account.
+        </li>
       </ul>
 
       <h2>Cookies and consent</h2>
