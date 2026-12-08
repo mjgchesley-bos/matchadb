@@ -28058,9 +28058,9 @@
 "at": "2026-11-12"
 },
 "fsq69d79b9": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Own site toomatcha.net returns 404. FB snapshot says Closed now. Need ow",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner: open, still posting on social media",
+"at": "2026-12-08"
 },
 "fsq6a59009": {
 "d": "REMOVE",
@@ -28078,9 +28078,9 @@
 "at": "2026-11-14"
 },
 "fsq69a0841": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Cannot verify open status or matcha drink.",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner: open, active on Instagram",
+"at": "2026-12-08"
 },
 "fsq6918bd5": {
 "d": "REMOVE",
@@ -38488,9 +38488,9 @@
 "at": "2026-11-14"
 },
 "b382b39f7f": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Open status and Nadbrzeżna Nisze 29 address not confirmed on site",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner: menu lists matcha latte",
+"at": "2026-12-08"
 },
 "438ecc3636": {
 "d": "REMOVE",
@@ -39718,9 +39718,9 @@
 "at": "2026-11-14"
 },
 "2f6304e9d7": {
-"d": "REMOVE",
-"r": "Poland audit: unsure -> remove: Site lists only Mokotowska 19; Fabryka Norblina outlet not confirmed on ",
-"at": "2026-11-14"
+"d": "KEEP",
+"r": "owner: menu lists matcha latte",
+"at": "2026-12-08"
 },
 "c619918757": {
 "d": "REMOVE",
@@ -45497,12 +45497,9 @@
 "q": "eam layered with chocolate cookie crumbles and chocolate chip cookies MATCHA pure rich matcha infused ice cream View fullsize PUPCAKES View fullsize SMALLCAKES"
 },
 "f6fa2a119f": {
-"d": "REMOVE",
-"r": "owner rule 2026-11-18: bakery/dessert/ice-cream shop with no matcha drink on its own site (bare word or product only); live re-read: no matcha on the page now",
-"at": "2026-11-18",
-"rule": "R1",
-"ev": "https://vertoskitchen.square.site/",
-"q": "Matcha Cart~Get a Quote"
+"d": "KEEP",
+"r": "owner: matcha made to order",
+"at": "2026-12-08"
 },
 "ebf3ff98a1": {
 "d": "REMOVE",
@@ -79970,9 +79967,9 @@
 "at": "2026-11-19"
 },
 "1877b48d6c": {
-"d": "REMOVE",
-"r": "gelato shop: matcha only inside a fruit smoothie",
-"at": "2026-11-19"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
+"at": "2026-12-08"
 },
 "b19d4268f8": {
 "d": "REMOVE",
@@ -80005,9 +80002,9 @@
 "at": "2026-11-19"
 },
 "a942a0de41": {
-"d": "REMOVE",
-"r": "ice-cream shop: matcha only inside a fruit smoothie",
-"at": "2026-11-19"
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
+"at": "2026-12-08"
 },
 "52514c86f2": {
 "d": "REMOVE",
@@ -81947,6 +81944,96 @@
 "03f7bc8368": {
 "d": "KEEP",
 "r": "re-check of removed pages: own site: matcha latte in all three shops, Francesc Macia named",
+"at": "2026-12-08"
+},
+"fsq313ac14": {
+"d": "KEEP",
+"r": "owner: matcha on menu",
+"at": "2026-12-08"
+},
+"d13595734a": {
+"d": "KEEP",
+"r": "owner: matcha in a smoothie counts",
+"at": "2026-12-08"
+},
+"65d5b84db4": {
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
+"at": "2026-12-08"
+},
+"e3ebf253f0": {
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
+"at": "2026-12-08"
+},
+"c67a951b7b": {
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
+"at": "2026-12-08"
+},
+"d3ea18f0a2": {
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
+"at": "2026-12-08"
+},
+"3fc5f446c1": {
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
+"at": "2026-12-08"
+},
+"fsq616eca6": {
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
+"at": "2026-12-08"
+},
+"dddca9ec80": {
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
+"at": "2026-12-08"
+},
+"fsq56b8276": {
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
+"at": "2026-12-08"
+},
+"f6ae32a268": {
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
+"at": "2026-12-08"
+},
+"623f0aee2e": {
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
+"at": "2026-12-08"
+},
+"b2f8e308da": {
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
+"at": "2026-12-08"
+},
+"06bf455bf8": {
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
+"at": "2026-12-08"
+},
+"f7365393a2": {
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
+"at": "2026-12-08"
+},
+"2207186752": {
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
+"at": "2026-12-08"
+},
+"555bd5eef1": {
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
+"at": "2026-12-08"
+},
+"210a705fb1": {
+"d": "KEEP",
+"r": "owner rule 2026-12-08: matcha in a smoothie counts; seen on own menu today",
 "at": "2026-12-08"
 }
 }

@@ -16,6 +16,8 @@ DRINK = re.compile(
     r"|whisked\s+matcha|usucha|koicha|matcha\s*\(\s*(?:hot|iced|ice)|matcha\s*(?:12|16|8)\s?oz|(?:cappuccino|latte|té|the|thé|tè|tee|te)\s+(?:al\s+|de\s+|di\s+)?matcha"
     r"|抹茶\s?(?:ラテ|オレ|ミルク|ティー|フラペチーノ|フラッペ|ソーダ|スムージー|ラッテ|ドリンク|ジュース|シェイク)|(?:濃厚|宇治|西尾|京都)?抹茶[ ]?(?:¥|￥|\d{3})|말차\s*(?:라떼|프라페|스무디|에이드|티|크림)|抹茶拿铁|抹茶奶茶|抹茶(?:星冰乐|牛奶)", re.I)
 PRICED = re.compile(r"matcha[^$€£¥]{0,24}[$€£¥]\s?\d|[$€£¥]\s?\d[\d.,]*\s*(?:\|\s*)?[^$]{0,10}matcha", re.I)
+# matcha as an ingredient of a smoothie on the menu counts as a drink (owner, 2026-12-08); smoothie BOWLS do not
+SMOOTHIE = re.compile(r"smoothies?\b(?!\s*bowl)[^.!?]{0,160}\bmatcha\b|\bmatcha\b[^.!?]{0,120}\bsmoothies?\b(?!\s*bowl)", re.I)
 # matcha as FOOD (dessert/baked)
 FOOD = re.compile(r"matcha\s+(?:ice cream|gelato|cake|cookie|tart|cheesecake|donut|doughnut|brownie|mochi|dessert|croissant|muffin|scone|roll|parfait|pudding|tiramisu|waffle|pancake|crepe|macaron|bun|babka)|抹茶(?:の|ケーキ|アイス|パフェ|クッキー|タルト|プリン|チーズケーキ|ティラミス|ロール|大福|わらび|ソフト|だんご|団子|餅|もち|あんみつ|ぜんざい)|말차\s*(?:케이크|아이스|스콘|쿠키|티라미수)", re.I)
 # real shop signals only
@@ -35,6 +37,7 @@ def classify(snips):
             continue
         retail = bool(RETAIL.search(s))
         d = DRINK.search(s); p = PRICED.search(s); f = FOOD.search(s)
+        if not d and not f: d = SMOOTHIE.search(s)
         if d and not retail: t, mm = "definitive-drink", d
         elif p and not retail: t, mm = "definitive-price", p
         elif retail and (d or p) and re.search(r"\biced\b|\bhot\b|\b\d+\s?oz\b|syrup|\bmilk\b|latte|espresso", s, re.I): t, mm = "definitive-drink", (d or p)
@@ -74,4 +77,7 @@ def may_add(snips):
             p = PRICE.search(s[m.end(): m.end() + 40])
             if p and float(p.group(1) or p.group(2)) >= 15: continue          # a cup does not cost 15+ dollars / euros / pounds; a tin does
             return True
+    for s in snips:                                       # a smoothie on the menu with matcha in its ingredient list (owner, 2026-12-08)
+        for m in SMOOTHIE.finditer(s):
+            if re.search(r",\s*matcha\b|\bmatcha\b\s*,", m.group(0), re.I) and not SHOP_NEAR.search(s): return True
     return False

@@ -10,7 +10,10 @@ DRINK=re.compile(
  r"|말차\s?(?:라떼|라테|음료|티|에이드|스무디)|マッチャ(?:ラテ|ドリンク|ティー)",re.I)
 LIST=re.compile(r"ドリンク|飲み物|ソフトドリンク|お茶|beverages?|drinks?|boissons|getr[aä]nke|bebidas|bevande|음료|hot drinks|cold drinks|non-?coffee|coffee|espresso|latte|chai",re.I)
 DESSERT=re.compile(r"soba|udon|ramen|noodle|salad|pasta|pizza|そば|うどん|ラーメン|ice ?cream|gelato|cake|cookie|brownie|tiramisu|cheesecake|mochi|parfait|pudding|croissant|donut|sundae|dessert|ケーキ|アイス|パフェ|プリン|ソフト|ゼリー|ロール|クッキー|もち|餅|大福|団子|tempura|salt|塩|バンズ|bun\b",re.I)
+# owner, 2026-12-08: matcha inside a smoothie on the menu counts; smoothie bowls do not
+SMOOTHIE=re.compile(r"smoothies?\b(?!\s*bowl)[^.!?]{0,160}\bmatcha\b|\bmatcha\b[^.!?]{0,120}\bsmoothies?\b(?!\s*bowl)",re.I)
 def drink_ctx(ctx):
+    if SMOOTHIE.search(ctx) and not DESSERT.search(ctx) and not re.search(r"add to (?:cart|bag|basket)|\btin\b",ctx,re.I): return True
     for m in M.finditer(ctx):
         a,b=max(0,m.start()-40),m.end()+40
         win=ctx[a:b]
