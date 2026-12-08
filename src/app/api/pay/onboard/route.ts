@@ -1,7 +1,7 @@
 import { SITE, caller, isTestKey, mayPay, payEnabled, payRpc, stripe } from "@/lib/pay-server";
 import { TERMS_VERSION } from "@/lib/pay-money";
 
-// A wholesaler connects its own Stripe account ("standard": Stripe collects its identity and bank details, it gets its own
+// A wholesaler connects its own Stripe account (full dashboard: Stripe collects its identity and bank details, it gets its own
 // dashboard, and it is the seller). POST {slug} returns a Stripe link; {slug, check: true} re-reads the account's status.
 export async function POST(req: Request) {
   if (!payEnabled) return Response.json({ ok: false }, { status: 404 });
@@ -27,7 +27,16 @@ export async function POST(req: Request) {
     const agreed = await me.sb.rpc("terms_accept", { p_version: TERMS_VERSION, p_context: `connect:${slug}` });
     if (agreed.error || !agreed.data) throw new Error("terms not recorded");
     if (!account) {
-      const a = await stripe().accounts.create({ type: "standard", email: me.email, metadata: { matchadb_slug: slug } });
+      // Accounts v2 (Stripe refuses the older call for new platforms). The same arrangement as a "standard" account: the wholesaler
+      // gets Stripe's full dashboard, and Stripe collects its own fees and carries the losses. US only, like the quotes (US dollars).
+      const a = await stripe().v2.core.accounts.create({
+        contact_email: me.email,
+        dashboard: "full",
+        identity: { country: "us" },
+        configuration: { merchant: { capabilities: { card_payments: { requested: true } } } },
+        defaults: { responsibilities: { fees_collector: "stripe", losses_collector: "stripe" } },
+        metadata: { matchadb_slug: slug },
+      });
       account = a.id;
       await payRpc("pay_account_set", { p_slug: slug, p_account: account, p_charges: false, p_details: false, p_live: !isTestKey });
     }
