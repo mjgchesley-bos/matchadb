@@ -23,7 +23,7 @@ for _f in sorted(_glob.glob("C:/temp/cafes/v2_*.jsonl") + _glob.glob("C:/temp/ca
 PLACES = ["C:/temp/cafes/us_cafes.parquet", "C:/temp/cafes/intl_cafes.parquet", "C:/temp/cafes/ext_cands.parquet", "C:/temp/cafes/fsq_cands.parquet", "C:/temp/cafes/fsq_all_cands.parquet",
           "C:/temp/cafes/au_cafes.parquet", "C:/temp/cafes/au_ext.parquet", "C:/temp/cafes/fsq_au_cafes.parquet",
           "C:/temp/cafes/nz_cafes.parquet", "C:/temp/cafes/nz_ext.parquet", "C:/temp/cafes/fsq_nz_cafes.parquet"]
-LEADS_FILE = "C:/temp/cafes/leads_venues.json"      # venues found through web leads (not in Overture): already in café shape
+LEADS_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "leads_venues.json")      # venues found through web leads (not in Overture): already in café shape. The copy in git is the only one the build reads (LESSONS 2026-12-08)
 # categories where "matcha" in the business name is enough to list it (the name is its own claim)
 NAME_CATS = {None, "cafe", "coffee_shop", "tea_room", "bubble_tea_shop", "coffee_roastery", "dessert_shop", "ice_cream_shop", "gelato_shop", "smoothie_juice_bar",
              "juice_bar", "bakery", "donut_shop", "creperie", "breakfast_and_brunch_restaurant", "restaurant", "japanese_restaurant", "food_truck_stand", "bar",
