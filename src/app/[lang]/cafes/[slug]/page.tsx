@@ -22,6 +22,7 @@ import { getCafeProfile, getCafeExtras, isTakeHome } from "@/lib/cafe-profiles";
 import { jpHours, jpMenu, prefLabel, prefPath, type JpHours, type JpMenu } from "@/lib/jp-places";
 import { euHours, euMenu, LOCAL_LANG } from "@/lib/eu-pages";
 import { MiniMap } from "@/components/MiniMap";
+import { CafePhotoStrip } from "@/components/CafePhotoStrip";
 import { DrinkIcon } from "@/components/DrinkIcon";
 import { OwnerCafeSections } from "@/components/OwnerCafeSections";
 import { cafeHasOwner, getCafeSuppliers, getOwnerData, ownedPageFreshness } from "@/lib/cafe-owner-page-server";
@@ -362,8 +363,82 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
           </CafeMenuManager>
   );
 
+  // Unclaimed pages run the reviews down the left column, beside the hours and menu, so the page has no empty half.
+  const cardsBelow = (() => {
+        const cards: Record<CafeSection, React.ReactNode> = {
+          photos: (
+            <>
+          {owner && <OwnerCafeSections part="photos" name={c.name} page={owner.page} photos={owner.photos} files={owner.files} products={owner.products} />}
+            </>
+          ),
+          menu: (
+            <>
+          {owner && <OwnerCafeSections part="menu" name={c.name} page={owner.page} photos={owner.photos} files={owner.files} products={owner.products} />}
+
+          {!menuUnderHours && menuBox}
+          {menuUnderHours && fullMenu}
+
+          {getCafeMatchaBrands(c.id).length > 0 && (
+            <section aria-labelledby="cafe-matcha-used" className="mt-6 overflow-hidden rounded-md border-2 border-line bg-paper-raised shadow-sm">
+              <div className="border-b-2 border-line px-5 py-4 sm:px-7">
+                <h2 id="cafe-matcha-used" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">The matcha they use</h2>
+                <p className="mt-1 text-sm text-ink-muted">Named on their own website. Tap through to see the matcha itself.</p>
+              </div>
+              <ul className="grid gap-3 p-5 sm:p-7">
+                {getCafeMatchaBrands(c.id).map((m) => (
+                  <li key={m.brand} className="rounded-md border-2 border-line bg-paper px-4 py-3">
+                    <p className="font-display text-lg font-semibold text-ink">
+                      <Link href={`/brands/${encodeURIComponent(m.brand)}`} className="text-matcha underline hover:text-forest">{m.brand}</Link>
+                      {m.product && <> &middot; <Link href={`/products/${m.product}`} className="text-matcha underline hover:text-forest">see the matcha</Link></>}
+                    </p>
+                    <p className="mt-1 text-sm text-ink-muted">&ldquo;{m.quote}&rdquo;</p>
+                    <p className="mt-1 text-xs text-ink-muted">Source: <a href={m.page} target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-forest">their website ↗</a>{m.locations > 1 ? ` · their site covers ${m.locations} locations` : ""}</p>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+            </>
+          ),
+          shop: (
+            <>
+          {owner && <OwnerCafeSections part="shop" name={c.name} page={owner.page} photos={owner.photos} files={owner.files} products={owner.products} />}
+
+          {profile?.shop && profile.shop.length > 0 && (
+            <section aria-labelledby="cafe-shop" className="mt-6 overflow-hidden rounded-md border-2 border-gold bg-gradient-to-br from-gold-soft to-paper-raised shadow-sm">
+              <div className="border-b-2 border-gold/40 px-5 py-4 sm:px-7">
+                <h2 id="cafe-shop" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Shop</h2>
+                <p className="mt-1 text-sm text-ink-muted">{profile.shopFrom ? <>Sold in the online shop at {profile.shopFrom}, shared by all of their locations. Prices and stock are theirs, so check the product page.</> : <>Sold in {c.name}&rsquo;s own online shop. Prices and stock are theirs, so check the product page.</>}</p>
+              </div>
+              <ul className="grid gap-3 p-5 sm:grid-cols-2 sm:p-7 lg:grid-cols-3">
+                {profile.shop.map((x) => (
+                  <li key={x.url} className="flex flex-col rounded-md border-2 border-line bg-paper-raised px-4 py-3 shadow-sm">
+                    <p className="flex flex-wrap items-baseline justify-between gap-2"><span className="font-display text-lg font-semibold text-ink">{x.name}</span>{x.price && <span className="tabular-nums text-ink-muted">{x.price}</span>}</p>
+                    {x.note && <p className="mt-1 text-sm text-ink-muted">{x.note}</p>}
+                    <a href={x.url} target="_blank" rel="nofollow noopener noreferrer" className="mt-auto pt-3 text-sm text-matcha underline hover:text-forest">View in their shop ↗</a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          )}
+            </>
+          ),
+          reviews: (
+            <>
+          <Comments alwaysOpen targetType="cafe" targetKey={c.id} subject={c.name} heading={t("cafe.reviews.heading")} placeholder={t("cafe.reviews.ph")} siblings={siblings} />
+            </>
+          ),
+          about: (
+            <>
+          {/* shown beside the opening hours at the top of the page */}
+            </>
+          ),
+        };
+        return sectionOrder(owner?.page.section_order ?? (claimed ? undefined : ["photos", "menu", "shop", "reviews", "about"]), CAFE_SECTIONS).map((k) => <Fragment key={k}>{cards[k]}</Fragment>);
+      })();
+
   return (
-    <main style={owner ? accentStyle(owner.page.accent) : undefined} className="flex-1 max-w-6xl mx-auto w-full px-6 py-10">
+    <main style={owner ? accentStyle(owner.page.accent) : undefined} className="cafe-look flex-1 max-w-6xl mx-auto w-full px-6 py-8">
       {!claimed && c.id !== DEMO_CAFE_ID && <OwnerFreshness kind="cafe" id={c.id} />}
       <JsonLd
         data={{
@@ -419,17 +494,13 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
         // eslint-disable-next-line @next/next/no-img-element -- owner cover photo from storage
         <img src={cafeMediaUrl(owner.page.cover_path)} alt={`${c.name}`} className="mt-3 h-40 w-full rounded-[10px] border border-line object-cover sm:h-64" />
       )}
-      {/* No cover photo: the page opens on a wide map of the café's street instead of a blank top (2026-12-03). */}
-      {!owner?.page.cover_path && (
-        <div className="mt-3 overflow-hidden rounded-[10px] border border-line bg-paper-raised">
-          <MiniMap wide lat={c.lat} lng={c.lng} label={`Map of ${c.name}`} />
-        </div>
-      )}
       {owner?.page.announcement && (
         <p className="mt-3 rounded-[10px] border border-matcha bg-matcha-soft px-4 py-3 text-sm font-medium text-forest" role="status">{owner.page.announcement}</p>
       )}
-      <header className="mt-5">
+      <header className="mt-6">
+        {!owner && c.id !== DEMO_CAFE_ID && <div className="mb-2 lg:hidden"><CafePhotoStrip ids={[c.id, ...siblings.map((x) => x.id)]} name={c.name} /></div>}
         {/* On a phone the order is: name and buttons, hours, then rating and story. On a wide screen the hours stand at the right. */}
+        {!owner && c.id !== DEMO_CAFE_ID && <div className="mb-8 hidden lg:block"><CafePhotoStrip ids={[c.id, ...siblings.map((x) => x.id)]} name={c.name} /></div>}
         <div className="flex flex-col gap-y-7 lg:grid lg:grid-cols-[minmax(0,1fr)_23rem] lg:items-start lg:gap-x-12">
           <div className="contents lg:block lg:min-w-0">
           <div className="order-1 min-w-0">
@@ -438,7 +509,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
                 // eslint-disable-next-line @next/next/no-img-element -- owner logo from storage
                 <img src={cafeMediaUrl(owner.page.logo_path)} alt={`${c.name} logo`} width={96} height={96} className="h-20 w-20 shrink-0 object-contain sm:h-24 sm:w-24" />
               )}
-              <h1 className="font-display text-3xl sm:text-4xl font-semibold text-ink leading-tight text-balance">{c.name}</h1>
+              <h1 className="font-display text-4xl sm:text-6xl font-semibold text-ink leading-[1.02] text-balance">{c.name}</h1>
             </div>
             <p className="mt-2 text-ink-muted">{where}</p>
             {cityHub && (
@@ -456,8 +527,8 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
                 {isTakeHome(c.id) && <span className="inline-flex items-center gap-1.5 rounded-full border border-gold bg-gold-soft px-3 py-0.5 text-xs font-medium text-ink">{t("cafe.takehome")}</span>}
               </p>
             )}
-            <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-2.5 text-sm">
-              <a href={directionsUrl(c)} target="_blank" rel="noopener noreferrer" className="rounded-full bg-matcha px-5 py-2 font-medium text-paper hover:bg-forest transition-colors">
+            <div className="cafe-actions mt-5 flex flex-wrap items-center gap-x-5 gap-y-3 border-y border-line py-3 text-sm">
+              <a data-primary href={directionsUrl(c)} target="_blank" rel="noopener noreferrer" className="rounded-full bg-matcha px-5 py-2 font-medium text-paper hover:bg-forest transition-colors">
                 {t("cafe.directions")}
               </a>
               <FavoriteCafeButton cafeId={c.id} name={c.name} />
@@ -536,19 +607,20 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               </div>
             )}
           </div>
+            {menuUnderHours && <div className="order-5 min-w-0 lg:mt-8">{cardsBelow}</div>}
           </div>
           <div className="contents lg:block lg:min-w-0">
           <div className="order-2 min-w-0">
             {/* on a phone the Directions button above already does this, so the address bar is kept for wide screens and cover-photo pages */}
-            <div className={`overflow-hidden rounded-[10px] border border-line bg-paper-raised ${owner?.page.cover_path ? "" : "hidden lg:block"}`}>
-              {owner?.page.cover_path && <MiniMap lat={c.lat} lng={c.lng} label={`Map of ${c.name}`} />}
-              <a href={directionsUrl(c)} target="_blank" rel="noopener noreferrer" className={`group flex items-center justify-between gap-3 px-4 py-3 text-sm transition-colors hover:bg-matcha-soft ${owner?.page.cover_path ? "border-t border-line" : ""}`}>
+            <div className="overflow-hidden border border-line bg-paper-raised">
+              <MiniMap lat={c.lat} lng={c.lng} label={`Map of ${c.name}`} />
+              <a href={directionsUrl(c)} target="_blank" rel="noopener noreferrer" className={`group flex items-center justify-between gap-3 px-4 py-3 text-sm transition-colors hover:bg-matcha-soft border-t border-line`}>
                 <span className="min-w-0 truncate font-medium text-ink">{c.address || loc(c, lang)}</span>
                 <span className="shrink-0 font-medium text-matcha">{t("cafe.directions")} →</span>
               </a>
             </div>
             {/* under the map: what a visitor decides on. Every line is a fact we hold or the owner set. */}
-            <div className={`flex flex-col gap-7 ${owner?.page.cover_path ? "mt-7" : "lg:mt-7"}`}>
+            <div className="mt-7 flex flex-col gap-7">
           <div>
             <h2 className={KICK}>{t("cafe.k.hours")}</h2>
             {siteHours ? (
@@ -602,79 +674,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
 
       </header>
 
-      {/* The cards below the header, in the owner's order (standard: photos, reviews, menu, shop, about). */}
-      {(() => {
-        const cards: Record<CafeSection, React.ReactNode> = {
-          photos: (
-            <>
-          {owner && <OwnerCafeSections part="photos" name={c.name} page={owner.page} photos={owner.photos} files={owner.files} products={owner.products} />}
-            </>
-          ),
-          menu: (
-            <>
-          {owner && <OwnerCafeSections part="menu" name={c.name} page={owner.page} photos={owner.photos} files={owner.files} products={owner.products} />}
-
-          {!menuUnderHours && menuBox}
-          {menuUnderHours && fullMenu}
-
-          {getCafeMatchaBrands(c.id).length > 0 && (
-            <section aria-labelledby="cafe-matcha-used" className="mt-6 overflow-hidden rounded-md border-2 border-line bg-paper-raised shadow-sm">
-              <div className="border-b-2 border-line px-5 py-4 sm:px-7">
-                <h2 id="cafe-matcha-used" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">The matcha they use</h2>
-                <p className="mt-1 text-sm text-ink-muted">Named on their own website. Tap through to see the matcha itself.</p>
-              </div>
-              <ul className="grid gap-3 p-5 sm:p-7">
-                {getCafeMatchaBrands(c.id).map((m) => (
-                  <li key={m.brand} className="rounded-md border-2 border-line bg-paper px-4 py-3">
-                    <p className="font-display text-lg font-semibold text-ink">
-                      <Link href={`/brands/${encodeURIComponent(m.brand)}`} className="text-matcha underline hover:text-forest">{m.brand}</Link>
-                      {m.product && <> &middot; <Link href={`/products/${m.product}`} className="text-matcha underline hover:text-forest">see the matcha</Link></>}
-                    </p>
-                    <p className="mt-1 text-sm text-ink-muted">&ldquo;{m.quote}&rdquo;</p>
-                    <p className="mt-1 text-xs text-ink-muted">Source: <a href={m.page} target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-forest">their website ↗</a>{m.locations > 1 ? ` · their site covers ${m.locations} locations` : ""}</p>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
-            </>
-          ),
-          shop: (
-            <>
-          {owner && <OwnerCafeSections part="shop" name={c.name} page={owner.page} photos={owner.photos} files={owner.files} products={owner.products} />}
-
-          {profile?.shop && profile.shop.length > 0 && (
-            <section aria-labelledby="cafe-shop" className="mt-6 overflow-hidden rounded-md border-2 border-gold bg-gradient-to-br from-gold-soft to-paper-raised shadow-sm">
-              <div className="border-b-2 border-gold/40 px-5 py-4 sm:px-7">
-                <h2 id="cafe-shop" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Shop</h2>
-                <p className="mt-1 text-sm text-ink-muted">{profile.shopFrom ? <>Sold in the online shop at {profile.shopFrom}, shared by all of their locations. Prices and stock are theirs, so check the product page.</> : <>Sold in {c.name}&rsquo;s own online shop. Prices and stock are theirs, so check the product page.</>}</p>
-              </div>
-              <ul className="grid gap-3 p-5 sm:grid-cols-2 sm:p-7 lg:grid-cols-3">
-                {profile.shop.map((x) => (
-                  <li key={x.url} className="flex flex-col rounded-md border-2 border-line bg-paper-raised px-4 py-3 shadow-sm">
-                    <p className="flex flex-wrap items-baseline justify-between gap-2"><span className="font-display text-lg font-semibold text-ink">{x.name}</span>{x.price && <span className="tabular-nums text-ink-muted">{x.price}</span>}</p>
-                    {x.note && <p className="mt-1 text-sm text-ink-muted">{x.note}</p>}
-                    <a href={x.url} target="_blank" rel="nofollow noopener noreferrer" className="mt-auto pt-3 text-sm text-matcha underline hover:text-forest">View in their shop ↗</a>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          )}
-            </>
-          ),
-          reviews: (
-            <>
-          <Comments alwaysOpen targetType="cafe" targetKey={c.id} subject={c.name} heading={t("cafe.reviews.heading")} placeholder={t("cafe.reviews.ph")} siblings={siblings} />
-            </>
-          ),
-          about: (
-            <>
-          {/* shown beside the opening hours at the top of the page */}
-            </>
-          ),
-        };
-        return sectionOrder(owner?.page.section_order ?? (claimed ? undefined : ["photos", "menu", "shop", "reviews", "about"]), CAFE_SECTIONS).map((k) => <Fragment key={k}>{cards[k]}</Fragment>);
-      })()}
+      {!menuUnderHours && cardsBelow}
 
       {near.length > 0 && (
         <section className="mt-10 border-t border-line pt-7" aria-labelledby="cafe-near">
