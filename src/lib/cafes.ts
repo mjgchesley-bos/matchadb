@@ -116,7 +116,12 @@ export type ChainSibling = { id: string; label: string; slug: string };
 
 // Groups of locations that belong to one brand: a website used by 3+ locations that mostly share a name (a directory host mixes unrelated names),
 // plus owner-chosen select chains, whose several websites count as one brand. Used to show reviews from a brand's other locations.
-let chainGroups: { byHost: Map<string, string>; groups: Map<string, Cafe[]> } | null = null;
+let chainGroups: { byId: Map<string, string>; groups: Map<string, Cafe[]> } | null = null;
+// The handle of an Instagram profile page (not a post or a reel).
+const instaHandle = (u?: string | null): string => {
+  const m = /^https?:\/\/(?:www\.)?instagram\.com\/([A-Za-z0-9_.]+)\/?(?:\?|$)/.exec(u ?? "");
+  return m && !/^(p|reel|reels|explore|stories|tv)$/i.test(m[1]) ? m[1].toLowerCase() : "";
+};
 function getChainGroups() {
   if (chainGroups) return chainGroups;
   const byHost = new Map<string, Cafe[]>();
@@ -125,33 +130,43 @@ function getChainGroups() {
       const k = hostKey(x.url);
       if (k && !SHARED_HOSTS.test(k)) byHost.set(k, [...(byHost.get(k) ?? []), x]);
     }
-  const hostGroup = new Map<string, string>();
+  const byId = new Map<string, string>();
   const groups = new Map<string, Cafe[]>();
-  getSelectBrands().forEach((hosts, i) => {
-    const key = `sel:${i}`;
-    for (const h of hosts) {
-      hostGroup.set(h, key);
-      groups.set(key, [...(groups.get(key) ?? []), ...(byHost.get(h) ?? [])]);
+  const join = (key: string, list: Cafe[]) => {
+    for (const x of list) {
+      if (byId.has(x.id)) continue;
+      byId.set(x.id, key);
+      groups.set(key, [...(groups.get(key) ?? []), x]);
     }
+  };
+  getSelectBrands().forEach((hosts, i) => {
+    for (const h of hosts) join(`sel:${i}`, byHost.get(h) ?? []);
   });
-  for (const [h, list] of byHost) {
-    if (hostGroup.has(h) || list.length < 3) continue;
+  // Two locations are enough when their names match; a bigger group on one website needs most of them to.
+  const sameBrand = (list: Cafe[]) => {
     const counts = new Map<string, number>();
     for (const x of list) counts.set(nameStem(x.name), (counts.get(nameStem(x.name)) ?? 0) + 1);
-    if (Math.max(...counts.values()) / list.length < 0.5) continue;
-    hostGroup.set(h, `host:${h}`);
-    groups.set(`host:${h}`, list);
-  }
-  chainGroups = { byHost: hostGroup, groups };
+    const share = Math.max(...counts.values()) / list.length;
+    return list.length === 2 ? share === 1 : list.length > 2 && share >= 0.5;
+  };
+  for (const [h, list] of byHost) if (sameBrand(list)) join(`host:${h}`, list);
+  // Brands with no website of their own are tied by their Instagram account (owner 2026-12-10: Leche Coffee's two Austin
+  // shops did not share reviews and photos). Every name has to match.
+  const byHandle = new Map<string, Cafe[]>();
+  for (const f of getCafeFiles())
+    for (const x of getCafesInFile(f))
+      for (const h of new Set([x.url, ...x.ev.map((e) => e.u)].map(instaHandle).filter(Boolean)))
+        byHandle.set(h, [...(byHandle.get(h) ?? []), x]);
+  for (const [h, list] of byHandle) if (list.length >= 2 && new Set(list.map((x) => nameStem(x.name))).size === 1) join(`ig:${h}`, list);
+  chainGroups = { byId, groups };
   return chainGroups;
 }
 
 // The other locations of the same brand, for showing their reviews on a location that has few of its own.
 // label = the part of the name after " - " (e.g. "West Lynn"), else the city.
 export function chainSiblings(c: Cafe): ChainSibling[] {
-  const h = hostKey(c.url);
-  const { byHost, groups } = getChainGroups();
-  const g = h ? byHost.get(h) : undefined;
+  const { byId, groups } = getChainGroups();
+  const g = byId.get(c.id);
   if (!g) return [];
   const sibs = (groups.get(g) ?? []).filter((x) => x.id !== c.id);
   // Several locations in one city (Burnet Rd and South Congress, both Austin): name them by street so the tag says which one.

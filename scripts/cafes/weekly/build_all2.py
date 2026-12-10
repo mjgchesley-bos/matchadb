@@ -429,7 +429,13 @@ import random as _r; _r.seed(5)
 for _x in _r.sample(_hdrop, min(25, len(_hdrop))): print('   DUP', _x)
 
 by_host = {}
-for c in cafes: by_host.setdefault(host_of(c["url"]) if c["url"] else c["id"], []).append(c)
+# A social or link page is one café's own page, not one shared website: count it by account, not by "instagram.com" (2026-12-10, Leche Coffee).
+def _site_key(u):
+    h = host_of(u)
+    if h in ("instagram.com", "facebook.com", "m.facebook.com", "tiktok.com", "linktr.ee"):
+        return h + "/" + urlparse(u if "//" in u else "http://" + u).path.strip("/").split("/")[0].lower()
+    return h
+for c in cafes: by_host.setdefault(_site_key(c["url"]) if c["url"] else c["id"], []).append(c)
 for cs in by_host.values():
     for c in cs: c["shared"] = len(cs)
 

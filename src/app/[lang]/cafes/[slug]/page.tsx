@@ -258,6 +258,110 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
     (!!owner && !!(owner.page.bio || owner.page.matcha_info || owner.page.amenities.length > 0)) ||
     (!!profile && !!(profile.about || profile.matcha || (profile.facts?.length ?? 0) > 0) && !owner?.page.bio);
 
+  // On a wide screen the matcha menu sits under the opening hours (owner 2026-12-10). A claimed page keeps the owner's own order.
+  // A full menu read from the café's site is too wide for that column, so it stays in the page body.
+  const menuUnderHours = !claimed;
+  const fullMenu = siteMenu ? <SiteMenu m={siteMenu} t={t} host={hostOf(siteMenu.u)} date={fmtDate(siteMenu.d, lang)} /> : null;
+  const menuBox = (
+          <CafeMenuManager cafeId={c.id} fallbackTitle={t("cafe.menu.h2")}>
+            <>
+            {/* an owned page that shows its menu doesn't also say we haven't seen one */}
+            {!(claimed && !!profile?.menu?.length && (c.via === "name" || c.via === "reported")) && (
+              <p className="text-sm text-ink-muted">
+                {c.via === "name" ? t("cafe.menu.name") : c.via === "reported" ? t("cafe.menu.reported") : c.via === "owner" ? t("cafe.menu.owner") : t("cafe.menu.web", { date: fmtDate(c.checked, lang) })}
+              </p>
+            )}
+            {/* a short menu is drawn as tiles, each with a small picture of the kind of drink; a long one stays a compact list */}
+            {profile?.menu && profile.menu.length > 0 && profile.menu.length <= 8 && (
+              <ul className={`mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2 ${menuUnderHours ? "lg:grid-cols-1" : ""}`}>
+                {profile.menu.map((m) => (
+                  <li key={m.name} className="flex items-start gap-3.5 rounded-[10px] border border-line bg-paper p-3.5">
+                    <DrinkIcon name={m.name} />
+                    <div className="min-w-0 flex-1">
+                      <div className="flex items-baseline justify-between gap-4">
+                        <span className="font-semibold leading-snug text-ink">{m.name}</span>
+                        {(m.price ?? null) !== null && <span className="shrink-0 text-sm tabular-nums text-ink-muted">{m.price}</span>}
+                      </div>
+                      {m.note && <p className="mt-0.5 text-[0.85rem] leading-relaxed text-ink-muted">{m.note}</p>}
+                    </div>
+                  </li>
+                ))}
+              </ul>
+            )}
+            {profile?.menu && profile.menu.length > 8 && (
+              <ul className={`mt-4 grid max-w-4xl grid-cols-1 gap-x-10 border-t border-line sm:grid-cols-2 ${menuUnderHours ? "lg:grid-cols-1" : ""}`}>
+                {/* a compact menu list: name and price on one line, the café's own note under it */}
+                {profile.menu.map((m) => (
+                  <li key={m.name} className="border-b border-line py-2.5">
+                    <div className="flex items-baseline justify-between gap-4">
+                      <span className="text-[0.95rem] font-semibold leading-snug text-ink">{m.name}</span>
+                      {(m.price ?? null) !== null && <span className="shrink-0 text-sm tabular-nums text-ink-muted">{m.price}</span>}
+                    </div>
+                    {m.note && <p className="mt-0.5 text-[0.8rem] leading-relaxed text-ink-muted">{m.note}</p>}
+                  </li>
+                ))}
+              </ul>
+            )}
+            {!(profile?.menu && profile.menu.length > 0) && c.ev.length > 0 && (<ul className="mt-4 flex flex-col gap-3">
+              {/* two pages of one site often carry the same words (its navigation); the same quote is shown once */}
+              {/* compared as shown: two different saved quotes can shorten to the same lines (seen on Japanese pages, 2026-12-04) */}
+              {evShown(c.ev).map((e) => (
+                <li key={e.u} className="max-w-2xl rounded-[10px] border border-line bg-paper-raised px-4 py-3">
+                  {(() => {
+                    // Short form: the item and its price when both can be read with certainty, else only the few words around "matcha".
+                    // (Menu text we could not shorten safely is shown as saved.)
+                    if (e.st !== 1 && saysNothing(e.s)) return null;
+                    const lines = e.st === 1 ? [] : menuLines(e.s);
+                    const bold = (q: string) =>
+                      q.split(/(\bmatchas?\b|\bmaccha\b|抹茶|まっちゃ|マッチャ|말차)/i).map((part, i) => (/^(matchas?|maccha|抹茶|まっちゃ|マッチャ|말차)$/i.test(part) ? <strong key={i}>{part}</strong> : part));
+                    if (e.st === 1)
+                      return e.s.map((q) => (
+                        <p key={q} className="text-sm text-ink leading-relaxed [&:not(:first-of-type)]:mt-2">
+                          {rich(t("cafe.menuItem", { item: "{item}" }), { item: <strong>{q}</strong> })}
+                        </p>
+                      ));
+                    if (lines.length === 0)
+                      return e.s.slice(0, 2).map((q) => (
+                        <p key={q} className="text-sm text-ink leading-relaxed [&:not(:first-of-type)]:mt-2">
+                          &ldquo;&hellip;{bold(q.replace(/<!--|-->/g, " ").replace(/\s+/g, " ").trim())}&hellip;&rdquo;
+                        </p>
+                      ));
+                    return (
+                      <ul className="flex flex-col gap-1.5">
+                        {lines.map((l) =>
+                          "name" in l ? (
+                            <li key={l.name} className="flex items-baseline justify-between gap-4 text-[0.95rem] text-ink">
+                              <span className="font-semibold">{l.name}</span>
+                              {/* a shared site's prices may belong to another location, so they are left off */}
+                              {l.price && c.shared <= 1 && <span className="tabular-nums text-ink-muted">{l.price}</span>}
+                            </li>
+                          ) : (
+                            <li key={l.excerpt} className="text-[0.95rem] leading-relaxed text-ink">
+                              &ldquo;&hellip;{bold(l.excerpt)}&hellip;&rdquo;
+                            </li>
+                          )
+                        )}
+                      </ul>
+                    );
+                  })()}
+                  <p className={`${e.st !== 1 && saysNothing(e.s) ? "" : "mt-1.5 "}text-xs text-ink-faint`}>
+                    {rich(t(e.k === "menu" ? "cafe.from.menu" : e.k === "home" ? "cafe.from.home" : "cafe.from.other", { link: "{link}" }), {
+                      link: (
+                        <a href={e.u} target="_blank" rel="noopener noreferrer" className={link}>
+                          {hostOf(e.u)}
+                        </a>
+                      ),
+                    })}
+                  </p>
+                </li>
+              ))}
+            </ul>)}
+            {c.shared > 1 && <p className="mt-3 text-xs text-ink-faint">{t("cafe.shared", { count: c.shared })}</p>}
+            {!menuUnderHours && fullMenu}
+            </>
+          </CafeMenuManager>
+  );
+
   return (
     <main style={owner ? accentStyle(owner.page.accent) : undefined} className="flex-1 max-w-6xl mx-auto w-full px-6 py-10">
       {!claimed && c.id !== DEMO_CAFE_ID && <OwnerFreshness kind="cafe" id={c.id} />}
@@ -326,8 +430,9 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
       )}
       <header className="mt-5">
         {/* On a phone the order is: name and buttons, hours, then rating and story. On a wide screen the hours stand at the right. */}
-        <div className="grid gap-x-12 gap-y-7 lg:grid-cols-[minmax(0,1fr)_23rem] lg:grid-rows-[auto_1fr] lg:gap-y-0">
-          <div className="min-w-0">
+        <div className="flex flex-col gap-y-7 lg:grid lg:grid-cols-[minmax(0,1fr)_23rem] lg:items-start lg:gap-x-12">
+          <div className="contents lg:block lg:min-w-0">
+          <div className="order-1 min-w-0">
             <div className="flex items-center gap-4">
               {owner?.page.logo_path && (
                 // eslint-disable-next-line @next/next/no-img-element -- owner logo from storage
@@ -406,7 +511,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               </p>
             )}
           </div>
-          <div className="order-3 min-w-0 lg:order-none lg:col-start-1 lg:row-start-2">
+          <div className="order-3 min-w-0">
             <ProductRating key={c.id} cafeId={c.id} productName={c.name} className="mt-4 rounded-[10px] border border-line bg-paper-raised px-4 py-3 max-w-md" />
             {extra?.desc && !profile?.about && (
               <p className="mt-4 max-w-prose text-sm italic leading-relaxed text-ink-muted">
@@ -431,7 +536,9 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               </div>
             )}
           </div>
-          <div className="order-2 lg:order-none lg:col-start-2 lg:row-span-2 lg:row-start-1">
+          </div>
+          <div className="contents lg:block lg:min-w-0">
+          <div className="order-2 min-w-0">
             {/* on a phone the Directions button above already does this, so the address bar is kept for wide screens and cover-photo pages */}
             <div className={`overflow-hidden rounded-[10px] border border-line bg-paper-raised ${owner?.page.cover_path ? "" : "hidden lg:block"}`}>
               {owner?.page.cover_path && <MiniMap lat={c.lat} lng={c.lng} label={`Map of ${c.name}`} />}
@@ -489,6 +596,8 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               </div>}
             </div>
           </div>
+          {menuUnderHours && <div className="order-4 min-w-0">{menuBox}</div>}
+          </div>
         </div>
 
       </header>
@@ -505,103 +614,8 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
             <>
           {owner && <OwnerCafeSections part="menu" name={c.name} page={owner.page} photos={owner.photos} files={owner.files} products={owner.products} />}
 
-          <CafeMenuManager cafeId={c.id} fallbackTitle={t("cafe.menu.h2")}>
-            <>
-            {/* an owned page that shows its menu doesn't also say we haven't seen one */}
-            {!(claimed && !!profile?.menu?.length && (c.via === "name" || c.via === "reported")) && (
-              <p className="text-sm text-ink-muted">
-                {c.via === "name" ? t("cafe.menu.name") : c.via === "reported" ? t("cafe.menu.reported") : c.via === "owner" ? t("cafe.menu.owner") : t("cafe.menu.web", { date: fmtDate(c.checked, lang) })}
-              </p>
-            )}
-            {/* a short menu is drawn as tiles, each with a small picture of the kind of drink; a long one stays a compact list */}
-            {profile?.menu && profile.menu.length > 0 && profile.menu.length <= 8 && (
-              <ul className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
-                {profile.menu.map((m) => (
-                  <li key={m.name} className="flex items-start gap-3.5 rounded-[10px] border border-line bg-paper p-3.5">
-                    <DrinkIcon name={m.name} />
-                    <div className="min-w-0 flex-1">
-                      <div className="flex items-baseline justify-between gap-4">
-                        <span className="font-semibold leading-snug text-ink">{m.name}</span>
-                        {(m.price ?? null) !== null && <span className="shrink-0 text-sm tabular-nums text-ink-muted">{m.price}</span>}
-                      </div>
-                      {m.note && <p className="mt-0.5 text-[0.85rem] leading-relaxed text-ink-muted">{m.note}</p>}
-                    </div>
-                  </li>
-                ))}
-              </ul>
-            )}
-            {profile?.menu && profile.menu.length > 8 && (
-              <ul className="mt-4 grid max-w-4xl grid-cols-1 gap-x-10 border-t border-line sm:grid-cols-2">
-                {/* a compact menu list: name and price on one line, the café's own note under it */}
-                {profile.menu.map((m) => (
-                  <li key={m.name} className="border-b border-line py-2.5">
-                    <div className="flex items-baseline justify-between gap-4">
-                      <span className="text-[0.95rem] font-semibold leading-snug text-ink">{m.name}</span>
-                      {(m.price ?? null) !== null && <span className="shrink-0 text-sm tabular-nums text-ink-muted">{m.price}</span>}
-                    </div>
-                    {m.note && <p className="mt-0.5 text-[0.8rem] leading-relaxed text-ink-muted">{m.note}</p>}
-                  </li>
-                ))}
-              </ul>
-            )}
-            {!(profile?.menu && profile.menu.length > 0) && c.ev.length > 0 && (<ul className="mt-4 flex flex-col gap-3">
-              {/* two pages of one site often carry the same words (its navigation); the same quote is shown once */}
-              {/* compared as shown: two different saved quotes can shorten to the same lines (seen on Japanese pages, 2026-12-04) */}
-              {evShown(c.ev).map((e) => (
-                <li key={e.u} className="max-w-2xl rounded-[10px] border border-line bg-paper-raised px-4 py-3">
-                  {(() => {
-                    // Short form: the item and its price when both can be read with certainty, else only the few words around "matcha".
-                    // (Menu text we could not shorten safely is shown as saved.)
-                    if (e.st !== 1 && saysNothing(e.s)) return null;
-                    const lines = e.st === 1 ? [] : menuLines(e.s);
-                    const bold = (q: string) =>
-                      q.split(/(\bmatchas?\b|\bmaccha\b|抹茶|まっちゃ|マッチャ|말차)/i).map((part, i) => (/^(matchas?|maccha|抹茶|まっちゃ|マッチャ|말차)$/i.test(part) ? <strong key={i}>{part}</strong> : part));
-                    if (e.st === 1)
-                      return e.s.map((q) => (
-                        <p key={q} className="text-sm text-ink leading-relaxed [&:not(:first-of-type)]:mt-2">
-                          {rich(t("cafe.menuItem", { item: "{item}" }), { item: <strong>{q}</strong> })}
-                        </p>
-                      ));
-                    if (lines.length === 0)
-                      return e.s.slice(0, 2).map((q) => (
-                        <p key={q} className="text-sm text-ink leading-relaxed [&:not(:first-of-type)]:mt-2">
-                          &ldquo;&hellip;{bold(q.replace(/<!--|-->/g, " ").replace(/\s+/g, " ").trim())}&hellip;&rdquo;
-                        </p>
-                      ));
-                    return (
-                      <ul className="flex flex-col gap-1.5">
-                        {lines.map((l) =>
-                          "name" in l ? (
-                            <li key={l.name} className="flex items-baseline justify-between gap-4 text-[0.95rem] text-ink">
-                              <span className="font-semibold">{l.name}</span>
-                              {/* a shared site's prices may belong to another location, so they are left off */}
-                              {l.price && c.shared <= 1 && <span className="tabular-nums text-ink-muted">{l.price}</span>}
-                            </li>
-                          ) : (
-                            <li key={l.excerpt} className="text-[0.95rem] leading-relaxed text-ink">
-                              &ldquo;&hellip;{bold(l.excerpt)}&hellip;&rdquo;
-                            </li>
-                          )
-                        )}
-                      </ul>
-                    );
-                  })()}
-                  <p className={`${e.st !== 1 && saysNothing(e.s) ? "" : "mt-1.5 "}text-xs text-ink-faint`}>
-                    {rich(t(e.k === "menu" ? "cafe.from.menu" : e.k === "home" ? "cafe.from.home" : "cafe.from.other", { link: "{link}" }), {
-                      link: (
-                        <a href={e.u} target="_blank" rel="noopener noreferrer" className={link}>
-                          {hostOf(e.u)}
-                        </a>
-                      ),
-                    })}
-                  </p>
-                </li>
-              ))}
-            </ul>)}
-            {c.shared > 1 && <p className="mt-3 text-xs text-ink-faint">{t("cafe.shared", { count: c.shared })}</p>}
-            {siteMenu && <SiteMenu m={siteMenu} t={t} host={hostOf(siteMenu.u)} date={fmtDate(siteMenu.d, lang)} />}
-            </>
-          </CafeMenuManager>
+          {!menuUnderHours && menuBox}
+          {menuUnderHours && fullMenu}
 
           {getCafeMatchaBrands(c.id).length > 0 && (
             <section aria-labelledby="cafe-matcha-used" className="mt-6 overflow-hidden rounded-md border-2 border-line bg-paper-raised shadow-sm">

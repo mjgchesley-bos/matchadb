@@ -49,6 +49,41 @@ const CHROME = /^(add|cart|menu|order|show|more|view|select|login|share|regular|
 
 export type MenuLine = { name: string; price?: string } | { excerpt: string };
 
+// The item itself, without its neighbours (owner 2026-12-10, Cafe 605: "16 oz matcha cappuccino 8 oz" was two menu lines run
+// together). Saved page text has no line breaks, so "matcha" is only widened with words that belong to a matcha item.
+const words = (s: string) => new Set(s.split(" "));
+const BEFORE = words("iced hot strawberry mango banana blueberry raspberry peach yuzu lychee cherry coconut vanilla oat almond honey lavender ube taro pandan pumpkin rose pistachio caramel white chocolate black sesame brown sugar maple cinnamon ceremonial organic japanese sea salt salted cream cloud dirty sparkling sweet cold foam té thé");
+const AFTER = words("latte lattes lemonade tea frappe frappé frappuccino smoothie shake milkshake tonic einspanner soda spritz boba bubble milk foam soft serve ice cream gelato affogato cake cheesecake roll cookie cookies cupcake muffin scone donut donuts doughnut croissant tiramisu mochi pudding parfait bun loaf crepe crepes crêpe float refresher slush fizz");
+// What follows is something sold in a shop, not a drink or a dish: keep the longer excerpt so it is not mistaken for one.
+const GOODS = words("powder kit set tin bag whisk bowl blend");
+const SIZE_OR_PRICE = /(?:\d{1,2}\s*[•\/|,-]\s*)*\d{1,3}\s?(?:fl\.?\s?)?(?:oz|ml)\b|(?:US)?[$€£]\s?\d{1,3}(?:[.,]\d{2})?|\d{1,2}(?:[.,]\d{2})?\s?€/gi;
+
+function itemNames(q: string): string[] {
+  const out: string[] = [];
+  const sizes = q.match(SIZE_OR_PRICE)?.length ?? 0;
+  // the first and last word of saved text may be cut in half (a first word with a capital letter is whole)
+  const inner = q.split(" ").slice(/^\p{Lu}/u.test(q) ? 0 : 1, -1).join(" ");
+  for (const part of inner.replace(SIZE_OR_PRICE, " | ").split(/[|•·,.;:!?()\[\]\/"“”+–—]| - /)) {
+    const w = part.split(" ").filter(Boolean);
+    const low = w.map((x) => x.toLowerCase().replace(/[^\p{L}]/gu, ""));
+    for (let i = 0; i < w.length; i++) {
+      if (low[i] !== "matcha" && low[i] !== "maccha") continue;
+      let a = i;
+      let b = i + 1;
+      while (a > 0 && i - a < 3 && BEFORE.has(low[a - 1])) a--;
+      while (b < w.length && b - i <= 3 && (AFTER.has(low[b]) || (low[b] === "cold" && low[b + 1] === "foam") || (low[b] === "green" && low[b + 1] === "tea"))) b++;
+      if (GOODS.has(low[b] ?? "")) continue;
+      // "matcha" alone counts as an item only inside a list of drinks with sizes or prices
+      if (b - a === 1 && sizes < 2) continue;
+      let name = w.slice(a, b).join(" ").replace(/^[^\p{L}]+|[^\p{L}]+$/gu, "");
+      if (name === name.toUpperCase()) name = name.toLowerCase();
+      out.push(name.charAt(0).toUpperCase() + name.slice(1));
+      i = b - 1;
+    }
+  }
+  return out;
+}
+
 // Quotes that say nothing (2026-12-04, first seen on Japanese pages): a shop's navigation gives lines like "…抹茶…" or
 // "…抹茶入り緑茶…" (a product category), which tell a visitor nothing about the menu. Two rules, both about what the line
 // is, never about the café: (1) a line that is only the word itself is not shown; (2) a quote that is a run of shop
@@ -105,6 +140,11 @@ function shorten(quotes: string[], max: number): { lines: MenuLine[]; dropped: b
       add(shorts, ex, { excerpt: ex });
       continue;
     }
+    const named = itemNames(q);
+    if (named.length) {
+      for (const name of named) add(items, name, { name });
+      continue;
+    }
     // drop the first and last word: the saved text is cut mid-word at both ends
     const w = q.split(" ").slice(1, -1);
     for (let i = 0; i < w.length; i++) {
@@ -118,5 +158,9 @@ function shorten(quotes: string[], max: number): { lines: MenuLine[]; dropped: b
       i = b; // one line per mention; skip past this window
     }
   }
-  return { lines: [...items, ...shorts].slice(0, max), dropped };
+  let lines = [...items, ...shorts];
+  // a bare "Matcha" says nothing once another line says more
+  const bare = (l: MenuLine) => "name" in l && l.name.toLowerCase() === "matcha" && !l.price;
+  if (lines.some((l) => !bare(l))) lines = lines.filter((l) => !bare(l));
+  return { lines: lines.slice(0, max), dropped };
 }
