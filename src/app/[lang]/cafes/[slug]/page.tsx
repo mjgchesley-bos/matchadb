@@ -22,7 +22,7 @@ import { getCafeProfile, getCafeExtras, isTakeHome } from "@/lib/cafe-profiles";
 import { jpHours, jpMenu, prefLabel, prefPath, type JpHours, type JpMenu } from "@/lib/jp-places";
 import { euHours, euMenu, LOCAL_LANG } from "@/lib/eu-pages";
 import { MiniMap } from "@/components/MiniMap";
-import { CafePhotoStrip } from "@/components/CafePhotoStrip";
+import { CafeHero, CafeSideMap } from "@/components/CafePhotoStrip";
 import { DrinkIcon } from "@/components/DrinkIcon";
 import { OwnerCafeSections } from "@/components/OwnerCafeSections";
 import { cafeHasOwner, getCafeSuppliers, getOwnerData, ownedPageFreshness } from "@/lib/cafe-owner-page-server";
@@ -216,6 +216,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   const cityEntry = c.city ? getPlaceIndex().cities.get(`${cc}/${citySlug(c.city, cc === "US" ? c.state : "")}`) : undefined;
   const cityHub = cityEntry && cityEntry.cafes.length >= MIN_CAFES_FOR_CITY_PAGE ? cityEntry : null;
   const siblings = chainSiblings(c);
+  const photoIds = [c.id, ...siblings.map((x) => x.id)];
   const profile = getCafeProfile(c.id);
   const owner = await getOwnerData(c.id);  // set when the verified owner has customised the page
   const claimed = !!owner || (await cafeHasOwner(c.id));  // an account already owns this café: no "claim" prompt
@@ -498,9 +499,8 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
         <p className="mt-3 rounded-[10px] border border-matcha bg-matcha-soft px-4 py-3 text-sm font-medium text-forest" role="status">{owner.page.announcement}</p>
       )}
       <header className="mt-6">
-        {!owner && c.id !== DEMO_CAFE_ID && <div className="mb-2 lg:hidden"><CafePhotoStrip ids={[c.id, ...siblings.map((x) => x.id)]} name={c.name} /></div>}
+        {!owner && c.id !== DEMO_CAFE_ID && <div className="mb-8"><CafeHero ids={photoIds} name={c.name} lat={c.lat} lng={c.lng} /></div>}
         {/* On a phone the order is: name and buttons, hours, then rating and story. On a wide screen the hours stand at the right. */}
-        {!owner && c.id !== DEMO_CAFE_ID && <div className="mb-8 hidden lg:block"><CafePhotoStrip ids={[c.id, ...siblings.map((x) => x.id)]} name={c.name} /></div>}
         <div className="flex flex-col gap-y-7 lg:grid lg:grid-cols-[minmax(0,1fr)_23rem] lg:items-start lg:gap-x-12">
           <div className="contents lg:block lg:min-w-0">
           <div className="order-1 min-w-0">
@@ -613,8 +613,10 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
           <div className="order-2 min-w-0">
             {/* on a phone the Directions button above already does this, so the address bar is kept for wide screens and cover-photo pages */}
             <div className="overflow-hidden border border-line bg-paper-raised">
-              <MiniMap lat={c.lat} lng={c.lng} label={`Map of ${c.name}`} />
-              <a href={directionsUrl(c)} target="_blank" rel="noopener noreferrer" className={`group flex items-center justify-between gap-3 px-4 py-3 text-sm transition-colors hover:bg-matcha-soft border-t border-line`}>
+              {owner || c.id === DEMO_CAFE_ID
+                ? <MiniMap lat={c.lat} lng={c.lng} label={`Map of ${c.name}`} />
+                : <CafeSideMap ids={photoIds} name={c.name} lat={c.lat} lng={c.lng} />}
+              <a href={directionsUrl(c)} target="_blank" rel="noopener noreferrer" className="group flex items-center justify-between gap-3 px-4 py-3 text-sm transition-colors hover:bg-matcha-soft">
                 <span className="min-w-0 truncate font-medium text-ink">{c.address || loc(c, lang)}</span>
                 <span className="shrink-0 font-medium text-matcha">{t("cafe.directions")} →</span>
               </a>
