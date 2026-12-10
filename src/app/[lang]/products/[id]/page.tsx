@@ -1,4 +1,4 @@
-import { ProductLead } from "@/components/PageLead";
+import { ProductHeader } from "@/components/PageLead";
 import type { Metadata } from "next";
 import { Fragment } from "react";
 import Image from "next/image";
@@ -446,13 +446,13 @@ export default async function ProductDetailPage({
         <span className="text-ink-faint truncate">{product.product_name}</span>
       </nav>
 
-      {/* Header: the picture first (left on a wide screen, top on a phone), then the name and actions. Never a made-up product photo. */}
-      <header className="mt-6 grid grid-cols-1 items-start gap-8 sm:grid-cols-[16rem_minmax(0,1fr)] lg:grid-cols-[24rem_minmax(0,1fr)] lg:gap-12">
-        <ProductLead id={String(product.id)} name={product.product_name} ownerPhoto={product.owner_photo}>
-          {logoPath
-            ? <BrandLogo brandName={product.brand_name} size={110} maxWidth={200} allowTallerThanSize plain />
-            : <span className="font-display text-3xl font-semibold text-forest">{product.brand_name}</span>}
-        </ProductLead>
+      {/* Header: a real photo leads when there is one, else the brand's logo above the name. Never a made-up product photo. */}
+      <ProductHeader
+        id={String(product.id)}
+        name={product.product_name}
+        ownerPhoto={product.owner_photo}
+        logo={logoPath ? <BrandLogo brandName={product.brand_name} size={56} maxWidth={240} allowTallerThanSize plain /> : undefined}
+      >
         <div>
           <p className={KICK}>
             <Link href={`/brands/${encodeURIComponent(product.brand_name)}`} className="hover:text-matcha transition-colors">
@@ -491,7 +491,7 @@ export default async function ProductDetailPage({
             </div>
           )}
         </div>
-      </header>
+      </ProductHeader>
 
       {product.not_found === 1 && (
         <div className="mt-6 rounded-[10px] border border-red-200 bg-red-50 p-4 text-sm text-red-900 dark:border-red-800 dark:bg-red-950/60 dark:text-red-100">

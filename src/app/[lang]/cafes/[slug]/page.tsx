@@ -499,6 +499,8 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
         <p className="mt-3 rounded-[10px] border border-matcha bg-matcha-soft px-4 py-3 text-sm font-medium text-forest" role="status">{owner.page.announcement}</p>
       )}
       <header className="mt-6">
+        {/* an owner's page without a cover photo opens on the map, never on bare text */}
+        {owner && !owner.page.cover_path && <div className="mb-8"><MiniMap lat={c.lat} lng={c.lng} label={`Map of ${c.name}`} hero /></div>}
         {!owner && c.id !== DEMO_CAFE_ID && <div className="mb-8"><CafeHero ids={photoIds} name={c.name} lat={c.lat} lng={c.lng} /></div>}
         {/* On a phone the order is: name and buttons, hours, then rating and story. On a wide screen the hours stand at the right. */}
         <div className="flex flex-col gap-y-7 lg:grid lg:grid-cols-[minmax(0,1fr)_23rem] lg:items-start lg:gap-x-12">
@@ -614,7 +616,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
             {/* on a phone the Directions button above already does this, so the address bar is kept for wide screens and cover-photo pages */}
             <div className="overflow-hidden border border-line bg-paper-raised">
               {owner || c.id === DEMO_CAFE_ID
-                ? <MiniMap lat={c.lat} lng={c.lng} label={`Map of ${c.name}`} />
+                ? (owner && !owner.page.cover_path ? null : <MiniMap lat={c.lat} lng={c.lng} label={`Map of ${c.name}`} />)
                 : <CafeSideMap ids={photoIds} name={c.name} lat={c.lat} lng={c.lng} />}
               <a href={directionsUrl(c)} target="_blank" rel="noopener noreferrer" className="group flex items-center justify-between gap-3 px-4 py-3 text-sm transition-colors hover:bg-matcha-soft">
                 <span className="min-w-0 truncate font-medium text-ink">{c.address || loc(c, lang)}</span>
