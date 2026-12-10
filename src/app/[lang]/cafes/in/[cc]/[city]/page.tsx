@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageUI";
+import { CityLead } from "@/components/PageLead";
 import Link from "@/i18n/Link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { MIN_CAFES_FOR_CITY_PAGE, OTHER_CHUNK, cityLabel, cityPath, cityRedirect, getPlaceIndex, otherCafes, otherPages } from "@/lib/cafe-places";
@@ -194,7 +195,7 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
       ]
     : [];
   return (
-    <main className="flex-1 max-w-6xl mx-auto w-full px-6 py-10">
+    <main className="cafe-look flex-1 max-w-6xl mx-auto w-full px-6 py-8">
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -217,19 +218,33 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
           ],
         }}
       />
-      <PageHero
-        eyebrow={t("pl.backCountry", { place: countryName(e.cc, lang) })}
-        title={t("pl.city.h1", { place })}
-        lede={<>{en
-          ? `${cafes.length} cafés in ${place} list matcha on their own menu or website${prices.length >= 3 ? `; where a price is shown, matcha items run about ${money(Math.min(...prices))}–${money(Math.max(...prices))}` : ""}. Each entry links to the café's page with its menu evidence, directions, and member ratings and reviews.`
-          : t("pl.city.desc", { n: cafes.length, place })}</>}
-        tiles={en ? ([
-          ["cafés with matcha", String(cafes.length)],
-          ...(specialists.length ? [["matcha specialists", String(specialists.length)] as [string, string]] : []),
-          ...(prices.length >= 3 ? [[`${thing} price`, `${money(Math.min(...prices))}–${money(Math.max(...prices))}`] as [string, string]] : []),
-          ...(withHours ? [["with hours listed", String(withHours)] as [string, string]] : []),
-        ] as [string, string][]) : undefined}
-      />
+      <nav aria-label={t("prod.crumb.aria")} className="mb-5 text-sm text-ink-muted">
+        <Link href={`/cafes/in/${cc.toLowerCase()}`} className="hover:text-matcha">{t("pl.backCountry", { place: countryName(e.cc, lang) })}</Link>
+      </nav>
+      <CityLead label={`Map of matcha cafés in ${place}`} spots={cafes.map((c) => ({ id: c.id, name: c.name, lat: c.lat, lng: c.lng }))} />
+      <header className="mt-8">
+        <h1 className="font-display text-4xl font-semibold leading-[1.02] text-ink text-balance sm:text-6xl">{t("pl.city.h1", { place })}</h1>
+        <p className="mt-4 max-w-3xl text-lg leading-relaxed text-ink-muted">
+          {en
+            ? `${cafes.length} cafés in ${place} list matcha on their own menu or website${prices.length >= 3 ? `; where a price is shown, matcha items run about ${money(Math.min(...prices))}–${money(Math.max(...prices))}` : ""}. Each entry links to the café's page with its menu evidence, directions, and member ratings and reviews.`
+            : t("pl.city.desc", { n: cafes.length, place })}
+        </p>
+        {en && (
+          <dl className="mt-6 flex flex-wrap gap-x-12 gap-y-4 border-t border-line pt-4">
+            {([
+              ["cafés with matcha", String(cafes.length)],
+              ...(specialists.length ? [["matcha specialists", String(specialists.length)]] : []),
+              ...(prices.length >= 3 ? [[`${thing} price`, `${money(Math.min(...prices))}–${money(Math.max(...prices))}`]] : []),
+              ...(withHours ? [["with hours listed", String(withHours)]] : []),
+            ] as [string, string][]).map(([k, v]) => (
+              <div key={k} className="flex flex-col-reverse">
+                <dt className="text-sm text-ink-muted">{k}</dt>
+                <dd className="font-display text-2xl font-semibold tabular-nums text-ink">{v}</dd>
+              </div>
+            ))}
+          </dl>
+        )}
+      </header>
       {en && picks.length > 0 && (
         <section className="mt-8 border-t border-line pt-7" aria-labelledby="picks">
           <h2 id="picks" className={KICK}>Best places for matcha in {label}</h2>

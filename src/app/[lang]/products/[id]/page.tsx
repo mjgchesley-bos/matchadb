@@ -1,4 +1,4 @@
-import { Photo } from "@/components/PhotoViewer";
+import { ProductLead } from "@/components/PageLead";
 import type { Metadata } from "next";
 import { Fragment } from "react";
 import Image from "next/image";
@@ -392,7 +392,7 @@ export default async function ProductDetailPage({
   const moreFromBrand = brandProducts.filter((p) => p.id !== product.id).slice(0, 3);
 
   return (
-    <main className="flex-1 max-w-6xl mx-auto w-full px-6 py-10">
+    <main className="cafe-look flex-1 max-w-6xl mx-auto w-full px-6 py-8">
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -446,16 +446,20 @@ export default async function ProductDetailPage({
         <span className="text-ink-faint truncate">{product.product_name}</span>
       </nav>
 
-      {/* Header: name and actions on the left; the brand's logo (or the seller's own photo) on the right.
-          Never a made-up product photo. */}
-      <header className="mt-6 grid grid-cols-1 items-start gap-8 md:grid-cols-[minmax(0,1fr)_13rem]">
+      {/* Header: the picture first (left on a wide screen, top on a phone), then the name and actions. Never a made-up product photo. */}
+      <header className="mt-6 grid grid-cols-1 items-start gap-8 sm:grid-cols-[16rem_minmax(0,1fr)] lg:grid-cols-[24rem_minmax(0,1fr)] lg:gap-12">
+        <ProductLead id={String(product.id)} name={product.product_name} ownerPhoto={product.owner_photo}>
+          {logoPath
+            ? <BrandLogo brandName={product.brand_name} size={110} maxWidth={200} allowTallerThanSize plain />
+            : <span className="font-display text-3xl font-semibold text-forest">{product.brand_name}</span>}
+        </ProductLead>
         <div>
           <p className={KICK}>
             <Link href={`/brands/${encodeURIComponent(product.brand_name)}`} className="hover:text-matcha transition-colors">
               {product.brand_name}
             </Link>
           </p>
-          <h1 className="mt-2.5 text-[2.2rem] font-semibold leading-[1.05] tracking-[-0.03em] text-ink text-balance sm:text-5xl">{product.product_name}</h1>
+          <h1 className="mt-2.5 font-display text-4xl font-semibold leading-[1.02] text-ink text-balance sm:text-6xl">{product.product_name}</h1>
           {factsLine && <p className="mt-3 max-w-[42em] text-lg leading-relaxed text-ink-muted">{factsLine}</p>}
           {(product.grade || product.region || product.cultivar || product.flavorTags.length > 0 || product.organic_certified === 1) && (
             <div className="mt-4 flex flex-wrap gap-1.5">
@@ -468,9 +472,9 @@ export default async function ProductDetailPage({
               {product.organic_certified === 1 && <span className="rounded-full bg-gold-soft px-3 py-1 text-xs font-medium text-gold">{t("prod.stat.organic")}</span>}
             </div>
           )}
-          <div className="mt-5 flex flex-wrap items-center gap-3">
+          <div className="cafe-actions mt-5 flex flex-wrap items-center gap-x-5 gap-y-3 border-y border-line py-3">
             {externalLink && (
-              <a href={externalLink.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-full bg-matcha px-6 py-2.5 text-sm font-medium text-paper transition-colors hover:bg-forest">
+              <a data-primary href={externalLink.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center rounded-full bg-matcha px-6 py-2.5 text-sm font-medium text-paper transition-colors hover:bg-forest">
                 {externalLink.amazon ? t("prod.link.amazon") : t("prod.link.view")} &rarr;
               </a>
             )}
@@ -486,15 +490,6 @@ export default async function ProductDetailPage({
               <p className="mt-1.5 text-xs text-ink-muted">{product.owner_seller ? t("prod.owner.noteSeller", { name: product.owner_seller }) : t("prod.owner.note")}</p>
             </div>
           )}
-        </div>
-        <div className="flex flex-col items-start gap-3 md:items-end">
-          {product.owner_photo && (
-            <figure className="w-full max-w-[13rem]">
-              <Photo index={0} photos={[{ src: product.owner_photo, alt: product.product_name }]} className="block w-full" imgClass="aspect-square w-full rounded-[10px] border border-line object-cover" />
-              <figcaption className="mt-1 text-xs text-ink-faint">{product.owner_seller ? t("prod.owner.photoSeller", { name: product.owner_seller }) : t("prod.owner.photo")}</figcaption>
-            </figure>
-          )}
-          {logoPath && <BrandLogo brandName={product.brand_name} size={product.owner_photo ? 64 : 112} maxWidth={208} allowTallerThanSize plain />}
         </div>
       </header>
 
