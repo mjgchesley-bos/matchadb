@@ -121,6 +121,7 @@ a, button, select, summary, label, input[type="checkbox"], input[type="radio"] {
   /* finger-sized targets, 40px = about 1cm (NN/g touch-target minimum): footer links, breadcrumb links, pill links and pill buttons */
   footer nav a, footer nav button, footer div > a { display: inline-flex; align-items: center; min-height: 2.5rem; }
   main nav[aria-label] a, main a.rounded-full, main button.rounded-full { min-height: 2.5rem; }
+  main nav[aria-label] > a:not([class*="flex"]):not([class*="block"]):not([class*="grid"]) { display: inline-flex; align-items: center; }
   main a.rounded-full, main button.rounded-full { display: inline-flex; align-items: center; }
   /* pressed feedback, since there is no hover on a touch screen */
   a:active, button:active { opacity: 0.72; }

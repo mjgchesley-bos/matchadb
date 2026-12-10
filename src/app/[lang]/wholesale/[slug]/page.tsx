@@ -122,14 +122,14 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
       )}
       <header className="mt-6 rounded-md border-2 border-matcha bg-gradient-to-br from-matcha-soft to-paper-raised p-5 shadow-sm sm:p-8">
         <p className="font-mono text-xs tracking-[0.2em] uppercase text-forest mb-2">{t("ws.slug.eyebrow")}</p>
-        <div className="flex items-center gap-4">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
           {owner?.page.logo_path ? (
             // eslint-disable-next-line @next/next/no-img-element -- supplier logo from storage
             <img src={cafeMediaUrl(owner.page.logo_path)} alt={`${s.name} logo`} width={72} height={72} className="h-16 w-16 shrink-0 rounded-md border border-line bg-paper object-contain p-1 sm:h-[72px] sm:w-[72px]" />
           ) : (
             <BrandLogo brandName={s.name} size={64} maxWidth={200} allowTallerThanSize />
           )}
-          <h1 className="font-display text-3xl sm:text-4xl font-semibold text-ink leading-tight text-balance">{s.name}</h1>
+          <h1 className="font-display text-3xl sm:text-4xl font-semibold text-ink leading-tight text-balance min-w-0 break-words">{s.name}</h1>
         </div>
         {owner?.page.tagline && <p className="mt-3 font-display text-lg text-forest">{owner.page.tagline}</p>}
         {hasOwner && <p className="mt-3"><span className="inline-flex items-center gap-1.5 rounded-full border border-matcha bg-matcha-soft px-3 py-0.5 text-xs font-medium text-forest">&#10003; Verified supplier account</span></p>}
