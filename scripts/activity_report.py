@@ -4,7 +4,7 @@
   python scripts/activity_report.py 2026-11-10   # that day
 
 Reads the same staff-only event stream as the /admin page (public.admin_events, service role), writes a Markdown report to
-G:/My Drive/Claude/matcha/reports/activity-YYYY-MM-DD.md and prints it. Needs SUPABASE_SECRET_KEY in the repo's .env.local
+C:/Users/mjgch/claude-notes/matcha/reports/activity-YYYY-MM-DD.md and prints it. Needs SUPABASE_SECRET_KEY in the repo's .env.local
 (never printed). Member emails are not included, only usernames.
 """
 import collections, datetime as dt, glob, json, os, re, sqlite3, sys, urllib.request
@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parent.parent
-OUT_DIR = Path("G:/My Drive/Claude/matcha/reports")
+OUT_DIR = Path("C:/Users/mjgch/claude-notes/matcha/reports")
 URL = "https://gropvtwigbddfikcujhz.supabase.co"
 SITE = "https://www.matchadb.com"
 
