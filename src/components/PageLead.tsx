@@ -85,10 +85,30 @@ export function CityLead({ spots, label }: { spots: Spot[]; label: string }) {
 
 // A product's header. With a photo (the seller's, else a member's) the picture leads in its own column; without one the brand's
 // logo sits straight on the page above the name, with no empty box around it. Never a made-up or borrowed picture.
-export function ProductHeader({ id, name, ownerPhoto, logo, children }: { id: string; name: string; ownerPhoto?: string | null; logo?: ReactNode; children: ReactNode }) {
+export function ProductHeader({ id, name, ownerPhoto, logo, art, children }: { id: string; name: string; ownerPhoto?: string | null; logo?: ReactNode; art?: ReactNode; children: ReactNode }) {
   const shots = useMemberPhotos("product", [id]);
   const view = [...(ownerPhoto ? [{ src: ownerPhoto, alt: name }] : []), ...(shots ?? []).map((x) => ({ src: commentPhotoUrl(x.path), alt: `Member photo of ${name}` }))];
   const addFirst = !ownerPhoto && shots?.length === 0;
+  const addButton = addFirst && (
+    <button type="button" onClick={() => writeBox("product")} className="border border-line-strong bg-paper-raised px-4 py-2 text-sm font-medium text-forest hover:bg-matcha-soft">
+      + Add the first photo
+    </button>
+  );
+  // No photo, but a drawn package: the words on the left, the drawing on the right (under them on a phone).
+  if (!view.length && art) {
+    return (
+      <header className="mt-6 grid grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,1fr)_28rem] lg:gap-12">
+        <div className="min-w-0">
+          <div className="mb-6 flex min-h-16 flex-wrap items-center justify-between gap-4 border-b border-line pb-5">
+            {logo ?? <span />}
+            {addButton}
+          </div>
+          {children}
+        </div>
+        <div className="mx-auto w-full max-w-md lg:max-w-none">{art}</div>
+      </header>
+    );
+  }
   return (
     <header className={`mt-6 ${view.length ? "grid grid-cols-1 items-start gap-8 sm:grid-cols-[16rem_minmax(0,1fr)] lg:grid-cols-[24rem_minmax(0,1fr)] lg:gap-12" : ""}`}>
       {view.length ? (

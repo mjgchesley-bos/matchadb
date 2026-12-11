@@ -1,4 +1,6 @@
 import { ProductHeader } from "@/components/PageLead";
+import { ProductPackage } from "@/components/ProductPackage";
+import { packageOptions } from "@/lib/package-options";
 import type { Metadata } from "next";
 import { Fragment } from "react";
 import Image from "next/image";
@@ -391,6 +393,13 @@ export default async function ProductDetailPage({
   ]);
   const moreFromBrand = brandProducts.filter((p) => p.id !== product.id).slice(0, 3);
 
+  // the drawn package: sizes as the seller lists them, with the price in the seller's own currency
+  const money = (n: number, currency: string) => new Intl.NumberFormat("en-US", { style: "currency", currency, minimumFractionDigits: Number.isInteger(n) ? 0 : 2 }).format(n);
+  const sizes = packageOptions(product.priceVariants, product.disclosed || {}, product.price_size_grams).map((o) => ({
+    ...o,
+    price: o.native != null && o.currency && product.price_link_only !== 1 ? `${money(o.native, o.currency)}${o.currency !== "USD" && o.usd ? ` (~$${o.usd.toFixed(2)})` : ""}` : null,
+  }));
+
   return (
     <main className="cafe-look flex-1 max-w-6xl mx-auto w-full px-6 py-8">
       <JsonLd
@@ -446,11 +455,25 @@ export default async function ProductDetailPage({
         <span className="text-ink-faint truncate">{product.product_name}</span>
       </nav>
 
-      {/* Header: a real photo leads when there is one, else the brand's logo above the name. Never a made-up product photo. */}
+      {/* Header: a real photo leads when there is one, else a drawing of a package, captioned as a drawing. Never a made-up product photo. */}
       <ProductHeader
         id={String(product.id)}
         name={product.product_name}
         ownerPhoto={product.owner_photo}
+        art={
+          <ProductPackage
+            key={product.id}
+            brand={product.brand_name}
+            name={product.product_name}
+            grade={product.grade ? gradeLabel(product.grade, tv) : null}
+            options={sizes}
+            flavors={product.flavorTags.map((f) => ({ key: f, label: tv("flavor", f) }))}
+            words={{
+              sizes: t("prod.art.sizes"), tin: t("prod.art.tin"), bag: t("prod.art.bag"), box: t("prod.art.box"), note: t("prod.art.note"), noPrice: t("prod.price.onPage"),
+              source: externalLink && sizes.length ? t("prod.art.source", { host: externalLink.hostname }) : null,
+            }}
+          />
+        }
         logo={logoPath ? <BrandLogo brandName={product.brand_name} size={56} maxWidth={240} allowTallerThanSize plain /> : undefined}
       >
         <div>
@@ -490,6 +513,29 @@ export default async function ProductDetailPage({
               <p className="mt-1.5 text-xs text-ink-muted">{product.owner_seller ? t("prod.owner.noteSeller", { name: product.owner_seller }) : t("prod.owner.note")}</p>
             </div>
           )}
+          <section aria-labelledby="facts-h" className="mt-7">
+            <h2 id="facts-h" className={KICK}>{t("prod.sec.facts")}</h2>
+            <dl className="mt-3">
+              {facts.map((r) => (
+                <div key={r.label} className="grid grid-cols-[38%_1fr] gap-3 border-t border-line py-2.5 text-[0.95rem] first:border-t-0">
+                  <dt className="pt-0.5 text-[0.7rem] font-semibold uppercase tracking-[0.1em] text-ink-faint">{r.label}</dt>
+                  <dd className="min-w-0 break-words text-ink">
+                    {r.href && r.external ? (
+                      <a href={r.href} target="_blank" rel="noopener noreferrer" className="text-matcha underline decoration-line-strong underline-offset-2 hover:text-forest">
+                        {r.value} &#8599;
+                      </a>
+                    ) : r.href ? (
+                      <Link href={r.href} className="text-matcha underline decoration-line-strong underline-offset-2 hover:text-forest">
+                        {r.value}
+                      </Link>
+                    ) : (
+                      r.value
+                    )}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </section>
         </div>
       </ProductHeader>
 
@@ -500,30 +546,7 @@ export default async function ProductDetailPage({
       )}
 
       {/* The band: what it is, how it tastes, what it costs. The taste column appears only when the brand describes the taste. */}
-      <div className={`mt-8 grid grid-cols-1 gap-x-10 gap-y-8 border-t border-line pt-7 ${hasTaste ? "md:grid-cols-3" : "md:grid-cols-2"}`}>
-        <section aria-labelledby="facts-h">
-          <h2 id="facts-h" className={KICK}>{t("prod.sec.facts")}</h2>
-          <dl className="mt-3">
-            {facts.map((r) => (
-              <div key={r.label} className="grid grid-cols-[38%_1fr] gap-3 border-t border-line py-2.5 text-[0.95rem] first:border-t-0">
-                <dt className="pt-0.5 text-[0.7rem] font-semibold uppercase tracking-[0.1em] text-ink-faint">{r.label}</dt>
-                <dd className="min-w-0 break-words text-ink">
-                  {r.href && r.external ? (
-                    <a href={r.href} target="_blank" rel="noopener noreferrer" className="text-matcha underline decoration-line-strong underline-offset-2 hover:text-forest">
-                      {r.value} &#8599;
-                    </a>
-                  ) : r.href ? (
-                    <Link href={r.href} className="text-matcha underline decoration-line-strong underline-offset-2 hover:text-forest">
-                      {r.value}
-                    </Link>
-                  ) : (
-                    r.value
-                  )}
-                </dd>
-              </div>
-            ))}
-          </dl>
-        </section>
+      <div className={`mt-8 grid grid-cols-1 gap-x-10 gap-y-8 border-t border-line pt-7 ${hasTaste ? "md:grid-cols-2" : ""}`}>
         {hasTaste && taste && (
           <section aria-labelledby="tasting-h">
             <h2 id="tasting-h" className={KICK}>{t("prod.sec.tasting")}</h2>
