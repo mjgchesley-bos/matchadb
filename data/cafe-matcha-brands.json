@@ -769,13 +769,12 @@
  "izumimatcha.com": [
   {
    "brand": "Marukyu Koyamaen",
-   "quote": "One of the Top Sellers. A first-rate drink crafted from award winning Marukyu Koyamaen matcha, pure wildflower honey, fresh whole milk. Contains caffeine. Strawberry…",
+   "quote": "award winning Marukyu Koyamaen matcha",
    "page": "https://izumimatcha.com/drinks-recipes/",
    "product": null,
    "cafes": [
     "f048ca9a41",
-    "478548cc8d",
-    "fsq696eb27"
+    "478548cc8d"
    ]
   }
  ],
@@ -1358,6 +1357,178 @@
    "product": null,
    "cafes": [
     "cd1b87beed"
+   ]
+  }
+ ],
+ "isshikimatcha.com": [
+  {
+   "brand": "Isshiki Matcha",
+   "quote": "It’s the everyday bowl our café is built on.",
+   "page": "https://isshikimatcha.com/products/yabukita",
+   "product": 1226,
+   "cafes": [
+    "5fb374c9d6",
+    "e4f89b1ff7",
+    "edc6cd6b3e"
+   ],
+   "name": "Yabukita"
+  },
+  {
+   "brand": "Isshiki Matcha",
+   "quote": "Premium Single Cultivar (Samidori) $8.50",
+   "page": "https://isshikimatcha.com/pages/cafe-menu",
+   "product": 1227,
+   "cafes": [
+    "5fb374c9d6",
+    "e4f89b1ff7",
+    "edc6cd6b3e"
+   ],
+   "name": "Samidori"
+  }
+ ],
+ "matchamate.com.au": [
+  {
+   "brand": "Matcha Mate",
+   "quote": "On the Matcha Mate 100 menu: Hikari.",
+   "page": "https://matchamate.com.au/pages/matcha-mate-100-menu",
+   "product": 1217,
+   "cafes": [
+    "fsq695c75a"
+   ],
+   "name": "Hikari"
+  },
+  {
+   "brand": "Matcha Mate",
+   "quote": "On the Matcha Mate 100 menu: Nanako.",
+   "page": "https://matchamate.com.au/pages/matcha-mate-100-menu",
+   "product": 1218,
+   "cafes": [
+    "fsq695c75a"
+   ],
+   "name": "Nanako"
+  },
+  {
+   "brand": "Matcha Mate",
+   "quote": "On the Matcha Mate 100 menu: Osu.",
+   "page": "https://matchamate.com.au/pages/matcha-mate-100-menu",
+   "product": 1219,
+   "cafes": [
+    "fsq695c75a"
+   ],
+   "name": "Osu"
+  },
+  {
+   "brand": "Matcha Mate",
+   "quote": "On the Matcha Mate 100 menu: Asa.",
+   "page": "https://matchamate.com.au/pages/matcha-mate-100-menu",
+   "product": 1220,
+   "cafes": [
+    "fsq695c75a"
+   ],
+   "name": "Asa"
+  },
+  {
+   "brand": "Matcha Mate",
+   "quote": "On the Matcha Mate 100 menu: Goku.",
+   "page": "https://matchamate.com.au/pages/matcha-mate-100-menu",
+   "product": 1221,
+   "cafes": [
+    "fsq695c75a"
+   ],
+   "name": "Goku"
+  },
+  {
+   "brand": "Matcha Mate",
+   "quote": "On the Matcha Mate 100 menu: Hoshi.",
+   "page": "https://matchamate.com.au/pages/matcha-mate-100-menu",
+   "product": 1222,
+   "cafes": [
+    "fsq695c75a"
+   ],
+   "name": "Hoshi"
+  },
+  {
+   "brand": "Matcha Mate",
+   "quote": "On the Matcha Mate 100 menu: Minami.",
+   "page": "https://matchamate.com.au/pages/matcha-mate-100-menu",
+   "product": 1223,
+   "cafes": [
+    "fsq695c75a"
+   ],
+   "name": "Minami"
+  },
+  {
+   "brand": "Matcha Mate",
+   "quote": "On the Matcha Mate 100 menu: Super Dark Roast.",
+   "page": "https://matchamate.com.au/pages/matcha-mate-100-menu",
+   "product": 1225,
+   "cafes": [
+    "fsq695c75a"
+   ],
+   "name": "Super Dark Roast Hojicha"
+  },
+  {
+   "brand": "Matcha Mate",
+   "quote": "This is the exact blend we use at our Matcha Mate 100 store for our signature desserts, from creamy ice cream to rich cheesecakes.",
+   "page": "https://matchamate.com.au/products/maru",
+   "product": 1224,
+   "cafes": [
+    "fsq695c75a"
+   ],
+   "name": "Maru"
+  }
+ ],
+ "jenki.co.uk": [
+  {
+   "brand": "Jenki",
+   "name": "Uji Matcha",
+   "quote": "This is the same matcha served across JENKI Matcha Bars.",
+   "page": "https://jenki.co.uk/products/uji-matcha",
+   "product": 1230,
+   "cafes": [
+    "fsq68d2216",
+    "fsq692873f",
+    "eee7ac12c0",
+    "983df8fd6b",
+    "eb9680065b",
+    "fsq610e941",
+    "fsq6ab12f1",
+    "5ee38d7bc0",
+    "5d31cd1061"
+   ]
+  }
+ ],
+ "teamaster.la": [
+  {
+   "brand": "Hoshino Seichaen",
+   "name": "Mokuren",
+   "quote": "Mokuren is one of the matchas we use for both iced and hot lattes at our Tea Master Matcha Café and Green Tea Shop in Los Angeles.",
+   "page": "https://teamaster.la/products/deluxe-culinary-matcha-powder",
+   "product": 1233,
+   "cafes": [
+    "fsq5a54e61"
+   ]
+  },
+  {
+   "brand": "Hoshino Seichaen",
+   "name": "Yamabuki",
+   "quote": "At our café, we especially like it with oat milk and use it in our own lattes and smoothies.",
+   "page": "https://teamaster.la/products/culinary-matcha-powder",
+   "product": 1234,
+   "cafes": [
+    "fsq5a54e61"
+   ]
+  }
+ ],
+ "matchasome.com": [
+  {
+   "brand": "Matchasome",
+   "name": "Ceremonial Berlin Blend",
+   "quote": "This is also where our stone mill lives — fresh ceremonial-grade Uji matcha, ground daily.",
+   "page": "https://matchasome.com/pages/cafe",
+   "product": 1243,
+   "cafes": [
+    "1cc794c3ea"
    ]
   }
  ]

@@ -401,10 +401,10 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               </div>
               <ul className="grid gap-3 p-5 sm:p-7">
                 {getCafeMatchaBrands(c.id).map((m) => (
-                  <li key={m.brand} className="rounded-md border-2 border-line bg-paper px-4 py-3">
+                  <li key={`${m.brand}-${m.product ?? ""}`} className="rounded-md border-2 border-line bg-paper px-4 py-3">
                     <p className="font-display text-lg font-semibold text-ink">
                       <Link href={`/brands/${encodeURIComponent(m.brand)}`} className="text-matcha underline hover:text-forest">{m.brand}</Link>
-                      {m.product && <> &middot; <Link href={`/products/${m.product}`} className="text-matcha underline hover:text-forest">see the matcha</Link></>}
+                      {m.product && <> &middot; <Link href={`/products/${m.product}`} className="text-matcha underline hover:text-forest">{m.name ?? "see the matcha"}</Link></>}
                     </p>
                     <p className="mt-1 text-sm text-ink-muted">&ldquo;{m.quote}&rdquo;</p>
                     <p className="mt-1 text-xs text-ink-muted">Source: <a href={m.page} target="_blank" rel="nofollow noopener noreferrer" className="underline hover:text-forest">their website ↗</a>{m.locations > 1 ? ` · their site covers ${m.locations} locations` : ""}</p>

@@ -436,10 +436,12 @@
   },
   "fsq680f450": {
    "set": {
-    "url": "https://www.matchasome.com/"
+    "name": "Matchasome Maybachufer",
+    "address": "Maybachufer 21",
+    "zip": "12047"
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "Matchasome's own café page lists its second café at Maybachufer 21, 12047 Berlin (opened April 2025); verified 2026-12-11.",
+   "at": "2026-12-11"
   },
   "fsq6a49710": {
    "set": {
@@ -2978,6 +2980,20 @@
    },
    "why": "pin was about 4 km from The Glen, 235 Springvale Rd; moved to the shopping centre",
    "at": "2026-12-08"
+  },
+  "5fb374c9d6": {
+   "set": {
+    "name": "Isshiki Nolita"
+   },
+   "why": "Isshiki's own locations page calls the 183 Grand St café Nolita; 'Salud' was a stray name. Verified 2026-12-11.",
+   "at": "2026-12-11"
+  },
+  "1cc794c3ea": {
+   "set": {
+    "name": "Matchasome Torstraße"
+   },
+   "why": "Matchasome's own café page names its Torstraße 68 café; verified 2026-12-11.",
+   "at": "2026-12-11"
   }
  }
 }

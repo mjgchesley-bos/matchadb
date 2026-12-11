@@ -9896,5 +9896,404 @@
     "evidence": "https://specialtycoffeebymocca.be/",
     "note": "Specialty coffee and tea shop; matcha to take home (checked by the site owner).",
     "checked": "2026-11-19"
+  },
+  {
+    "id": "blue-anchor-jersey-city-nj",
+    "name": "Blue Anchor",
+    "kind": "retailer",
+    "address": "166 River Drive",
+    "city": "Jersey City",
+    "state": "NJ",
+    "zip": "07310",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 40.729876,
+    "lng": -74.031919
+  },
+  {
+    "id": "branch-membership-park-terrace-hotel-new-york-ny",
+    "name": "Branch Membership (Park Terrace Hotel)",
+    "kind": "retailer",
+    "address": "18 W 40th St",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10018",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 40.752553,
+    "lng": -73.982908
+  },
+  {
+    "id": "cafe-square-one-philadelphia-pa",
+    "name": "Cafe Square One",
+    "kind": "retailer",
+    "address": "3900 Chestnut St",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "19104",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 39.955009,
+    "lng": -75.200538
+  },
+  {
+    "id": "cheongsu-nj-fort-lee-nj",
+    "name": "Cheongsu NJ",
+    "kind": "retailer",
+    "address": "1644 Parker Ave",
+    "city": "Fort Lee",
+    "state": "NJ",
+    "zip": "07024",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 40.850025,
+    "lng": -73.967656
+  },
+  {
+    "id": "ehp-resort-and-marina-east-hampton-ny",
+    "name": "EHP Resort & Marina",
+    "kind": "retailer",
+    "address": "295 Three Mile Harbor Hog Creek Rd",
+    "city": "East Hampton",
+    "state": "NY",
+    "zip": "11937",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 41.020099,
+    "lng": -72.180131
+  },
+  {
+    "id": "from-cafe-new-york-ny",
+    "name": "FROM Cafe",
+    "kind": "retailer",
+    "address": "109 W 25th St",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10001",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 40.744522,
+    "lng": -73.992386
+  },
+  {
+    "id": "greenology-new-canaan-ct",
+    "name": "Greenology",
+    "kind": "retailer",
+    "address": "96 Main St",
+    "city": "New Canaan",
+    "state": "CT",
+    "zip": "06840",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 41.147918,
+    "lng": -73.49224
+  },
+  {
+    "id": "greenology-westport-westport-ct",
+    "name": "Greenology Westport",
+    "kind": "retailer",
+    "address": "833 Post Rd E Unit 2",
+    "city": "Westport",
+    "state": "CT",
+    "zip": "06880",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 41.138189,
+    "lng": -73.336861
+  },
+  {
+    "id": "griddle-and-rice-philadelphia-pa",
+    "name": "Griddle & Rice",
+    "kind": "retailer",
+    "address": "2151 S 22nd St",
+    "city": "Philadelphia",
+    "state": "PA",
+    "zip": "19145",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 39.924925,
+    "lng": -75.182782
+  },
+  {
+    "id": "la-serra-gardens-totowa-nj",
+    "name": "La Serra Gardens",
+    "kind": "retailer",
+    "address": "813 Union Blvd",
+    "city": "Totowa",
+    "state": "NJ",
+    "zip": "07512",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 40.88533,
+    "lng": -74.232714
+  },
+  {
+    "id": "le-petit-village-new-york-ny",
+    "name": "Le Petit Village",
+    "kind": "retailer",
+    "address": "173 7th Ave S",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10014",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 40.735988,
+    "lng": -74.001228
+  },
+  {
+    "id": "myrtle-wombat-brooklyn-ny",
+    "name": "Myrtle Wombat",
+    "kind": "retailer",
+    "address": "581 Myrtle Ave",
+    "city": "Brooklyn",
+    "state": "NY",
+    "zip": "11205",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 40.694154,
+    "lng": -73.960888
+  },
+  {
+    "id": "new-territories-ice-cream-fair-lawn-nj",
+    "name": "New Territories Ice Cream",
+    "kind": "retailer",
+    "address": "13-24 River Rd",
+    "city": "Fair Lawn",
+    "state": "NJ",
+    "zip": "07410",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 40.934417,
+    "lng": -74.133569
+  },
+  {
+    "id": "pairing-cafe-brooklyn-ny",
+    "name": "Pairing Cafe",
+    "kind": "retailer",
+    "address": "67 Driggs Ave",
+    "city": "Brooklyn",
+    "state": "NY",
+    "zip": "11223",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 40.72325,
+    "lng": -73.941562
+  },
+  {
+    "id": "sato-soothr-long-island-city-ny",
+    "name": "Sato Soothr",
+    "kind": "retailer",
+    "address": "25-20 43rd Ave Soothr LIC",
+    "city": "Long Island City",
+    "state": "NY",
+    "zip": "11101",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 40.748308,
+    "lng": -73.942054
+  },
+  {
+    "id": "still-life-brooklyn-ny",
+    "name": "Still Life",
+    "kind": "retailer",
+    "address": "573 Sackett St",
+    "city": "Brooklyn",
+    "state": "NY",
+    "zip": "11217",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 40.67933,
+    "lng": -73.985334
+  },
+  {
+    "id": "the-orange-tabby-cafe-san-jose-ca",
+    "name": "The Orange Tabby Cafe",
+    "kind": "retailer",
+    "address": "1344 Ridder Park Dr Joyheart Cafe",
+    "city": "San Jose",
+    "state": "CA",
+    "zip": "95131",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 37.38768,
+    "lng": -121.90012
+  },
+  {
+    "id": "yono-hudson-yards-new-york-ny",
+    "name": "Yono Hudson Yards",
+    "kind": "retailer",
+    "address": "20 Hudson Yards Level 4",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10001",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 40.753165,
+    "lng": -74.000435
+  },
+  {
+    "id": "zen-kitchen-brooklyn-ny",
+    "name": "Zen Kitchen",
+    "kind": "retailer",
+    "address": "1736 Shore Parkway",
+    "city": "Brooklyn",
+    "state": "NY",
+    "zip": "11214",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 40.59314,
+    "lng": -73.99737
+  },
+  {
+    "id": "chief-clubhouse-new-york-ny",
+    "name": "Chief Clubhouse",
+    "kind": "retailer",
+    "address": "13 E 19th St",
+    "city": "New York",
+    "state": "NY",
+    "zip": "10003",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 40.738809,
+    "lng": -73.990424
+  },
+  {
+    "id": "zc-tea-house-columbus-oh",
+    "name": "ZC Tea House",
+    "kind": "retailer",
+    "address": "982 N High St",
+    "city": "Columbus",
+    "state": "OH",
+    "zip": "43201",
+    "listedBy": "Isshiki Matcha",
+    "brands": [
+      {
+        "name": "Isshiki Matcha",
+        "evidence": "https://isshikimatcha.com/pages/locations"
+      }
+    ],
+    "checked": "2026-12-11",
+    "lat": 39.982307,
+    "lng": -83.004238
   }
 ]

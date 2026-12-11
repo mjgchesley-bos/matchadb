@@ -10,7 +10,7 @@
 // sources below read. Pages with other widgets go through scripts/import-brand-locators-json.mjs
 // style inputs (see the `extra` file argument).
 //
-// Usage: node scripts/import-brand-locators.mjs [--dry] [extra.json]
+// Usage: node scripts/import-brand-locators.mjs [--dry] [--only=Brand] [extra.json]
 //   extra.json: [{ brand, evidence, places: [{ name, address, city, state, zip, lat, lng, url?, kind, note? }] }]
 import fs from "node:fs";
 import path from "node:path";
@@ -36,6 +36,13 @@ const STOCKIST = [
     tag: "map_7q5erznq",
     evidence: "https://maeda-en.com/pages/where-to-find",
     classify: (f) => (f.has("Tea") ? "retailer" : null),
+  },
+  {
+    brand: "Isshiki Matcha",
+    tag: "map_7q5pe4n3",
+    evidence: "https://isshikimatcha.com/pages/locations",
+    // Its own NYC cafés are on the café map already; every other place on the finder carries Isshiki matcha (the finder says "a shop near you that carries Isshiki Matcha").
+    classify: (f, name) => (/^isshiki\b/i.test(name || "") ? null : "retailer"),
   },
   {
     brand: "Nami Matcha",
@@ -140,14 +147,15 @@ function add(brand, evidence, p, kind, note) {
   stats[brand].added++;
 }
 
-for (const src of process.argv.includes("--skip-stockist") ? [] : STOCKIST) {
+const onlyBrand = (process.argv.find((a) => a.startsWith("--only=")) ?? "").slice(7);
+for (const src of process.argv.includes("--skip-stockist") ? [] : STOCKIST.filter((s) => !onlyBrand || s.brand === onlyBrand)) {
   stats[src.brand] = { raw: 0, added: 0, merged: 0, dupe: 0, skipped: 0 };
   const res = await fetch(`https://stockist.co/api/v1/${src.tag}/locations/all`);
   const list = await res.json();
   stats[src.brand].raw = list.length;
   for (const l of list) {
     const f = new Set((l.filters ?? []).map((x) => x.name));
-    const kind = src.classify(f);
+    const kind = src.classify(f, l.name);
     let p = null;
     if (l.address_line_1 && l.city && l.state && l.postal_code) {
       p = { address: [l.address_line_1, l.address_line_2].filter(Boolean).join(" ").trim(), city: l.city.trim(), state: stateCode(l.state), zip: String(l.postal_code).trim().slice(0, 5) };

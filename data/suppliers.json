@@ -6462,5 +6462,65 @@
       }
     ],
     "verified": "2026-12-03"
+  },
+  {
+    "slug": "matcha-matcha-matsu",
+    "name": "Matcha Matcha / MATSU Tea Roastery",
+    "website": "https://matchamatcha.net",
+    "url": "https://matchamatcha.net/pages/wholesale",
+    "brands": [
+      "Matcha Matcha"
+    ],
+    "tags": [
+      "cafe"
+    ],
+    "how": [],
+    "summary": "Supplies Japanese matcha and other teas wholesale to cafés and businesses under its MATSU Tea Roastery brand; the wholesale side of Grow Green Tea Company in Sydney.",
+    "facts": [
+      "Says it has 1000+ wholesale partners across Australia and worldwide (its FAQ says over 500 cafés)",
+      "Names Edition Roasters, Hareruya Pantry, Haven Coffee, Stitch Coffee and Tori's as customers",
+      "Also offers sencha, hojicha, black sesame and purple potato powders for desserts and drinks",
+      "Works with tea farmers across Japan; the founding family has farmed green tea in Shizuoka for over a century"
+    ],
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://matchamatcha.net/pages/wholesale"
+      },
+      {
+        "label": "FAQ",
+        "url": "https://matchamatcha.net/pages/faq"
+      }
+    ],
+    "verified": "2026-12-11"
+  },
+  {
+    "slug": "matchasome",
+    "name": "Matchasome",
+    "website": "https://matchasome.com",
+    "url": "https://matchasome.com/pages/wholesale",
+    "brands": [
+      "Matchasome"
+    ],
+    "tags": [
+      "cafe"
+    ],
+    "how": [
+      "form"
+    ],
+    "summary": "Berlin matcha brand that supplies cafés with organic ceremonial matcha from Japan.",
+    "facts": [
+      "Says its ceremonial matcha comes from Uji, Yame and other top-growing regions in Japan, sourced directly, lab-tested and freshly milled",
+      "Applications go through a form on its wholesale page",
+      "No minimum order; shipping is free on orders of €200 or more",
+      "Lists the partner cafés across Europe that serve its matcha"
+    ],
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://matchasome.com/pages/wholesale"
+      }
+    ],
+    "verified": "2026-12-11"
   }
 ]

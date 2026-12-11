@@ -490,6 +490,172 @@
         "price": "£40",
         "url": "https://www.jenki.co.uk/products/hojicha-starter-set"
       }
+    ],
+    "about": "Jenki was founded by Claudia and Otto Boyer in 2020 after they found good matcha surprisingly hard to find in London. They travelled to Japan to spend time with growers and producers, then built a brand around its own matcha and a growing group of matcha bars across London.",
+    "matcha": "Jenki says all its matcha and hojicha for the bars is sourced from Japan and freshly whisked to order. Its house matcha, Uji Matcha, is first harvest from the foothills of Uji, Kyoto, ceremonial grade, and Jenki says it is the same matcha served across its bars. It also sells Saekari, a single-cultivar first-harvest matcha from Yame, Fukuoka, and a hojicha from Yame. The menu does not say which of these goes into which drink.",
+    "menu": [
+      {
+        "name": "Matchacano",
+        "price": "£4",
+        "note": "House Classics. Matcha shot."
+      },
+      {
+        "name": "Flat Green",
+        "price": "£4.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Matcha Latte",
+        "price": "£5",
+        "note": "House Classics. Matcha and milk (oat, almond, coconut or dairy), iced or hot."
+      },
+      {
+        "name": "Chai Matcha Latte",
+        "price": "£6",
+        "note": "House Classics."
+      },
+      {
+        "name": "Hojicha Latte",
+        "price": "£4.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Chai Hojicha Latte",
+        "price": "£5.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Vanilla + Sea Salt Matcha/Hojicha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Jenki London Fog Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Lavender + CBD Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Rose + Collagen Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "White Chocolate Orange + Citrus Cold Foam",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Spiced Brown Sugar + Cinnamon Cold Foam",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Banana + Cinnamon Cold Foam + Pecan Crunch",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Greens + Matcha smoothie",
+        "price": "£8.50",
+        "note": "Banana, spinach, pineapple, mango, matcha, coconut milk."
+      },
+      {
+        "name": "Matcha Cinnamon Bun",
+        "price": "£4"
+      },
+      {
+        "name": "Hojicha Chocolate & Sea Salt Brownie",
+        "price": "£3.90"
+      },
+      {
+        "name": "Matcha & Chocolate Banana Bread",
+        "price": "£3.95"
+      },
+      {
+        "name": "Matcha & Coconut Protein Balls",
+        "price": "£2.80"
+      },
+      {
+        "name": "Matcha & White Chocolate Orange Blondie",
+        "price": "£3.95"
+      },
+      {
+        "name": "White Chocolate & Raspberry Matcha Cookie",
+        "price": "£3.95"
+      },
+      {
+        "name": "Add-ons",
+        "note": "Extra rich matcha (a stronger serve of the house matcha) +£1.50, cold foam +£1.50, functional (CBD 10 mg, collagen, protein) +£2, flavours (vanilla, maple, chai, rose, lavender) +£1."
+      }
+    ],
+    "hours": [
+      "Mon to Fri: 8am to 7pm",
+      "Sat: 9am to 7pm",
+      "Sun and bank holidays: 9am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "4 Stoney Street, SE1 9AA"
+      ],
+      [
+        "Founded",
+        "2020, by Claudia and Otto Boyer"
+      ],
+      [
+        "London bars",
+        "Nine: Battersea, Canary Wharf, Covent Garden, Liverpool Street, Selfridges, Soho, Spitalfields, St Paul's and Borough Market"
+      ],
+      [
+        "Menu",
+        "One menu across the bars, from Jenki's menu image; check the bar for seasonal changes"
+      ],
+      [
+        "Matcha to take home",
+        "Uji Matcha (£49 for 100 g, £34 for 40 g), Saekari (£44 for 30 g), Hojicha (£26 for 30 g), plus sets and tools"
+      ],
+      [
+        "Free UK shipping",
+        "On orders over £50"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Jenki website",
+        "url": "https://jenki.co.uk/"
+      },
+      {
+        "label": "All London bars",
+        "url": "https://jenki.co.uk/pages/find-us"
+      },
+      {
+        "label": "Shop Jenki matcha",
+        "url": "https://jenki.co.uk/collections/matcha"
+      },
+      {
+        "label": "Our story",
+        "url": "https://jenki.co.uk/pages/the-jenki-story"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Jenki's own bar pages and menu image",
+        "url": "https://jenki.co.uk/pages/find-us"
+      },
+      {
+        "label": "Jenki's story",
+        "url": "https://jenki.co.uk/pages/the-jenki-story"
+      },
+      {
+        "label": "Jenki Uji Matcha page",
+        "url": "https://jenki.co.uk/products/uji-matcha"
+      }
     ]
   },
   "5da19fcc7f": {
@@ -577,6 +743,172 @@
         "name": "Hojicha Starter Set",
         "price": "£40",
         "url": "https://www.jenki.co.uk/products/hojicha-starter-set"
+      }
+    ],
+    "about": "Jenki was founded by Claudia and Otto Boyer in 2020 after they found good matcha surprisingly hard to find in London. They travelled to Japan to spend time with growers and producers, then built a brand around its own matcha and a growing group of matcha bars across London.",
+    "matcha": "Jenki says all its matcha and hojicha for the bars is sourced from Japan and freshly whisked to order. Its house matcha, Uji Matcha, is first harvest from the foothills of Uji, Kyoto, ceremonial grade, and Jenki says it is the same matcha served across its bars. It also sells Saekari, a single-cultivar first-harvest matcha from Yame, Fukuoka, and a hojicha from Yame. The menu does not say which of these goes into which drink.",
+    "menu": [
+      {
+        "name": "Matchacano",
+        "price": "£4",
+        "note": "House Classics. Matcha shot."
+      },
+      {
+        "name": "Flat Green",
+        "price": "£4.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Matcha Latte",
+        "price": "£5",
+        "note": "House Classics. Matcha and milk (oat, almond, coconut or dairy), iced or hot."
+      },
+      {
+        "name": "Chai Matcha Latte",
+        "price": "£6",
+        "note": "House Classics."
+      },
+      {
+        "name": "Hojicha Latte",
+        "price": "£4.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Chai Hojicha Latte",
+        "price": "£5.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Vanilla + Sea Salt Matcha/Hojicha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Jenki London Fog Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Lavender + CBD Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Rose + Collagen Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "White Chocolate Orange + Citrus Cold Foam",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Spiced Brown Sugar + Cinnamon Cold Foam",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Banana + Cinnamon Cold Foam + Pecan Crunch",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Greens + Matcha smoothie",
+        "price": "£8.50",
+        "note": "Banana, spinach, pineapple, mango, matcha, coconut milk."
+      },
+      {
+        "name": "Matcha Cinnamon Bun",
+        "price": "£4"
+      },
+      {
+        "name": "Hojicha Chocolate & Sea Salt Brownie",
+        "price": "£3.90"
+      },
+      {
+        "name": "Matcha & Chocolate Banana Bread",
+        "price": "£3.95"
+      },
+      {
+        "name": "Matcha & Coconut Protein Balls",
+        "price": "£2.80"
+      },
+      {
+        "name": "Matcha & White Chocolate Orange Blondie",
+        "price": "£3.95"
+      },
+      {
+        "name": "White Chocolate & Raspberry Matcha Cookie",
+        "price": "£3.95"
+      },
+      {
+        "name": "Add-ons",
+        "note": "Extra rich matcha (a stronger serve of the house matcha) +£1.50, cold foam +£1.50, functional (CBD 10 mg, collagen, protein) +£2, flavours (vanilla, maple, chai, rose, lavender) +£1."
+      }
+    ],
+    "hours": [
+      "Mon to Fri: 9am to 5pm",
+      "Sat: 10am to 5pm",
+      "Sun and bank holidays: 10am to 4pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "1 Paternoster Square, EC4M 7DX, under St Paul's Cathedral"
+      ],
+      [
+        "Founded",
+        "2020, by Claudia and Otto Boyer"
+      ],
+      [
+        "London bars",
+        "Nine: Battersea, Canary Wharf, Covent Garden, Liverpool Street, Selfridges, Soho, Spitalfields, St Paul's and Borough Market"
+      ],
+      [
+        "Menu",
+        "One menu across the bars, from Jenki's menu image; check the bar for seasonal changes"
+      ],
+      [
+        "Matcha to take home",
+        "Uji Matcha (£49 for 100 g, £34 for 40 g), Saekari (£44 for 30 g), Hojicha (£26 for 30 g), plus sets and tools"
+      ],
+      [
+        "Free UK shipping",
+        "On orders over £50"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Jenki website",
+        "url": "https://jenki.co.uk/"
+      },
+      {
+        "label": "All London bars",
+        "url": "https://jenki.co.uk/pages/find-us"
+      },
+      {
+        "label": "Shop Jenki matcha",
+        "url": "https://jenki.co.uk/collections/matcha"
+      },
+      {
+        "label": "Our story",
+        "url": "https://jenki.co.uk/pages/the-jenki-story"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Jenki's own bar pages and menu image",
+        "url": "https://jenki.co.uk/pages/find-us"
+      },
+      {
+        "label": "Jenki's story",
+        "url": "https://jenki.co.uk/pages/the-jenki-story"
+      },
+      {
+        "label": "Jenki Uji Matcha page",
+        "url": "https://jenki.co.uk/products/uji-matcha"
       }
     ]
   },
@@ -763,6 +1095,58 @@
         "price": "A$10",
         "url": "http://www.matchamatcha.net/products/hojicha-tea-bags"
       }
+    ],
+    "about": "Matcha Matcha is the consumer brand of Grow Green Tea Company, the Australian arm of a Japanese tea company whose director Gaku grew up on a family green-tea farm in Shizuoka that has produced tea for over a century. It sells matcha, hojicha, tea bags and accessories online, including what it calls the world's first matcha capsules for Nespresso-style machines (since 2019).",
+    "matcha": "Matcha Matcha lists origin, grade and harvest on each powder: a first-flush ceremonial matcha from Yame, Fukuoka; a first-flush ceremonial matcha from Uji, Kyoto (the MATSU Edition); a second-harvest culinary matcha from Yame that is lightly roasted before milling; and a hojicha powder from Shizuoka. Its capsules use Yame matcha. Its wholesale brand is MATSU Tea Roastery.",
+    "facts": [
+      [
+        "Where",
+        "Lane Cove Business Park, 16 Mars Rd, Sydney (listed address; the brand sells online)"
+      ],
+      [
+        "Wholesale",
+        "Through MATSU Tea Roastery; its wholesale page says 1000+ partners and its FAQ says over 500 cafés worldwide (both on its own site), including Edition Roasters, Hareruya Pantry, Haven Coffee, Stitch Coffee and Tori's"
+      ],
+      [
+        "Matcha to take home",
+        "Yame Premium Matcha A$39 and Uji MATSU Edition A$39 (30 g), Yukari culinary matcha A$55 (80 g), Premium Hojicha Powder A$29 (30 g)"
+      ],
+      [
+        "Shipping",
+        "Dispatch paused 24 Dec to 3 Jan; resumes 4 Jan 2027"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Matcha Matcha website",
+        "url": "https://matchamatcha.net/"
+      },
+      {
+        "label": "Matcha and tea powders",
+        "url": "https://matchamatcha.net/collections/matcha-and-tea-powder"
+      },
+      {
+        "label": "Wholesale (MATSU)",
+        "url": "https://matchamatcha.net/pages/wholesale"
+      },
+      {
+        "label": "Our story",
+        "url": "https://matchamatcha.net/pages/story"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Matcha Matcha story",
+        "url": "https://matchamatcha.net/pages/story"
+      },
+      {
+        "label": "Matcha Matcha wholesale",
+        "url": "https://matchamatcha.net/pages/wholesale"
+      },
+      {
+        "label": "Matcha Matcha FAQ",
+        "url": "https://matchamatcha.net/pages/faq"
+      }
     ]
   },
   "7947b9c202": {
@@ -860,6 +1244,172 @@
         "name": "Hojicha Starter Set",
         "price": "£40",
         "url": "https://www.jenki.co.uk/products/hojicha-starter-set"
+      }
+    ],
+    "about": "Jenki was founded by Claudia and Otto Boyer in 2020 after they found good matcha surprisingly hard to find in London. They travelled to Japan to spend time with growers and producers, then built a brand around its own matcha and a growing group of matcha bars across London.",
+    "matcha": "Jenki says all its matcha and hojicha for the bars is sourced from Japan and freshly whisked to order. Its house matcha, Uji Matcha, is first harvest from the foothills of Uji, Kyoto, ceremonial grade, and Jenki says it is the same matcha served across its bars. It also sells Saekari, a single-cultivar first-harvest matcha from Yame, Fukuoka, and a hojicha from Yame. The menu does not say which of these goes into which drink.",
+    "menu": [
+      {
+        "name": "Matchacano",
+        "price": "£4",
+        "note": "House Classics. Matcha shot."
+      },
+      {
+        "name": "Flat Green",
+        "price": "£4.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Matcha Latte",
+        "price": "£5",
+        "note": "House Classics. Matcha and milk (oat, almond, coconut or dairy), iced or hot."
+      },
+      {
+        "name": "Chai Matcha Latte",
+        "price": "£6",
+        "note": "House Classics."
+      },
+      {
+        "name": "Hojicha Latte",
+        "price": "£4.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Chai Hojicha Latte",
+        "price": "£5.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Vanilla + Sea Salt Matcha/Hojicha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Jenki London Fog Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Lavender + CBD Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Rose + Collagen Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "White Chocolate Orange + Citrus Cold Foam",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Spiced Brown Sugar + Cinnamon Cold Foam",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Banana + Cinnamon Cold Foam + Pecan Crunch",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Greens + Matcha smoothie",
+        "price": "£8.50",
+        "note": "Banana, spinach, pineapple, mango, matcha, coconut milk."
+      },
+      {
+        "name": "Matcha Cinnamon Bun",
+        "price": "£4"
+      },
+      {
+        "name": "Hojicha Chocolate & Sea Salt Brownie",
+        "price": "£3.90"
+      },
+      {
+        "name": "Matcha & Chocolate Banana Bread",
+        "price": "£3.95"
+      },
+      {
+        "name": "Matcha & Coconut Protein Balls",
+        "price": "£2.80"
+      },
+      {
+        "name": "Matcha & White Chocolate Orange Blondie",
+        "price": "£3.95"
+      },
+      {
+        "name": "White Chocolate & Raspberry Matcha Cookie",
+        "price": "£3.95"
+      },
+      {
+        "name": "Add-ons",
+        "note": "Extra rich matcha (a stronger serve of the house matcha) +£1.50, cold foam +£1.50, functional (CBD 10 mg, collagen, protein) +£2, flavours (vanilla, maple, chai, rose, lavender) +£1."
+      }
+    ],
+    "hours": [
+      "Mon to Fri: 9am to 7pm",
+      "Sat: 10am to 7pm",
+      "Sun and bank holidays: 10am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "50a Long Acre, WC2E 9JR (a pocket matcha bar)"
+      ],
+      [
+        "Founded",
+        "2020, by Claudia and Otto Boyer"
+      ],
+      [
+        "London bars",
+        "Nine: Battersea, Canary Wharf, Covent Garden, Liverpool Street, Selfridges, Soho, Spitalfields, St Paul's and Borough Market"
+      ],
+      [
+        "Menu",
+        "One menu across the bars, from Jenki's menu image; check the bar for seasonal changes"
+      ],
+      [
+        "Matcha to take home",
+        "Uji Matcha (£49 for 100 g, £34 for 40 g), Saekari (£44 for 30 g), Hojicha (£26 for 30 g), plus sets and tools"
+      ],
+      [
+        "Free UK shipping",
+        "On orders over £50"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Jenki website",
+        "url": "https://jenki.co.uk/"
+      },
+      {
+        "label": "All London bars",
+        "url": "https://jenki.co.uk/pages/find-us"
+      },
+      {
+        "label": "Shop Jenki matcha",
+        "url": "https://jenki.co.uk/collections/matcha"
+      },
+      {
+        "label": "Our story",
+        "url": "https://jenki.co.uk/pages/the-jenki-story"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Jenki's own bar pages and menu image",
+        "url": "https://jenki.co.uk/pages/find-us"
+      },
+      {
+        "label": "Jenki's story",
+        "url": "https://jenki.co.uk/pages/the-jenki-story"
+      },
+      {
+        "label": "Jenki Uji Matcha page",
+        "url": "https://jenki.co.uk/products/uji-matcha"
       }
     ]
   },
@@ -1641,6 +2191,172 @@
         "price": "£40",
         "url": "https://www.jenki.co.uk/products/hojicha-starter-set"
       }
+    ],
+    "about": "Jenki was founded by Claudia and Otto Boyer in 2020 after they found good matcha surprisingly hard to find in London. They travelled to Japan to spend time with growers and producers, then built a brand around its own matcha and a growing group of matcha bars across London.",
+    "matcha": "Jenki says all its matcha and hojicha for the bars is sourced from Japan and freshly whisked to order. Its house matcha, Uji Matcha, is first harvest from the foothills of Uji, Kyoto, ceremonial grade, and Jenki says it is the same matcha served across its bars. It also sells Saekari, a single-cultivar first-harvest matcha from Yame, Fukuoka, and a hojicha from Yame. The menu does not say which of these goes into which drink.",
+    "menu": [
+      {
+        "name": "Matchacano",
+        "price": "£4",
+        "note": "House Classics. Matcha shot."
+      },
+      {
+        "name": "Flat Green",
+        "price": "£4.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Matcha Latte",
+        "price": "£5",
+        "note": "House Classics. Matcha and milk (oat, almond, coconut or dairy), iced or hot."
+      },
+      {
+        "name": "Chai Matcha Latte",
+        "price": "£6",
+        "note": "House Classics."
+      },
+      {
+        "name": "Hojicha Latte",
+        "price": "£4.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Chai Hojicha Latte",
+        "price": "£5.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Vanilla + Sea Salt Matcha/Hojicha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Jenki London Fog Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Lavender + CBD Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Rose + Collagen Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "White Chocolate Orange + Citrus Cold Foam",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Spiced Brown Sugar + Cinnamon Cold Foam",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Banana + Cinnamon Cold Foam + Pecan Crunch",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Greens + Matcha smoothie",
+        "price": "£8.50",
+        "note": "Banana, spinach, pineapple, mango, matcha, coconut milk."
+      },
+      {
+        "name": "Matcha Cinnamon Bun",
+        "price": "£4"
+      },
+      {
+        "name": "Hojicha Chocolate & Sea Salt Brownie",
+        "price": "£3.90"
+      },
+      {
+        "name": "Matcha & Chocolate Banana Bread",
+        "price": "£3.95"
+      },
+      {
+        "name": "Matcha & Coconut Protein Balls",
+        "price": "£2.80"
+      },
+      {
+        "name": "Matcha & White Chocolate Orange Blondie",
+        "price": "£3.95"
+      },
+      {
+        "name": "White Chocolate & Raspberry Matcha Cookie",
+        "price": "£3.95"
+      },
+      {
+        "name": "Add-ons",
+        "note": "Extra rich matcha (a stronger serve of the house matcha) +£1.50, cold foam +£1.50, functional (CBD 10 mg, collagen, protein) +£2, flavours (vanilla, maple, chai, rose, lavender) +£1."
+      }
+    ],
+    "hours": [
+      "Mon to Sat: 9am to 10pm",
+      "Sun: 11:30 to 6pm (its page prints \"11.30pm\", which looks like a typo)",
+      "Orders end 15 minutes before close"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "400 Oxford Street, W1A 1AB, ground floor just before the stairs up to the Foodhall"
+      ],
+      [
+        "Founded",
+        "2020, by Claudia and Otto Boyer"
+      ],
+      [
+        "London bars",
+        "Nine: Battersea, Canary Wharf, Covent Garden, Liverpool Street, Selfridges, Soho, Spitalfields, St Paul's and Borough Market"
+      ],
+      [
+        "Menu",
+        "One menu across the bars, from Jenki's menu image; check the bar for seasonal changes"
+      ],
+      [
+        "Matcha to take home",
+        "Uji Matcha (£49 for 100 g, £34 for 40 g), Saekari (£44 for 30 g), Hojicha (£26 for 30 g), plus sets and tools"
+      ],
+      [
+        "Free UK shipping",
+        "On orders over £50"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Jenki website",
+        "url": "https://jenki.co.uk/"
+      },
+      {
+        "label": "All London bars",
+        "url": "https://jenki.co.uk/pages/find-us"
+      },
+      {
+        "label": "Shop Jenki matcha",
+        "url": "https://jenki.co.uk/collections/matcha"
+      },
+      {
+        "label": "Our story",
+        "url": "https://jenki.co.uk/pages/the-jenki-story"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Jenki's own bar pages and menu image",
+        "url": "https://jenki.co.uk/pages/find-us"
+      },
+      {
+        "label": "Jenki's story",
+        "url": "https://jenki.co.uk/pages/the-jenki-story"
+      },
+      {
+        "label": "Jenki Uji Matcha page",
+        "url": "https://jenki.co.uk/products/uji-matcha"
+      }
     ]
   },
   "ee29806ea9": {
@@ -1921,6 +2637,73 @@
         "price": "$22.50",
         "url": "http://teamaster.la/products/matcha-whisk-100-prongs"
       }
+    ],
+    "about": "Tea Master is a matcha café and green tea shop in Little Tokyo, Los Angeles. It sells matcha, loose-leaf, organic and bagged tea and teaware in the shop and online, and serves iced and hot matcha lattes and smoothies in the café. Smoothies are made daily with ingredients such as amazake (a sweet fermented rice drink) and seasonal fruit.",
+    "matcha": "Tea Master says its matcha comes directly from Hoshino Seichaen in Hoshino Village, Yame, Fukuoka, a relationship it describes as close and continuing. Mokuren (its Deluxe Latte Grade) is one of the matchas it uses for hot and iced lattes, and it uses Yamabuki (Versatile Premium) in lattes and smoothies, both first harvest. It prepares matcha with cold water at the café. It says \"ceremonial grade\" is not an official grading standard in Japan and describes its matcha by origin, harvest and use instead.",
+    "hours": [
+      "Mon: closed",
+      "Tue to Thu: 11:30am to 4pm",
+      "Fri, Sat: 11:30am to 8pm",
+      "Sun: 11:30am to 5pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "450 E 2nd St, Los Angeles, CA 90012 (Little Tokyo)"
+      ],
+      [
+        "Phone",
+        "+1 213-680-1006"
+      ],
+      [
+        "Online ordering",
+        "Being launched; its café page says ordering will be available periodically"
+      ],
+      [
+        "Wholesale",
+        "Application form on its wholesale page"
+      ],
+      [
+        "Free shipping",
+        "On web orders of $100 or more"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Tea Master website",
+        "url": "https://teamaster.la/"
+      },
+      {
+        "label": "Matcha powders",
+        "url": "https://teamaster.la/collections/matcha-powder"
+      },
+      {
+        "label": "Wholesale",
+        "url": "https://teamaster.la/pages/wholesale"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/teamaster.la"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tea Master's contact page",
+        "url": "https://teamaster.la/pages/contact"
+      },
+      {
+        "label": "Tea Master's Mokuren page",
+        "url": "https://teamaster.la/products/deluxe-culinary-matcha-powder"
+      },
+      {
+        "label": "Tea Master's Yamabuki page",
+        "url": "https://teamaster.la/products/culinary-matcha-powder"
+      },
+      {
+        "label": "Tea Master's wholesale page",
+        "url": "https://teamaster.la/pages/wholesale"
+      }
     ]
   },
   "fsq5e95d77": {
@@ -1978,6 +2761,172 @@
         "name": "Hojicha Starter Set",
         "price": "£40",
         "url": "https://www.jenki.co.uk/products/hojicha-starter-set"
+      }
+    ],
+    "about": "Jenki was founded by Claudia and Otto Boyer in 2020 after they found good matcha surprisingly hard to find in London. They travelled to Japan to spend time with growers and producers, then built a brand around its own matcha and a growing group of matcha bars across London.",
+    "matcha": "Jenki says all its matcha and hojicha for the bars is sourced from Japan and freshly whisked to order. Its house matcha, Uji Matcha, is first harvest from the foothills of Uji, Kyoto, ceremonial grade, and Jenki says it is the same matcha served across its bars. It also sells Saekari, a single-cultivar first-harvest matcha from Yame, Fukuoka, and a hojicha from Yame. The menu does not say which of these goes into which drink.",
+    "menu": [
+      {
+        "name": "Matchacano",
+        "price": "£4",
+        "note": "House Classics. Matcha shot."
+      },
+      {
+        "name": "Flat Green",
+        "price": "£4.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Matcha Latte",
+        "price": "£5",
+        "note": "House Classics. Matcha and milk (oat, almond, coconut or dairy), iced or hot."
+      },
+      {
+        "name": "Chai Matcha Latte",
+        "price": "£6",
+        "note": "House Classics."
+      },
+      {
+        "name": "Hojicha Latte",
+        "price": "£4.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Chai Hojicha Latte",
+        "price": "£5.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Vanilla + Sea Salt Matcha/Hojicha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Jenki London Fog Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Lavender + CBD Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Rose + Collagen Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "White Chocolate Orange + Citrus Cold Foam",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Spiced Brown Sugar + Cinnamon Cold Foam",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Banana + Cinnamon Cold Foam + Pecan Crunch",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Greens + Matcha smoothie",
+        "price": "£8.50",
+        "note": "Banana, spinach, pineapple, mango, matcha, coconut milk."
+      },
+      {
+        "name": "Matcha Cinnamon Bun",
+        "price": "£4"
+      },
+      {
+        "name": "Hojicha Chocolate & Sea Salt Brownie",
+        "price": "£3.90"
+      },
+      {
+        "name": "Matcha & Chocolate Banana Bread",
+        "price": "£3.95"
+      },
+      {
+        "name": "Matcha & Coconut Protein Balls",
+        "price": "£2.80"
+      },
+      {
+        "name": "Matcha & White Chocolate Orange Blondie",
+        "price": "£3.95"
+      },
+      {
+        "name": "White Chocolate & Raspberry Matcha Cookie",
+        "price": "£3.95"
+      },
+      {
+        "name": "Add-ons",
+        "note": "Extra rich matcha (a stronger serve of the house matcha) +£1.50, cold foam +£1.50, functional (CBD 10 mg, collagen, protein) +£2, flavours (vanilla, maple, chai, rose, lavender) +£1."
+      }
+    ],
+    "hours": [
+      "Mon to Fri: 8am to 7pm",
+      "Sat: 9am to 7pm",
+      "Sun and bank holidays: 9am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "43 Brushfield Street, E1 6AA (its flagship bar, in Spitalfields Market)"
+      ],
+      [
+        "Founded",
+        "2020, by Claudia and Otto Boyer"
+      ],
+      [
+        "London bars",
+        "Nine: Battersea, Canary Wharf, Covent Garden, Liverpool Street, Selfridges, Soho, Spitalfields, St Paul's and Borough Market"
+      ],
+      [
+        "Menu",
+        "One menu across the bars, from Jenki's menu image; check the bar for seasonal changes"
+      ],
+      [
+        "Matcha to take home",
+        "Uji Matcha (£49 for 100 g, £34 for 40 g), Saekari (£44 for 30 g), Hojicha (£26 for 30 g), plus sets and tools"
+      ],
+      [
+        "Free UK shipping",
+        "On orders over £50"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Jenki website",
+        "url": "https://jenki.co.uk/"
+      },
+      {
+        "label": "All London bars",
+        "url": "https://jenki.co.uk/pages/find-us"
+      },
+      {
+        "label": "Shop Jenki matcha",
+        "url": "https://jenki.co.uk/collections/matcha"
+      },
+      {
+        "label": "Our story",
+        "url": "https://jenki.co.uk/pages/the-jenki-story"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Jenki's own bar pages and menu image",
+        "url": "https://jenki.co.uk/pages/find-us"
+      },
+      {
+        "label": "Jenki's story",
+        "url": "https://jenki.co.uk/pages/the-jenki-story"
+      },
+      {
+        "label": "Jenki Uji Matcha page",
+        "url": "https://jenki.co.uk/products/uji-matcha"
       }
     ]
   },
@@ -2072,6 +3021,172 @@
         "name": "Hojicha Starter Set",
         "price": "£40",
         "url": "http://jenki.co.uk/products/hojicha-starter-set"
+      }
+    ],
+    "about": "Jenki was founded by Claudia and Otto Boyer in 2020 after they found good matcha surprisingly hard to find in London. They travelled to Japan to spend time with growers and producers, then built a brand around its own matcha and a growing group of matcha bars across London.",
+    "matcha": "Jenki says all its matcha and hojicha for the bars is sourced from Japan and freshly whisked to order. Its house matcha, Uji Matcha, is first harvest from the foothills of Uji, Kyoto, ceremonial grade, and Jenki says it is the same matcha served across its bars. It also sells Saekari, a single-cultivar first-harvest matcha from Yame, Fukuoka, and a hojicha from Yame. The menu does not say which of these goes into which drink.",
+    "menu": [
+      {
+        "name": "Matchacano",
+        "price": "£4",
+        "note": "House Classics. Matcha shot."
+      },
+      {
+        "name": "Flat Green",
+        "price": "£4.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Matcha Latte",
+        "price": "£5",
+        "note": "House Classics. Matcha and milk (oat, almond, coconut or dairy), iced or hot."
+      },
+      {
+        "name": "Chai Matcha Latte",
+        "price": "£6",
+        "note": "House Classics."
+      },
+      {
+        "name": "Hojicha Latte",
+        "price": "£4.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Chai Hojicha Latte",
+        "price": "£5.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Vanilla + Sea Salt Matcha/Hojicha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Jenki London Fog Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Lavender + CBD Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Rose + Collagen Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "White Chocolate Orange + Citrus Cold Foam",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Spiced Brown Sugar + Cinnamon Cold Foam",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Banana + Cinnamon Cold Foam + Pecan Crunch",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Greens + Matcha smoothie",
+        "price": "£8.50",
+        "note": "Banana, spinach, pineapple, mango, matcha, coconut milk."
+      },
+      {
+        "name": "Matcha Cinnamon Bun",
+        "price": "£4"
+      },
+      {
+        "name": "Hojicha Chocolate & Sea Salt Brownie",
+        "price": "£3.90"
+      },
+      {
+        "name": "Matcha & Chocolate Banana Bread",
+        "price": "£3.95"
+      },
+      {
+        "name": "Matcha & Coconut Protein Balls",
+        "price": "£2.80"
+      },
+      {
+        "name": "Matcha & White Chocolate Orange Blondie",
+        "price": "£3.95"
+      },
+      {
+        "name": "White Chocolate & Raspberry Matcha Cookie",
+        "price": "£3.95"
+      },
+      {
+        "name": "Add-ons",
+        "note": "Extra rich matcha (a stronger serve of the house matcha) +£1.50, cold foam +£1.50, functional (CBD 10 mg, collagen, protein) +£2, flavours (vanilla, maple, chai, rose, lavender) +£1."
+      }
+    ],
+    "hours": [
+      "Mon to Fri: 8am to 8pm",
+      "Sat: 9am to 8pm",
+      "Sun and bank holidays: 9am to 7pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "62 Electric Blvd, Nine Elms, SW11 8BJ"
+      ],
+      [
+        "Founded",
+        "2020, by Claudia and Otto Boyer"
+      ],
+      [
+        "London bars",
+        "Nine: Battersea, Canary Wharf, Covent Garden, Liverpool Street, Selfridges, Soho, Spitalfields, St Paul's and Borough Market"
+      ],
+      [
+        "Menu",
+        "One menu across the bars, from Jenki's menu image; check the bar for seasonal changes"
+      ],
+      [
+        "Matcha to take home",
+        "Uji Matcha (£49 for 100 g, £34 for 40 g), Saekari (£44 for 30 g), Hojicha (£26 for 30 g), plus sets and tools"
+      ],
+      [
+        "Free UK shipping",
+        "On orders over £50"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Jenki website",
+        "url": "https://jenki.co.uk/"
+      },
+      {
+        "label": "All London bars",
+        "url": "https://jenki.co.uk/pages/find-us"
+      },
+      {
+        "label": "Shop Jenki matcha",
+        "url": "https://jenki.co.uk/collections/matcha"
+      },
+      {
+        "label": "Our story",
+        "url": "https://jenki.co.uk/pages/the-jenki-story"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Jenki's own bar pages and menu image",
+        "url": "https://jenki.co.uk/pages/find-us"
+      },
+      {
+        "label": "Jenki's story",
+        "url": "https://jenki.co.uk/pages/the-jenki-story"
+      },
+      {
+        "label": "Jenki Uji Matcha page",
+        "url": "https://jenki.co.uk/products/uji-matcha"
       }
     ]
   },
@@ -9786,10 +10901,134 @@
     ]
   },
   "5fb374c9d6": {
+    "about": "Isshiki began with founder Angel Zheng, who grew up in a home built around tea and opened her first café on April 20, 2024, inside Moko in the East Village (since closed). Today it pours matcha in Nolita, Chelsea and NoMad. The name means “one color”, a nod to matcha’s green and to the idea of one steady daily ritual.",
+    "matcha": "Isshiki says its Yabukita is “the everyday bowl our café is built on”, and the menu pours straight matcha as a Samidori shot ($8.50) or a Yabukita shot ($5.50). Both are first-harvest, single-cultivar teas from Uji, Kyoto, from a multigenerational family farm. Its Instagram describes the matcha as ceremonial grade from Uji, Kyoto and beyond. Its wholesale page also lists separate tiers for lattes and signature drinks and for baking, so the lattes may use a different tier than the retail tins; the menu does not say which.",
     "menu": [
       {
-        "name": "Pure hojicha shot (roasted green tea)",
-        "price": "$4"
+        "name": "Salted Caramel Cloud Matcha",
+        "price": "$11 to $11.50",
+        "note": "Seasonal. Served with cold foam, hot or cold. Medium $11, large $11.50."
+      },
+      {
+        "name": "Black Sesame Cloud Matcha",
+        "price": "$11 to $11.50",
+        "note": "Seasonal. Served with cold foam, hot or cold. Medium $11, large $11.50."
+      },
+      {
+        "name": "Hazelnut Fig Cloud Hojicha",
+        "price": "$11 to $11.50",
+        "note": "Seasonal. Served with cold foam, hot or cold. Medium $11, large $11.50."
+      },
+      {
+        "name": "Pumpkin Spice Matcha",
+        "price": "$8 to $9",
+        "note": "Seasonal. Small $8, medium $8.50, large $9."
+      },
+      {
+        "name": "Brown Sugar Hojicha",
+        "price": "$8 to $9",
+        "note": "Seasonal. Small $8, medium $8.50, large $9."
+      },
+      {
+        "name": "Matcha Latte",
+        "price": "$7 to $8",
+        "note": "Milk of choice, hot or cold. Small $7, medium $7.50, large $8."
+      },
+      {
+        "name": "Hojicha Latte",
+        "price": "$7 to $8",
+        "note": "Milk of choice, hot or cold. Small $7, medium $7.50, large $8."
+      },
+      {
+        "name": "Brown Sugar Matcha Latte",
+        "price": "$8 to $9",
+        "note": "Milk of choice, hot or cold. Small $8, medium $8.50, large $9."
+      },
+      {
+        "name": "Strawberry Matcha Latte",
+        "price": "$8 to $9",
+        "note": "Milk of choice, cold. Small $8, medium $8.50, large $9."
+      },
+      {
+        "name": "Premium Single Cultivar Matcha (Samidori)",
+        "price": "$8.50",
+        "note": "Straight matcha, as a shot."
+      },
+      {
+        "name": "Signature Single Cultivar Matcha (Yabukita)",
+        "price": "$5.50",
+        "note": "Straight matcha, as a shot."
+      },
+      {
+        "name": "Hojicha Usucha",
+        "price": "$4",
+        "note": "Pure hojicha shot (roasted green tea)."
+      }
+    ],
+    "hours": [
+      "Daily, 8am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "Standalone café, 183 Grand St, Nolita"
+      ],
+      [
+        "Founder",
+        "Angel Zheng"
+      ],
+      [
+        "Other cafés",
+        "Nolita (183 Grand St), Chelsea (inside LOULOU, 176 8th Ave), NoMad (inside Ace Hotel, 20 W 29th St)"
+      ],
+      [
+        "Menu",
+        "Shared by all three cafés; seasonal items and baked goods vary by location"
+      ],
+      [
+        "Wholesale",
+        "Sells café, culinary and first-harvest matcha wholesale and under private label; no order minimum"
+      ],
+      [
+        "Matcha to take home",
+        "Yabukita $38, Samidori $64 and Ichigo $45 (30 g tins), Hojicha $22"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Isshiki website",
+        "url": "https://isshikimatcha.com/"
+      },
+      {
+        "label": "Café menu",
+        "url": "https://isshikimatcha.com/pages/cafe-menu"
+      },
+      {
+        "label": "Wholesale and private label",
+        "url": "https://isshikimatcha.com/pages/wholesale"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/isshikimatcha/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Isshiki's café menu",
+        "url": "https://isshikimatcha.com/pages/cafe-menu"
+      },
+      {
+        "label": "Isshiki's locations page",
+        "url": "https://isshikimatcha.com/pages/locations"
+      },
+      {
+        "label": "Isshiki's Our Story page",
+        "url": "https://isshikimatcha.com/pages/about-us"
+      },
+      {
+        "label": "Isshiki's wholesale page",
+        "url": "https://isshikimatcha.com/pages/wholesale"
       }
     ]
   },
@@ -12841,5 +14080,2095 @@
       }
     ],
     "hoursFrom": "website"
+  },
+  "e4f89b1ff7": {
+    "about": "Isshiki began with founder Angel Zheng, who grew up in a home built around tea and opened her first café on April 20, 2024, inside Moko in the East Village (since closed). Today it pours matcha in Nolita, Chelsea and NoMad. The name means “one color”, a nod to matcha’s green and to the idea of one steady daily ritual.",
+    "matcha": "Isshiki says its Yabukita is “the everyday bowl our café is built on”, and the menu pours straight matcha as a Samidori shot ($8.50) or a Yabukita shot ($5.50). Both are first-harvest, single-cultivar teas from Uji, Kyoto, from a multigenerational family farm. Its Instagram describes the matcha as ceremonial grade from Uji, Kyoto and beyond. Its wholesale page also lists separate tiers for lattes and signature drinks and for baking, so the lattes may use a different tier than the retail tins; the menu does not say which.",
+    "menu": [
+      {
+        "name": "Salted Caramel Cloud Matcha",
+        "price": "$11 to $11.50",
+        "note": "Seasonal. Served with cold foam, hot or cold. Medium $11, large $11.50."
+      },
+      {
+        "name": "Black Sesame Cloud Matcha",
+        "price": "$11 to $11.50",
+        "note": "Seasonal. Served with cold foam, hot or cold. Medium $11, large $11.50."
+      },
+      {
+        "name": "Hazelnut Fig Cloud Hojicha",
+        "price": "$11 to $11.50",
+        "note": "Seasonal. Served with cold foam, hot or cold. Medium $11, large $11.50."
+      },
+      {
+        "name": "Pumpkin Spice Matcha",
+        "price": "$8 to $9",
+        "note": "Seasonal. Small $8, medium $8.50, large $9."
+      },
+      {
+        "name": "Brown Sugar Hojicha",
+        "price": "$8 to $9",
+        "note": "Seasonal. Small $8, medium $8.50, large $9."
+      },
+      {
+        "name": "Matcha Latte",
+        "price": "$7 to $8",
+        "note": "Milk of choice, hot or cold. Small $7, medium $7.50, large $8."
+      },
+      {
+        "name": "Hojicha Latte",
+        "price": "$7 to $8",
+        "note": "Milk of choice, hot or cold. Small $7, medium $7.50, large $8."
+      },
+      {
+        "name": "Brown Sugar Matcha Latte",
+        "price": "$8 to $9",
+        "note": "Milk of choice, hot or cold. Small $8, medium $8.50, large $9."
+      },
+      {
+        "name": "Strawberry Matcha Latte",
+        "price": "$8 to $9",
+        "note": "Milk of choice, cold. Small $8, medium $8.50, large $9."
+      },
+      {
+        "name": "Premium Single Cultivar Matcha (Samidori)",
+        "price": "$8.50",
+        "note": "Straight matcha, as a shot."
+      },
+      {
+        "name": "Signature Single Cultivar Matcha (Yabukita)",
+        "price": "$5.50",
+        "note": "Straight matcha, as a shot."
+      },
+      {
+        "name": "Hojicha Usucha",
+        "price": "$4",
+        "note": "Pure hojicha shot (roasted green tea)."
+      }
+    ],
+    "hours": [
+      "Daily, 8am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "Inside LOULOU, 176 8th Ave, Chelsea"
+      ],
+      [
+        "Founder",
+        "Angel Zheng"
+      ],
+      [
+        "Other cafés",
+        "Nolita (183 Grand St), Chelsea (inside LOULOU, 176 8th Ave), NoMad (inside Ace Hotel, 20 W 29th St)"
+      ],
+      [
+        "Menu",
+        "Shared by all three cafés; seasonal items and baked goods vary by location"
+      ],
+      [
+        "Wholesale",
+        "Sells café, culinary and first-harvest matcha wholesale and under private label; no order minimum"
+      ],
+      [
+        "Matcha to take home",
+        "Yabukita $38, Samidori $64 and Ichigo $45 (30 g tins), Hojicha $22"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Isshiki website",
+        "url": "https://isshikimatcha.com/"
+      },
+      {
+        "label": "Café menu",
+        "url": "https://isshikimatcha.com/pages/cafe-menu"
+      },
+      {
+        "label": "Wholesale and private label",
+        "url": "https://isshikimatcha.com/pages/wholesale"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/isshikimatcha/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Isshiki's café menu",
+        "url": "https://isshikimatcha.com/pages/cafe-menu"
+      },
+      {
+        "label": "Isshiki's locations page",
+        "url": "https://isshikimatcha.com/pages/locations"
+      },
+      {
+        "label": "Isshiki's Our Story page",
+        "url": "https://isshikimatcha.com/pages/about-us"
+      },
+      {
+        "label": "Isshiki's wholesale page",
+        "url": "https://isshikimatcha.com/pages/wholesale"
+      }
+    ]
+  },
+  "edc6cd6b3e": {
+    "about": "Isshiki began with founder Angel Zheng, who grew up in a home built around tea and opened her first café on April 20, 2024, inside Moko in the East Village (since closed). Today it pours matcha in Nolita, Chelsea and NoMad. The name means “one color”, a nod to matcha’s green and to the idea of one steady daily ritual.",
+    "matcha": "Isshiki says its Yabukita is “the everyday bowl our café is built on”, and the menu pours straight matcha as a Samidori shot ($8.50) or a Yabukita shot ($5.50). Both are first-harvest, single-cultivar teas from Uji, Kyoto, from a multigenerational family farm. Its Instagram describes the matcha as ceremonial grade from Uji, Kyoto and beyond. Its wholesale page also lists separate tiers for lattes and signature drinks and for baking, so the lattes may use a different tier than the retail tins; the menu does not say which.",
+    "menu": [
+      {
+        "name": "Salted Caramel Cloud Matcha",
+        "price": "$11 to $11.50",
+        "note": "Seasonal. Served with cold foam, hot or cold. Medium $11, large $11.50."
+      },
+      {
+        "name": "Black Sesame Cloud Matcha",
+        "price": "$11 to $11.50",
+        "note": "Seasonal. Served with cold foam, hot or cold. Medium $11, large $11.50."
+      },
+      {
+        "name": "Hazelnut Fig Cloud Hojicha",
+        "price": "$11 to $11.50",
+        "note": "Seasonal. Served with cold foam, hot or cold. Medium $11, large $11.50."
+      },
+      {
+        "name": "Pumpkin Spice Matcha",
+        "price": "$8 to $9",
+        "note": "Seasonal. Small $8, medium $8.50, large $9."
+      },
+      {
+        "name": "Brown Sugar Hojicha",
+        "price": "$8 to $9",
+        "note": "Seasonal. Small $8, medium $8.50, large $9."
+      },
+      {
+        "name": "Matcha Latte",
+        "price": "$7 to $8",
+        "note": "Milk of choice, hot or cold. Small $7, medium $7.50, large $8."
+      },
+      {
+        "name": "Hojicha Latte",
+        "price": "$7 to $8",
+        "note": "Milk of choice, hot or cold. Small $7, medium $7.50, large $8."
+      },
+      {
+        "name": "Brown Sugar Matcha Latte",
+        "price": "$8 to $9",
+        "note": "Milk of choice, hot or cold. Small $8, medium $8.50, large $9."
+      },
+      {
+        "name": "Strawberry Matcha Latte",
+        "price": "$8 to $9",
+        "note": "Milk of choice, cold. Small $8, medium $8.50, large $9."
+      },
+      {
+        "name": "Premium Single Cultivar Matcha (Samidori)",
+        "price": "$8.50",
+        "note": "Straight matcha, as a shot."
+      },
+      {
+        "name": "Signature Single Cultivar Matcha (Yabukita)",
+        "price": "$5.50",
+        "note": "Straight matcha, as a shot."
+      },
+      {
+        "name": "Hojicha Usucha",
+        "price": "$4",
+        "note": "Pure hojicha shot (roasted green tea)."
+      }
+    ],
+    "hours": [
+      "Daily, 7:30am to 5pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "Inside Ace Hotel New York, 20 W 29th St, NoMad"
+      ],
+      [
+        "Founder",
+        "Angel Zheng"
+      ],
+      [
+        "Other cafés",
+        "Nolita (183 Grand St), Chelsea (inside LOULOU, 176 8th Ave), NoMad (inside Ace Hotel, 20 W 29th St)"
+      ],
+      [
+        "Menu",
+        "Shared by all three cafés; seasonal items and baked goods vary by location"
+      ],
+      [
+        "Wholesale",
+        "Sells café, culinary and first-harvest matcha wholesale and under private label; no order minimum"
+      ],
+      [
+        "Matcha to take home",
+        "Yabukita $38, Samidori $64 and Ichigo $45 (30 g tins), Hojicha $22"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Isshiki website",
+        "url": "https://isshikimatcha.com/"
+      },
+      {
+        "label": "Café menu",
+        "url": "https://isshikimatcha.com/pages/cafe-menu"
+      },
+      {
+        "label": "Wholesale and private label",
+        "url": "https://isshikimatcha.com/pages/wholesale"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/isshikimatcha/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Isshiki's café menu",
+        "url": "https://isshikimatcha.com/pages/cafe-menu"
+      },
+      {
+        "label": "Isshiki's locations page",
+        "url": "https://isshikimatcha.com/pages/locations"
+      },
+      {
+        "label": "Isshiki's Our Story page",
+        "url": "https://isshikimatcha.com/pages/about-us"
+      },
+      {
+        "label": "Isshiki's wholesale page",
+        "url": "https://isshikimatcha.com/pages/wholesale"
+      }
+    ]
+  },
+  "838edde48e": {
+    "about": "Mizu Matcha is a Japanese-style dessert and drink brand with cafés in Boston and Cambridge. Its menu runs from matcha and hojicha lattes to soft serve, parfaits, mochi, floats and frappes, and its signature is a five-level matcha intensity system that lets guests choose how deep the matcha goes.",
+    "matcha": "Mizu says “pure matcha, crafted in Japan” and sells it at five intensity levels, from mellow and refreshing to rich and bold. Its site does not name a farm, region or cultivar.",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "price": "$7.49",
+        "note": "Hot/cold"
+      },
+      {
+        "name": "Hot Matcha Latte",
+        "price": "$7.49"
+      },
+      {
+        "name": "Coconut Mango Matcha Latte",
+        "price": "$7.99"
+      },
+      {
+        "name": "Matcha Azuki Latte With Mochi",
+        "price": "$7.99",
+        "note": "Hot/cold"
+      },
+      {
+        "name": "Matcha Brown Sugar Latte",
+        "price": "$7.99",
+        "note": "Hot/cold"
+      },
+      {
+        "name": "Matcha Chocolate Latte",
+        "price": "$7.99",
+        "note": "Hot/cold"
+      },
+      {
+        "name": "Matcha Cream Cheese Latte",
+        "price": "$7.99",
+        "note": "Hot/cold"
+      },
+      {
+        "name": "Matcha Jelly Latte",
+        "price": "$7.99",
+        "note": "Cold"
+      },
+      {
+        "name": "Matcha Soft Serve Latte",
+        "price": "$7.99",
+        "note": "Cold"
+      },
+      {
+        "name": "Strawberry Matcha Latte",
+        "price": "$7.99",
+        "note": "Cold"
+      },
+      {
+        "name": "Jasmine Matcha Cloud",
+        "price": "$7.99"
+      },
+      {
+        "name": "Matcha Basque Cheesecake",
+        "price": "$8.49"
+      },
+      {
+        "name": "Matcha Brown Sugar Frappe",
+        "price": "$7.99",
+        "note": "Cold"
+      },
+      {
+        "name": "Matcha Coco Cloud",
+        "price": "$7.99"
+      },
+      {
+        "name": "Matcha Coco Float",
+        "price": "$8.99",
+        "note": "W. Level 1 matcha gelato"
+      },
+      {
+        "name": "Matcha Creme Frappe",
+        "price": "$7.99",
+        "note": "Cold"
+      },
+      {
+        "name": "Matcha Float",
+        "price": "$9.49"
+      },
+      {
+        "name": "Matcha Frappe",
+        "price": "$7.49"
+      },
+      {
+        "name": "Matcha Frappe With Mochi",
+        "price": "$7.99",
+        "note": "Cold"
+      },
+      {
+        "name": "Matcha Hojicha Swirl",
+        "price": "$7.99"
+      },
+      {
+        "name": "Matcha Love Parfalt",
+        "price": "$14.49"
+      },
+      {
+        "name": "Matcha Mochi Parfait",
+        "price": "$12.49"
+      },
+      {
+        "name": "Matcha Red Bean Cream Puff",
+        "price": "$6.49"
+      },
+      {
+        "name": "Matcha Soft Serve",
+        "price": "$7.99"
+      },
+      {
+        "name": "Matcha Soft Serve Frappe",
+        "price": "$7.99",
+        "note": "Cold"
+      },
+      {
+        "name": "Matcha Soft Serve With Mochi & Azuki",
+        "price": "$8.99"
+      },
+      {
+        "name": "Matcha Soft Serve With Nama Chocolate",
+        "price": "$9.49"
+      },
+      {
+        "name": "Matcha Soft Serve With Warabi Mochi",
+        "price": "$8.99"
+      },
+      {
+        "name": "Matcha Taro Swirl",
+        "price": "$7.99"
+      },
+      {
+        "name": "Matcha Tiger Cake",
+        "price": "$3.50"
+      },
+      {
+        "name": "Matcha Tiramisu",
+        "price": "$10.95"
+      },
+      {
+        "name": "Matcha Warabi Mochi Parfait",
+        "price": "$12.49"
+      },
+      {
+        "name": "Matcha Warabimochi Frappe",
+        "price": "$7.99",
+        "note": "Cold"
+      },
+      {
+        "name": "Pumpkin Cloud Matcha",
+        "price": "$8.49"
+      },
+      {
+        "name": "Strawberry Matcha Frappe",
+        "price": "$7.99",
+        "note": "Cold"
+      },
+      {
+        "name": "Hojicha Azuki Latte With Mochi",
+        "price": "$7.99",
+        "note": "Hot/Cold"
+      },
+      {
+        "name": "Hojicha Chocolate Latte",
+        "price": "$7.99",
+        "note": "Hot/Cold"
+      },
+      {
+        "name": "Hojicha Float",
+        "price": "$9.49"
+      },
+      {
+        "name": "Hojicha Hot Chocolate",
+        "price": "$7.49"
+      },
+      {
+        "name": "Hojicha Jelly Latte",
+        "price": "$7.99",
+        "note": "Cold"
+      },
+      {
+        "name": "Hojicha Latte",
+        "price": "$7.49",
+        "note": "Hot/Cold"
+      },
+      {
+        "name": "Hojicha Mochi Parfait",
+        "price": "$12.49"
+      },
+      {
+        "name": "Hojicha Soft Serve",
+        "price": "$7.99"
+      },
+      {
+        "name": "Hojicha Soft Serve Latte",
+        "price": "$7.99",
+        "note": "Cold"
+      },
+      {
+        "name": "Hojicha Soft Serve Parfait Deluxe",
+        "price": "$14.49"
+      },
+      {
+        "name": "Hojicha Tiger Cake",
+        "price": "$3.50"
+      },
+      {
+        "name": "Hojicha Warabimochi Parfait",
+        "price": "$12.49"
+      },
+      {
+        "name": "Hot Hojicha Latte",
+        "price": "$7.49"
+      }
+    ],
+    "hours": [
+      "Daily, 12pm to 10pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "217 Newbury Street, Boston MA 02116"
+      ],
+      [
+        "Phone",
+        "617-936-4025"
+      ],
+      [
+        "Order ahead",
+        "Pickup through Chowbus"
+      ],
+      [
+        "Intensity",
+        "Five matcha levels, from mellow and refreshing to rich and bold"
+      ],
+      [
+        "Menu prices",
+        "Newbury Street prices run about 50 cents higher than Cambridge on most drinks"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Mizu Matcha website",
+        "url": "https://www.mizumatchaus.com/"
+      },
+      {
+        "label": "Order pickup (Chowbus)",
+        "url": "https://pos.chowbus.com/online-ordering/store/Mizu-Matcha-Newbury/23275"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/mizumatcha_bos/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mizu Matcha website",
+        "url": "https://www.mizumatchaus.com/"
+      },
+      {
+        "label": "Chowbus ordering menu",
+        "url": "https://pos.chowbus.com/online-ordering/store/Mizu-Matcha-Newbury/23275"
+      }
+    ]
+  },
+  "dd6235c2aa": {
+    "about": "Mizu Matcha is a Japanese-style dessert and drink brand with cafés in Boston and Cambridge. Its menu runs from matcha and hojicha lattes to soft serve, parfaits, mochi, floats and frappes, and its signature is a five-level matcha intensity system that lets guests choose how deep the matcha goes.",
+    "matcha": "Mizu says “pure matcha, crafted in Japan” and sells it at five intensity levels, from mellow and refreshing to rich and bold. Its site does not name a farm, region or cultivar.",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "price": "$6.99",
+        "note": "Hot/cold"
+      },
+      {
+        "name": "Hot Matcha Latte",
+        "price": "$7.49"
+      },
+      {
+        "name": "Coconut Mango Matcha Latte",
+        "price": "$7.99"
+      },
+      {
+        "name": "Matcha Azuki Latte With Mochi",
+        "price": "$7.99",
+        "note": "Hot/cold"
+      },
+      {
+        "name": "Matcha Brown Sugar Latte",
+        "price": "$7.49",
+        "note": "Hot/cold"
+      },
+      {
+        "name": "Matcha Chocolate Latte",
+        "price": "$7.49",
+        "note": "Hot/cold"
+      },
+      {
+        "name": "Matcha Cream Cheese Latte",
+        "price": "$7.49",
+        "note": "Hot/cold"
+      },
+      {
+        "name": "Matcha Jelly Latte",
+        "price": "$7.49",
+        "note": "Cold"
+      },
+      {
+        "name": "Matcha Soft Serve Latte",
+        "price": "$7.49",
+        "note": "Cold"
+      },
+      {
+        "name": "Strawberry Matcha Latte",
+        "price": "$7.49",
+        "note": "Cold"
+      },
+      {
+        "name": "Jasmine Matcha Cloud",
+        "price": "$7.99"
+      },
+      {
+        "name": "Matcha Basque Cheesecake",
+        "price": "$8.49"
+      },
+      {
+        "name": "Matcha Brown Sugar Frappe",
+        "price": "$7.99",
+        "note": "Cold"
+      },
+      {
+        "name": "Matcha Coco Cloud",
+        "price": "$7.99"
+      },
+      {
+        "name": "Matcha Coco Float",
+        "price": "$8.99",
+        "note": "W. Level 1 matcha gelato"
+      },
+      {
+        "name": "Matcha Creme Frappe",
+        "price": "$7.99",
+        "note": "Cold"
+      },
+      {
+        "name": "Matcha Float",
+        "price": "$9.49"
+      },
+      {
+        "name": "Matcha Frappe",
+        "price": "$7.49"
+      },
+      {
+        "name": "Matcha Frappe With Mochi",
+        "price": "$7.99",
+        "note": "Cold"
+      },
+      {
+        "name": "Matcha Hojicha Swirl",
+        "price": "$7.99"
+      },
+      {
+        "name": "Matcha Love Parfalt",
+        "price": "$14.49"
+      },
+      {
+        "name": "Matcha Mochi Parfait",
+        "price": "$12.49"
+      },
+      {
+        "name": "Matcha Red Bean Cream Puff",
+        "price": "$6.49"
+      },
+      {
+        "name": "Matcha Soft Serve",
+        "price": "$7.99"
+      },
+      {
+        "name": "Matcha Soft Serve Frappe",
+        "price": "$7.99",
+        "note": "Cold"
+      },
+      {
+        "name": "Matcha Soft Serve With Mochi & Azuki",
+        "price": "$8.49"
+      },
+      {
+        "name": "Matcha Soft Serve With Nama Chocolate",
+        "price": "$8.99"
+      },
+      {
+        "name": "Matcha Soft Serve With Warabi Mochi",
+        "price": "$8.49"
+      },
+      {
+        "name": "Matcha Taro Swirl",
+        "price": "$7.99"
+      },
+      {
+        "name": "Matcha Tiger Cake",
+        "price": "$3.50"
+      },
+      {
+        "name": "Matcha Tiramisu",
+        "price": "$10.95"
+      },
+      {
+        "name": "Matcha Warabi Mochi Parfait",
+        "price": "$12.49"
+      },
+      {
+        "name": "Matcha Warabimochi Frappe",
+        "price": "$7.99",
+        "note": "Cold"
+      },
+      {
+        "name": "Pumpkin Cloud Matcha",
+        "price": "$8.49"
+      },
+      {
+        "name": "Strawberry Matcha Frappe",
+        "price": "$7.99",
+        "note": "Cold"
+      },
+      {
+        "name": "Hojicha Azuki Latte With Mochi",
+        "price": "$7.99",
+        "note": "Hot/Cold"
+      },
+      {
+        "name": "Hojicha Chocolate Latte",
+        "price": "$7.49",
+        "note": "Hot/Cold"
+      },
+      {
+        "name": "Hojicha Float",
+        "price": "$8.99"
+      },
+      {
+        "name": "Hojicha Hot Chocolate",
+        "price": "$7.49"
+      },
+      {
+        "name": "Hojicha Jelly Latte",
+        "price": "$7.49",
+        "note": "Cold"
+      },
+      {
+        "name": "Hojicha Latte",
+        "price": "$6.99",
+        "note": "Hot/Cold"
+      },
+      {
+        "name": "Hojicha Mochi Parfait",
+        "price": "$12.49"
+      },
+      {
+        "name": "Hojicha Soft Serve",
+        "price": "$7.99"
+      },
+      {
+        "name": "Hojicha Soft Serve Latte",
+        "price": "$7.49",
+        "note": "Cold"
+      },
+      {
+        "name": "Hojicha Soft Serve Parfait Deluxe",
+        "price": "$14.49"
+      },
+      {
+        "name": "Hojicha Tiger Cake",
+        "price": "$3.50"
+      },
+      {
+        "name": "Hojicha Warabimochi Parfait",
+        "price": "$12.49"
+      },
+      {
+        "name": "Hot Hojicha Latte",
+        "price": "$7.49"
+      }
+    ],
+    "hours": [
+      "Daily, 12pm to 10pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "605 Massachusetts Avenue, Cambridge MA 02139 (Central Square)"
+      ],
+      [
+        "Phone",
+        "617-599-3318"
+      ],
+      [
+        "Order ahead",
+        "Pickup through Chowbus"
+      ],
+      [
+        "Intensity",
+        "Five matcha levels, from mellow and refreshing to rich and bold"
+      ],
+      [
+        "Menu prices",
+        "Newbury Street prices run about 50 cents higher than Cambridge on most drinks"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Mizu Matcha website",
+        "url": "https://www.mizumatchaus.com/"
+      },
+      {
+        "label": "Order pickup (Chowbus)",
+        "url": "https://pos.chowbus.com/online-ordering/store/mizu-matcha-cambridge/50091"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/mizumatcha_bos/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mizu Matcha website",
+        "url": "https://www.mizumatchaus.com/"
+      },
+      {
+        "label": "Chowbus ordering menu",
+        "url": "https://pos.chowbus.com/online-ordering/store/mizu-matcha-cambridge/50091"
+      }
+    ]
+  },
+  "fsq695c75a": {
+    "about": "Matcha Mate began as a pop-up serving matcha drinks and desserts, then launched its own matcha brand so people could take the same matcha home. The flagship, Matcha Mate 100, sits on Langridge Street in Collingwood and also runs matcha workshops and Sunday rituals.",
+    "matcha": "The café pours its own seven first-harvest matchas, each on the menu by name: Hikari, Nanako, Osu, Asa, Goku, Hoshi and Minami, plus a super dark roast hojicha. They come from farmers and a tea company in Uji (Kyoto) and Yame (Fukuoka). Its desserts are made with Maru, a second-harvest blend.",
+    "menu": [
+      {
+        "name": "Hikari",
+        "price": "A$7 to A$9",
+        "note": "Signature house blend. Usucha 7, iced tea 7.50, hot latte 7.50, iced latte 9."
+      },
+      {
+        "name": "Nanako",
+        "price": "A$7 to A$9",
+        "note": "Kyoto blend. Usucha 7, iced tea 7.50, hot latte 7.50, iced latte 9."
+      },
+      {
+        "name": "Osu",
+        "price": "A$7 to A$9",
+        "note": "Single cultivar Okumidori. Usucha 7, iced tea 7.50, hot latte 7.50, iced latte 9."
+      },
+      {
+        "name": "Asa",
+        "price": "A$8 to A$9.80",
+        "note": "Uji blend. Usucha 8, iced tea 8.20, hot latte 8.20, iced latte 9.80."
+      },
+      {
+        "name": "Goku",
+        "price": "A$8 to A$9.80",
+        "note": "New. Single cultivar Gokou. Usucha 8, iced tea 8.20, hot latte 8.20, iced latte 9.80."
+      },
+      {
+        "name": "Hoshi",
+        "price": "A$8.20 to A$10",
+        "note": "New. Single cultivar Tsuyu Hikari. Usucha 8.20, iced tea 8.40, hot latte 8.40, iced latte 10."
+      },
+      {
+        "name": "Minami",
+        "price": "A$7.50 to A$9",
+        "note": "Uji blend. Hot latte 7.50, iced latte 9."
+      },
+      {
+        "name": "Super Dark Roast hojicha latte",
+        "price": "A$7 to A$8.50",
+        "note": "Hot latte 7, iced latte 8.50."
+      },
+      {
+        "name": "Hojicha tea",
+        "price": "A$5.50 to A$6",
+        "note": "Usucha 5.50, iced tea 6."
+      },
+      {
+        "name": "Add-ons",
+        "price": "A$3",
+        "note": "Matcha jelly, matcha ice cream, matcha whipped cream, or dango (set of 3), A$3 each. Alternative milk A$0.80."
+      }
+    ],
+    "facts": [
+      [
+        "Where",
+        "Flagship store, 100 Langridge Street, Collingwood VIC 3066"
+      ],
+      [
+        "Events",
+        "Workshops such as Matcha 101 and Sunday meditation and matcha rituals"
+      ],
+      [
+        "Wholesale",
+        "Enquiries to info@matchamate.com.au"
+      ],
+      [
+        "Matcha to take home",
+        "Seven 30 g first-harvest tins (A$38 to A$55), Maru and hojicha (50 g, A$28), tools and kits"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Matcha Mate website",
+        "url": "https://matchamate.com.au/"
+      },
+      {
+        "label": "Matcha Mate 100 menu",
+        "url": "https://matchamate.com.au/pages/matcha-mate-100-menu"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/atmatchamate/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Matcha Mate's menu page",
+        "url": "https://matchamate.com.au/pages/matcha-mate-100-menu"
+      },
+      {
+        "label": "Matcha Mate's Our Story page",
+        "url": "https://matchamate.com.au/pages/about-us"
+      },
+      {
+        "label": "Matcha Mate's contact page",
+        "url": "https://matchamate.com.au/pages/contact"
+      }
+    ],
+    "hours": [
+      "Mon–Sat, 9:30am to 4pm (the drink bar often closes around 3:30pm or when sold out)"
+    ]
+  },
+  "f048ca9a41": {
+    "about": "Izumi Matcha says its mission is to bring the highest quality authentic Japanese matcha to America: find the best producers in Japan, source their matcha, use it in the drinks and sell it in the shop. Drinks are made with natural ingredients and no syrups or artificial ingredients, per its drinks page. Orders are placed on a kiosk in the shop.",
+    "matcha": "Izumi names one supplier: award-winning Marukyu Koyamaen matcha, from Uji, Kyoto, a tea house founded in 1704. Izumi calls itself an official retailer of Marukyu Koyamaen. In the shop it sells Marukyu Koyamaen koicha grades Tenju, Choan, Eiju, Unkaku and Kinrin, and usucha grades Wako, Yugen, Chigi no Shiro, Isuzu and Aoarashi, in store only and often sold out. Its website gives no farm, cultivar or harvest detail for the matcha in its drinks.",
+    "menu": [
+      {
+        "name": "Creme Brulee Matcha Swirl",
+        "note": "Its best seller. Housemade crème brûlée layered with matcha. Contains egg, dairy and caffeine."
+      },
+      {
+        "name": "Classic Honey Matcha Latte",
+        "note": "Marukyu Koyamaen matcha, wildflower honey and whole milk."
+      },
+      {
+        "name": "Strawberry Matcha Latte",
+        "note": "Housemade strawberry purée, Japanese yuzu and Marukyu Koyamaen matcha."
+      },
+      {
+        "name": "Cheese Mousse Matcha Tea",
+        "note": "Matcha tea topped with a sweet and savory housemade cheese crème mousse."
+      },
+      {
+        "name": "Honey Matcha Tea",
+        "note": "Marukyu Koyamaen matcha and wildflower honey, served as a tea."
+      },
+      {
+        "name": "Lychee Matcha Tea",
+        "note": "Real lychee with Marukyu Koyamaen matcha."
+      },
+      {
+        "name": "Yuzu Matcha Tea",
+        "note": "Japanese yuzu citrus with Marukyu Koyamaen matcha."
+      },
+      {
+        "name": "Strawberry Yuzu Matcha Tea",
+        "note": "Layered housemade strawberry purée, yuzu and Marukyu Koyamaen matcha."
+      },
+      {
+        "name": "Matcha and hojicha soft serve, and taiyaki",
+        "note": "Matcha and hojicha ice cream in waffle cones, and taiyaki (fish-shaped cake) with ice cream."
+      }
+    ],
+    "hours": [
+      "Mon, Wed, Thu, Sun: 12pm to 8pm",
+      "Fri, Sat: 12pm to 9pm",
+      "Tue: closed"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "The Marketplace, 19740 Stevens Creek Blvd, Cupertino"
+      ],
+      [
+        "Order",
+        "On a kiosk in the shop; the website lists no prices"
+      ],
+      [
+        "Sells to take home",
+        "Marukyu Koyamaen matcha, in store only and often out of stock"
+      ],
+      [
+        "Wholesale",
+        "Not available right now, per its contact page"
+      ],
+      [
+        "Other shops",
+        "San Jose (Paloma Plaza), Cupertino (The Marketplace); a San Mateo shop is listed as coming soon"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Izumi Matcha website",
+        "url": "https://izumimatcha.com/"
+      },
+      {
+        "label": "Drinks and recipes",
+        "url": "https://izumimatcha.com/drinks-recipes/"
+      },
+      {
+        "label": "Matcha sold in store",
+        "url": "https://izumimatcha.com/premium-matcha-powder/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Izumi Matcha drinks page",
+        "url": "https://izumimatcha.com/drinks-recipes/"
+      },
+      {
+        "label": "Izumi Matcha matcha page",
+        "url": "https://izumimatcha.com/premium-matcha-powder/"
+      },
+      {
+        "label": "Izumi Matcha contact page",
+        "url": "https://izumimatcha.com/contact-us/"
+      }
+    ],
+    "shop": []
+  },
+  "478548cc8d": {
+    "about": "Izumi Matcha says its mission is to bring the highest quality authentic Japanese matcha to America: find the best producers in Japan, source their matcha, use it in the drinks and sell it in the shop. Drinks are made with natural ingredients and no syrups or artificial ingredients, per its drinks page. Orders are placed on a kiosk in the shop.",
+    "matcha": "Izumi names one supplier: award-winning Marukyu Koyamaen matcha, from Uji, Kyoto, a tea house founded in 1704. Izumi calls itself an official retailer of Marukyu Koyamaen. In the shop it sells Marukyu Koyamaen koicha grades Tenju, Choan, Eiju, Unkaku and Kinrin, and usucha grades Wako, Yugen, Chigi no Shiro, Isuzu and Aoarashi, in store only and often sold out. Its website gives no farm, cultivar or harvest detail for the matcha in its drinks.",
+    "menu": [
+      {
+        "name": "Creme Brulee Matcha Swirl",
+        "note": "Its best seller. Housemade crème brûlée layered with matcha. Contains egg, dairy and caffeine."
+      },
+      {
+        "name": "Classic Honey Matcha Latte",
+        "note": "Marukyu Koyamaen matcha, wildflower honey and whole milk."
+      },
+      {
+        "name": "Strawberry Matcha Latte",
+        "note": "Housemade strawberry purée, Japanese yuzu and Marukyu Koyamaen matcha."
+      },
+      {
+        "name": "Cheese Mousse Matcha Tea",
+        "note": "Matcha tea topped with a sweet and savory housemade cheese crème mousse."
+      },
+      {
+        "name": "Honey Matcha Tea",
+        "note": "Marukyu Koyamaen matcha and wildflower honey, served as a tea."
+      },
+      {
+        "name": "Lychee Matcha Tea",
+        "note": "Real lychee with Marukyu Koyamaen matcha."
+      },
+      {
+        "name": "Yuzu Matcha Tea",
+        "note": "Japanese yuzu citrus with Marukyu Koyamaen matcha."
+      },
+      {
+        "name": "Strawberry Yuzu Matcha Tea",
+        "note": "Layered housemade strawberry purée, yuzu and Marukyu Koyamaen matcha."
+      },
+      {
+        "name": "Matcha and hojicha soft serve, and taiyaki",
+        "note": "Matcha and hojicha ice cream in waffle cones, and taiyaki (fish-shaped cake) with ice cream."
+      }
+    ],
+    "hours": [
+      "Mon, Wed, Thu: 12pm to 8pm",
+      "Fri, Sat: 12pm to 9pm",
+      "Sun: 12pm to 8pm or 9pm (its site lists both)",
+      "Tue: closed"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "Paloma Plaza, 3005 Silver Creek Rd, Ste 142, San Jose"
+      ],
+      [
+        "Order",
+        "On a kiosk in the shop; the website lists no prices"
+      ],
+      [
+        "Sells to take home",
+        "Marukyu Koyamaen matcha, in store only and often out of stock"
+      ],
+      [
+        "Wholesale",
+        "Not available right now, per its contact page"
+      ],
+      [
+        "Other shops",
+        "San Jose (Paloma Plaza), Cupertino (The Marketplace); a San Mateo shop is listed as coming soon"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Izumi Matcha website",
+        "url": "https://izumimatcha.com/"
+      },
+      {
+        "label": "Drinks and recipes",
+        "url": "https://izumimatcha.com/drinks-recipes/"
+      },
+      {
+        "label": "Matcha sold in store",
+        "url": "https://izumimatcha.com/premium-matcha-powder/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Izumi Matcha drinks page",
+        "url": "https://izumimatcha.com/drinks-recipes/"
+      },
+      {
+        "label": "Izumi Matcha matcha page",
+        "url": "https://izumimatcha.com/premium-matcha-powder/"
+      },
+      {
+        "label": "Izumi Matcha contact page",
+        "url": "https://izumimatcha.com/contact-us/"
+      }
+    ],
+    "shop": []
+  },
+  "fsq692873f": {
+    "about": "Jenki was founded by Claudia and Otto Boyer in 2020 after they found good matcha surprisingly hard to find in London. They travelled to Japan to spend time with growers and producers, then built a brand around its own matcha and a growing group of matcha bars across London.",
+    "matcha": "Jenki says all its matcha and hojicha for the bars is sourced from Japan and freshly whisked to order. Its house matcha, Uji Matcha, is first harvest from the foothills of Uji, Kyoto, ceremonial grade, and Jenki says it is the same matcha served across its bars. It also sells Saekari, a single-cultivar first-harvest matcha from Yame, Fukuoka, and a hojicha from Yame. The menu does not say which of these goes into which drink.",
+    "menu": [
+      {
+        "name": "Matchacano",
+        "price": "£4",
+        "note": "House Classics. Matcha shot."
+      },
+      {
+        "name": "Flat Green",
+        "price": "£4.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Matcha Latte",
+        "price": "£5",
+        "note": "House Classics. Matcha and milk (oat, almond, coconut or dairy), iced or hot."
+      },
+      {
+        "name": "Chai Matcha Latte",
+        "price": "£6",
+        "note": "House Classics."
+      },
+      {
+        "name": "Hojicha Latte",
+        "price": "£4.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Chai Hojicha Latte",
+        "price": "£5.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Vanilla + Sea Salt Matcha/Hojicha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Jenki London Fog Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Lavender + CBD Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Rose + Collagen Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "White Chocolate Orange + Citrus Cold Foam",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Spiced Brown Sugar + Cinnamon Cold Foam",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Banana + Cinnamon Cold Foam + Pecan Crunch",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Greens + Matcha smoothie",
+        "price": "£8.50",
+        "note": "Banana, spinach, pineapple, mango, matcha, coconut milk."
+      },
+      {
+        "name": "Matcha Cinnamon Bun",
+        "price": "£4"
+      },
+      {
+        "name": "Hojicha Chocolate & Sea Salt Brownie",
+        "price": "£3.90"
+      },
+      {
+        "name": "Matcha & Chocolate Banana Bread",
+        "price": "£3.95"
+      },
+      {
+        "name": "Matcha & Coconut Protein Balls",
+        "price": "£2.80"
+      },
+      {
+        "name": "Matcha & White Chocolate Orange Blondie",
+        "price": "£3.95"
+      },
+      {
+        "name": "White Chocolate & Raspberry Matcha Cookie",
+        "price": "£3.95"
+      },
+      {
+        "name": "Add-ons",
+        "note": "Extra rich matcha (a stronger serve of the house matcha) +£1.50, cold foam +£1.50, functional (CBD 10 mg, collagen, protein) +£2, flavours (vanilla, maple, chai, rose, lavender) +£1."
+      }
+    ],
+    "hours": [
+      "Mon to Fri: 8am to 8pm",
+      "Sat: 9am to 7pm",
+      "Sun and bank holidays: 10am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "shop": [
+      {
+        "name": "Hot Matcha Set",
+        "price": "£39",
+        "url": "https://www.jenki.co.uk/products/hot-matcha-set"
+      },
+      {
+        "name": "Iced Matcha Latte Tumbler",
+        "price": "£20",
+        "url": "https://www.jenki.co.uk/products/jenki-iced-matcha-latte-tumbler"
+      },
+      {
+        "name": "Iced Matcha Set",
+        "price": "£39",
+        "url": "https://www.jenki.co.uk/products/iced-matcha-set"
+      },
+      {
+        "name": "Iced Matcha Tumbler Set",
+        "price": "from £45",
+        "url": "https://www.jenki.co.uk/products/matcha-tumbler-bundle"
+      },
+      {
+        "name": "Matcha At Home",
+        "price": "£14.99",
+        "url": "https://www.jenki.co.uk/products/matcha-at-home"
+      },
+      {
+        "name": "Matcha Portion Spoon",
+        "price": "£5",
+        "url": "https://www.jenki.co.uk/products/spoon"
+      },
+      {
+        "name": "Saekari Matcha",
+        "price": "£44",
+        "url": "https://www.jenki.co.uk/products/saekari"
+      },
+      {
+        "name": "Hojicha Starter Set",
+        "price": "£40",
+        "url": "https://www.jenki.co.uk/products/hojicha-starter-set"
+      }
+    ],
+    "facts": [
+      [
+        "Where",
+        "Unit 92, Lower Mall, Jubilee Place"
+      ],
+      [
+        "Founded",
+        "2020, by Claudia and Otto Boyer"
+      ],
+      [
+        "London bars",
+        "Nine: Battersea, Canary Wharf, Covent Garden, Liverpool Street, Selfridges, Soho, Spitalfields, St Paul's and Borough Market"
+      ],
+      [
+        "Menu",
+        "One menu across the bars, from Jenki's menu image; check the bar for seasonal changes"
+      ],
+      [
+        "Matcha to take home",
+        "Uji Matcha (£49 for 100 g, £34 for 40 g), Saekari (£44 for 30 g), Hojicha (£26 for 30 g), plus sets and tools"
+      ],
+      [
+        "Free UK shipping",
+        "On orders over £50"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Jenki website",
+        "url": "https://jenki.co.uk/"
+      },
+      {
+        "label": "All London bars",
+        "url": "https://jenki.co.uk/pages/find-us"
+      },
+      {
+        "label": "Shop Jenki matcha",
+        "url": "https://jenki.co.uk/collections/matcha"
+      },
+      {
+        "label": "Our story",
+        "url": "https://jenki.co.uk/pages/the-jenki-story"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Jenki's own bar pages and menu image",
+        "url": "https://jenki.co.uk/pages/find-us"
+      },
+      {
+        "label": "Jenki's story",
+        "url": "https://jenki.co.uk/pages/the-jenki-story"
+      },
+      {
+        "label": "Jenki Uji Matcha page",
+        "url": "https://jenki.co.uk/products/uji-matcha"
+      }
+    ]
+  },
+  "eee7ac12c0": {
+    "about": "Jenki was founded by Claudia and Otto Boyer in 2020 after they found good matcha surprisingly hard to find in London. They travelled to Japan to spend time with growers and producers, then built a brand around its own matcha and a growing group of matcha bars across London.",
+    "matcha": "Jenki says all its matcha and hojicha for the bars is sourced from Japan and freshly whisked to order. Its house matcha, Uji Matcha, is first harvest from the foothills of Uji, Kyoto, ceremonial grade, and Jenki says it is the same matcha served across its bars. It also sells Saekari, a single-cultivar first-harvest matcha from Yame, Fukuoka, and a hojicha from Yame. The menu does not say which of these goes into which drink.",
+    "menu": [
+      {
+        "name": "Matchacano",
+        "price": "£4",
+        "note": "House Classics. Matcha shot."
+      },
+      {
+        "name": "Flat Green",
+        "price": "£4.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Matcha Latte",
+        "price": "£5",
+        "note": "House Classics. Matcha and milk (oat, almond, coconut or dairy), iced or hot."
+      },
+      {
+        "name": "Chai Matcha Latte",
+        "price": "£6",
+        "note": "House Classics."
+      },
+      {
+        "name": "Hojicha Latte",
+        "price": "£4.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Chai Hojicha Latte",
+        "price": "£5.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Vanilla + Sea Salt Matcha/Hojicha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Jenki London Fog Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Lavender + CBD Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Rose + Collagen Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "White Chocolate Orange + Citrus Cold Foam",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Spiced Brown Sugar + Cinnamon Cold Foam",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Banana + Cinnamon Cold Foam + Pecan Crunch",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Greens + Matcha smoothie",
+        "price": "£8.50",
+        "note": "Banana, spinach, pineapple, mango, matcha, coconut milk."
+      },
+      {
+        "name": "Matcha Cinnamon Bun",
+        "price": "£4"
+      },
+      {
+        "name": "Hojicha Chocolate & Sea Salt Brownie",
+        "price": "£3.90"
+      },
+      {
+        "name": "Matcha & Chocolate Banana Bread",
+        "price": "£3.95"
+      },
+      {
+        "name": "Matcha & Coconut Protein Balls",
+        "price": "£2.80"
+      },
+      {
+        "name": "Matcha & White Chocolate Orange Blondie",
+        "price": "£3.95"
+      },
+      {
+        "name": "White Chocolate & Raspberry Matcha Cookie",
+        "price": "£3.95"
+      },
+      {
+        "name": "Add-ons",
+        "note": "Extra rich matcha (a stronger serve of the house matcha) +£1.50, cold foam +£1.50, functional (CBD 10 mg, collagen, protein) +£2, flavours (vanilla, maple, chai, rose, lavender) +£1."
+      }
+    ],
+    "hours": [
+      "Mon to Fri: 7am to 8pm",
+      "Sat: 9am to 7pm",
+      "Sun and bank holidays: 10am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "shop": [
+      {
+        "name": "Hot Matcha Set",
+        "price": "£39",
+        "url": "https://www.jenki.co.uk/products/hot-matcha-set"
+      },
+      {
+        "name": "Iced Matcha Latte Tumbler",
+        "price": "£20",
+        "url": "https://www.jenki.co.uk/products/jenki-iced-matcha-latte-tumbler"
+      },
+      {
+        "name": "Iced Matcha Set",
+        "price": "£39",
+        "url": "https://www.jenki.co.uk/products/iced-matcha-set"
+      },
+      {
+        "name": "Iced Matcha Tumbler Set",
+        "price": "from £45",
+        "url": "https://www.jenki.co.uk/products/matcha-tumbler-bundle"
+      },
+      {
+        "name": "Matcha At Home",
+        "price": "£14.99",
+        "url": "https://www.jenki.co.uk/products/matcha-at-home"
+      },
+      {
+        "name": "Matcha Portion Spoon",
+        "price": "£5",
+        "url": "https://www.jenki.co.uk/products/spoon"
+      },
+      {
+        "name": "Saekari Matcha",
+        "price": "£44",
+        "url": "https://www.jenki.co.uk/products/saekari"
+      },
+      {
+        "name": "Hojicha Starter Set",
+        "price": "£40",
+        "url": "https://www.jenki.co.uk/products/hojicha-starter-set"
+      }
+    ],
+    "facts": [
+      [
+        "Where",
+        "Unit 2, 76-80 Old Broad Street, EC2M 1QP"
+      ],
+      [
+        "Founded",
+        "2020, by Claudia and Otto Boyer"
+      ],
+      [
+        "London bars",
+        "Nine: Battersea, Canary Wharf, Covent Garden, Liverpool Street, Selfridges, Soho, Spitalfields, St Paul's and Borough Market"
+      ],
+      [
+        "Menu",
+        "One menu across the bars, from Jenki's menu image; check the bar for seasonal changes"
+      ],
+      [
+        "Matcha to take home",
+        "Uji Matcha (£49 for 100 g, £34 for 40 g), Saekari (£44 for 30 g), Hojicha (£26 for 30 g), plus sets and tools"
+      ],
+      [
+        "Free UK shipping",
+        "On orders over £50"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Jenki website",
+        "url": "https://jenki.co.uk/"
+      },
+      {
+        "label": "All London bars",
+        "url": "https://jenki.co.uk/pages/find-us"
+      },
+      {
+        "label": "Shop Jenki matcha",
+        "url": "https://jenki.co.uk/collections/matcha"
+      },
+      {
+        "label": "Our story",
+        "url": "https://jenki.co.uk/pages/the-jenki-story"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Jenki's own bar pages and menu image",
+        "url": "https://jenki.co.uk/pages/find-us"
+      },
+      {
+        "label": "Jenki's story",
+        "url": "https://jenki.co.uk/pages/the-jenki-story"
+      },
+      {
+        "label": "Jenki Uji Matcha page",
+        "url": "https://jenki.co.uk/products/uji-matcha"
+      }
+    ]
+  },
+  "fsq6ab12f1": {
+    "about": "Jenki was founded by Claudia and Otto Boyer in 2020 after they found good matcha surprisingly hard to find in London. They travelled to Japan to spend time with growers and producers, then built a brand around its own matcha and a growing group of matcha bars across London.",
+    "matcha": "Jenki says all its matcha and hojicha for the bars is sourced from Japan and freshly whisked to order. Its house matcha, Uji Matcha, is first harvest from the foothills of Uji, Kyoto, ceremonial grade, and Jenki says it is the same matcha served across its bars. It also sells Saekari, a single-cultivar first-harvest matcha from Yame, Fukuoka, and a hojicha from Yame. The menu does not say which of these goes into which drink.",
+    "menu": [
+      {
+        "name": "Matchacano",
+        "price": "£4",
+        "note": "House Classics. Matcha shot."
+      },
+      {
+        "name": "Flat Green",
+        "price": "£4.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Matcha Latte",
+        "price": "£5",
+        "note": "House Classics. Matcha and milk (oat, almond, coconut or dairy), iced or hot."
+      },
+      {
+        "name": "Chai Matcha Latte",
+        "price": "£6",
+        "note": "House Classics."
+      },
+      {
+        "name": "Hojicha Latte",
+        "price": "£4.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Chai Hojicha Latte",
+        "price": "£5.50",
+        "note": "House Classics."
+      },
+      {
+        "name": "Vanilla + Sea Salt Matcha/Hojicha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Jenki London Fog Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Lavender + CBD Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "Rose + Collagen Matcha Latte",
+        "price": "£6.50",
+        "note": "Jenki Signatures."
+      },
+      {
+        "name": "White Chocolate Orange + Citrus Cold Foam",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Spiced Brown Sugar + Cinnamon Cold Foam",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Banana + Cinnamon Cold Foam + Pecan Crunch",
+        "price": "£7",
+        "note": "Seasonal. Served with matcha or hojicha, hot or iced."
+      },
+      {
+        "name": "Greens + Matcha smoothie",
+        "price": "£8.50",
+        "note": "Banana, spinach, pineapple, mango, matcha, coconut milk."
+      },
+      {
+        "name": "Matcha Cinnamon Bun",
+        "price": "£4"
+      },
+      {
+        "name": "Hojicha Chocolate & Sea Salt Brownie",
+        "price": "£3.90"
+      },
+      {
+        "name": "Matcha & Chocolate Banana Bread",
+        "price": "£3.95"
+      },
+      {
+        "name": "Matcha & Coconut Protein Balls",
+        "price": "£2.80"
+      },
+      {
+        "name": "Matcha & White Chocolate Orange Blondie",
+        "price": "£3.95"
+      },
+      {
+        "name": "White Chocolate & Raspberry Matcha Cookie",
+        "price": "£3.95"
+      },
+      {
+        "name": "Add-ons",
+        "note": "Extra rich matcha (a stronger serve of the house matcha) +£1.50, cold foam +£1.50, functional (CBD 10 mg, collagen, protein) +£2, flavours (vanilla, maple, chai, rose, lavender) +£1."
+      }
+    ],
+    "hours": [
+      "Mon to Fri: 9am to 8pm",
+      "Sat: 10am to 8pm",
+      "Sun and bank holidays: 10am to 7pm"
+    ],
+    "hoursFrom": "website",
+    "shop": [
+      {
+        "name": "Hot Matcha Set",
+        "price": "£39",
+        "url": "https://www.jenki.co.uk/products/hot-matcha-set"
+      },
+      {
+        "name": "Iced Matcha Latte Tumbler",
+        "price": "£20",
+        "url": "https://www.jenki.co.uk/products/jenki-iced-matcha-latte-tumbler"
+      },
+      {
+        "name": "Iced Matcha Set",
+        "price": "£39",
+        "url": "https://www.jenki.co.uk/products/iced-matcha-set"
+      },
+      {
+        "name": "Iced Matcha Tumbler Set",
+        "price": "from £45",
+        "url": "https://www.jenki.co.uk/products/matcha-tumbler-bundle"
+      },
+      {
+        "name": "Matcha At Home",
+        "price": "£14.99",
+        "url": "https://www.jenki.co.uk/products/matcha-at-home"
+      },
+      {
+        "name": "Matcha Portion Spoon",
+        "price": "£5",
+        "url": "https://www.jenki.co.uk/products/spoon"
+      },
+      {
+        "name": "Saekari Matcha",
+        "price": "£44",
+        "url": "https://www.jenki.co.uk/products/saekari"
+      },
+      {
+        "name": "Hojicha Starter Set",
+        "price": "£40",
+        "url": "https://www.jenki.co.uk/products/hojicha-starter-set"
+      }
+    ],
+    "facts": [
+      [
+        "Where",
+        "100 Berwick Street, W1F 0QN"
+      ],
+      [
+        "Founded",
+        "2020, by Claudia and Otto Boyer"
+      ],
+      [
+        "London bars",
+        "Nine: Battersea, Canary Wharf, Covent Garden, Liverpool Street, Selfridges, Soho, Spitalfields, St Paul's and Borough Market"
+      ],
+      [
+        "Menu",
+        "One menu across the bars, from Jenki's menu image; check the bar for seasonal changes"
+      ],
+      [
+        "Matcha to take home",
+        "Uji Matcha (£49 for 100 g, £34 for 40 g), Saekari (£44 for 30 g), Hojicha (£26 for 30 g), plus sets and tools"
+      ],
+      [
+        "Free UK shipping",
+        "On orders over £50"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Jenki website",
+        "url": "https://jenki.co.uk/"
+      },
+      {
+        "label": "All London bars",
+        "url": "https://jenki.co.uk/pages/find-us"
+      },
+      {
+        "label": "Shop Jenki matcha",
+        "url": "https://jenki.co.uk/collections/matcha"
+      },
+      {
+        "label": "Our story",
+        "url": "https://jenki.co.uk/pages/the-jenki-story"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Jenki's own bar pages and menu image",
+        "url": "https://jenki.co.uk/pages/find-us"
+      },
+      {
+        "label": "Jenki's story",
+        "url": "https://jenki.co.uk/pages/the-jenki-story"
+      },
+      {
+        "label": "Jenki Uji Matcha page",
+        "url": "https://jenki.co.uk/products/uji-matcha"
+      }
+    ]
+  },
+  "1cc794c3ea": {
+    "about": "Matchasome is a Berlin matcha brand with two cafés and an online shop. Its first café opened on Torstraße in May 2022 and a second at the Maybachufer canal in April 2025. Its own matcha is organic, ceremonial grade and lab-tested in Germany, sourced from farms in Kagoshima, Yame and Uji.",
+    "matcha": "Matchasome sources Japanese ceremonial-grade matcha directly: a signature blend from the Kirishima mountains of Kagoshima, a second Kagoshima matcha from Soo, a single-estate Yame matcha from Okuyame, and a limited single-estate Uji matcha it is the first to import. At Torstraße it mills Uji matcha in-house on an electric stone mill imported from Kyoto, and serves it as the Berlin Blend Matcha. Which of its matchas goes into the other menu drinks is not stated.",
+    "menu": [
+      {
+        "name": "Pure Matcha",
+        "price": "€6.00 hot, €6.20 iced",
+        "note": "Matcha and water. Signature."
+      },
+      {
+        "name": "Flat Green",
+        "price": "€6.00 hot, €6.20 iced",
+        "note": "Less milk, more matcha. Signature."
+      },
+      {
+        "name": "Happy Matcha",
+        "price": "€6.00 hot, €6.20 iced",
+        "note": "Classic matcha latte. Signature."
+      },
+      {
+        "name": "Dirty Matcha",
+        "price": "€6.00 hot, €6.20 iced",
+        "note": "Matcha latte with an espresso shot. Signature."
+      },
+      {
+        "name": "Genmaicha Matcha",
+        "price": "€6.00 hot, €6.20 iced",
+        "note": "Nutty matcha latte with sencha and roasted rice. Signature."
+      },
+      {
+        "name": "Happy Hojicha",
+        "price": "€6.00 hot, €6.20 iced",
+        "note": "Roasted green tea latte with maple syrup. Signature."
+      },
+      {
+        "name": "Blue Detox",
+        "price": "€6.20 hot, €6.40 iced",
+        "note": "Matcha latte with blue spirulina. Healthy."
+      },
+      {
+        "name": "Relax Matcha",
+        "price": "€6.20 hot, €6.40 iced",
+        "note": "Matcha latte with lavender syrup, ube and ashwagandha. Healthy."
+      },
+      {
+        "name": "Post-Workout Matcha",
+        "price": "€6.20 hot, €6.40 iced",
+        "note": "Matcha latte with 12 g vanilla vegan protein and 5 g creatine. Healthy."
+      },
+      {
+        "name": "Happy Coconut",
+        "price": "€6.20 hot, €6.40 iced",
+        "note": "Matcha shot with coconut water. Healthy."
+      },
+      {
+        "name": "Vanilla Matcha",
+        "price": "€6.40 hot, €6.60 iced",
+        "note": "Vanilla matcha latte with vanilla cold foam. Happy."
+      },
+      {
+        "name": "Summertime Forever",
+        "price": "€6.40 hot, €6.60 iced",
+        "note": "Matcha latte with strawberry or mango purée. Happy."
+      },
+      {
+        "name": "Strawberry Cloud",
+        "price": "€6.40 hot, €6.60 iced",
+        "note": "Strawberry matcha latte with strawberry cold foam. Happy."
+      },
+      {
+        "name": "London Fog Matcha",
+        "price": "€6.40 hot, €6.60 iced",
+        "note": "Matcha latte with homemade Earl Grey syrup and vanilla cold foam. Happy."
+      },
+      {
+        "name": "Pumpkin Spice Matcha",
+        "price": "€6.80 hot, €7.00 iced",
+        "note": "Matcha latte with homemade pumpkin spice syrup and pumpkin spice cold foam. Seasonal."
+      },
+      {
+        "name": "Raspberry Dust Matcha",
+        "price": "€6.80 hot, €7.00 iced",
+        "note": "Matcha latte with white chocolate, vanilla cold foam and raspberry dust. Seasonal."
+      },
+      {
+        "name": "Himalayan Salt Matcha",
+        "price": "€6.80 hot, €7.00 iced",
+        "note": "Matcha latte with maple syrup, vanilla cold foam and Himalayan salt. Seasonal."
+      },
+      {
+        "name": "Banana Bread Matcha",
+        "price": "€6.80 hot, €7.00 iced",
+        "note": "Matcha latte with winter spices mix and cookie crumbs. Seasonal."
+      },
+      {
+        "name": "Popcorn Matcha",
+        "price": "€6.80 hot, €7.00 iced",
+        "note": "Matcha latte with popcorn syrup, caramel, vanilla cold foam and popcorn. Specials."
+      },
+      {
+        "name": "Kurogoma Matcha",
+        "price": "€6.80 hot, €7.00 iced",
+        "note": "Black sesame matcha latte with maple syrup and black sesame cold foam. Specials."
+      },
+      {
+        "name": "Berlin Blend Matcha",
+        "price": "€6.80 hot, €7.00 iced",
+        "note": "Freshest matcha latte with the in-house stone-milled matcha from Uji. Freshest matcha."
+      },
+      {
+        "name": "Add-ons",
+        "note": "Extra matcha shot €1.50. Cold foam, syrup, vitamin D, blue spirulina, adaptogen mix, ashwagandha, CBD drops, vegan collagen or protein €0.80 each. Oat, rice coconut, cashew, almond or soy milk (no extra price shown)."
+      }
+    ],
+    "hours": [
+      "Mon to Fri: 9am to 6pm",
+      "Sat, Sun: 11am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "Torstraße 68, 10119 Berlin (Mitte), its flagship"
+      ],
+      [
+        "Matcha milling sessions",
+        "Book a session to watch your own matcha being milled on the stone mill, only at Torstraße; a Happy Matcha is included while it spins"
+      ],
+      [
+        "Cafés",
+        "Torstraße 68 (since May 2022) and Maybachufer 21 (since April 2025)"
+      ],
+      [
+        "Matcha to take home",
+        "30 g tins from €29 to €42, refills, a 120 g bag and hojicha at €15"
+      ],
+      [
+        "Wholesale",
+        "No minimum; free shipping over €200; application form on its wholesale page"
+      ],
+      [
+        "Partner cafés",
+        "Serves Matchasome across Europe; it lists them on its site"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Matchasome website",
+        "url": "https://matchasome.com/"
+      },
+      {
+        "label": "Matcha café Berlin",
+        "url": "https://matchasome.com/pages/cafe"
+      },
+      {
+        "label": "Shop matcha",
+        "url": "https://matchasome.com/collections/matcha-tins"
+      },
+      {
+        "label": "Wholesale",
+        "url": "https://matchasome.com/pages/wholesale"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Matchasome café page and menu image",
+        "url": "https://matchasome.com/pages/cafe"
+      },
+      {
+        "label": "Matchasome Berlin Blend page",
+        "url": "https://matchasome.com/products/berlin-blend-matcha"
+      },
+      {
+        "label": "Matchasome wholesale page",
+        "url": "https://matchasome.com/pages/wholesale"
+      }
+    ]
+  },
+  "fsq680f450": {
+    "about": "Matchasome is a Berlin matcha brand with two cafés and an online shop. Its first café opened on Torstraße in May 2022 and a second at the Maybachufer canal in April 2025. Its own matcha is organic, ceremonial grade and lab-tested in Germany, sourced from farms in Kagoshima, Yame and Uji.",
+    "matcha": "Matchasome sources Japanese ceremonial-grade matcha directly: a signature blend from the Kirishima mountains of Kagoshima, a second Kagoshima matcha from Soo, a single-estate Yame matcha from Okuyame, and a limited single-estate Uji matcha it is the first to import. At Torstraße it mills Uji matcha in-house on an electric stone mill imported from Kyoto, and serves it as the Berlin Blend Matcha. Which of its matchas goes into the other menu drinks is not stated.",
+    "menu": [
+      {
+        "name": "Pure Matcha",
+        "price": "€6.00 hot, €6.20 iced",
+        "note": "Matcha and water. Signature."
+      },
+      {
+        "name": "Flat Green",
+        "price": "€6.00 hot, €6.20 iced",
+        "note": "Less milk, more matcha. Signature."
+      },
+      {
+        "name": "Happy Matcha",
+        "price": "€6.00 hot, €6.20 iced",
+        "note": "Classic matcha latte. Signature."
+      },
+      {
+        "name": "Dirty Matcha",
+        "price": "€6.00 hot, €6.20 iced",
+        "note": "Matcha latte with an espresso shot. Signature."
+      },
+      {
+        "name": "Genmaicha Matcha",
+        "price": "€6.00 hot, €6.20 iced",
+        "note": "Nutty matcha latte with sencha and roasted rice. Signature."
+      },
+      {
+        "name": "Happy Hojicha",
+        "price": "€6.00 hot, €6.20 iced",
+        "note": "Roasted green tea latte with maple syrup. Signature."
+      },
+      {
+        "name": "Blue Detox",
+        "price": "€6.20 hot, €6.40 iced",
+        "note": "Matcha latte with blue spirulina. Healthy."
+      },
+      {
+        "name": "Relax Matcha",
+        "price": "€6.20 hot, €6.40 iced",
+        "note": "Matcha latte with lavender syrup, ube and ashwagandha. Healthy."
+      },
+      {
+        "name": "Post-Workout Matcha",
+        "price": "€6.20 hot, €6.40 iced",
+        "note": "Matcha latte with 12 g vanilla vegan protein and 5 g creatine. Healthy."
+      },
+      {
+        "name": "Happy Coconut",
+        "price": "€6.20 hot, €6.40 iced",
+        "note": "Matcha shot with coconut water. Healthy."
+      },
+      {
+        "name": "Vanilla Matcha",
+        "price": "€6.40 hot, €6.60 iced",
+        "note": "Vanilla matcha latte with vanilla cold foam. Happy."
+      },
+      {
+        "name": "Summertime Forever",
+        "price": "€6.40 hot, €6.60 iced",
+        "note": "Matcha latte with strawberry or mango purée. Happy."
+      },
+      {
+        "name": "Strawberry Cloud",
+        "price": "€6.40 hot, €6.60 iced",
+        "note": "Strawberry matcha latte with strawberry cold foam. Happy."
+      },
+      {
+        "name": "London Fog Matcha",
+        "price": "€6.40 hot, €6.60 iced",
+        "note": "Matcha latte with homemade Earl Grey syrup and vanilla cold foam. Happy."
+      },
+      {
+        "name": "Pumpkin Spice Matcha",
+        "price": "€6.80 hot, €7.00 iced",
+        "note": "Matcha latte with homemade pumpkin spice syrup and pumpkin spice cold foam. Seasonal."
+      },
+      {
+        "name": "Raspberry Dust Matcha",
+        "price": "€6.80 hot, €7.00 iced",
+        "note": "Matcha latte with white chocolate, vanilla cold foam and raspberry dust. Seasonal."
+      },
+      {
+        "name": "Himalayan Salt Matcha",
+        "price": "€6.80 hot, €7.00 iced",
+        "note": "Matcha latte with maple syrup, vanilla cold foam and Himalayan salt. Seasonal."
+      },
+      {
+        "name": "Banana Bread Matcha",
+        "price": "€6.80 hot, €7.00 iced",
+        "note": "Matcha latte with winter spices mix and cookie crumbs. Seasonal."
+      },
+      {
+        "name": "Popcorn Matcha",
+        "price": "€6.80 hot, €7.00 iced",
+        "note": "Matcha latte with popcorn syrup, caramel, vanilla cold foam and popcorn. Specials."
+      },
+      {
+        "name": "Kurogoma Matcha",
+        "price": "€6.80 hot, €7.00 iced",
+        "note": "Black sesame matcha latte with maple syrup and black sesame cold foam. Specials."
+      },
+      {
+        "name": "Berlin Blend Matcha",
+        "price": "€6.80 hot, €7.00 iced",
+        "note": "Freshest matcha latte with the in-house stone-milled matcha from Uji. Freshest matcha."
+      },
+      {
+        "name": "Add-ons",
+        "note": "Extra matcha shot €1.50. Cold foam, syrup, vitamin D, blue spirulina, adaptogen mix, ashwagandha, CBD drops, vegan collagen or protein €0.80 each. Oat, rice coconut, cashew, almond or soy milk (no extra price shown)."
+      }
+    ],
+    "hours": [
+      "Mon to Fri: 12pm to 5:30pm",
+      "Sat, Sun: 11am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "Maybachufer 21, 12047 Berlin, by the canal"
+      ],
+      [
+        "Vibe",
+        "Its second café: slower mornings and longer afternoons, with a view of the canal"
+      ],
+      [
+        "Cafés",
+        "Torstraße 68 (since May 2022) and Maybachufer 21 (since April 2025)"
+      ],
+      [
+        "Matcha to take home",
+        "30 g tins from €29 to €42, refills, a 120 g bag and hojicha at €15"
+      ],
+      [
+        "Wholesale",
+        "No minimum; free shipping over €200; application form on its wholesale page"
+      ],
+      [
+        "Partner cafés",
+        "Serves Matchasome across Europe; it lists them on its site"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Matchasome website",
+        "url": "https://matchasome.com/"
+      },
+      {
+        "label": "Matcha café Berlin",
+        "url": "https://matchasome.com/pages/cafe"
+      },
+      {
+        "label": "Shop matcha",
+        "url": "https://matchasome.com/collections/matcha-tins"
+      },
+      {
+        "label": "Wholesale",
+        "url": "https://matchasome.com/pages/wholesale"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Matchasome café page and menu image",
+        "url": "https://matchasome.com/pages/cafe"
+      },
+      {
+        "label": "Matchasome Berlin Blend page",
+        "url": "https://matchasome.com/products/berlin-blend-matcha"
+      },
+      {
+        "label": "Matchasome wholesale page",
+        "url": "https://matchasome.com/pages/wholesale"
+      }
+    ]
   }
 }
