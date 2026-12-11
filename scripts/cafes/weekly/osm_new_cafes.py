@@ -147,6 +147,10 @@ def main():
         except Exception:
             pass
 
+    read_file = f"{OSM_DIR}/read_ids.json"          # sites already read, so a run that hits its time budget carries on where it stopped
+    read_ids = set(json.load(open(read_file, encoding="utf-8"))) if os.path.exists(read_file) else set()
+    existing_ids |= read_ids
+
     stats = collections.Counter()
     todo = []
     for c in cand.values():
@@ -190,16 +194,23 @@ def main():
     print("candidates to read:", len(todo), dict(stats))
     todo = todo[: a.max_probe]
     added = []
+    deadline = time.time() + 60 * 60      # reading budget: stop well inside the weekly run's 90 minute limit and save what was found
+    unread = []
 
     async def run():
         async with async_playwright() as p:
             b = await p.chromium.launch(headless=True)
             ctx = await b.new_context(user_agent=V.UA, viewport={"width": 1280, "height": 900})
-            for d in todo:
+            for i, d in enumerate(todo):
+                if time.time() > deadline:
+                    unread.extend(todo[i:])
+                    break
                 try:
-                    pr = await V.probe(ctx, d["site"])
+                    pr = await asyncio.wait_for(V.probe(ctx, d["site"]), 120)
                 except Exception as e:
                     stats["site error"] += 1; continue
+                finally:
+                    read_ids.add(d["id"])
                 if pr["state"] != "ok":
                     stats["site not readable (" + pr["state"] + ")"] += 1; continue
                 if not pr["matcha"]:
@@ -229,7 +240,10 @@ def main():
         with open(f"{OSM_DIR}/new_leads_log.jsonl", "a", encoding="utf-8") as f:
             for x in added:
                 f.write(json.dumps({"at": TODAY, "id": x["id"], "name": x["name"], "city": x["city"], "site": x["url"]}, ensure_ascii=False) + "\n")
-    if seqs:
+    json.dump(sorted(read_ids), open(read_file, "w", encoding="utf-8"))
+    if unread:
+        print(f"time budget used up: {len(unread)} sites left; the same days are read again next run")
+    elif seqs:
         json.dump({"seq": max(seqs)}, open(STATE, "w"))
 
 

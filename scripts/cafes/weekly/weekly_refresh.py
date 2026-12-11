@@ -41,7 +41,13 @@ def run(cmd, cwd=None, check=True, env=None, timeout=None):
     log("$", " ".join(cmd) if isinstance(cmd, list) else cmd)
     env = {**os.environ, **(env or {}), "PYTHONIOENCODING": "utf-8"}
     for attempt in range(1, 6):
-        p = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, encoding="utf-8", errors="replace", env=env, timeout=timeout, shell=isinstance(cmd, str))
+        try:
+            p = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, encoding="utf-8", errors="replace", env=env, timeout=timeout, shell=isinstance(cmd, str))
+        except subprocess.TimeoutExpired:
+            if check:
+                raise
+            log(f"optional step ran past {timeout}s and was stopped; carrying on")      # an optional step must never stop the build
+            return subprocess.CompletedProcess(cmd, 1, "", "timed out")
         # A source host (Hugging Face) said "429 Too Many Requests": wait politely and try the same step again, never work around it.
         if p.returncode and "429" in (p.stderr or "") and "Too Many Requests" in (p.stderr or "") and attempt < 5:
             log(f"rate limited (429) by the source; waiting 4 minutes, then retrying (attempt {attempt})")
@@ -231,7 +237,7 @@ def build_and_verify(allow_drop=None):
     shutil.rmtree(f"{WORK}/out_weekly", ignore_errors=True)
     os.makedirs(tmp_d); os.makedirs(tmp_p)
     if datetime.date.today().day <= 7: run([sys.executable, "-X", "utf8", f"{HERE}/jp_places.py", "--build", "--download"], timeout=900, check=False)      # Japan Post updates its postcode table monthly
-    run([sys.executable, f"{HERE}/osm_new_cafes.py"], timeout=5400)      # new cafés from OpenStreetMap daily changes: leads only if their own site shows matcha
+    run([sys.executable, f"{HERE}/osm_new_cafes.py"], timeout=5400, check=False)      # optional: new cafés from OpenStreetMap daily changes, leads only if their own site shows matcha
     run([sys.executable, f"{HERE}/fetch_member_cafes.py"], timeout=300)      # cafés members used: audits never remove these
     run([sys.executable, "-X", "utf8", "-I", f"{HERE}/build_all2.py", tmp_d, tmp_p], cwd=WORK, timeout=7200)
     run([sys.executable, f"{HERE}/verify_facts.py", "--data", tmp_d], timeout=60 * 60 * 6, check=False)      # phones, hours etc. are published only if the café shows them on its own site
