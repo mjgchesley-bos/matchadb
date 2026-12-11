@@ -77,9 +77,11 @@ def cafes_in_diff(path):
     """Nodes created or modified that carry amenity=cafe and a name (ways have no coordinates in a change file: skipped)."""
     out = {}
     with gzip.open(path, "rb") as f:
-        action = None
+        action = root = None
         for ev, el in ET.iterparse(f, events=("start", "end")):
             if ev == "start":
+                if root is None:
+                    root = el
                 if el.tag in ("create", "modify", "delete"):
                     action = el.tag
                 continue
@@ -90,7 +92,7 @@ def cafes_in_diff(path):
             if el.tag in ("node", "way", "relation"):
                 el.clear()
             elif el.tag in ("create", "modify", "delete"):
-                el.clear()
+                root.clear()                              # drop finished blocks, or memory grows with every one and parsing crawls
     return out
 
 
@@ -111,8 +113,17 @@ def main():
     last = json.load(open(STATE))["seq"] if os.path.exists(STATE) else now - a.days
     seqs = list(range(max(last + 1, now - 30), now + 1))
     print("diff days to read:", seqs)
+    started = time.time()                          # ONE time budget for the whole run: downloading, parsing and reading sites
     cand = {}
     for n in seqs:
+        kept = f"{OSM_DIR}/cafes_{n}.json"          # each day is downloaded and parsed once; a stopped run does not redo it
+        if os.path.exists(kept):
+            cand.update(json.load(open(kept, encoding="utf-8")))
+            continue
+        if time.time() - started > 45 * 60:
+            print("time budget: days from", n, "on are read next run")
+            seqs = [s for s in seqs if s < n]
+            break
         try:
             p = fetch_diff(n)
         except Exception as e:
@@ -122,6 +133,7 @@ def main():
         t = time.time()
         got = cafes_in_diff(p)
         cand.update(got)
+        json.dump(got, open(kept, "w", encoding="utf-8"))
         print(f"day {n}: {len(got)} café nodes ({round(time.time() - t)}s)")
         try:
             os.remove(p)                                  # keep disk small; the state file marks the day as done
@@ -194,7 +206,7 @@ def main():
     print("candidates to read:", len(todo), dict(stats))
     todo = todo[: a.max_probe]
     added = []
-    deadline = time.time() + 60 * 60      # reading budget: stop well inside the weekly run's 90 minute limit and save what was found
+    deadline = started + 75 * 60          # stop well inside the weekly run's 90 minute limit and save what was found
     unread = []
 
     async def run():

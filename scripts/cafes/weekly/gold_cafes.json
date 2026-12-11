@@ -78,5 +78,17 @@
  {
   "name": "deir café",
   "city": "nashville"
+ },
+ {
+  "name": "stagger coffee",
+  "city": "los angeles"
+ },
+ {
+  "name": "cafe duro",
+  "city": "dallas"
+ },
+ {
+  "name": "humanist coffee",
+  "city": "los angeles"
  }
 ]
