@@ -1823,6 +1823,8 @@ export const en = {
   "cafe.why.reported": "Locals report it serves matcha",
   "cafe.why.owner": "The café told us it serves matcha",
   "cafe.hours.none": "Hours are not listed yet. Check with the café before you go.",
+  "cafe.hours.more": "Show more",
+  "cafe.hours.less": "Show less",
   "cafe.served.none": "We have not read individual menu items here yet.",
   "cafe.chip.specialist": "Matcha specialist",
   "city.f.all": "All",

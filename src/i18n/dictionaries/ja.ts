@@ -1729,6 +1729,8 @@ export const ja: Partial<Record<Key, string>> = {
   "cafe.why.reported": "地元の方から抹茶提供の情報あり",
   "cafe.why.owner": "お店から抹茶提供の連絡あり",
   "cafe.hours.none": "営業時間はまだ掲載されていません。お出かけ前にお店にご確認ください。",
+  "cafe.hours.more": "もっと見る",
+  "cafe.hours.less": "閉じる",
   "cafe.served.none": "個別のメニューはまだ読み取れていません。",
   "cafe.chip.specialist": "抹茶専門店",
   "city.f.all": "すべて",

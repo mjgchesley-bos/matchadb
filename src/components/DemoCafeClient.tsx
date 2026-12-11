@@ -1,6 +1,7 @@
 "use client";
 
 import { BusinessQuickLinks } from "@/components/BusinessQuickLinks";
+import { WholesaleSearchBanner } from "@/components/WholesaleSearchBanner";
 import Link from "@/i18n/Link";
 import { useEffect, useMemo, useState } from "react";
 import type { User } from "@supabase/supabase-js";
@@ -56,6 +57,7 @@ export function DemoCafeClient() {
         <DemoCtx.Provider value="cafe">
           <div key={run} className="flex flex-1 flex-col">
             <main className="mx-auto w-full max-w-4xl flex-1 px-6 py-10">
+              <WholesaleSearchBanner />
               <BusinessQuickLinks kind="cafe" />
               <p className="mb-2 font-mono text-xs uppercase tracking-[0.2em] text-forest">For café owners</p>
               <h1 className="font-display text-3xl font-semibold text-ink sm:text-4xl">Your café page</h1>

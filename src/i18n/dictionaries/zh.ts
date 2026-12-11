@@ -1728,6 +1728,8 @@ export const zh: Partial<Record<Key, string>> = {
   "cafe.why.reported": "当地人告知供应抹茶",
   "cafe.why.owner": "店家告知供应抹茶",
   "cafe.hours.none": "尚未收录营业时间。出发前请向店家确认。",
+  "cafe.hours.more": "显示更多",
+  "cafe.hours.less": "收起",
   "cafe.served.none": "尚未读取到具体的菜单项目。",
   "cafe.chip.specialist": "抹茶专门店",
   "city.f.all": "全部",

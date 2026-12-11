@@ -1,6 +1,9 @@
 "use client";
 
 import { AboutCard } from "@/components/AboutCard";
+import { OurMatcha } from "@/components/OurMatcha";
+import { HoursList } from "@/components/HoursList";
+import { MatchaPicker } from "@/components/MatchaPicker";
 import { CafeSuppliersEditor } from "@/components/CafeSuppliers";
 import Link from "@/i18n/Link";
 import { useCallback, useContext, useEffect, useRef, useState } from "react";
@@ -313,7 +316,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
     <div style={accentStyle(page.accent)} className="flex flex-col gap-5">
       <div className="rounded-md border-2 border-matcha bg-matcha-soft px-4 py-3 text-sm text-forest">
         <p className="font-medium">This is your page, exactly as visitors see it.</p>
-        <p className="mt-0.5">Click the green <strong>Edit</strong> button on any part (logo, cover photo, tagline, links, hours, shop, about, photos, menu) to change it right where it sits. Dashed boxes are empty spots waiting for you.</p>
+        <p className="mt-0.5">Click the green <strong>Edit</strong> button on any part (logo, cover photo, tagline, links, hours, our matcha, shop, about, photos, menu) to change it right where it sits. Dashed boxes are empty spots waiting for you.</p>
         <p className="mt-1">To change the order of your cards, drag a card by its dotted bar, or use <strong>Up</strong> and <strong>Down</strong>. The new order saves by itself.</p>
         <div className="mt-3 flex flex-wrap items-center gap-3">
           {(cafe.slug || demo) && (
@@ -416,14 +419,11 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
       </section>
               </>
             ))}
-          </div>
 
-          <div className="flex flex-col gap-4">
-            {hole("The map of your café shows here.", "h-40")}
             {zone("hours", "hours", hoursList.length ? (
-              <div className="rounded-sm border border-line bg-paper-raised p-4">
+              <div className="max-w-md rounded-sm border border-line bg-paper-raised p-4">
                 <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Hours</h2>
-                <ul className="mt-2 flex flex-col gap-1 pr-24 text-sm text-ink-muted">{hoursList.map((h) => <li key={h}>{h}</li>)}</ul>
+                <HoursList rows={DAYS.filter(([k]) => page.hours[k]?.trim()).map(([k, name]) => ({ label: name, value: page.hours[k] }))} more="Show more" less="Show less" />
                 <p className="mt-2 text-xs text-ink-faint">Set by the owner.</p>
               </div>
             ) : hole("Your opening hours show here."), <section className="" aria-labelledby="hr-h">
@@ -438,6 +438,18 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
           <label className={lbl}>Public email (shown on your page)<input type="email" maxLength={120} value={page.public_email ?? ""} onChange={(e) => set("public_email", e.target.value)} className={input} /></label>
         </div>
       </section>)}
+          </div>
+
+          <div className="flex flex-col gap-4">
+            {hole("The map of your café shows here.", "h-40")}
+            {zone("matcha", "our matcha", page.matcha_picks?.length || page.matcha_info
+              ? <OurMatcha picks={page.matcha_picks ?? []} text={page.matcha_info} />
+              : hole("Our matcha: choose the brand or product you serve from our database."), (
+              <>
+                <MatchaPicker cafeId={cafe.id} picks={page.matcha_picks ?? []} onChange={(next) => setPage((p) => (p ? { ...p, matcha_picks: next } : p))} />
+                <label className={lbl}>Anything else about it (farm, region, grade; optional)<textarea rows={3} maxLength={800} value={page.matcha_info ?? ""} onChange={(e) => set("matcha_info", e.target.value)} placeholder="Ceremonial grade from Uji, Kyoto, whisked to order" className={input} /></label>
+              </>
+            ))}
           </div>
         </div>
       </header>
@@ -531,15 +543,14 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
         </section>
       ) : hole("Shop: sell tins, whisks or gift boxes from your page (optional).", "py-8"), <ProductsPanel onChange={setProducts} />) },
         reviews: { label: "Reviews, comments & photos", node: hole("Reviews and photos from members show here. MatchaDB manages these; you can reply to them from your page.", "py-6") },
-        about: { label: "About", node: zone("about", "about", (page.bio || page.matcha_info || page.amenities.length) ? (
-        <AboutCard id="ed-about" className="" name={cafe.name} story={page.bio} matcha={page.matcha_info} offers={page.amenities} logo={page.logo_path ? cafeMediaUrl(page.logo_path) : null} />
-      ) : hole("About: your story, the matcha you use and what you offer.", "py-8"), (
+        about: { label: "About", node: zone("about", "about", (page.bio || page.amenities.length) ? (
+        <AboutCard id="ed-about" className="" split="story" name={cafe.name} story={page.bio} offers={page.amenities} logo={page.logo_path ? cafeMediaUrl(page.logo_path) : null} />
+      ) : hole("About: your story and what you offer.", "py-8"), (
         <>
           <section className="" aria-labelledby="ab-h">
         <h2 id="ab-h" className={h2}>About your café</h2>
         <label className={lbl}>Tagline (one line under your name)<input maxLength={140} value={page.tagline ?? ""} onChange={(e) => set("tagline", e.target.value)} placeholder="Ceremonial matcha, made to order" className={input} /></label>
         <label className={`${lbl} mt-3`}>Your story (up to 2,500 characters)<textarea rows={6} maxLength={2500} value={page.bio ?? ""} onChange={(e) => set("bio", e.target.value)} className={input} /></label>
-        <label className={`${lbl} mt-3`}>The matcha you use: farm, region, grade (optional)<textarea rows={3} maxLength={800} value={page.matcha_info ?? ""} onChange={(e) => set("matcha_info", e.target.value)} placeholder="Ceremonial grade from Uji, Kyoto, whisked to order" className={input} /></label>
         <CafeSuppliersEditor cafeId={cafe.id} />
         <p className={`${lbl} mt-4`}>Colour theme</p>
         <div className="mt-1 flex flex-wrap gap-2" role="radiogroup" aria-label="Colour theme">

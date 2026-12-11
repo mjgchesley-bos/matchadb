@@ -37,6 +37,10 @@ import { matchaItem, menuLines, saysNothing } from "@/lib/cafe-snippet";
 import { CONTACT_EMAIL, SITE_URL } from "@/lib/site";
 import { getT } from "@/i18n/server";
 import { getCafeMatchaBrands } from "@/lib/cafe-matcha-brands";
+import { OurMatcha } from "@/components/OurMatcha";
+import { HoursList } from "@/components/HoursList";
+import { MAX_PICKS } from "@/lib/matcha-picks";
+import { getBrandProducts } from "@/lib/db";
 import { INTL_LANG, isLocale, localePath, type Locale } from "@/i18n/config";
 import { pageAlternates } from "@/i18n/seo";
 import { rich } from "@/i18n/rich";
@@ -220,6 +224,16 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   const profile = getCafeProfile(c.id);
   const owner = await getOwnerData(c.id);  // set when the verified owner has customised the page
   const claimed = !!owner || (await cafeHasOwner(c.id));  // an account already owns this café: no "claim" prompt
+  // the owner's "Our matcha" choices, looked up again so the page only ever shows what the database holds
+  const ourPicks = (
+    await Promise.all(
+      (Array.isArray(owner?.page.matcha_picks) ? owner.page.matcha_picks : []).slice(0, MAX_PICKS).map(async (p) => {
+        const rows = typeof p?.brand === "string" ? await getBrandProducts(p.brand) : [];
+        const hit = rows.find((x) => x.id === p.id);
+        return rows.length ? [{ brand: rows[0].brand_name, id: hit?.id ?? null, name: hit?.product_name ?? null }] : [];
+      })
+    )
+  ).flat();
   // "Matcha supplied by": only a café's own account can name its wholesalers
   const suppliedBy = claimed ? (await getCafeSuppliers(c.id)).flatMap((x) => { const w = supplierBySlug(x); return w ? [w] : []; }) : [];
   if (claimed) await ownedPageFreshness(c.id);  // an owner edits this page: keep its cached copy for minutes, not a day
@@ -257,7 +271,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   const specialist = c.focus || c.via === "name";
   // The About card (the owner's own, else the researched profile) sits beside the opening hours.
   const hasAbout =
-    (!!owner && !!(owner.page.bio || owner.page.matcha_info || owner.page.amenities.length > 0)) ||
+    (!!owner && !!(owner.page.bio || owner.page.matcha_info || ourPicks.length > 0 || owner.page.amenities.length > 0)) ||
     (!!profile && !!(profile.about || profile.matcha || (profile.facts?.length ?? 0) > 0) && !owner?.page.bio);
 
   // On a wide screen the matcha menu sits under the opening hours (owner 2026-12-10). A claimed page keeps the owner's own order.
@@ -379,7 +393,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
           {!menuUnderHours && menuBox}
           {menuUnderHours && fullMenu}
 
-          {getCafeMatchaBrands(c.id).length > 0 && (
+          {ourPicks.length === 0 && getCafeMatchaBrands(c.id).length > 0 && (
             <section aria-labelledby="cafe-matcha-used" className="mt-6 overflow-hidden rounded-md border-2 border-line bg-paper-raised shadow-sm">
               <div className="border-b-2 border-line px-5 py-4 sm:px-7">
                 <h2 id="cafe-matcha-used" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">The matcha they use</h2>
@@ -583,6 +597,30 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
                 )}
               </p>
             )}
+            <div className="mt-6 max-w-md">
+              <h2 className={KICK}>{t("cafe.k.hours")}</h2>
+              {siteHours ? (
+                <>
+                  <HoursList
+                    lang={cc === "JP" ? "ja" : undefined}
+                    rows={[...siteHours.h.map((h) => ({ value: h })), ...(siteHours.c ? [{ label: t("pref.closed"), value: siteHours.c }] : [])]}
+                    more={t("cafe.hours.more")}
+                    less={t("cafe.hours.less")}
+                  />
+                  <p className="mt-2 text-xs text-ink-faint">
+                    {t("cafe.hours.site", { date: siteHours.d })}{" "}
+                    <a href={siteHours.u} target="_blank" rel="noopener nofollow" className="underline hover:text-ink-muted">{t("cafe.hours.source", { host: hostOf(siteHours.u) })}</a>
+                  </p>
+                </>
+              ) : hours && hours.length > 0 ? (
+                <>
+                  <HoursList rows={formatHours(hours, c.cc).map((h) => ({ label: h.days || undefined, value: h.time }))} more={t("cafe.hours.more")} less={t("cafe.hours.less")} />
+                  <p className="mt-2 text-xs text-ink-faint">{ownerHours.length ? "Set by the owner." : profile?.hours && profile.hoursFrom !== "website" ? "As reported at opening; check before you go." : "From their website; check before you go."}</p>
+                </>
+              ) : (
+                <p className="mt-3 text-sm text-ink-muted">{t("cafe.hours.none")}</p>
+              )}
+            </div>
           </div>
           <div className="order-3 min-w-0">
             <ProductRating key={c.id} cafeId={c.id} productName={c.name} className="mt-4 rounded-[10px] border border-line bg-paper-raised px-4 py-3 max-w-md" />
@@ -624,53 +662,15 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               </a>
             </div>
             {/* under the map: what a visitor decides on. Every line is a fact we hold or the owner set. */}
-            <div className="mt-7 flex flex-col gap-7">
-          <div>
-            <h2 className={KICK}>{t("cafe.k.hours")}</h2>
-            {siteHours ? (
-              <>
-                <dl className="mt-3" lang={cc === "JP" ? "ja" : undefined}>
-                  {siteHours.h.map((h) => (
-                    <div key={h} className="border-t border-line py-2 text-[0.95rem]">
-                      <dd className="tabular-nums text-ink">{h}</dd>
-                    </div>
-                  ))}
-                  {siteHours.c && (
-                    <div className="flex items-baseline justify-between gap-4 border-t border-line py-2 text-[0.95rem]">
-                      <dt className="font-medium text-ink">{t("pref.closed")}</dt>
-                      <dd className="text-right text-ink">{siteHours.c}</dd>
-                    </div>
-                  )}
-                </dl>
-                <p className="mt-2 text-xs text-ink-faint">
-                  {t("cafe.hours.site", { date: siteHours.d })}{" "}
-                  <a href={siteHours.u} target="_blank" rel="noopener nofollow" className="underline hover:text-ink-muted">{t("cafe.hours.source", { host: hostOf(siteHours.u) })}</a>
-                </p>
-              </>
-            ) : hours && hours.length > 0 ? (
-              <>
-                <dl className="mt-3">
-                  {formatHours(hours, c.cc).map((h) => (
-                    <div key={h.days + h.time} className="flex items-baseline justify-between gap-4 border-t border-line py-2 text-[0.95rem]">
-                      {h.days && <dt className="font-medium text-ink">{h.days}</dt>}
-                      <dd className={`tabular-nums text-ink ${h.days ? "text-right" : ""}`}>{h.time}</dd>
-                    </div>
-                  ))}
-                </dl>
-                <p className="mt-2 text-xs text-ink-faint">{ownerHours.length ? "Set by the owner." : profile?.hours && profile.hoursFrom !== "website" ? "As reported at opening; check before you go." : "From their website; check before you go."}</p>
-              </>
-            ) : (
-              <p className="mt-3 text-sm text-ink-muted">{t("cafe.hours.none")}</p>
-            )}
-          </div>
-              {hasAbout && <div className="[&>div]:w-full">
-          {owner && <OwnerCafeSections part="about" aboutSplit="matcha" name={c.name} page={owner.page} photos={owner.photos} files={owner.files} products={owner.products} />}
+            {hasAbout && <div className="mt-7 flex flex-col gap-7 [&>div]:w-full">
+              <div>
+          {owner && <OurMatcha picks={ourPicks} text={owner.page.matcha_info} />}
 
           {profile && (profile.about || profile.matcha || (profile.facts?.length ?? 0) > 0) && !owner?.page.bio && (
             <AboutCard id="cafe-matcha" split="matcha" name={c.name} story={profile.about} matcha={profile.matcha} matchaLabel="The matcha" facts={(profile.facts ?? []) as [string, string][]} />
           )}
-              </div>}
-            </div>
+              </div>
+            </div>}
           </div>
           {menuUnderHours && <div className="order-4 min-w-0">{menuBox}</div>}
           </div>

@@ -46,6 +46,20 @@ export function WholesaleDirectory({ suppliers, regionOrder }: { suppliers: Supp
   const [sort, setSort] = useState<"info" | "az">("info");
   const [limit, setLimit] = useState(12);
   const [filtersOpen, setFiltersOpen] = useState(false);
+  // the three choices made on the café owner's page arrive as ?ship=&grade=&need=
+  useEffect(() => {
+    const asked = new URLSearchParams(window.location.search);
+    const wantShip = SHIP.find((c) => c === asked.get("ship"));
+    const wantGrade = (["ceremonial", "culinary"] as Grade[]).find((g) => g === asked.get("grade"));
+    const wantNeed = MUSTS.find((m) => m === asked.get("need"));
+    if (wantShip) setShip(wantShip);
+    if (wantGrade) setGrade(wantGrade);
+    if (wantNeed) setMust([wantNeed]);
+    if (wantShip || wantGrade || wantNeed) {
+      setFiltersOpen(true);
+      setTimeout(() => document.getElementById("ws-ship")?.scrollIntoView({ block: "center" }), 50);
+    }
+  }, []);
   // a link straight to one supplier (#slug) must find its card
   useEffect(() => {
     if (window.location.hash.length > 1) {

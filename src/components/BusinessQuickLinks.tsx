@@ -6,7 +6,7 @@ import { useAuth } from "@/components/AuthProvider";
 import { useSb } from "@/lib/demo";
 import { usePayConfig } from "@/lib/use-pay";
 
-// The slim shortcuts across the top of a business's page editor. Cafés get the way to wholesalers; both get their messages. Wholesalers get no
+// The slim shortcuts across the top of a business's page editor. Both get their messages (cafés reach wholesalers from the search banner above). Wholesalers get no
 // "find cafés" link: they can only reply to cafés that write to them first.
 export function BusinessQuickLinks({ kind }: { kind: "cafe" | "wholesale" }) {
   const supabase = useSb();
@@ -27,7 +27,6 @@ export function BusinessQuickLinks({ kind }: { kind: "cafe" | "wholesale" }) {
   return (
     <nav aria-label="Business shortcuts" className="mb-5 flex flex-wrap gap-2 border-b border-line pb-3">
       <Link href="/dashboard" className={`${link} bg-matcha text-paper hover:bg-forest`}>Dashboard <span aria-hidden="true">→</span></Link>
-      {kind === "cafe" && <Link href="/wholesale" className={plain}>Source matcha from wholesalers <span aria-hidden="true">→</span></Link>}
       <Link href="/messages" className={plain}>
         Messages
         {unread > 0 && <span className="rounded-full bg-matcha px-2 text-xs text-paper">{unread}</span>}

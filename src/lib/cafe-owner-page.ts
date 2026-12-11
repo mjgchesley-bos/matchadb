@@ -18,6 +18,7 @@ export type OwnerPage = {
   reservation_url: string | null;
   links: Record<string, string>;
   amenities: string[];
+  matcha_picks?: { brand: string; id: number | null; name: string | null }[] | null;   // "Our matcha" (supabase/matcha_picks.sql)
   section_order?: string[] | null;   // the owner's card order (null: standard)
 };
 export type OwnerPhoto = { id: string; path: string; caption: string | null; sort: number };

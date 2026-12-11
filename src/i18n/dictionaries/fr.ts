@@ -1712,6 +1712,8 @@ export const fr: Partial<Record<Key, string>> = {
   "cafe.why.reported": "Des habitants indiquent qu'il sert du matcha",
   "cafe.why.owner": "Le café nous a dit qu'il sert du matcha",
   "cafe.hours.none": "Les horaires ne sont pas encore indiqués. Vérifiez auprès du café avant de vous déplacer.",
+  "cafe.hours.more": "Voir plus",
+  "cafe.hours.less": "Voir moins",
   "cafe.served.none": "Nous n'avons pas encore lu le détail de la carte.",
   "cafe.chip.specialist": "Spécialiste du matcha",
   "city.f.all": "Tous",

@@ -1728,6 +1728,8 @@ export const ko: Partial<Record<Key, string>> = {
   "cafe.why.reported": "지역 주민이 말차 판매를 알려 줌",
   "cafe.why.owner": "카페가 말차 판매를 알려 줌",
   "cafe.hours.none": "영업시간이 아직 등록되지 않았습니다. 방문 전에 카페에 확인하세요.",
+  "cafe.hours.more": "더 보기",
+  "cafe.hours.less": "접기",
   "cafe.served.none": "개별 메뉴 항목은 아직 읽지 못했습니다.",
   "cafe.chip.specialist": "말차 전문점",
   "city.f.all": "전체",
