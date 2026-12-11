@@ -158,3 +158,12 @@ a, button, select, summary, label, input[type="checkbox"], input[type="radio"] {
 .cafe-look section[class*="border"] > div { padding-left: 0; padding-right: 0; border-bottom-width: 0; background-color: transparent; background-image: none; }
 .cafe-look section[class*="bg-gradient"] { background-image: none; }
 .cafe-look ul[class*="grid"] > li[class*="p-5"] { background: transparent; border-width: 1px 0 0 0; padding: 1rem 0 0; }
+
+
+/* Home page moving brand strips. Pause under the pointer or keyboard focus; no motion for people who ask for none. */
+.marquee { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.marquee-track { display: flex; width: max-content; animation: marquee linear infinite; }
+.marquee-set { display: flex; align-items: stretch; }
+.marquee:hover .marquee-track, .marquee:focus-within .marquee-track { animation-play-state: paused; }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .marquee { overflow-x: auto; } .marquee-track { animation: none; } .marquee-set[aria-hidden] { display: none; } }

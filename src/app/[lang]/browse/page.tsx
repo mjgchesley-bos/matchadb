@@ -4,6 +4,7 @@ import Link from "@/i18n/Link";
 import { getProducts, getFilterOptions, getFacetCounts, getStats, getHiddenMatches, getPopularProducts, getProductsByIds, type BrowseFilters } from "@/lib/db";
 import { getCommunityPopularIds } from "@/lib/popular";
 import { PopularRail } from "@/components/PopularRail";
+import { BrandMarquee } from "@/components/BrandMarquee";
 import { headers } from "next/headers";
 import { resolveShipsTo, shipRegionFromHeaders } from "@/lib/shipping";
 import { shipRegionLabel } from "@/components/ShippingNote";
@@ -167,6 +168,8 @@ export default async function BrowsePage({
         <h1 className="mt-2.5 text-[2.4rem] font-semibold leading-[1.05] tracking-[-0.03em] text-ink text-balance sm:text-5xl">{t("b.h1")}</h1>
         <p className="mt-3 max-w-[42em] text-lg leading-relaxed text-ink-muted">{t("b.lede", { products: n(productCount), brands: n(brandCount) })}</p>
       </header>
+
+      <BrandMarquee lang={lang} heading={false} className="mt-5 border-b border-line pb-5" />
 
       <div className="mt-7 grid grid-cols-1 gap-10 md:grid-cols-[15rem_minmax(0,1fr)]">
         <aside className="md:sticky md:top-24 md:self-start md:max-h-[calc(100vh-7rem)] md:overflow-y-auto md:overscroll-contain md:pr-3 md:-ml-1.5 md:pl-1.5">

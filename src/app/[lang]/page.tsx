@@ -19,6 +19,7 @@ import { getCafeSlimIndex } from "@/lib/cafes";
 import { GUIDES } from "@/lib/guides";
 import { SUPPLIERS } from "@/lib/suppliers";
 import { HomeCardArt } from "@/components/HomeCardArt";
+import { BrandMarquee } from "@/components/BrandMarquee";
 import { SiteSearch } from "@/components/SiteSearch";
 import { HeroLoop } from "@/components/HeroLoop";
 import { getT } from "@/i18n/server";
@@ -168,6 +169,8 @@ export default async function Home({
           className="block h-auto w-full rounded-xl object-cover lg:aspect-[21/5]"
         />
       </section>
+
+      <BrandMarquee lang={lang} className="mx-auto max-w-[74rem] px-6 pt-14" />
 
       <section className="mx-auto max-w-[74rem] px-6 pt-14 pb-14" aria-labelledby="home-use">
         <h2 id="home-use" className="text-[1.9rem] font-semibold tracking-[-0.02em] text-ink">{t("c.match.use")}</h2>
