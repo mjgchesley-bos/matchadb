@@ -1,3 +1,4 @@
+import { PageHero } from "@/components/PageUI";
 import type { Metadata } from "next";
 import Link from "@/i18n/Link";
 import { GUIDES, loadGuide } from "@/lib/guides";
@@ -47,13 +48,7 @@ export default async function GuidesIndex({ params }: { params: Promise<{ lang: 
           },
         }}
       />
-      <header className="rounded-md border-2 border-matcha bg-gradient-to-br from-matcha-soft to-paper-raised p-5 shadow-sm sm:p-8">
-        <p className="font-mono text-xs tracking-[0.2em] uppercase text-forest mb-2">{t("footer.guides")}</p>
-        <h1 className="font-display text-3xl sm:text-5xl font-semibold text-ink leading-tight text-balance">{t("g.idx.h1")}</h1>
-        <p className="mt-4 max-w-3xl text-lg text-ink-muted leading-relaxed">
-          {t("g.idx.lead")}
-        </p>
-      </header>
+      <PageHero image="scooping-gloves" eyebrow={t("footer.guides")} title={t("g.idx.h1")} lede={t("g.idx.lead")} />
 
       <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-4">
         {loaded.map(({ guide, ctx }) => (

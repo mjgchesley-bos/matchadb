@@ -10,7 +10,7 @@ import { getT, getTV } from "@/i18n/server";
 import type { Locale } from "@/i18n/config";
 
 // showListed: also print the date the seller listed the product (used when the list is sorted by newest).
-export function ProductCard({ product: p, lang = "en", showListed = false }: { product: ProductRow; lang?: Locale; showListed?: boolean }) {
+export function ProductCard({ product: p, lang = "en", showListed = false, hideBrand = false }: { product: ProductRow; lang?: Locale; showListed?: boolean; hideBrand?: boolean }) {
   const link = getExternalLinkInfo(p.source_url);
   const t = getT(lang);
   const tv = getTV(lang);
@@ -20,17 +20,18 @@ export function ProductCard({ product: p, lang = "en", showListed = false }: { p
   return (
     <div className="flex flex-col rounded-[10px] border border-line bg-paper-raised p-5 transition-colors hover:border-matcha">
       <Link href={`/products/${p.id}`} className="flex flex-1 flex-col">
-        <span className="flex items-center gap-2">
-          <BrandLogo brandName={p.brand_name} logoAlt={t("pc.logoAlt", { brand: p.brand_name })} />
-          <span className="text-[0.7rem] font-semibold uppercase tracking-[0.1em] text-ink-faint">{p.brand_name}</span>
-        </span>
+        {!hideBrand && (
+          <span className="flex h-7 items-center justify-between gap-3">
+            <span className="text-[0.7rem] font-semibold uppercase tracking-[0.1em] text-ink-faint">{p.brand_name}</span>
+            <BrandLogo brandName={p.brand_name} size={24} maxWidth={92} plain logoAlt={t("pc.logoAlt", { brand: p.brand_name })} />
+          </span>
+        )}
         <span className="mt-1.5 text-[1.05rem] font-semibold leading-snug text-ink">{p.product_name}</span>
         <SellerStars productId={p.id} source={link?.hostname} showListed={showListed} lang={lang} />
         <div className="mt-3 mb-3 flex flex-wrap gap-1.5 text-xs">
           {p.grade && <span className="rounded-full bg-matcha px-2.5 py-0.5 font-semibold text-paper">{tv("grade", p.grade)}</span>}
           {p.region && <span className={soft}>{tv("region", p.region)}</span>}
-          {p.cultivar && <span className={soft}>{p.cultivar}</span>}
-          {(JSON.parse(p.flavor_tags) as string[]).slice(0, 2).map((tag) => (
+          {(JSON.parse(p.flavor_tags) as string[]).slice(0, 1).map((tag) => (
             <span key={tag} className={soft}>{tv("flavor", tag)}</span>
           ))}
           {p.organic_certified === 1 && <span className="rounded-full bg-gold-soft px-2.5 py-0.5 text-gold">{t("pc.organic")}</span>}
@@ -49,12 +50,18 @@ export function ProductCard({ product: p, lang = "en", showListed = false }: { p
             <span className="italic text-ink-faint">{t("pc.pricingOnPage")}</span>
           ) : (
             <>
-              <span className="font-semibold tabular-nums text-ink">
-                {price.text}
-                {price.caution && <span className="ml-1 text-amber-600">&#9888;</span>}
-              </span>
-              {/* only from a size the seller states, the same rule as everywhere else on the site */}
-              {!price.caution && p.price_per_gram != null && <span className="text-[0.8rem] tabular-nums text-ink-faint">{t("prod.price.per30", { price: usd30(p.price_per_gram) })}</span>}
+              {/* per 30 g leads, so cards compare at a glance; only from a size the seller states */}
+              {!price.caution && p.price_per_gram != null ? (
+                <>
+                  <span className="text-lg font-semibold tabular-nums text-ink">{t("prod.price.per30", { price: usd30(p.price_per_gram) })}</span>
+                  <span className="text-xs tabular-nums text-ink-faint">{price.text}</span>
+                </>
+              ) : (
+                <span className="font-semibold tabular-nums text-ink">
+                  {price.text}
+                  {price.caution && <span className="ml-1 text-amber-600">&#9888;</span>}
+                </span>
+              )}
             </>
           )}
         </span>

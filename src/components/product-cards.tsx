@@ -25,6 +25,7 @@ export function BrandLogo({
   allowTallerThanSize = false,
   plain = false,
   logoAlt,
+  eager = false,
 }: {
   brandName: string;
   size?: number;
@@ -49,6 +50,8 @@ export function BrandLogo({
   plain?: boolean;
   // Translated alt text (defaults to English).
   logoAlt?: string;
+  // Load at once (moving strips, where a lazy logo would pop in late).
+  eager?: boolean;
 }) {
   const src = getBrandLogoPath(brandName);
   if (!src) return null;
@@ -81,7 +84,7 @@ export function BrandLogo({
       <img
         src={src}
         alt={logoAlt ?? `${brandName} logo`}
-        loading="lazy"
+        loading={eager ? "eager" : "lazy"}
         style={{
           width: "100%",
           height: "100%",

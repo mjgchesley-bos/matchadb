@@ -1,3 +1,4 @@
+import { PageHero } from "@/components/PageUI";
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/JsonLd";
 import { WholesaleDirectory } from "@/components/WholesaleDirectory";
@@ -47,22 +48,15 @@ export default async function WholesalePage({ params }: { params: Promise<{ lang
           },
         }}
       />
-      <header className="rounded-md border-2 border-matcha bg-gradient-to-br from-matcha-soft to-paper-raised px-4 py-4 shadow-sm sm:px-6 sm:py-5">
-        <p className="font-mono text-[0.65rem] tracking-[0.2em] uppercase text-forest">{t("footer.wholesale")}</p>
-        <h1 className="mt-1 font-display text-2xl sm:text-3xl font-semibold text-ink leading-tight text-balance">
-          {t("ws.h1")}
-        </h1>
-        <p className="mt-2 text-sm sm:text-base text-ink-muted leading-snug line-clamp-2 sm:line-clamp-none">
-          {t(independent === 1 ? "ws.lead.one" : "ws.lead.other", { from: fromBrands, brands: brandCount, n: independent })}
-        </p>
+      <PageHero image="pour-whisks-counter" eyebrow={t("footer.wholesale")} title={t("ws.h1")} lede={t(independent === 1 ? "ws.lead.one" : "ws.lead.other", { from: fromBrands, brands: brandCount, n: independent })}>
         {/* the caveats stay on the page (and in its HTML), one tap away */}
-        <details className="mt-2 text-xs sm:text-sm text-ink-muted">
+        <details className="mt-3 text-sm text-ink-muted">
           <summary className="w-fit cursor-pointer font-medium text-matcha underline underline-offset-2 hover:text-forest">{t("ws.lead2.more")}</summary>
-          <p className="mt-1.5 leading-relaxed">{t("ws.lead2")}</p>
+          <p className="mt-1.5 max-w-3xl leading-relaxed">{t("ws.lead2")}</p>
         </details>
         {/* what a café owner can do here (2026-12-03) */}
-        <p className="mt-3 border-t border-matcha/30 pt-3 text-sm leading-snug text-ink">{t("ws.tools")}</p>
-      </header>
+        <p className="mt-3 text-sm leading-snug text-ink">{t("ws.tools")}</p>
+      </PageHero>
 
       <div className="mt-4">
         <WholesaleDirectory suppliers={suppliers} regionOrder={REGION_ORDER} />

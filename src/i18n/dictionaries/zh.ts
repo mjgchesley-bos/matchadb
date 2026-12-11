@@ -1764,5 +1764,15 @@ export const zh: Partial<Record<Key, string>> = {
   "pc.sellerSite": "卖家网站",
   "pc.source": "来源：{host}",
   "pc.listed": "上架日期 {date}",
+  "h.use.tea": "当茶喝",
+  "h.use.tea.d": "点茶：薄茶或浓茶",
+  "h.use.lattes": "做拿铁",
+  "h.use.lattes.d": "加牛奶，冷热皆宜",
+  "h.use.kitchen": "下厨用",
+  "h.use.kitchen.d": "烘焙和烹饪",
+  "br.fact.products": "产品数",
+  "br.fact.per30": "每30克价格",
+  "br.fact.grades": "等级",
+  "br.fact.range": "{lo}–{hi}",
   // @@END
 };

@@ -1935,6 +1935,16 @@ export const en = {
   "c.weo.btn": "Stop these emails",
   "c.weo.done": "Done. We will not email this address about café requests again.",
   "c.weo.bad": "This link is not valid any more. Write to hello@matchadb.com and we will switch the emails off for you.",
+  "h.use.tea": "As tea",
+  "h.use.tea.d": "Whisked, usucha or koicha",
+  "h.use.lattes": "In lattes",
+  "h.use.lattes.d": "Hot or iced, with milk",
+  "h.use.kitchen": "In the kitchen",
+  "h.use.kitchen.d": "Baking and cooking",
+  "br.fact.products": "Products",
+  "br.fact.per30": "Price per 30 g",
+  "br.fact.grades": "Grades",
+  "br.fact.range": "{lo} to {hi}",
   // @@END
 } as const;
 

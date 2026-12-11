@@ -5,20 +5,12 @@ import Link from "@/i18n/Link";
 import {
   getStats,
   getProducts,
-  getFilterOptions,
-  getTieredPicks,
   getPopularProducts,
-  getProductsByIds,
-  POPULAR_BRANDS,
   type BrowseFilters,
 } from "@/lib/db";
 import { toArr, toStr } from "@/lib/searchParams";
 import { resolveShipsTo } from "@/lib/shipping";
-import { BrandLogo } from "@/components/product-cards";
-import { ProductCard, TieredPickCard } from "@/components/ProductCard";
-import { MatchTool } from "@/components/MatchTool";
-import { PopularRail } from "@/components/PopularRail";
-import { getCommunityPopularIds } from "@/lib/popular";
+import { ProductCard } from "@/components/ProductCard";
 import { JsonLd } from "@/components/JsonLd";
 import { SITE_URL, SITE_NAME, CONTACT_EMAIL, SOCIAL_PROFILES } from "@/lib/site";
 import { MIN_CAFES_FOR_CITY_PAGE, cityLabel, cityPath, getPlaceIndex } from "@/lib/cafe-places";
@@ -33,11 +25,8 @@ import { getT } from "@/i18n/server";
 import { isLocale, fmtNum, type Locale } from "@/i18n/config";
 import { pageAlternates } from "@/i18n/seo";
 
-// Abbreviated relative to /browse's full result set + pagination -- the home
-// page shows a sample plus a link to the full database rather than paging.
-const HOME_PAGE_SIZE = 12;
-// How many products the "Popular right now" column shows.
-const RAIL_SIZE = 4;
+// How many products the "Popular right now" row shows.
+const HOME_POPULAR = 4;
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang } = await params;
@@ -64,59 +53,12 @@ export default async function Home({
   const lang: Locale = rawLang;
   const t = getT(lang);
   const n = (x: number) => fmtNum(lang, x);
-  // The match tool opens the Product database with the visitor's choice, so the home page itself never has filters.
-  const sp: Record<string, string | string[] | undefined> = {};
   const { brandCount, productCount } = await getStats();
   const cafeCount = getCafeSlimIndex().size;
 
-  // Home is a matching tool, not a database search -- only grade/use/flavor
-  // are exposed here. Search, brand, region, price, and the QA-flag
-  // checkboxes are database-search concerns that live on /browse.
-  const filters: BrowseFilters = {
-    grades: toArr(sp.grade),
-    flavors: toArr(sp.flavor),
-    uses: toArr(sp.use),
-    // Only applied when the visitor picks a region; by default nothing is hidden.
-    shipsTo: resolveShipsTo(toStr(sp.ships)),
-    page: 1,
-    pageSize: HOME_PAGE_SIZE,
-  };
-
-  // Before any selection, an alphabetical sample just surfaces whatever
-  // brand starts with "A" -- swap in a curated round-robin of popular
-  // brands instead. Once a filter is applied, that curation doesn't apply
-  // (the visitor is now asking a specific question), so fall back to the
-  // normal filtered/alphabetical result set.
-  const noFiltersSelected =
-    filters.grades!.length === 0 && filters.flavors!.length === 0 && filters.uses!.length === 0;
-
-  const [{ products: defaultProducts, total }, filterOptions, tieredPicks, popularPool, communityIds] = await Promise.all([
-    getProducts(filters),
-    getFilterOptions(),
-    getTieredPicks(filters),
-    // A few extra beyond the grid, to top up the "Popular right now" column.
-    noFiltersSelected ? getPopularProducts(HOME_PAGE_SIZE + RAIL_SIZE, filters.shipsTo) : Promise.resolve(null),
-    noFiltersSelected ? getCommunityPopularIds() : Promise.resolve([] as number[]),
-  ]);
-  const products = popularPool ? popularPool.slice(0, HOME_PAGE_SIZE) : defaultProducts;
-
-  // "Popular right now": member favorites first, then well-known staples to fill the column. Only on
-  // the unfiltered home view; once someone filters, the results get the full width.
-  let rail: { products: typeof products; fromMembers: number } | null = null;
-  if (popularPool) {
-    const community = (await getProductsByIds(communityIds.slice(0, RAIL_SIZE * 2), filters.shipsTo)).slice(0, RAIL_SIZE);
-    const seen = new Set(community.map((p) => p.id));
-    const fill = popularPool.slice(HOME_PAGE_SIZE).filter((p) => !seen.has(p.id));
-    const railProducts = [...community, ...fill].slice(0, RAIL_SIZE);
-    if (railProducts.length > 0) rail = { products: railProducts, fromMembers: community.length };
-  }
-
-  const seeAllParams = new URLSearchParams();
-  for (const [k, v] of Object.entries(sp)) {
-    if (!v) continue;
-    for (const item of Array.isArray(v) ? v : [v]) seeAllParams.append(k, item);
-  }
-  const seeAllHref = seeAllParams.toString() ? `/browse?${seeAllParams.toString()}` : "/browse";
+  // Only products that ship to the default region. A curated round of popular brands, not an alphabetical sample.
+  const filters: BrowseFilters = { shipsTo: resolveShipsTo(undefined), page: 1, pageSize: HOME_POPULAR };
+  const [{ total }, popular] = await Promise.all([getProducts(filters), getPopularProducts(HOME_POPULAR, filters.shipsTo)]);
 
   const countryCount = getPlaceIndex().countries.size;
   // the towns with the most matcha cafés, linked from the home page (a way in for people and for search engines)
@@ -190,7 +132,7 @@ export default async function Home({
       </section>
 
       <section className="mx-auto max-w-[74rem] px-6">
-        <div className="grid gap-4 border-t border-line pt-8 md:grid-cols-3">
+        <div className="grid gap-4 pt-8 md:grid-cols-3">
           {doors.map((d) => (
             <div key={d.href} className="flex flex-col overflow-hidden rounded-[10px] border border-line bg-paper-raised">
               <Link href={d.href} tabIndex={-1} aria-hidden="true" className="block border-b border-line"><HomeCardArt kind={d.art} /></Link>
@@ -227,121 +169,59 @@ export default async function Home({
         />
       </section>
 
-      <section className="max-w-6xl mx-auto px-6 pt-14 pb-2 text-center">
-        <h2 className="font-display text-2xl sm:text-3xl font-semibold text-ink mb-8">{t("h.brands.title")}</h2>
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-x-6 gap-y-8 items-start">
-          {POPULAR_BRANDS.map((b) => (
-            <Link
-              key={b}
-              href={`/brands/${encodeURIComponent(b)}`}
-              className="group flex flex-col items-center gap-3 p-3 rounded-sm"
-            >
-              <span className="transition-transform group-hover:-translate-y-0.5">
-                <BrandLogo brandName={b} size={88} maxWidth={150} allowTallerThanSize plain logoAlt={t("pc.logoAlt", { brand: b })} />
-              </span>
-              <span className="text-sm text-ink-muted text-center leading-snug group-hover:text-ink transition-colors">
-                {b}
+      <section className="mx-auto max-w-[74rem] px-6 pt-14 pb-14" aria-labelledby="home-use">
+        <h2 id="home-use" className="text-[1.9rem] font-semibold tracking-[-0.02em] text-ink">{t("c.match.use")}</h2>
+        <div className="mt-6 grid gap-4 sm:grid-cols-3">
+          {([["Tea", "open-tin", "tea"], ["Lattes", "pour-iced-latte", "lattes"], ["Culinary", "sifting-powder", "kitchen"]] as const).map(([use, img, key]) => (
+            <Link key={use} href={`/browse?use=${use}`} className="group block overflow-hidden rounded-[6px] border border-line bg-paper-raised">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={`/images/hero-loop/${img}-700.webp`} alt="" loading="lazy" className="block aspect-[4/3] w-full object-cover" />
+              <span className="flex items-center justify-between gap-3 px-5 py-4">
+                <span><span className="block text-xl font-semibold text-ink">{t(`h.use.${key}`)}</span><span className="block text-sm text-ink-muted">{t(`h.use.${key}.d`)}</span></span>
+                <span aria-hidden="true" className="text-xl text-matcha transition-transform group-hover:translate-x-1">&rarr;</span>
               </span>
             </Link>
           ))}
         </div>
-      </section>
-
-      <section className={`${rail ? "max-w-[88rem]" : "max-w-7xl"} mx-auto px-6 pt-12 pb-16`}>
-        <div className="flex flex-col gap-10 lg:flex-row lg:items-start lg:gap-12">
-          <aside className="lg:w-72 lg:shrink-0 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto lg:-ml-1.5 lg:pl-1.5">
-            <p className="font-mono text-sm tracking-[0.2em] uppercase text-forest mb-6">{t("h.match.eyebrow")}</p>
-            <MatchTool filters={filters} options={filterOptions} clearHref="/" target="/browse" compact />
-          </aside>
-
-          <div className="min-w-0 flex-1">
-            {rail && (
-              <div className="mb-8 xl:hidden">
-                <PopularRail products={rail.products} fromMembers={rail.fromMembers} layout="strip" lang={lang} />
-              </div>
-            )}
-            {tieredPicks && !noFiltersSelected && (
-              <div className="mb-10">
-                <p className="font-mono text-sm tracking-[0.2em] uppercase text-forest mb-4">
-                  {t("pick.eyebrow")}
-                </p>
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                  <TieredPickCard label={t("pick.budget")} product={tieredPicks.cheap} lang={lang} />
-                  <TieredPickCard label={t("pick.mid")} product={tieredPicks.mid} lang={lang} />
-                  <TieredPickCard label={t("pick.premium")} product={tieredPicks.premium} lang={lang} />
-                </div>
-              </div>
-            )}
-
-            <p className="text-sm text-ink-muted mb-5">
-              {t(total === 1 ? "list.showing.one" : "list.showing.other", { shown: n(products.length), total: n(total) })}
-            </p>
-
-            {products.length > 0 ? (
-              <div className={`grid grid-cols-1 sm:grid-cols-2 ${rail ? "" : "xl:grid-cols-3"} gap-4`}>
-                {products.map((p) => (
-                  <ProductCard key={p.id} product={p} lang={lang} />
-                ))}
-              </div>
-            ) : (
-              <p className="text-ink-muted">{t("h.empty")}</p>
-            )}
-
-            {total > products.length && (
-              <div className="mt-8 text-center">
-                <Link
-                  href={seeAllHref}
-                  className="group inline-flex items-center gap-2 text-matcha hover:text-forest font-medium transition-colors"
-                >
-                  {t("h.seeAll", { total: n(total) })}
-                  <span className="transition-transform group-hover:translate-x-1">&rarr;</span>
-                </Link>
-              </div>
-            )}
-          </div>
-
-          {rail && (
-            <aside className="hidden xl:block xl:w-64 xl:shrink-0 xl:sticky xl:top-24">
-              <PopularRail products={rail.products} fromMembers={rail.fromMembers} layout="column" lang={lang} />
-            </aside>
-          )}
+        <div className="mt-10 flex items-baseline justify-between gap-4">
+          <h2 className="text-[1.4rem] font-semibold tracking-[-0.02em] text-ink">{t("pop.title")}</h2>
+          <Link href="/browse" className="text-sm font-medium text-matcha hover:text-forest">{t("h.seeAll", { total: n(total) })} &rarr;</Link>
+        </div>
+        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {popular.map((p) => <ProductCard key={p.id} product={p} lang={lang} />)}
         </div>
       </section>
 
       {topCities.length > 0 && (
-        <section className="max-w-5xl mx-auto px-6 pb-12" aria-labelledby="home-cities">
-          <div className="flex items-baseline justify-between gap-4 mb-4">
-            <h2 id="home-cities" className="font-display text-2xl sm:text-3xl font-semibold text-ink">Matcha by city</h2>
-            <Link href="/cafes/in" className="text-matcha hover:text-forest text-sm whitespace-nowrap">All cities &rarr;</Link>
+        <section className="mx-auto max-w-[74rem] px-6 pb-12" aria-labelledby="home-cities">
+          <div className="flex items-baseline justify-between gap-4 border-t-2 border-ink pt-4">
+            <h2 id="home-cities" className="text-[1.4rem] font-semibold tracking-[-0.02em] text-ink">Matcha cafés by city</h2>
+            <Link href="/cafes/in" className="text-matcha hover:text-forest text-sm font-medium whitespace-nowrap">All cities &rarr;</Link>
           </div>
-          <div className="flex flex-wrap gap-2.5">
+          <ul className="mt-3 grid grid-cols-2 gap-x-8 sm:grid-cols-3 lg:grid-cols-6">
             {topCities.map((c) => (
-              <Link key={`${c.cc}/${c.slug}`} href={cityPath(c)} className="rounded-full border-2 border-line-strong px-4 py-2 text-sm font-medium text-ink-muted hover:border-matcha hover:text-matcha transition-colors">
-                {cityLabel(c, lang)} ({c.cafes.length})
-              </Link>
+              <li key={`${c.cc}/${c.slug}`} className="border-b border-line">
+                <Link href={cityPath(c)} className="flex items-baseline justify-between gap-2 py-2.5 text-ink hover:text-matcha">
+                  <span className="truncate">{cityLabel(c, lang)}</span><span className="text-xs tabular-nums text-ink-faint">{c.cafes.length}</span>
+                </Link>
+              </li>
             ))}
-          </div>
+          </ul>
         </section>
       )}
 
-      <section className="max-w-5xl mx-auto px-6 pb-12">
-        <div className="flex items-baseline justify-between gap-4 mb-4">
-          <h2 className="font-display text-2xl sm:text-3xl font-semibold text-ink">{t("h.guides.title")}</h2>
-          <Link href="/guides" className="text-matcha hover:text-forest text-sm whitespace-nowrap">
-            {t("h.guides.all")} &rarr;
-          </Link>
+      <section className="mx-auto max-w-[74rem] px-6 pb-14">
+        <div className="flex items-baseline justify-between gap-4 border-t-2 border-ink pt-4">
+          <h2 className="text-[1.4rem] font-semibold tracking-[-0.02em] text-ink">{t("h.guides.title")}</h2>
+          <Link href="/guides" className="text-matcha hover:text-forest text-sm font-medium whitespace-nowrap">{t("h.guides.all")} &rarr;</Link>
         </div>
-        <div className="flex flex-wrap gap-2.5">
+        <ul className="mt-3 grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
           {GUIDES.map((g) => (
-            <Link
-              key={g.slug}
-              href={`/guides/${g.slug}`}
-              className="rounded-full border-2 border-line-strong px-4 py-2 text-sm font-medium text-ink-muted hover:border-matcha hover:text-matcha transition-colors"
-            >
-              {g.h1}
-            </Link>
+            <li key={g.slug} className="border-b border-line">
+              <Link href={`/guides/${g.slug}`} className="block py-2.5 text-ink hover:text-matcha">{g.h1}</Link>
+            </li>
           ))}
-        </div>
+        </ul>
       </section>
 
       {lang === "en" && <AboutMatchaDB />}

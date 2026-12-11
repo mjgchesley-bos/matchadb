@@ -4,12 +4,14 @@ import type { ReactNode } from "react";
 // (mono uppercase header), and outlined stat tiles. Plain server markup, no scripts.
 export const PANEL = "rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm sm:p-6";
 
-export function PageHero({ eyebrow, title, lede, tiles, children }: { eyebrow?: string; title: ReactNode; lede?: ReactNode; tiles?: [string, string][]; children?: ReactNode }) {
+export function PageHero({ eyebrow, title, lede, tiles, image = "farmhouse-terraces", children }: { eyebrow?: string; title: ReactNode; lede?: ReactNode; tiles?: [string, string][]; image?: string; children?: ReactNode }) {
   return (
-    <header className="rounded-md border-2 border-matcha bg-gradient-to-br from-matcha-soft to-paper-raised p-5 shadow-sm sm:p-8">
-      {eyebrow && <p className="mb-2 font-mono text-xs uppercase tracking-[0.2em] text-forest">{eyebrow}</p>}
-      <h1 className="font-display text-3xl font-semibold leading-tight text-ink text-balance sm:text-5xl">{title}</h1>
-      {lede && <p className="mt-4 max-w-3xl text-lg leading-relaxed text-ink-muted">{lede}</p>}
+    <header className="border-b border-line pb-6">
+      {/* eslint-disable-next-line @next/next/no-img-element */}
+      <img src={`/images/hero-loop/${image}-1200.webp`} srcSet={`/images/hero-loop/${image}-700.webp 700w, /images/hero-loop/${image}-1200.webp 1200w`} sizes="(min-width: 1100px) 1050px, 100vw" alt="" className="block h-48 w-full rounded-[6px] object-cover sm:h-80" />
+      {eyebrow && <p className="mt-6 text-xs font-semibold uppercase tracking-[0.12em] text-forest">{eyebrow}</p>}
+      <h1 className="mt-2 text-3xl font-semibold leading-tight tracking-[-0.03em] text-ink text-balance sm:text-5xl">{title}</h1>
+      {lede && <p className="mt-3 max-w-3xl text-lg leading-relaxed text-ink-muted">{lede}</p>}
       {tiles && tiles.length > 0 && <Tiles tiles={tiles} className="mt-6" />}
       {children}
     </header>

@@ -1765,5 +1765,15 @@ export const ja: Partial<Record<Key, string>> = {
   "pc.sellerSite": "販売元サイト",
   "pc.source": "出典：{host}",
   "pc.listed": "掲載日 {date}",
+  "h.use.tea": "お茶として",
+  "h.use.tea.d": "点てて、薄茶や濃茶に",
+  "h.use.lattes": "ラテで",
+  "h.use.lattes.d": "ミルクと合わせて、ホットでもアイスでも",
+  "h.use.kitchen": "料理に",
+  "h.use.kitchen.d": "お菓子作りや料理に",
+  "br.fact.products": "商品数",
+  "br.fact.per30": "30gあたりの価格",
+  "br.fact.grades": "グレード",
+  "br.fact.range": "{lo}〜{hi}",
   // @@END
 };

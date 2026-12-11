@@ -7,8 +7,7 @@ import { ownedPageFreshness } from "@/lib/cafe-owner-page-server";
 import { OWNER_ID_BASE } from "@/lib/b2c-overlay";
 import { getBrandProducts, getComparablePrices, recheckOwnerListings } from "@/lib/db";
 import { getBrandSummary } from "@/lib/product-insight";
-import { formatPrice } from "@/lib/price";
-import { getExternalLinkInfo } from "@/lib/links";
+import { ProductCard } from "@/components/ProductCard";
 import { Comments } from "@/components/Comments";
 import { FavoriteBrandButton } from "@/components/FavoriteBrandButton";
 import { BrandLogo } from "@/components/product-cards";
@@ -125,7 +124,7 @@ export default async function BrandPage({
   const fmtChecked = (iso: string) => new Date(iso + "T12:00:00").toLocaleDateString(INTL_LANG[lang], { year: "numeric", month: "short", day: "numeric" });
 
   return (
-    <main className="flex-1 max-w-4xl mx-auto w-full px-6 py-10">
+    <main className="cafe-look flex-1 max-w-5xl mx-auto w-full px-6 py-10">
       <JsonLd
         data={{
           "@context": "https://schema.org",
@@ -174,35 +173,32 @@ export default async function BrandPage({
         <span aria-hidden="true">/</span>
         <span className="text-ink-faint truncate">{brandName}</span>
       </nav>
-      <header className="mt-3 rounded-md border-2 border-matcha bg-gradient-to-br from-matcha-soft to-paper-raised p-5 shadow-sm sm:p-8">
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-2 mb-1.5">
-        <BrandLogo brandName={brandName} size={56} allowTallerThanSize />
-        <h1 className="font-display text-3xl sm:text-4xl font-semibold text-ink">{brandName}</h1>
-      </div>
-      <p className="text-sm text-ink-muted mb-3">
-        {t(products.length === 1 ? "br.count.one" : "br.count.other", { n: products.length })}
-      </p>
-      <p className="text-ink-muted leading-relaxed max-w-2xl">{summary.join(" ")}</p>
-      {(() => {
-        const prod = PRODUCERS.find((x) => x.brand === brandName);
-        return prod && lang === "en" ? (
-          <p className="mt-3 text-sm">
-            <Link href={`/producers/${prod.slug}`} className="text-matcha underline hover:text-forest">The story of {prod.name}: its history, family and where it is</Link>
-          </p>
-        ) : null;
-      })()}
-      {faq.length > 0 && (
-        <dl className="mt-5 max-w-2xl rounded-sm border-2 border-line bg-paper-raised px-4 py-3 text-sm">
-          {faq.map((f) => (
-            <div key={f.q} className="py-1.5">
-              <dt className="font-medium text-ink">{f.q}</dt>
-              <dd className="text-ink-muted">{f.a}</dd>
+      <header className="mt-5 border-b border-line pb-8">
+        <BrandLogo brandName={brandName} size={64} maxWidth={260} allowTallerThanSize plain />
+        <h1 className="mt-4 text-4xl sm:text-6xl font-semibold tracking-[-0.035em] text-ink">{brandName}</h1>
+        <dl className="mt-6 flex flex-wrap gap-x-12 gap-y-4">
+          {([
+            [t("br.fact.products"), String(products.length)],
+            ...(per30.length ? [[t("br.fact.per30"), per30.length > 1 ? t("br.fact.range", { lo: usd30(per30[0]), hi: usd30(per30[per30.length - 1]) }) : usd30(per30[0])]] : []),
+            ...(grades.length ? [[t("br.fact.grades"), grades.join(", ")]] : []),
+          ] as [string, string][]).map(([k, v]) => (
+            <div key={k}>
+              <dt className="text-xs font-semibold uppercase tracking-[0.1em] text-ink-faint">{k}</dt>
+              <dd className="mt-1 text-xl font-semibold tabular-nums text-ink first-letter:uppercase">{v}</dd>
             </div>
           ))}
         </dl>
-      )}
-      <FavoriteBrandButton brand={brandName} />
-      <ShippingNote brand={brandName} lang={lang} />
+        <p className="mt-6 max-w-2xl leading-relaxed text-ink-muted">{summary.join(" ")}</p>
+        {(() => {
+          const prod = PRODUCERS.find((x) => x.brand === brandName);
+          return prod && lang === "en" ? (
+            <p className="mt-3 text-sm">
+              <Link href={`/producers/${prod.slug}`} className="text-matcha underline hover:text-forest">The story of {prod.name}: its history, family and where it is</Link>
+            </p>
+          ) : null;
+        })()}
+        <FavoriteBrandButton brand={brandName} />
+        <ShippingNote brand={brandName} lang={lang} />
       </header>
       {wholesale.length > 0 && (
         <p className="mt-3 text-sm text-ink-muted">
@@ -218,75 +214,8 @@ export default async function BrandPage({
       )}
       <div className="mb-8" />
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        {products.map((p) => {
-          const link = getExternalLinkInfo(p.source_url);
-          return (
-            <div
-              key={p.id}
-              className="border border-line rounded-sm p-4 hover:border-matcha bg-paper-raised hover:bg-matcha-soft transition-colors flex flex-col gap-1"
-            >
-              <Link href={`/products/${p.id}`} className="flex flex-col gap-1">
-                <span className="font-medium text-ink">{p.product_name}</span>
-                {link && <span className="text-xs text-ink-faint truncate">{link.hostname}</span>}
-                <div className="flex flex-wrap gap-1.5 mt-1.5 text-xs">
-                  {p.grade && (
-                    <span className="rounded-full bg-matcha-soft text-matcha-ink px-2 py-0.5">
-                      {tv("grade", p.grade)}
-                    </span>
-                  )}
-                  {(JSON.parse(p.flavor_tags) as string[]).slice(0, 2).map((tag) => (
-                    <span
-                      key={tag}
-                      className="rounded-full bg-paper-raised border border-line-strong text-ink-muted px-2 py-0.5"
-                    >
-                      {tv("flavor", tag)}
-                    </span>
-                  ))}
-                  {p.provided_by_brand === 1 && <span className="rounded-full border border-matcha text-forest px-2 py-0.5 font-medium">{p.owner_seller ? t("pc.bySeller", { name: p.owner_seller }) : t("pc.byBrand")}</span>}
-                  {p.not_found === 1 && (
-                    <span className="rounded-full bg-red-50 border border-red-200 text-red-700 dark:bg-red-950/60 dark:border-red-800 dark:text-red-200 font-medium px-2 py-0.5">
-                      {t("br.unverifiable")}
-                    </span>
-                  )}
-                </div>
-                {(() => {
-                  const price = formatPrice(p, t("price.converted"));
-                  if (price.kind === "unresolved") {
-                    return (
-                      <span className="text-sm mt-1.5 text-ink-faint italic">
-                        {p.source_url ? t("prod.price.seeSite") : t("prod.price.notConfirmed")}
-                      </span>
-                    );
-                  }
-                  if (price.kind === "linkOnly") {
-                    return (
-                      <span className="text-sm mt-1.5 text-ink-faint italic">
-                        {t("br.price.onPage")}
-                      </span>
-                    );
-                  }
-                  return (
-                    <span className="text-sm mt-1.5 tabular-nums text-ink">
-                      {price.text}
-                      {price.caution && <span className="text-amber-600 ml-1">&#9888;</span>}
-                    </span>
-                  );
-                })()}
-              </Link>
-              {link && (
-                <a
-                  href={link.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-xs text-matcha hover:text-forest transition-colors mt-1.5"
-                >
-                  {link.amazon ? t("prod.link.amazon") : t("prod.link.view")} &rarr;
-                </a>
-              )}
-            </div>
-          );
-        })}
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        {products.map((p) => <ProductCard key={p.id} product={p} lang={lang} hideBrand />)}
       </div>
 
       {priceCtx && (
@@ -463,6 +392,19 @@ export default async function BrandPage({
               </Link>
             ))}
           </div>
+        </section>
+      )}
+
+      {faq.length > 0 && (
+        <section className="mt-12 border-t-2 border-ink pt-4" aria-label="Questions">
+          <dl className="grid gap-x-10 gap-y-5 sm:grid-cols-2">
+            {faq.map((f) => (
+              <div key={f.q}>
+                <dt className="font-semibold text-ink">{f.q}</dt>
+                <dd className="mt-1 text-sm leading-relaxed text-ink-muted">{f.a}</dd>
+              </div>
+            ))}
+          </dl>
         </section>
       )}
 

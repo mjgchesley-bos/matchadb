@@ -1764,5 +1764,15 @@ export const ko: Partial<Record<Key, string>> = {
   "pc.sellerSite": "판매처 사이트",
   "pc.source": "출처: {host}",
   "pc.listed": "등록일 {date}",
+  "h.use.tea": "차로",
+  "h.use.tea.d": "격불해 우스차나 고이차로",
+  "h.use.lattes": "라떼로",
+  "h.use.lattes.d": "우유와 함께, 따뜻하게 또는 아이스로",
+  "h.use.kitchen": "주방에서",
+  "h.use.kitchen.d": "베이킹과 요리용",
+  "br.fact.products": "제품 수",
+  "br.fact.per30": "30g당 가격",
+  "br.fact.grades": "등급",
+  "br.fact.range": "{lo}~{hi}",
   // @@END
 };

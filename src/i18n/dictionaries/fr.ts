@@ -1748,5 +1748,15 @@ export const fr: Partial<Record<Key, string>> = {
   "pc.sellerSite": "sur le site du vendeur",
   "pc.source": "Source : {host}",
   "pc.listed": "Mis en ligne le {date}",
+  "h.use.tea": "En thé",
+  "h.use.tea.d": "Fouetté, usucha ou koicha",
+  "h.use.lattes": "En latte",
+  "h.use.lattes.d": "Chaud ou glacé, avec du lait",
+  "h.use.kitchen": "En cuisine",
+  "h.use.kitchen.d": "Pâtisserie et cuisine",
+  "br.fact.products": "Produits",
+  "br.fact.per30": "Prix pour 30 g",
+  "br.fact.grades": "Grades",
+  "br.fact.range": "de {lo} à {hi}",
   // @@END
 };
