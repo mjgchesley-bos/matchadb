@@ -1531,5 +1531,22 @@
     "1cc794c3ea"
    ]
   }
+ ],
+ "matchado.co.uk": [
+  {
+   "brand": "Matchado",
+   "quote": "We source the highest quality matcha, premium ingredients, and handcrafted tea tools and tableware directly from Japan.",
+   "page": "https://matchado.co.uk/pages/about-us",
+   "product": null,
+   "cafes": [
+    "fsq6919bbf",
+    "fsq652d343",
+    "6046371d29",
+    "13e3e46408",
+    "105ef8cdd9",
+    "e4fb7ae4aa",
+    "96cb167cc5"
+   ]
+  }
  ]
 }

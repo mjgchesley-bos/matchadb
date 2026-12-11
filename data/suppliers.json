@@ -6522,5 +6522,33 @@
       }
     ],
     "verified": "2026-12-11"
+  },
+  {
+    "slug": "matchado",
+    "name": "Matchado",
+    "website": "https://matchado.co.uk",
+    "url": "https://matchado.co.uk/pages/wholesale",
+    "brands": [
+      "Matchado"
+    ],
+    "tags": [
+      "cafe"
+    ],
+    "how": [
+      "form"
+    ],
+    "summary": "London Japanese tea café and retailer that supplies matcha, hojicha and handmade sweets to cafés, restaurants, retailers and event organisers.",
+    "facts": [
+      "Says it sources matcha directly from renowned tea farms in Japan, chosen by its founder",
+      "Wholesale accounts are created on its wholesale page",
+      "Its wholesale range lists single-origin matchas from Yame, Kagoshima and Kyoto, plus sweets"
+    ],
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://matchado.co.uk/pages/wholesale"
+      }
+    ],
+    "verified": "2026-12-11"
   }
 ]
