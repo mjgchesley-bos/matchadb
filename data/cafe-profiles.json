@@ -17813,26 +17813,68 @@
     "matcha": "The company grows its own tea plants, dries the leaf into tencha in an all-brick furnace and mills it into Ise matcha, which the café serves.",
     "menu": [
       {
+        "name": "Ise matcha latte, hot or iced",
+        "price": "¥500",
+        "note": "Matcha and Yamamura Dairy milk."
+      },
+      {
+        "name": "Ise stick hojicha latte, hot or iced",
+        "price": "¥500"
+      },
+      {
+        "name": "Ise matcha café latte (iced)",
+        "price": "¥700",
+        "note": "Matcha, milk and espresso, lightly sweet."
+      },
+      {
         "name": "Ise matcha soft serve",
-        "note": "Named by the café as its most popular item."
+        "price": "¥500",
+        "note": "Cup or cone."
       },
       {
-        "name": "Ise matcha latte",
-        "note": "Also as a double."
+        "name": "Ise matcha sundae",
+        "price": "¥750",
+        "note": "Matcha castella, soft serve, syrup and shiratama."
       },
       {
-        "name": "Hojicha latte"
+        "name": "Ise matcha warabi mochi parfait",
+        "price": "¥980"
       },
       {
-        "name": "Ise matcha frappé"
+        "name": "Coffee, hot or iced",
+        "price": "¥450",
+        "note": "ISE MATCHA blend by serow coffee."
       },
       {
-        "name": "Seasonal drinks and parfaits",
-        "note": "Such as a sakura matcha latte or a white peach matcha parfait."
+        "name": "Café latte, hot or iced",
+        "price": "¥500"
+      },
+      {
+        "name": "Stone-milled Ise matcha to take home",
+        "price": "¥1,944",
+        "note": "First-harvest leaf from the company's own farm."
+      },
+      {
+        "name": "Ise matcha castella",
+        "price": "¥1,620",
+        "note": "Ten slices; ¥250 for one."
+      },
+      {
+        "name": "Ise matcha pound cake",
+        "price": "¥400"
+      },
+      {
+        "name": "Ise matcha chocolate",
+        "price": "¥1,100",
+        "note": "Boxed; ¥350 for one."
+      },
+      {
+        "name": "Ise matcha syrup",
+        "price": "¥1,000"
       }
     ],
     "hours": [
-      "10am or 1pm to 5pm (see the calendar on its site)",
+      "Opens at 10:00 or 13:00 depending on the day (calendar on its site); closes at 17:00",
       "Closed Thursdays"
     ],
     "hoursFrom": "website",
@@ -17842,20 +17884,464 @@
         "914 Nagasawa-cho, Suzuka, Mie"
       ],
       [
-        "Full menu",
-        "Posted as two files on the café page, with drinks on the first and matcha sets on the second"
+        "About these prices",
+        "From the menu files on the café page, uploaded in 2021, so check before you go"
       ]
     ],
     "links": [
       {
         "label": "Café page and calendar",
         "url": "https://isematcha.co.jp/cafe/"
+      },
+      {
+        "label": "Drinks menu",
+        "url": "https://isematcha.co.jp/wp-content/uploads/2021/05/ise-matcha-cafe_menu01.pdf"
+      },
+      {
+        "label": "Matcha and sweets menu",
+        "url": "https://isematcha.co.jp/wp-content/uploads/2021/05/ise-matcha-cafe_menu02.pdf"
       }
     ],
     "sources": [
       {
         "label": "Ise Matcha Cafe page",
         "url": "https://isematcha.co.jp/cafe/"
+      },
+      {
+        "label": "Drinks menu",
+        "url": "https://isematcha.co.jp/wp-content/uploads/2021/05/ise-matcha-cafe_menu01.pdf"
+      },
+      {
+        "label": "Matcha and sweets menu",
+        "url": "https://isematcha.co.jp/wp-content/uploads/2021/05/ise-matcha-cafe_menu02.pdf"
+      }
+    ]
+  },
+  "03721a172d": {
+    "about": "Matcha Re:public is an Uji matcha brand with takeaway shops in Kyoto, Uji and Kobe, known for lattes sold in small ink-style bottles.",
+    "matcha": "The company says it uses its own high-quality first-harvest tea from Uji, stone-milled, with 100% fresh Hokkaido milk. Cups can be made with an usucha or a freshly stone-ground grade for extra.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "price": "¥690 small, ¥740 regular",
+        "note": "¥740 as an ink-bottle drink."
+      },
+      {
+        "name": "Matcha shimizu (straight matcha)",
+        "price": "¥630 small, ¥680 regular",
+        "note": "¥680 bottled."
+      },
+      {
+        "name": "Rock salt cheese matcha latte",
+        "price": "¥740 small, ¥790 regular"
+      },
+      {
+        "name": "Coffee jelly matcha latte",
+        "price": "¥740 small, ¥790 regular"
+      },
+      {
+        "name": "Rich matcha cream latte",
+        "price": "¥740 small, ¥790 regular",
+        "note": "Marked as recommended."
+      },
+      {
+        "name": "Genmai matcha cream latte",
+        "price": "¥740 small, ¥790 regular"
+      },
+      {
+        "name": "Strawberry Snow matcha latte",
+        "price": "¥840 small, ¥890 regular",
+        "note": "Seasonal."
+      },
+      {
+        "name": "Uji matcha cream frappé",
+        "price": "¥790 small, ¥840 regular"
+      },
+      {
+        "name": "Yuzu Uji matcha frappé",
+        "price": "¥670 small, ¥720 regular",
+        "note": "Seasonal."
+      },
+      {
+        "name": "Rich matcha soft serve",
+        "price": "¥600",
+        "note": "Fresh-milled matcha topping ¥80."
+      },
+      {
+        "name": "Matcha Cremia (soft cream cone)",
+        "price": "¥650"
+      },
+      {
+        "name": "Matcha and hojicha Cremia",
+        "price": "¥650"
+      },
+      {
+        "name": "Matcha tiramisu",
+        "price": "¥780"
+      },
+      {
+        "name": "Matcha tiramisu and financier set",
+        "price": "¥1,160"
+      },
+      {
+        "name": "Cup options",
+        "price": "from ¥0",
+        "note": "Usucha grade +¥220, stone-ground +¥200, extra strength +¥80, oat milk +¥100; soy milk free."
+      }
+    ],
+    "facts": [
+      [
+        "About this menu",
+        "The brand's published takeaway menu; it does not name a shop, so items and prices may differ here. It shows 10am to 6pm"
+      ],
+      [
+        "Drink by",
+        "Within one hour of purchase"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Matcha Re:public website",
+        "url": "https://www.matcha-republic.com/"
+      },
+      {
+        "label": "Online shop",
+        "url": "https://matcha-republic.stores.jp/"
+      },
+      {
+        "label": "To-go menu (large file)",
+        "url": "https://www.matcha-republic.com/_files/ugd/b6bc35_bfef2a2c23c64d5195d3912e08b2a479.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Concept page",
+        "url": "https://www.matcha-republic.com/about"
+      },
+      {
+        "label": "To-go menu",
+        "url": "https://www.matcha-republic.com/_files/ugd/b6bc35_bfef2a2c23c64d5195d3912e08b2a479.pdf"
+      }
+    ]
+  },
+  "fsq5da97d9": {
+    "about": "Matcha Re:public is an Uji matcha brand with takeaway shops in Kyoto, Uji and Kobe, known for lattes sold in small ink-style bottles.",
+    "matcha": "The company says it uses its own high-quality first-harvest tea from Uji, stone-milled, with 100% fresh Hokkaido milk. Cups can be made with an usucha or a freshly stone-ground grade for extra.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "price": "¥690 small, ¥740 regular",
+        "note": "¥740 as an ink-bottle drink."
+      },
+      {
+        "name": "Matcha shimizu (straight matcha)",
+        "price": "¥630 small, ¥680 regular",
+        "note": "¥680 bottled."
+      },
+      {
+        "name": "Rock salt cheese matcha latte",
+        "price": "¥740 small, ¥790 regular"
+      },
+      {
+        "name": "Coffee jelly matcha latte",
+        "price": "¥740 small, ¥790 regular"
+      },
+      {
+        "name": "Rich matcha cream latte",
+        "price": "¥740 small, ¥790 regular",
+        "note": "Marked as recommended."
+      },
+      {
+        "name": "Genmai matcha cream latte",
+        "price": "¥740 small, ¥790 regular"
+      },
+      {
+        "name": "Strawberry Snow matcha latte",
+        "price": "¥840 small, ¥890 regular",
+        "note": "Seasonal."
+      },
+      {
+        "name": "Uji matcha cream frappé",
+        "price": "¥790 small, ¥840 regular"
+      },
+      {
+        "name": "Yuzu Uji matcha frappé",
+        "price": "¥670 small, ¥720 regular",
+        "note": "Seasonal."
+      },
+      {
+        "name": "Rich matcha soft serve",
+        "price": "¥600",
+        "note": "Fresh-milled matcha topping ¥80."
+      },
+      {
+        "name": "Matcha Cremia (soft cream cone)",
+        "price": "¥650"
+      },
+      {
+        "name": "Matcha and hojicha Cremia",
+        "price": "¥650"
+      },
+      {
+        "name": "Matcha tiramisu",
+        "price": "¥780"
+      },
+      {
+        "name": "Matcha tiramisu and financier set",
+        "price": "¥1,160"
+      },
+      {
+        "name": "Cup options",
+        "price": "from ¥0",
+        "note": "Usucha grade +¥220, stone-ground +¥200, extra strength +¥80, oat milk +¥100; soy milk free."
+      }
+    ],
+    "facts": [
+      [
+        "About this menu",
+        "The brand's published takeaway menu; it does not name a shop, so items and prices may differ here. It shows 10am to 6pm"
+      ],
+      [
+        "Drink by",
+        "Within one hour of purchase"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Matcha Re:public website",
+        "url": "https://www.matcha-republic.com/"
+      },
+      {
+        "label": "Online shop",
+        "url": "https://matcha-republic.stores.jp/"
+      },
+      {
+        "label": "To-go menu (large file)",
+        "url": "https://www.matcha-republic.com/_files/ugd/b6bc35_bfef2a2c23c64d5195d3912e08b2a479.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Concept page",
+        "url": "https://www.matcha-republic.com/about"
+      },
+      {
+        "label": "To-go menu",
+        "url": "https://www.matcha-republic.com/_files/ugd/b6bc35_bfef2a2c23c64d5195d3912e08b2a479.pdf"
+      }
+    ]
+  },
+  "f1f470c356": {
+    "about": "Matcha Re:public is an Uji matcha brand with takeaway shops in Kyoto, Uji and Kobe, known for lattes sold in small ink-style bottles.",
+    "matcha": "The company says it uses its own high-quality first-harvest tea from Uji, stone-milled, with 100% fresh Hokkaido milk. Cups can be made with an usucha or a freshly stone-ground grade for extra.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "price": "¥690 small, ¥740 regular",
+        "note": "¥740 as an ink-bottle drink."
+      },
+      {
+        "name": "Matcha shimizu (straight matcha)",
+        "price": "¥630 small, ¥680 regular",
+        "note": "¥680 bottled."
+      },
+      {
+        "name": "Rock salt cheese matcha latte",
+        "price": "¥740 small, ¥790 regular"
+      },
+      {
+        "name": "Coffee jelly matcha latte",
+        "price": "¥740 small, ¥790 regular"
+      },
+      {
+        "name": "Rich matcha cream latte",
+        "price": "¥740 small, ¥790 regular",
+        "note": "Marked as recommended."
+      },
+      {
+        "name": "Genmai matcha cream latte",
+        "price": "¥740 small, ¥790 regular"
+      },
+      {
+        "name": "Strawberry Snow matcha latte",
+        "price": "¥840 small, ¥890 regular",
+        "note": "Seasonal."
+      },
+      {
+        "name": "Uji matcha cream frappé",
+        "price": "¥790 small, ¥840 regular"
+      },
+      {
+        "name": "Yuzu Uji matcha frappé",
+        "price": "¥670 small, ¥720 regular",
+        "note": "Seasonal."
+      },
+      {
+        "name": "Rich matcha soft serve",
+        "price": "¥600",
+        "note": "Fresh-milled matcha topping ¥80."
+      },
+      {
+        "name": "Matcha Cremia (soft cream cone)",
+        "price": "¥650"
+      },
+      {
+        "name": "Matcha and hojicha Cremia",
+        "price": "¥650"
+      },
+      {
+        "name": "Matcha tiramisu",
+        "price": "¥780"
+      },
+      {
+        "name": "Matcha tiramisu and financier set",
+        "price": "¥1,160"
+      },
+      {
+        "name": "Cup options",
+        "price": "from ¥0",
+        "note": "Usucha grade +¥220, stone-ground +¥200, extra strength +¥80, oat milk +¥100; soy milk free."
+      }
+    ],
+    "facts": [
+      [
+        "About this menu",
+        "The brand's published takeaway menu; it does not name a shop, so items and prices may differ here. It shows 10am to 6pm"
+      ],
+      [
+        "Drink by",
+        "Within one hour of purchase"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Matcha Re:public website",
+        "url": "https://www.matcha-republic.com/"
+      },
+      {
+        "label": "Online shop",
+        "url": "https://matcha-republic.stores.jp/"
+      },
+      {
+        "label": "To-go menu (large file)",
+        "url": "https://www.matcha-republic.com/_files/ugd/b6bc35_bfef2a2c23c64d5195d3912e08b2a479.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Concept page",
+        "url": "https://www.matcha-republic.com/about"
+      },
+      {
+        "label": "To-go menu",
+        "url": "https://www.matcha-republic.com/_files/ugd/b6bc35_bfef2a2c23c64d5195d3912e08b2a479.pdf"
+      }
+    ]
+  },
+  "fsq5c3870a": {
+    "about": "Matcha Re:public is an Uji matcha brand with takeaway shops in Kyoto, Uji and Kobe, known for lattes sold in small ink-style bottles.",
+    "matcha": "The company says it uses its own high-quality first-harvest tea from Uji, stone-milled, with 100% fresh Hokkaido milk. Cups can be made with an usucha or a freshly stone-ground grade for extra.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "price": "¥690 small, ¥740 regular",
+        "note": "¥740 as an ink-bottle drink."
+      },
+      {
+        "name": "Matcha shimizu (straight matcha)",
+        "price": "¥630 small, ¥680 regular",
+        "note": "¥680 bottled."
+      },
+      {
+        "name": "Rock salt cheese matcha latte",
+        "price": "¥740 small, ¥790 regular"
+      },
+      {
+        "name": "Coffee jelly matcha latte",
+        "price": "¥740 small, ¥790 regular"
+      },
+      {
+        "name": "Rich matcha cream latte",
+        "price": "¥740 small, ¥790 regular",
+        "note": "Marked as recommended."
+      },
+      {
+        "name": "Genmai matcha cream latte",
+        "price": "¥740 small, ¥790 regular"
+      },
+      {
+        "name": "Strawberry Snow matcha latte",
+        "price": "¥840 small, ¥890 regular",
+        "note": "Seasonal."
+      },
+      {
+        "name": "Uji matcha cream frappé",
+        "price": "¥790 small, ¥840 regular"
+      },
+      {
+        "name": "Yuzu Uji matcha frappé",
+        "price": "¥670 small, ¥720 regular",
+        "note": "Seasonal."
+      },
+      {
+        "name": "Rich matcha soft serve",
+        "price": "¥600",
+        "note": "Fresh-milled matcha topping ¥80."
+      },
+      {
+        "name": "Matcha Cremia (soft cream cone)",
+        "price": "¥650"
+      },
+      {
+        "name": "Matcha and hojicha Cremia",
+        "price": "¥650"
+      },
+      {
+        "name": "Matcha tiramisu",
+        "price": "¥780"
+      },
+      {
+        "name": "Matcha tiramisu and financier set",
+        "price": "¥1,160"
+      },
+      {
+        "name": "Cup options",
+        "price": "from ¥0",
+        "note": "Usucha grade +¥220, stone-ground +¥200, extra strength +¥80, oat milk +¥100; soy milk free."
+      }
+    ],
+    "facts": [
+      [
+        "About this menu",
+        "The brand's published takeaway menu; it does not name a shop, so items and prices may differ here. It shows 10am to 6pm"
+      ],
+      [
+        "Drink by",
+        "Within one hour of purchase"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Matcha Re:public website",
+        "url": "https://www.matcha-republic.com/"
+      },
+      {
+        "label": "Online shop",
+        "url": "https://matcha-republic.stores.jp/"
+      },
+      {
+        "label": "To-go menu (large file)",
+        "url": "https://www.matcha-republic.com/_files/ugd/b6bc35_bfef2a2c23c64d5195d3912e08b2a479.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Concept page",
+        "url": "https://www.matcha-republic.com/about"
+      },
+      {
+        "label": "To-go menu",
+        "url": "https://www.matcha-republic.com/_files/ugd/b6bc35_bfef2a2c23c64d5195d3912e08b2a479.pdf"
       }
     ]
   }
