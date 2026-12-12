@@ -19955,5 +19955,208 @@
         "url": "https://www.aokomatcha.com/menu?location=Aoko+Matcha&menu=philadelphia"
       }
     ]
+  },
+  "6721358aee": {
+    "about": "Matcha House is a matcha café on East 10th Street in Manhattan. It says that because of the seasons and the standards it holds its ingredients to, the menu can change weekly or even daily.",
+    "matcha": "The menu is built around matcha drinks: latte, cortado, americano, a macadamia latte, chocolate matcha and matcha cold foam.",
+    "menu": [
+      {
+        "name": "Matcha latte, hot or iced",
+        "price": "$7.50"
+      },
+      {
+        "name": "Matcha cortado, hot or iced",
+        "price": "$6.50"
+      },
+      {
+        "name": "Matcha americano, hot or iced",
+        "price": "$5.50"
+      },
+      {
+        "name": "Matchadamia latte, hot or iced",
+        "price": "$8.25"
+      },
+      {
+        "name": "Chocolate matcha, hot or iced",
+        "price": "$8.00"
+      },
+      {
+        "name": "Matcha cold foam (iced)",
+        "price": "+$1.50"
+      },
+      {
+        "name": "Strawberry or mango mochi",
+        "price": "$6.00",
+        "note": "From PAVLO."
+      }
+    ],
+    "hours": [
+      "Mon: 9am to 6pm",
+      "Tue to Fri: 8am to 6pm",
+      "Sat: 9am to 6pm",
+      "Closed Sunday"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Milk",
+        "Oat, soy, almond, macadamia, coconut or lactose-free for $0.75"
+      ],
+      [
+        "About these prices",
+        "From the spring 2026 menu on its website"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Matcha House website",
+        "url": "https://www.matchahousenyc.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.matchahousenyc.com/menu-page"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu page (image)",
+        "url": "https://www.matchahousenyc.com/menu-page"
+      }
+    ]
+  },
+  "8303afe9b1": {
+    "about": "Kikumaru is a Japanese sweets parlour in Nishi-Asakusa, Tokyo, serving anmitsu, zenzai, parfaits and ice cream.",
+    "matcha": "Its menu marks its matcha sweets as 'ko-matcha' (strong matcha): matcha anmitsu, matcha parfait and matcha ice cream, alongside hojicha versions.",
+    "menu": [
+      {
+        "name": "濃抹茶あんみつ (strong matcha anmitsu)",
+        "price": "¥870"
+      },
+      {
+        "name": "濃抹茶みつ豆 (strong matcha mitsumame)",
+        "price": "¥870"
+      },
+      {
+        "name": "濃抹茶白玉あんみつ (with shiratama)",
+        "price": "¥970"
+      },
+      {
+        "name": "濃抹茶パフェ (strong matcha parfait)",
+        "price": "¥1,000"
+      },
+      {
+        "name": "ほうじ茶パフェ (hojicha parfait)",
+        "price": "¥1,000"
+      },
+      {
+        "name": "ほうじ茶クリームあんみつ (hojicha cream anmitsu)",
+        "price": "¥870"
+      },
+      {
+        "name": "抹茶フロート (matcha float)",
+        "price": "¥670"
+      },
+      {
+        "name": "抹茶ジュース (matcha juice)",
+        "price": "¥620"
+      },
+      {
+        "name": "濃抹茶アイス (strong matcha ice cream)",
+        "price": "¥640"
+      },
+      {
+        "name": "ほうじ茶アイス (hojicha ice cream)",
+        "price": "¥540"
+      }
+    ],
+    "hours": [
+      "11:30am to 7pm, last order 6:30pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "Fukushima Building 1F, 2-4-1 Nishi-Asakusa, Taito-ku, Tokyo"
+      ],
+      [
+        "Phone",
+        "03-3841-8320"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Kikumaru website",
+        "url": "https://kanmidokoro-kikumaru.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://kanmidokoro-kikumaru.com/menu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu page",
+        "url": "https://kanmidokoro-kikumaru.com/menu/"
+      }
+    ]
+  },
+  "4aa27ec2cb": {
+    "about": "3 Leaf Tea is a matcha shop and tea company in Auburn, New York, whose Seminary Street shop takes orders ahead online under the line 'Drink Matcha #feelvibrant'.",
+    "matcha": "Its drink descriptions say the matcha and hojicha are imported Japanese green tea, whisked in water for the traditional cups or blended with milk for lattes.",
+    "menu": [
+      {
+        "name": "Traditional matcha",
+        "price": "$3.50",
+        "note": "Whisked in water, unsweetened."
+      },
+      {
+        "name": "Matcha latte",
+        "price": "$4.50",
+        "note": "Choice of milk, lightly sweetened."
+      },
+      {
+        "name": "Woodland latte",
+        "price": "$4.75",
+        "note": "Housemade chai topped with milk and matcha."
+      },
+      {
+        "name": "Traditional hojicha",
+        "price": "$3.25"
+      },
+      {
+        "name": "Hojicha latte",
+        "price": "$4.25"
+      },
+      {
+        "name": "Matcha parfait",
+        "note": "Vanilla Greek yogurt blended with matcha, layered with fruit."
+      }
+    ],
+    "facts": [
+      [
+        "Pre-orders",
+        "The online ordering page accepts scheduled orders Monday, Tuesday and Friday 8am to 5pm and Saturday 8am to 1pm; check before you go for walk-in hours"
+      ],
+      [
+        "Also sells",
+        "Matcha and hojicha in its own online shop"
+      ]
+    ],
+    "links": [
+      {
+        "label": "3 Leaf Tea website",
+        "url": "https://threeleaftea.com/"
+      },
+      {
+        "label": "Order drinks",
+        "url": "https://threeleaftea.com/pages/order-drinks"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Order page",
+        "url": "https://threeleaftea.com/pages/order-drinks"
+      }
+    ]
   }
 }
