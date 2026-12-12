@@ -16,6 +16,7 @@ import { consolidateTastingNotes } from "./taste-extract.mjs";
 import { extractFlavorTags } from "./flavor-extract.mjs";
 import { extractUseTags } from "./use-extract.mjs";
 import { resolveCompoundData } from "./compounds-extract.mjs";
+import { applyExtraProducts } from "./extra-products.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 config({ path: path.join(__dirname, "..", ".env.local") });
@@ -606,6 +607,9 @@ async function main() {
     );
     secondaryRows++;
   }
+
+  const extraAdded = applyExtraProducts(db, fxRate, productIdRegistry, getBrandId, path.join(__dirname, "..", "data"));
+  console.log(`extra hand-added products applied: ${extraAdded}`);
 
   const brandCount = db.exec("SELECT COUNT(*) FROM brands")[0].values[0][0];
   const productCount = db.exec("SELECT COUNT(*) FROM products")[0].values[0][0];
