@@ -10455,14 +10455,119 @@
   "fsq642e91a": {
     "menu": [
       {
-        "name": "No. 60 / Premium Matcha",
-        "price": "€14,90"
+        "name": "Usucha"
       },
       {
-        "name": "No. 03 / Culinary Matcha",
-        "price": "€9,90"
+        "name": "Iced matcha"
+      },
+      {
+        "name": "Matcha latte No. 89"
+      },
+      {
+        "name": "Matcha latte No. 93"
+      },
+      {
+        "name": "Matcha latte No. 60"
+      },
+      {
+        "name": "Hojicha latte"
+      },
+      {
+        "name": "Genmaicha latte"
+      },
+      {
+        "name": "Winter Lover",
+        "note": "Matcha, milk, white chocolate."
+      },
+      {
+        "name": "Autumn Lover",
+        "note": "Hojicha, milk, white chocolate."
+      },
+      {
+        "name": "Sweet Sixteen",
+        "note": "Matcha, milk, vanilla."
+      },
+      {
+        "name": "Morning Mist",
+        "note": "Matcha, milk, caramel."
+      },
+      {
+        "name": "Matcha einspanner",
+        "note": "Matcha, milk, cheese cream."
+      },
+      {
+        "name": "Hojicha einspanner",
+        "note": "Hojicha, milk, cheese cream."
+      },
+      {
+        "name": "Lost in the East",
+        "note": "Matcha, jasmine tea, milk, matcha cream."
+      },
+      {
+        "name": "Matchamisu",
+        "note": "Matcha, milk, matcha cheese cream, lady finger."
+      },
+      {
+        "name": "Summertime Happyness",
+        "note": "Matcha, yuzu, soda."
+      },
+      {
+        "name": "Tokyo Memories",
+        "note": "Matcha, milk, azuki."
+      },
+      {
+        "name": "The Crew",
+        "note": "Matcha, milk, tapioca."
+      },
+      {
+        "name": "So Brown",
+        "note": "Matcha, milk, brown sugar, tapioca."
+      },
+      {
+        "name": "Green Frizz",
+        "note": "Matcha, soda."
       }
-    ]
+    ],
+    "about": "Matcha Crew's shop on Lapinlahdenkatu in Helsinki's Kamppi district. Matcha Crew is a matcha bar company with cafés in Helsinki, Prague, Brno, Barcelona and Madrid, and it sells its own Japanese matcha.",
+    "matcha": "The menu has usucha, lattes made with a choice of three of its own matchas (No. 89, No. 93 and No. 60) at light, normal or extra strength, and a long list of signature drinks.",
+    "facts": [
+      [
+        "Menu options",
+        "Dairy or oat milk; sugar at 0, 50 or 100 percent; extra strong matcha shot, matcha cream, topping or flavoured syrup"
+      ],
+      [
+        "About this menu",
+        "The company's one menu image shows Czech prices, so no prices are listed for this shop"
+      ],
+      [
+        "Phone",
+        "+358 50 470 1014"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.matchacrew.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.matchacrew.com/pages/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu page (image)",
+        "url": "https://www.matchacrew.com/pages/menu"
+      },
+      {
+        "label": "Café locations",
+        "url": "https://www.matchacrew.com/pages/stores"
+      }
+    ],
+    "hours": [
+      "Every day: 12:00 to 18:00"
+    ],
+    "hoursFrom": "website"
   },
   "060cd44565": {
     "menu": [
@@ -11743,12 +11848,109 @@
   "fsq64b93fe": {
     "menu": [
       {
-        "name": "No. 60 / Premium Matcha",
-        "price": "€14,90"
+        "name": "Usucha"
       },
       {
-        "name": "No. 03 / Culinary Matcha",
-        "price": "€9,90"
+        "name": "Iced matcha"
+      },
+      {
+        "name": "Matcha latte No. 89"
+      },
+      {
+        "name": "Matcha latte No. 93"
+      },
+      {
+        "name": "Matcha latte No. 60"
+      },
+      {
+        "name": "Hojicha latte"
+      },
+      {
+        "name": "Genmaicha latte"
+      },
+      {
+        "name": "Winter Lover",
+        "note": "Matcha, milk, white chocolate."
+      },
+      {
+        "name": "Autumn Lover",
+        "note": "Hojicha, milk, white chocolate."
+      },
+      {
+        "name": "Sweet Sixteen",
+        "note": "Matcha, milk, vanilla."
+      },
+      {
+        "name": "Morning Mist",
+        "note": "Matcha, milk, caramel."
+      },
+      {
+        "name": "Matcha einspanner",
+        "note": "Matcha, milk, cheese cream."
+      },
+      {
+        "name": "Hojicha einspanner",
+        "note": "Hojicha, milk, cheese cream."
+      },
+      {
+        "name": "Lost in the East",
+        "note": "Matcha, jasmine tea, milk, matcha cream."
+      },
+      {
+        "name": "Matchamisu",
+        "note": "Matcha, milk, matcha cheese cream, lady finger."
+      },
+      {
+        "name": "Summertime Happyness",
+        "note": "Matcha, yuzu, soda."
+      },
+      {
+        "name": "Tokyo Memories",
+        "note": "Matcha, milk, azuki."
+      },
+      {
+        "name": "The Crew",
+        "note": "Matcha, milk, tapioca."
+      },
+      {
+        "name": "So Brown",
+        "note": "Matcha, milk, brown sugar, tapioca."
+      },
+      {
+        "name": "Green Frizz",
+        "note": "Matcha, soda."
+      }
+    ],
+    "about": "Matcha Crew's shop in Tampere. Matcha Crew is a matcha bar company with cafés in Helsinki, Prague, Brno, Barcelona and Madrid, and it sells its own Japanese matcha.",
+    "matcha": "The menu has usucha, lattes made with a choice of three of its own matchas (No. 89, No. 93 and No. 60) at light, normal or extra strength, and a long list of signature drinks.",
+    "facts": [
+      [
+        "Menu options",
+        "Dairy or oat milk; sugar at 0, 50 or 100 percent; extra strong matcha shot, matcha cream, topping or flavoured syrup"
+      ],
+      [
+        "About this menu",
+        "The company's one menu image shows Czech prices, so no prices are listed for this shop"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.matchacrew.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.matchacrew.com/pages/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu page (image)",
+        "url": "https://www.matchacrew.com/pages/menu"
+      },
+      {
+        "label": "Café locations",
+        "url": "https://www.matchacrew.com/pages/stores"
       }
     ]
   },
@@ -46847,7 +47049,7 @@
     ]
   },
   "1e1e6a8d5f": {
-    "about": "一保堂茶舗 青山店 is a tea room in 港区. It sells matcha to take home through its own online shop.",
+    "about": "Ippodo Tea's Aoyama shop, opened on 29 August 2025, is on the second floor in Minami-Aoyama, about ten minutes' walk from Omotesando station towards the Nezu Museum. It combines a tea shop with a 21-seat tearoom.",
     "shop": [
       {
         "name": "煎茶 正池の尾 中缶・ほうじ茶 紙筒",
@@ -46873,26 +47075,61 @@
     "shopFrom": "ippodo-tea.co.jp",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "Payment",
+        "Cashless only: cards, transit IC and smartphone payment"
       ],
       [
-        "Matcha to take home",
-        "Sells matcha or hojicha in its own online shop; see the list on this page"
+        "Phone",
+        "03-6427-3211"
+      ],
+      [
+        "Address",
+        "2F, 4-23-6 Minami-Aoyama, Minato-ku, Tokyo"
       ]
     ],
     "links": [
       {
         "label": "Website",
         "url": "https://www.ippodo-tea.co.jp/"
+      },
+      {
+        "label": "Aoyama shop page",
+        "url": "https://www.ippodo-tea.co.jp/pages/store-aoyama"
       }
     ],
     "sources": [
       {
-        "label": "ippodo-tea.co.jp/pages/store-aoyama",
+        "label": "Aoyama shop page",
         "url": "https://www.ippodo-tea.co.jp/pages/store-aoyama"
       }
-    ]
+    ],
+    "matcha": "The tearoom serves koicha and usucha matcha with a sweet, along with gyokuro, sencha, hojicha and iri bancha, and runs a small workshop on whisking matcha.",
+    "menu": [
+      {
+        "name": "抹茶 (takeaway matcha)",
+        "price": "¥972"
+      },
+      {
+        "name": "抹茶ラテ (takeaway matcha latte)",
+        "price": "¥1,080"
+      },
+      {
+        "name": "ほうじ茶 (takeaway hojicha)",
+        "price": "¥756"
+      },
+      {
+        "name": "濃茶・薄茶 with a sweet (tearoom koicha or usucha)"
+      },
+      {
+        "name": "抹茶の点て方ミニワークショップ (matcha whisking mini workshop)",
+        "note": "Book ahead through the tearoom reservation."
+      }
+    ],
+    "hours": [
+      "Shop and tearoom: 10:00 to 18:00 (last order 17:30)",
+      "Closed Mondays"
+    ],
+    "hoursFrom": "website"
   },
   "346ed70772": {
     "about": "一保堂茶舗東京丸の内店 is a tea room in 千代田区. It sells matcha to take home through its own online shop.",
@@ -64577,7 +64814,7 @@
     ]
   },
   "fsq65e076e": {
-    "about": "Matcha Crew (Rumunská) is a tea room in Praha. It sells matcha to take home through its own online shop. In its own words: “Shop Japanese matcha for lattes, usucha and baking, plus hojicha, tea powders, bamboo whisks and bowls. Find your favourite with Matcha Crew”.",
+    "about": "Matcha Crew's shop on Rumunská in Prague's Vinohrady district. Matcha Crew is a matcha bar company with cafés in Helsinki, Prague, Brno, Barcelona and Madrid, and it sells its own Japanese matcha.",
     "shop": [
       {
         "name": "Hojicha powder dark roasted no. 12 40g",
@@ -64608,29 +64845,145 @@
     "shopFrom": "matchacrew.com",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "Menu options",
+        "Dairy or oat milk; sugar at 0, 50 or 100 percent; extra strong matcha shot, matcha cream, topping or flavoured syrup"
       ],
       [
-        "Matcha to take home",
-        "Sells matcha or hojicha in its own online shop; see the list on this page"
+        "About these prices",
+        "The menu image shows no currency; these are read as Czech koruna"
+      ],
+      [
+        "Phone",
+        "+420 722 488 551"
       ]
     ],
     "links": [
       {
         "label": "Website",
-        "url": "https://matchacrew.com/"
+        "url": "https://www.matchacrew.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.matchacrew.com/pages/menu"
       }
     ],
     "sources": [
       {
-        "label": "matchacrew.com home page",
-        "url": "https://www.matchacrew.com/"
+        "label": "Menu page (image)",
+        "url": "https://www.matchacrew.com/pages/menu"
+      },
+      {
+        "label": "Café locations",
+        "url": "https://www.matchacrew.com/pages/stores"
       }
-    ]
+    ],
+    "matcha": "The menu has usucha, lattes made with a choice of three of its own matchas (No. 89, No. 93 and No. 60) at light, normal or extra strength, and a long list of signature drinks.",
+    "menu": [
+      {
+        "name": "Usucha",
+        "price": "89 Kč"
+      },
+      {
+        "name": "Iced matcha",
+        "price": "89 Kč"
+      },
+      {
+        "name": "Matcha latte No. 89",
+        "price": "134 Kč",
+        "note": "Light 129, extra 139."
+      },
+      {
+        "name": "Matcha latte No. 93",
+        "price": "124 Kč",
+        "note": "Light 119, extra 129."
+      },
+      {
+        "name": "Matcha latte No. 60",
+        "price": "114 Kč",
+        "note": "Light 109, extra 119."
+      },
+      {
+        "name": "Hojicha latte",
+        "price": "119 Kč"
+      },
+      {
+        "name": "Genmaicha latte",
+        "price": "119 Kč"
+      },
+      {
+        "name": "Winter Lover",
+        "price": "129 Kč",
+        "note": "Matcha, milk, white chocolate."
+      },
+      {
+        "name": "Autumn Lover",
+        "price": "129 Kč",
+        "note": "Hojicha, milk, white chocolate."
+      },
+      {
+        "name": "Sweet Sixteen",
+        "price": "129 Kč",
+        "note": "Matcha, milk, vanilla."
+      },
+      {
+        "name": "Morning Mist",
+        "price": "129 Kč",
+        "note": "Matcha, milk, caramel."
+      },
+      {
+        "name": "Matcha einspanner",
+        "price": "135 Kč",
+        "note": "Matcha, milk, cheese cream."
+      },
+      {
+        "name": "Hojicha einspanner",
+        "price": "135 Kč",
+        "note": "Hojicha, milk, cheese cream."
+      },
+      {
+        "name": "Lost in the East",
+        "price": "135 Kč",
+        "note": "Matcha, jasmine tea, milk, matcha cream."
+      },
+      {
+        "name": "Matchamisu",
+        "price": "135 Kč",
+        "note": "Matcha, milk, matcha cheese cream, lady finger."
+      },
+      {
+        "name": "Summertime Happyness",
+        "price": "135 Kč",
+        "note": "Matcha, yuzu, soda."
+      },
+      {
+        "name": "Tokyo Memories",
+        "price": "135 Kč",
+        "note": "Matcha, milk, azuki."
+      },
+      {
+        "name": "The Crew",
+        "price": "135 Kč",
+        "note": "Matcha, milk, tapioca."
+      },
+      {
+        "name": "So Brown",
+        "price": "140 Kč",
+        "note": "Matcha, milk, brown sugar, tapioca."
+      },
+      {
+        "name": "Green Frizz",
+        "price": "99 Kč",
+        "note": "Matcha, soda."
+      }
+    ],
+    "hours": [
+      "Mon to Fri: 10:00 to 19:00",
+      "Sat and Sun: 11:00 to 19:00"
+    ],
+    "hoursFrom": "website"
   },
   "fsq67bf30b": {
-    "about": "Matcha Crew is a tea room in Helsinki. It sells matcha to take home through its own online shop. In its own words: “Shop Japanese matcha for lattes, usucha and baking, plus hojicha, tea powders, bamboo whisks and bowls. Find your favourite with Matcha Crew”.",
+    "about": "Matcha Crew's shop in Helsinki. Matcha Crew is a matcha bar company with cafés in Helsinki, Prague, Brno, Barcelona and Madrid, and it sells its own Japanese matcha.",
     "shop": [
       {
         "name": "Hojicha powder dark roasted no. 12 40g",
@@ -64661,29 +65014,113 @@
     "shopFrom": "matchacrew.com",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "Menu options",
+        "Dairy or oat milk; sugar at 0, 50 or 100 percent; extra strong matcha shot, matcha cream, topping or flavoured syrup"
       ],
       [
-        "Matcha to take home",
-        "Sells matcha or hojicha in its own online shop; see the list on this page"
+        "About this menu",
+        "The company's one menu image shows Czech prices, so no prices are listed for this shop"
       ]
     ],
     "links": [
       {
         "label": "Website",
-        "url": "https://matchacrew.com/"
+        "url": "https://www.matchacrew.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.matchacrew.com/pages/menu"
       }
     ],
     "sources": [
       {
-        "label": "matchacrew.com home page",
-        "url": "https://www.matchacrew.com/"
+        "label": "Menu page (image)",
+        "url": "https://www.matchacrew.com/pages/menu"
+      },
+      {
+        "label": "Café locations",
+        "url": "https://www.matchacrew.com/pages/stores"
+      }
+    ],
+    "matcha": "The menu has usucha, lattes made with a choice of three of its own matchas (No. 89, No. 93 and No. 60) at light, normal or extra strength, and a long list of signature drinks.",
+    "menu": [
+      {
+        "name": "Usucha"
+      },
+      {
+        "name": "Iced matcha"
+      },
+      {
+        "name": "Matcha latte No. 89"
+      },
+      {
+        "name": "Matcha latte No. 93"
+      },
+      {
+        "name": "Matcha latte No. 60"
+      },
+      {
+        "name": "Hojicha latte"
+      },
+      {
+        "name": "Genmaicha latte"
+      },
+      {
+        "name": "Winter Lover",
+        "note": "Matcha, milk, white chocolate."
+      },
+      {
+        "name": "Autumn Lover",
+        "note": "Hojicha, milk, white chocolate."
+      },
+      {
+        "name": "Sweet Sixteen",
+        "note": "Matcha, milk, vanilla."
+      },
+      {
+        "name": "Morning Mist",
+        "note": "Matcha, milk, caramel."
+      },
+      {
+        "name": "Matcha einspanner",
+        "note": "Matcha, milk, cheese cream."
+      },
+      {
+        "name": "Hojicha einspanner",
+        "note": "Hojicha, milk, cheese cream."
+      },
+      {
+        "name": "Lost in the East",
+        "note": "Matcha, jasmine tea, milk, matcha cream."
+      },
+      {
+        "name": "Matchamisu",
+        "note": "Matcha, milk, matcha cheese cream, lady finger."
+      },
+      {
+        "name": "Summertime Happyness",
+        "note": "Matcha, yuzu, soda."
+      },
+      {
+        "name": "Tokyo Memories",
+        "note": "Matcha, milk, azuki."
+      },
+      {
+        "name": "The Crew",
+        "note": "Matcha, milk, tapioca."
+      },
+      {
+        "name": "So Brown",
+        "note": "Matcha, milk, brown sugar, tapioca."
+      },
+      {
+        "name": "Green Frizz",
+        "note": "Matcha, soda."
       }
     ]
   },
   "fsq68b05cc": {
-    "about": "Matcha Crew (Madrid) is a tea room in Madrid. It sells matcha to take home through its own online shop. In its own words: “Shop Japanese matcha for lattes, usucha and baking, plus hojicha, tea powders, bamboo whisks and bowls. Find your favourite with Matcha Crew”.",
+    "about": "Matcha Crew's shop in Madrid, on Calle del Dr. Drumen. Matcha Crew is a matcha bar company with cafés in Helsinki, Prague, Brno, Barcelona and Madrid, and it sells its own Japanese matcha.",
     "shop": [
       {
         "name": "Hojicha powder dark roasted no. 12 40g",
@@ -64714,29 +65151,121 @@
     "shopFrom": "matchacrew.com",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "Menu options",
+        "Dairy or oat milk; sugar at 0, 50 or 100 percent; extra strong matcha shot, matcha cream, topping or flavoured syrup"
       ],
       [
-        "Matcha to take home",
-        "Sells matcha or hojicha in its own online shop; see the list on this page"
+        "About this menu",
+        "The company's one menu image shows Czech prices, so no prices are listed for this shop"
+      ],
+      [
+        "Phone",
+        "+34 914 16 52 66"
       ]
     ],
     "links": [
       {
         "label": "Website",
-        "url": "https://matchacrew.com/"
+        "url": "https://www.matchacrew.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.matchacrew.com/pages/menu"
       }
     ],
     "sources": [
       {
-        "label": "matchacrew.com home page",
-        "url": "https://www.matchacrew.com/"
+        "label": "Menu page (image)",
+        "url": "https://www.matchacrew.com/pages/menu"
+      },
+      {
+        "label": "Café locations",
+        "url": "https://www.matchacrew.com/pages/stores"
       }
-    ]
+    ],
+    "matcha": "The menu has usucha, lattes made with a choice of three of its own matchas (No. 89, No. 93 and No. 60) at light, normal or extra strength, and a long list of signature drinks.",
+    "menu": [
+      {
+        "name": "Usucha"
+      },
+      {
+        "name": "Iced matcha"
+      },
+      {
+        "name": "Matcha latte No. 89"
+      },
+      {
+        "name": "Matcha latte No. 93"
+      },
+      {
+        "name": "Matcha latte No. 60"
+      },
+      {
+        "name": "Hojicha latte"
+      },
+      {
+        "name": "Genmaicha latte"
+      },
+      {
+        "name": "Winter Lover",
+        "note": "Matcha, milk, white chocolate."
+      },
+      {
+        "name": "Autumn Lover",
+        "note": "Hojicha, milk, white chocolate."
+      },
+      {
+        "name": "Sweet Sixteen",
+        "note": "Matcha, milk, vanilla."
+      },
+      {
+        "name": "Morning Mist",
+        "note": "Matcha, milk, caramel."
+      },
+      {
+        "name": "Matcha einspanner",
+        "note": "Matcha, milk, cheese cream."
+      },
+      {
+        "name": "Hojicha einspanner",
+        "note": "Hojicha, milk, cheese cream."
+      },
+      {
+        "name": "Lost in the East",
+        "note": "Matcha, jasmine tea, milk, matcha cream."
+      },
+      {
+        "name": "Matchamisu",
+        "note": "Matcha, milk, matcha cheese cream, lady finger."
+      },
+      {
+        "name": "Summertime Happyness",
+        "note": "Matcha, yuzu, soda."
+      },
+      {
+        "name": "Tokyo Memories",
+        "note": "Matcha, milk, azuki."
+      },
+      {
+        "name": "The Crew",
+        "note": "Matcha, milk, tapioca."
+      },
+      {
+        "name": "So Brown",
+        "note": "Matcha, milk, brown sugar, tapioca."
+      },
+      {
+        "name": "Green Frizz",
+        "note": "Matcha, soda."
+      }
+    ],
+    "hours": [
+      "Every day: 9:00 to 22:00"
+    ],
+    "hoursFrom": "website"
   },
   "0e1ae504dd": {
-    "about": "Matcha Crew (Brno Galerie Vaňkovka) is a café in Brno. It sells matcha to take home through its own online shop. In its own words: “Shop Japanese matcha for lattes, usucha and baking, plus hojicha, tea powders, bamboo whisks and bowls. Find your favourite with Matcha Crew”.",
+    "about": "Matcha Crew's shop in the Galerie Vaňkovka centre in Brno. Matcha Crew is a matcha bar company with cafés in Helsinki, Prague, Brno, Barcelona and Madrid, and it sells its own Japanese matcha.",
     "shop": [
       {
         "name": "Hojicha powder dark roasted no. 12 40g",
@@ -64767,29 +65296,145 @@
     "shopFrom": "matchacrew.com",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "Menu options",
+        "Dairy or oat milk; sugar at 0, 50 or 100 percent; extra strong matcha shot, matcha cream, topping or flavoured syrup"
       ],
       [
-        "Matcha to take home",
-        "Sells matcha or hojicha in its own online shop; see the list on this page"
+        "About these prices",
+        "The menu image shows no currency; these are read as Czech koruna"
+      ],
+      [
+        "Phone",
+        "+420 773 686 888"
       ]
     ],
     "links": [
       {
         "label": "Website",
-        "url": "https://matchacrew.com/"
+        "url": "https://www.matchacrew.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.matchacrew.com/pages/menu"
       }
     ],
     "sources": [
       {
-        "label": "matchacrew.com home page",
-        "url": "https://www.matchacrew.com/"
+        "label": "Menu page (image)",
+        "url": "https://www.matchacrew.com/pages/menu"
+      },
+      {
+        "label": "Café locations",
+        "url": "https://www.matchacrew.com/pages/stores"
       }
-    ]
+    ],
+    "matcha": "The menu has usucha, lattes made with a choice of three of its own matchas (No. 89, No. 93 and No. 60) at light, normal or extra strength, and a long list of signature drinks.",
+    "menu": [
+      {
+        "name": "Usucha",
+        "price": "89 Kč"
+      },
+      {
+        "name": "Iced matcha",
+        "price": "89 Kč"
+      },
+      {
+        "name": "Matcha latte No. 89",
+        "price": "134 Kč",
+        "note": "Light 129, extra 139."
+      },
+      {
+        "name": "Matcha latte No. 93",
+        "price": "124 Kč",
+        "note": "Light 119, extra 129."
+      },
+      {
+        "name": "Matcha latte No. 60",
+        "price": "114 Kč",
+        "note": "Light 109, extra 119."
+      },
+      {
+        "name": "Hojicha latte",
+        "price": "119 Kč"
+      },
+      {
+        "name": "Genmaicha latte",
+        "price": "119 Kč"
+      },
+      {
+        "name": "Winter Lover",
+        "price": "129 Kč",
+        "note": "Matcha, milk, white chocolate."
+      },
+      {
+        "name": "Autumn Lover",
+        "price": "129 Kč",
+        "note": "Hojicha, milk, white chocolate."
+      },
+      {
+        "name": "Sweet Sixteen",
+        "price": "129 Kč",
+        "note": "Matcha, milk, vanilla."
+      },
+      {
+        "name": "Morning Mist",
+        "price": "129 Kč",
+        "note": "Matcha, milk, caramel."
+      },
+      {
+        "name": "Matcha einspanner",
+        "price": "135 Kč",
+        "note": "Matcha, milk, cheese cream."
+      },
+      {
+        "name": "Hojicha einspanner",
+        "price": "135 Kč",
+        "note": "Hojicha, milk, cheese cream."
+      },
+      {
+        "name": "Lost in the East",
+        "price": "135 Kč",
+        "note": "Matcha, jasmine tea, milk, matcha cream."
+      },
+      {
+        "name": "Matchamisu",
+        "price": "135 Kč",
+        "note": "Matcha, milk, matcha cheese cream, lady finger."
+      },
+      {
+        "name": "Summertime Happyness",
+        "price": "135 Kč",
+        "note": "Matcha, yuzu, soda."
+      },
+      {
+        "name": "Tokyo Memories",
+        "price": "135 Kč",
+        "note": "Matcha, milk, azuki."
+      },
+      {
+        "name": "The Crew",
+        "price": "135 Kč",
+        "note": "Matcha, milk, tapioca."
+      },
+      {
+        "name": "So Brown",
+        "price": "140 Kč",
+        "note": "Matcha, milk, brown sugar, tapioca."
+      },
+      {
+        "name": "Green Frizz",
+        "price": "99 Kč",
+        "note": "Matcha, soda."
+      }
+    ],
+    "hours": [
+      "Mon to Sat: 9:00 to 21:00",
+      "Sun: 10:00 to 20:00"
+    ],
+    "hoursFrom": "website"
   },
   "1b58b80dde": {
-    "about": "Matcha Crew (Citycenter) is a café in Helsinki. It sells matcha to take home through its own online shop. In its own words: “Shop Japanese matcha for lattes, usucha and baking, plus hojicha, tea powders, bamboo whisks and bowls. Find your favourite with Matcha Crew”.",
+    "about": "Matcha Crew's shop in Citycenter on Kaivokatu in Helsinki. Matcha Crew is a matcha bar company with cafés in Helsinki, Prague, Brno, Barcelona and Madrid, and it sells its own Japanese matcha.",
     "shop": [
       {
         "name": "Hojicha powder dark roasted no. 12 40g",
@@ -64820,29 +65465,123 @@
     "shopFrom": "matchacrew.com",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "Menu options",
+        "Dairy or oat milk; sugar at 0, 50 or 100 percent; extra strong matcha shot, matcha cream, topping or flavoured syrup"
       ],
       [
-        "Matcha to take home",
-        "Sells matcha or hojicha in its own online shop; see the list on this page"
+        "About this menu",
+        "The company's one menu image shows Czech prices, so no prices are listed for this shop"
+      ],
+      [
+        "Phone",
+        "+358 50 490 3208"
       ]
     ],
     "links": [
       {
         "label": "Website",
-        "url": "https://matchacrew.com/"
+        "url": "https://www.matchacrew.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.matchacrew.com/pages/menu"
       }
     ],
     "sources": [
       {
-        "label": "matchacrew.com home page",
-        "url": "https://www.matchacrew.com/"
+        "label": "Menu page (image)",
+        "url": "https://www.matchacrew.com/pages/menu"
+      },
+      {
+        "label": "Café locations",
+        "url": "https://www.matchacrew.com/pages/stores"
       }
-    ]
+    ],
+    "matcha": "The menu has usucha, lattes made with a choice of three of its own matchas (No. 89, No. 93 and No. 60) at light, normal or extra strength, and a long list of signature drinks.",
+    "menu": [
+      {
+        "name": "Usucha"
+      },
+      {
+        "name": "Iced matcha"
+      },
+      {
+        "name": "Matcha latte No. 89"
+      },
+      {
+        "name": "Matcha latte No. 93"
+      },
+      {
+        "name": "Matcha latte No. 60"
+      },
+      {
+        "name": "Hojicha latte"
+      },
+      {
+        "name": "Genmaicha latte"
+      },
+      {
+        "name": "Winter Lover",
+        "note": "Matcha, milk, white chocolate."
+      },
+      {
+        "name": "Autumn Lover",
+        "note": "Hojicha, milk, white chocolate."
+      },
+      {
+        "name": "Sweet Sixteen",
+        "note": "Matcha, milk, vanilla."
+      },
+      {
+        "name": "Morning Mist",
+        "note": "Matcha, milk, caramel."
+      },
+      {
+        "name": "Matcha einspanner",
+        "note": "Matcha, milk, cheese cream."
+      },
+      {
+        "name": "Hojicha einspanner",
+        "note": "Hojicha, milk, cheese cream."
+      },
+      {
+        "name": "Lost in the East",
+        "note": "Matcha, jasmine tea, milk, matcha cream."
+      },
+      {
+        "name": "Matchamisu",
+        "note": "Matcha, milk, matcha cheese cream, lady finger."
+      },
+      {
+        "name": "Summertime Happyness",
+        "note": "Matcha, yuzu, soda."
+      },
+      {
+        "name": "Tokyo Memories",
+        "note": "Matcha, milk, azuki."
+      },
+      {
+        "name": "The Crew",
+        "note": "Matcha, milk, tapioca."
+      },
+      {
+        "name": "So Brown",
+        "note": "Matcha, milk, brown sugar, tapioca."
+      },
+      {
+        "name": "Green Frizz",
+        "note": "Matcha, soda."
+      }
+    ],
+    "hours": [
+      "Mon to Fri: 10:00 to 20:00",
+      "Sat: 10:00 to 18:00",
+      "Sun: 12:00 to 18:00"
+    ],
+    "hoursFrom": "website"
   },
   "426cf4b94e": {
-    "about": "Matcha Crew (Passeig de Sant Joan) is a café in Barcelona. It sells matcha to take home through its own online shop. In its own words: “Shop Japanese matcha for lattes, usucha and baking, plus hojicha, tea powders, bamboo whisks and bowls. Find your favourite with Matcha Crew”.",
+    "about": "Matcha Crew's shop on Passeig de Sant Joan in Barcelona. Matcha Crew is a matcha bar company with cafés in Helsinki, Prague, Brno, Barcelona and Madrid, and it sells its own Japanese matcha.",
     "shop": [
       {
         "name": "Hojicha powder dark roasted no. 12 40g",
@@ -64873,29 +65612,117 @@
     "shopFrom": "matchacrew.com",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "Menu options",
+        "Dairy or oat milk; sugar at 0, 50 or 100 percent; extra strong matcha shot, matcha cream, topping or flavoured syrup"
       ],
       [
-        "Matcha to take home",
-        "Sells matcha or hojicha in its own online shop; see the list on this page"
+        "About this menu",
+        "The company's one menu image shows Czech prices, so no prices are listed for this shop"
       ]
     ],
     "links": [
       {
         "label": "Website",
-        "url": "https://matchacrew.com/"
+        "url": "https://www.matchacrew.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.matchacrew.com/pages/menu"
       }
     ],
     "sources": [
       {
-        "label": "matchacrew.com home page",
-        "url": "https://www.matchacrew.com/"
+        "label": "Menu page (image)",
+        "url": "https://www.matchacrew.com/pages/menu"
+      },
+      {
+        "label": "Café locations",
+        "url": "https://www.matchacrew.com/pages/stores"
       }
-    ]
+    ],
+    "matcha": "The menu has usucha, lattes made with a choice of three of its own matchas (No. 89, No. 93 and No. 60) at light, normal or extra strength, and a long list of signature drinks.",
+    "menu": [
+      {
+        "name": "Usucha"
+      },
+      {
+        "name": "Iced matcha"
+      },
+      {
+        "name": "Matcha latte No. 89"
+      },
+      {
+        "name": "Matcha latte No. 93"
+      },
+      {
+        "name": "Matcha latte No. 60"
+      },
+      {
+        "name": "Hojicha latte"
+      },
+      {
+        "name": "Genmaicha latte"
+      },
+      {
+        "name": "Winter Lover",
+        "note": "Matcha, milk, white chocolate."
+      },
+      {
+        "name": "Autumn Lover",
+        "note": "Hojicha, milk, white chocolate."
+      },
+      {
+        "name": "Sweet Sixteen",
+        "note": "Matcha, milk, vanilla."
+      },
+      {
+        "name": "Morning Mist",
+        "note": "Matcha, milk, caramel."
+      },
+      {
+        "name": "Matcha einspanner",
+        "note": "Matcha, milk, cheese cream."
+      },
+      {
+        "name": "Hojicha einspanner",
+        "note": "Hojicha, milk, cheese cream."
+      },
+      {
+        "name": "Lost in the East",
+        "note": "Matcha, jasmine tea, milk, matcha cream."
+      },
+      {
+        "name": "Matchamisu",
+        "note": "Matcha, milk, matcha cheese cream, lady finger."
+      },
+      {
+        "name": "Summertime Happyness",
+        "note": "Matcha, yuzu, soda."
+      },
+      {
+        "name": "Tokyo Memories",
+        "note": "Matcha, milk, azuki."
+      },
+      {
+        "name": "The Crew",
+        "note": "Matcha, milk, tapioca."
+      },
+      {
+        "name": "So Brown",
+        "note": "Matcha, milk, brown sugar, tapioca."
+      },
+      {
+        "name": "Green Frizz",
+        "note": "Matcha, soda."
+      }
+    ],
+    "hours": [
+      "Every day: 8:30 to 20:30"
+    ],
+    "hoursFrom": "website"
   },
   "439ff445a0": {
-    "about": "Matcha Crew (València) is a café in Barcelona. It sells matcha to take home through its own online shop. In its own words: “Shop Japanese matcha for lattes, usucha and baking, plus hojicha, tea powders, bamboo whisks and bowls. Find your favourite with Matcha Crew”.",
+    "about": "Matcha Crew's shop on Carrer de València in Barcelona's Eixample. Matcha Crew is a matcha bar company with cafés in Helsinki, Prague, Brno, Barcelona and Madrid, and it sells its own Japanese matcha.",
     "shop": [
       {
         "name": "Hojicha powder dark roasted no. 12 40g",
@@ -64926,26 +65753,118 @@
     "shopFrom": "matchacrew.com",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "Menu options",
+        "Dairy or oat milk; sugar at 0, 50 or 100 percent; extra strong matcha shot, matcha cream, topping or flavoured syrup"
       ],
       [
-        "Matcha to take home",
-        "Sells matcha or hojicha in its own online shop; see the list on this page"
+        "About this menu",
+        "The company's one menu image shows Czech prices, so no prices are listed for this shop"
+      ],
+      [
+        "Phone",
+        "+34 936 27 58 21"
       ]
     ],
     "links": [
       {
         "label": "Website",
-        "url": "https://matchacrew.com/"
+        "url": "https://www.matchacrew.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.matchacrew.com/pages/menu"
       }
     ],
     "sources": [
       {
-        "label": "matchacrew.com home page",
-        "url": "https://www.matchacrew.com/"
+        "label": "Menu page (image)",
+        "url": "https://www.matchacrew.com/pages/menu"
+      },
+      {
+        "label": "Café locations",
+        "url": "https://www.matchacrew.com/pages/stores"
       }
-    ]
+    ],
+    "matcha": "The menu has usucha, lattes made with a choice of three of its own matchas (No. 89, No. 93 and No. 60) at light, normal or extra strength, and a long list of signature drinks.",
+    "menu": [
+      {
+        "name": "Usucha"
+      },
+      {
+        "name": "Iced matcha"
+      },
+      {
+        "name": "Matcha latte No. 89"
+      },
+      {
+        "name": "Matcha latte No. 93"
+      },
+      {
+        "name": "Matcha latte No. 60"
+      },
+      {
+        "name": "Hojicha latte"
+      },
+      {
+        "name": "Genmaicha latte"
+      },
+      {
+        "name": "Winter Lover",
+        "note": "Matcha, milk, white chocolate."
+      },
+      {
+        "name": "Autumn Lover",
+        "note": "Hojicha, milk, white chocolate."
+      },
+      {
+        "name": "Sweet Sixteen",
+        "note": "Matcha, milk, vanilla."
+      },
+      {
+        "name": "Morning Mist",
+        "note": "Matcha, milk, caramel."
+      },
+      {
+        "name": "Matcha einspanner",
+        "note": "Matcha, milk, cheese cream."
+      },
+      {
+        "name": "Hojicha einspanner",
+        "note": "Hojicha, milk, cheese cream."
+      },
+      {
+        "name": "Lost in the East",
+        "note": "Matcha, jasmine tea, milk, matcha cream."
+      },
+      {
+        "name": "Matchamisu",
+        "note": "Matcha, milk, matcha cheese cream, lady finger."
+      },
+      {
+        "name": "Summertime Happyness",
+        "note": "Matcha, yuzu, soda."
+      },
+      {
+        "name": "Tokyo Memories",
+        "note": "Matcha, milk, azuki."
+      },
+      {
+        "name": "The Crew",
+        "note": "Matcha, milk, tapioca."
+      },
+      {
+        "name": "So Brown",
+        "note": "Matcha, milk, brown sugar, tapioca."
+      },
+      {
+        "name": "Green Frizz",
+        "note": "Matcha, soda."
+      }
+    ],
+    "hours": [
+      "Every day: 8:30 to 20:30"
+    ],
+    "hoursFrom": "website"
   },
   "fsq6919ada": {
     "about": "Matcha Crew (Chlumecká) is a café in Praha. Its website lists 17 matcha or hojicha items, including Matcha Latte, Matcha Latte no.89, Matcha Latte no.93. In its own words: “Matcha Crew je moderní čajovna s pobočkami v Praze a Brně. Matcha nápoje, zákusky a prášky dovážené přímo z Japonska. Podívej se na naše menu a pobočky”.",
@@ -80694,212 +81613,478 @@
     ]
   },
   "3611611a50": {
-    "about": "京都茶寮翠泉渋谷パルコ店 is a tea room in 渋谷区. In its own words: “CAFE MENU甘味 出来立て温わらび餅お濃い抹茶 国産本わらび粉に宇治抹茶と和三盆を練り上げたわらび餅”.",
-    "matcha": "From its website: “茶寮翠泉では、日本で最高ランクの宇治抹茶の中でもさらに高級なお抹茶だけをふんだんに使用しています。” “上質な宇治抹茶をふんだんに使用した甘味や、むしやしない、京だし香るお食事、四季を彩る テイクアウトなど、ひととせを通して多様な愉しみ方を提案します。”",
+    "about": "A shop of Kyoto Saryo Suisen, a Kyoto matcha café known for its parfaits and warm warabi mochi made with strong Uji matcha.",
+    "matcha": "Saryo Suisen says it uses only high-grade matcha selected from the top rank of Uji matcha.",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "About this menu",
+        "Taken from the shop menu on saryo-suisen.com, which says items and prices may differ from shop to shop"
       ]
     ],
     "links": [
       {
         "label": "Website",
         "url": "https://saryo-suisen.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://saryo-suisen.com/shop/cial/"
       }
     ],
     "sources": [
       {
-        "label": "saryo-suisen.com/about",
-        "url": "https://saryo-suisen.com/about/"
-      },
-      {
-        "label": "saryo-suisen.com/shop/cial",
+        "label": "Shop menu page",
         "url": "https://saryo-suisen.com/shop/cial/"
       },
       {
-        "label": "saryo-suisen.com/products/warabimochi",
-        "url": "https://saryo-suisen.com/products/warabimochi/"
+        "label": "saryo-suisen.com home page",
+        "url": "https://saryo-suisen.com/"
+      }
+    ],
+    "menu": [
+      {
+        "name": "翠泉パフェ お濃い抹茶 (strong matcha parfait)",
+        "price": "¥1,770"
+      },
+      {
+        "name": "抹茶ケーキパフェ (matcha cake parfait)",
+        "price": "¥1,980"
+      },
+      {
+        "name": "ほうじ茶ケーキパフェ (hojicha cake parfait)",
+        "price": "¥1,980"
+      },
+      {
+        "name": "出来立て温わらび餅 お濃い抹茶 (warm strong matcha warabi mochi, with tea)",
+        "price": "¥1,790"
+      },
+      {
+        "name": "生しぼりお濃い抹茶モンブラン (fresh-piped strong matcha mont blanc)",
+        "price": "¥2,000"
+      },
+      {
+        "name": "お濃い抹茶ミルクレープ (matcha mille crêpe with a drink)",
+        "price": "¥1,810"
+      },
+      {
+        "name": "お濃い抹茶チーズケーキ (matcha cheesecake with a drink)",
+        "price": "¥1,690"
+      },
+      {
+        "name": "お濃い抹茶クリームわらび餅 (matcha ice cream warabi mochi)",
+        "price": "¥1,450"
+      },
+      {
+        "name": "お濃い抹茶栗ぜんざい (matcha chestnut zenzai, hot)",
+        "price": "¥1,550"
       }
     ]
   },
   "fsq51be7b0": {
-    "about": "茶寮翠泉烏丸御池店 is a tea room in 京都市. In its own words: “CAFE MENU甘味 出来立て温わらび餅お濃い抹茶 国産本わらび粉に宇治抹茶と和三盆を練り上げたわらび餅”.",
-    "matcha": "From its website: “茶寮翠泉では、日本で最高ランクの宇治抹茶の中でもさらに高級なお抹茶だけをふんだんに使用しています。” “上質な宇治抹茶をふんだんに使用した甘味や、むしやしない、京だし香るお食事、四季を彩る テイクアウトなど、ひととせを通して多様な愉しみ方を提案します。”",
+    "about": "A shop of Kyoto Saryo Suisen, a Kyoto matcha café known for its parfaits and warm warabi mochi made with strong Uji matcha.",
+    "matcha": "Saryo Suisen says it uses only high-grade matcha selected from the top rank of Uji matcha.",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "About this menu",
+        "Taken from the shop menu on saryo-suisen.com, which says items and prices may differ from shop to shop"
       ]
     ],
     "links": [
       {
         "label": "Website",
         "url": "https://saryo-suisen.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://saryo-suisen.com/shop/cial/"
       }
     ],
     "sources": [
       {
-        "label": "saryo-suisen.com/about",
-        "url": "https://saryo-suisen.com/about/"
-      },
-      {
-        "label": "saryo-suisen.com/shop/cial",
+        "label": "Shop menu page",
         "url": "https://saryo-suisen.com/shop/cial/"
       },
       {
-        "label": "saryo-suisen.com/products/warabimochi",
-        "url": "https://saryo-suisen.com/products/warabimochi/"
+        "label": "saryo-suisen.com home page",
+        "url": "https://saryo-suisen.com/"
+      }
+    ],
+    "menu": [
+      {
+        "name": "翠泉パフェ お濃い抹茶 (strong matcha parfait)",
+        "price": "¥1,770"
+      },
+      {
+        "name": "抹茶ケーキパフェ (matcha cake parfait)",
+        "price": "¥1,980"
+      },
+      {
+        "name": "ほうじ茶ケーキパフェ (hojicha cake parfait)",
+        "price": "¥1,980"
+      },
+      {
+        "name": "出来立て温わらび餅 お濃い抹茶 (warm strong matcha warabi mochi, with tea)",
+        "price": "¥1,790"
+      },
+      {
+        "name": "生しぼりお濃い抹茶モンブラン (fresh-piped strong matcha mont blanc)",
+        "price": "¥2,000"
+      },
+      {
+        "name": "お濃い抹茶ミルクレープ (matcha mille crêpe with a drink)",
+        "price": "¥1,810"
+      },
+      {
+        "name": "お濃い抹茶チーズケーキ (matcha cheesecake with a drink)",
+        "price": "¥1,690"
+      },
+      {
+        "name": "お濃い抹茶クリームわらび餅 (matcha ice cream warabi mochi)",
+        "price": "¥1,450"
+      },
+      {
+        "name": "お濃い抹茶栗ぜんざい (matcha chestnut zenzai, hot)",
+        "price": "¥1,550"
       }
     ]
   },
   "3b75484f7e": {
-    "about": "茶寮翠泉 京都祇園 (Saryo Suisen) is a café in 京都市. In its own words: “CAFE MENU甘味 出来立て温わらび餅お濃い抹茶 国産本わらび粉に宇治抹茶と和三盆を練り上げたわらび餅”.",
-    "matcha": "From its website: “茶寮翠泉では、日本で最高ランクの宇治抹茶の中でもさらに高級なお抹茶だけをふんだんに使用しています。” “上質な宇治抹茶をふんだんに使用した甘味や、むしやしない、京だし香るお食事、四季を彩る テイクアウトなど、ひととせを通して多様な愉しみ方を提案します。”",
+    "about": "A shop of Kyoto Saryo Suisen, a Kyoto matcha café known for its parfaits and warm warabi mochi made with strong Uji matcha.",
+    "matcha": "Saryo Suisen says it uses only high-grade matcha selected from the top rank of Uji matcha.",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "About this menu",
+        "Taken from the shop menu on saryo-suisen.com, which says items and prices may differ from shop to shop"
       ]
     ],
     "links": [
       {
         "label": "Website",
         "url": "https://saryo-suisen.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://saryo-suisen.com/shop/cial/"
       }
     ],
     "sources": [
       {
-        "label": "saryo-suisen.com/about",
-        "url": "https://saryo-suisen.com/about/"
-      },
-      {
-        "label": "saryo-suisen.com/shop/cial",
+        "label": "Shop menu page",
         "url": "https://saryo-suisen.com/shop/cial/"
       },
       {
-        "label": "saryo-suisen.com/products/warabimochi",
-        "url": "https://saryo-suisen.com/products/warabimochi/"
+        "label": "saryo-suisen.com home page",
+        "url": "https://saryo-suisen.com/"
+      }
+    ],
+    "menu": [
+      {
+        "name": "翠泉パフェ お濃い抹茶 (strong matcha parfait)",
+        "price": "¥1,770"
+      },
+      {
+        "name": "抹茶ケーキパフェ (matcha cake parfait)",
+        "price": "¥1,980"
+      },
+      {
+        "name": "ほうじ茶ケーキパフェ (hojicha cake parfait)",
+        "price": "¥1,980"
+      },
+      {
+        "name": "出来立て温わらび餅 お濃い抹茶 (warm strong matcha warabi mochi, with tea)",
+        "price": "¥1,790"
+      },
+      {
+        "name": "生しぼりお濃い抹茶モンブラン (fresh-piped strong matcha mont blanc)",
+        "price": "¥2,000"
+      },
+      {
+        "name": "お濃い抹茶ミルクレープ (matcha mille crêpe with a drink)",
+        "price": "¥1,810"
+      },
+      {
+        "name": "お濃い抹茶チーズケーキ (matcha cheesecake with a drink)",
+        "price": "¥1,690"
+      },
+      {
+        "name": "お濃い抹茶クリームわらび餅 (matcha ice cream warabi mochi)",
+        "price": "¥1,450"
+      },
+      {
+        "name": "お濃い抹茶栗ぜんざい (matcha chestnut zenzai, hot)",
+        "price": "¥1,550"
       }
     ]
   },
   "8fc4a5fc18": {
-    "about": "京都茶寮翠泉池袋東武店 is a café in 豊島区. In its own words: “CAFE MENU甘味 出来立て温わらび餅お濃い抹茶 国産本わらび粉に宇治抹茶と和三盆を練り上げたわらび餅”.",
-    "matcha": "From its website: “茶寮翠泉では、日本で最高ランクの宇治抹茶の中でもさらに高級なお抹茶だけをふんだんに使用しています。” “上質な宇治抹茶をふんだんに使用した甘味や、むしやしない、京だし香るお食事、四季を彩る テイクアウトなど、ひととせを通して多様な愉しみ方を提案します。”",
+    "about": "A shop of Kyoto Saryo Suisen, a Kyoto matcha café known for its parfaits and warm warabi mochi made with strong Uji matcha.",
+    "matcha": "Saryo Suisen says it uses only high-grade matcha selected from the top rank of Uji matcha.",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "About this menu",
+        "Taken from the shop menu on saryo-suisen.com, which says items and prices may differ from shop to shop"
       ]
     ],
     "links": [
       {
         "label": "Website",
         "url": "https://saryo-suisen.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://saryo-suisen.com/shop/cial/"
       }
     ],
     "sources": [
       {
-        "label": "saryo-suisen.com/about",
-        "url": "https://saryo-suisen.com/about/"
-      },
-      {
-        "label": "saryo-suisen.com/shop/cial",
+        "label": "Shop menu page",
         "url": "https://saryo-suisen.com/shop/cial/"
       },
       {
-        "label": "saryo-suisen.com/products/warabimochi",
-        "url": "https://saryo-suisen.com/products/warabimochi/"
+        "label": "saryo-suisen.com home page",
+        "url": "https://saryo-suisen.com/"
+      }
+    ],
+    "menu": [
+      {
+        "name": "翠泉パフェ お濃い抹茶 (strong matcha parfait)",
+        "price": "¥1,770"
+      },
+      {
+        "name": "抹茶ケーキパフェ (matcha cake parfait)",
+        "price": "¥1,980"
+      },
+      {
+        "name": "ほうじ茶ケーキパフェ (hojicha cake parfait)",
+        "price": "¥1,980"
+      },
+      {
+        "name": "出来立て温わらび餅 お濃い抹茶 (warm strong matcha warabi mochi, with tea)",
+        "price": "¥1,790"
+      },
+      {
+        "name": "生しぼりお濃い抹茶モンブラン (fresh-piped strong matcha mont blanc)",
+        "price": "¥2,000"
+      },
+      {
+        "name": "お濃い抹茶ミルクレープ (matcha mille crêpe with a drink)",
+        "price": "¥1,810"
+      },
+      {
+        "name": "お濃い抹茶チーズケーキ (matcha cheesecake with a drink)",
+        "price": "¥1,690"
+      },
+      {
+        "name": "お濃い抹茶クリームわらび餅 (matcha ice cream warabi mochi)",
+        "price": "¥1,450"
+      },
+      {
+        "name": "お濃い抹茶栗ぜんざい (matcha chestnut zenzai, hot)",
+        "price": "¥1,550"
       }
     ]
   },
   "a0ca7443d6": {
-    "about": "茶寮翠泉 is a café in 大田区. In its own words: “CAFE MENU甘味 出来立て温わらび餅お濃い抹茶 国産本わらび粉に宇治抹茶と和三盆を練り上げたわらび餅”.",
-    "matcha": "From its website: “茶寮翠泉では、日本で最高ランクの宇治抹茶の中でもさらに高級なお抹茶だけをふんだんに使用しています。” “上質な宇治抹茶をふんだんに使用した甘味や、むしやしない、京だし香るお食事、四季を彩る テイクアウトなど、ひととせを通して多様な愉しみ方を提案します。”",
+    "about": "A shop of Kyoto Saryo Suisen, a Kyoto matcha café known for its parfaits and warm warabi mochi made with strong Uji matcha.",
+    "matcha": "Saryo Suisen says it uses only high-grade matcha selected from the top rank of Uji matcha.",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "About this menu",
+        "Taken from the shop menu on saryo-suisen.com, which says items and prices may differ from shop to shop"
       ]
     ],
     "links": [
       {
         "label": "Website",
         "url": "https://saryo-suisen.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://saryo-suisen.com/shop/cial/"
       }
     ],
     "sources": [
       {
-        "label": "saryo-suisen.com/about",
-        "url": "https://saryo-suisen.com/about/"
-      },
-      {
-        "label": "saryo-suisen.com/shop/cial",
+        "label": "Shop menu page",
         "url": "https://saryo-suisen.com/shop/cial/"
       },
       {
-        "label": "saryo-suisen.com/products/warabimochi",
-        "url": "https://saryo-suisen.com/products/warabimochi/"
+        "label": "saryo-suisen.com home page",
+        "url": "https://saryo-suisen.com/"
+      }
+    ],
+    "menu": [
+      {
+        "name": "翠泉パフェ お濃い抹茶 (strong matcha parfait)",
+        "price": "¥1,770"
+      },
+      {
+        "name": "抹茶ケーキパフェ (matcha cake parfait)",
+        "price": "¥1,980"
+      },
+      {
+        "name": "ほうじ茶ケーキパフェ (hojicha cake parfait)",
+        "price": "¥1,980"
+      },
+      {
+        "name": "出来立て温わらび餅 お濃い抹茶 (warm strong matcha warabi mochi, with tea)",
+        "price": "¥1,790"
+      },
+      {
+        "name": "生しぼりお濃い抹茶モンブラン (fresh-piped strong matcha mont blanc)",
+        "price": "¥2,000"
+      },
+      {
+        "name": "お濃い抹茶ミルクレープ (matcha mille crêpe with a drink)",
+        "price": "¥1,810"
+      },
+      {
+        "name": "お濃い抹茶チーズケーキ (matcha cheesecake with a drink)",
+        "price": "¥1,690"
+      },
+      {
+        "name": "お濃い抹茶クリームわらび餅 (matcha ice cream warabi mochi)",
+        "price": "¥1,450"
+      },
+      {
+        "name": "お濃い抹茶栗ぜんざい (matcha chestnut zenzai, hot)",
+        "price": "¥1,550"
       }
     ]
   },
   "aee4fb6900": {
-    "about": "京都茶寮翠泉新宿店 is a café in 新宿区. In its own words: “CAFE MENU甘味 出来立て温わらび餅お濃い抹茶 国産本わらび粉に宇治抹茶と和三盆を練り上げたわらび餅”.",
-    "matcha": "From its website: “茶寮翠泉では、日本で最高ランクの宇治抹茶の中でもさらに高級なお抹茶だけをふんだんに使用しています。” “上質な宇治抹茶をふんだんに使用した甘味や、むしやしない、京だし香るお食事、四季を彩る テイクアウトなど、ひととせを通して多様な愉しみ方を提案します。”",
+    "about": "A shop of Kyoto Saryo Suisen, a Kyoto matcha café known for its parfaits and warm warabi mochi made with strong Uji matcha.",
+    "matcha": "Saryo Suisen says it uses only high-grade matcha selected from the top rank of Uji matcha.",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "About this menu",
+        "Taken from the shop menu on saryo-suisen.com, which says items and prices may differ from shop to shop"
       ]
     ],
     "links": [
       {
         "label": "Website",
         "url": "https://saryo-suisen.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://saryo-suisen.com/shop/cial/"
       }
     ],
     "sources": [
       {
-        "label": "saryo-suisen.com/about",
-        "url": "https://saryo-suisen.com/about/"
-      },
-      {
-        "label": "saryo-suisen.com/shop/cial",
+        "label": "Shop menu page",
         "url": "https://saryo-suisen.com/shop/cial/"
       },
       {
-        "label": "saryo-suisen.com/products/warabimochi",
-        "url": "https://saryo-suisen.com/products/warabimochi/"
+        "label": "saryo-suisen.com home page",
+        "url": "https://saryo-suisen.com/"
+      }
+    ],
+    "menu": [
+      {
+        "name": "翠泉パフェ お濃い抹茶 (strong matcha parfait)",
+        "price": "¥1,770"
+      },
+      {
+        "name": "抹茶ケーキパフェ (matcha cake parfait)",
+        "price": "¥1,980"
+      },
+      {
+        "name": "ほうじ茶ケーキパフェ (hojicha cake parfait)",
+        "price": "¥1,980"
+      },
+      {
+        "name": "出来立て温わらび餅 お濃い抹茶 (warm strong matcha warabi mochi, with tea)",
+        "price": "¥1,790"
+      },
+      {
+        "name": "生しぼりお濃い抹茶モンブラン (fresh-piped strong matcha mont blanc)",
+        "price": "¥2,000"
+      },
+      {
+        "name": "お濃い抹茶ミルクレープ (matcha mille crêpe with a drink)",
+        "price": "¥1,810"
+      },
+      {
+        "name": "お濃い抹茶チーズケーキ (matcha cheesecake with a drink)",
+        "price": "¥1,690"
+      },
+      {
+        "name": "お濃い抹茶クリームわらび餅 (matcha ice cream warabi mochi)",
+        "price": "¥1,450"
+      },
+      {
+        "name": "お濃い抹茶栗ぜんざい (matcha chestnut zenzai, hot)",
+        "price": "¥1,550"
       }
     ]
   },
   "58d83274b5": {
-    "about": "Saryo Suisen is a café in 京都市. In its own words: “CAFE MENU甘味 出来立て温わらび餅お濃い抹茶 国産本わらび粉に宇治抹茶と和三盆を練り上げたわらび餅”.",
-    "matcha": "From its website: “茶寮翠泉では、日本で最高ランクの宇治抹茶の中でもさらに高級なお抹茶だけをふんだんに使用しています。” “上質な宇治抹茶をふんだんに使用した甘味や、むしやしない、京だし香るお食事、四季を彩る テイクアウトなど、ひととせを通して多様な愉しみ方を提案します。”",
+    "about": "A shop of Kyoto Saryo Suisen, a Kyoto matcha café known for its parfaits and warm warabi mochi made with strong Uji matcha.",
+    "matcha": "Saryo Suisen says it uses only high-grade matcha selected from the top rank of Uji matcha.",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "About this menu",
+        "Taken from the shop menu on saryo-suisen.com, which says items and prices may differ from shop to shop"
       ]
     ],
     "links": [
       {
         "label": "Website",
         "url": "https://saryo-suisen.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://saryo-suisen.com/shop/cial/"
       }
     ],
     "sources": [
       {
-        "label": "saryo-suisen.com/about",
-        "url": "https://saryo-suisen.com/about/"
-      },
-      {
-        "label": "saryo-suisen.com/shop/cial",
+        "label": "Shop menu page",
         "url": "https://saryo-suisen.com/shop/cial/"
       },
       {
-        "label": "saryo-suisen.com/products/warabimochi",
-        "url": "https://saryo-suisen.com/products/warabimochi/"
+        "label": "saryo-suisen.com home page",
+        "url": "https://saryo-suisen.com/"
+      }
+    ],
+    "menu": [
+      {
+        "name": "翠泉パフェ お濃い抹茶 (strong matcha parfait)",
+        "price": "¥1,770"
+      },
+      {
+        "name": "抹茶ケーキパフェ (matcha cake parfait)",
+        "price": "¥1,980"
+      },
+      {
+        "name": "ほうじ茶ケーキパフェ (hojicha cake parfait)",
+        "price": "¥1,980"
+      },
+      {
+        "name": "出来立て温わらび餅 お濃い抹茶 (warm strong matcha warabi mochi, with tea)",
+        "price": "¥1,790"
+      },
+      {
+        "name": "生しぼりお濃い抹茶モンブラン (fresh-piped strong matcha mont blanc)",
+        "price": "¥2,000"
+      },
+      {
+        "name": "お濃い抹茶ミルクレープ (matcha mille crêpe with a drink)",
+        "price": "¥1,810"
+      },
+      {
+        "name": "お濃い抹茶チーズケーキ (matcha cheesecake with a drink)",
+        "price": "¥1,690"
+      },
+      {
+        "name": "お濃い抹茶クリームわらび餅 (matcha ice cream warabi mochi)",
+        "price": "¥1,450"
+      },
+      {
+        "name": "お濃い抹茶栗ぜんざい (matcha chestnut zenzai, hot)",
+        "price": "¥1,550"
       }
     ]
   },
@@ -105601,6 +106786,291 @@
       {
         "label": "www.themochidonutcafe.com/menu",
         "url": "https://www.themochidonutcafe.com/menu"
+      }
+    ]
+  },
+  "7f40d2529f": {
+    "about": "Ohtani Chaen is a Uji tea shop near Fushimi Inari in Kyoto with a small café menu for people coming down from Mount Inari. It sells Uji matcha, hojicha it roasts itself, sencha and tea ware.",
+    "matcha": "It serves Uji matcha as a bowl, lattes, affogato, floats and its own soft serve made with Hokkaido milk.",
+    "menu": [
+      {
+        "name": "宇治抹茶ラテ (Uji matcha latte)",
+        "price": "¥550"
+      },
+      {
+        "name": "プレミア宇治抹茶ラテ (premium Uji matcha latte)",
+        "price": "¥700"
+      },
+      {
+        "name": "抹茶 (bowl of matcha)",
+        "price": "¥350"
+      },
+      {
+        "name": "抹茶アフォガート (matcha affogato)",
+        "price": "¥600"
+      },
+      {
+        "name": "抹茶スカッシュフロート (matcha squash float)",
+        "price": "¥550"
+      },
+      {
+        "name": "宇治抹茶神社エール (Uji matcha ginger ale)",
+        "price": "¥500"
+      },
+      {
+        "name": "ほうじ茶スカッシュフロート (hojicha squash float)",
+        "price": "¥500"
+      },
+      {
+        "name": "自家製宇治抹茶ソフトクリーム (house Uji matcha soft serve)",
+        "price": "¥380"
+      }
+    ],
+    "facts": [
+      [
+        "Also sells",
+        "Hojicha roasted in-house from ¥432 (40 g), and sencha"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://inari-kyoto.com/ohtani"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Shop page",
+        "url": "https://inari-kyoto.com/ohtani"
+      }
+    ]
+  },
+  "e099965e20": {
+    "about": "CHA10 (read 'cha-to') is a small organic matcha stand in Takajo, Aoi-ku, Shizuoka, serving organically grown tea in several ways.",
+    "matcha": "Its menu has matcha latte, nitro matcha, whisked matcha and frozen matcha made with organic tea.",
+    "menu": [
+      {
+        "name": "抹茶ラテ / 抹茶SOYラテ (matcha latte, dairy or soy, hot or iced)",
+        "price": "¥550"
+      },
+      {
+        "name": "NITRO抹茶 (nitro matcha, iced)",
+        "price": "¥550"
+      },
+      {
+        "name": "お抹茶 (whisked matcha, hot)",
+        "price": "¥550"
+      },
+      {
+        "name": "抹茶フローズン (frozen matcha)",
+        "price": "¥680"
+      },
+      {
+        "name": "ほうじ茶ラテ / ほうじ茶Soyラテ (hojicha latte, hot or iced)",
+        "price": "¥550"
+      },
+      {
+        "name": "スイーツセット (sweet and drink set)",
+        "price": "from ¥900",
+        "note": "¥100 off any pairing."
+      }
+    ],
+    "hours": [
+      "9:00 to 17:00",
+      "Closed Tuesdays"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Phone",
+        "054-204-2210"
+      ],
+      [
+        "Address",
+        "1-11-6 Takajo, Aoi-ku, Shizuoka 420-0839"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://cha10.jp/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "cha10.jp home page",
+        "url": "https://cha10.jp/"
+      }
+    ]
+  },
+  "92a9fdf291": {
+    "about": "Chasen Matcha Bar is a matcha bar on North Tyler Street in Dallas with a menu split into classics, specialties and Kettl offerings.",
+    "matcha": "Its house latte is a smooth, bright Yabukita blend and its signature latte a vegetal, nutty blend from Yame.",
+    "menu": [
+      {
+        "name": "House matcha latte",
+        "note": "A smooth and bright Yabukita blend."
+      },
+      {
+        "name": "Signature matcha latte",
+        "note": "A vegetal and nutty blend from Yame."
+      },
+      {
+        "name": "Matcha cortado (6 oz, hot)",
+        "note": "Matcha with 3 oz of steamed milk."
+      },
+      {
+        "name": "Matcha or hojicha americano"
+      },
+      {
+        "name": "Hojicha latte",
+        "note": "Roasted matcha and milk."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website and menu",
+        "url": "https://www.chasenmatchabar.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chasenmatchabar.com home page",
+        "url": "https://www.chasenmatchabar.com/"
+      }
+    ]
+  },
+  "69044f882f": {
+    "about": "Buena Matcha is a matcha bar on El Paseo serving matcha and hojicha drinks with syrups it makes in-house from organic ingredients.",
+    "matcha": "Every flavour can be made with matcha or hojicha, 12 oz hot or 16 oz iced.",
+    "menu": [
+      {
+        "name": "Honey lavender matcha or hojicha",
+        "price": "$9.50"
+      },
+      {
+        "name": "Honey cinnamon matcha or hojicha",
+        "price": "$9.50"
+      },
+      {
+        "name": "Vanilla matcha or hojicha",
+        "price": "$9.50"
+      },
+      {
+        "name": "Coconut matcha or hojicha",
+        "price": "$9.50"
+      },
+      {
+        "name": "Strawberry matcha or hojicha",
+        "price": "$10.50"
+      },
+      {
+        "name": "Banana cinnamon matcha or hojicha",
+        "price": "$10.50"
+      }
+    ],
+    "hours": [
+      "Mon to Sat: 8am to 5pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Milk and base",
+        "Oat, almond, organic whole or coconut milk, sparkling mineral water or water"
+      ],
+      [
+        "Also",
+        "Cold foam, a weekly secret menu and sugar-free options"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.buenamatcha.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.buenamatcha.com/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu page",
+        "url": "https://www.buenamatcha.com/menu"
+      }
+    ]
+  },
+  "ae7ffa1044": {
+    "about": "Takumi no Yakata is the Uji tea dojo run by the Kyoto Prefecture Tea Industry Chamber, where visitors learn to make Uji tea themselves. Japanese tea instructors explain how to brew it.",
+    "matcha": "Visitors can whisk their own Uji matcha, try matcha art on the surface of the bowl, or make cold matcha in season. Each comes with a sweet.",
+    "menu": [
+      {
+        "name": "淹れ方体験 宇治抹茶 (make your own Uji matcha, with sweet)",
+        "price": "¥1,500",
+        "note": "About 30 minutes."
+      },
+      {
+        "name": "抹茶アート体験 (matcha art experience, with sweet)",
+        "price": "¥2,000",
+        "note": "About 45 minutes."
+      },
+      {
+        "name": "冷抹茶体験 (cold matcha, seasonal, with sweet)",
+        "price": "¥1,800",
+        "note": "About 30 minutes."
+      },
+      {
+        "name": "宇治玉露・宇治煎茶 (gyokuro or sencha, with sweet)",
+        "price": "¥1,500"
+      },
+      {
+        "name": "茶香服体験 (tea identification game, reservation only)",
+        "price": "¥4,000",
+        "note": "Per person, from five people; about 90 minutes."
+      },
+      {
+        "name": "ホットプレート製茶体験 (make your own tea from fresh leaves, reservation only)",
+        "price": "¥4,000",
+        "note": "About 90 minutes."
+      }
+    ],
+    "hours": [
+      "11:00 to 17:00, last order 16:30",
+      "Closed Wednesdays, 29 December to 4 January, and 14 to 16 August"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Groups",
+        "Groups need to book ahead"
+      ],
+      [
+        "Address",
+        "17-1 Uji Matafuri, Uji, Kyoto 611-0021"
+      ],
+      [
+        "Phone",
+        "0774-23-0888"
+      ],
+      [
+        "Getting there",
+        "About 3 minutes' walk from Keihan Uji station, 15 from JR Uji"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.ujicha.or.jp/takumi/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.ujicha.or.jp/takumi/menu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu page",
+        "url": "https://www.ujicha.or.jp/takumi/menu/"
       }
     ]
   }
