@@ -36592,8 +36592,8 @@
     ]
   },
   "8036d66e1a": {
-    "about": "Daily Whisk Matcha is a coffee shop in Honolulu. It sells matcha to take home through its own online shop.",
-    "matcha": "From its website: “We thoughtfully selected our matcha: it's Japan-certified organic, single-ingredient, single origin, and stone-milled to make a top quality matcha powder.”",
+    "about": "Daily Whisk Matcha is a matcha café in Kaimuki, Honolulu, built around premium organic matcha and hojicha.",
+    "matcha": "Its menu says the matcha-cano is simply its premium organic matcha and water.",
     "shop": [
       {
         "name": "Wholesale Hojicha 1kg",
@@ -36618,6 +36618,18 @@
     ],
     "facts": [
       [
+        "Milk",
+        "Organic whole milk, or oat, soy, macadamia nut, almond or coconut for $1"
+      ],
+      [
+        "Sweeteners",
+        "Maui lavender, lehua honey, La'ie vanilla, macadamia nut or monkfruit +$1; cane sugar free"
+      ],
+      [
+        "Phone",
+        "808-490-3436"
+      ],
+      [
         "Matcha to take home",
         "Sells matcha or hojicha in its own online shop; see the list on this page"
       ]
@@ -36626,14 +36638,57 @@
       {
         "label": "Website",
         "url": "https://dailywhiskmatcha.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://dailywhiskmatcha.com/pages/menu"
       }
     ],
     "sources": [
       {
+        "label": "dailywhiskmatcha.com menu page",
+        "url": "https://dailywhiskmatcha.com/pages/menu"
+      },
+      {
         "label": "dailywhiskmatcha.com/collections/shop/products/dwm-matcha-ti",
         "url": "https://dailywhiskmatcha.com/collections/shop/products/dwm-matcha-tin-whisk-set"
       }
-    ]
+    ],
+    "menu": [
+      {
+        "name": "Matcha tea latte, iced or hot",
+        "price": "from $6.50",
+        "note": "Choice of sweetener and milk."
+      },
+      {
+        "name": "Hojicha tea latte, iced or hot",
+        "price": "from $6.50"
+      },
+      {
+        "name": "Hapa matcha latte",
+        "price": "from $7.50",
+        "note": "Matcha and hojicha with Big Island honey."
+      },
+      {
+        "name": "Dirty matcha latte",
+        "price": "from $9",
+        "note": "With a shot or two of espresso."
+      },
+      {
+        "name": "Matcha-cano",
+        "price": "from $5.50",
+        "note": "Organic matcha and water."
+      },
+      {
+        "name": "Kuro goma (black sesame) latte",
+        "price": "from $7.50",
+        "note": "Non-caffeinated."
+      }
+    ],
+    "hours": [
+      "Every day: 8am to 4pm"
+    ],
+    "hoursFrom": "website"
   },
   "821cbf7e88": {
     "about": "Dark Moon Coffee Roasters is a coffee shop in Henderson.",
@@ -37098,18 +37153,38 @@
     ]
   },
   "fe27d1f349": {
-    "about": "Ding Tea - Carson is a bubble tea shop in Carson.",
-    "matcha": "From its website: “Our Ceremonial Matcha is smooth and rich with natural umami.”",
+    "about": "Ding Tea Carson serves boba, tea and coffee, including matcha drinks.",
+    "matcha": "Its website describes the matcha it uses as ceremonial grade.",
     "links": [
       {
         "label": "Website",
-        "url": "http://www.dingteacarson.com/"
+        "url": "https://dingteacarson.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://dingteacarson.com/menu/"
       }
     ],
     "sources": [
       {
+        "label": "dingteacarson.com menu page",
+        "url": "https://dingteacarson.com/menu/"
+      },
+      {
         "label": "dingteacarson.com/menu",
         "url": "https://dingteacarson.com/menu/"
+      }
+    ],
+    "menu": [
+      {
+        "name": "Banana matcha latte",
+        "price": "$7.50",
+        "note": "Regular."
+      },
+      {
+        "name": "Coconut matcha cloud",
+        "price": "$7.50",
+        "note": "Regular."
       }
     ]
   },
@@ -40413,15 +40488,23 @@
     ]
   },
   "315f70c492": {
-    "about": "Forest Tea Bar is a tea room in Berkeley. In its own words: “Explore premium teas like Asahi Matcha, Mori, and Hojicha Powder at Forest Tea Bar. Shop high-quality, single-cultivar teas online today”.",
-    "matcha": "From its website: “Our matcha is grown, handpicked and stone milled at a family-owned tea farm in Uji, Kyoto.” “Our matcha is stone-milled in small batches and air-shipped to preserve the color, the aroma, the moment of harvest.”",
+    "about": "A tea house whose menu covers ceremonial matcha, matcha with water, and tea lattes made with house syrups.",
+    "matcha": "Its ceremonial list offers single cultivar Asahi and Samidori matcha, a Samidori and Ujihikari blend, and an organic matcha.",
     "links": [
       {
         "label": "Website",
-        "url": "http://forestea.life/"
+        "url": "https://forestea.life/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.forestea.life/menu"
       }
     ],
     "sources": [
+      {
+        "label": "forestea.life menu page",
+        "url": "https://www.forestea.life/menu"
+      },
       {
         "label": "forestea.life/shop",
         "url": "https://www.forestea.life/shop"
@@ -40429,6 +40512,38 @@
       {
         "label": "forestea.life home page",
         "url": "https://www.forestea.life/"
+      }
+    ],
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Hojicha latte"
+      },
+      {
+        "name": "Genmaicha latte"
+      },
+      {
+        "name": "Organic black sesame matcha latte"
+      },
+      {
+        "name": "Organic rose matcha latte"
+      },
+      {
+        "name": "Organic cold-pressed ginger matcha latte"
+      },
+      {
+        "name": "Ceremonial matcha, single cultivar Asahi"
+      },
+      {
+        "name": "Ceremonial matcha, single cultivar Samidori"
+      },
+      {
+        "name": "Ceremonial matcha, Mori (Samidori and Ujihikari blend)"
+      },
+      {
+        "name": "Shaken iced matcha"
       }
     ]
   },
@@ -40864,19 +40979,48 @@
     ]
   },
   "19cebd382c": {
-    "about": "Fueled Coffee is a coffee shop in Murray.",
-    "matcha": "From its website: “Not a coffee lover? Try our direct-import, first-harvest Japanese matchas, locally sourced chai, or house-made hot cocoa.”",
+    "about": "Fueled Coffee is a coffee shop on West Fireclay Avenue in Murray, Utah, in a dedicated gluten-free facility.",
+    "matcha": "Its menu lists ceremonial-grade organic matcha, unsweetened.",
     "links": [
       {
         "label": "Website",
-        "url": "http://www.fueledcoffeeutah.com/"
+        "url": "https://fueledcoffeeutah.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.fueledcoffeeutah.com/menu"
       }
     ],
     "sources": [
       {
+        "label": "fueledcoffeeutah.com menu page",
+        "url": "https://www.fueledcoffeeutah.com/menu"
+      },
+      {
         "label": "fueledcoffeeutah.com home page",
         "url": "https://www.fueledcoffeeutah.com/"
       }
+    ],
+    "menu": [
+      {
+        "name": "Matcha, hot or iced",
+        "price": "$5.00 / $5.50",
+        "note": "12 oz / 16 oz; iced is 16 oz."
+      }
+    ],
+    "hours": [
+      "Every day: 7am to 2pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Milk",
+        "Oat, almond or coconut +$0.50"
+      ],
+      [
+        "Seasonal",
+        "Seasonal drinks rotate monthly"
+      ]
     ]
   },
   "f760f3f9ae": {
@@ -49392,15 +49536,23 @@
     ]
   },
   "fsq6431a26": {
-    "about": "Jin Jin Matcha (Tacoma) is a tea room in Tacoma.",
-    "matcha": "From its website: “Our very own ceremonial grade matcha is sourced from an 8th-generation farm in Shizuoka, Japan.” “our ceremonial grade matcha tins are finally restocked after selling out of our first two drops!”",
+    "about": "JinJin Matcha is a matcha café on Pacific Avenue in downtown Tacoma, with a menu of traditional matcha, tea lattes and creative lattes.",
+    "matcha": "Its menu says the traditional matcha is organic ceremonial grade from Shizuoka, Japan, shade grown and hand whisked to order.",
     "links": [
       {
         "label": "Website",
-        "url": "https://www.jinjinmatcha.com/"
+        "url": "https://jinjinmatcha.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.jinjinmatcha.com/menu"
       }
     ],
     "sources": [
+      {
+        "label": "jinjinmatcha.com menu page",
+        "url": "https://www.jinjinmatcha.com/menu"
+      },
       {
         "label": "jinjinmatcha.com/products/p/ceremonialmatcha",
         "url": "https://www.jinjinmatcha.com/products/p/ceremonialmatcha"
@@ -49409,6 +49561,72 @@
         "label": "jinjinmatcha.com home page",
         "url": "https://www.jinjinmatcha.com/"
       }
+    ],
+    "menu": [
+      {
+        "name": "Traditional matcha, short",
+        "price": "$4",
+        "note": "Hand whisked to order, hot only."
+      },
+      {
+        "name": "Traditional matcha, tall",
+        "price": "$5"
+      },
+      {
+        "name": "Sparkling matcha",
+        "price": "$5"
+      },
+      {
+        "name": "Matcha latte",
+        "price": "$6"
+      },
+      {
+        "name": "Jeju matcha latte",
+        "price": "$6",
+        "note": "Ceremonial matcha grown on volcanic soil on Jeju, South Korea."
+      },
+      {
+        "name": "Hojicha latte",
+        "price": "$6"
+      },
+      {
+        "name": "Black sesame matcha",
+        "price": "$7"
+      },
+      {
+        "name": "Butterfly pea flower matcha (iced)",
+        "price": "$7"
+      },
+      {
+        "name": "Chai matcha",
+        "price": "$7"
+      },
+      {
+        "name": "Golden matcha",
+        "price": "$7"
+      },
+      {
+        "name": "Lavender matcha",
+        "price": "$7"
+      },
+      {
+        "name": "Rose matcha",
+        "price": "$7"
+      },
+      {
+        "name": "Chaga matcha",
+        "price": "$7.50"
+      }
+    ],
+    "hours": [
+      "Every day: 9am to 4pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "1019 Pacific Ave, Tacoma, WA 98402"
+      ]
     ]
   },
   "53be554f5a": {
@@ -49465,19 +49683,54 @@
     ]
   },
   "1045df2894": {
-    "about": "JÜGO WELLNESS is a café in Thousand Oaks.",
+    "about": "JÜGO is a juice and wellness bar serving bowls, toast, coffee and matcha.",
     "matcha": "From its website: “So we built a café that brings it all together: protein-forward drinks, fresh juices, functional wellness shots, organic bowls, real coffee and matcha, and curated retail that supports a cleaner daily routine.”",
     "links": [
       {
         "label": "Website",
-        "url": "http://jugowellness.com/"
+        "url": "https://jugowellness.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://jugowellness.com/jugo-menu/"
       }
     ],
     "sources": [
       {
+        "label": "jugowellness.com menu page",
+        "url": "https://jugowellness.com/jugo-menu/"
+      },
+      {
         "label": "jugowellness.com/about",
         "url": "https://jugowellness.com/about/"
       }
+    ],
+    "menu": [
+      {
+        "name": "Matcha",
+        "price": "$8"
+      },
+      {
+        "name": "House-vanilla matcha",
+        "price": "$11",
+        "note": "Ceremonial matcha, coconut cream, house vanilla and raw honey."
+      },
+      {
+        "name": "Coconut matcha",
+        "price": "$11",
+        "note": "Coconut water topped with matcha cold foam."
+      },
+      {
+        "name": "Saffron matcha",
+        "price": "$13",
+        "note": "With saffron, vanilla cold foam and cardamom."
+      }
+    ],
+    "facts": [
+      [
+        "Milk",
+        "A2 whole, oat, almond or coconut"
+      ]
     ]
   },
   "46d44f9662": {
@@ -60629,7 +60882,7 @@
     ]
   },
   "fsq695ba5d": {
-    "about": "Maison Matcha (València) is a bubble tea shop in València. It sells matcha to take home through its own online shop.",
+    "about": "A Maison Matcha café. Maison Matcha lists shops on Calle Montesquinza and Calle Don Ramón de la Cruz in Madrid and on Carrer de Barcelona in Valencia.",
     "shop": [
       {
         "name": "MATCHA CEREMONIAL",
@@ -60639,6 +60892,10 @@
     ],
     "shopFrom": "maisonmatcha.es",
     "facts": [
+      [
+        "Extras",
+        "Plant milk +0.50€"
+      ],
       [
         "One website, several shops",
         "This information is from the website all its shops share, so it may differ at this one"
@@ -60652,12 +60909,66 @@
       {
         "label": "Website",
         "url": "https://maisonmatcha.es/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://maisonmatcha.es/pages/menu"
       }
     ],
     "sources": [
       {
+        "label": "maisonmatcha.es menu page",
+        "url": "https://maisonmatcha.es/pages/menu"
+      },
+      {
         "label": "maisonmatcha.es home page",
         "url": "https://maisonmatcha.es/"
+      }
+    ],
+    "menu": [
+      {
+        "name": "Maison latte",
+        "price": "4.00€ / 4.30€"
+      },
+      {
+        "name": "Iced Maison latte",
+        "price": "4.50€ / 4.80€"
+      },
+      {
+        "name": "Hot Maison vanilla",
+        "price": "5.50€ / 5.80€"
+      },
+      {
+        "name": "Iced Maison violeta",
+        "price": "7.70€"
+      },
+      {
+        "name": "Iced Maison vainilla",
+        "price": "6.50€ / 6.80€"
+      },
+      {
+        "name": "Iced Maison pink",
+        "price": "6.50€ / 6.80€"
+      },
+      {
+        "name": "Iced Maison mango",
+        "price": "6.50€ / 6.80€"
+      },
+      {
+        "name": "Maison cloud",
+        "price": "6.70€"
+      },
+      {
+        "name": "Hojicha latte",
+        "price": "3.70€ / 4.00€"
+      },
+      {
+        "name": "Iced hojicha latte",
+        "price": "4.20€ / 4.50€"
+      },
+      {
+        "name": "Maison Boom matcha (sweet)",
+        "price": "4.80€"
       }
     ]
   },
@@ -69687,15 +69998,23 @@
     ]
   },
   "fsq69b6fd7": {
-    "about": "Mitchie Matcha is a tea room in Vancouver. In its own words: “Mitchie Matcha is a matcha café on Main Street in Vancouver, serving Japanese matcha drinks and supporting local artists. Matcha from Shizuoka, Yame and Kagoshima”.",
-    "matcha": "From its website: “We source our matcha from Kagoshima, Shizuoka, and Yame in Japan.” “Our Shizu Matcha is a first-harvest blend from Japan.”",
+    "about": "Mitchie Matcha is a matcha café on Main Street in Vancouver with a menu that changes monthly. Guests pick a drink and then pick the matcha.",
+    "matcha": "Three matchas to choose from: Kagoshima (sweet, nutty), Shizuoka (earthy, bitter) and Yame (umami, rich).",
     "links": [
       {
         "label": "Website",
-        "url": "https://www.mitchiematcha.com/"
+        "url": "https://mitchiematcha.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.mitchiematcha.com/menu"
       }
     ],
     "sources": [
+      {
+        "label": "mitchiematcha.com menu page",
+        "url": "https://www.mitchiematcha.com/menu"
+      },
       {
         "label": "mitchiematcha.com home page",
         "url": "https://www.mitchiematcha.com/"
@@ -69704,6 +70023,61 @@
         "label": "mitchiematcha.com/shop/shizu-matcha-tin",
         "url": "https://www.mitchiematcha.com/shop/shizu-matcha-tin"
       }
+    ],
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "price": "$7.75"
+      },
+      {
+        "name": "Matcha cortado",
+        "price": "$6.00"
+      },
+      {
+        "name": "Usucha",
+        "price": "$4.00"
+      },
+      {
+        "name": "Hojicha latte",
+        "price": "$7.25"
+      },
+      {
+        "name": "Strawberry matcha",
+        "price": "$8.50"
+      },
+      {
+        "name": "Earl Grey matcha",
+        "price": "$8.50"
+      },
+      {
+        "name": "Salted maple matcha",
+        "price": "$8.50"
+      },
+      {
+        "name": "White mocha matcha with vanilla sea salt cold foam",
+        "price": "$8.50",
+        "note": "December special."
+      },
+      {
+        "name": "Cranberry delight",
+        "price": "$8.50",
+        "note": "December special."
+      }
+    ],
+    "hours": [
+      "Mon to Fri: 10am to 5pm",
+      "Sat and Sun: 10am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "About this menu",
+        "From the December 2026 monthly menu"
+      ],
+      [
+        "Address",
+        "4385 Main St, Vancouver"
+      ]
     ]
   },
   "2551f1ee40": {
@@ -71443,19 +71817,86 @@
     ]
   },
   "fsq68b13c8": {
-    "about": "Moss Matcha (Singapore) is a café in Singapore. In its own words: “Discover premium ceremonial-grade matcha from Japan and China at Moss Matcha, a Singapore-based café offering authentic tea experiences and wholesale supply. Visit us at Marina Bay today”.",
-    "matcha": "From its website: “We bring together a refined collection of ceremonial-grade matcha from Japan and China, crafted by producers who honour centuries of tea-making tradition.” “We supply a curated range of matcha for businesses — from our premium Uji ceremonial grade, the same matcha served in our café, to more cost-effective options designed for large-volume use.”",
+    "about": "Moss Matcha is a matcha bar in Singapore where guests choose a matcha and then how it is served, with hand-whisked and ready-blended series.",
+    "matcha": "Its menu describes single origin matchas from Wazuka in Kyoto, first flush and shaded, with cultivars including Okumidori.",
     "links": [
       {
         "label": "Website",
-        "url": "https://www.mossmatchasg.com/"
+        "url": "https://mossmatchasg.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.mossmatchasg.com/menu"
       }
     ],
     "sources": [
       {
+        "label": "mossmatchasg.com menu page",
+        "url": "https://www.mossmatchasg.com/menu"
+      },
+      {
         "label": "mossmatchasg.com home page",
         "url": "https://www.mossmatchasg.com/"
       }
+    ],
+    "menu": [
+      {
+        "name": "Straight matcha (usucha), Getsurin no Katsura",
+        "price": "S$9.50"
+      },
+      {
+        "name": "Straight matcha (usucha), Taimu no Mukashi",
+        "price": "S$8.50"
+      },
+      {
+        "name": "Matcha latte with koicha",
+        "price": "S$7.90 to S$10.90",
+        "note": "Price depends on the matcha chosen."
+      },
+      {
+        "name": "Matcha coconut with koicha",
+        "price": "S$7.90 to S$10.90",
+        "note": "With coconut water."
+      },
+      {
+        "name": "Matcha milk express",
+        "price": "S$6.90"
+      },
+      {
+        "name": "Hojicha latte",
+        "price": "S$6.90"
+      },
+      {
+        "name": "Matcha dirty",
+        "price": "S$9.90"
+      },
+      {
+        "name": "Ichigo matcha",
+        "price": "S$9.90"
+      },
+      {
+        "name": "Yuzu matcha latte",
+        "price": "S$9.90"
+      },
+      {
+        "name": "Matcha fuwafuwa latte",
+        "price": "S$7.90",
+        "note": "Matcha cloud topping and milk."
+      },
+      {
+        "name": "Matcha fuwafuwa americano",
+        "price": "S$7.90"
+      },
+      {
+        "name": "Matcha fuwafuwa coconut",
+        "price": "S$7.90"
+      }
+    ],
+    "facts": [
+      [
+        "Milk",
+        "Oat or soy milk available"
+      ]
     ]
   },
   "c998fdf791": {
@@ -71863,7 +72304,7 @@
     ]
   },
   "e3585c163e": {
-    "about": "Godshot Studio is a café in Glasgow. It sells matcha to take home through its own online shop.",
+    "about": "Godshot Studio is a design shop with a coffee bar that runs a long list of fruit matcha drinks.",
     "shop": [
       {
         "name": "Dark Matter - Matcha Cloud, Ethiopia 200g",
@@ -71881,12 +72322,58 @@
       {
         "label": "Website",
         "url": "https://mygodshot.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://mygodshot.com/pages/coffee-bar-menu"
       }
     ],
     "sources": [
       {
+        "label": "mygodshot.com menu page",
+        "url": "https://mygodshot.com/pages/coffee-bar-menu"
+      },
+      {
         "label": "mygodshot.com home page",
         "url": "https://mygodshot.com/"
+      }
+    ],
+    "menu": [
+      {
+        "name": "Hojicha or matcha latte",
+        "price": "£4.20"
+      },
+      {
+        "name": "Mango coconut matcha",
+        "price": "£4.80"
+      },
+      {
+        "name": "Strawberry matcha",
+        "price": "£4.80"
+      },
+      {
+        "name": "Peach matcha",
+        "price": "£4.80"
+      },
+      {
+        "name": "Pandan coconut matcha",
+        "price": "£4.80"
+      },
+      {
+        "name": "Raspberry condensed milk matcha",
+        "price": "£4.80"
+      },
+      {
+        "name": "Grapefruit matcha",
+        "price": "£5.60"
+      },
+      {
+        "name": "Lychee rose matcha",
+        "price": "£6"
+      },
+      {
+        "name": "Matcha yuzu tonic",
+        "price": "£4.60"
       }
     ]
   },
@@ -80492,18 +80979,44 @@
     ]
   },
   "b179e0afec": {
-    "about": "Sacya Shibuya Scramble Square is a café in 渋谷区.",
-    "matcha": "From its website: “We want to bring Japanese matcha to the world.”",
+    "about": "SACYA is a Japanese matcha café brand whose drinks are designed to put matcha in the spotlight, with house syrups and oat milk.",
+    "matcha": "Its website says its matcha is 100% made in Japan.",
     "links": [
       {
         "label": "Website",
-        "url": "https://www.sacya.co.jp/"
+        "url": "https://sacya.co.jp/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.sacya.co.jp/drink-menu/"
       }
     ],
     "sources": [
       {
+        "label": "sacya.co.jp menu page",
+        "url": "https://www.sacya.co.jp/drink-menu/"
+      },
+      {
         "label": "sacya.co.jp home page",
         "url": "https://www.sacya.co.jp/"
+      }
+    ],
+    "menu": [
+      {
+        "name": "Higoro matcha latte",
+        "note": "Signature latte with house syrup of cinnamon, vanilla and honey."
+      },
+      {
+        "name": "Strawberry matcha latte"
+      },
+      {
+        "name": "Mango matcha latte"
+      },
+      {
+        "name": "Blueberry matcha latte"
+      },
+      {
+        "name": "Kinuccino (strawberry milk foam)"
       }
     ]
   },
@@ -82704,15 +83217,23 @@
     ]
   },
   "e8c775cf5e": {
-    "about": "茶店辰吉 is a Japanese restaurant in 渋谷区.",
-    "matcha": "From its website: “厳選された静岡抹茶を使用した最高級の茶そばをご堪能いただけます。”",
+    "about": "茶店 辰吉 (Shinkichi) in Sendagaya, Harajuku, specialises in cha soba, buckwheat noodles made with tea.",
+    "matcha": "Its menu says the noodles are kneaded with top-grade Shizuoka matcha.",
     "links": [
       {
         "label": "Website",
-        "url": "http://shinkichicafe.com/"
+        "url": "https://shinkichicafe.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "http://shinkichicafe.com/%e3%83%a1%e3%83%8b%e3%83%a5%e3%83%bc"
       }
     ],
     "sources": [
+      {
+        "label": "shinkichicafe.com menu page",
+        "url": "http://shinkichicafe.com/%e3%83%a1%e3%83%8b%e3%83%a5%e3%83%bc"
+      },
       {
         "label": "shinkichicafe.com home page",
         "url": "http://shinkichicafe.com/"
@@ -82721,6 +83242,24 @@
         "label": "shinkichicafe.com/sweets2",
         "url": "http://shinkichicafe.com/sweets2"
       }
+    ],
+    "menu": [
+      {
+        "name": "お抹茶の濃い茶そば (deep matcha cha soba)"
+      },
+      {
+        "name": "コシのある茶そば (firm cha soba)"
+      }
+    ],
+    "facts": [
+      [
+        "Address",
+        "東京都渋谷区千駄ヶ谷3-60-4"
+      ],
+      [
+        "Phone",
+        "03-5410-5578"
+      ]
     ]
   },
   "37a5dcfad0": {
@@ -95180,18 +95719,58 @@
     ]
   },
   "930ba050cb": {
-    "about": "Three Tea Bowls is a tea room in Berkeley.",
-    "matcha": "From its website: “Our matcha is stone-milled in small batches and air-shipped to preserve the color, the aroma, the moment of harvest.”",
+    "about": "A tea house whose menu covers ceremonial matcha, matcha with water, and tea lattes made with house syrups.",
+    "matcha": "Its ceremonial list offers single cultivar Asahi and Samidori matcha, a Samidori and Ujihikari blend, and an organic matcha.",
     "links": [
       {
         "label": "Website",
-        "url": "https://www.threeteabowls.com/"
+        "url": "https://threeteabowls.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.forestea.life/menu"
       }
     ],
     "sources": [
       {
+        "label": "threeteabowls.com menu page",
+        "url": "https://www.forestea.life/menu"
+      },
+      {
         "label": "threeteabowls.com home page",
         "url": "https://www.forestea.life/"
+      }
+    ],
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Hojicha latte"
+      },
+      {
+        "name": "Genmaicha latte"
+      },
+      {
+        "name": "Organic black sesame matcha latte"
+      },
+      {
+        "name": "Organic rose matcha latte"
+      },
+      {
+        "name": "Organic cold-pressed ginger matcha latte"
+      },
+      {
+        "name": "Ceremonial matcha, single cultivar Asahi"
+      },
+      {
+        "name": "Ceremonial matcha, single cultivar Samidori"
+      },
+      {
+        "name": "Ceremonial matcha, Mori (Samidori and Ujihikari blend)"
+      },
+      {
+        "name": "Shaken iced matcha"
       }
     ]
   },
@@ -110839,6 +111418,1089 @@
       {
         "label": "yumyum-cafe.square.site/?location_id=L38ST7QK86VJY&fulfillment=",
         "url": "https://yumyum-cafe.square.site/?location_id=L38ST7QK86VJY&fulfillment=PICKUP"
+      }
+    ]
+  },
+  "57d13ab7c7": {
+    "about": "SHIROKUMATCHA is a matcha café in Asahikawa, Hokkaido, serving matcha with tofu shiratama dumplings and Hokkaido milk.",
+    "menu": [
+      {
+        "name": "抹茶ラテ (matcha latte)",
+        "price": "¥600"
+      },
+      {
+        "name": "抹茶セット (whisked matcha set, limited)",
+        "price": "¥1,000"
+      },
+      {
+        "name": "しろくまっちゃソフト (matcha soft serve)",
+        "price": "¥450"
+      },
+      {
+        "name": "一寸豆腐白玉 抹茶きなこ (tofu shiratama, 3 pieces)",
+        "price": "¥500",
+        "note": "5 pieces ¥680."
+      },
+      {
+        "name": "ほうじ茶 (hojicha)",
+        "price": "¥380"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://shirokumatcha-asahikawa.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://shirokumatcha-asahikawa.com/menu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "shirokumatcha-asahikawa.com menu page",
+        "url": "https://shirokumatcha-asahikawa.com/menu/"
+      }
+    ],
+    "matcha": "The latte is made with Japanese matcha and Hokkaido milk, and the matcha set is whisked to order.",
+    "facts": [
+      [
+        "About these prices",
+        "The menu shows prices before tax"
+      ]
+    ]
+  },
+  "b9011e900f": {
+    "about": "Moona Moono is a café on Hennepin Avenue in Uptown Minneapolis serving coffee, matcha and specialty drinks.",
+    "menu": [
+      {
+        "name": "Matcha latte, hot or iced",
+        "price": "$6 / $7",
+        "note": "Regular or large."
+      },
+      {
+        "name": "Matcha lemonade (iced)",
+        "price": "$6 / $7"
+      },
+      {
+        "name": "Sakura matcha latte",
+        "price": "$7 / $8"
+      },
+      {
+        "name": "Lavender matcha fog",
+        "price": "$7 / $8"
+      },
+      {
+        "name": "Ginger matcha latte",
+        "price": "$7 / $8"
+      },
+      {
+        "name": "Strawberry matcha latte",
+        "price": "$7.50 / $8.50"
+      },
+      {
+        "name": "Pistachio matcha latte",
+        "price": "$7 / $8"
+      },
+      {
+        "name": "Lavender matcha latte",
+        "price": "$7 / $8"
+      },
+      {
+        "name": "Yuzu matcha tonic",
+        "price": "$7 / $8"
+      },
+      {
+        "name": "Hojicha latte or milk tea",
+        "price": "$7 / $8"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://moonamoono.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.moonamoono.com/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "moonamoono.com menu page",
+        "url": "https://www.moonamoono.com/menu"
+      }
+    ],
+    "matcha": "Its website shows Matchaful as a partner.",
+    "hours": [
+      "Tue and Thu: 8am to 8pm",
+      "Other days: 8am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "3048 Hennepin Ave S, Minneapolis, MN 55408"
+      ]
+    ]
+  },
+  "ec47d86d8e": {
+    "about": "Yasuragi is a matcha house at Jogi Nyorai Saihoji temple in Sendai, a place to stop for tea while visiting.",
+    "menu": [
+      {
+        "name": "温抹茶 (hot matcha with a dry sweet)",
+        "price": "¥600"
+      },
+      {
+        "name": "温ミルク抹茶 (warm milk matcha)",
+        "price": "¥600"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://yasuragi.jogi.jp/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://yasuragi.jogi.jp/#menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "yasuragi.jogi.jp menu page",
+        "url": "https://yasuragi.jogi.jp/#menu"
+      }
+    ],
+    "matcha": "Its matcha is made with Jogi spring water, known locally as 'long life water'."
+  },
+  "2a00621d48": {
+    "about": "Shakes & Brews is a café with specialty coffee, a matcha bar, fruit shakes, brunch and cocktails.",
+    "menu": [
+      {
+        "name": "Thé matcha",
+        "price": "€4.50"
+      },
+      {
+        "name": "Matcha latte, hot or iced",
+        "price": "€5"
+      },
+      {
+        "name": "PB & J matcha",
+        "price": "€6",
+        "note": "Peanut butter and strawberry jam."
+      },
+      {
+        "name": "Sunrise matcha",
+        "price": "€6",
+        "note": "Oat milk, mango and passion fruit."
+      },
+      {
+        "name": "Pink sky matcha",
+        "price": "€6",
+        "note": "Coconut milk, strawberry and rhubarb."
+      },
+      {
+        "name": "Matchacolada",
+        "price": "€6",
+        "note": "Coconut milk and purée, pineapple."
+      },
+      {
+        "name": "Japanese dream",
+        "price": "€6",
+        "note": "Soy milk, yuzu and lychee."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://shakesandbrews.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.shakesandbrews.com/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "shakesandbrews.com menu page",
+        "url": "https://www.shakesandbrews.com/menu"
+      }
+    ],
+    "facts": [
+      [
+        "Milk",
+        "Oat, coconut, soy or almond at no extra cost"
+      ]
+    ]
+  },
+  "91f7735563": {
+    "about": "Arakura in Fujiyoshida has a dining room serving meals, drinks and snacks near Mount Fuji.",
+    "menu": [
+      {
+        "name": "抹茶ミルク (matcha milk, hot or iced)",
+        "price": "¥600"
+      },
+      {
+        "name": "宇治抹茶ソフトクリーム (Uji matcha soft serve)",
+        "price": "¥600"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://arakurafujiyoshida.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://arakurafujiyoshida.com/arakura-menu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "arakurafujiyoshida.com menu page",
+        "url": "https://arakurafujiyoshida.com/arakura-menu/"
+      }
+    ],
+    "facts": [
+      [
+        "About these prices",
+        "Tax included"
+      ]
+    ]
+  },
+  "1ac74dd0df": {
+    "about": "Coast To Coast Coffee is a pour-over coffee bar in Sarasota with an iced matcha list.",
+    "menu": [
+      {
+        "name": "Iced ceremonial matcha"
+      },
+      {
+        "name": "Sparkling lemonade matcha"
+      },
+      {
+        "name": "Banana bread matcha"
+      },
+      {
+        "name": "Strawberry banana milk matcha"
+      },
+      {
+        "name": "Strawberry matcha"
+      },
+      {
+        "name": "Blueberry matcha"
+      },
+      {
+        "name": "Mango matcha"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://ctoccoffee.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://ctoccoffee.com/pages/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ctoccoffee.com menu page",
+        "url": "https://ctoccoffee.com/pages/menu"
+      }
+    ]
+  },
+  "fsq67ae73f": {
+    "about": "Gotcha Matcha & Espresso is a matcha and coffee bar whose menu starts with its own matcha drinks.",
+    "menu": [
+      {
+        "name": "Gotcha matcha latte",
+        "price": "$7"
+      },
+      {
+        "name": "The Panda (pandan matcha)",
+        "price": "$7.50"
+      },
+      {
+        "name": "To The Yams (ube matcha)",
+        "price": "$7.50"
+      },
+      {
+        "name": "The Lav (lavender matcha)",
+        "price": "$7.50"
+      },
+      {
+        "name": "Matcha soda",
+        "price": "$6"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://gotchamatcha.co/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.gotchamatcha.co/menu-1"
+      }
+    ],
+    "sources": [
+      {
+        "label": "gotchamatcha.co menu page",
+        "url": "https://www.gotchamatcha.co/menu-1"
+      }
+    ],
+    "facts": [
+      [
+        "Milk",
+        "Oat, almond, soy, coconut, macadamia, whole or 2%"
+      ]
+    ]
+  },
+  "fsq6561f22": {
+    "about": "Gotcha Matcha & Espresso is a matcha and coffee bar whose menu starts with its own matcha drinks.",
+    "menu": [
+      {
+        "name": "Gotcha matcha latte",
+        "price": "$7"
+      },
+      {
+        "name": "The Panda (pandan matcha)",
+        "price": "$7.50"
+      },
+      {
+        "name": "To The Yams (ube matcha)",
+        "price": "$7.50"
+      },
+      {
+        "name": "The Lav (lavender matcha)",
+        "price": "$7.50"
+      },
+      {
+        "name": "Matcha soda",
+        "price": "$6"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://gotchamatcha.co/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.gotchamatcha.co/menu-1"
+      }
+    ],
+    "sources": [
+      {
+        "label": "gotchamatcha.co menu page",
+        "url": "https://www.gotchamatcha.co/menu-1"
+      }
+    ],
+    "facts": [
+      [
+        "Milk",
+        "Oat, almond, soy, coconut, macadamia, whole or 2%"
+      ]
+    ]
+  },
+  "fsq6a3ebbd": {
+    "about": "Ichigo Matcha is a drinks and soft serve shop with matcha and strawberry at its centre.",
+    "menu": [
+      {
+        "name": "Matcha soft serve"
+      },
+      {
+        "name": "Matcha and strawberry soft serve"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://ichigo-matcha.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://ichigo-matcha.com/ichigo-matcha-menu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ichigo-matcha.com menu page",
+        "url": "https://ichigo-matcha.com/ichigo-matcha-menu/"
+      }
+    ]
+  },
+  "fsq6768811": {
+    "about": "Ichigo Matcha is a drinks and soft serve shop with matcha and strawberry at its centre.",
+    "menu": [
+      {
+        "name": "Matcha soft serve"
+      },
+      {
+        "name": "Matcha and strawberry soft serve"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://ichigo-matcha.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://ichigo-matcha.com/ichigo-matcha-menu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ichigo-matcha.com menu page",
+        "url": "https://ichigo-matcha.com/ichigo-matcha-menu/"
+      }
+    ]
+  },
+  "fsq6940514": {
+    "about": "Meander Coffee & Matcha is a coffee and matcha counter inside Couch Dog Brewing on Lafayette Street in Salem, Massachusetts.",
+    "menu": [
+      {
+        "name": "Black cherry matcha (iced, house black cherry syrup)",
+        "price": "$6",
+        "note": "Winter special."
+      },
+      {
+        "name": "Earl Grey matcha latte, hot or iced",
+        "price": "$6",
+        "note": "Winter special, house Earl Grey syrup."
+      },
+      {
+        "name": "Black sesame hojicha (iced)",
+        "price": "$6",
+        "note": "Winter special."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://meandercoffee.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.meandercoffee.com/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "meandercoffee.com menu page",
+        "url": "https://www.meandercoffee.com/menu"
+      }
+    ],
+    "hours": [
+      "Fri to Sun: 7:30am to 3pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "Inside Couch Dog Brewing, 76 Lafayette St, Salem, MA 01970"
+      ],
+      [
+        "Extras",
+        "Oat milk +$0.75, syrup +$0.50"
+      ]
+    ]
+  },
+  "276690f551": {
+    "about": "MÂY Bakery & Café serves Vietnamese coffee and a long list of matcha drinks alongside its bakery.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "price": "$6.99 / $7.75"
+      },
+      {
+        "name": "Earl Grey matcha latte",
+        "price": "$6.99 / $7.75"
+      },
+      {
+        "name": "Ube matcha latte",
+        "price": "$6.99 / $7.75"
+      },
+      {
+        "name": "Tiramisu matcha latte",
+        "price": "$7.25 / $7.99"
+      },
+      {
+        "name": "Matcha cloud coconut",
+        "price": "$7.25 / $7.99"
+      },
+      {
+        "name": "Strawberry matcha latte",
+        "price": "$6.99 / $7.75"
+      },
+      {
+        "name": "Blueberry matcha latte",
+        "price": "$6.99 / $7.75"
+      },
+      {
+        "name": "Black sesame matcha latte",
+        "price": "$6.99 / $7.75"
+      },
+      {
+        "name": "Raspberry matcha latte",
+        "price": "$6.99 / $7.75"
+      },
+      {
+        "name": "Mango matcha latte",
+        "price": "$6.99 / $7.75"
+      },
+      {
+        "name": "Orange sunrise",
+        "price": "$6.49 / $7.25"
+      },
+      {
+        "name": "Matcha coffee (cà phê matcha)",
+        "price": "$6.99 / $7.75"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://maybakerycafe.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.maybakerycafe.com/menus"
+      }
+    ],
+    "sources": [
+      {
+        "label": "maybakerycafe.com menu page",
+        "url": "https://www.maybakerycafe.com/menus"
+      }
+    ],
+    "matcha": "Its drink menu heads the matcha list 'Ceremonial Grade Matcha'.",
+    "facts": [
+      [
+        "Sizes",
+        "Prices are medium / large"
+      ]
+    ]
+  },
+  "4de587c12a": {
+    "about": "Mill & Whistle is a café and kitchen on West Main Street in Wilmington, Vermont, serving breakfast and lunch.",
+    "menu": [
+      {
+        "name": "Matcha latte, hot or iced",
+        "price": "$5.50",
+        "note": "Unsweetened by default; add simple or a syrup."
+      },
+      {
+        "name": "Iced horchata matcha latte",
+        "price": "$8",
+        "note": "Seasonal, with vanilla cold foam."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://millandwhistle.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://millandwhistle.com/pages/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "millandwhistle.com menu page",
+        "url": "https://millandwhistle.com/pages/menu"
+      }
+    ],
+    "hours": [
+      "Every day: 7am to 3pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Sizes",
+        "+$1 for large"
+      ],
+      [
+        "Address",
+        "24 W Main St, Wilmington, VT"
+      ]
+    ]
+  },
+  "bfaf5d382e": {
+    "about": "Juice Pub & Eatery serves breakfast, lunch, juices and smoothies in downtown Flagstaff.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "price": "$6.50",
+        "note": "Regular size; iced available."
+      },
+      {
+        "name": "Yeti matcha latte",
+        "price": "$7",
+        "note": "White chocolate, peppermint and vanilla."
+      },
+      {
+        "name": "Zen Matcha smoothie",
+        "note": "Matcha, banana, spinach, honey, vanilla and almond milk."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://juicepubandeatery.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://juicepubandeatery.com/menu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "juicepubandeatery.com menu page",
+        "url": "https://juicepubandeatery.com/menu/"
+      }
+    ],
+    "hours": [
+      "Every day: 7am to 5pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Milk",
+        "Almond, coconut, oat or soy +$1.50"
+      ]
+    ]
+  },
+  "cce9a10745": {
+    "about": "Bella Boba Cafe is a boba shop on West Devon Avenue in Chicago with a section of matcha milk tea mixes.",
+    "menu": [
+      {
+        "name": "Matcha milk tea",
+        "price": "$5.95 / $7.95"
+      },
+      {
+        "name": "Matcha milk tea mixed with strawberry, mango, lychee or dragon fruit",
+        "price": "$6.95 / $8.95"
+      },
+      {
+        "name": "Matcha milk tea mixed with peach, passion fruit, pink guava, melon, mixed berry or Fuji apple",
+        "price": "$6.95 / $8.95"
+      },
+      {
+        "name": "Matcha snow ice",
+        "price": "$7.95"
+      },
+      {
+        "name": "Matcha milkshake",
+        "price": "$5.95 / $7.95"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://bellabobacafe.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.bellabobacafe.com/menu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "bellabobacafe.com menu page",
+        "url": "https://www.bellabobacafe.com/menu/"
+      }
+    ],
+    "facts": [
+      [
+        "Sizes",
+        "Prices are small / large"
+      ],
+      [
+        "Address",
+        "5351 W Devon Ave, Chicago, IL 60646"
+      ],
+      [
+        "Phone",
+        "773-467-1169"
+      ]
+    ]
+  },
+  "2c9bd476a2": {
+    "about": "お茶の菅原園 is a tea shop in Esashi, Oshu, Iwate, with a small matcha café corner.",
+    "menu": [
+      {
+        "name": "八女抹茶ソフト (Yame matcha soft serve)",
+        "price": "¥450"
+      },
+      {
+        "name": "抹茶ソフトデラックス (matcha soft serve deluxe)",
+        "price": "¥500"
+      },
+      {
+        "name": "菅原園スペシャル (soft serve heavily dusted with matcha)",
+        "price": "¥550"
+      },
+      {
+        "name": "あんみつ抹茶ソフト (anmitsu with matcha soft serve)",
+        "price": "¥650"
+      },
+      {
+        "name": "ふんわり抹茶ラテ (frothy matcha latte)",
+        "price": "¥500"
+      },
+      {
+        "name": "無糖抹茶ラテ (unsweetened matcha latte)",
+        "price": "¥500"
+      },
+      {
+        "name": "ほんのり甘い抹茶 (lightly sweet matcha)",
+        "price": "¥450"
+      },
+      {
+        "name": "さわやかレモン抹茶 (lemon matcha)",
+        "price": "¥500"
+      },
+      {
+        "name": "シャリシャリ抹茶フロート (matcha float)",
+        "price": "¥500"
+      },
+      {
+        "name": "ひんやり冷抹茶 (cold matcha)",
+        "price": "¥600"
+      },
+      {
+        "name": "まろやか宇治抹茶 (Uji matcha)",
+        "price": "¥600"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://ocha-sugawaraen.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "http://www.ocha-sugawaraen.com/%E6%8A%B9%E8%8C%B6%E3%82%AB%E3%83%95%E3%82%A7%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ocha-sugawaraen.com menu page",
+        "url": "http://www.ocha-sugawaraen.com/%E6%8A%B9%E8%8C%B6%E3%82%AB%E3%83%95%E3%82%A7%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC/"
+      }
+    ],
+    "facts": [
+      [
+        "Address",
+        "岩手県奥州市江刺西大通3-11"
+      ],
+      [
+        "Phone",
+        "0197-35-1521"
+      ]
+    ]
+  },
+  "9461a8304e": {
+    "about": "お茶のかねまつ is a tea grower and maker whose teahouse serves matcha, tencha and matcha sweets.",
+    "menu": [
+      {
+        "name": "抹茶 (whisked matcha)",
+        "price": "¥600",
+        "note": "Stronger +¥55."
+      },
+      {
+        "name": "碾茶 (tencha, the leaf matcha is ground from)",
+        "price": "¥600"
+      },
+      {
+        "name": "抹茶ドリンク (matcha drink)",
+        "price": "¥580 / ¥630",
+        "note": "Hot / cold."
+      },
+      {
+        "name": "抹茶ラテ (matcha latte)",
+        "price": "¥630 / ¥680",
+        "note": "Hot / cold."
+      },
+      {
+        "name": "抹茶ラテクリーム",
+        "price": "¥730"
+      },
+      {
+        "name": "抹茶レモン",
+        "price": "¥580"
+      },
+      {
+        "name": "抹茶パフェ (matcha parfait)",
+        "price": "¥1,350"
+      },
+      {
+        "name": "抹茶シフォンケーキ (matcha chiffon cake)",
+        "price": "¥680"
+      },
+      {
+        "name": "抹茶セット 生菓子 (matcha with fresh sweet)",
+        "price": "¥950"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://ocha-kanematsu.jp/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.ocha-kanematsu.jp/%E8%A7%92%E6%89%93%E3%81%A1%E8%8C%B6%E5%B1%8B/%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ocha-kanematsu.jp menu page",
+        "url": "https://www.ocha-kanematsu.jp/%E8%A7%92%E6%89%93%E3%81%A1%E8%8C%B6%E5%B1%8B/%E3%83%A1%E3%83%8B%E3%83%A5%E3%83%BC/"
+      }
+    ],
+    "matcha": "Its website says the business has made tea since the Meiji era, running the fields, processing and sales itself.",
+    "facts": [
+      [
+        "About these prices",
+        "Tax included; prices revised June 2026"
+      ]
+    ]
+  },
+  "ebaf9e7dc6": {
+    "about": "焼肉まるい精肉店 is a yakiniku restaurant in Kurashiki whose self-serve drink bar includes matcha drinks.",
+    "menu": [
+      {
+        "name": "抹茶ラテ (drink bar)",
+        "price": "¥329",
+        "note": "Drink bar price, unlimited refills."
+      },
+      {
+        "name": "アイス抹茶ラテ (drink bar)",
+        "price": "¥329"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://yakiniku-marui.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://yakiniku-marui.com/menu/drink/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "yakiniku-marui.com menu page",
+        "url": "https://yakiniku-marui.com/menu/drink/"
+      }
+    ],
+    "facts": [
+      [
+        "Address",
+        "岡山県倉敷市沖新町88-7"
+      ]
+    ]
+  },
+  "c3126d5f36": {
+    "about": "PAPA is a café serving Coava Coffee and matcha, with its own signature drinks and baked goods.",
+    "menu": [
+      {
+        "name": "Matcha latte, hot",
+        "price": "$7.50"
+      },
+      {
+        "name": "Matcha latte, iced",
+        "price": "$8"
+      },
+      {
+        "name": "Matcha americano, hot",
+        "price": "$4.50"
+      },
+      {
+        "name": "Matcha americano, iced",
+        "price": "$6.50"
+      },
+      {
+        "name": "Thanks So Matcha",
+        "price": "$10",
+        "note": "Matcha, Táche pistachio milk, strawberry and guava purée."
+      },
+      {
+        "name": "Nana Matcha",
+        "price": "$11",
+        "note": "Matcha, banana milk and banana cold foam."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://papatsm.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://papatsm.com/pages/the-menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "papatsm.com menu page",
+        "url": "https://papatsm.com/pages/the-menu"
+      }
+    ],
+    "matcha": "Its website says it serves Nekohama organic ceremonial grade matcha.",
+    "facts": [
+      [
+        "Extras",
+        "Syrups, cold foam or alternative milks +$1"
+      ]
+    ]
+  },
+  "fad1216b88": {
+    "about": "Le's Cafe is a Vietnamese coffee and boba café on Glenmore Avenue in Pittsburgh.",
+    "menu": [
+      {
+        "name": "Matcha latte, hot",
+        "price": "$5.00 / $6.50"
+      },
+      {
+        "name": "Iced matcha latte",
+        "price": "$6.00 / $7.50"
+      },
+      {
+        "name": "Strawberry, mango, banana or taro matcha latte",
+        "price": "$6.00 / $7.50"
+      },
+      {
+        "name": "Matcha iced coffee",
+        "price": "$6.00 / $7.50"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://lescafepgh.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://lescafepgh.com/menu/index.htm"
+      }
+    ],
+    "sources": [
+      {
+        "label": "lescafepgh.com menu page",
+        "url": "https://lescafepgh.com/menu/index.htm"
+      }
+    ],
+    "hours": [
+      "Mon: closed",
+      "Tue to Thu: 10am to 8pm",
+      "Fri to Sun: 10am to 9pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Sizes",
+        "16 oz / 24 oz"
+      ],
+      [
+        "Address",
+        "2907 Glenmore Ave, Pittsburgh, PA 15216"
+      ],
+      [
+        "Phone",
+        "412-368-9050"
+      ]
+    ]
+  },
+  "244ad14ab3": {
+    "about": "Rutina Coffee is a café on San Pablo Avenue in Palm Desert with a matcha and chai list and house syrups.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "note": "With agave."
+      },
+      {
+        "name": "Matcha Con Calma",
+        "note": "With vanilla."
+      },
+      {
+        "name": "Cana matcha",
+        "note": "With muscovado."
+      },
+      {
+        "name": "Matcha americano",
+        "note": "Matcha and water."
+      },
+      {
+        "name": "Seasonal calabaza (pumpkin) or blueberry matcha",
+        "note": "House syrups."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://rutinacafe.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.rutinacafe.com/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "rutinacafe.com menu page",
+        "url": "https://www.rutinacafe.com/menu"
+      }
+    ],
+    "matcha": "Its menu says it serves Rocky's matcha.",
+    "hours": [
+      "Every day: 7am to 4pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "44855 San Pablo Ave, Palm Desert, CA 92260"
+      ]
+    ]
+  },
+  "7f2f337a5a": {
+    "about": "Magokoro Teahouse is a Japanese-style teahouse whose flagship is in Chang Khlan, serving ceremonial matcha sets with wagashi.",
+    "menu": [
+      {
+        "name": "Koicha ceremonial set with wagashi",
+        "price": "from ฿499"
+      },
+      {
+        "name": "Usucha ceremonial set with wagashi",
+        "price": "from ฿299"
+      },
+      {
+        "name": "Gyokuro teapot set with wagashi",
+        "price": "from ฿399"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://magokoro-tea.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.magokoro-tea.com/teahousemenu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "magokoro-tea.com menu page",
+        "url": "https://www.magokoro-tea.com/teahousemenu"
       }
     ]
   }
