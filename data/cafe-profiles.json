@@ -26642,7 +26642,15 @@
         "label": "bobabox.co.uk home page",
         "url": "https://bobabox.co.uk/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Premium - Pure Matcha (500g bag)",
+        "price": "£61.99",
+        "url": "https://bobabox.co.uk/126-matcha-powder"
+      }
+    ],
+    "shopFrom": "bobabox.co.uk"
   },
   "f8261b8d23": {
     "about": "BobaCatch is a bubble tea shop in Rio Rancho. Its website lists 4 matcha or hojicha items, including Strawberry Matcha, Mango Matcha, Ube Matcha.",
@@ -32790,8 +32798,20 @@
       {
         "label": "chitchatla.com home page",
         "url": "https://www.chitchatla.com/"
+      },
+      {
+        "label": "chitchatla.com product page",
+        "url": "https://www.chitchatla.com/shop"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Signature Ceremonial Grade Matcha Tin (30g)",
+        "price": "$38.00",
+        "url": "https://www.chitchatla.com/shop"
+      }
+    ],
+    "shopFrom": "chitchatla.com"
   },
   "079341675b": {
     "about": "Chocolate Bash (San Jose) is a dessert shop in San Jose. Its website lists 5 matcha or hojicha items, including Dubai Matcha Latte, Matcha Latte, Strawberry Matcha Latte.",
@@ -35814,8 +35834,20 @@
       {
         "label": "cremacoffeeandmatcha.com/en-US",
         "url": "https://cremacoffeeandmatcha.com/en-US"
+      },
+      {
+        "label": "cremacoffeeandmatcha.com product page",
+        "url": "https://cremacoffeeandmatcha.com/business/13912963/store/32780209?pickup=true&redirected=true"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Grade Premium Uji Matcha - 30g",
+        "price": "$50.00",
+        "url": "https://cremacoffeeandmatcha.com/business/13912963/store/32780209?pickup=true&redirected=true"
+      }
+    ],
+    "shopFrom": "cremacoffeeandmatcha.com"
   },
   "fsq64c4ed7": {
     "about": "クレープふる〜る (Crepe Fleur) is a café in 大阪市. Its website lists 6 matcha or hojicha items, including 抹茶ミルク, 抹茶アイスのクレープ, あずき&抹茶アイス.",
@@ -39546,7 +39578,20 @@
         "label": "evansnwatson.nl home page",
         "url": "https://www.evansnwatson.nl/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Premium Matcha Groene Thee 30g",
+        "price": "€ 18,20",
+        "url": "https://www.evansnwatson.nl/products-list/matcha-144"
+      },
+      {
+        "name": "Ceremonial Matcha 'Supreme' 30g",
+        "price": "€ 25,78",
+        "url": "https://www.evansnwatson.nl/products-list/matcha-144"
+      }
+    ],
+    "shopFrom": "evansnwatson.nl"
   },
   "2fce30c0e8": {
     "about": "EVERYTHING.MATCHA is a café in Frauenfeld. In its own words: “Ceremonial Matcha online kaufen bei Everything.Matcha – 100 % Bio, direkt aus Japan. Entdecke Matcha Tee, Zubehör & Rezepte!”.",
@@ -40204,7 +40249,15 @@
         "label": "finditmatch-a.com home page",
         "url": "https://www.finditmatch-a.com/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Matcha | A House Blend 40g.",
+        "price": "$58.00",
+        "url": "https://www.finditmatch-a.com/"
+      }
+    ],
+    "shopFrom": "finditmatch-a.com"
   },
   "1b7b566ed8": {
     "about": "Fish In The Box is a Japanese restaurant in San Francisco. Its website lists 4 matcha or hojicha items, including Strawberry milk with Matcha cream top, Black sesame milk with Matcha cream top, Coconut Matcha Latte.",
@@ -42806,8 +42859,40 @@
       {
         "label": "greenzenhealth.co.uk home page",
         "url": "https://www.greenzenhealth.co.uk/"
+      },
+      {
+        "label": "greenzenhealth.co.uk product page",
+        "url": "https://www.greenzenhealth.co.uk/shop"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Uji Matcha, 60g (Signature)",
+        "price": "£29.95",
+        "url": "https://www.greenzenhealth.co.uk/shop"
+      },
+      {
+        "name": "Premium Uji Matcha, 60g",
+        "price": "£24.95",
+        "url": "https://www.greenzenhealth.co.uk/shop"
+      },
+      {
+        "name": "Essential Uji Matcha, 100g",
+        "price": "£22.50",
+        "url": "https://www.greenzenhealth.co.uk/shop"
+      },
+      {
+        "name": "Refill Pack (Ceremonial Grade Matcha) 60g",
+        "price": "£25.95",
+        "url": "https://www.greenzenhealth.co.uk/shop"
+      },
+      {
+        "name": "Refill Pack (Premium Latte Grade Matcha) 60g",
+        "price": "£23.00",
+        "url": "https://www.greenzenhealth.co.uk/shop"
+      }
+    ],
+    "shopFrom": "greenzenhealth.co.uk"
   },
   "2a0637b720": {
     "about": "GROU Coffee and Cowork is a coffee shop in Coral Gables. Its website lists 8 matcha or hojicha items, including Special: Santa's Holiday Matcha, Fall Special: Coconut Cloud Matcha Latte, Matcha Latte.",
@@ -44627,8 +44712,20 @@
       {
         "label": "hellomatchamia.com/our-story",
         "url": "https://www.hellomatchamia.com/our-story"
+      },
+      {
+        "label": "hellomatchamia.com product page",
+        "url": "https://www.hellomatchamia.com/shop"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Matcha powder 30g tin",
+        "price": "$36.00",
+        "url": "https://www.hellomatchamia.com/shop"
+      }
+    ],
+    "shopFrom": "hellomatchamia.com"
   },
   "fsq695e826": {
     "about": "Matcha Mia (Richmond) is a café in Houston. Its website lists 10 matcha or hojicha items, including Hot matcha, Mango matcha, Strawberry horchata matcha.",
@@ -44693,8 +44790,20 @@
       {
         "label": "hellomatchamia.com/our-story",
         "url": "https://www.hellomatchamia.com/our-story"
+      },
+      {
+        "label": "hellomatchamia.com product page",
+        "url": "https://www.hellomatchamia.com/shop"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Matcha powder 30g tin",
+        "price": "$36.00",
+        "url": "https://www.hellomatchamia.com/shop"
+      }
+    ],
+    "shopFrom": "hellomatchamia.com"
   },
   "66254f72d8": {
     "about": "Hello You're Welcome is a café in Pasadena. Its website lists 6 matcha or hojicha items, including Matcha Latte, Matcha Americano, Matcha Tonic.",
@@ -46873,8 +46982,20 @@
       {
         "label": "infinitealeaves.com/shop/p/matcha-tasting",
         "url": "https://www.infinitealeaves.com/shop/p/matcha-tasting"
+      },
+      {
+        "label": "infinitealeaves.com product page",
+        "url": "https://www.infinitealeaves.com/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Uji Matcha Yūi no Wa (30g)",
+        "price": "49,50 €",
+        "url": "https://www.infinitealeaves.com/"
+      }
+    ],
+    "shopFrom": "infinitealeaves.com"
   },
   "a936f4d2dd": {
     "about": "Infusion Lab Coffee is a coffee shop in San Diego. Its website lists 11 matcha or hojicha items, including Strawberry Matcha, Mango Matcha, Matcha Cloud. In its own words: “The menu at Infusion Lab in Pacific Beach. Espresso and filter coffee, layered matcha, housemade milks and desserts from our kitchen”.",
@@ -48176,7 +48297,15 @@
         "label": "itohkyuemon.co.jp home page",
         "url": "https://www.itohkyuemon.co.jp/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "宇治抹茶 宇治みどり 20g缶入",
+        "price": "1,944円",
+        "url": "https://www.itohkyuemon.co.jp/"
+      }
+    ],
+    "shopFrom": "itohkyuemon.co.jp"
   },
   "1604c234ca": {
     "about": "伊藤久右衛門 清水産寧坂店 is a tea room in 京都市. In its own words: “抹茶の通販ならお任せ！京都宇治の天保三年創業のお茶屋、伊藤久右衛門の公式オンラインショッピングサイトです。伊藤久右衛門は、十円硬貨の表側に描かれている国宝・宇治平等院の近くに店舗を構えております”.",
@@ -48206,7 +48335,15 @@
         "label": "itohkyuemon.co.jp home page",
         "url": "https://www.itohkyuemon.co.jp/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "宇治抹茶 宇治みどり 20g缶入",
+        "price": "1,944円",
+        "url": "https://www.itohkyuemon.co.jp/"
+      }
+    ],
+    "shopFrom": "itohkyuemon.co.jp"
   },
   "6dab0be4d7": {
     "about": "金久右衛門京都祇園店 is a tea room in 京都市. In its own words: “抹茶の通販ならお任せ！京都宇治の天保三年創業のお茶屋、伊藤久右衛門の公式オンラインショッピングサイトです。伊藤久右衛門は、十円硬貨の表側に描かれている国宝・宇治平等院の近くに店舗を構えております”.",
@@ -48236,7 +48373,15 @@
         "label": "itohkyuemon.co.jp home page",
         "url": "https://www.itohkyuemon.co.jp/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "宇治抹茶 宇治みどり 20g缶入",
+        "price": "1,944円",
+        "url": "https://www.itohkyuemon.co.jp/"
+      }
+    ],
+    "shopFrom": "itohkyuemon.co.jp"
   },
   "eb38c3815f": {
     "about": "伊藤久右衛門 is a tea room in 宇治市. In its own words: “抹茶の通販ならお任せ！京都宇治の天保三年創業のお茶屋、伊藤久右衛門の公式オンラインショッピングサイトです。伊藤久右衛門は、十円硬貨の表側に描かれている国宝・宇治平等院の近くに店舗を構えております”.",
@@ -48266,7 +48411,15 @@
         "label": "itohkyuemon.co.jp home page",
         "url": "https://www.itohkyuemon.co.jp/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "宇治抹茶 宇治みどり 20g缶入",
+        "price": "1,944円",
+        "url": "https://www.itohkyuemon.co.jp/"
+      }
+    ],
+    "shopFrom": "itohkyuemon.co.jp"
   },
   "fsq4bdac23": {
     "about": "伊藤久右衛門 平等院店 is a tea room in 宇治市. In its own words: “抹茶の通販ならお任せ！京都宇治の天保三年創業のお茶屋、伊藤久右衛門の公式オンラインショッピングサイトです。伊藤久右衛門は、十円硬貨の表側に描かれている国宝・宇治平等院の近くに店舗を構えております”.",
@@ -48296,7 +48449,15 @@
         "label": "itohkyuemon.co.jp home page",
         "url": "https://www.itohkyuemon.co.jp/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "宇治抹茶 宇治みどり 20g缶入",
+        "price": "1,944円",
+        "url": "https://www.itohkyuemon.co.jp/"
+      }
+    ],
+    "shopFrom": "itohkyuemon.co.jp"
   },
   "fsq5a0b8fa": {
     "about": "伊藤久右衛門 JR宇治駅前店 is a tea room in 宇治市. In its own words: “抹茶の通販ならお任せ！京都宇治の天保三年創業のお茶屋、伊藤久右衛門の公式オンラインショッピングサイトです。伊藤久右衛門は、十円硬貨の表側に描かれている国宝・宇治平等院の近くに店舗を構えております”.",
@@ -48326,7 +48487,15 @@
         "label": "itohkyuemon.co.jp home page",
         "url": "https://www.itohkyuemon.co.jp/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "宇治抹茶 宇治みどり 20g缶入",
+        "price": "1,944円",
+        "url": "https://www.itohkyuemon.co.jp/"
+      }
+    ],
+    "shopFrom": "itohkyuemon.co.jp"
   },
   "84a8633b1f": {
     "about": "伊藤久右衛門 伏見稲荷店 is a café in 京都市. In its own words: “抹茶の通販ならお任せ！京都宇治の天保三年創業のお茶屋、伊藤久右衛門の公式オンラインショッピングサイトです。伊藤久右衛門は、十円硬貨の表側に描かれている国宝・宇治平等院の近くに店舗を構えております”.",
@@ -48356,7 +48525,15 @@
         "label": "itohkyuemon.co.jp home page",
         "url": "https://www.itohkyuemon.co.jp/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "宇治抹茶 宇治みどり 20g缶入",
+        "price": "1,944円",
+        "url": "https://www.itohkyuemon.co.jp/"
+      }
+    ],
+    "shopFrom": "itohkyuemon.co.jp"
   },
   "fsq5241859": {
     "about": "伊藤久右衛門 京都駅前店 is a café in 京都市. In its own words: “抹茶の通販ならお任せ！京都宇治の天保三年創業のお茶屋、伊藤久右衛門の公式オンラインショッピングサイトです。伊藤久右衛門は、十円硬貨の表側に描かれている国宝・宇治平等院の近くに店舗を構えております”.",
@@ -48386,7 +48563,15 @@
         "label": "itohkyuemon.co.jp home page",
         "url": "https://www.itohkyuemon.co.jp/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "宇治抹茶 宇治みどり 20g缶入",
+        "price": "1,944円",
+        "url": "https://www.itohkyuemon.co.jp/"
+      }
+    ],
+    "shopFrom": "itohkyuemon.co.jp"
   },
   "0b6121da31": {
     "about": "Matcha Magic (New Orleans) is a café in New Orleans. Its website lists 8 matcha or hojicha items, including MATCHA LATTE, STRAWBERRY MATCHA LATTE, TOASTED MATCHAMALLOW LATTE. In its own words: “See the menu for Matcha Magic in Bellevue, WA. Offering organic, ceremonial matcha, acai bowls and more”.",
@@ -51508,7 +51693,25 @@
         "label": "kagetea.be/buy-matcha-belgium",
         "url": "https://www.kagetea.be/buy-matcha-belgium"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "YING - Barista matcha (50g)",
+        "price": "€25.50",
+        "url": "https://www.kagetea.be/"
+      },
+      {
+        "name": "KAI - Matcha (30g)",
+        "price": "€37.50",
+        "url": "https://www.kagetea.be/shop"
+      },
+      {
+        "name": "RYOKU - Barista Matcha (50g)",
+        "price": "€31.80",
+        "url": "https://www.kagetea.be/shop"
+      }
+    ],
+    "shopFrom": "kagetea.be"
   },
   "a0577732c2": {
     "about": "Kahii is a café in Sydney. In its own words: “Kahii is a Japanese kissaten and cocktail bar at 364 Kent Street, Sydney CBD. Coffee and matcha Mon to Fri, the bar from 5pm Tue to Sat. Walk in”.",
@@ -53057,10 +53260,57 @@
     ],
     "sources": [
       {
+        "label": "kikuyachaho.co.jp product page",
+        "url": "https://www.kikuyachaho.co.jp/pages/30/"
+      },
+      {
         "label": "kikuyachaho.co.jp/pages/21",
         "url": "https://www.kikuyachaho.co.jp/pages/21/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "抹茶 宝寿 30g",
+        "price": "¥10,800",
+        "url": "https://www.kikuyachaho.co.jp/pages/30/"
+      },
+      {
+        "name": "抹茶 右橘 30g",
+        "price": "¥6,696",
+        "url": "https://www.kikuyachaho.co.jp/pages/30/"
+      },
+      {
+        "name": "抹茶 天鼓 30g",
+        "price": "¥5,076",
+        "url": "https://www.kikuyachaho.co.jp/pages/30/"
+      },
+      {
+        "name": "抹茶 大極 30g",
+        "price": "¥3,564",
+        "url": "https://www.kikuyachaho.co.jp/pages/30/"
+      },
+      {
+        "name": "抹茶 松の翆 30g",
+        "price": "¥2,916",
+        "url": "https://www.kikuyachaho.co.jp/pages/30/"
+      },
+      {
+        "name": "抹茶 初昔 30g",
+        "price": "¥2,268",
+        "url": "https://www.kikuyachaho.co.jp/pages/30/"
+      },
+      {
+        "name": "上林春松本店 御濃茶 吉の森 40g",
+        "price": "¥4,320",
+        "url": "https://www.kikuyachaho.co.jp/pages/30/"
+      },
+      {
+        "name": "上林春松本店 御薄茶 小松の白 40g",
+        "price": "¥2,376",
+        "url": "https://www.kikuyachaho.co.jp/pages/30/"
+      }
+    ],
+    "shopFrom": "kikuyachaho.co.jp"
   },
   "6ddf0c48b0": {
     "about": "Kimiko is a Japanese restaurant in Orléans. Its website lists 7 matcha or hojicha items, including Tokyo bread matcha coco, MATCHA, Coco matcha.",
@@ -53356,7 +53606,15 @@
         "label": "kiyosen.com home page",
         "url": "https://www.kiyosen.com/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "※お一人様2点まで 宇治抹茶 【おくみどり-Okumidori】 30g 缶入り ※箱入り",
+        "price": "3,000円",
+        "url": "https://www.kiyosen.com/"
+      }
+    ],
+    "shopFrom": "kiyosen.com"
   },
   "1a565967fa": {
     "about": "카페 노티드 is a café in 안양시. Its website lists 5 matcha or hojicha items, including 제주 말차 라떼 도넛, 제주 말차 딸기 라떼, 크림 제주 말차 라떼.",
@@ -54760,8 +55018,20 @@
       {
         "label": "krispfreshliving.com/about",
         "url": "https://www.krispfreshliving.com/about"
+      },
+      {
+        "label": "krispfreshliving.com product page",
+        "url": "https://www.krispfreshliving.com/shop"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Signature Matcha Blend - 500g",
+        "price": "$65.00",
+        "url": "https://www.krispfreshliving.com/shop"
+      }
+    ],
+    "shopFrom": "krispfreshliving.com"
   },
   "f0266003ed": {
     "about": "Ktea Shop | Private Tea House | Reservation Only is a tea room in Zürich. It sells matcha to take home through its own online shop. In its own words: “KTeaShop Zürich: private tea house and Korean tea supplier. Tea Omakase, matcha workshops and corporate tea events, plus Korean tea wholesale for hotels, restaurants and cafés across Europe”.",
@@ -58897,8 +59167,20 @@
       {
         "label": "lightbritecoffee.com/shop/sonogi-matcha-80g",
         "url": "https://www.lightbritecoffee.com/shop/sonogi-matcha-80g"
+      },
+      {
+        "label": "lightbritecoffee.com product page",
+        "url": "https://www.lightbritecoffee.com/shop"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "MATCHA • SONOGI • JAPAN • CEREMONIAL GRADE • 80G TIN",
+        "price": "$48.00",
+        "url": "https://www.lightbritecoffee.com/shop"
+      }
+    ],
+    "shopFrom": "lightbritecoffee.com"
   },
   "bb004f4c02": {
     "about": "Lilla Lotta is a bakery in 長与町.",
@@ -59290,7 +59572,15 @@
         "label": "littlematchacincy.square.site/gallery",
         "url": "https://littlematchacincy.square.site/gallery"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "30g Matcha Tin",
+        "price": "$38.00",
+        "url": "https://littlematchacincy.square.site/"
+      }
+    ],
+    "shopFrom": "littlematchacincy.square.site"
   },
   "1b2bdaded4": {
     "about": "Little Sweet is a bubble tea shop in Honolulu. Its website lists 7 matcha or hojicha items, including Matcha Milk, Matcha Milk Brulee, Matcha Milk Strawberry.",
@@ -62453,8 +62743,30 @@
       {
         "label": "matcha-republic.com/post/valentineshop",
         "url": "https://www.matcha-republic.com/post/valentineshop"
+      },
+      {
+        "label": "matcha-republic.com product page",
+        "url": "https://www.matcha-republic.com/post/%E3%80%90%E4%BA%AC%E9%83%BD%E9%A7%85%E5%88%9D%E7%99%BB%E5%A0%B4%E3%80%91%E3%80%8E%E6%8A%B9%E8%8C%B6%E5%85%B1%E5%92%8C%E5%9B%BD-matcha-republic%E3%80%8F%EF%BC%97%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E3%80%81%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A%E5%87%BA%E5%BA%97"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "《ティー缶》宇治抹茶３０g",
+        "price": "¥1,380",
+        "url": "https://www.matcha-republic.com/post/%E3%80%90%E4%BA%AC%E9%83%BD%E9%A7%85%E5%88%9D%E7%99%BB%E5%A0%B4%E3%80%91%E3%80%8E%E6%8A%B9%E8%8C%B6%E5%85%B1%E5%92%8C%E5%9B%BD-matcha-republic%E3%80%8F%EF%BC%97%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E3%80%81%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A%E5%87%BA%E5%BA%97"
+      },
+      {
+        "name": "《ティー缶》有機抹茶３０g",
+        "price": "¥1,180",
+        "url": "https://www.matcha-republic.com/post/%E3%80%90%E4%BA%AC%E9%83%BD%E9%A7%85%E5%88%9D%E7%99%BB%E5%A0%B4%E3%80%91%E3%80%8E%E6%8A%B9%E8%8C%B6%E5%85%B1%E5%92%8C%E5%9B%BD-matcha-republic%E3%80%8F%EF%BC%97%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E3%80%81%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A%E5%87%BA%E5%BA%97"
+      },
+      {
+        "name": "《抹茶缶》抹茶清水１００g",
+        "price": "¥980",
+        "url": "https://www.matcha-republic.com/post/%E3%80%90%E4%BA%AC%E9%83%BD%E9%A7%85%E5%88%9D%E7%99%BB%E5%A0%B4%E3%80%91%E3%80%8E%E6%8A%B9%E8%8C%B6%E5%85%B1%E5%92%8C%E5%9B%BD-matcha-republic%E3%80%8F%EF%BC%97%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5%E3%80%81%E6%9C%9F%E9%96%93%E9%99%90%E5%AE%9A%E5%87%BA%E5%BA%97"
+      }
+    ],
+    "shopFrom": "matcha-republic.com"
   },
   "1d8f542dff": {
     "about": "Matcha Café Wakaba is a tea room in Düsseldorf. It sells matcha to take home through its own online shop. In its own words: “Japanese matcha wholesale for cafés, retailers and food manufacturers. Organic and conventional grades, bulk supply from 10 kg, and EU-based distribution. Explore WAKABA”.",
@@ -68401,7 +68713,20 @@
         "label": "matcharin.theshop.jp home page",
         "url": "https://matcharin.theshop.jp/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "宇治抹茶粉 30g -和（なごみ）",
+        "price": "¥3,500",
+        "url": "https://matcharin.theshop.jp/"
+      },
+      {
+        "name": "宇治抹茶粉 30g -極（きわみ）",
+        "price": "¥4,000",
+        "url": "https://matcharin.theshop.jp/"
+      }
+    ],
+    "shopFrom": "matcharin.theshop.jp"
   },
   "ddd6f1ace2": {
     "about": "Matcha Rina Bar München is a coffee shop in München.",
@@ -68478,7 +68803,35 @@
         "label": "matcharoastery.com home page",
         "url": "https://matcharoastery.com/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "ロースト抹茶（30g）",
+        "price": "￥2,100",
+        "url": "https://matcharoastery.com/"
+      },
+      {
+        "name": "ロースト抹茶ミディアム（30g）",
+        "price": "￥2,100",
+        "url": "https://matcharoastery.com/"
+      },
+      {
+        "name": "ロースト抹茶ダーク（30g）",
+        "price": "￥2,100",
+        "url": "https://matcharoastery.com/"
+      },
+      {
+        "name": "ロースト抹茶藻塩（30g）",
+        "price": "￥1,300",
+        "url": "https://matcharoastery.com/"
+      },
+      {
+        "name": "ロースト抹茶ライト（30g）",
+        "price": "￥2,100",
+        "url": "https://matcharoastery.com/"
+      }
+    ],
+    "shopFrom": "matcharoastery.com"
   },
   "d3efaff423": {
     "about": "Matcha Stand Maruni is a tea room in 中央区. It sells matcha to take home through its own online shop.",
@@ -69480,8 +69833,25 @@
       {
         "label": "midorimatchatea.com/matcha",
         "url": "https://midorimatchatea.com/matcha"
+      },
+      {
+        "label": "midorimatchatea.com product page",
+        "url": "https://midorimatchatea.com/store"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "ORGANIC CEREMONIAL GRADE JAPANESE MATCHA | 100G",
+        "price": "$79.00",
+        "url": "https://midorimatchatea.com/store"
+      },
+      {
+        "name": "ORGANIC LATTE GRADE JAPANESE MATCHA | 200G",
+        "price": "$59.00",
+        "url": "https://midorimatchatea.com/store"
+      }
+    ],
+    "shopFrom": "midorimatchatea.com"
   },
   "d533d3e0a4": {
     "about": "Midori Tea House is a tea room in Falls Church. It sells matcha to take home through its own online shop.",
@@ -72133,8 +72503,20 @@
       {
         "label": "mundosroastingco.com/our-story",
         "url": "https://www.mundosroastingco.com/our-story"
+      },
+      {
+        "label": "mundosroastingco.com product page",
+        "url": "https://www.mundosroastingco.com/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Grade Matcha Tea - 30g (1.06oz)",
+        "price": "$19.50",
+        "url": "https://www.mundosroastingco.com/"
+      }
+    ],
+    "shopFrom": "mundosroastingco.com"
   },
   "9c5181c677": {
     "about": "Mundos West is a coffee shop in Traverse City.",
@@ -72159,8 +72541,20 @@
       {
         "label": "mundosroastingco.com/our-story",
         "url": "https://www.mundosroastingco.com/our-story"
+      },
+      {
+        "label": "mundosroastingco.com product page",
+        "url": "https://www.mundosroastingco.com/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Grade Matcha Tea - 30g (1.06oz)",
+        "price": "$19.50",
+        "url": "https://www.mundosroastingco.com/"
+      }
+    ],
+    "shopFrom": "mundosroastingco.com"
   },
   "d35800d215": {
     "about": "Mundos HQ is a coffee shop in Traverse City.",
@@ -72185,8 +72579,20 @@
       {
         "label": "mundosroastingco.com/our-story",
         "url": "https://www.mundosroastingco.com/our-story"
+      },
+      {
+        "label": "mundosroastingco.com product page",
+        "url": "https://www.mundosroastingco.com/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Grade Matcha Tea - 30g (1.06oz)",
+        "price": "$19.50",
+        "url": "https://www.mundosroastingco.com/"
+      }
+    ],
+    "shopFrom": "mundosroastingco.com"
   },
   "efcbbefc61": {
     "about": "あいや西尾の抹茶ミュージアム和く和く is a café in 西尾市. In its own words: ““抹茶ミュージアム 西条園 和く和く”は、わくわくするような抹茶体験や製造工程の見学を通して、抹茶の新しい魅力に触れられる体験型博物館です”.",
@@ -72760,7 +73166,20 @@
         "label": "nakashimaseicha.com home page",
         "url": "https://www.nakashimaseicha.com/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "八女抹茶 業務用抹茶100g (Yame Matcha For business use)",
+        "price": "￥1,188",
+        "url": "https://www.nakashimaseicha.com/shop/products/list?transactionid=e0253daa0ca5c766ed6f5116e66808f7e53e2118&mode=search&category_id=23&name=&search.x=61&search.y=16"
+      },
+      {
+        "name": "八女抹茶 業務用抹茶50g (Yame Matcha For business use)",
+        "price": "￥648",
+        "url": "https://www.nakashimaseicha.com/shop/products/list?transactionid=e0253daa0ca5c766ed6f5116e66808f7e53e2118&mode=search&category_id=23&name=&search.x=61&search.y=16"
+      }
+    ],
+    "shopFrom": "nakashimaseicha.com"
   },
   "fsq69ecff2": {
     "about": "Namiko Studio Cafe is a coffee shop in Los Angeles. Its website lists 4 matcha or hojicha items, including STRAWBERRY MATCHA, MATCHA TEA, MATCHA LATTE.",
@@ -74324,7 +74743,15 @@
         "label": "ochano-yamaguchiya.com/menu",
         "url": "https://ochano-yamaguchiya.com/menu/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "抹茶友白髪 100g",
+        "price": "¥500",
+        "url": "https://ochano-yamaguchiya.com/menu/"
+      }
+    ],
+    "shopFrom": "ochano-yamaguchiya.com"
   },
   "74421175f9": {
     "about": "Ocha is a bubble tea shop in Montréal. Its website lists 6 matcha or hojicha items, including Matcha Latte, Matcha Strawberry Latte, Matcha Cloud.",
@@ -74506,8 +74933,20 @@
       {
         "label": "ohcha.life/menu",
         "url": "https://ohcha.life/menu"
+      },
+      {
+        "label": "ohcha.life product page",
+        "url": "https://ohcha.life/shop"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Matcha Powder (50g)",
+        "price": "$32.00",
+        "url": "https://ohcha.life/shop"
+      }
+    ],
+    "shopFrom": "ohcha.life"
   },
   "a4bd59ebbd": {
     "about": "Oh Cha Matcha - 1 Utama is a café in Kuala Lumpur. It sells matcha to take home through its own online shop. In its own words: “Oh Cha Matcha Menu for takeaway & delivery”.",
@@ -74616,7 +75055,15 @@
         "label": "ohiru.ca/menu",
         "url": "https://ohiru.ca/menu"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Matcha Powder100g of our in-house premium matcha powder",
+        "price": "$55.00",
+        "url": "https://ohiru.ca/menu"
+      }
+    ],
+    "shopFrom": "ohiru.ca"
   },
   "fe692866b8": {
     "about": "Oh Matcha (Sydney) is a dessert shop in Sydney. Its website lists 4 matcha or hojicha items, including HOT MATCHA, ICE MATCHA, ICE ICHIGO MATCHA. In its own words: “Oh!Matcha is Japanese dessert café in Sydney since 2013. Offering authentic Japanese flavours and creative desserts. Best Matcha Soft Serve”.",
@@ -75025,8 +75472,25 @@
       {
         "label": "omatcha-isshiki.com home page",
         "url": "https://omatcha-isshiki.com/"
+      },
+      {
+        "label": "omatcha-isshiki.com product page",
+        "url": "https://omatcha-isshiki.com/onlineshop/products/list?category_id=2"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "抹茶【茶寿の昔】30g",
+        "price": "￥19,999",
+        "url": "https://omatcha-isshiki.com/onlineshop/products/list?category_id=2"
+      },
+      {
+        "name": "スターターキット　ベーシック（有機抹茶【うつろい】30g＋茶筌）",
+        "price": "￥4,000",
+        "url": "https://omatcha-isshiki.com/onlineshop/products/list?category_id=2"
+      }
+    ],
+    "shopFrom": "omatcha-isshiki.com"
   },
   "2265151a6f": {
     "about": "OMI Bēkarī is a bakery in Melbourne.",
@@ -76142,7 +76606,15 @@
         "label": "panypepinilloscafe.es home page",
         "url": "https://panypepinilloscafe.es/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Matcha Tin (35g)",
+        "price": "€24.00",
+        "url": "https://panypepinilloscafe.es/menu/"
+      }
+    ],
+    "shopFrom": "panypepinilloscafe.es"
   },
   "e902518579": {
     "about": "Paper Son Coffee is a coffee shop in San Francisco. Its website lists 2 matcha or hojicha items, including Matcha Latte, Matcha Passionfruit Soda.",
@@ -81971,8 +82443,25 @@
       {
         "label": "saraku-kaguya.net home page",
         "url": "https://saraku-kaguya.net/"
+      },
+      {
+        "label": "saraku-kaguya.net product page",
+        "url": "https://saraku-kaguya.net/shop/uncategorized/kaguya-99/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "抹茶 月暈（つきがさ）（30g）",
+        "price": "¥2,592",
+        "url": "https://saraku-kaguya.net/shop/uncategorized/kaguya-99/"
+      },
+      {
+        "name": "抹茶 月暈（つきがさ）（100g）",
+        "price": "¥6,912",
+        "url": "https://saraku-kaguya.net/shop/uncategorized/kaguya-99/"
+      }
+    ],
+    "shopFrom": "saraku-kaguya.net"
   },
   "ff9e8c53bf": {
     "about": "Saratoga Tea and Honey Company is a tea room in Saratoga Springs. Its website lists 2 matcha or hojicha items, including Genmai Cha Sencha Matcha, Hojicha, Jou Yanagi. In its own words: “Delicious hot and iced teas to go! Try our famous matcha or matcha lattes, chai lattes, kombucha, single-origin teas, herbal tisanes, and hot chocolate to go in Saratoga Springs, NY”.",
@@ -88275,8 +88764,20 @@
       {
         "label": "tanakatyaho-saga.com/shop",
         "url": "https://tanakatyaho-saga.com/shop/"
+      },
+      {
+        "label": "tanakatyaho-saga.com product page",
+        "url": "https://tanakatyaho-saga.com/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "・本格お点前用「八女抹茶 茶道用」（特選榮林・榮林 ほか）30g缶",
+        "price": "1,500円",
+        "url": "https://tanakatyaho-saga.com/"
+      }
+    ],
+    "shopFrom": "tanakatyaho-saga.com"
   },
   "59e5bcfb5e": {
     "about": "The Tao of Tea is a tea room in Portland. It sells matcha to take home through its own online shop.",
@@ -88499,8 +89000,20 @@
       {
         "label": "tazseattle.com home page",
         "url": "https://tazseattle.com/"
+      },
+      {
+        "label": "tazseattle.com product page",
+        "url": "https://tazseattle.com/store-1-3Fl6R"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Chashi Matcha Tin - 30g",
+        "price": "$32.99",
+        "url": "https://tazseattle.com/store-1-3Fl6R"
+      }
+    ],
+    "shopFrom": "tazseattle.com"
   },
   "533d3ce1b0": {
     "about": "Tazza Coffee is a coffee shop in Joliet. Its website lists 2 matcha or hojicha items, including MATCHA, Blueberry Muffin Matcha w cold foam. In its own words: “Created as a local alternative to large coffee chains, Tazza Coffee brings its own personality to Joliet. Top Quality beans , while specialty lattes, matcha, in house made chai, refreshers, ”.",
@@ -89030,7 +89543,15 @@
         "label": "teahouse.de home page",
         "url": "https://www.teahouse.de/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "MATCHA STANDARD CEREMONY GRADE 50G - BIO",
+        "price": "37,80€",
+        "url": "https://www.teahouse.de/Gruener-Tee/Japan/Matcha-Tee:::9_54_251.html"
+      }
+    ],
+    "shopFrom": "teahouse.de"
   },
   "fsq82bdba1": {
     "about": "Werner Merten is a café in München.",
@@ -89060,7 +89581,15 @@
         "label": "teahouse.de home page",
         "url": "https://www.teahouse.de/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "MATCHA STANDARD CEREMONY GRADE 50G - BIO",
+        "price": "37,80€",
+        "url": "https://www.teahouse.de/Gruener-Tee/Japan/Matcha-Tee:::9_54_251.html"
+      }
+    ],
+    "shopFrom": "teahouse.de"
   },
   "3258f5317c": {
     "about": "Tea Journeys is a tea room in Nowra. It sells matcha to take home through its own online shop.",
@@ -90696,8 +91225,50 @@
       {
         "label": "tee.at/ueber-uns/unsere-standorte",
         "url": "https://www.tee.at/ueber-uns/unsere-standorte/"
+      },
+      {
+        "label": "tee.at product page",
+        "url": "https://www.tee.at/shop/matcha/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "BIO Japan Matcha Ceremony 30g",
+        "price": "€54,90",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Daily 100g",
+        "price": "€32,90",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Energy 30g",
+        "price": "€29,00",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Ready Mix 1000g",
+        "price": "€122,90",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Ready Mix 200g",
+        "price": "€32,50",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Tenno 30g",
+        "price": "€35,90",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Yume 30g",
+        "price": "€43,50",
+        "url": "https://www.tee.at/shop/matcha/"
+      }
+    ],
+    "shopFrom": "tee.at"
   },
   "fc45593198": {
     "about": "Demmers Teehaus (Hauptbahnhof) is a tea room in Wien.",
@@ -90722,8 +91293,50 @@
       {
         "label": "tee.at/ueber-uns/unsere-standorte",
         "url": "https://www.tee.at/ueber-uns/unsere-standorte/"
+      },
+      {
+        "label": "tee.at product page",
+        "url": "https://www.tee.at/shop/matcha/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "BIO Japan Matcha Ceremony 30g",
+        "price": "€54,90",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Daily 100g",
+        "price": "€32,90",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Energy 30g",
+        "price": "€29,00",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Ready Mix 1000g",
+        "price": "€122,90",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Ready Mix 200g",
+        "price": "€32,50",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Tenno 30g",
+        "price": "€35,90",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Yume 30g",
+        "price": "€43,50",
+        "url": "https://www.tee.at/shop/matcha/"
+      }
+    ],
+    "shopFrom": "tee.at"
   },
   "fsq4e05e21": {
     "about": "Demmers Teehaus (Eisenstadt) is a tea room in Eisenstadt.",
@@ -90748,8 +91361,50 @@
       {
         "label": "tee.at/ueber-uns/unsere-standorte",
         "url": "https://www.tee.at/ueber-uns/unsere-standorte/"
+      },
+      {
+        "label": "tee.at product page",
+        "url": "https://www.tee.at/shop/matcha/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "BIO Japan Matcha Ceremony 30g",
+        "price": "€54,90",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Daily 100g",
+        "price": "€32,90",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Energy 30g",
+        "price": "€29,00",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Ready Mix 1000g",
+        "price": "€122,90",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Ready Mix 200g",
+        "price": "€32,50",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Tenno 30g",
+        "price": "€35,90",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Yume 30g",
+        "price": "€43,50",
+        "url": "https://www.tee.at/shop/matcha/"
+      }
+    ],
+    "shopFrom": "tee.at"
   },
   "fsq504efd4": {
     "about": "Demmers Teehaus (Klagenfurt) is a tea room in Klagenfurt am Wörthersee.",
@@ -90774,8 +91429,50 @@
       {
         "label": "tee.at/ueber-uns/unsere-standorte",
         "url": "https://www.tee.at/ueber-uns/unsere-standorte/"
+      },
+      {
+        "label": "tee.at product page",
+        "url": "https://www.tee.at/shop/matcha/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "BIO Japan Matcha Ceremony 30g",
+        "price": "€54,90",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Daily 100g",
+        "price": "€32,90",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Energy 30g",
+        "price": "€29,00",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Ready Mix 1000g",
+        "price": "€122,90",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Ready Mix 200g",
+        "price": "€32,50",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Tenno 30g",
+        "price": "€35,90",
+        "url": "https://www.tee.at/shop/matcha/"
+      },
+      {
+        "name": "BIO Japan Matcha Yume 30g",
+        "price": "€43,50",
+        "url": "https://www.tee.at/shop/matcha/"
+      }
+    ],
+    "shopFrom": "tee.at"
   },
   "125f7fb634": {
     "about": "TEEin (Schwaz) is a tea room in Schwaz. It sells matcha to take home through its own online shop.",
@@ -93157,14 +93854,52 @@
     ],
     "sources": [
       {
-        "label": "thematchahouse.com/en/content/4-about-us",
-        "url": "https://thematchahouse.com/en/content/4-about-us"
+        "label": "thematchahouse.com product page",
+        "url": "https://thematchahouse.com/en/39-matcha-ceremony"
       },
       {
-        "label": "thematchahouse.com/en/39-matcha-ceremony",
+        "label": "thematchahouse.com/en/content/4-about-us",
+        "url": "https://thematchahouse.com/en/content/4-about-us"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Teatime Matcha Eco 30g",
+        "price": "€25.30",
+        "url": "https://thematchahouse.com/en/39-matcha-ceremony"
+      },
+      {
+        "name": "Practice Matcha Eco 30g",
+        "price": "€31.46",
+        "url": "https://thematchahouse.com/en/39-matcha-ceremony"
+      },
+      {
+        "name": "Select Matcha Eco 30g",
+        "price": "€34.10",
+        "url": "https://thematchahouse.com/en/39-matcha-ceremony"
+      },
+      {
+        "name": "Premium Matcha Eco 100g",
+        "price": "€38.04",
+        "url": "https://thematchahouse.com/en/39-matcha-ceremony"
+      },
+      {
+        "name": "Soft Matcha Eco 100g",
+        "price": "€34.32",
+        "url": "https://thematchahouse.com/en/39-matcha-ceremony"
+      },
+      {
+        "name": "Cook Matcha Eco 1kg",
+        "price": "€180.18",
+        "url": "https://thematchahouse.com/en/39-matcha-ceremony"
+      },
+      {
+        "name": "Matcha Chocolate Eco",
+        "price": "€4.90",
         "url": "https://thematchahouse.com/en/39-matcha-ceremony"
       }
-    ]
+    ],
+    "shopFrom": "thematchahouse.com"
   },
   "fsq6956abb": {
     "about": "THE MATCHA KYŌTO (Albert Square) is a café in Manchester. It sells matcha to take home through its own online shop.",
@@ -93498,8 +94233,60 @@
       {
         "label": "thematchastore.com/tuote/japan-matcha-x-fooddrinks",
         "url": "https://thematchastore.com/tuote/japan-matcha-x-fooddrinks/"
+      },
+      {
+        "label": "thematchastore.com product page",
+        "url": "https://thematchastore.com/tuote-osasto/matcha/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Jokapäivä Uji matchaa 70g",
+        "price": "19,90 €",
+        "url": "https://thematchastore.com/tuote-osasto/matcha/"
+      },
+      {
+        "name": "Luomu vihreä Matcha teejauhe 70g",
+        "price": "13,90 €",
+        "url": "https://thematchastore.com/tuote-osasto/matcha/"
+      },
+      {
+        "name": "Matcha Tenno 30g – Ceremonial Quality Luomu",
+        "price": "28,90 €",
+        "url": "https://thematchastore.com/tuote-osasto/matcha/"
+      },
+      {
+        "name": "Premium Matcha Luomu 100g",
+        "price": "45,00 €",
+        "url": "https://thematchastore.com/tuote-osasto/matcha/kulinaarinen-matcha/"
+      },
+      {
+        "name": "Japanilainen Soft Matcha 100g",
+        "price": "39,00 €",
+        "url": "https://thematchastore.com/tuote-osasto/matcha/kulinaarinen-matcha/"
+      },
+      {
+        "name": "Japanilainen Soft Matcha 30g",
+        "price": "15,00 €",
+        "url": "https://thematchastore.com/tuote/japan-matcha-x-fooddrinks/"
+      },
+      {
+        "name": "Uji Matcha Latte 100g",
+        "price": "12,90 €",
+        "url": "https://thematchastore.com/tuote/matcha-x/"
+      },
+      {
+        "name": "Uji Matcha Latte 120g",
+        "price": "15,00 €",
+        "url": "https://thematchastore.com/tuote/matcha-x/"
+      },
+      {
+        "name": "Soft matcha Luomu 500g",
+        "price": "165,00 €",
+        "url": "https://thematchastore.com/tuote/matcha-zen/"
+      }
+    ],
+    "shopFrom": "thematchastore.com"
   },
   "90f48f7060": {
     "about": "the matcho is a coffee shop in Santa Cruz de Tenerife. Its website lists 7 matcha or hojicha items, including BLUEBERRY DREAM MATCHA, BANANA BREAD MATCHA, MANGO STICKY RICE MATCHA. In its own words: “Disfruta de matcha ceremonial, café de calidad, lattes artesanales y smoothies frescos en Santa Cruz de Tenerife. Elaborados con ingredientes de primera calidad”.",
@@ -95171,8 +95958,20 @@
       {
         "label": "theteasmith.com/tea-ware/drinkware",
         "url": "https://www.theteasmith.com/tea-ware/drinkware/"
+      },
+      {
+        "label": "theteasmith.com product page",
+        "url": "https://www.theteasmith.com/matcha-tea-and-matcha-accessories/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Uji Ceremonial Matcha 28g tin",
+        "price": "$27.25",
+        "url": "https://www.theteasmith.com/matcha-tea-and-matcha-accessories/"
+      }
+    ],
+    "shopFrom": "theteasmith.com"
   },
   "0e04669844": {
     "about": "The Waffle Co. Dessert Parlour is a dessert shop in Surrey. Its website lists 3 matcha or hojicha items, including Iced Strawberry Matcha, Iced Mango Matcha, Iced Matcha (Unsweetened).",
@@ -95387,7 +96186,20 @@
         "label": "thirtysixcafemn.com home page",
         "url": "https://www.thirtysixcafemn.com/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Fufu's Matcha - 30g Bag",
+        "price": "$48.00",
+        "url": "https://www.thirtysixcafemn.com/"
+      },
+      {
+        "name": "Fufu's Matcha 100 grams",
+        "price": "$150.00",
+        "url": "https://www.thirtysixcafemn.com/product-page/fufu-s-matcha-100-grams"
+      }
+    ],
+    "shopFrom": "thirtysixcafemn.com"
   },
   "83d7191500": {
     "about": "ThoroughFare - Palestine is a bakery in Palestine.",
@@ -98819,8 +99631,40 @@
       {
         "label": "vonaristo.com/Getraenke/Pflanzendrinks:::1_280_399.ht",
         "url": "https://vonaristo.com/Getraenke/Pflanzendrinks:::1_280_399.html"
+      },
+      {
+        "label": "vonaristo.com product page",
+        "url": "https://vonaristo.com/Getraenke/Matcha-Superfood-Latte-fuer-Gastronomie:::1_280_252.html"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Teahouse Exclusives reines Japan Matcha Powder 100% ~ 250 g Beutel",
+        "price": "31,88 €",
+        "url": "https://vonaristo.com/Getraenke/Matcha-Superfood-Latte-fuer-Gastronomie:::1_280_252.html"
+      },
+      {
+        "name": "The Yeah Blend Green Matcha Latte ~ 250g Dose",
+        "price": "16,81 €",
+        "url": "https://vonaristo.com/Getraenke/Matcha-Superfood-Latte-fuer-Gastronomie:::1_280_252.html"
+      },
+      {
+        "name": "David Rio Super Blends Matcha Latte ~ 300 g Beutel",
+        "price": "40,33 €",
+        "url": "https://vonaristo.com/Getraenke/Matcha-Superfood-Latte-fuer-Gastronomie:::1_280_252.html"
+      },
+      {
+        "name": "Monbana Matcha Latte Powder 500g",
+        "price": "21,37 €",
+        "url": "https://vonaristo.com/Getraenke/Matcha-Superfood-Latte-fuer-Gastronomie:::1_280_252.html"
+      },
+      {
+        "name": "One&Only Matcha Latte ~ 270g Dose",
+        "price": "7,14 €",
+        "url": "https://vonaristo.com/Getraenke/Matcha-Superfood-Latte-fuer-Gastronomie:::1_280_252.html"
+      }
+    ],
+    "shopFrom": "vonaristo.com"
   },
   "b77e3bce05": {
     "about": "The Vr Room is a café in 京都市. Its website lists 4 matcha or hojicha items, including 京都の老舗の日本茶専門店から取り寄せた、厳選された特別な抹茶を使用したラテです, ロイヤル抹茶チーズケーキ Royal Matcha Cheese Cake (BONSAI), 抹茶白あんを濃厚なレアチーズケーキで包み込み、抹茶のグラサージュでコーティングした滑らかな口溶けのチーズケーキです.",
@@ -99114,8 +99958,25 @@
       {
         "label": "wearethecanvas.co home page",
         "url": "https://www.wearethecanvas.co/"
+      },
+      {
+        "label": "wearethecanvas.co product page",
+        "url": "https://www.wearethecanvas.co/coffee"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Nekohama A1 Organic Ceremonial Matcha — 40g Pouch",
+        "price": "$60.00",
+        "url": "https://www.wearethecanvas.co/coffee"
+      },
+      {
+        "name": "Nekohama A1 Organic Ceremonial Matcha — 20g Tin",
+        "price": "$38.00",
+        "url": "https://www.wearethecanvas.co/coffee"
+      }
+    ],
+    "shopFrom": "wearethecanvas.co"
   },
   "4a6cf6da15": {
     "about": "Weekend Coffee Roasters (Warehouse) is a coffee shop in Albany. It sells matcha to take home through its own online shop.",
@@ -105852,7 +106713,20 @@
         "label": "celinas.at home page",
         "url": "https://celinas.at/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial matcha · 40 g",
+        "price": "€39,90",
+        "url": "https://celinas.at/"
+      },
+      {
+        "name": "Premium matcha · 40 g",
+        "price": "€45,90",
+        "url": "https://celinas.at/"
+      }
+    ],
+    "shopFrom": "celinas.at"
   },
   "d9ef8054c3": {
     "about": "Coffee Break is a café in Dubrovnik. Its website lists 3 matcha or hojicha items, including Coffee • Matcha • Smoothies • Breakfast, Matcha Latte, Iced Strawberry Matcha. In its own words: “Discover Coffee Break Dubrovnik and Coffee Break Grab & Go. Great coffee, matcha, smoothies, protein drinks, overnight oats and fresh breakfast at two Dubrovnik locations”.",
@@ -107503,7 +108377,45 @@
         "label": "Shop page",
         "url": "https://inari-kyoto.com/ohtani"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "宇治の白（宇治抹茶）　40g",
+        "price": "642円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "天楽（宇治抹茶）　20g",
+        "price": "642円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "鳳雲（宇治抹茶）　20g",
+        "price": "409円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "雲上の鶴（宇治抹茶）　20g",
+        "price": "985円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "吟泉の白（宇治抹茶）　40g缶",
+        "price": "592円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "香雲の昔（宇治抹茶）　20g缶",
+        "price": "538円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "紫凰（手摘み宇治抹茶）　20g缶",
+        "price": "834円",
+        "url": "https://inari-kyoto.com/ohtani"
+      }
+    ],
+    "shopFrom": "inari-kyoto.com"
   },
   "e099965e20": {
     "about": "CHA10 (read 'cha-to') is a small organic matcha stand in Takajo, Aoi-ku, Shizuoka, serving organically grown tea in several ways.",
@@ -107657,8 +108569,20 @@
       {
         "label": "Menu page",
         "url": "https://www.buenamatcha.com/menu"
+      },
+      {
+        "label": "buenamatcha.com product page",
+        "url": "https://www.buenamatcha.com/shop"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "A1 Original Matcha 40 G",
+        "price": "$60.00",
+        "url": "https://www.buenamatcha.com/shop"
+      }
+    ],
+    "shopFrom": "buenamatcha.com"
   },
   "ae7ffa1044": {
     "about": "Takumi no Yakata is the Uji tea dojo run by the Kyoto Prefecture Tea Industry Chamber, where visitors learn to make Uji tea themselves. Japanese tea instructors explain how to brew it.",
@@ -111708,8 +112632,20 @@
       {
         "label": "ctoccoffee.com menu page",
         "url": "https://ctoccoffee.com/pages/menu"
+      },
+      {
+        "label": "ctoccoffee.com product page",
+        "url": "https://ctoccoffee.com/collections/matcha"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "C2CCOFFEE CEREMONIAL MATCHA (30G)",
+        "price": "$44.99",
+        "url": "https://ctoccoffee.com/collections/matcha"
+      }
+    ],
+    "shopFrom": "ctoccoffee.com"
   },
   "fsq67ae73f": {
     "about": "Gotcha Matcha & Espresso is a matcha and coffee bar whose menu starts with its own matcha drinks.",
@@ -112501,6 +113437,2031 @@
       {
         "label": "magokoro-tea.com menu page",
         "url": "https://www.magokoro-tea.com/teahousemenu"
+      }
+    ]
+  },
+  "d295728563": {
+    "shop": [
+      {
+        "name": "宇治抹茶 祥玉 40g",
+        "price": "¥6,048",
+        "url": "https://www.fujita-ocha.com/matcha"
+      },
+      {
+        "name": "宇治抹茶 初昔 40g",
+        "price": "¥4,320",
+        "url": "https://www.fujita-ocha.com/matcha"
+      },
+      {
+        "name": "宇治抹茶 泉の白 40g",
+        "price": "¥2,700",
+        "url": "https://www.fujita-ocha.com/matcha"
+      },
+      {
+        "name": "宇治抹茶 今昔 100g",
+        "price": "¥4,860",
+        "url": "https://www.fujita-ocha.com/matcha"
+      },
+      {
+        "name": "宇治抹茶 100g",
+        "price": "¥2,376",
+        "url": "https://www.fujita-ocha.com/matcha"
+      }
+    ],
+    "shopFrom": "fujita-ocha.com",
+    "about": "藤田茶舗 sells Uji matcha and tea ware alongside its other teas.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://fujita-ocha.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "fujita-ocha.com product page",
+        "url": "https://www.fujita-ocha.com/matcha"
+      }
+    ]
+  },
+  "fsq67a803e": {
+    "shop": [
+      {
+        "name": "最高級西尾抹茶 20g",
+        "price": "¥2,500",
+        "url": "https://matchalab.co.jp/onlineshop/"
+      },
+      {
+        "name": "抹茶 (西尾産) 1kg",
+        "price": "¥18,360",
+        "url": "https://matchalab.co.jp/onlineshop/"
+      },
+      {
+        "name": "抹茶 (鹿児島産) 1kg",
+        "price": "¥25,920",
+        "url": "https://matchalab.co.jp/onlineshop/"
+      },
+      {
+        "name": "抹茶 (宇治産) 1kg",
+        "price": "¥34,560",
+        "url": "https://matchalab.co.jp/onlineshop/"
+      },
+      {
+        "name": "西尾抹茶チョコクランチ",
+        "price": "¥950",
+        "url": "https://matchalab.co.jp/onlineshop/"
+      },
+      {
+        "name": "西尾抹茶のバスクチーズケーキ",
+        "price": "¥5,400",
+        "url": "https://matchalab.co.jp/onlineshop/"
+      }
+    ],
+    "shopFrom": "matchalab.co.jp",
+    "about": "matchalab sells matcha and matcha sweets, with matcha from Nishio, Uji and Kagoshima.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://matchalab.co.jp/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "matchalab.co.jp product page",
+        "url": "https://matchalab.co.jp/onlineshop/"
+      }
+    ]
+  },
+  "fsq631c4ba": {
+    "shop": [
+      {
+        "name": "最高級西尾抹茶 20g",
+        "price": "¥2,500",
+        "url": "https://matchalab.co.jp/onlineshop/"
+      },
+      {
+        "name": "抹茶 (西尾産) 1kg",
+        "price": "¥18,360",
+        "url": "https://matchalab.co.jp/onlineshop/"
+      },
+      {
+        "name": "抹茶 (鹿児島産) 1kg",
+        "price": "¥25,920",
+        "url": "https://matchalab.co.jp/onlineshop/"
+      },
+      {
+        "name": "抹茶 (宇治産) 1kg",
+        "price": "¥34,560",
+        "url": "https://matchalab.co.jp/onlineshop/"
+      },
+      {
+        "name": "西尾抹茶チョコクランチ",
+        "price": "¥950",
+        "url": "https://matchalab.co.jp/onlineshop/"
+      },
+      {
+        "name": "西尾抹茶のバスクチーズケーキ",
+        "price": "¥5,400",
+        "url": "https://matchalab.co.jp/onlineshop/"
+      }
+    ],
+    "shopFrom": "matchalab.co.jp",
+    "about": "matchalab sells matcha and matcha sweets, with matcha from Nishio, Uji and Kagoshima.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://matchalab.co.jp/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "matchalab.co.jp product page",
+        "url": "https://matchalab.co.jp/onlineshop/"
+      }
+    ]
+  },
+  "4d1002624e": {
+    "shop": [
+      {
+        "name": "千代の白 (薄茶) 宇治抹茶 30g缶",
+        "price": "¥2,600",
+        "url": "https://chayudo.co.jp/collections/all"
+      },
+      {
+        "name": "萬代の白 (薄茶) 宇治抹茶 30g缶",
+        "price": "¥3,200",
+        "url": "https://chayudo.co.jp/collections/all"
+      },
+      {
+        "name": "しずかの昔 (濃茶) 宇治抹茶 30g缶",
+        "price": "¥3,700",
+        "url": "https://chayudo.co.jp/collections/all"
+      },
+      {
+        "name": "嘉游の昔 (濃茶) 宇治抹茶 30g缶",
+        "price": "¥5,200",
+        "url": "https://chayudo.co.jp/collections/all"
+      },
+      {
+        "name": "濃茶ロールケーキ",
+        "price": "¥2,380",
+        "url": "https://chayudo.co.jp/collections/all"
+      },
+      {
+        "name": "抹茶チーズケーキ 5個入",
+        "price": "from ¥3,000",
+        "url": "https://chayudo.co.jp/collections/all"
+      }
+    ],
+    "shopFrom": "chayudo.co.jp",
+    "about": "茶游堂 sells Uji matcha and the sweets it makes with it, including koicha roll cake.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://chayudo.co.jp/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chayudo.co.jp product page",
+        "url": "https://chayudo.co.jp/collections/all"
+      }
+    ]
+  },
+  "30ddcebfa4": {
+    "shop": [
+      {
+        "name": "Satori Matcha (koicha and usucha)",
+        "price": "€57.00",
+        "url": "https://kukaimatcha.com/"
+      },
+      {
+        "name": "Renshū Matcha (usucha)",
+        "price": "€55.00",
+        "url": "https://kukaimatcha.com/"
+      },
+      {
+        "name": "Tanoshi Matcha (tea and latte)",
+        "price": "€39.00",
+        "url": "https://kukaimatcha.com/"
+      }
+    ],
+    "shopFrom": "kukai.studio",
+    "about": "Kukai sells matcha for traditional tea and for lattes under the Kukai Matcha name.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://kukai.studio/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "kukai.studio product page",
+        "url": "https://kukaimatcha.com/"
+      }
+    ]
+  },
+  "fa67536ab5": {
+    "shop": [
+      {
+        "name": "No. 1 House Pour matcha tin 40g",
+        "price": "£30.00",
+        "url": "https://thematchalab.co.uk/shop"
+      },
+      {
+        "name": "The Matcha Lab matcha kit",
+        "price": "£75.00",
+        "url": "https://thematchalab.co.uk/shop"
+      },
+      {
+        "name": "Long dark bamboo matcha whisk",
+        "price": "£25.00",
+        "url": "https://thematchalab.co.uk/shop"
+      }
+    ],
+    "shopFrom": "thematchalab.co.uk",
+    "about": "The Matcha Lab sells its own house matcha and matcha tools.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://thematchalab.co.uk/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "thematchalab.co.uk product page",
+        "url": "https://thematchalab.co.uk/shop"
+      }
+    ]
+  },
+  "fsq67db16a": {
+    "shop": [
+      {
+        "name": "Matcha 01 (first harvest, Okumidori)",
+        "price": null,
+        "url": "https://www.12matcha.com/shop-all"
+      },
+      {
+        "name": "Matcha 02",
+        "price": "$29",
+        "url": "https://www.12matcha.com/shop-all"
+      }
+    ],
+    "shopFrom": "12matcha.com",
+    "about": "12 Matcha sells matcha made in partnership with Hotta Katsutaro Shoten.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://12matcha.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "12matcha.com product page",
+        "url": "https://www.12matcha.com/shop-all"
+      }
+    ]
+  },
+  "38263552d5": {
+    "shop": [
+      {
+        "name": "Dona Matcha Tin 30g",
+        "price": "$40.00",
+        "url": "https://blackpearlbobacafe.com/"
+      }
+    ],
+    "shopFrom": "bobateafl.com",
+    "about": "Black Pearl Boba Tea (Boca Raton) sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://bobateafl.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "bobateafl.com product page",
+        "url": "https://blackpearlbobacafe.com/"
+      }
+    ]
+  },
+  "4b44ee0e4f": {
+    "shop": [
+      {
+        "name": "Dona Matcha Tin 30g",
+        "price": "$40.00",
+        "url": "https://blackpearlbobacafe.com/"
+      }
+    ],
+    "shopFrom": "bobateafl.com",
+    "about": "Black Pearl Boba Tea (Wellington) sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://bobateafl.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "bobateafl.com product page",
+        "url": "https://blackpearlbobacafe.com/"
+      }
+    ]
+  },
+  "937ba075bc": {
+    "shop": [
+      {
+        "name": "Matcha Cérémonie Kanayamidori et Yabukita bio 30g.",
+        "price": "29,50 €",
+        "url": "https://www.teabrao.fr/matcha/"
+      }
+    ],
+    "shopFrom": "teabrao.fr",
+    "about": "Tea Brao sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://teabrao.fr/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "teabrao.fr product page",
+        "url": "https://www.teabrao.fr/matcha/"
+      }
+    ]
+  },
+  "d926dec38d": {
+    "shop": [
+      {
+        "name": "Organic Chinese Matcha Green Tea - 113g Green Tea Powder",
+        "price": "$32.99",
+        "url": "https://www.taotealeaf.com/matcha/"
+      },
+      {
+        "name": "Organic Japanese Ceremonial Grade Matcha - 113g Green Tea Powder",
+        "price": "$39.99",
+        "url": "https://www.taotealeaf.com/matcha/"
+      }
+    ],
+    "shopFrom": "taotealeaf.com",
+    "about": "Tao Tea Leaf sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://taotealeaf.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "taotealeaf.com product page",
+        "url": "https://www.taotealeaf.com/matcha/"
+      }
+    ]
+  },
+  "dce8fbd451": {
+    "shop": [
+      {
+        "name": "Sugimoto: Culinary Blend Matcha (Bulk), .5 lb (227 g)",
+        "price": "$38.50",
+        "url": "https://teadogu.com/tea/matcha/"
+      },
+      {
+        "name": "Sugimoto: Organic Culinary Matcha (Bulk), .5 lb (227 g)",
+        "price": "$32.00",
+        "url": "https://teadogu.com/tea/matcha/"
+      },
+      {
+        "name": "Matcha: Sugimoto Everyday (Daily) Matcha, 56g",
+        "price": "$20.00",
+        "url": "https://teadogu.com/tea/matcha/"
+      },
+      {
+        "name": "Matcha: Sugimoto Ura Premium Culinary Matcha, 30g",
+        "price": "$20.00",
+        "url": "https://teadogu.com/tea/matcha/"
+      },
+      {
+        "name": "Matcha: Sugimoto Reserve Mizuki Matcha, 30g",
+        "price": "$50.00",
+        "url": "https://teadogu.com/tea/matcha/"
+      },
+      {
+        "name": "Matcha- Sugimoto Organic Ceremonial Matcha, 28g",
+        "price": "$42.00",
+        "url": "https://teadogu.com/tea/matcha/"
+      }
+    ],
+    "shopFrom": "teadogu.com",
+    "about": "Tea Dogu sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://teadogu.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "teadogu.com product page",
+        "url": "https://teadogu.com/tea/matcha/"
+      }
+    ]
+  },
+  "98c03cfbd8": {
+    "shop": [
+      {
+        "name": "Japanese Matcha Powder (500g)",
+        "price": "$28.00",
+        "url": "https://bubbleheaven.com.au/ocart2/"
+      }
+    ],
+    "shopFrom": "bubbleheaven.com.au",
+    "about": "Bubble Heaven sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://bubbleheaven.com.au/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "bubbleheaven.com.au product page",
+        "url": "https://bubbleheaven.com.au/ocart2/"
+      }
+    ]
+  },
+  "b3870b4731": {
+    "shop": [
+      {
+        "name": "Camellia Sinensis - Matcha Sora, 40g",
+        "price": "$15.00",
+        "url": "https://www.parlourcoffee.ca/collections/tea/Matcha"
+      }
+    ],
+    "shopFrom": "parlourcoffee.ca",
+    "about": "Parlour Coffee sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://parlourcoffee.ca/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "parlourcoffee.ca product page",
+        "url": "https://www.parlourcoffee.ca/collections/tea/Matcha"
+      }
+    ]
+  },
+  "5dae64765d": {
+    "shop": [
+      {
+        "name": "Matcha Tea ONLY - 20 Grams",
+        "price": "$25.00",
+        "url": "https://www.matchacitachi.com/shop"
+      }
+    ],
+    "shopFrom": "matchacitachi.com",
+    "about": "Matcha Cita (West Lake) sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://matchacitachi.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "matchacitachi.com product page",
+        "url": "https://www.matchacitachi.com/shop"
+      }
+    ]
+  },
+  "bdf55e7031": {
+    "shop": [
+      {
+        "name": "Matcha Tea ONLY - 20 Grams",
+        "price": "$25.00",
+        "url": "https://www.matchacitachi.com/shop"
+      }
+    ],
+    "shopFrom": "matchacitachi.com",
+    "about": "Matcha Cita (West Belden) sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://matchacitachi.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "matchacitachi.com product page",
+        "url": "https://www.matchacitachi.com/shop"
+      }
+    ]
+  },
+  "8f9033393f": {
+    "shop": [
+      {
+        "name": "40g ceremonial grade matcha",
+        "price": "$40",
+        "url": "https://www.tanukirestaurant.com/the-tanuki-shop"
+      },
+      {
+        "name": "40g roasted matcha",
+        "price": "$25",
+        "url": "https://www.tanukirestaurant.com/the-tanuki-shop"
+      }
+    ],
+    "shopFrom": "tanukirestaurant.com",
+    "about": "Tanuki Restaurant sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://tanukirestaurant.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "tanukirestaurant.com product page",
+        "url": "https://www.tanukirestaurant.com/the-tanuki-shop"
+      }
+    ]
+  },
+  "dc65a995a3": {
+    "shop": [
+      {
+        "name": "One&Only 100% Matcha 250 g",
+        "price": "54,00 €",
+        "url": "https://sensorial.coffee/collections/matcha"
+      },
+      {
+        "name": "TOTO Organics Matcha Ceremonial 80 g",
+        "price": "37,07 €",
+        "url": "https://sensorial.coffee/collections/matcha"
+      },
+      {
+        "name": "TOTO Organics Matcha Ceremonial 250 g",
+        "price": "74,85 €",
+        "url": "https://sensorial.coffee/collections/matcha"
+      },
+      {
+        "name": "TOTO Organics Matcha Premium 80 g",
+        "price": "25,00 €",
+        "url": "https://sensorial.coffee/collections/matcha"
+      },
+      {
+        "name": "TOTO Organics Matcha Premium 250 g",
+        "price": "74,85 €",
+        "url": "https://sensorial.coffee/collections/matcha"
+      }
+    ],
+    "shopFrom": "sensorial.coffee",
+    "about": "Sensorial Coffee Roasters sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sensorial.coffee/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sensorial.coffee product page",
+        "url": "https://sensorial.coffee/collections/matcha"
+      }
+    ]
+  },
+  "e4ac75a438": {
+    "shop": [
+      {
+        "name": "Rebel Matcha Tin | 30g",
+        "price": "$36.00",
+        "url": "https://www.rebelteahouse.com/shop?page=2"
+      }
+    ],
+    "shopFrom": "rebelteahouse.com",
+    "about": "Rebel Teahouse | Decatur, GA sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://rebelteahouse.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "rebelteahouse.com product page",
+        "url": "https://www.rebelteahouse.com/shop?page=2"
+      }
+    ]
+  },
+  "50be2c8b8f": {
+    "shop": [
+      {
+        "name": "Matcha 30 gr",
+        "price": "€14,95",
+        "url": "https://dieuwsbakkerij.nl/products/matcha-30-gr"
+      }
+    ],
+    "shopFrom": "dieuwsbakkerij.nl",
+    "about": "Dieuws Bakkerij sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://dieuwsbakkerij.nl/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "dieuwsbakkerij.nl product page",
+        "url": "https://dieuwsbakkerij.nl/products/matcha-30-gr"
+      }
+    ]
+  },
+  "2195bd3e6c": {
+    "shop": [
+      {
+        "name": "MATCHA BARISTA (SAC DE 100G)",
+        "price": "$17",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA HADONG BIOLOGIQUE (SAC DE 100G)",
+        "price": "$28",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA SORA (BOÎTE DE 40G)",
+        "price": "$18",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA SORA (SAC DE 100G)",
+        "price": "$35",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA UJI (BOÎTE DE 40G)",
+        "price": "$21",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA UJI (SAC DE 100G)",
+        "price": "$40",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA FUKA MIDORI (BOÎTE DE 20G)",
+        "price": "$22",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA KUROGI (SAC DE 50G)",
+        "price": "$23",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      }
+    ],
+    "shopFrom": "camellia-sinensis.com",
+    "about": "Camellia Sinensis (Québec) sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://camellia-sinensis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "camellia-sinensis.com product page",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      }
+    ]
+  },
+  "277586769d": {
+    "shop": [
+      {
+        "name": "MATCHA BARISTA (SAC DE 100G)",
+        "price": "$17",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA HADONG BIOLOGIQUE (SAC DE 100G)",
+        "price": "$28",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA SORA (BOÎTE DE 40G)",
+        "price": "$18",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA SORA (SAC DE 100G)",
+        "price": "$35",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA UJI (BOÎTE DE 40G)",
+        "price": "$21",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA UJI (SAC DE 100G)",
+        "price": "$40",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA FUKA MIDORI (BOÎTE DE 20G)",
+        "price": "$22",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA KUROGI (SAC DE 50G)",
+        "price": "$23",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      }
+    ],
+    "shopFrom": "camellia-sinensis.com",
+    "about": "Camellia Sinensis (Av. Casgrain) sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://camellia-sinensis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "camellia-sinensis.com product page",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      }
+    ]
+  },
+  "534e83eb9a": {
+    "shop": [
+      {
+        "name": "MOYA Matcha Daily 30g",
+        "price": "€15.00",
+        "url": "https://industryandco.com/collections/matcha"
+      }
+    ],
+    "shopFrom": "industryandco.com",
+    "about": "Industry & Co sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://industryandco.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "industryandco.com product page",
+        "url": "https://industryandco.com/collections/matcha"
+      }
+    ]
+  },
+  "6bec0b47fa": {
+    "shop": [
+      {
+        "name": "MATCHA BARISTA (SAC DE 100G)",
+        "price": "$17",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA HADONG BIOLOGIQUE (SAC DE 100G)",
+        "price": "$28",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA SORA (BOÎTE DE 40G)",
+        "price": "$18",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA SORA (SAC DE 100G)",
+        "price": "$35",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA UJI (BOÎTE DE 40G)",
+        "price": "$21",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA UJI (SAC DE 100G)",
+        "price": "$40",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA FUKA MIDORI (BOÎTE DE 20G)",
+        "price": "$22",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      },
+      {
+        "name": "MATCHA KUROGI (SAC DE 50G)",
+        "price": "$23",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      }
+    ],
+    "shopFrom": "camellia-sinensis.com",
+    "about": "Camellia Sinensis (Rue Émery) sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://camellia-sinensis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "camellia-sinensis.com product page",
+        "url": "https://camellia-sinensis.com/fr/thes/matcha"
+      }
+    ]
+  },
+  "870b6bac53": {
+    "shop": [
+      {
+        "name": "Izu Matcha, Ceremonial Grade (powder green tea) pack 7oz (200g)",
+        "price": "$44.99",
+        "url": "https://bluemonkeytea.com/teas/matcha-powdered-tea/"
+      }
+    ],
+    "shopFrom": "bluemonkeytea.com",
+    "about": "Blue Monkey Tea sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://bluemonkeytea.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "bluemonkeytea.com product page",
+        "url": "https://bluemonkeytea.com/teas/matcha-powdered-tea/"
+      }
+    ]
+  },
+  "56700861fe": {
+    "shop": [
+      {
+        "name": "石臼挽き抹茶 朱 40g袋",
+        "price": "￥8,640",
+        "url": "https://www.fukujuen.com/shop/default.aspx"
+      },
+      {
+        "name": "石臼挽き抹茶 白 100g袋",
+        "price": "￥10,260",
+        "url": "https://www.fukujuen.com/shop/g/g0513836/"
+      },
+      {
+        "name": "石臼挽き抹茶 白 40g袋",
+        "price": "￥4,320",
+        "url": "https://www.fukujuen.com/shop/g/g0513836/"
+      },
+      {
+        "name": "石臼挽き抹茶 玄 40g袋",
+        "price": "￥17,280",
+        "url": "https://www.fukujuen.com/shop/g/g0513836/"
+      }
+    ],
+    "shopFrom": "fukujuen.com",
+    "about": "京町家茶屋 抹茶亭 福寿園 sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://fukujuen.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "fukujuen.com product page",
+        "url": "https://www.fukujuen.com/shop/default.aspx"
+      }
+    ]
+  },
+  "1b63c32cb4": {
+    "shop": [
+      {
+        "name": "Single Origin Ceremonial (TO) Grade Matcha Powder in Pouch (30g)",
+        "price": "$24.97",
+        "url": "https://www.kissofmatcha.com/shop-matcha"
+      },
+      {
+        "name": "Premium Ceremonial (GOKU) Grade Matcha Powder in Pouch, (30g)",
+        "price": "$26.97",
+        "url": "https://www.kissofmatcha.com/shop-matcha"
+      }
+    ],
+    "shopFrom": "kissofmatcha.com",
+    "about": "Kiss of Matcha sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://kissofmatcha.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "kissofmatcha.com product page",
+        "url": "https://www.kissofmatcha.com/shop-matcha"
+      }
+    ]
+  },
+  "2e9d0e6a4d": {
+    "shop": [
+      {
+        "name": "50 Grams Matcha powder",
+        "price": "$10.00",
+        "url": "https://matchacafemaiko.square.site/s/order#UWT2OA3KG4KEDFAYNK6AQFGA"
+      }
+    ],
+    "shopFrom": "matchacafemaikofv.com",
+    "about": "Matcha Cafe Maiko (Fountain Valley) sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://matchacafemaikofv.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "matchacafemaikofv.com product page",
+        "url": "https://matchacafemaiko.square.site/s/order#UWT2OA3KG4KEDFAYNK6AQFGA"
+      }
+    ]
+  },
+  "915c9cac72": {
+    "shop": [
+      {
+        "name": "TOKI matcha 40g",
+        "price": "€ 25,00",
+        "url": "https://www.misatea.com/matcha"
+      },
+      {
+        "name": "TOKI matcha 100g",
+        "price": "€ 55,00",
+        "url": "https://www.misatea.com/matcha"
+      },
+      {
+        "name": "MiSA matcha 40g",
+        "price": "€ 32,00",
+        "url": "https://www.misatea.com/matcha"
+      },
+      {
+        "name": "MiSA matcha 100g",
+        "price": "€ 68,00",
+        "url": "https://www.misatea.com/matcha"
+      },
+      {
+        "name": "WAZUKA matcha 40g",
+        "price": "€ 35,00",
+        "url": "https://www.misatea.com/matcha"
+      },
+      {
+        "name": "KINOMI matcha 40g",
+        "price": "€ 38,00",
+        "url": "https://www.misatea.com/matcha"
+      },
+      {
+        "name": "AYUMI matcha 40g",
+        "price": "€ 35,00",
+        "url": "https://www.misatea.com/matcha"
+      },
+      {
+        "name": "KARAKUNI matcha 40g",
+        "price": "€ 38,00",
+        "url": "https://www.misatea.com/matcha"
+      }
+    ],
+    "shopFrom": "misatea.com",
+    "about": "MiSA Matcha (Westbahnstraße) sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://misatea.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "misatea.com product page",
+        "url": "https://www.misatea.com/matcha"
+      }
+    ]
+  },
+  "c3d5ff5cf4": {
+    "shop": [
+      {
+        "name": "Single Origin Ceremonial (TO) Grade Matcha Powder in Pouch (30g)",
+        "price": "$24.97",
+        "url": "https://www.kissofmatcha.com/shop-matcha"
+      },
+      {
+        "name": "Premium Ceremonial (GOKU) Grade Matcha Powder in Pouch, (30g)",
+        "price": "$26.97",
+        "url": "https://www.kissofmatcha.com/shop-matcha"
+      }
+    ],
+    "shopFrom": "kissofmatcha.com",
+    "about": "Kiss Of Matcha Irving sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://kissofmatcha.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "kissofmatcha.com product page",
+        "url": "https://www.kissofmatcha.com/shop-matcha"
+      }
+    ]
+  },
+  "4b571217a7": {
+    "shop": [
+      {
+        "name": "ORGANIC MATCHA 500G",
+        "price": "110,00 €",
+        "url": "https://thehuone.com/matcha-tee"
+      }
+    ],
+    "shopFrom": "thehuone.com",
+    "about": "Théhuone (Helsinki) sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://thehuone.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "thehuone.com product page",
+        "url": "https://thehuone.com/matcha-tee"
+      }
+    ]
+  },
+  "5efbd29e8a": {
+    "shop": [
+      {
+        "name": "TOKI matcha 40g",
+        "price": "€ 25,00",
+        "url": "https://www.misatea.com/matcha"
+      },
+      {
+        "name": "TOKI matcha 100g",
+        "price": "€ 55,00",
+        "url": "https://www.misatea.com/matcha"
+      },
+      {
+        "name": "MiSA matcha 40g",
+        "price": "€ 32,00",
+        "url": "https://www.misatea.com/matcha"
+      },
+      {
+        "name": "MiSA matcha 100g",
+        "price": "€ 68,00",
+        "url": "https://www.misatea.com/matcha"
+      },
+      {
+        "name": "WAZUKA matcha 40g",
+        "price": "€ 35,00",
+        "url": "https://www.misatea.com/matcha"
+      },
+      {
+        "name": "KINOMI matcha 40g",
+        "price": "€ 38,00",
+        "url": "https://www.misatea.com/matcha"
+      },
+      {
+        "name": "AYUMI matcha 40g",
+        "price": "€ 35,00",
+        "url": "https://www.misatea.com/matcha"
+      },
+      {
+        "name": "KARAKUNI matcha 40g",
+        "price": "€ 38,00",
+        "url": "https://www.misatea.com/matcha"
+      }
+    ],
+    "shopFrom": "misatea.com",
+    "about": "MiSA atelier (Siebensterngasse) sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://misatea.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "misatea.com product page",
+        "url": "https://www.misatea.com/matcha"
+      }
+    ]
+  },
+  "908c3793eb": {
+    "shop": [
+      {
+        "name": "ORGANIC MATCHA 500G",
+        "price": "110,00 €",
+        "url": "https://thehuone.com/matcha-tee"
+      }
+    ],
+    "shopFrom": "thehuone.com",
+    "about": "théhuone (Espoo) sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://thehuone.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "thehuone.com product page",
+        "url": "https://thehuone.com/matcha-tee"
+      }
+    ]
+  },
+  "a029d45b60": {
+    "shop": [
+      {
+        "name": "丸久小山園 抹茶 MATCHA りんどう(RINDO) 200g缶",
+        "price": "4,000円",
+        "url": "https://yamamotoen.ocnk.net/product/311"
+      }
+    ],
+    "shopFrom": "yamamotoen.ocnk.net",
+    "about": "山本園 sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://yamamotoen.ocnk.net/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "yamamotoen.ocnk.net product page",
+        "url": "https://yamamotoen.ocnk.net/product/311"
+      }
+    ]
+  },
+  "a317b0c4fe": {
+    "shop": [
+      {
+        "name": "Bio Matcha Premium Mix Grade – 100g",
+        "price": "239,00 €",
+        "url": "https://www.tee-kontor-kiel.de/tee/japantee/matcha/"
+      },
+      {
+        "name": "Bio Matcha Basic Mix Grade – 100g",
+        "price": "169,00 €",
+        "url": "https://www.tee-kontor-kiel.de/tee/japantee/matcha/"
+      },
+      {
+        "name": "Bio Matcha Simple Mix Grade – 100g",
+        "price": "139,00 €",
+        "url": "https://www.tee-kontor-kiel.de/tee/japantee/matcha/"
+      }
+    ],
+    "shopFrom": "tee-kontor-kiel.de",
+    "about": "Tee Kontor Kiel sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://tee-kontor-kiel.de/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "tee-kontor-kiel.de product page",
+        "url": "https://www.tee-kontor-kiel.de/tee/japantee/matcha/"
+      }
+    ]
+  },
+  "bb0ad988cb": {
+    "shop": [
+      {
+        "name": "Matcha Premium 100gr",
+        "price": "15,90€",
+        "url": "https://www.teytal.com/"
+      }
+    ],
+    "shopFrom": "teytal.com",
+    "about": "Teytal sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://teytal.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "teytal.com product page",
+        "url": "https://www.teytal.com/"
+      }
+    ]
+  },
+  "e90da6480d": {
+    "shop": [
+      {
+        "name": "MATCHA DE CÉRÉMONIE 50G CERTIFIÉ BIO",
+        "price": "50,00 €",
+        "url": "https://ilovetheine.fr/fr/26-matcha"
+      },
+      {
+        "name": "UJI MATCHA APPELATION CONTROLÉE 50G CERTIFIÉ BIO",
+        "price": "43,00 €",
+        "url": "https://ilovetheine.fr/fr/26-matcha"
+      },
+      {
+        "name": "MATCHA KURASHIKU CERTIFIÉ BIO 30G",
+        "price": "13,50 €",
+        "url": "https://ilovetheine.fr/fr/26-matcha"
+      },
+      {
+        "name": "MATCHA CULINAIRE CERTIFIÉ BIO 100G",
+        "price": "25,00 €",
+        "url": "https://ilovetheine.fr/fr/26-matcha"
+      }
+    ],
+    "shopFrom": "ilovetheine.fr",
+    "about": "Theine sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://ilovetheine.fr/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ilovetheine.fr product page",
+        "url": "https://ilovetheine.fr/fr/26-matcha"
+      }
+    ]
+  },
+  "430345abe0": {
+    "shop": [
+      {
+        "name": "Premium Matcha Latte Powder (Japan) 200gr",
+        "price": "$28.50",
+        "url": "https://teassential.com.au/"
+      },
+      {
+        "name": "Mamacha (Ceremonial Matcha Aichi – 100gr)",
+        "price": "$43.50",
+        "url": "https://teassential.com.au/shop/premium-matcha-latte-powder-japan-1kg-kyoto/"
+      }
+    ],
+    "shopFrom": "teassential.com.au",
+    "about": "Teassential (Perth) sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://teassential.com.au/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "teassential.com.au product page",
+        "url": "https://teassential.com.au/"
+      }
+    ]
+  },
+  "708600841f": {
+    "shop": [
+      {
+        "name": "宇治の白（宇治抹茶）　40g",
+        "price": "642円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "天楽（宇治抹茶）　20g",
+        "price": "642円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "鳳雲（宇治抹茶）　20g",
+        "price": "409円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "雲上の鶴（宇治抹茶）　20g",
+        "price": "985円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "吟泉の白（宇治抹茶）　40g缶",
+        "price": "592円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "香雲の昔（宇治抹茶）　20g缶",
+        "price": "538円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "紫凰（手摘み宇治抹茶）　20g缶",
+        "price": "834円",
+        "url": "https://inari-kyoto.com/ohtani"
+      }
+    ],
+    "shopFrom": "inari-kyoto.com",
+    "about": "おくでん sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://inari-kyoto.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "inari-kyoto.com product page",
+        "url": "https://inari-kyoto.com/ohtani"
+      }
+    ]
+  },
+  "7a347383f5": {
+    "shop": [
+      {
+        "name": "Matcha Latte- 250 gr",
+        "price": "€39,00",
+        "url": "https://amate.es/collections/ta-c-a-granel-amata-c-matcha"
+      },
+      {
+        "name": "KEIKO - Keiko Matcha Premium, lata de 30 g, orgánica",
+        "price": "€32,00",
+        "url": "https://amate.es/collections/ta-c-a-granel-amata-c-matcha"
+      },
+      {
+        "name": "KEIKO - Keiko Matcha Tekiro, lata de 30 g, orgánico",
+        "price": "€38,00",
+        "url": "https://amate.es/collections/ta-c-a-granel-amata-c-matcha"
+      },
+      {
+        "name": "KEIKO - Keiko Matcha Supreme, lata de 30 g, orgánica",
+        "price": "€52,00",
+        "url": "https://amate.es/collections/ta-c-a-granel-amata-c-matcha"
+      }
+    ],
+    "shopFrom": "amate.es",
+    "about": "Amate sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://amate.es/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "amate.es product page",
+        "url": "https://amate.es/collections/ta-c-a-granel-amata-c-matcha"
+      }
+    ]
+  },
+  "9650b049eb": {
+    "shop": [
+      {
+        "name": "TÉ MATCHA ECO 30GR",
+        "price": "9,95 €",
+        "url": "https://teacolors.es/categoria/matcha/"
+      },
+      {
+        "name": "TÉ MATCHA ECO 30GR GR PREMIUM",
+        "price": "14,95 €",
+        "url": "https://teacolors.es/categoria/matcha/"
+      },
+      {
+        "name": "TÉ MATCHA ECO 80GR",
+        "price": "17,95 €",
+        "url": "https://teacolors.es/categoria/matcha/"
+      },
+      {
+        "name": "TÉ MATCHA ECO 80GR PREMIUM",
+        "price": "32,95 €",
+        "url": "https://teacolors.es/categoria/matcha/"
+      },
+      {
+        "name": "TÉ MATCHA VAINILLA ECO 80 GR",
+        "price": "17,95 €",
+        "url": "https://teacolors.es/categoria/matcha/"
+      }
+    ],
+    "shopFrom": "teacolors.es",
+    "about": "Tea colors sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://teacolors.es/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "teacolors.es product page",
+        "url": "https://teacolors.es/categoria/matcha/"
+      }
+    ]
+  },
+  "de29a2a4d0": {
+    "shop": [
+      {
+        "name": "Master’s Matcha Radiance 20g 【Best for beginners】",
+        "price": "¥2,400",
+        "url": "https://bikouen.com/onlineshop/en/"
+      },
+      {
+        "name": "Master’s Matcha Peace 20g",
+        "price": "¥2,400",
+        "url": "https://bikouen.com/onlineshop/en/"
+      }
+    ],
+    "shopFrom": "bikouen.com",
+    "about": "Bikouen sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://bikouen.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "bikouen.com product page",
+        "url": "https://bikouen.com/onlineshop/en/"
+      }
+    ]
+  },
+  "2a3b3a3cc7": {
+    "shop": [
+      {
+        "name": "Ceremonial Matcha Tea Organic – Ιαπωνία 30g",
+        "price": "20.00€",
+        "url": "https://www.alexandroscoffees.gr/product-category/%cf%84%cf%83%ce%ac%ce%b9/matcha-tea/"
+      }
+    ],
+    "shopFrom": "alexandroscoffees.gr",
+    "about": "Alexandros CoffeeShop Tea and More sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://alexandroscoffees.gr/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "alexandroscoffees.gr product page",
+        "url": "https://www.alexandroscoffees.gr/product-category/%cf%84%cf%83%ce%ac%ce%b9/matcha-tea/"
+      }
+    ]
+  },
+  "c92af59a38": {
+    "shop": [
+      {
+        "name": "Matcha 100% pure Japan Simara 200 gram",
+        "price": "€ 43,55",
+        "url": "https://www.brandsmakoffie.nl/webshop/"
+      },
+      {
+        "name": "Matcha Simara 250 gram",
+        "price": "€ 35,45",
+        "url": "https://www.brandsmakoffie.nl/webshop/"
+      }
+    ],
+    "shopFrom": "brandsmakoffie.nl",
+    "about": "Brandsma Koffie sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://brandsmakoffie.nl/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "brandsmakoffie.nl product page",
+        "url": "https://www.brandsmakoffie.nl/webshop/"
+      }
+    ]
+  },
+  "e6f7cb87a2": {
+    "shop": [
+      {
+        "name": "Master’s Matcha Radiance 20g 【Best for beginners】",
+        "price": "¥2,400",
+        "url": "https://bikouen.com/onlineshop/en/"
+      },
+      {
+        "name": "Master’s Matcha Peace 20g",
+        "price": "¥2,400",
+        "url": "https://bikouen.com/onlineshop/en/"
+      }
+    ],
+    "shopFrom": "bikouen.com",
+    "about": "美好餅 sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://bikouen.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "bikouen.com product page",
+        "url": "https://bikouen.com/onlineshop/en/"
+      }
+    ]
+  },
+  "fda5a9b3a4": {
+    "shop": [
+      {
+        "name": "Ceremonial Matcha Tea Organic – Ιαπωνία 30g",
+        "price": "20.00€",
+        "url": "https://www.alexandroscoffees.gr/product-category/%cf%84%cf%83%ce%ac%ce%b9/matcha-tea/"
+      }
+    ],
+    "shopFrom": "alexandroscoffees.gr",
+    "about": "ALEXANDROS Coffee Shop sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://alexandroscoffees.gr/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "alexandroscoffees.gr product page",
+        "url": "https://www.alexandroscoffees.gr/product-category/%cf%84%cf%83%ce%ac%ce%b9/matcha-tea/"
+      }
+    ]
+  },
+  "fsq506c769": {
+    "shop": [
+      {
+        "name": "Matcha thé vert Japon boîte de 20g",
+        "price": "22,90 €",
+        "url": "https://lesthesdebernie.fr/les-meilleurs-the-vert-matcha-bio-avis-des-forums-2020.html"
+      }
+    ],
+    "shopFrom": "lesthesdebernie.fr",
+    "about": "Les Thes De Bernie sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://lesthesdebernie.fr/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "lesthesdebernie.fr product page",
+        "url": "https://lesthesdebernie.fr/les-meilleurs-the-vert-matcha-bio-avis-des-forums-2020.html"
+      }
+    ]
+  },
+  "fsq6a7515a": {
+    "shop": [
+      {
+        "name": "YAME MATCHA - SAEMIDORI さえみどり - 20G",
+        "price": "£43.00",
+        "url": "https://www.cha-ology.com/shop"
+      },
+      {
+        "name": "YAME MATCHA - OKUMIDORI おくみどり - 20G",
+        "price": "£23.00",
+        "url": "https://www.cha-ology.com/shop"
+      },
+      {
+        "name": "YAME MATCHA - KIRARI 31 きらり３１ - 20G",
+        "price": "£23.00",
+        "url": "https://www.cha-ology.com/shop"
+      },
+      {
+        "name": "YAME MATCHA - SEIJU 星授 - 20G",
+        "price": "£45.00",
+        "url": "https://www.cha-ology.com/shop"
+      },
+      {
+        "name": "YAME MATCHA - IKE NO SHIRO 池の白 - 20G",
+        "price": "£30.00",
+        "url": "https://www.cha-ology.com/shop"
+      },
+      {
+        "name": "MATCHA - HOSHINO HAKUJU ほしの白授 - 20G",
+        "price": "£30.00",
+        "url": "https://www.cha-ology.com/shop"
+      },
+      {
+        "name": "YAME MATCHA - MOKUREN もくれん - 100G",
+        "price": "£58.00",
+        "url": "https://www.cha-ology.com/shop"
+      },
+      {
+        "name": "YAME MATCHA - HIMAWARI ひまわり - 100G",
+        "price": "£43.00",
+        "url": "https://www.cha-ology.com/shop"
+      },
+      {
+        "name": "UJI MATCHA - UJIHIKARI うじひかり- 20G",
+        "price": "£48.00",
+        "url": "https://www.cha-ology.com/shop"
+      }
+    ],
+    "shopFrom": "cha-ology.com",
+    "about": "Cha-ology sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://cha-ology.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "cha-ology.com product page",
+        "url": "https://www.cha-ology.com/shop"
+      }
+    ]
+  },
+  "5034de4a60": {
+    "shop": [
+      {
+        "name": "抹茶 有機栽培抹茶 1缶(35g)",
+        "price": "2,700円",
+        "url": "https://www.sakura-yokohama.com/products/"
+      }
+    ],
+    "shopFrom": "sakura-yokohama.com",
+    "about": "日本茶専門店茶倉 sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sakura-yokohama.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sakura-yokohama.com product page",
+        "url": "https://www.sakura-yokohama.com/products/"
+      }
+    ]
+  },
+  "862048e1a3": {
+    "shop": [
+      {
+        "name": "MATCHA GREEN TEA LATTE 340G - KAV",
+        "price": "9,90 €",
+        "url": "https://mapalga.fr/279-matcha"
+      },
+      {
+        "name": "THÉ VERT MATCHA VRAC 100G - LOMATEA",
+        "price": "10,90 €",
+        "url": "https://mapalga.fr/279-matcha"
+      }
+    ],
+    "shopFrom": "mapalga.fr",
+    "about": "Mapalga sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://mapalga.fr/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "mapalga.fr product page",
+        "url": "https://mapalga.fr/279-matcha"
+      }
+    ]
+  },
+  "75be6d7aed": {
+    "shop": [
+      {
+        "name": "Barú Matcha Latte 250g",
+        "price": "7,95 €",
+        "url": "https://www.complementosdelcafe.com/es/matcha"
+      },
+      {
+        "name": "Barú Matcha Latte Vainilla 250g",
+        "price": "7,95 €",
+        "url": "https://www.complementosdelcafe.com/es/matcha"
+      },
+      {
+        "name": "Barú Matcha Latte 1500g",
+        "price": "45,00 €",
+        "url": "https://www.complementosdelcafe.com/es/matcha"
+      },
+      {
+        "name": "Matchaflix Té Matcha Ceremonial Japonés 30g",
+        "price": "19,95 €",
+        "url": "https://www.complementosdelcafe.com/es/matcha"
+      },
+      {
+        "name": "Matchaflix Té Matcha Ceremonial Japonés 100g",
+        "price": "35,95 €",
+        "url": "https://www.complementosdelcafe.com/es/matcha"
+      },
+      {
+        "name": "Matchaflix Té Matcha Premium 30g",
+        "price": "10,35 €",
+        "url": "https://www.complementosdelcafe.com/es/matcha"
+      },
+      {
+        "name": "Matchaflix Té Matcha Premium 100g",
+        "price": "18,35 €",
+        "url": "https://www.complementosdelcafe.com/es/matcha"
+      },
+      {
+        "name": "Matchaflix Té Matcha Vainilla Premium 100g",
+        "price": "19,95 €",
+        "url": "https://www.complementosdelcafe.com/es/matcha"
+      }
+    ],
+    "shopFrom": "complementosdelcafe.com",
+    "about": "Complementos del Café (Colmenar) sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://complementosdelcafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "complementosdelcafe.com product page",
+        "url": "https://www.complementosdelcafe.com/es/matcha"
+      }
+    ]
+  },
+  "fsq56c5cd4": {
+    "shop": [
+      {
+        "name": "Barú Matcha Latte 250g",
+        "price": "7,95 €",
+        "url": "https://www.complementosdelcafe.com/es/matcha"
+      },
+      {
+        "name": "Barú Matcha Latte Vainilla 250g",
+        "price": "7,95 €",
+        "url": "https://www.complementosdelcafe.com/es/matcha"
+      },
+      {
+        "name": "Barú Matcha Latte 1500g",
+        "price": "45,00 €",
+        "url": "https://www.complementosdelcafe.com/es/matcha"
+      },
+      {
+        "name": "Matchaflix Té Matcha Ceremonial Japonés 30g",
+        "price": "19,95 €",
+        "url": "https://www.complementosdelcafe.com/es/matcha"
+      },
+      {
+        "name": "Matchaflix Té Matcha Ceremonial Japonés 100g",
+        "price": "35,95 €",
+        "url": "https://www.complementosdelcafe.com/es/matcha"
+      },
+      {
+        "name": "Matchaflix Té Matcha Premium 30g",
+        "price": "10,35 €",
+        "url": "https://www.complementosdelcafe.com/es/matcha"
+      },
+      {
+        "name": "Matchaflix Té Matcha Premium 100g",
+        "price": "18,35 €",
+        "url": "https://www.complementosdelcafe.com/es/matcha"
+      },
+      {
+        "name": "Matchaflix Té Matcha Vainilla Premium 100g",
+        "price": "19,95 €",
+        "url": "https://www.complementosdelcafe.com/es/matcha"
+      }
+    ],
+    "shopFrom": "complementosdelcafe.com",
+    "about": "Complementos del Cafe (Málaga) sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://complementosdelcafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "complementosdelcafe.com product page",
+        "url": "https://www.complementosdelcafe.com/es/matcha"
+      }
+    ]
+  },
+  "fsqfe3bb07": {
+    "shop": [
+      {
+        "name": "FONTE - GREEN MATCHA LATTE 250G",
+        "price": "27,14 €",
+        "url": "https://www.delidrinks.com/"
+      },
+      {
+        "name": "ANATAE - MATCHA DE CEREMONIE 80G BIO",
+        "price": "34,20 €",
+        "url": "https://www.delidrinks.com/37-chai-matcha-et-curcuma-turmeric"
+      },
+      {
+        "name": "FONTE - GREEN JAPANESE MATCHA 150G",
+        "price": "30,46 €",
+        "url": "https://www.delidrinks.com/37-chai-matcha-et-curcuma-turmeric"
+      },
+      {
+        "name": "MONBANA - PREPARATION POUR MATCHA LATTE BOITE 500G",
+        "price": "21,83 €",
+        "url": "https://www.delidrinks.com/37-chai-matcha-et-curcuma-turmeric"
+      },
+      {
+        "name": "TEAHOUSE EXCLUSIVES - THE MATCHA POWDER 250G",
+        "price": "40,04 €",
+        "url": "https://www.delidrinks.com/14-boissons-chaudes/s-5/categorie_produits-matcha"
+      }
+    ],
+    "shopFrom": "delidrinks.com",
+    "about": "Delidrinks sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://delidrinks.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "delidrinks.com product page",
+        "url": "https://www.delidrinks.com/"
+      }
+    ]
+  },
+  "55f629a241": {
+    "shop": [
+      {
+        "name": "「宇治産抹茶 常盤昔」40ｇ",
+        "price": "808円",
+        "url": "https://shinrakuen-teatime.com/"
+      }
+    ],
+    "shopFrom": "shinrakuen-teatime.com",
+    "about": "新楽園茶舗八事店 sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://shinrakuen-teatime.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "shinrakuen-teatime.com product page",
+        "url": "https://shinrakuen-teatime.com/"
+      }
+    ]
+  },
+  "7bc5f2acb1": {
+    "shop": [
+      {
+        "name": "「宇治産抹茶 常盤昔」40ｇ",
+        "price": "808円",
+        "url": "https://shinrakuen-teatime.com/"
+      }
+    ],
+    "shopFrom": "shinrakuen-teatime.com",
+    "about": "新楽園茶舗本店 sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://shinrakuen-teatime.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "shinrakuen-teatime.com product page",
+        "url": "https://shinrakuen-teatime.com/"
+      }
+    ]
+  },
+  "860296310f": {
+    "shop": [
+      {
+        "name": "グリーンスティズ抹茶　30g",
+        "price": "702円",
+        "url": "https://yajimaen.co.jp/publics/index/50/"
+      },
+      {
+        "name": "徳用　抹茶　碧（みどり）200g受注商品価格変更",
+        "price": "7,020円",
+        "url": "https://yajimaen.co.jp/publics/index/50/"
+      },
+      {
+        "name": "徳用　抹茶　蒼（あお）200g受注商品価格変更",
+        "price": "11,880円",
+        "url": "https://yajimaen.co.jp/publics/index/50/"
+      },
+      {
+        "name": "徳用　抹茶　松（まつ）200g受注商品価格変更",
+        "price": "12,960円",
+        "url": "https://yajimaen.co.jp/publics/index/50/"
+      }
+    ],
+    "shopFrom": "yajimaen.co.jp",
+    "about": "茶の矢島園 haFuho宇都宮イトーヨーカドー店 sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://yajimaen.co.jp/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "yajimaen.co.jp product page",
+        "url": "https://yajimaen.co.jp/publics/index/50/"
+      }
+    ]
+  },
+  "a0076bb3ae": {
+    "shop": [
+      {
+        "name": "【抹茶】風雅 30g缶入",
+        "price": "2,160円",
+        "url": "https://www.aoyama-ocha.com/?mode=cate&cbid=1929569&csid=0"
+      }
+    ],
+    "shopFrom": "aoyama-ocha.com",
+    "about": "青山中村園茶舗 sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://aoyama-ocha.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "aoyama-ocha.com product page",
+        "url": "https://www.aoyama-ocha.com/?mode=cate&cbid=1929569&csid=0"
+      }
+    ]
+  },
+  "c4bf5be285": {
+    "shop": [
+      {
+        "name": "抹茶No.１００　２０ｇ",
+        "price": "¥1,242",
+        "url": "https://www.hamasashoten.com/SHOP/114110/list.html"
+      },
+      {
+        "name": "抹茶No.５０　２０ｇ",
+        "price": "¥702",
+        "url": "https://www.hamasashoten.com/SHOP/114110/list.html"
+      }
+    ],
+    "shopFrom": "hamasashoten.com",
+    "about": "茶工場 浜佐商店 sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://hamasashoten.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "hamasashoten.com product page",
+        "url": "https://www.hamasashoten.com/SHOP/114110/list.html"
+      }
+    ]
+  },
+  "cafb88b610": {
+    "shop": [
+      {
+        "name": "料理用みやざき有機抹茶 50ｇ",
+        "price": "¥1,296",
+        "url": "https://sonodachaho.com/"
+      },
+      {
+        "name": "みやざき有機抹茶「ひなた」(お薄用20g)",
+        "price": "¥2,160",
+        "url": "https://sonodachaho.com/"
+      }
+    ],
+    "shopFrom": "sonodachaho.com",
+    "about": "緑茶畑 sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sonodachaho.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sonodachaho.com product page",
+        "url": "https://sonodachaho.com/"
+      }
+    ]
+  },
+  "e5e806b9e9": {
+    "shop": [
+      {
+        "name": "P-2 抹茶(宇治) 30g @",
+        "price": "1,100円",
+        "url": "https://saikouen.jp/products/other_products/"
+      }
+    ],
+    "shopFrom": "saikouen.jp",
+    "about": "(有)茶圃 斉光園 sells matcha to take home; the list below is from its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://saikouen.jp/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "saikouen.jp product page",
+        "url": "https://saikouen.jp/products/other_products/"
       }
     ]
   }
