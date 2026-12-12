@@ -264,6 +264,54 @@
         "price": "$45",
         "url": "https://northeastteahouse.com/products/somada-okumidori-20g-tin"
       }
+    ],
+    "about": "Northeast Tea House is a Minneapolis tea house that mills its own matcha and serves loose-leaf teas in the gongfu style, by the pot or to take home.",
+    "matcha": "Its tea menu lists house-milled matcha, hot or cold, and names a Jingshan Yabukita in a tin among its matcha choices.",
+    "menu": [
+      {
+        "name": "House-milled matcha (hot or cold)",
+        "price": "$6 single, $9 double"
+      },
+      {
+        "name": "Soba + Matcha (toasted buckwheat tea with house-milled matcha)",
+        "price": "$6 single, $9 double"
+      },
+      {
+        "name": "Three-year aged hojicha, gongfu",
+        "price": "$14",
+        "note": "Loose leaf; $14 an ounce."
+      },
+      {
+        "name": "Jingshan Yabukita matcha tin",
+        "price": "$30",
+        "note": "To take home."
+      }
+    ],
+    "facts": [
+      [
+        "House-milled",
+        "Matcha is milled on site"
+      ],
+      [
+        "Also",
+        "Runs tea classes and events, including matcha sessions"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Northeast Tea House website",
+        "url": "https://northeastteahouse.com/"
+      },
+      {
+        "label": "Tea menu",
+        "url": "https://northeastteahouse.com/pages/tea-menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Northeast Tea House tea menu",
+        "url": "https://northeastteahouse.com/pages/tea-menu"
+      }
     ]
   },
   "2bb00b374d": {
@@ -17204,6 +17252,610 @@
       {
         "label": "The Matcha Koh Chang home page",
         "url": "https://thematcha.asia/"
+      }
+    ]
+  },
+  "b83e628035": {
+    "about": "Maison Matcha is a Madrid matcha café group with its own ceremonial matcha and matcha kits to take home. It serves matcha and hojicha drinks, coffee and pastries.",
+    "matcha": "The menu calls its house drinks Maison and serves hojicha lattes alongside them. Two prices on a line are shown on the menu without saying what separates them. No farm or brand is named for the matcha.",
+    "menu": [
+      {
+        "name": "Maison Tea",
+        "price": "€4.50"
+      },
+      {
+        "name": "Maison Latte",
+        "price": "€4.00 / €4.30"
+      },
+      {
+        "name": "Iced Maison Latte",
+        "price": "€4.50 / €4.80"
+      },
+      {
+        "name": "Hot Maison Vanilla",
+        "price": "€5.50 / €5.80"
+      },
+      {
+        "name": "Iced Maison Violeta",
+        "price": "€7.70"
+      },
+      {
+        "name": "Iced Maison Vainilla",
+        "price": "€6.50 / €6.80"
+      },
+      {
+        "name": "Iced Maison Pink",
+        "price": "€6.50 / €6.80"
+      },
+      {
+        "name": "Iced Maison Mango",
+        "price": "€6.50 / €6.80"
+      },
+      {
+        "name": "Maison Cloud",
+        "price": "€6.70"
+      },
+      {
+        "name": "Hojicha Latte",
+        "price": "€3.70 / €4.00"
+      },
+      {
+        "name": "Iced Hojicha Latte",
+        "price": "€4.20 / €4.50"
+      },
+      {
+        "name": "Maison Boom Matcha",
+        "price": "€4.80",
+        "note": "Pastry."
+      },
+      {
+        "name": "Maison Boom Limón / Matcha",
+        "price": "€4.80",
+        "note": "Pastry."
+      },
+      {
+        "name": "Extra iced, or plant milk",
+        "price": "€0.50"
+      }
+    ],
+    "facts": [
+      [
+        "Address",
+        "Calle Montesquinza 33, Madrid"
+      ],
+      [
+        "Other locations listed",
+        "Calle de Covarrubias 13 in Madrid and Calle Victoria 6 in Málaga, as well as this one"
+      ],
+      [
+        "Take home",
+        "Sells ceremonial matcha and a ceremonial kit in its online shop"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Maison Matcha website",
+        "url": "https://maisonmatcha.es/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://maisonmatcha.es/pages/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Maison Matcha menu (image)",
+        "url": "https://maisonmatcha.es/pages/menu"
+      }
+    ]
+  },
+  "813d08c857": {
+    "about": "Maison Matcha is a Madrid matcha café group with its own ceremonial matcha and matcha kits to take home. It serves matcha and hojicha drinks, coffee and pastries.",
+    "matcha": "The menu calls its house drinks Maison and serves hojicha lattes alongside them. Two prices on a line are shown on the menu without saying what separates them. No farm or brand is named for the matcha.",
+    "menu": [
+      {
+        "name": "Maison Tea",
+        "price": "€4.50"
+      },
+      {
+        "name": "Maison Latte",
+        "price": "€4.00 / €4.30"
+      },
+      {
+        "name": "Iced Maison Latte",
+        "price": "€4.50 / €4.80"
+      },
+      {
+        "name": "Hot Maison Vanilla",
+        "price": "€5.50 / €5.80"
+      },
+      {
+        "name": "Iced Maison Violeta",
+        "price": "€7.70"
+      },
+      {
+        "name": "Iced Maison Vainilla",
+        "price": "€6.50 / €6.80"
+      },
+      {
+        "name": "Iced Maison Pink",
+        "price": "€6.50 / €6.80"
+      },
+      {
+        "name": "Iced Maison Mango",
+        "price": "€6.50 / €6.80"
+      },
+      {
+        "name": "Maison Cloud",
+        "price": "€6.70"
+      },
+      {
+        "name": "Hojicha Latte",
+        "price": "€3.70 / €4.00"
+      },
+      {
+        "name": "Iced Hojicha Latte",
+        "price": "€4.20 / €4.50"
+      },
+      {
+        "name": "Maison Boom Matcha",
+        "price": "€4.80",
+        "note": "Pastry."
+      },
+      {
+        "name": "Maison Boom Limón / Matcha",
+        "price": "€4.80",
+        "note": "Pastry."
+      },
+      {
+        "name": "Extra iced, or plant milk",
+        "price": "€0.50"
+      }
+    ],
+    "facts": [
+      [
+        "Address",
+        "Calle Don Ramón de la Cruz 29, Madrid"
+      ],
+      [
+        "Other locations listed",
+        "Calle de Covarrubias 13 in Madrid and Calle Victoria 6 in Málaga, as well as this one"
+      ],
+      [
+        "Take home",
+        "Sells ceremonial matcha and a ceremonial kit in its online shop"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Maison Matcha website",
+        "url": "https://maisonmatcha.es/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://maisonmatcha.es/pages/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Maison Matcha menu (image)",
+        "url": "https://maisonmatcha.es/pages/menu"
+      }
+    ]
+  },
+  "c797f52de1": {
+    "about": "SORAMI is a matcha tea room in the Urban department store on Hlavná in central Košice. It whisks every drink by hand in front of you and serves usucha, matcha lattes and hojicha.",
+    "matcha": "SORAMI says it uses spring-harvest, stone-ground matcha from Nishio, Uji or Shizuoka. It offers a single-cultivar Okumidori, a single-cultivar Uji Hikari, a cultivar blend and roasted hojicha, 3 g in each latte.",
+    "menu": [
+      {
+        "name": "Latte: Sorami Signature (single-cultivar Okumidori)",
+        "price": "€5.00",
+        "note": "250 ml, hot, cold or iced."
+      },
+      {
+        "name": "Latte: Standard Matcha (cultivar blend)",
+        "price": "€4.40"
+      },
+      {
+        "name": "Latte: Uji Hikari (single cultivar)",
+        "price": "€5.90"
+      },
+      {
+        "name": "Latte: Hojicha",
+        "price": "€3.00"
+      },
+      {
+        "name": "Usucha: Sorami Signature (Okumidori)",
+        "price": "€3.50",
+        "note": "2 g matcha whisked with water, 100 ml."
+      },
+      {
+        "name": "Usucha: Standard Matcha",
+        "price": "€3.00"
+      },
+      {
+        "name": "Usucha: Uji Hikari",
+        "price": "€4.50"
+      },
+      {
+        "name": "Matcha Banana Bread latte",
+        "price": "€5.50",
+        "note": "Spring special."
+      },
+      {
+        "name": "Matcha Garden latte (strawberry and lavender)",
+        "price": "€5.50",
+        "note": "Spring special."
+      },
+      {
+        "name": "Pink Matcha (rose)",
+        "price": "€5.00",
+        "note": "Spring special."
+      },
+      {
+        "name": "Coconut Hojicha with kinako",
+        "price": "€4.80",
+        "note": "Spring special."
+      },
+      {
+        "name": "Matcha Tonic",
+        "price": "€3.30 / €3.80",
+        "note": "Add yuzu €0.50."
+      }
+    ],
+    "hours": [
+      "Tue to Fri: 9:30am to 5:30pm",
+      "Sat: 10am to 5pm",
+      "Closed Sunday and Monday"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "OD Urban, Hlavná 111, Košice"
+      ],
+      [
+        "Milk",
+        "Oat, soy and coconut milk at no extra charge; you choose the sweetness from 0 to 100%"
+      ]
+    ],
+    "links": [
+      {
+        "label": "SORAMI website",
+        "url": "https://cajovna.sorami.sk/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://cajovna.sorami.sk/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "SORAMI menu page",
+        "url": "https://cajovna.sorami.sk/menu"
+      }
+    ]
+  },
+  "71ea9084d5": {
+    "about": "Organic Matcha Cafe Nagomi is a matcha café in Shizuoka's Ikazuchi Yokocho oden alley. It began in 2020 as a student-run matcha trailer and moved to its present shop in July 2023. You choose how strong your latte is, from Lv.1 to Lv.Ex.",
+    "matcha": "The café says every matcha item on its menu uses organic matcha bought from Matcha Organic Japan Co., Ltd. It champions matcha from the Shizuoka tea region.",
+    "menu": [
+      {
+        "name": "Matcha latte Lv.1",
+        "price": "¥800",
+        "note": "Organic; iced or hot."
+      },
+      {
+        "name": "Matcha latte Lv.2",
+        "price": "¥900",
+        "note": "Stronger."
+      },
+      {
+        "name": "Matcha latte Lv.3",
+        "price": "¥1,000",
+        "note": "Stronger still."
+      },
+      {
+        "name": "Matcha latte Lv.Ex",
+        "price": "¥1,300",
+        "note": "The strongest."
+      },
+      {
+        "name": "Matcha strawberry latte",
+        "price": "¥850"
+      },
+      {
+        "name": "Matcha lemon soda",
+        "price": "¥850",
+        "note": "Iced."
+      },
+      {
+        "name": "Matcha banana smoothie",
+        "price": "¥950"
+      },
+      {
+        "name": "Matcha vanilla frozen shake",
+        "price": "¥950"
+      },
+      {
+        "name": "The Matcha",
+        "price": "¥700",
+        "note": "Plain matcha, warm."
+      },
+      {
+        "name": "Fluffy matcha latte",
+        "price": "¥900",
+        "note": "Iced."
+      },
+      {
+        "name": "Fluffy matcha strawberry latte",
+        "price": "¥950"
+      },
+      {
+        "name": "Sekai-ichi premier matcha latte",
+        "price": "¥1,500"
+      },
+      {
+        "name": "Hojicha latte",
+        "price": "¥750"
+      },
+      {
+        "name": "Matcha affogato",
+        "price": "¥800"
+      },
+      {
+        "name": "Matcha terrine chocolat",
+        "price": "¥900",
+        "note": "¥700 to take out."
+      },
+      {
+        "name": "Matcha Basque cheesecake",
+        "price": "¥850"
+      },
+      {
+        "name": "Matcha affogato pudding",
+        "price": "¥950"
+      },
+      {
+        "name": "Matcha lemon sour (alcoholic)",
+        "price": "¥850"
+      }
+    ],
+    "hours": [
+      "Daily: 10am to midnight"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "Ikazuchi Yokocho Oden-gai No. 10, 14-6 Shichikencho, Aoi-ku, Shizuoka"
+      ],
+      [
+        "Phone",
+        "054-397-2800"
+      ],
+      [
+        "Matcha strength",
+        "Latte strength chosen from Lv.1 to Lv.Ex"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Nagomi website",
+        "url": "https://nagomi-matchacafe.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://nagomi-matchacafe.com/pages/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nagomi menu page",
+        "url": "https://nagomi-matchacafe.com/pages/menu"
+      },
+      {
+        "label": "Nagomi About page",
+        "url": "https://nagomi-matchacafe.com/pages/about"
+      }
+    ]
+  },
+  "1042437499": {
+    "about": "Matcha Garden is a matcha-only café on the second floor of the Todoroki Building in central Matsumoto. Guests can whisk their own matcha at the table, with staff showing first-timers how, and it also rents kimono for a walk around the castle town.",
+    "matcha": "The café says every item on its menu uses plenty of matcha. The site does not name the farm, brand or region its matcha comes from, and it publishes no prices.",
+    "menu": [
+      {
+        "name": "Matcha drinks",
+        "note": "Hot or cold."
+      },
+      {
+        "name": "Hojicha drinks",
+        "note": "Hot or cold."
+      },
+      {
+        "name": "Matcha set",
+        "note": "Matcha and a Japanese sweet, in a bowl you choose."
+      },
+      {
+        "name": "Whisk-your-own matcha set",
+        "note": "Hot; with a Japanese sweet."
+      },
+      {
+        "name": "Matcha fondue"
+      },
+      {
+        "name": "Matcha parfait"
+      },
+      {
+        "name": "Matcha affogato"
+      },
+      {
+        "name": "Fresh matcha warabi mochi"
+      },
+      {
+        "name": "Matcha zenzai"
+      },
+      {
+        "name": "Matcha shaved ice"
+      },
+      {
+        "name": "Matcha-zuke, udon, toast and granola",
+        "note": "Meals."
+      }
+    ],
+    "hours": [
+      "11am to 6pm, last order 5:30pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "Todoroki Building West 2F, 2-3-20 Chuo, Matsumoto, Nagano"
+      ],
+      [
+        "Phone",
+        "0263-31-0301"
+      ],
+      [
+        "Kimono",
+        "Rental available alongside the café"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Matcha Garden website",
+        "url": "https://matchagdn.com/"
+      },
+      {
+        "label": "Café page",
+        "url": "https://matchagdn.com/cafe/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Matcha Garden café page",
+        "url": "https://matchagdn.com/cafe/"
+      }
+    ]
+  },
+  "fda83b6cb7": {
+    "about": "Ocha no Ootomi is a Sendai tea shop with a Japanese-style café, seven minutes' walk from Oroshimachi subway station. It serves matcha drinks, matcha soft serve and light lunches, and lets you taste every tea it sells.",
+    "matcha": "Its matcha soft serve is mixed in the shop each day using twice the usual amount of matcha from Asahina in Shizuoka, an area known for gyokuro.",
+    "menu": [
+      {
+        "name": "Matcha, hot or iced",
+        "price": "¥280"
+      },
+      {
+        "name": "Matcha float",
+        "price": "¥380"
+      },
+      {
+        "name": "Soft serve: matcha, vanilla or mixed",
+        "price": "¥220",
+        "note": "Cup or waffle cone."
+      },
+      {
+        "name": "Mini soft serve",
+        "price": "¥110",
+        "note": "Toppings ¥80 each."
+      },
+      {
+        "name": "Zunda shake",
+        "price": "¥300"
+      },
+      {
+        "name": "Shiratama zenzai",
+        "price": "¥440"
+      }
+    ],
+    "hours": [
+      "9:30am to 5:45pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "3-4-10 Haginomachi, Miyagino-ku, Sendai"
+      ],
+      [
+        "Phone",
+        "022-200-7005"
+      ],
+      [
+        "Lunch",
+        "Soba or udon sets on weekdays only"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Ootomi website",
+        "url": "https://tea-ootomi.com/"
+      },
+      {
+        "label": "Drink menu",
+        "url": "https://tea-ootomi.com/drink/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Drink menu",
+        "url": "https://tea-ootomi.com/drink/"
+      },
+      {
+        "label": "Food and sweets menu",
+        "url": "https://tea-ootomi.com/menu/"
+      }
+    ]
+  },
+  "95186a583f": {
+    "about": "Ise Matcha Cafe is the café stand beside the Ise Matcha factory in Suzuka, Mie, about five minutes from the Suzuka interchange. It opened in March 2019 so that local people could taste the matcha grown and milled there.",
+    "matcha": "The company grows its own tea plants, dries the leaf into tencha in an all-brick furnace and mills it into Ise matcha, which the café serves.",
+    "menu": [
+      {
+        "name": "Ise matcha soft serve",
+        "note": "Named by the café as its most popular item."
+      },
+      {
+        "name": "Ise matcha latte",
+        "note": "Also as a double."
+      },
+      {
+        "name": "Hojicha latte"
+      },
+      {
+        "name": "Ise matcha frappé"
+      },
+      {
+        "name": "Seasonal drinks and parfaits",
+        "note": "Such as a sakura matcha latte or a white peach matcha parfait."
+      }
+    ],
+    "hours": [
+      "10am or 1pm to 5pm (see the calendar on its site)",
+      "Closed Thursdays"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "914 Nagasawa-cho, Suzuka, Mie"
+      ],
+      [
+        "Full menu",
+        "Posted as two files on the café page, with drinks on the first and matcha sets on the second"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Café page and calendar",
+        "url": "https://isematcha.co.jp/cafe/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ise Matcha Cafe page",
+        "url": "https://isematcha.co.jp/cafe/"
       }
     ]
   }

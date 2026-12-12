@@ -2994,6 +2994,16 @@
    },
    "why": "Matchasome's own café page names its Torstraße 68 café; verified 2026-12-11.",
    "at": "2026-12-11"
+  },
+  "71ea9084d5": {
+   "set": {
+    "address": "葵区七間町14-6 いかずち横丁おでん街10号",
+    "zip": "420-0035",
+    "lat": 34.97205,
+    "lng": 138.38049
+   },
+   "why": "The café's About page gives its current shop as 七間町14-6 (moved July 2023); checked 2026-12-12.",
+   "at": "2026-12-12"
   }
  }
 }

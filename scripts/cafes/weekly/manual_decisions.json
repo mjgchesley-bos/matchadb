@@ -27008,9 +27008,9 @@
 "at": "2026-11-12"
 },
 "fsq590aee5": {
-"d": "KEEP",
-"r": "name-only web check: MATCHA GARDEN, Matsumoto: own site, matcha specialty cafe, open daily",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "duplicate of Matcha Garden (1042437499): same café at 中央2-3-20, Matsumoto (2026-12-12)",
+"at": "2026-12-12"
 },
 "fsq6a805ed": {
 "d": "KEEP",

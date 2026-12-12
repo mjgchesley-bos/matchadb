@@ -1548,5 +1548,16 @@
     "96cb167cc5"
    ]
   }
+ ],
+ "nagomi-matchacafe.com": [
+  {
+   "brand": "Matcha Organic Japan",
+   "quote": "当店の抹茶メニューはすべて、『Matcha Organic Japan株式会社』さんから仕入れたオーガニックの抹茶を使っています。",
+   "page": "https://nagomi-matchacafe.com/pages/about",
+   "product": null,
+   "cafes": [
+    "71ea9084d5"
+   ]
+  }
  ]
 }
