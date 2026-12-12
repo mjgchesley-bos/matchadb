@@ -6550,5 +6550,164 @@
       }
     ],
     "verified": "2026-12-11"
+  },
+  {
+    "slug": "the-matcha-tokyo",
+    "name": "The Matcha Tokyo",
+    "website": "https://the-matcha.tokyo",
+    "url": "https://the-matcha.tokyo/pages/wholesale",
+    "brands": [
+      "The Matcha Tokyo"
+    ],
+    "tags": [
+      "cafe"
+    ],
+    "how": [
+      "form"
+    ],
+    "summary": "Tokyo organic matcha brand that sells matcha powder, Japanese tea and matcha sweets wholesale.",
+    "facts": [
+      "Offers four certified-organic matchas to wholesale buyers: Japan Premium (a Kagoshima and Uji blend), Tokyo Rich (a bitter, strong matcha it suggests for café lattes), Goko (hand-picked Uji) and a Latte Blend",
+      "Minimum order varies by product; some start at 20 units, and larger commercial packs exist",
+      "Says it can export, shipping by courier such as FedEx",
+      "Enquiries go through its contact form"
+    ],
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://the-matcha.tokyo/pages/wholesale"
+      }
+    ],
+    "verified": "2026-12-11"
+  },
+  {
+    "slug": "the-matcha-lab-uk",
+    "name": "The Matcha Lab (London)",
+    "website": "https://thematchalab.co.uk",
+    "url": "https://thematchalab.co.uk/b-to-b-wholesale",
+    "brands": [],
+    "tags": [
+      "cafe"
+    ],
+    "how": [
+      "form"
+    ],
+    "summary": "London matcha bar that supplies cafés and shops with matcha powder and ready-to-drink matcha latte cans.",
+    "facts": [
+      "Sells 1 kg bags of its matcha powder, which it says is the same matcha it pours in its own shops",
+      "Also makes chilled cans of Matcha Original and Matcha Oat Latte for retailers, gyms and offices, with a minimum order of 20 cans",
+      "Orders by email to the address on its wholesale page"
+    ],
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://thematchalab.co.uk/b-to-b-wholesale"
+      }
+    ],
+    "verified": "2026-12-11"
+  },
+  {
+    "slug": "the-matcha-house-europe",
+    "name": "The Matcha House Europe",
+    "website": "https://thematchahouse.com",
+    "url": "https://thematchahouse.com/en/content/18-wholesale",
+    "brands": [],
+    "tags": [
+      "cafe"
+    ],
+    "how": [
+      "form"
+    ],
+    "summary": "Spain-based organic matcha company that supplies shops and retailers across Europe.",
+    "facts": [
+      "Runs a Point-of-sale Program for shops selling fine tea or Japanese ingredients",
+      "Says it has been organic certified since 2015 and works with the Japanese factory Aoi Seicha",
+      "Dispatches most orders the same day, delivering in Spain within 24 hours and to other European countries in 2 to 5 days",
+      "Wholesale range includes Teatime Matcha, Practice Matcha, Sweet Matcha and Koi Genmaicha, with family packs"
+    ],
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://thematchahouse.com/en/content/18-wholesale"
+      }
+    ],
+    "verified": "2026-12-11"
+  },
+  {
+    "slug": "kukai-matcha-studio",
+    "name": "Kūkai Matcha Studio",
+    "website": "https://kukai.studio",
+    "url": "https://kukai.studio/pages/wholesale-inquiry",
+    "brands": [],
+    "tags": [
+      "cafe"
+    ],
+    "how": [
+      "form"
+    ],
+    "summary": "Matcha studio and teahouse selling four matchas and a hojicha, with a wholesale enquiry form.",
+    "facts": [
+      "Has a Wholesale Inquiry page on its site",
+      "Its shop lists Renshū, Satori and Tanoshi matcha and a hojicha, with refills and subscriptions"
+    ],
+    "sources": [
+      {
+        "label": "Wholesale enquiry page",
+        "url": "https://kukai.studio/pages/wholesale-inquiry"
+      }
+    ],
+    "verified": "2026-12-11"
+  },
+  {
+    "slug": "chotto-matcha",
+    "name": "Chotto Matcha",
+    "website": "https://chottomatcha.net",
+    "url": "https://chottomatcha.net/pages/wholesale",
+    "brands": [
+      "Chotto Matcha"
+    ],
+    "tags": [
+      "cafe"
+    ],
+    "how": [
+      "form"
+    ],
+    "summary": "Tokyo matcha brand that welcomes cafés, restaurants, hotels and retailers as wholesale partners.",
+    "facts": [
+      "Applications go through a form: business name, country and city, opening status, intended use and estimated monthly volume",
+      "Pricing, minimum order quantities and shipping are confirmed after review",
+      "Email contact is listed on its wholesale page"
+    ],
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://chottomatcha.net/pages/wholesale"
+      }
+    ],
+    "verified": "2026-12-11"
+  },
+  {
+    "slug": "infuse-tea-company",
+    "name": "Infuse Tea Company",
+    "website": "https://infusetea.com.au",
+    "url": "https://infusetea.com.au/pages/wholesale-registration-form",
+    "brands": [],
+    "tags": [
+      "cafe"
+    ],
+    "how": [
+      "form"
+    ],
+    "summary": "Perth tea company with a wholesale account application for businesses.",
+    "facts": [
+      "Wholesale accounts are applied for through a registration form that asks for an ABN, VAT or tax ID"
+    ],
+    "sources": [
+      {
+        "label": "Wholesale registration form",
+        "url": "https://infusetea.com.au/pages/wholesale-registration-form"
+      }
+    ],
+    "verified": "2026-12-11"
   }
 ]

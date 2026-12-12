@@ -16614,5 +16614,597 @@
         "url": "https://matchado.co.uk/pages/wholesale"
       }
     ]
+  },
+  "0b610ed754": {
+    "about": "Moko's Matcha Milano is a matcha café and shop in Milan that serves ceremonial-grade matcha as plain tea, as koicha and in lattes, with handmade matcha sweets and matcha gelato made in its own workshop.",
+    "matcha": "The café serves ceremonial-grade matcha in four named levels: base, upper select, premium, superfine and top. Each level is offered as usucha (thin tea) and koicha (thick tea), and the price climbs with the level. Its menu does not name the farm or brand.",
+    "menu": [
+      {
+        "name": "Matcha base, hot",
+        "price": "€3.80",
+        "note": "A cup of hot ceremonial matcha."
+      },
+      {
+        "name": "Matcha base, cold",
+        "price": "€5.00",
+        "note": "A larger cup with more matcha, because cold dulls the taste."
+      },
+      {
+        "name": "Matcha base, double",
+        "price": "€7.20",
+        "note": "A double portion of matcha in one cup."
+      },
+      {
+        "name": "Matcha latte",
+        "price": "€6.70",
+        "note": "Matcha with Calabrian almond milk from the Pollino National Park. €6.00 with rice or soy milk."
+      },
+      {
+        "name": "Matcha upper select, usucha",
+        "price": "€8.85"
+      },
+      {
+        "name": "Matcha upper select, koicha",
+        "price": "€11.18"
+      },
+      {
+        "name": "Matcha premium, usucha",
+        "price": "€10.26"
+      },
+      {
+        "name": "Matcha premium, koicha",
+        "price": "€21.60"
+      },
+      {
+        "name": "Matcha superfine, usucha",
+        "price": "€17.06"
+      },
+      {
+        "name": "Matcha superfine, koicha",
+        "price": "€27.86"
+      },
+      {
+        "name": "Matcha top, usucha",
+        "price": "€28.94"
+      },
+      {
+        "name": "Matcha top, koicha",
+        "price": "€46.22"
+      },
+      {
+        "name": "Matcha gelato",
+        "price": "€5.60 small, €8.00 large",
+        "note": "Also a vegan version at €6.60 and €8.50."
+      },
+      {
+        "name": "Matcha mille crêpes",
+        "price": "€15.50",
+        "note": "One slice."
+      },
+      {
+        "name": "Matcha cheesecake",
+        "price": "€8.60",
+        "note": "One slice."
+      },
+      {
+        "name": "Matcha muffin",
+        "price": "€5.00"
+      },
+      {
+        "name": "Matcha cookie",
+        "price": "€2.50"
+      },
+      {
+        "name": "Beyond Salt mochi",
+        "price": "€5.80 to €10.00",
+        "note": "Vegan and gluten-free, filled with red beans, green beans, strawberry, peanut, pistachio or hazelnut."
+      }
+    ],
+    "hours": [
+      "Mon to Sun: 8am to 8pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "Via della Moscova 7, 20121 Milan"
+      ],
+      [
+        "Phone",
+        "+39 02 3599 4159"
+      ],
+      [
+        "Also",
+        "Sells matcha to take home, tea tools, and delivers its matcha gelato across Milan in a cold chain"
+      ],
+      [
+        "Matcha levels",
+        "Four named ceremonial levels served as usucha or koicha"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Moko's Matcha Milano website",
+        "url": "http://mokosmatcha.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "http://mokosmatcha.com/menu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Moko's menu page",
+        "url": "http://mokosmatcha.com/menu/"
+      },
+      {
+        "label": "Moko's home page",
+        "url": "http://mokosmatcha.com/"
+      }
+    ]
+  },
+  "fsq4d85aad": {
+    "about": "Fukuda Chaya is a tea house inside Okayama Korakuen garden. It serves whisked matcha and stone-ground matcha lattes with a sweet, plus parfaits, anmitsu and, in summer, shaved ice.",
+    "matcha": "The whisked matcha on its menu is a Tsujirien packed matcha called Fuku no Shiro, served with a sweet. Its matcha and roasted-tea lattes are described as stone-ground (石臼引き).",
+    "menu": [
+      {
+        "name": "Matcha, with a sweet (Fuku no Shiro by Tsujirien)",
+        "price": "¥1,485 incl. tax"
+      },
+      {
+        "name": "Stone-ground matcha latte",
+        "price": "¥1,430 incl. tax",
+        "note": "Winter hot; summer cold. With a sweet, or on its own at the same price listed."
+      },
+      {
+        "name": "Stone-ground hojicha latte",
+        "price": "¥1,430 incl. tax",
+        "note": "Winter hot; summer cold. With a sweet, or on its own at the same price listed."
+      },
+      {
+        "name": "Soy milk and kinako latte",
+        "price": "¥1,430 incl. tax",
+        "note": "With a sweet, or on its own at the same price listed."
+      },
+      {
+        "name": "Matcha parfait",
+        "price": "¥1,925 incl. tax",
+        "note": "With roasted bancha. Not sold during the shaved-ice season."
+      },
+      {
+        "name": "Matcha anmitsu",
+        "price": "¥1,815 incl. tax",
+        "note": "With roasted bancha."
+      },
+      {
+        "name": "Matcha shaved ice with sweet red beans",
+        "price": "¥1,925 incl. tax",
+        "note": "Summer only."
+      }
+    ],
+    "hours": [
+      "Daily: 11am to 4pm (hours can change on Korakuen event days)",
+      "Closed on irregular days"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "1-5 Korakuen, Kita-ku, Okayama (inside Okayama Korakuen)"
+      ],
+      [
+        "Phone",
+        "086-272-2670"
+      ],
+      [
+        "Prices",
+        "Menu prices are shown with and without tax; the tax-included price is listed here"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Fukuda Chaya menu",
+        "url": "https://fukuda-chaya.jp/menu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fukuda Chaya menu page",
+        "url": "https://fukuda-chaya.jp/menu/"
+      }
+    ]
+  },
+  "fsq5ca4080": {
+    "about": "Fukucha is a tea café run by the Kyoto tea maker Fukujuen. It serves Uji matcha lattes, whisked matcha, hojicha, herbal blends and tea-pairing dessert sets, and sells its own Fukucha teas to take home at its Kyoto Station shop.",
+    "matcha": "Its lattes are made with Uji matcha, and it sells two Fukucha matchas to take home: Fukucha Okoicha (rich) and Fukucha Ousu (thin). The menu names Uji as the origin but no farm.",
+    "menu": [
+      {
+        "name": "Uji matcha latte (hot or iced)",
+        "price": "¥605 incl. tax",
+        "note": "Takeaway available."
+      },
+      {
+        "name": "Hojicha latte (hot or iced)",
+        "price": "¥605 incl. tax",
+        "note": "Takeaway available."
+      },
+      {
+        "name": "Ousu matcha, with a sweet",
+        "price": "¥880 incl. tax"
+      },
+      {
+        "name": "Hojicha, with a sweet",
+        "price": "¥550 incl. tax"
+      },
+      {
+        "name": "Karigane genmaicha, with a sweet",
+        "price": "¥550 incl. tax"
+      },
+      {
+        "name": "Cold-brew sencha, with a sweet",
+        "price": "¥660 incl. tax"
+      },
+      {
+        "name": "Uji matcha tiramisu",
+        "price": "¥715 incl. tax"
+      },
+      {
+        "name": "Traditional tea pairing set",
+        "price": "¥1,925 incl. tax",
+        "note": "Uji matcha with chocolate orange, sencha with yuzu cream monaka, and more. Available 10am to 6pm only."
+      },
+      {
+        "name": "Matcha or Japanese black tea soft serve",
+        "price": "¥605 incl. tax",
+        "note": "Summer only."
+      }
+    ],
+    "facts": [
+      [
+        "Address",
+        "901 Higashishiokoji-cho, Shimogyo-ku, Kyoto (Kyoto Station)"
+      ],
+      [
+        "Take home",
+        "Fukucha Okoicha matcha 20 g ¥2,484 and Ousu matcha 20 g ¥1,404, at the Kyoto Station shop only (tax included)"
+      ],
+      [
+        "Maker",
+        "Run by Fukujuen, the Kyoto tea company"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Fukucha menu",
+        "url": "https://fukucha-fukujuen.com/menu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fukucha menu page",
+        "url": "https://fukucha-fukujuen.com/menu/"
+      }
+    ]
+  },
+  "665275fe5c": {
+    "about": "Fujiya Chaho is an Uji tea shop near Kiyomizu-dera in Kyoto with a small café counter. It is known for matcha soft serve dusted with extra matcha powder, and serves whisked matcha with a seasonal sweet.",
+    "matcha": "The shop says its soft serve uses its own blended premium matcha, with matcha powder sprinkled generously on top. It names no farm or cultivar.",
+    "menu": [
+      {
+        "name": "Super-rich matcha soft serve",
+        "price": "¥600"
+      },
+      {
+        "name": "Rich matcha soft serve",
+        "price": "¥400"
+      },
+      {
+        "name": "Hojicha soft serve",
+        "price": "¥400"
+      },
+      {
+        "name": "Shincha soft serve",
+        "price": "¥500"
+      },
+      {
+        "name": "Uji gyokuro soft serve",
+        "price": "¥500"
+      },
+      {
+        "name": "Soy milk rich matcha soft serve",
+        "price": "¥500"
+      },
+      {
+        "name": "Rich matcha tiramisu",
+        "price": "¥800"
+      },
+      {
+        "name": "Green tea float",
+        "price": "¥700"
+      },
+      {
+        "name": "Matcha cappuccino float",
+        "price": "¥800"
+      },
+      {
+        "name": "Takeaway matcha (hot or cold)",
+        "price": "¥500"
+      },
+      {
+        "name": "Whisked matcha with a seasonal sweet: Karaku",
+        "price": "¥700"
+      },
+      {
+        "name": "Whisked matcha with a seasonal sweet: Suiryu",
+        "price": "¥1,000"
+      },
+      {
+        "name": "Whisked matcha with a seasonal sweet: Shiho",
+        "price": "¥1,500"
+      },
+      {
+        "name": "Whisked matcha with a seasonal sweet: Kaju",
+        "price": "¥2,000"
+      }
+    ],
+    "hours": [
+      "Daily: 9am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "2-211 Kiyomizu, Higashiyama-ku, Kyoto"
+      ],
+      [
+        "Phone",
+        "075-541-4417"
+      ],
+      [
+        "Also",
+        "Sells Uji matcha and teas in the shop and online"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Fujiya Chaho cafe menu",
+        "url": "http://fujiya-chaho.jp/cafemenu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Fujiya Chaho cafe menu",
+        "url": "http://fujiya-chaho.jp/cafemenu/"
+      }
+    ]
+  },
+  "cc6e218f3e": {
+    "about": "Charin is a tea room in Kamakura that serves whisked matcha and tea by the cup, and says it adjusts the water amount, temperature and steeping time to suit each tea leaf.",
+    "matcha": "Its list starts with whisked matcha in three levels (organic, Gokujo and Betsujo), then a single-cultivar Gokou tea, a stem-tea blend and two hojicha. It does not name the farm.",
+    "menu": [
+      {
+        "name": "Organic matcha",
+        "price": "¥1,200"
+      },
+      {
+        "name": "Gokujo matcha",
+        "price": "¥1,100"
+      },
+      {
+        "name": "Betsujo matcha",
+        "price": "¥1,000"
+      },
+      {
+        "name": "Gokou (single-cultivar tea)",
+        "price": "¥1,000"
+      },
+      {
+        "name": "Karigane (stem tea blend)",
+        "price": "¥900"
+      },
+      {
+        "name": "Mujo hojicha",
+        "price": "¥800"
+      },
+      {
+        "name": "Mujo Betsugi Karigane hojicha",
+        "price": "¥1,200"
+      }
+    ],
+    "hours": [
+      "Thu to Tue: 11am to 6pm",
+      "Closed Wednesdays"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "1-6-28 Yukinoshita, Kamakura"
+      ],
+      [
+        "Phone",
+        "0467-38-7710"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Charin Kamakura website",
+        "url": "http://charin-kamakura.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Charin Kamakura website",
+        "url": "http://charin-kamakura.com/"
+      }
+    ]
+  },
+  "67b5604b28": {
+    "about": "Maruyo Chaya is a tea house in Omaezaki, Shizuoka, serving whisked matcha, matcha desserts, parfaits and cakes alongside tea-leaf dishes such as ochazuke-style soba and a tea-leaf hamburger steak.",
+    "matcha": "The menu is built around matcha and hojicha, from whisked matcha to an affogato, parfaits and a frappé. It does not state a farm or cultivar for the matcha.",
+    "menu": [
+      {
+        "name": "Matcha (whisked)",
+        "price": "¥500 incl. tax"
+      },
+      {
+        "name": "Matcha with skewered dango set",
+        "price": "¥650 incl. tax"
+      },
+      {
+        "name": "Matcha affogato",
+        "price": "¥680 incl. tax"
+      },
+      {
+        "name": "Matcha oshiruko",
+        "price": "¥850 incl. tax"
+      },
+      {
+        "name": "Hojicha crème brûlée",
+        "price": "¥800 incl. tax"
+      },
+      {
+        "name": "Hojicha frappé (iced)",
+        "price": "¥600 incl. tax"
+      },
+      {
+        "name": "Hojicha parfait",
+        "price": "¥1,300 incl. tax"
+      },
+      {
+        "name": "Parfait of the day",
+        "price": "¥1,800 incl. tax"
+      },
+      {
+        "name": "Homemade cake set of the day",
+        "price": "¥880 incl. tax"
+      },
+      {
+        "name": "Homemade smoothie: kuromitsu kinako banana",
+        "price": "¥600 incl. tax"
+      },
+      {
+        "name": "Beef sukiyaki tea soba",
+        "price": "¥1,500 incl. tax"
+      }
+    ],
+    "hours": [
+      "Closed Wednesdays (open on public holidays)"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "1950-2 Kadoya, Omaezaki, Shizuoka"
+      ],
+      [
+        "Phone",
+        "0120-04-6089"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Maruyo Chaya website",
+        "url": "http://maruyo-chaya.com/"
+      },
+      {
+        "label": "Food menu",
+        "url": "http://maruyo-chaya.com/food"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Maruyo Chaya food menu",
+        "url": "http://maruyo-chaya.com/food"
+      }
+    ]
+  },
+  "c71c94327e": {
+    "about": "The Matcha Koh Chang is a matcha café on White Sand Beach, Koh Chang, in Thailand. It serves matcha and hojicha drinks and desserts, and runs guided matcha tastings led by its barista.",
+    "matcha": "Its shop page lists the cultivars of its matcha as Okumidori, Kanayamidori, Sayamakaori, Samidori and Yabukita. The menu does not say which goes into each drink.",
+    "menu": [
+      {
+        "name": "Pure matcha",
+        "price": "฿160"
+      },
+      {
+        "name": "Clear matcha",
+        "price": "฿180"
+      },
+      {
+        "name": "Latte matcha",
+        "price": "฿190"
+      },
+      {
+        "name": "Pure hojicha",
+        "price": "฿160"
+      },
+      {
+        "name": "Clear hojicha",
+        "price": "฿180"
+      },
+      {
+        "name": "Latte hojicha",
+        "price": "฿190"
+      },
+      {
+        "name": "Coconut foam matcha",
+        "price": "฿320"
+      },
+      {
+        "name": "Chocolate matcha",
+        "price": "฿280"
+      },
+      {
+        "name": "Strawberry matcha",
+        "price": "฿280"
+      },
+      {
+        "name": "Orange matcha",
+        "price": "฿240"
+      },
+      {
+        "name": "Coconut matcha",
+        "price": "฿250"
+      },
+      {
+        "name": "Lychee matcha",
+        "price": "฿250"
+      },
+      {
+        "name": "Guava matcha",
+        "price": "฿250"
+      },
+      {
+        "name": "Tiramisu",
+        "price": "฿280"
+      }
+    ],
+    "facts": [
+      [
+        "Address",
+        "7/3 Moo 3, White Sand Beach (next to Sabai Bar), Koh Chang, Trat"
+      ],
+      [
+        "Tastings",
+        "Guided matcha tastings led by its barista"
+      ],
+      [
+        "Second site",
+        "A second Koh Chang address is listed on its site: 30/20 Moo 4, Klong Prao"
+      ]
+    ],
+    "links": [
+      {
+        "label": "The Matcha Koh Chang website",
+        "url": "https://thematcha.asia/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "The Matcha Koh Chang home page",
+        "url": "https://thematcha.asia/"
+      }
+    ]
   }
 }
