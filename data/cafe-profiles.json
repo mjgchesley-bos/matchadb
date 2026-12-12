@@ -23154,18 +23154,40 @@
     ]
   },
   "3d8e5cd9c3": {
-    "about": "Aura D’Or is a café in New York.",
+    "about": "Aura D’Or is a café in New York. Its website lists 3 matcha or hojicha items, including SIGNATURE ICED MATCHA, MATCHA LATTE, MATCHA LOAF CAKE.",
     "matcha": "From its website: “Our menu is crafted around signature European-style lattes, ceremonial-grade matcha teas, and a curated selection of baked delights inspired by classic patisseries across Europe.”",
+    "menu": [
+      {
+        "name": "SIGNATURE ICED MATCHA",
+        "price": "$10.66"
+      },
+      {
+        "name": "MATCHA LATTE",
+        "price": "$7.75"
+      },
+      {
+        "name": "MATCHA LOAF CAKE",
+        "price": "$4.68"
+      }
+    ],
     "links": [
       {
         "label": "Website",
         "url": "https://auradornyc.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://auradornyc.com/menu/"
       }
     ],
     "sources": [
       {
         "label": "auradornyc.com home page",
         "url": "https://auradorny.com/"
+      },
+      {
+        "label": "auradornyc.com/menu",
+        "url": "https://auradornyc.com/menu/"
       }
     ]
   },
@@ -25049,8 +25071,38 @@
     ]
   },
   "3f36048814": {
-    "about": "Blond & Brown is a café in Leidschendam. It sells matcha to take home through its own online shop. In its own words: “Pure Organic Ginger Juice: 98,5% biologische gember uit Peru, cold-pressed. Plus ceremonial matcha uit Japan en juicebars in Leidschendam, Leiden en Amsterdam”.",
+    "about": "Blond & Brown is a café in Leidschendam. Its website lists 7 matcha or hojicha items, including Clean Matcha, Matcha, Iced Matcha Latte. In its own words: “Pure Organic Ginger Juice: 98,5% biologische gember uit Peru, cold-pressed. Plus ceremonial matcha uit Japan en juicebars in Leidschendam, Leiden en Amsterdam”.",
     "matcha": "From its website: “Onze matcha komt uit Shizuoka, de grootste theeregio van Japan.” “Black Friday deal: 1+1 gratis op onze Ceremonial Matcha.”",
+    "menu": [
+      {
+        "name": "Clean Matcha",
+        "price": "€7,50"
+      },
+      {
+        "name": "Matcha",
+        "price": "€1,60"
+      },
+      {
+        "name": "Iced Matcha Latte",
+        "price": "€5,80"
+      },
+      {
+        "name": "Strawberry Iced Matcha",
+        "price": "€6,50"
+      },
+      {
+        "name": "Mango Iced Matcha",
+        "price": "€6,50"
+      },
+      {
+        "name": "Coconut Cloud Matcha",
+        "price": "€6,50"
+      },
+      {
+        "name": "Matcha Latte",
+        "price": "€5,80"
+      }
+    ],
     "shop": [
       {
         "name": "Organic Ceremonial Matcha 30 g",
@@ -25068,9 +25120,17 @@
       {
         "label": "Website",
         "url": "http://www.blondbrown.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://blondbrown.com/#menu"
       }
     ],
     "sources": [
+      {
+        "label": "blondbrown.com/#menu",
+        "url": "https://blondbrown.com/#menu"
+      },
       {
         "label": "blondbrown.com home page",
         "url": "https://blondbrown.com/"
@@ -26612,55 +26672,28 @@
     ]
   },
   "fda0666e5e": {
-    "about": "Boba Run is a bubble tea shop in Vancouver. Its website lists 12 matcha or hojicha items, including Hojicha, Matcha Latte, Dalgona Matcha.",
+    "about": "Boba Run is a bubble tea shop in Vancouver. Its website lists 7 matcha or hojicha items, including Matcha Latte, Black Sugar Matcha Latte, Strawberry Matcha Latte.",
     "menu": [
       {
-        "name": "Hojicha",
-        "price": "CA$0.00"
+        "name": "Matcha Latte"
       },
       {
-        "name": "Matcha Latte",
-        "price": "CA$0.00"
+        "name": "Black Sugar Matcha Latte"
       },
       {
-        "name": "Dalgona Matcha",
-        "price": "CA$0.00"
+        "name": "Strawberry Matcha Latte"
       },
       {
-        "name": "Red Bean Matcha",
-        "price": "CA$0.00"
+        "name": "Blueberry Matcha Latte"
       },
       {
-        "name": "Yu-ja Matcha Slush",
-        "price": "CA$0.00"
+        "name": "Pineapple Matcha Latte"
       },
       {
-        "name": "Black Sugar Matcha Latte",
-        "price": "CA$0.00"
+        "name": "Shot of Matcha"
       },
       {
-        "name": "Strawberry Matcha Latte",
-        "price": "CA$0.00"
-      },
-      {
-        "name": "Blueberry Matcha Latte",
-        "price": "CA$0.00"
-      },
-      {
-        "name": "Pineapple Matcha Latte",
-        "price": "CA$0.00"
-      },
-      {
-        "name": "Matcha",
-        "price": "CA$0.00"
-      },
-      {
-        "name": "Shot of Matcha",
-        "price": "CA$0.00"
-      },
-      {
-        "name": "Shot of Hojicha",
-        "price": "CA$0.00"
+        "name": "Shot of Hojicha"
       }
     ],
     "links": [
@@ -30852,8 +30885,34 @@
     ]
   },
   "33a424166e": {
-    "about": "CAJP Japanese Pancakes is a café in London. In its own words: “Find Japanese soufflé pancakes, breakfast and brunch in Victoria and Chiswick, and pancakes and matcha at Camden Market. Explore CAJP menus, hours and directions”.",
-    "matcha": "From its website: “Join us for Japanese brunch and matcha.”",
+    "about": "CAJP Japanese Pancakes is a café in London. Its website lists 6 matcha or hojicha items, including Kyoto Matcha, Mango Gold Matcha, Strawberry Garden Matcha. In its own words: “Find Japanese soufflé pancakes, breakfast and brunch in Victoria and Chiswick, and pancakes and matcha at Camden Market. Explore CAJP menus, hours and directions”.",
+    "matcha": "From its website: “Join us for Japanese brunch and matcha.” “Japanese soufflé pancakes, breakfast and iced matcha at our original café near Victoria Station.”",
+    "menu": [
+      {
+        "name": "Kyoto Matcha",
+        "price": "£14.50"
+      },
+      {
+        "name": "Mango Gold Matcha",
+        "price": "£8"
+      },
+      {
+        "name": "Strawberry Garden Matcha",
+        "price": "£8"
+      },
+      {
+        "name": "Ube Velvet Matcha",
+        "price": "£8"
+      },
+      {
+        "name": "Banana Cloud Matcha",
+        "price": "£8.50"
+      },
+      {
+        "name": "Choco Matcha-Misu",
+        "price": "£8.50"
+      }
+    ],
     "hours": [
       "Sun, Mon, Tue, Wed, Thu: 09:00 to 20:00",
       "Fri, Sat: 09:00 to 21:00"
@@ -30863,9 +30922,17 @@
       {
         "label": "Website",
         "url": "http://cajapanesepancakes.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://cajp.uk/menu"
       }
     ],
     "sources": [
+      {
+        "label": "cajapanesepancakes.com/menu",
+        "url": "https://cajp.uk/menu"
+      },
       {
         "label": "cajapanesepancakes.com home page",
         "url": "https://cajp.uk/"
@@ -32090,15 +32157,40 @@
     ]
   },
   "67eb12c38f": {
-    "about": "Chaki Chaki is a café in 伊豆市. In its own words: “茶気茶気は静岡県伊豆市の渓流沿いにある和カフェ。手作り和菓子とコーヒー、抹茶などを自然に囲まれた開放感ある空間でご堪能ください。川を眺められるウッドデッキのテラス席が人気です”.",
+    "about": "Chaki Chaki is a café in 伊豆市. Its website lists 5 matcha or hojicha items, including 本日の菓子とお抹茶, お抹茶, MACCHA GREEN TEA. In its own words: “茶気茶気は静岡県伊豆市の渓流沿いにある和カフェ。手作り和菓子とコーヒー、抹茶などを自然に囲まれた開放感ある空間でご堪能ください。川を眺められるウッドデッキのテラス席が人気です”.",
     "matcha": "From its website: “We use maccha grown here in Shizuoka, the top green tea producing region in Japan.” “We serve maccha green tea grown here in Shizuoka Prefecture.”",
+    "menu": [
+      {
+        "name": "本日の菓子とお抹茶"
+      },
+      {
+        "name": "お抹茶"
+      },
+      {
+        "name": "MACCHA GREEN TEA"
+      },
+      {
+        "name": "お抹茶の上に泡ミルクをのせました"
+      },
+      {
+        "name": "Maccha Green Tea with milk"
+      }
+    ],
     "links": [
       {
         "label": "Website",
         "url": "http://chakichaki.jp/"
+      },
+      {
+        "label": "Menu",
+        "url": "http://chakichaki.jp/#menu"
       }
     ],
     "sources": [
+      {
+        "label": "chakichaki.jp/#menu",
+        "url": "http://chakichaki.jp/#menu"
+      },
       {
         "label": "chakichaki.jp home page",
         "url": "http://chakichaki.jp/"
@@ -32324,6 +32416,10 @@
       {
         "label": "Website",
         "url": "https://chaso-moritaen.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://chaso-moritaen.com/product.html#drink"
       }
     ],
     "sources": [
@@ -32346,6 +32442,10 @@
       {
         "label": "Website",
         "url": "https://chaso-moritaen.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://chaso-moritaen.com/product.html#drink"
       }
     ],
     "sources": [
@@ -33698,37 +33798,37 @@
       {
         "name": "Miyabi Takumi Ceremonial Matcha (50g)",
         "url": "http://Chottomatcha.net/products/miyabi-takumi-matcha",
-        "price": "9000.00 JPY"
+        "price": "¥9,000"
       },
       {
         "name": "ASA Matcha Powder (50g)",
         "url": "http://Chottomatcha.net/products/asa-matcha-powder",
-        "price": "8000.00 JPY"
+        "price": "¥8,000"
       },
       {
         "name": "KURA Ceremonial Matcha (150g)",
         "url": "http://Chottomatcha.net/products/kura-matcha-150g",
-        "price": "16000.00 JPY"
+        "price": "¥16,000"
       },
       {
         "name": "Matcha Stick (15g)",
         "url": "http://Chottomatcha.net/products/matcha-stick-15g",
-        "price": "3600.00 JPY"
+        "price": "¥3,600"
       },
       {
         "name": "IKI Matcha Powder (50g)",
         "url": "http://Chottomatcha.net/products/iki-matcha-powder",
-        "price": "6000.00 JPY"
+        "price": "¥6,000"
       },
       {
         "name": "Chotto Hojicha Can (30g)",
         "url": "http://Chottomatcha.net/products/chotto-hojicha-can",
-        "price": "3500.00 JPY"
+        "price": "¥3,500"
       },
       {
         "name": "Chotto Matcha Can (30g)",
         "url": "http://Chottomatcha.net/products/chotto-matcha-can",
-        "price": "4000.00 JPY"
+        "price": "¥4,000"
       }
     ],
     "shopFrom": "chottomatcha.net",
@@ -33766,37 +33866,37 @@
       {
         "name": "Miyabi Takumi Ceremonial Matcha (50g)",
         "url": "http://Chottomatcha.net/products/miyabi-takumi-matcha",
-        "price": "9000.00 JPY"
+        "price": "¥9,000"
       },
       {
         "name": "ASA Matcha Powder (50g)",
         "url": "http://Chottomatcha.net/products/asa-matcha-powder",
-        "price": "8000.00 JPY"
+        "price": "¥8,000"
       },
       {
         "name": "KURA Ceremonial Matcha (150g)",
         "url": "http://Chottomatcha.net/products/kura-matcha-150g",
-        "price": "16000.00 JPY"
+        "price": "¥16,000"
       },
       {
         "name": "Matcha Stick (15g)",
         "url": "http://Chottomatcha.net/products/matcha-stick-15g",
-        "price": "3600.00 JPY"
+        "price": "¥3,600"
       },
       {
         "name": "IKI Matcha Powder (50g)",
         "url": "http://Chottomatcha.net/products/iki-matcha-powder",
-        "price": "6000.00 JPY"
+        "price": "¥6,000"
       },
       {
         "name": "Chotto Hojicha Can (30g)",
         "url": "http://Chottomatcha.net/products/chotto-hojicha-can",
-        "price": "3500.00 JPY"
+        "price": "¥3,500"
       },
       {
         "name": "Chotto Matcha Can (30g)",
         "url": "http://Chottomatcha.net/products/chotto-matcha-can",
-        "price": "4000.00 JPY"
+        "price": "¥4,000"
       }
     ],
     "shopFrom": "chottomatcha.net",
@@ -35210,7 +35310,7 @@
   },
   "a05da54995": {
     "about": "Confession Tea is a bubble tea shop in Brisbane.",
-    "matcha": "From its website: “Premium Japanese matcha layered with our signature cotton cloud cream — luxuriously smooth, earthy, and gently sweet with a dreamy finish.”",
+    "matcha": "From its website: “Premium Japanese matcha layered with our signature cotton cloud cream — luxuriously smooth, earthy, and gently sweet with a dreamy finish.” “棉朵绝对抹茶 Premium Japanese matcha layered with our signature cotton cloud cream — luxuriously smooth, earthy, and gently sweet with a dreamy finish.”",
     "links": [
       {
         "label": "Website",
@@ -35221,6 +35321,10 @@
       {
         "label": "confessiontea.com.au/our-selections",
         "url": "https://www.confessiontea.com.au/our-selections"
+      },
+      {
+        "label": "confessiontea.com.au/order-online",
+        "url": "https://www.confessiontea.com.au/order-online"
       },
       {
         "label": "confessiontea.com.au/our-story",
@@ -37015,8 +37119,26 @@
     ]
   },
   "fsq5944ad5": {
-    "about": "d:matcha Kyoto CAFE&KITCHEN is a café in 和束町. It sells matcha to take home through its own online shop.",
+    "about": "d:matcha Kyoto CAFE&KITCHEN is a café in 和束町. Its website lists 5 matcha or hojicha items, including 抹茶レアチーズケーキ＆抹茶アイスデザートプレートセット, 抹茶ザッハトルテ＆お茶チーズケーキデザートプレートセット, ふわふわ濃厚抹茶かき氷セット.",
     "matcha": "From its website: “d:matchaでは、茶の栽培から商品企画・商品製造まで自社で行っています。” “ティータイムを豊かにしてくれる、d:matchaオリジナルの宇治茶をたっぷりと使用したケーキたちを召し上がれ。”",
+    "menu": [
+      {
+        "name": "抹茶レアチーズケーキ＆抹茶アイスデザートプレートセット"
+      },
+      {
+        "name": "抹茶ザッハトルテ＆お茶チーズケーキデザートプレートセット"
+      },
+      {
+        "name": "ふわふわ濃厚抹茶かき氷セット"
+      },
+      {
+        "name": "抹茶1種",
+        "price": "750円"
+      },
+      {
+        "name": "目の前で絞る抹茶モンブランケーキ"
+      }
+    ],
     "shop": [
       {
         "name": "小川珈琲様 製菓用抹茶グレードA 1kg",
@@ -37093,9 +37215,17 @@
       {
         "label": "Website",
         "url": "https://dmatcha.jp/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://dmatcha.jp/pages/menu"
       }
     ],
     "sources": [
+      {
+        "label": "dmatcha.jp/pages/menu",
+        "url": "https://dmatcha.jp/pages/menu"
+      },
       {
         "label": "dmatcha.jp/pages/our-history",
         "url": "https://dmatcha.jp/pages/our-history"
@@ -37107,8 +37237,26 @@
     ]
   },
   "fsq6b551da": {
-    "about": "ディーマッチャキョウトカフェ&キッチン is a restaurant in 和束町. It sells matcha to take home through its own online shop.",
+    "about": "ディーマッチャキョウトカフェ&キッチン is a restaurant in 和束町. Its website lists 5 matcha or hojicha items, including 抹茶レアチーズケーキ＆抹茶アイスデザートプレートセット, 抹茶ザッハトルテ＆お茶チーズケーキデザートプレートセット, ふわふわ濃厚抹茶かき氷セット.",
     "matcha": "From its website: “d:matchaでは、茶の栽培から商品企画・商品製造まで自社で行っています。” “ティータイムを豊かにしてくれる、d:matchaオリジナルの宇治茶をたっぷりと使用したケーキたちを召し上がれ。”",
+    "menu": [
+      {
+        "name": "抹茶レアチーズケーキ＆抹茶アイスデザートプレートセット"
+      },
+      {
+        "name": "抹茶ザッハトルテ＆お茶チーズケーキデザートプレートセット"
+      },
+      {
+        "name": "ふわふわ濃厚抹茶かき氷セット"
+      },
+      {
+        "name": "抹茶1種",
+        "price": "750円"
+      },
+      {
+        "name": "目の前で絞る抹茶モンブランケーキ"
+      }
+    ],
     "shop": [
       {
         "name": "小川珈琲様 製菓用抹茶グレードA 1kg",
@@ -37185,9 +37333,17 @@
       {
         "label": "Website",
         "url": "https://dmatcha.jp/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://dmatcha.jp/pages/menu"
       }
     ],
     "sources": [
+      {
+        "label": "dmatcha.jp/pages/menu",
+        "url": "https://dmatcha.jp/pages/menu"
+      },
       {
         "label": "dmatcha.jp/pages/our-history",
         "url": "https://dmatcha.jp/pages/our-history"
@@ -39066,7 +39222,7 @@
   },
   "4b97727681": {
     "about": "Evans & Watson is a tea room in Anloo. In its own words: “De specialist in losse thee, matcha, yerba maté, kruiden en specerijen ✓ Voor 15.00 uur besteld, morgen in huis ✓ Gratis verzending vanaf €39”.",
-    "matcha": "From its website: “Wij proeven elke matcha zelf voordat hij in het assortiment komt — ceremonial matcha net zo goed als de culinaire variant.”",
+    "matcha": "From its website: “Wij proeven elke matcha zelf voordat hij in het assortiment komt — ceremonial matcha net zo goed als de culinaire variant.” “Bekijk onze pure matcha en de rest van onze Japanse thee.”",
     "hours": [
       "Mon, Tue, Wed, Thu, Fri: 08:00 to 17:00",
       "Sat: 08:00 to 12:00"
@@ -39082,6 +39238,10 @@
       {
         "label": "evansnwatson.nl/products-list/matcha-144",
         "url": "https://www.evansnwatson.nl/products-list/matcha-144"
+      },
+      {
+        "label": "evansnwatson.nl/products-list/thee-poeders-1454?order_b",
+        "url": "https://www.evansnwatson.nl/products-list/thee-poeders-1454?order_by=product_created_at&sort=desc"
       },
       {
         "label": "evansnwatson.nl home page",
@@ -47181,7 +47341,7 @@
     ]
   },
   "6dfc4185db": {
-    "about": "IPPUKU and MATCHA is a tea room in 中央区. In its own words: “IPPUKU&MATCHAは100%宇治市内産のシングルオリジンをご提供します。手摘される収穫量がごくわずかの贅沢な「本物の抹茶」体験をお楽しみください”.",
+    "about": "IPPUKU and MATCHA is a tea room in 中央区.",
     "matcha": "From its website: “we wish to provide single cultivar and single estate Matcha to fans from all over the world.” “The taste of our matcha will never change and will proudly represent Japan even as times change.”",
     "facts": [
       [
@@ -47203,7 +47363,7 @@
     ]
   },
   "9c48b85993": {
-    "about": "IPPUKU&MATCHA 代々木上原店 is a café in 渋谷区. In its own words: “IPPUKU&MATCHAは100%宇治市内産のシングルオリジンをご提供します。手摘される収穫量がごくわずかの贅沢な「本物の抹茶」体験をお楽しみください”.",
+    "about": "IPPUKU&MATCHA 代々木上原店 is a café in 渋谷区.",
     "matcha": "From its website: “we wish to provide single cultivar and single estate Matcha to fans from all over the world.” “The taste of our matcha will never change and will proudly represent Japan even as times change.”",
     "facts": [
       [
@@ -47631,6 +47791,10 @@
       {
         "label": "Website",
         "url": "https://www.itohkyuemon.co.jp/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.itohkyuemon.co.jp/corporate/shop/jruji/jrsabo/#Menu"
       }
     ],
     "sources": [
@@ -47661,6 +47825,10 @@
       {
         "label": "Website",
         "url": "https://www.itohkyuemon.co.jp/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.itohkyuemon.co.jp/corporate/shop/jruji/jrsabo/#Menu"
       }
     ],
     "sources": [
@@ -47691,6 +47859,10 @@
       {
         "label": "Website",
         "url": "https://www.itohkyuemon.co.jp/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.itohkyuemon.co.jp/corporate/shop/jruji/jrsabo/#Menu"
       }
     ],
     "sources": [
@@ -47721,6 +47893,10 @@
       {
         "label": "Website",
         "url": "https://www.itohkyuemon.co.jp/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.itohkyuemon.co.jp/corporate/shop/jruji/jrsabo/#Menu"
       }
     ],
     "sources": [
@@ -47751,6 +47927,10 @@
       {
         "label": "Website",
         "url": "https://www.itohkyuemon.co.jp/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.itohkyuemon.co.jp/corporate/shop/jruji/jrsabo/#Menu"
       }
     ],
     "sources": [
@@ -47769,8 +47949,66 @@
     ]
   },
   "fsq5a0b8fa": {
-    "about": "伊藤久右衛門 JR宇治駅前店 is a tea room in 宇治市. In its own words: “抹茶の通販ならお任せ！京都宇治の天保三年創業のお茶屋、伊藤久右衛門の公式オンラインショッピングサイトです。伊藤久右衛門は、十円硬貨の表側に描かれている国宝・宇治平等院の近くに店舗を構えております”.",
+    "about": "伊藤久右衛門 JR宇治駅前店 is a tea room in 宇治市. Its website lists 14 matcha or hojicha items, including 抹茶チョコレートパフェ, さくら抹茶パフェ, いちご抹茶パフェ. In its own words: “抹茶の通販ならお任せ！京都宇治の天保三年創業のお茶屋、伊藤久右衛門の公式オンラインショッピングサイトです。伊藤久右衛門は、十円硬貨の表側に描かれている国宝・宇治平等院の近くに店舗を構えております”.",
     "matcha": "From its website: “挽きたて宇治抹茶の濃厚な味わいと生クリームが見事に調和した当店大人気のロールケーキを贅沢にトッピング。” “香り高い宇治茶や、宇治抹茶を贅沢に使用したスイーツなど、京都観光のお土産にぴったりな商品を取り揃えております。”",
+    "menu": [
+      {
+        "name": "抹茶チョコレートパフェ",
+        "price": "1,890円（税込）"
+      },
+      {
+        "name": "さくら抹茶パフェ",
+        "price": "2,090円（税込）"
+      },
+      {
+        "name": "いちご抹茶パフェ",
+        "price": "1,890円（税込）"
+      },
+      {
+        "name": "宇治抹茶クラフトコーラセット",
+        "price": "1,990円（税込）"
+      },
+      {
+        "name": "抹茶モンブランパフェ",
+        "price": "1,890円（税込）"
+      },
+      {
+        "name": "グリーンティーフロート 抹茶・バニラ",
+        "price": "950円（税込）"
+      },
+      {
+        "name": "抹茶 ／ バニラ 各",
+        "price": "950円（税込）"
+      },
+      {
+        "name": "抹茶だいふく氷",
+        "price": "1,990円（税込）"
+      },
+      {
+        "name": "牛肉と九条ねぎの抹茶そば",
+        "price": "1,590円（税込）"
+      },
+      {
+        "name": "抹茶そば（ざる）",
+        "price": "1,090円（税込）"
+      },
+      {
+        "name": "宇治抹茶カレーうどん",
+        "price": "1,390円（税込）"
+      },
+      {
+        "name": "抹茶だいふく",
+        "price": "990円（税込）"
+      },
+      {
+        "name": "宇治抹茶・宇治煎茶・宇治玉露",
+        "price": "990円（税込）"
+      },
+      {
+        "name": "カプチーノ・宇治抹茶グリーンティー・宇治紅茶",
+        "price": "890円（税込）"
+      }
+    ],
     "facts": [
       [
         "One website, several shops",
@@ -47781,9 +48019,17 @@
       {
         "label": "Website",
         "url": "https://www.itohkyuemon.co.jp/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.itohkyuemon.co.jp/corporate/shop/jruji/jrsabo/#Menu"
       }
     ],
     "sources": [
+      {
+        "label": "itohkyuemon.co.jp/corporate/shop/jruji/jrsabo/#Menu",
+        "url": "https://www.itohkyuemon.co.jp/corporate/shop/jruji/jrsabo/#Menu"
+      },
       {
         "label": "itohkyuemon.co.jp/corporate/shop/jruji/jrsabo",
         "url": "https://www.itohkyuemon.co.jp/corporate/shop/jruji/jrsabo/"
@@ -47791,10 +48037,6 @@
       {
         "label": "itohkyuemon.co.jp/corporate/shop",
         "url": "https://www.itohkyuemon.co.jp/corporate/shop/"
-      },
-      {
-        "label": "itohkyuemon.co.jp home page",
-        "url": "https://www.itohkyuemon.co.jp/"
       }
     ]
   },
@@ -47811,6 +48053,10 @@
       {
         "label": "Website",
         "url": "https://www.itohkyuemon.co.jp/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.itohkyuemon.co.jp/corporate/shop/jruji/jrsabo/#Menu"
       }
     ],
     "sources": [
@@ -47841,6 +48087,10 @@
       {
         "label": "Website",
         "url": "https://www.itohkyuemon.co.jp/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.itohkyuemon.co.jp/corporate/shop/jruji/jrsabo/#Menu"
       }
     ],
     "sources": [
@@ -52809,7 +53059,7 @@
     ]
   },
   "e6184a57e8": {
-    "about": "Kiyama Tea is a tea room in Burgos. In its own words: “Tienda de té japonés auténtico en Kiyama Tea. Matcha, té verde y accesorios premium. 5% de descuento en tu primer pedido”.",
+    "about": "Kiyama Tea is a tea room in Burgos. In its own words: “Comprar matcha japonés de calidad: ceremonial, premium y para latte. Origen seleccionado y sabor auténtico. Descubre Kiyama Tea”.",
     "matcha": "From its website: “Si buscas el máximo nivel, descubre nuestro matcha ceremonial japonés” “Descubre nuestro té matcha de origen japonés, de grado ceremonial, 100% natural y orgánico.”",
     "links": [
       {
@@ -52825,10 +53075,6 @@
       {
         "label": "kiyamatea.com/19-ceremonial-matcha",
         "url": "https://kiyamatea.com/19-ceremonial-matcha"
-      },
-      {
-        "label": "kiyamatea.com home page",
-        "url": "https://kiyamatea.com/"
       }
     ]
   },
@@ -56999,8 +57245,18 @@
     ]
   },
   "98b989dd95": {
-    "about": "La Matcha Cafe is a café in Burlingame.",
+    "about": "La Matcha Cafe is a café in Burlingame. Its website lists 2 matcha or hojicha items, including Matcha White Chocolate Mochi Muffins, Matcha Strawberry Mochi Muffin.",
     "matcha": "From its website: “We specialize in matcha baked goods and drinks made with Organic Ceremonial Uji Matcha.”",
+    "menu": [
+      {
+        "name": "Matcha White Chocolate Mochi Muffins",
+        "price": "$3.50"
+      },
+      {
+        "name": "Matcha Strawberry Mochi Muffin",
+        "price": "$3.50"
+      }
+    ],
     "links": [
       {
         "label": "Website",
@@ -57008,6 +57264,10 @@
       }
     ],
     "sources": [
+      {
+        "label": "lamatchacafe.com home page",
+        "url": "https://shop-lamatchacafe.square.site/"
+      },
       {
         "label": "lamatchacafe.com home page",
         "url": "https://www.lamatchacafe.com/"
@@ -59045,15 +59305,43 @@
     ]
   },
   "fc603fe9a1": {
-    "about": "Love Lamp Matcha is a café in Austin.",
-    "matcha": "From its website: “We're building a collaborative, art-filled space while serving organic ceremonial grade matcha to-go.”",
+    "about": "Love Lamp Matcha is a café in Austin. Its website lists 6 matcha or hojicha items, including Matcha Shot, warm shot of matcha, Hot Matcha Tea.",
+    "matcha": "From its website: “We're building a collaborative, art-filled space while serving organic ceremonial grade matcha to-go.” “Our matcha is stone-ground from the first spring harvest for a vibrant, smooth, and umami-rich cup.”",
+    "menu": [
+      {
+        "name": "Matcha Shot"
+      },
+      {
+        "name": "warm shot of matcha"
+      },
+      {
+        "name": "Hot Matcha Tea"
+      },
+      {
+        "name": "Matcha Lemonade"
+      },
+      {
+        "name": "Iced or Hot Matcha Latte"
+      },
+      {
+        "name": "Iced or Hot Matcha Cortado"
+      }
+    ],
     "links": [
       {
         "label": "Website",
         "url": "http://lovelampmatcha.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://lovelampmatcha.com/menu"
       }
     ],
     "sources": [
+      {
+        "label": "lovelampmatcha.com/menu",
+        "url": "https://lovelampmatcha.com/menu"
+      },
       {
         "label": "lovelampmatcha.com home page",
         "url": "https://lovelampmatcha.com/"
@@ -60188,8 +60476,46 @@
     ]
   },
   "429e0a19c7": {
-    "about": "Magic Tea & Coffee is a bubble tea shop in Dunedin. In its own words: “Handcrafted boba, milk tea, matcha, and coffee at Magic Tea & Coffee. Fresh drinks daily at our Town ’n’ Country, Dunedin, and Dale Mabry locations in Tampa Bay. Order ahead on DoorDash”.",
+    "about": "Magic Tea & Coffee is a bubble tea shop in Dunedin. Its website lists 12 matcha or hojicha items, including Mango Matcha Latte, Sakura Matcha Latte, Strawberry Matcha Latte. In its own words: “Handcrafted boba, milk tea, matcha, and coffee at Magic Tea & Coffee. Fresh drinks daily at our Town ’n’ Country, Dunedin, and Dale Mabry locations in Tampa Bay. Order ahead on DoorDash”.",
     "matcha": "From its website: “We serve classic milk teas with real tea and milk, fruit teas, ceremonial-grade matcha, cheese foam, smoothies, protein options, and coffee — with dairy-free choices available.”",
+    "menu": [
+      {
+        "name": "Mango Matcha Latte"
+      },
+      {
+        "name": "Sakura Matcha Latte"
+      },
+      {
+        "name": "Strawberry Matcha Latte"
+      },
+      {
+        "name": "Matcha Cream Latte"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Matcha Thai Milk Tea"
+      },
+      {
+        "name": "Matcha Green Milk Tea"
+      },
+      {
+        "name": "Matcha Taro Latte"
+      },
+      {
+        "name": "Matcha Chocolate Latte"
+      },
+      {
+        "name": "Triple Matcha Cream Latte"
+      },
+      {
+        "name": "Oreo Matcha Frappe"
+      },
+      {
+        "name": "Pumpkin Matcha Latte"
+      }
+    ],
     "facts": [
       [
         "One website, several shops",
@@ -60200,9 +60526,17 @@
       {
         "label": "Website",
         "url": "http://magicteacoffee.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://magicteacoffee.com/#menu"
       }
     ],
     "sources": [
+      {
+        "label": "magicteacoffee.com/#menu",
+        "url": "https://magicteacoffee.com/#menu"
+      },
       {
         "label": "magicteacoffee.com home page",
         "url": "https://magicteacoffee.com/"
@@ -60210,8 +60544,46 @@
     ]
   },
   "5731e4f9a2": {
-    "about": "Magic Tea and Coffee is a café in Tampa. In its own words: “Handcrafted boba, milk tea, matcha, and coffee at Magic Tea & Coffee. Fresh drinks daily at our Town ’n’ Country, Dunedin, and Dale Mabry locations in Tampa Bay. Order ahead on DoorDash”.",
+    "about": "Magic Tea and Coffee is a café in Tampa. Its website lists 12 matcha or hojicha items, including Mango Matcha Latte, Sakura Matcha Latte, Strawberry Matcha Latte. In its own words: “Handcrafted boba, milk tea, matcha, and coffee at Magic Tea & Coffee. Fresh drinks daily at our Town ’n’ Country, Dunedin, and Dale Mabry locations in Tampa Bay. Order ahead on DoorDash”.",
     "matcha": "From its website: “We serve classic milk teas with real tea and milk, fruit teas, ceremonial-grade matcha, cheese foam, smoothies, protein options, and coffee — with dairy-free choices available.”",
+    "menu": [
+      {
+        "name": "Mango Matcha Latte"
+      },
+      {
+        "name": "Sakura Matcha Latte"
+      },
+      {
+        "name": "Strawberry Matcha Latte"
+      },
+      {
+        "name": "Matcha Cream Latte"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Matcha Thai Milk Tea"
+      },
+      {
+        "name": "Matcha Green Milk Tea"
+      },
+      {
+        "name": "Matcha Taro Latte"
+      },
+      {
+        "name": "Matcha Chocolate Latte"
+      },
+      {
+        "name": "Triple Matcha Cream Latte"
+      },
+      {
+        "name": "Oreo Matcha Frappe"
+      },
+      {
+        "name": "Pumpkin Matcha Latte"
+      }
+    ],
     "facts": [
       [
         "One website, several shops",
@@ -60222,9 +60594,17 @@
       {
         "label": "Website",
         "url": "http://magicteacoffee.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://magicteacoffee.com/#menu"
       }
     ],
     "sources": [
+      {
+        "label": "magicteacoffee.com/#menu",
+        "url": "https://magicteacoffee.com/#menu"
+      },
       {
         "label": "magicteacoffee.com home page",
         "url": "https://magicteacoffee.com/"
@@ -62099,37 +62479,37 @@
       {
         "name": "MATCHA 100g",
         "url": "https://matchaand.com/products/uji-matcha-latte-宇治抹茶ラテ",
-        "price": "¥921"
+        "price": "921 TWD"
       },
       {
         "name": "YUZU MATCHA 100g",
         "url": "https://matchaand.com/products/whole-sale-yuzu-matcha-powder",
-        "price": "¥816"
+        "price": "816 TWD"
       },
       {
         "name": "MISO MATCHA 100g",
         "url": "https://matchaand.com/products/miso-matcha™️-100g-tin",
-        "price": "¥816"
+        "price": "816 TWD"
       },
       {
         "name": "KINAKO MATCHA 100g",
         "url": "https://matchaand.com/products/miso-hojicha™️-100g-tin",
-        "price": "¥816"
+        "price": "816 TWD"
       },
       {
         "name": "AMAZAKE MATCHA 100g",
         "url": "https://matchaand.com/products/amazake-matcha-60g-コピー",
-        "price": "¥816"
+        "price": "816 TWD"
       },
       {
         "name": "BLACK SESAME MATCHA 100g",
         "url": "https://matchaand.com/products/black-sesame-matcha-120g",
-        "price": "¥1,025"
+        "price": "1,025 TWD"
       },
       {
         "name": "＜Oversea WHOLESALE＞ MATCHA 5kg",
         "url": "https://matchaand.com/products/5kg",
-        "price": "¥31,376"
+        "price": "31,376 TWD"
       }
     ],
     "facts": [
@@ -63948,7 +64328,7 @@
   },
   "a731e9fde5": {
     "about": "Matcha Cafe Bali is a café in Badung. It sells matcha to take home through its own online shop.",
-    "matcha": "From its website: “In Japanese, ‘Matcha’ means ‘grounded tea’ (ma-cha) and ‘Kin’ translates to ‘relative’ which for us in English means family, circle and community - a coming together of the East and West.”",
+    "matcha": "From its website: “In Japanese, ‘Matcha’ means ‘grounded tea’ (ma-cha) and ‘Kin’ translates to ‘relative’ which for us in English means family, circle and community - a coming together of the East and West.” “We’ve selected the absolute best Japanese matcha we could find for our brand, but most importantly for you - our community of customers.”",
     "shop": [
       {
         "name": "Matchakin Ceremonial Experience",
@@ -63996,6 +64376,10 @@
       {
         "label": "matchacafebali.com home page",
         "url": "https://www.matchakin.com/"
+      },
+      {
+        "label": "matchacafebali.com/pages/our-matcha",
+        "url": "https://www.matchakin.com/pages/our-matcha"
       }
     ]
   },
@@ -65344,7 +65728,7 @@
   },
   "8d0e86dbfe": {
     "about": "Matcha Cafe Maiko (Boston) is a café in Boston.",
-    "matcha": "From its website: “finest ceremonial-grade matcha imported directly from Uji, Japan.”",
+    "matcha": "From its website: “Roasted soybean flavored matcha latte with Japanese sugar syrup Please check-in at \"Pick Up\" to let us know you're here!” “Matcha Latte with soft silky jelly made with Japanese honey syrup Please check-in at \"Pick Up\" to let us know you're here!”",
     "links": [
       {
         "label": "Website",
@@ -65353,8 +65737,8 @@
     ],
     "sources": [
       {
-        "label": "matchamaikobos.com home page",
-        "url": "https://matchamaikobos.com/"
+        "label": "matchamaikobos.com/#WLYZBURDCIERXMSJM5BHWVBR",
+        "url": "https://matcha-caf-maiko-boston.square.site/#WLYZBURDCIERXMSJM5BHWVBR"
       }
     ]
   },
@@ -66433,64 +66817,35 @@
     ]
   },
   "fsq687fc55": {
-    "about": "Matcha N Hype is a tea room in Varsovia. Its website lists 15 matcha or hojicha items, including Matcha, Pumpkin Spice Matcha, Biscoff Matcha. In its own words: “Odkryj matchę ceremonialnej jakości od Matcha ‘N’ Hype. Autentyczny smak Japonii, bogactwo antyoksydantów i naturalna energia do codziennego rytuału”.",
+    "about": "Matcha N Hype is a tea room in Varsovia. Its website lists 10 matcha or hojicha items, including Pumpkin Spice Matcha, Macadamia Honey Hojicha, OG Matcha Latte. In its own words: “Odkryj matchę ceremonialnej jakości od Matcha ‘N’ Hype. Autentyczny smak Japonii, bogactwo antyoksydantów i naturalna energia do codziennego rytuału”.",
     "matcha": "From its website: “Nasza matcha to w 100% produkt organiczny, co potwierdza japoński certyfikat JAS (Japanese Agricultural Standard).” “Niezależnie od tego, czy dopiero zaczynasz swoją przygodę, czy jesteś pasjonatem – nasza matcha pozwoli Ci odkryć autentyczny smak Japonii.”",
     "menu": [
       {
-        "name": "Matcha",
-        "price": "00 zł"
+        "name": "Pumpkin Spice Matcha"
       },
       {
-        "name": "Pumpkin Spice Matcha",
-        "price": "00 zł"
+        "name": "Macadamia Honey Hojicha"
       },
       {
-        "name": "Biscoff Matcha",
-        "price": "00 zł"
+        "name": "OG Matcha Latte"
       },
       {
-        "name": "Mulled Wine Matcha 0%",
-        "price": "00 zł"
+        "name": "Yuzu Matcha Tonic"
       },
       {
-        "name": "Choco Hojicha",
-        "price": "00 zł"
+        "name": "Coconut Water Matcha"
       },
       {
-        "name": "Macadamia Honey Hojicha",
-        "price": "00 zł"
+        "name": "White Choco Coco Matcha"
       },
       {
-        "name": "Pure Matcha",
-        "price": "00 zł"
+        "name": "Blueberry Matcha Latte"
       },
       {
-        "name": "OG Matcha Latte",
-        "price": "00 zł"
+        "name": "Strawberry Matcha Latte"
       },
       {
-        "name": "Yuzu Matcha Tonic",
-        "price": "00 zł"
-      },
-      {
-        "name": "Coconut Water Matcha",
-        "price": "00 zł"
-      },
-      {
-        "name": "White Choco Coco Matcha",
-        "price": "00 zł"
-      },
-      {
-        "name": "Blueberry Matcha Latte",
-        "price": "00 zł"
-      },
-      {
-        "name": "Strawberry Matcha Latte",
-        "price": "00 zł"
-      },
-      {
-        "name": "Hojicha Latte",
-        "price": "00 zł"
+        "name": "Hojicha Latte"
       },
       {
         "name": "Matcha N-Hype",
@@ -66655,15 +67010,115 @@
     ]
   },
   "fsq6ab7cb3": {
-    "about": "Matchara is a bubble tea shop in United Kingdom.",
-    "matcha": "From its website: “We brought that passion back to Leeds, blending traditional ceremonial-grade matcha with contemporary textures like our signature cold foam.” “Book our exclusive Matcharista team to serve ceremonial grade matcha at your next private event, celebration, or wedding.”",
+    "about": "Matchara is a bubble tea shop in United Kingdom. Its website lists 30 matcha or hojicha items, including Matcha Latte, Hojicha Latte, Brown Sugar Hojicha Latte.",
+    "matcha": "From its website: “Our signature MATCHARA matcha is naturally sweet, made from the freshest first-harvest leaves grown in UJI, KYOTO.” “We brought that passion back to Leeds, blending traditional ceremonial-grade matcha with contemporary textures like our signature cold foam.”",
+    "menu": [
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Hojicha Latte"
+      },
+      {
+        "name": "Brown Sugar Hojicha Latte"
+      },
+      {
+        "name": "brown sugar, uji hojicha and milk"
+      },
+      {
+        "name": "Cloudy Hojicha"
+      },
+      {
+        "name": "uji hojicha latte topped with cheese cream"
+      },
+      {
+        "name": "Cloudy Brown Sugar Matcha"
+      },
+      {
+        "name": "Honey Osmanthus Matcha"
+      },
+      {
+        "name": "White Chocolate Matcha Latte"
+      },
+      {
+        "name": "Hojicha Matcha Cloud"
+      },
+      {
+        "name": "Uji Hojicha latte with,matcha cream top"
+      },
+      {
+        "name": "Matcha Mochi"
+      },
+      {
+        "name": "Ube Matcha Cloud"
+      },
+      {
+        "name": "Thai Tea Matcha Cloud"
+      },
+      {
+        "name": "Thai Tea, milk with creamy matcha foam"
+      },
+      {
+        "name": "Matcha Float"
+      },
+      {
+        "name": "salted maple syrup, matcha latte"
+      },
+      {
+        "name": "Cookie Butter Matcha"
+      },
+      {
+        "name": "cookie butter sauce, Uji matcha latte"
+      },
+      {
+        "name": "Mango Matcha Latte"
+      },
+      {
+        "name": "mango puree, uji matcha and milk"
+      },
+      {
+        "name": "Strawberry Matcha Latte"
+      },
+      {
+        "name": "strawberry puree, uji matcha and milk"
+      },
+      {
+        "name": "Peach Matcha Latte"
+      },
+      {
+        "name": "peach puree, uji matcha and milk"
+      },
+      {
+        "name": "Lychee Matcha Latte"
+      },
+      {
+        "name": "Passionfruit Matcha Latte"
+      },
+      {
+        "name": "Co Co Matcha Cloud"
+      },
+      {
+        "name": "coconut water and uji matcha cream"
+      },
+      {
+        "name": "Strawberry Cheese Cake Matcha"
+      }
+    ],
     "links": [
       {
         "label": "Website",
         "url": "https://matchara.co.uk/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://matchara.co.uk/menu"
       }
     ],
     "sources": [
+      {
+        "label": "matchara.co.uk/menu",
+        "url": "https://matchara.co.uk/menu"
+      },
       {
         "label": "matchara.co.uk home page",
         "url": "https://matchara.co.uk/"
@@ -73475,7 +73930,7 @@
   },
   "554396700b": {
     "about": "Operator San is a café in Melbourne.",
-    "matcha": "From its website: “Bring a little Operator San home with our range of matcha, matcha tools and Operator San merchandise, available online from our Japanese café in Melbourne.”",
+    "matcha": "From its website: “Bring a little Operator San home with our range of matcha, matcha tools and Operator San merchandise, available online from our Japanese café in Melbourne.” “Whether it’s a weekend catch-up, a weekday matcha run, or a quiet moment to yourself, we’re here to serve comfort, with a little Japanese magic in every sip and bite.”",
     "links": [
       {
         "label": "Website",
@@ -73486,6 +73941,10 @@
       {
         "label": "operatorsan.com.au/shop",
         "url": "https://operatorsan.com.au/shop/"
+      },
+      {
+        "label": "operatorsan.com.au/#menu",
+        "url": "https://operatorsan.com.au/#menu"
       }
     ]
   },
@@ -73543,8 +74002,58 @@
     ]
   },
   "fsq69dfc07": {
-    "about": "Origin Lab Coffee & Matcha is a coffee shop in San Francisco. In its own words: “Origin Lab Coffee & Matcha serves ceremonial-grade matcha and single-origin espresso at 211 Sutter St, Union Square, San Francisco. Open daily from 6 AM”.",
+    "about": "Origin Lab Coffee & Matcha is a coffee shop in San Francisco. Its website lists 12 matcha or hojicha items, including Velvet Matcha Cloud, Pure Matcha Lab, Coconut Wave Matcha Cloud. In its own words: “Origin Lab Coffee & Matcha serves ceremonial-grade matcha and single-origin espresso at 211 Sutter St, Union Square, San Francisco. Open daily from 6 AM”.",
     "matcha": "From its website: “Every matcha drink on our menu is made with Origin Lab Ceremonial Grade Matcha, a product of Japan.” “Have a question about our single-origin roasts, ceremonial grade matcha, office catering, or community events? Drop us a note or visit us on Sutter St.”",
+    "menu": [
+      {
+        "name": "Velvet Matcha Cloud",
+        "price": "$7.95"
+      },
+      {
+        "name": "Pure Matcha Lab",
+        "price": "$7.75"
+      },
+      {
+        "name": "Coconut Wave Matcha Cloud",
+        "price": "$7.75"
+      },
+      {
+        "name": "Yuzu Air Matcha Cloud",
+        "price": "$8.25"
+      },
+      {
+        "name": "Citrus Wave Matcha Cloud",
+        "price": "$7.75"
+      },
+      {
+        "name": "Spark Matcha Cloud",
+        "price": "$7.75"
+      },
+      {
+        "name": "Roast Lab Hojicha",
+        "price": "$7.75"
+      },
+      {
+        "name": "Hot Matcha Latte",
+        "price": "$6.50"
+      },
+      {
+        "name": "Hot Hojicha Latte",
+        "price": "$7.50"
+      },
+      {
+        "name": "Mango Matcha Nimbus",
+        "price": "$7.95"
+      },
+      {
+        "name": "Ube Matcha Nimbus",
+        "price": "$7.95"
+      },
+      {
+        "name": "Extra Matcha",
+        "price": "$2.00"
+      }
+    ],
     "hours": [
       "Mon, Tue, Wed, Thu, Sun: 06:00 to 20:00",
       "Fri, Sat: 06:00 to 21:00"
@@ -73554,9 +74063,17 @@
       {
         "label": "Website",
         "url": "https://originlabcoffee.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://originlabcoffee.com/#menu"
       }
     ],
     "sources": [
+      {
+        "label": "originlabcoffee.com/#menu",
+        "url": "https://originlabcoffee.com/#menu"
+      },
       {
         "label": "originlabcoffee.com/matcha",
         "url": "https://originlabcoffee.com/matcha"
@@ -73564,10 +74081,6 @@
       {
         "label": "originlabcoffee.com/contact",
         "url": "https://originlabcoffee.com/contact"
-      },
-      {
-        "label": "originlabcoffee.com home page",
-        "url": "https://originlabcoffee.com/"
       }
     ]
   },
@@ -75283,28 +75796,17 @@
     ]
   },
   "1245d6fdc4": {
-    "about": "Pikawa is a coffee shop in Gdańsk. Its website lists 5 matcha or hojicha items, including Matcha, Matcha Latte, Truskawkowa Matcha.",
+    "about": "Pikawa is a coffee shop in Gdańsk. Its website lists 3 matcha or hojicha items, including Matcha Latte, Matcha ice tea, matcha, honey 250 ml.",
     "matcha": "From its website: “Looking for the perfect spot for an ideal matcha in Gdansk? At Pikawa Cafe, we prepare the highest quality Japanese green tea.”",
     "menu": [
       {
-        "name": "Matcha",
-        "price": "00 zł"
+        "name": "Matcha Latte"
       },
       {
-        "name": "Matcha Latte",
-        "price": "00 zł"
+        "name": "Matcha ice tea"
       },
       {
-        "name": "Truskawkowa Matcha",
-        "price": "00 zł"
-      },
-      {
-        "name": "Orange matcha",
-        "price": "00 zł"
-      },
-      {
-        "name": "Matcha ice tea",
-        "price": "00 zł"
+        "name": "matcha, honey 250 ml"
       }
     ],
     "facts": [
@@ -75339,28 +75841,17 @@
     ]
   },
   "fsq4b9b5be": {
-    "about": "Tekstylia is a café in Gdańsk. Its website lists 5 matcha or hojicha items, including Matcha, Matcha Latte, Truskawkowa Matcha.",
+    "about": "Tekstylia is a café in Gdańsk. Its website lists 3 matcha or hojicha items, including Matcha Latte, Matcha ice tea, matcha, honey 250 ml.",
     "matcha": "From its website: “Looking for the perfect spot for an ideal matcha in Gdansk? At Pikawa Cafe, we prepare the highest quality Japanese green tea.”",
     "menu": [
       {
-        "name": "Matcha",
-        "price": "00 zł"
+        "name": "Matcha Latte"
       },
       {
-        "name": "Matcha Latte",
-        "price": "00 zł"
+        "name": "Matcha ice tea"
       },
       {
-        "name": "Truskawkowa Matcha",
-        "price": "00 zł"
-      },
-      {
-        "name": "Orange matcha",
-        "price": "00 zł"
-      },
-      {
-        "name": "Matcha ice tea",
-        "price": "00 zł"
+        "name": "matcha, honey 250 ml"
       }
     ],
     "facts": [
@@ -93255,18 +93746,8 @@
     ]
   },
   "83d7191500": {
-    "about": "ThoroughFare - Palestine is a bakery in Palestine. Its website lists 2 matcha or hojicha items, including Blueberry Matcha Latte, Hot Matcha Latte.",
+    "about": "ThoroughFare - Palestine is a bakery in Palestine.",
     "matcha": "From its website: “Sourced from: Mill-King milk · Waco, TX; Oat + almond milk: no gums, no seed oils; ThoroughFare beans, roasted in Austin; Hattori Farm matcha · Shizuoka, Japan.”",
-    "menu": [
-      {
-        "name": "Blueberry Matcha Latte",
-        "price": "$8.50"
-      },
-      {
-        "name": "Hot Matcha Latte",
-        "price": "$6"
-      }
-    ],
     "facts": [
       [
         "One website, several shops",
@@ -93295,18 +93776,8 @@
     ]
   },
   "fsq6af65ae": {
-    "about": "ThoroughFare is a coffee shop in Austin. Its website lists 2 matcha or hojicha items, including Blueberry Matcha Latte, Hot Matcha Latte.",
+    "about": "ThoroughFare is a coffee shop in Austin.",
     "matcha": "From its website: “Sourced from: Mill-King milk · Waco, TX; Oat + almond milk: no gums, no seed oils; ThoroughFare beans, roasted in Austin; Hattori Farm matcha · Shizuoka, Japan.”",
-    "menu": [
-      {
-        "name": "Blueberry Matcha Latte",
-        "price": "$8.50"
-      },
-      {
-        "name": "Hot Matcha Latte",
-        "price": "$6"
-      }
-    ],
     "facts": [
       [
         "One website, several shops",
@@ -94818,6 +95289,10 @@
       {
         "label": "Website",
         "url": "https://www.twoleavestea.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.twoleavestea.com/#shop-mega-menu"
       }
     ],
     "sources": [
@@ -95109,42 +95584,42 @@
       {
         "name": "Organic Uji Matcha Ujihikari – Hand-Picked Single-Cultivar Ceremonial (20g)",
         "url": "https://ujimatchatea.com/products/organic-ujihikari-handpicked-ceremonial-uji-matcha-20g",
-        "price": "¥135"
+        "price": "A$135.00"
       },
       {
         "name": "Organic Japanese Matcha Shizuoka - Single Farm 50 g Can",
         "url": "https://ujimatchatea.com/products/organic-japanese-matcha-50g",
-        "price": "¥34"
+        "price": "A$34.00"
       },
       {
         "name": "Ceremonial Grade Uji Matcha — First Spring Harvest (100g)",
         "url": "https://ujimatchatea.com/products/ceremonial-grade-uji-matcha-100g",
-        "price": "¥68"
+        "price": "A$68.00"
       },
       {
         "name": "JAS Organic Uji Matcha – Single-Cultivar Saemidori (30g)",
         "url": "https://ujimatchatea.com/products/organic-uji-matcha-saemidori-cultivar-30g",
-        "price": "¥54"
+        "price": "A$54.00"
       },
       {
         "name": "Uji Matcha Gokō (Goko) × Samidori – Hand-Picked Ceremonial Blend (30g)",
         "url": "https://ujimatchatea.com/products/uji-matcha-goko-samidori-handpicked-ceremonial",
-        "price": "¥61"
+        "price": "A$61.00"
       },
       {
         "name": "Uji Matcha Asahi – Hand-Picked Single-Cultivar Ceremonial (30g)",
         "url": "https://ujimatchatea.com/products/asahi-handpicked-ceremonial-uji-matcha-30g",
-        "price": "¥78"
+        "price": "A$78.00"
       },
       {
         "name": "Organic Uji Matcha for Café – Ceremonial Blend (250g)",
         "url": "https://ujimatchatea.com/products/organic-uji-matcha-cafe-250g",
-        "price": "¥151"
+        "price": "A$151.00"
       },
       {
         "name": "JAS Organic Uji Matcha – Single-Cultivar Okumidori (30g)",
         "url": "https://ujimatchatea.com/products/organic-uji-matcha-okumidori-cultivar-30g",
-        "price": "¥56"
+        "price": "A$56.00"
       }
     ],
     "facts": [
@@ -97356,7 +97831,40 @@
     ]
   },
   "cfc7f45870": {
-    "about": "Matcha atelier madrid is a café in Madrid. It sells matcha to take home through its own online shop.",
+    "about": "Matcha atelier madrid is a café in Madrid. Its website lists 10 matcha or hojicha items, including MATCHA LATTE, MATCHA VANILLA, ★MATCHA MANGO.",
+    "menu": [
+      {
+        "name": "MATCHA LATTE"
+      },
+      {
+        "name": "MATCHA VANILLA"
+      },
+      {
+        "name": "★MATCHA MANGO"
+      },
+      {
+        "name": "MATCHA STRAWBERRY"
+      },
+      {
+        "name": "★MATCHA BANANA BREAD"
+      },
+      {
+        "name": "★MATCHA SALTED CARAMEL"
+      },
+      {
+        "name": "MATCHA CINNAMON BUN LATTE"
+      },
+      {
+        "name": "MATCHA WHITE CHOCOLATE UBE LATTE"
+      },
+      {
+        "name": "MATCHA TEA"
+      },
+      {
+        "name": "Matcha latte and iced matcha in Madrid",
+        "price": "12€"
+      }
+    ],
     "hours": [
       "Mon, Tue, Wed, Thu, Fri, Sat: 08:30 to 20:30",
       "Sun: 11:00 to 20:30"
@@ -97380,9 +97888,17 @@
       {
         "label": "Website",
         "url": "http://Www.matchaatelier.es/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://matchaatelier.es/pages/menu"
       }
     ],
     "sources": [
+      {
+        "label": "www.matchaatelier.es/pages/menu",
+        "url": "https://matchaatelier.es/pages/menu"
+      },
       {
         "label": "www.matchaatelier.es home page",
         "url": "https://matchaatelier.es/"
@@ -103108,6 +103624,1983 @@
       {
         "label": "Menu page, 甘味 tab",
         "url": "https://mojikosaryo.com/menu"
+      }
+    ]
+  },
+  "f02ef6a09a": {
+    "about": "Aeset Coffee Co. is a coffee shop in Toronto. Its website lists 3 matcha or hojicha items, including ceremonial matcha, organic vanilla bean infusion. milk, VANILLA MATCHA PROTEIN, LEMON YUZU MATCHA.",
+    "menu": [
+      {
+        "name": "ceremonial matcha, organic vanilla bean infusion. milk"
+      },
+      {
+        "name": "VANILLA MATCHA PROTEIN"
+      },
+      {
+        "name": "LEMON YUZU MATCHA"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.aesetcoffee.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.aesetcoffee.com/#menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "aesetcoffee.com/#menu",
+        "url": "https://www.aesetcoffee.com/#menu"
+      },
+      {
+        "label": "aesetcoffee.com home page",
+        "url": "https://www.aesetcoffee.com/"
+      }
+    ]
+  },
+  "07c9f90da3": {
+    "about": "Alpha Dessert Juice Cafe Pearland is a dessert shop in Pearland.",
+    "matcha": "From its website: “Japanese ceremonial blend matcha with milk and our Muffin Madness flavor.”",
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.alphadesserts.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "alphadesserts.com/#CCRQHLE2QI5FHFVOJSV4NC66",
+        "url": "https://alpha-dessert-juice-cafe-usa.square.site/#CCRQHLE2QI5FHFVOJSV4NC66"
+      }
+    ]
+  },
+  "901b74d964": {
+    "about": "Alpha Dessert Juice Cafe Wilcrest is a dessert shop in Houston.",
+    "matcha": "From its website: “Japanese ceremonial blend matcha with milk and our Muffin Madness flavor.”",
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.alphadesserts.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "alphadesserts.com/#CCRQHLE2QI5FHFVOJSV4NC66",
+        "url": "https://alpha-dessert-juice-cafe-usa.square.site/#CCRQHLE2QI5FHFVOJSV4NC66"
+      }
+    ]
+  },
+  "d2834f3e45": {
+    "about": "Alpha Desserts Juice Cafe is a dessert shop in Sugar Land.",
+    "matcha": "From its website: “Japanese ceremonial blend matcha with milk and our Muffin Madness flavor.”",
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.alphadesserts.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "alphadesserts.com/#CCRQHLE2QI5FHFVOJSV4NC66",
+        "url": "https://alpha-dessert-juice-cafe-usa.square.site/#CCRQHLE2QI5FHFVOJSV4NC66"
+      }
+    ]
+  },
+  "fsq67eb147": {
+    "about": "Alpha Dessert Juice Cafe Richmond is a café in Richmond.",
+    "matcha": "From its website: “Japanese ceremonial blend matcha with milk and our Muffin Madness flavor.”",
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.alphadesserts.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "alphadesserts.com/#CCRQHLE2QI5FHFVOJSV4NC66",
+        "url": "https://alpha-dessert-juice-cafe-usa.square.site/#CCRQHLE2QI5FHFVOJSV4NC66"
+      }
+    ]
+  },
+  "a802a2de5d": {
+    "about": "Beans Up Coffee (Houston) is a coffee shop in Houston. Its website lists 6 matcha or hojicha items, including Strawberry Bliss Matcha, Matcha Latte, Iced Matcha Latte.",
+    "menu": [
+      {
+        "name": "Strawberry Bliss Matcha"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Iced Matcha Latte"
+      },
+      {
+        "name": "Matcha Frappe"
+      },
+      {
+        "name": "Iced Vanilla Protein Matcha"
+      },
+      {
+        "name": "Iced Caramel Protein Matcha"
+      }
+    ],
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.beansupcoffee.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://beansupcoffee.com/index.html#menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "beansupcoffee.com/index.html#menu",
+        "url": "https://beansupcoffee.com/index.html#menu"
+      },
+      {
+        "label": "beansupcoffee.com/index.html",
+        "url": "https://beansupcoffee.com/index.html"
+      }
+    ]
+  },
+  "e0c45658f6": {
+    "about": "Beans Up Coffee (Missouri City) is a coffee shop in Missouri City. Its website lists 6 matcha or hojicha items, including Strawberry Bliss Matcha, Matcha Latte, Iced Matcha Latte.",
+    "menu": [
+      {
+        "name": "Strawberry Bliss Matcha"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Iced Matcha Latte"
+      },
+      {
+        "name": "Matcha Frappe"
+      },
+      {
+        "name": "Iced Vanilla Protein Matcha"
+      },
+      {
+        "name": "Iced Caramel Protein Matcha"
+      }
+    ],
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.beansupcoffee.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://beansupcoffee.com/index.html#menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "beansupcoffee.com/index.html#menu",
+        "url": "https://beansupcoffee.com/index.html#menu"
+      },
+      {
+        "label": "beansupcoffee.com/index.html",
+        "url": "https://beansupcoffee.com/index.html"
+      }
+    ]
+  },
+  "d2b7908a1b": {
+    "about": "Boba Kulture is a bubble tea shop in Longmont. Its website lists 3 matcha or hojicha items, including Tiger Matcha Milk Tea, Raspberry Matcha Milk Tea, Mango Banana Matcha Milk Tea.",
+    "menu": [
+      {
+        "name": "Tiger Matcha Milk Tea"
+      },
+      {
+        "name": "Raspberry Matcha Milk Tea"
+      },
+      {
+        "name": "Mango Banana Matcha Milk Tea"
+      }
+    ],
+    "hours": [
+      "Mon, Tue, Wed, Thu, Fri: 10:30 to 19:00",
+      "Sat, Sun: 10:00 to 19:00"
+    ],
+    "hoursFrom": "website",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.bobakul.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://bobakul.com/#menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "bobakul.com/#menu",
+        "url": "https://bobakul.com/#menu"
+      },
+      {
+        "label": "bobakul.com home page",
+        "url": "https://bobakul.com/"
+      }
+    ]
+  },
+  "ef19700121": {
+    "about": "Cafe Zio is a café in Edison. Its website lists 7 matcha or hojicha items, including Tea & Matcha, Matcha Latte, Cream Matcha Latte.",
+    "menu": [
+      {
+        "name": "Tea & Matcha"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Cream Matcha Latte"
+      },
+      {
+        "name": "Matcha Brown Sugar"
+      },
+      {
+        "name": "Matcha Mango"
+      },
+      {
+        "name": "Matcha Strawberry"
+      },
+      {
+        "name": "Hōjicha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://Cafezionj.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://cafezionj.com/#menu__coffee"
+      }
+    ],
+    "sources": [
+      {
+        "label": "cafezionj.com/#menu__coffee",
+        "url": "https://cafezionj.com/#menu__coffee"
+      },
+      {
+        "label": "cafezionj.com home page",
+        "url": "https://cafezionj.com/"
+      }
+    ]
+  },
+  "576f1e0a0b": {
+    "about": "Cassonade is a bakery in Bordeaux. Its website lists 8 matcha or hojicha items, including 🎃 Pumpkin Spice Latte matcha, MATCHA MANIA, Matcha Latte.",
+    "menu": [
+      {
+        "name": "🎃 Pumpkin Spice Latte matcha",
+        "price": "6,50 €"
+      },
+      {
+        "name": "MATCHA MANIA",
+        "price": "5,00 €"
+      },
+      {
+        "name": "Matcha Latte",
+        "price": "5,00 €"
+      },
+      {
+        "name": "Vanilla Matcha Latte",
+        "price": "5,50 €"
+      },
+      {
+        "name": "🥭Matcha mangue glacé",
+        "price": "6,00 €"
+      },
+      {
+        "name": "🍓Matcha fraise glacé",
+        "price": "6,00 €"
+      },
+      {
+        "name": "Matcha Latte glacé",
+        "price": "5,00 €"
+      },
+      {
+        "name": "Vanilla Matcha Latte glacé",
+        "price": "5,50 €"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.cassonade.fr/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.cassonade.fr/menu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "cassonade.fr/menu",
+        "url": "https://www.cassonade.fr/menu/"
+      }
+    ]
+  },
+  "fsq6924316": {
+    "about": "Celina’s Matcha & Coffee Club is a café in Wien. Its website lists 3 matcha or hojicha items, including PUMPKIN SPICE MATCHA LATTE, CARAMEL CRUSH MATCHA LATTE, COZY PEACH MATCHA LATTE. In its own words: “celina's matcha & coffee club in Vienna. Ceremonial grade matcha, specialty coffee, great rewards. Join the club — it's free!”.",
+    "menu": [
+      {
+        "name": "PUMPKIN SPICE MATCHA LATTE",
+        "price": "€6,50"
+      },
+      {
+        "name": "CARAMEL CRUSH MATCHA LATTE",
+        "price": "€6,50"
+      },
+      {
+        "name": "COZY PEACH MATCHA LATTE",
+        "price": "€6,50"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://celinas.at/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://celinas.at/#drinks"
+      }
+    ],
+    "sources": [
+      {
+        "label": "celinas.at/#drinks",
+        "url": "https://celinas.at/#drinks"
+      },
+      {
+        "label": "celinas.at home page",
+        "url": "https://celinas.at/"
+      }
+    ]
+  },
+  "d9ef8054c3": {
+    "about": "Coffee Break is a café in Dubrovnik. Its website lists 3 matcha or hojicha items, including Coffee • Matcha • Smoothies • Breakfast, Matcha Latte, Iced Strawberry Matcha. In its own words: “Discover Coffee Break Dubrovnik and Coffee Break Grab & Go. Great coffee, matcha, smoothies, protein drinks, overnight oats and fresh breakfast at two Dubrovnik locations”.",
+    "menu": [
+      {
+        "name": "Coffee • Matcha • Smoothies • Breakfast"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha"
+      }
+    ],
+    "hours": [
+      "Mon, Tue, Wed, Thu, Fri: 08:00 to 15:30"
+    ],
+    "hoursFrom": "website",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.coffeebreak-dubrovnik.info/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.coffeebreak-dubrovnik.info/#product-menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "coffeebreak-dubrovnik.info/#product-menu",
+        "url": "https://www.coffeebreak-dubrovnik.info/#product-menu"
+      },
+      {
+        "label": "coffeebreak-dubrovnik.info home page",
+        "url": "https://www.coffeebreak-dubrovnik.info/"
+      }
+    ]
+  },
+  "26dcc75fa5": {
+    "about": "Coffee Psycho Therapy is a coffee shop in Praha. Its website lists 11 matcha or hojicha items, including Matcha Latte, Ube Matcha Latte, Ledové Matcha Latte. In its own words: “Klidná kavárna na Vinohradech u náměstí Míru. Espresso od 65 Kč, matcha latte, domácí limonády a Wi-Fi. Po zavřeno · Út–Pá 8:00–18:00 · So–Ne 9:00–17:00”.",
+    "menu": [
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Ube Matcha Latte"
+      },
+      {
+        "name": "Ledové Matcha Latte"
+      },
+      {
+        "name": "Ledové jahodové Matcha Latte"
+      },
+      {
+        "name": "Ledové mango Matcha Latte"
+      },
+      {
+        "name": "Ledové kokosové Matcha Latte"
+      },
+      {
+        "name": "Ledové papaya Matcha Latte"
+      },
+      {
+        "name": "Matcha Tonic / Pink Tonic"
+      },
+      {
+        "name": "Ledové jablko a skořice Matcha Latte"
+      },
+      {
+        "name": "Ledové hruška a skořice Matcha Latte"
+      },
+      {
+        "name": "Ledové švestka a skořice Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.coffeepsychotherapy.cz/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://coffeepsychotherapy.cz/#menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "coffeepsychotherapy.cz/#menu",
+        "url": "https://coffeepsychotherapy.cz/#menu"
+      },
+      {
+        "label": "coffeepsychotherapy.cz home page",
+        "url": "https://coffeepsychotherapy.cz/"
+      }
+    ]
+  },
+  "fsq6a25ed7": {
+    "about": "Crepe Shibuya is a café in Milpitas. Its website lists 11 matcha or hojicha items, including Matcha Creme Brulee, Cream Brulee Matcha Shake, Tiramisu Matcha Latte.",
+    "menu": [
+      {
+        "name": "Matcha Creme Brulee"
+      },
+      {
+        "name": "Cream Brulee Matcha Shake"
+      },
+      {
+        "name": "Tiramisu Matcha Latte"
+      },
+      {
+        "name": "Strawberry Matcha Latte"
+      },
+      {
+        "name": "Strawberry Hojicha Latte"
+      },
+      {
+        "name": "Yuzu Matcha"
+      },
+      {
+        "name": "Sesame Hojicha Latte"
+      },
+      {
+        "name": "Matcha Soft Serve in a waffle cone"
+      },
+      {
+        "name": "Hojicha Soft Serve in a waffle cone"
+      },
+      {
+        "name": "Matcha Latte or your favorite drink"
+      },
+      {
+        "name": "Matcha latte or upgrade to selected drinks"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://crepeshibuya.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://crepeshibuya.com/#menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "crepeshibuya.com/#menu",
+        "url": "https://crepeshibuya.com/#menu"
+      }
+    ]
+  },
+  "1e52fa5f01": {
+    "about": "Dayon Coffee Co is a coffee shop in Oceanside.",
+    "matcha": "From its website: “Our best seller, made with matcha sourced from Kagoshima, Japan.” “Matcha sourced from Kagoshima, Japan.”",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://dayoncoffee.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "dayoncoffee.com/order/42040/locations/63577?add_cn_orde",
+        "url": "https://order.chownow.com/order/42040/locations/63577?add_cn_ordering_class=true&cn_channel=cn_website"
+      }
+    ]
+  },
+  "c6c41f9096": {
+    "about": "ドルチェ&プレミアムジェラート ハレテラス 松本店(Dolce&Premium Gelato Hare Terrace) is a dessert shop in 松本市. Its website lists 4 matcha or hojicha items, including 宇治、藤枝の抹茶をブレンドして作り上げた本格抹茶ジェラート, 気品あるホワイトチョコで作ったジェラートに和テイスト抹茶をプラス, 抹茶ラテ.",
+    "menu": [
+      {
+        "name": "宇治、藤枝の抹茶をブレンドして作り上げた本格抹茶ジェラート"
+      },
+      {
+        "name": "気品あるホワイトチョコで作ったジェラートに和テイスト抹茶をプラス"
+      },
+      {
+        "name": "抹茶ラテ"
+      },
+      {
+        "name": "ミニロール（あずき/チョコレート/抹茶/キャラメル）"
+      }
+    ],
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://hareterrace.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://hareterrace.com/#menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "hareterrace.com/#menu",
+        "url": "https://hareterrace.com/#menu"
+      }
+    ]
+  },
+  "fsq66b08e4": {
+    "about": "ハレTerrace is a dessert shop in 江東区. Its website lists 4 matcha or hojicha items, including 宇治、藤枝の抹茶をブレンドして作り上げた本格抹茶ジェラート, 気品あるホワイトチョコで作ったジェラートに和テイスト抹茶をプラス, 抹茶ラテ.",
+    "menu": [
+      {
+        "name": "宇治、藤枝の抹茶をブレンドして作り上げた本格抹茶ジェラート"
+      },
+      {
+        "name": "気品あるホワイトチョコで作ったジェラートに和テイスト抹茶をプラス"
+      },
+      {
+        "name": "抹茶ラテ"
+      },
+      {
+        "name": "ミニロール（あずき/チョコレート/抹茶/キャラメル）"
+      }
+    ],
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://hareterrace.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://hareterrace.com/#menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "hareterrace.com/#menu",
+        "url": "https://hareterrace.com/#menu"
+      }
+    ]
+  },
+  "d5350752b1": {
+    "about": "Heirloom Brewshop is a coffee shop in Raleigh. Its website lists 8 matcha or hojicha items, including Hojicha, Hojicha Latte, Matcha Latte.",
+    "menu": [
+      {
+        "name": "Hojicha",
+        "price": "$5"
+      },
+      {
+        "name": "Hojicha Latte",
+        "price": "$6"
+      },
+      {
+        "name": "Matcha Latte",
+        "price": "$7"
+      },
+      {
+        "name": "Matcha Tonic",
+        "price": "$7"
+      },
+      {
+        "name": "Matcha Lemonade",
+        "price": "$7"
+      },
+      {
+        "name": "Matcha Cloud",
+        "price": "$8"
+      },
+      {
+        "name": "ceremonial matcha, mascarpone & cream",
+        "price": "$12"
+      },
+      {
+        "name": "MATCHA AFFOGATO",
+        "price": "$10"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://heirloom-raleigh.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://heirloom-raleigh.com/weddings#DrinkMenu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "heirloom-raleigh.com/weddings#DrinkMenu",
+        "url": "https://heirloom-raleigh.com/weddings#DrinkMenu"
+      },
+      {
+        "label": "heirloom-raleigh.com home page",
+        "url": "https://heirloom-raleigh.com/"
+      }
+    ]
+  },
+  "2bd7fe6494": {
+    "about": "Hey!Pasta | Coffee | Matcha is a restaurant in Mladá Boleslav. Its website lists 3 matcha or hojicha items, including MATCHA LATTE, HOJICHA LATTE, YUZU MATCHA TONIC. In its own words: “Italské bistro Hey!Pasta – Tasty Food, Specialty Coffee & Matcha. Čerstvé těstoviny, výběrová káva od pražírny Doubleshot a matcha drinky v Mladé Boleslavi”.",
+    "menu": [
+      {
+        "name": "MATCHA LATTE"
+      },
+      {
+        "name": "HOJICHA LATTE"
+      },
+      {
+        "name": "YUZU MATCHA TONIC"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.heypasta.cz/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.heypasta.cz/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "heypasta.cz/menu",
+        "url": "https://www.heypasta.cz/menu"
+      },
+      {
+        "label": "heypasta.cz home page",
+        "url": "https://www.heypasta.cz/"
+      }
+    ]
+  },
+  "698c54dd8e": {
+    "about": "Hola Cafe Dallas is a café in Dallas. Its website lists 3 matcha or hojicha items, including Japanese matcha, strawberry purée, Horchata Matcha, Matcha Latte. In its own words: “Artisan coffee shop in Dallas with two locations: Oak Cliff & Uptown. Specialty lattes, matcha, horchata drinks & fresh food. Order online for pickup”.",
+    "menu": [
+      {
+        "name": "Japanese matcha, strawberry purée",
+        "price": "$6.75"
+      },
+      {
+        "name": "Horchata Matcha",
+        "price": "$7.25"
+      },
+      {
+        "name": "Matcha Latte",
+        "price": "$6.50"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.holacafedallas.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://holacafedallas.com/menu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "holacafedallas.com/menu",
+        "url": "https://holacafedallas.com/menu/"
+      },
+      {
+        "label": "holacafedallas.com home page",
+        "url": "https://holacafedallas.com/"
+      }
+    ]
+  },
+  "a52cdae283": {
+    "about": "Human and Tea Cordeliers is a tea room in Lyon. Its website lists 4 matcha or hojicha items, including MATCHA PUR JAPON, MATCHA & CACAO, MATCHA & FRAMBOISES.",
+    "matcha": "From its website: “L'or vert du Japon avec notre Matcha bio monté avec du lait chaud, disponible également en version Matcha Cacao.” “Signature Human & Tea, préparé minute avec nos matchas bio du Japon, du lait onctueux et servi sur un lit de glaçons.”",
+    "menu": [
+      {
+        "name": "MATCHA PUR JAPON",
+        "price": "6.00€"
+      },
+      {
+        "name": "MATCHA & CACAO",
+        "price": "6.00€"
+      },
+      {
+        "name": "MATCHA & FRAMBOISES",
+        "price": "8.00€"
+      },
+      {
+        "name": "Matcha Latte",
+        "price": "6.00€"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.humanandtea.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.humanandtea.com/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "humanandtea.com/menu",
+        "url": "https://www.humanandtea.com/menu"
+      }
+    ]
+  },
+  "a45fb3cca0": {
+    "about": "joy pilates & joy matcha and cofee is a café in Davie. Its website lists 6 matcha or hojicha items, including Pistachio Cloud Matcha, Chinola Matcha, Cookie Butter Matcha.",
+    "menu": [
+      {
+        "name": "Pistachio Cloud Matcha",
+        "price": "$6.00"
+      },
+      {
+        "name": "Chinola Matcha",
+        "price": "$6.00"
+      },
+      {
+        "name": "Cookie Butter Matcha",
+        "price": "$6.00"
+      },
+      {
+        "name": "Banana bae Matcha",
+        "price": "$6.00"
+      },
+      {
+        "name": "Joy Fresa Matcha",
+        "price": "$6.00"
+      },
+      {
+        "name": "Matcha cookies",
+        "price": "$2.00"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.joypilatesandmatcha.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "joypilatesandmatcha.com home page",
+        "url": "https://joy-matcha-and-coffee.square.site/"
+      }
+    ]
+  },
+  "c38acf01d3": {
+    "about": "Katachiware Bento Boxes is a Japanese restaurant in Melbourne. Its website lists 7 matcha or hojicha items, including Golden Tsuru Matcha Caddy, Persimmon Harmony Matcha Canister, Golden Dynasty Matcha Canister.",
+    "matcha": "From its website: “Our matcha kits include bowls, whisks, scoops, holders, and accessories designed to create a smooth, frothy matcha experience while celebrating the beauty of Japanese tea rituals.”",
+    "menu": [
+      {
+        "name": "Golden Tsuru Matcha Caddy",
+        "price": "$16.80"
+      },
+      {
+        "name": "Persimmon Harmony Matcha Canister",
+        "price": "$16.80"
+      },
+      {
+        "name": "Golden Dynasty Matcha Canister",
+        "price": "$16.80"
+      },
+      {
+        "name": "Imperial Jade Matcha Canister",
+        "price": "$16.80"
+      },
+      {
+        "name": "Cranes Dancing Among Sakura Matcha Canister",
+        "price": "$16.80"
+      },
+      {
+        "name": "Tsuru Akane Matcha Canister",
+        "price": "$16.80"
+      },
+      {
+        "name": "Stainless Steel Matcha Thermometer (135mm)",
+        "price": "$9.80"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.katachiware.com.au/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.katachiware.com.au/drinkware/matcha-accessories/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "katachiware.com.au/drinkware/matcha-accessories",
+        "url": "https://www.katachiware.com.au/drinkware/matcha-accessories/"
+      },
+      {
+        "label": "katachiware.com.au/drinkware/matcha-tea-sets",
+        "url": "https://www.katachiware.com.au/drinkware/matcha-tea-sets/"
+      }
+    ]
+  },
+  "3be220390e": {
+    "about": "Koyu Matcha Green Tea is a tea room in Dublin.",
+    "matcha": "From its website: “Our long-term relationships in Japan help us provide reliable supply, consistent quality and greater price stability in a fast-changing matcha market.”",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.koyumatcha.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "koyumatcha.com home page",
+        "url": "https://koyumatcha.com/"
+      }
+    ]
+  },
+  "e374efcdab": {
+    "about": "Lily Coffee, Tea & Bread (Laney Walker) is a bubble tea shop in Augusta. Its website lists 10 matcha or hojicha items, including Coconut Water with Matcha Foam, Oolong Tea with Matcha Foam, Matcha Green Tea.",
+    "matcha": "From its website: “Freshly brewed premium green tea blended with non-dairy creamer and organic matcha powder for a sweet, creamy, and smooth drink, topped with our homemade cheese foam”",
+    "menu": [
+      {
+        "name": "Coconut Water with Matcha Foam",
+        "price": "$6.75"
+      },
+      {
+        "name": "Oolong Tea with Matcha Foam",
+        "price": "$6.25"
+      },
+      {
+        "name": "Matcha Green Tea",
+        "price": "$6.00"
+      },
+      {
+        "name": "Brown Sugar Matcha Latte",
+        "price": "$6.75"
+      },
+      {
+        "name": "Raspberry Matcha Latte",
+        "price": "$8.00"
+      },
+      {
+        "name": "Taro Matcha Latte",
+        "price": "$8.00"
+      },
+      {
+        "name": "Matcha Green Tea with Cheese Foam",
+        "price": "$7.25"
+      },
+      {
+        "name": "Strawberry Matcha Latte",
+        "price": "$8.00"
+      },
+      {
+        "name": "Mango Matcha Latte",
+        "price": "$8.00"
+      },
+      {
+        "name": "White coffee with matcha foam",
+        "price": "$7.75"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://lily-coffee-tea-bread.square.site/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://lilycoffeeteabread.com/menu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "lily-coffee-tea-bread.square.site/menu",
+        "url": "https://lilycoffeeteabread.com/menu/"
+      }
+    ]
+  },
+  "e44ffce2a9": {
+    "about": "Matchaverket (Birkagatan) is a café in Stockholm. Its website lists 10 matcha or hojicha items, including VÅR FINASTE MATCHA, Toasted Coconut Matcha, White Chocolate Matcha. In its own words: “Matchabar på Birkagatan 19 i Vasastan, Stockholm. Nyvispad ceremoniell matcha, iskall matcha latte, hojicha, kaffe och nybakat. Öppet alla dagar”.",
+    "menu": [
+      {
+        "name": "VÅR FINASTE MATCHA",
+        "price": "399 kr"
+      },
+      {
+        "name": "Toasted Coconut Matcha"
+      },
+      {
+        "name": "White Chocolate Matcha"
+      },
+      {
+        "name": "Banana Bread Matcha"
+      },
+      {
+        "name": "Strawberry Matcha"
+      },
+      {
+        "name": "Toasted Coconut Hojicha"
+      },
+      {
+        "name": "White Chocolate Hojicha"
+      },
+      {
+        "name": "Caramel Hojicha"
+      },
+      {
+        "name": "Matcha White Chocolate"
+      },
+      {
+        "name": "Strawberry Cream Matcha"
+      }
+    ],
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.matchaverket.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://matchaverket.com/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "matchaverket.com home page",
+        "url": "https://matchaverket.com/"
+      },
+      {
+        "label": "matchaverket.com/menu",
+        "url": "https://matchaverket.com/menu"
+      },
+      {
+        "label": "matchaverket.com/cafe",
+        "url": "https://matchaverket.com/cafe"
+      }
+    ]
+  },
+  "fsq6a410d6": {
+    "about": "Matchaverket (Bergsunds strand) is a café in Stockholm. Its website lists 10 matcha or hojicha items, including VÅR FINASTE MATCHA, Toasted Coconut Matcha, White Chocolate Matcha. In its own words: “Matchabar på Birkagatan 19 i Vasastan, Stockholm. Nyvispad ceremoniell matcha, iskall matcha latte, hojicha, kaffe och nybakat. Öppet alla dagar”.",
+    "menu": [
+      {
+        "name": "VÅR FINASTE MATCHA",
+        "price": "399 kr"
+      },
+      {
+        "name": "Toasted Coconut Matcha"
+      },
+      {
+        "name": "White Chocolate Matcha"
+      },
+      {
+        "name": "Banana Bread Matcha"
+      },
+      {
+        "name": "Strawberry Matcha"
+      },
+      {
+        "name": "Toasted Coconut Hojicha"
+      },
+      {
+        "name": "White Chocolate Hojicha"
+      },
+      {
+        "name": "Caramel Hojicha"
+      },
+      {
+        "name": "Matcha White Chocolate"
+      },
+      {
+        "name": "Strawberry Cream Matcha"
+      }
+    ],
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.matchaverket.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://matchaverket.com/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "matchaverket.com home page",
+        "url": "https://matchaverket.com/"
+      },
+      {
+        "label": "matchaverket.com/menu",
+        "url": "https://matchaverket.com/menu"
+      },
+      {
+        "label": "matchaverket.com/cafe",
+        "url": "https://matchaverket.com/cafe"
+      }
+    ]
+  },
+  "e3a698f78e": {
+    "about": "Meccha Matcha (Artesia) is a dessert shop in Artesia. In its own words: “A matcha-centric tea shop specializing in 100% Japanese Premium Ceremonial Grade Matcha since 2018. Level up your life with us!”.",
+    "matcha": "From its website: “We source our matcha directly from Okabe, Japan.”",
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.mecchamatcha.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "mecchamatcha.com/online-order",
+        "url": "https://mecchamatcha-ca.square.site/online-order"
+      },
+      {
+        "label": "mecchamatcha.com home page",
+        "url": "https://www.mecchamatcha.com/"
+      }
+    ]
+  },
+  "fsq3bd616e": {
+    "about": "Meccha Matcha (Grand Prairie) is a restaurant in Grand Prairie. In its own words: “A matcha-centric tea shop specializing in 100% Japanese Premium Ceremonial Grade Matcha since 2018. Level up your life with us!”.",
+    "matcha": "From its website: “We source our matcha directly from Okabe, Japan.”",
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.mecchamatcha.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "mecchamatcha.com/online-order",
+        "url": "https://mecchamatcha-ca.square.site/online-order"
+      },
+      {
+        "label": "mecchamatcha.com home page",
+        "url": "https://www.mecchamatcha.com/"
+      }
+    ]
+  },
+  "fsq663662c": {
+    "about": "Meccha Matcha (Pittsburgh) is a café in Pittsburgh. In its own words: “A matcha-centric tea shop specializing in 100% Japanese Premium Ceremonial Grade Matcha since 2018. Level up your life with us!”.",
+    "matcha": "From its website: “We source our matcha directly from Okabe, Japan.”",
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.mecchamatcha.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "mecchamatcha.com/online-order",
+        "url": "https://mecchamatcha-ca.square.site/online-order"
+      },
+      {
+        "label": "mecchamatcha.com home page",
+        "url": "https://www.mecchamatcha.com/"
+      }
+    ]
+  },
+  "fsq69f27cd": {
+    "about": "Meccha Matcha (Long Beach) is a café in Long Beach. In its own words: “A matcha-centric tea shop specializing in 100% Japanese Premium Ceremonial Grade Matcha since 2018. Level up your life with us!”.",
+    "matcha": "From its website: “We source our matcha directly from Okabe, Japan.”",
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.mecchamatcha.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "mecchamatcha.com/online-order",
+        "url": "https://mecchamatcha-ca.square.site/online-order"
+      },
+      {
+        "label": "mecchamatcha.com home page",
+        "url": "https://www.mecchamatcha.com/"
+      }
+    ]
+  },
+  "2b2ce993fb": {
+    "about": "Midori Matcha Cafe (Lyon) is a café in Lyon. Its website lists 18 matcha or hojicha items, including NEW Cinnamon Roll Matcha Latte, Banana Bread Matcha Latte, Double Matcha Latte. In its own words: “Découvrez le meilleur matcha à Lyon chez MIDORI MATCHA CAFE. Savourez nos boissons et pâtisseries de qualité dans un cadre chaleureux”.",
+    "menu": [
+      {
+        "name": "NEW Cinnamon Roll Matcha Latte",
+        "price": "€6.5"
+      },
+      {
+        "name": "Banana Bread Matcha Latte",
+        "price": "€7.5"
+      },
+      {
+        "name": "Double Matcha Latte",
+        "price": "€6"
+      },
+      {
+        "name": "matcha avec lait",
+        "price": "€4.5"
+      },
+      {
+        "name": "matcha à l'eau glacé",
+        "price": "€4"
+      },
+      {
+        "name": "Creamy Matcha Glacé",
+        "price": "€6.5"
+      },
+      {
+        "name": "Chocolat blanc Matcha Latte",
+        "price": "€6"
+      },
+      {
+        "name": "Vanille Tonka Matcha Latte",
+        "price": "€6"
+      },
+      {
+        "name": "NEW Cinnamon Roll Hojicha Latte",
+        "price": "€4"
+      },
+      {
+        "name": "hojicha à l'eau glacé (sans lait)",
+        "price": "€5"
+      },
+      {
+        "name": "hojicha avec du lait (chaud ou glacé)",
+        "price": "€6"
+      },
+      {
+        "name": "double shots de hojicha avec du lait",
+        "price": "€4.5"
+      },
+      {
+        "name": "Creamy Hojicha Glacé",
+        "price": "€5.5"
+      },
+      {
+        "name": "Vanille Tonka Hojicha Latte",
+        "price": "€6"
+      },
+      {
+        "name": "Coco Matcha Latte",
+        "price": "€5.5"
+      },
+      {
+        "name": "Matcha Lemonade",
+        "price": "€4.5"
+      },
+      {
+        "name": "Genmaicha au matcha (Japon)",
+        "price": "€4"
+      },
+      {
+        "name": "Hojicha (Japon)",
+        "price": "€4.5"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://midorimatchacafe.fr/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://enomacafe.fr/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "midorimatchacafe.fr/menu",
+        "url": "https://enomacafe.fr/menu"
+      },
+      {
+        "label": "midorimatchacafe.fr home page",
+        "url": "https://enomacafe.fr/"
+      }
+    ]
+  },
+  "fsq6986451": {
+    "about": "Mina’s Matcha is a café in Seattle. Its website lists 3 matcha or hojicha items, including Strawberry Matcha, Banana Pudding Matcha, Ube Matcha.",
+    "menu": [
+      {
+        "name": "Strawberry Matcha"
+      },
+      {
+        "name": "Banana Pudding Matcha"
+      },
+      {
+        "name": "Ube Matcha"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.minasmatcha.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.minasmatcha.com/#menu-section"
+      }
+    ],
+    "sources": [
+      {
+        "label": "minasmatcha.com/#menu-section",
+        "url": "https://www.minasmatcha.com/#menu-section"
+      }
+    ]
+  },
+  "02036707cb": {
+    "about": "Mobar Coffee Co. (Los Angeles) is a coffee shop in Los Angeles.",
+    "matcha": "From its website: “Experience the vibrant, earthy flavors of our premium ceremonial-grade matcha, sourced through our relationship with a family-owned tea farm in Korea.”",
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.mobarcoffee.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "mobarcoffee.com/#DPPHBUYU2YR7FACUEMG3PIOO",
+        "url": "https://mobarcoffee.square.site/#DPPHBUYU2YR7FACUEMG3PIOO"
+      },
+      {
+        "label": "mobarcoffee.com/about-us",
+        "url": "https://mobarcoffee.com/about-us"
+      }
+    ]
+  },
+  "e272a12d0a": {
+    "about": "Mobar Coffee Co. (Montebello) is a coffee shop in Montebello.",
+    "matcha": "From its website: “Experience the vibrant, earthy flavors of our premium ceremonial-grade matcha, sourced through our relationship with a family-owned tea farm in Korea.”",
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.mobarcoffee.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "mobarcoffee.com/#DPPHBUYU2YR7FACUEMG3PIOO",
+        "url": "https://mobarcoffee.square.site/#DPPHBUYU2YR7FACUEMG3PIOO"
+      },
+      {
+        "label": "mobarcoffee.com/about-us",
+        "url": "https://mobarcoffee.com/about-us"
+      }
+    ]
+  },
+  "006735fbe7": {
+    "about": "moki35–espressobar is a café in Whangarei. Its website lists 3 matcha or hojicha items, including coconut matcha, DFQ matcha, matcha hot.",
+    "menu": [
+      {
+        "name": "coconut matcha"
+      },
+      {
+        "name": "DFQ matcha",
+        "price": "$10.50"
+      },
+      {
+        "name": "matcha hot"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://moki35.co.nz/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://moki35.co.nz/collections/product-page-menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "moki35.co.nz/collections/product-page-menu",
+        "url": "https://moki35.co.nz/collections/product-page-menu"
+      }
+    ]
+  },
+  "590f122c55": {
+    "about": "Mountain Mud Coffee Company is a coffee shop in Bradshaw. Its website lists 5 matcha or hojicha items, including Strawberry Cloud Matcha, Raspberry White Chocolate Matcha, Honey Vanilla Matcha.",
+    "menu": [
+      {
+        "name": "Strawberry Cloud Matcha"
+      },
+      {
+        "name": "Raspberry White Chocolate Matcha"
+      },
+      {
+        "name": "Honey Vanilla Matcha"
+      },
+      {
+        "name": "Cookie Butter Cloud Matcha"
+      },
+      {
+        "name": "Blueberry Matcha"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.mountainmudcoffee.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "http://www.mountainmudcoffee.com/#menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "mountainmudcoffee.com/#menu",
+        "url": "http://www.mountainmudcoffee.com/#menu"
+      }
+    ]
+  },
+  "b48f78a7e6": {
+    "about": "NumberTen Cafe & Bakery - Rotterdam is a café in Rotterdam. Its website lists 2 matcha or hojicha items, including Iced matcha met huisgemaakt aardbeien jam, Iced matcha met huisgemaakt mango jam.",
+    "menu": [
+      {
+        "name": "Iced matcha met huisgemaakt aardbeien jam",
+        "price": "€6,90"
+      },
+      {
+        "name": "Iced matcha met huisgemaakt mango jam",
+        "price": "€6,90"
+      }
+    ],
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.no10coffee.nl/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://numbertencafeandbakery.nl/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "no10coffee.nl/menu",
+        "url": "https://numbertencafeandbakery.nl/menu"
+      },
+      {
+        "label": "no10coffee.nl home page",
+        "url": "https://numbertencafeandbakery.nl/"
+      }
+    ]
+  },
+  "f95e615ab2": {
+    "about": "No 10 Coffee - Rotterdam is a coffee shop in Rotterdam. Its website lists 2 matcha or hojicha items, including Iced matcha met huisgemaakt aardbeien jam, Iced matcha met huisgemaakt mango jam.",
+    "menu": [
+      {
+        "name": "Iced matcha met huisgemaakt aardbeien jam",
+        "price": "€6,90"
+      },
+      {
+        "name": "Iced matcha met huisgemaakt mango jam",
+        "price": "€6,90"
+      }
+    ],
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.no10coffee.nl/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://numbertencafeandbakery.nl/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "no10coffee.nl/menu",
+        "url": "https://numbertencafeandbakery.nl/menu"
+      },
+      {
+        "label": "no10coffee.nl home page",
+        "url": "https://numbertencafeandbakery.nl/"
+      }
+    ]
+  },
+  "b29e1520f4": {
+    "about": "Paperboy Roasting Company is a coffee shop in Fontana.",
+    "matcha": "From its website: “Our housemade brown butter syrup, ceremonial-grade matcha, topped with creamy sweet corn cold foam, toasted corn flakes, and a sprinkle of salt.”",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://paperboyroasting.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "paperboyroasting.com/?location_id=L3R8Y78WS17MR&fulfillment=",
+        "url": "https://paperboyroasting.square.site/?location_id=L3R8Y78WS17MR&fulfillment=PICKUP"
+      },
+      {
+        "label": "paperboyroasting.com/cafe",
+        "url": "https://www.paperboyroasting.com/cafe"
+      }
+    ]
+  },
+  "600f4b7731": {
+    "about": "Runcible Spoon Bakery is a bakery in Nyack. Its website lists 2 matcha or hojicha items, including Fresh matcha over coconut water, Vanilla Matcha Cloud. In its own words: “A Nyack, NY cornerstone cafe bakery established 1988. Serving espresso, coffee, lattes, matcha, freshly baked pastries and desserts, classic and with a Korean twist”.",
+    "matcha": "From its website: “Our matcha is ceremonial grade and sourced from Kyoto, Japan.” “A beautiful shade of vibrant green, our matcha lattes are hand-whisked, and made with ceremonial-grade matcha from Kyoto, Japan.”",
+    "menu": [
+      {
+        "name": "Fresh matcha over coconut water",
+        "price": "$6.00"
+      },
+      {
+        "name": "Vanilla Matcha Cloud",
+        "price": "$7.50"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.runciblespoonnyack.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://runciblespoonbakery.cloveronline.com/menu/all"
+      }
+    ],
+    "sources": [
+      {
+        "label": "runciblespoonnyack.com/menu/all",
+        "url": "https://runciblespoonbakery.cloveronline.com/menu/all"
+      },
+      {
+        "label": "runciblespoonnyack.com home page",
+        "url": "https://www.runciblespoonnyack.com/"
+      }
+    ]
+  },
+  "d8ee1d01a2": {
+    "about": "SEALD Cafe is a coffee shop in New York. Its website lists 4 matcha or hojicha items, including Matcha Latte, Matcha Latte with fruit purée, Matcha, milk and strawberry. In its own words: “Seald Cafe makes coffee and matcha on East 9th Street in the East Village, seals each drink in a clear can, and delivers 250 to 1,000+ to NYC events”.",
+    "menu": [
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Matcha Latte with fruit purée"
+      },
+      {
+        "name": "Matcha, milk and strawberry"
+      },
+      {
+        "name": "Matcha Latte with syrup"
+      }
+    ],
+    "hours": [
+      "Tue, Wed: 10:00 to 18:00",
+      "Thu, Fri: 10:00 to 18:30",
+      "Sat: 10:00 to 19:00",
+      "Sun: 10:00 to 17:30"
+    ],
+    "hoursFrom": "website",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://sealdcafe.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://sealdcafe.com/#drinks"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sealdcafe.com/#drinks",
+        "url": "https://sealdcafe.com/#drinks"
+      },
+      {
+        "label": "sealdcafe.com home page",
+        "url": "https://sealdcafe.com/"
+      }
+    ]
+  },
+  "731dccefa3": {
+    "about": "Set Coffee is a coffee shop in Chino. Its website lists 6 matcha or hojicha items, including Matcha cold foam, matcha latte, COCO CLOUD MATCHA, Matcha cold foam, coconut water.",
+    "menu": [
+      {
+        "name": "Matcha cold foam, matcha latte"
+      },
+      {
+        "name": "COCO CLOUD MATCHA"
+      },
+      {
+        "name": "Matcha cold foam, coconut water"
+      },
+      {
+        "name": "MATCHA LATTE"
+      },
+      {
+        "name": "STRAWBERRY MATCHA LATTE (ICED)"
+      },
+      {
+        "name": "MAPLE HŌJICHA LATTE"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://setcoffeeco.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://setcoffeeco.com/#menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "setcoffeeco.com/#menu",
+        "url": "https://setcoffeeco.com/#menu"
+      }
+    ]
+  },
+  "54025419df": {
+    "about": "SORO Coffee is a coffee shop in Los Angeles. Its website lists 5 matcha or hojicha items, including Matcha Latte, Matcha Cream Latte, Matcha Yuzu Latte. In its own words: “Specialty coffee, matcha and tea café at 601 Wilshire Blvd in downtown LA, near 7th St/Metro Center. Open Mon–Fri 7 AM–3 PM, Sat 8 AM–3 PM. Laptops welcome”.",
+    "menu": [
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Matcha Cream Latte"
+      },
+      {
+        "name": "Matcha Yuzu Latte"
+      },
+      {
+        "name": "Strawberry Matcha"
+      },
+      {
+        "name": "Mango Matcha"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.sorocoffee.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://sorocoffee.com/#menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sorocoffee.com/#menu",
+        "url": "https://sorocoffee.com/#menu"
+      },
+      {
+        "label": "sorocoffee.com home page",
+        "url": "https://sorocoffee.com/"
+      }
+    ]
+  },
+  "6c2b30161d": {
+    "about": "Steeltown Coffee & Tea is a coffee shop in Pittsburg. Its website lists 2 matcha or hojicha items, including Matcha Tea Latte, Iced Matcha Tea Latte.",
+    "menu": [
+      {
+        "name": "Matcha Tea Latte",
+        "price": "$6.25"
+      },
+      {
+        "name": "Iced Matcha Tea Latte",
+        "price": "$6.25"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://steeltowncoffee.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "steeltowncoffee.com home page",
+        "url": "https://steeltowncoffee.square.site/"
+      }
+    ]
+  },
+  "fsq6aa8800": {
+    "about": "Stucy’s Cafe is a coffee shop in Surrey. Its website lists 6 matcha or hojicha items, including MANGO MATCHA, Matcha Latte, Strawberry Matcha.",
+    "menu": [
+      {
+        "name": "MANGO MATCHA"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Strawberry Matcha"
+      },
+      {
+        "name": "Raspberry Matcha"
+      },
+      {
+        "name": "Blueberry Matcha"
+      },
+      {
+        "name": "Lavender Matcha"
+      }
+    ],
+    "hours": [
+      "Mon, Tue, Wed, Thu, Fri: 07:30 to 19:30",
+      "Sat, Sun: 08:00 to 20:30"
+    ],
+    "hoursFrom": "website",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://stucy.ca/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://stucy.ca/#menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "stucy.ca/#menu",
+        "url": "https://stucy.ca/#menu"
+      },
+      {
+        "label": "stucy.ca home page",
+        "url": "https://stucy.ca/"
+      }
+    ]
+  },
+  "d78660c83a": {
+    "about": "Matcha Bar tamatcha is a café in Ostrava. Its website lists 4 matcha or hojicha items, including Matcha Cloud, Iced / Hot Matcha Latté, Iced Matcha Latté. In its own words: “První matcha bar v Ostravě. Ceremoniální matcha té nejvyšší kvality z prefektury Kagoshima — Matcha Fizz, Cloud, latté i Yerba Maté. Na Hradbách 1481/6, Ostrava-Centrum”.",
+    "menu": [
+      {
+        "name": "Matcha Cloud"
+      },
+      {
+        "name": "Iced / Hot Matcha Latté"
+      },
+      {
+        "name": "Iced Matcha Latté"
+      },
+      {
+        "name": "Hot Matcha Latté"
+      }
+    ],
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.tamatcha.cz/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://tamatcha.cz/#menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "tamatcha.cz/#menu",
+        "url": "https://tamatcha.cz/#menu"
+      },
+      {
+        "label": "tamatcha.cz home page",
+        "url": "https://tamatcha.cz/"
+      }
+    ]
+  },
+  "fsq6a7da92": {
+    "about": "Tamatcha is a café. Its website lists 4 matcha or hojicha items, including Matcha Cloud, Iced / Hot Matcha Latté, Iced Matcha Latté. In its own words: “První matcha bar v Ostravě. Ceremoniální matcha té nejvyšší kvality z prefektury Kagoshima — Matcha Fizz, Cloud, latté i Yerba Maté. Na Hradbách 1481/6, Ostrava-Centrum”.",
+    "menu": [
+      {
+        "name": "Matcha Cloud"
+      },
+      {
+        "name": "Iced / Hot Matcha Latté"
+      },
+      {
+        "name": "Iced Matcha Latté"
+      },
+      {
+        "name": "Hot Matcha Latté"
+      }
+    ],
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.tamatcha.cz/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://tamatcha.cz/#menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "tamatcha.cz/#menu",
+        "url": "https://tamatcha.cz/#menu"
+      },
+      {
+        "label": "tamatcha.cz home page",
+        "url": "https://tamatcha.cz/"
+      }
+    ]
+  },
+  "862f466c93": {
+    "about": "Teaffe is a bubble tea shop in Budapest. Its website lists 5 matcha or hojicha items, including Matcha Coconut Water, Matcha Latte, Strawberry Matcha LatteNEW. In its own words: “Bubble tea (boba), matcha and specialty coffee at Czuczor utca 3., by Fővám tér and Corvinus University. Order ahead, collect stamps, study with us”.",
+    "menu": [
+      {
+        "name": "Matcha Coconut Water"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Strawberry Matcha LatteNEW"
+      },
+      {
+        "name": "Matcha Sea Salt Cloud Tapioca MilkteaNEW"
+      },
+      {
+        "name": "Matcha Coconut WaterNEW"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://teaffebudapest.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://teaffebudapest.com/en#menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "teaffebudapest.com/en#menu",
+        "url": "https://teaffebudapest.com/en#menu"
+      },
+      {
+        "label": "teaffebudapest.com/en",
+        "url": "https://teaffebudapest.com/en"
+      }
+    ]
+  },
+  "9086358795": {
+    "about": "The Power Plant Coffee is a coffee shop in Moss Landing. Its website lists 3 matcha or hojicha items, including MATCHA LATTE, COFFEE, MATCHA & TEA, Iced banana bread matcha.",
+    "menu": [
+      {
+        "name": "MATCHA LATTE"
+      },
+      {
+        "name": "COFFEE, MATCHA & TEA"
+      },
+      {
+        "name": "Iced banana bread matcha"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://thepowerplant.store/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://thepowerplant.store/#menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "thepowerplant.store/#menu",
+        "url": "https://thepowerplant.store/#menu"
+      },
+      {
+        "label": "thepowerplant.store home page",
+        "url": "https://thepowerplant.store/"
+      }
+    ]
+  },
+  "1767586a3a": {
+    "about": "The Mochi Donut Cafe&Bakery is a café in Plainville. Its website lists 2 matcha or hojicha items, including Matcha, Matcha crepe cake.",
+    "menu": [
+      {
+        "name": "Matcha",
+        "price": "$7.95"
+      },
+      {
+        "name": "Matcha crepe cake",
+        "price": "$18"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://Www.themochidonutcafe.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.themochidonutcafe.com/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "www.themochidonutcafe.com/menu",
+        "url": "https://www.themochidonutcafe.com/menu"
       }
     ]
   }
