@@ -33537,41 +33537,49 @@
       {
         "name": "Miyabi Takumi Ceremonial Matcha (50g)",
         "url": "http://Chottomatcha.net/products/miyabi-takumi-matcha",
-        "price": "9000.00 PHP"
+        "price": "9000.00 JPY"
       },
       {
         "name": "ASA Matcha Powder (50g)",
         "url": "http://Chottomatcha.net/products/asa-matcha-powder",
-        "price": "8000.00 PHP"
+        "price": "8000.00 JPY"
       },
       {
         "name": "KURA Ceremonial Matcha (150g)",
         "url": "http://Chottomatcha.net/products/kura-matcha-150g",
-        "price": "16000.00 PHP"
+        "price": "16000.00 JPY"
       },
       {
         "name": "Matcha Stick (15g)",
         "url": "http://Chottomatcha.net/products/matcha-stick-15g",
-        "price": "3600.00 PHP"
+        "price": "3600.00 JPY"
       },
       {
         "name": "IKI Matcha Powder (50g)",
         "url": "http://Chottomatcha.net/products/iki-matcha-powder",
-        "price": "6000.00 PHP"
+        "price": "6000.00 JPY"
       },
       {
         "name": "Chotto Hojicha Can (30g)",
         "url": "http://Chottomatcha.net/products/chotto-hojicha-can",
-        "price": "3500.00 PHP"
+        "price": "3500.00 JPY"
       },
       {
         "name": "Chotto Matcha Can (30g)",
         "url": "http://Chottomatcha.net/products/chotto-matcha-can",
-        "price": "4000.00 PHP"
+        "price": "4000.00 JPY"
       }
     ],
     "shopFrom": "chottomatcha.net",
     "facts": [
+      [
+        "Add-ons",
+        "Matcha ice cream +¥400, almond or oat milk +¥100, ceremonial grade matcha base +¥500"
+      ],
+      [
+        "Hours",
+        "The website gives 9:00 to 18:00 daily for the Asakusa shop"
+      ],
       [
         "One website, several shops",
         "This information is from the website all its shops share, so it may differ at this one"
@@ -33589,14 +33597,99 @@
     ],
     "sources": [
       {
-        "label": "chottomatcha.net/pages/our-story",
-        "url": "https://chottomatcha.net/pages/our-story"
+        "label": "Café menu (images)",
+        "url": "https://chottomatcha.net/pages/matcha-menu"
       },
       {
-        "label": "chottomatcha.net home page",
-        "url": "https://chottomatcha.net/"
+        "label": "Asakusa visit page",
+        "url": "https://chottomatcha.net/pages/visit-asakusa"
+      },
+      {
+        "label": "chottomatcha.net/pages/our-story",
+        "url": "https://chottomatcha.net/pages/our-story"
       }
-    ]
+    ],
+    "menu": [
+      {
+        "name": "Highest grade matcha latte, Kyoto",
+        "price": "¥1,580",
+        "note": "Okumidori and Saemidori, first harvest."
+      },
+      {
+        "name": "Highest grade matcha latte, Kagoshima",
+        "price": "¥1,380",
+        "note": "Yutaka Midori and Okumidori, first harvest."
+      },
+      {
+        "name": "Highest grade matcha latte, Mt. Fuji",
+        "price": "¥1,280",
+        "note": "Okuyutaka, Yabukita and Kanaya Midori."
+      },
+      {
+        "name": "Hanami matcha latte",
+        "price": "¥1,050 / ¥1,000",
+        "note": "With hanami dango. Noppo (tall) / Chibi (short)."
+      },
+      {
+        "name": "Matcha float",
+        "price": "¥1,100 / ¥1,050",
+        "note": "Noppo (tall) / Chibi (short)"
+      },
+      {
+        "name": "Strawberry matcha latte",
+        "price": "¥880 / ¥830",
+        "note": "Noppo (tall) / Chibi (short)"
+      },
+      {
+        "name": "Banana pudding matcha",
+        "price": "¥1,100 / ¥1,050",
+        "note": "Noppo (tall) / Chibi (short)"
+      },
+      {
+        "name": "Authentic matcha latte",
+        "price": "¥830 / ¥780",
+        "note": "Noppo (tall) / Chibi (short)"
+      },
+      {
+        "name": "Local matcha latte",
+        "price": "¥830 / ¥780",
+        "note": "Smoother; the menu calls it good for beginners."
+      },
+      {
+        "name": "Matcha lemonade",
+        "price": "¥880 / ¥830",
+        "note": "Noppo (tall) / Chibi (short)"
+      },
+      {
+        "name": "Dirty matcha latte",
+        "price": "¥950 / ¥900",
+        "note": "Noppo (tall) / Chibi (short)"
+      },
+      {
+        "name": "Coconut water matcha",
+        "price": "¥880 / ¥830",
+        "note": "Noppo (tall) / Chibi (short)"
+      },
+      {
+        "name": "Water matcha (cold brew)",
+        "price": "¥830 / ¥780",
+        "note": "Noppo (tall) / Chibi (short)"
+      },
+      {
+        "name": "Marshmallow cloudy matcha",
+        "price": "¥960 / ¥910",
+        "note": "Noppo (tall) / Chibi (short)"
+      },
+      {
+        "name": "Ube matcha einspanner",
+        "price": "¥950 / ¥900",
+        "note": "Noppo (tall) / Chibi (short)"
+      }
+    ],
+    "hours": [
+      "Daily: 9:00 to 18:00"
+    ],
+    "hoursFrom": "website"
   },
   "acf4f5ad44": {
     "about": "Chotto Matcha -Arcovia is a café in Pasig. It sells matcha to take home through its own online shop. In its own words: “Indulge in Japan’s finest matcha. Chotto Matcha offers premium Shizuoka teas and elegant desserts, crafted with care for those who appreciate quality and tradition”.",
@@ -33605,37 +33698,37 @@
       {
         "name": "Miyabi Takumi Ceremonial Matcha (50g)",
         "url": "http://Chottomatcha.net/products/miyabi-takumi-matcha",
-        "price": "9000.00 PHP"
+        "price": "9000.00 JPY"
       },
       {
         "name": "ASA Matcha Powder (50g)",
         "url": "http://Chottomatcha.net/products/asa-matcha-powder",
-        "price": "8000.00 PHP"
+        "price": "8000.00 JPY"
       },
       {
         "name": "KURA Ceremonial Matcha (150g)",
         "url": "http://Chottomatcha.net/products/kura-matcha-150g",
-        "price": "16000.00 PHP"
+        "price": "16000.00 JPY"
       },
       {
         "name": "Matcha Stick (15g)",
         "url": "http://Chottomatcha.net/products/matcha-stick-15g",
-        "price": "3600.00 PHP"
+        "price": "3600.00 JPY"
       },
       {
         "name": "IKI Matcha Powder (50g)",
         "url": "http://Chottomatcha.net/products/iki-matcha-powder",
-        "price": "6000.00 PHP"
+        "price": "6000.00 JPY"
       },
       {
         "name": "Chotto Hojicha Can (30g)",
         "url": "http://Chottomatcha.net/products/chotto-hojicha-can",
-        "price": "3500.00 PHP"
+        "price": "3500.00 JPY"
       },
       {
         "name": "Chotto Matcha Can (30g)",
         "url": "http://Chottomatcha.net/products/chotto-matcha-can",
-        "price": "4000.00 PHP"
+        "price": "4000.00 JPY"
       }
     ],
     "shopFrom": "chottomatcha.net",
@@ -33673,37 +33766,37 @@
       {
         "name": "Miyabi Takumi Ceremonial Matcha (50g)",
         "url": "http://Chottomatcha.net/products/miyabi-takumi-matcha",
-        "price": "9000.00 PHP"
+        "price": "9000.00 JPY"
       },
       {
         "name": "ASA Matcha Powder (50g)",
         "url": "http://Chottomatcha.net/products/asa-matcha-powder",
-        "price": "8000.00 PHP"
+        "price": "8000.00 JPY"
       },
       {
         "name": "KURA Ceremonial Matcha (150g)",
         "url": "http://Chottomatcha.net/products/kura-matcha-150g",
-        "price": "16000.00 PHP"
+        "price": "16000.00 JPY"
       },
       {
         "name": "Matcha Stick (15g)",
         "url": "http://Chottomatcha.net/products/matcha-stick-15g",
-        "price": "3600.00 PHP"
+        "price": "3600.00 JPY"
       },
       {
         "name": "IKI Matcha Powder (50g)",
         "url": "http://Chottomatcha.net/products/iki-matcha-powder",
-        "price": "6000.00 PHP"
+        "price": "6000.00 JPY"
       },
       {
         "name": "Chotto Hojicha Can (30g)",
         "url": "http://Chottomatcha.net/products/chotto-hojicha-can",
-        "price": "3500.00 PHP"
+        "price": "3500.00 JPY"
       },
       {
         "name": "Chotto Matcha Can (30g)",
         "url": "http://Chottomatcha.net/products/chotto-matcha-can",
-        "price": "4000.00 PHP"
+        "price": "4000.00 JPY"
       }
     ],
     "shopFrom": "chottomatcha.net",
@@ -80438,7 +80531,7 @@
     ]
   },
   "973aab95b9": {
-    "about": "Sencha Tea Bar (Madison) is a tea room in Madison. It sells matcha to take home through its own online shop.",
+    "about": "Sencha Tea Bar's shop on State Street, Madison. The tea company publishes one in-store menu for its shops, with a matcha list made with ceremonial matcha.",
     "shop": [
       {
         "name": "Ceremonial Matcha",
@@ -80462,12 +80555,43 @@
       {
         "label": "Website",
         "url": "https://senchateabar.com/"
+      },
+      {
+        "label": "In-store menu",
+        "url": "https://senchateabar.com/pages/in-store-menu"
       }
     ],
     "sources": [
       {
+        "label": "In-store menu (images)",
+        "url": "https://senchateabar.com/pages/in-store-menu"
+      },
+      {
         "label": "senchateabar.com home page",
         "url": "https://senchateabar.com/"
+      }
+    ],
+    "matcha": "The in-store menu says its matcha drinks are made with ceremonial matcha, hot or iced.",
+    "menu": [
+      {
+        "name": "Matcha milk tea",
+        "price": "$8.50 / $9.00",
+        "note": "Ceremonial matcha, simple syrup, lactose free cream. Hot or iced."
+      },
+      {
+        "name": "Blueberry oatmilk matcha",
+        "price": "$8.50 / $9.00",
+        "note": "Ceremonial matcha, blueberry, oat milk."
+      },
+      {
+        "name": "Brown sugar matcha",
+        "price": "$8.50 / $9.00",
+        "note": "Ceremonial matcha, brown sugar, lactose free cream."
+      },
+      {
+        "name": "Toasted coconut matcha",
+        "price": "$8.50 / $9.00",
+        "note": "With vanilla bean cold foam and toasted coconut flakes."
       }
     ]
   },
@@ -102487,6 +102611,503 @@
       {
         "label": "zouxbar.com home page",
         "url": "https://zouxbar.com/"
+      }
+    ]
+  },
+  "fsq592f2aa": {
+    "about": "Sencha Tea Bar's shop at the Mall of America in Bloomington. The tea company publishes one in-store menu for its shops, with a matcha list made with ceremonial matcha.",
+    "matcha": "The in-store menu says its matcha drinks are made with ceremonial matcha, hot or iced.",
+    "menu": [
+      {
+        "name": "Matcha milk tea",
+        "price": "$8.50 / $9.00",
+        "note": "Ceremonial matcha, simple syrup, lactose free cream. Hot or iced."
+      },
+      {
+        "name": "Blueberry oatmilk matcha",
+        "price": "$8.50 / $9.00",
+        "note": "Ceremonial matcha, blueberry, oat milk."
+      },
+      {
+        "name": "Brown sugar matcha",
+        "price": "$8.50 / $9.00",
+        "note": "Ceremonial matcha, brown sugar, lactose free cream."
+      },
+      {
+        "name": "Toasted coconut matcha",
+        "price": "$8.50 / $9.00",
+        "note": "With vanilla bean cold foam and toasted coconut flakes."
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha",
+        "url": "https://senchateabar.com/products/ceremonial-matcha",
+        "price": "$19.99",
+        "note": "2"
+      }
+    ],
+    "shopFrom": "senchateabar.com",
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ],
+      [
+        "Matcha to take home",
+        "Sells matcha or hojicha in its own online shop; see the list on this page"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://senchateabar.com/"
+      },
+      {
+        "label": "In-store menu",
+        "url": "https://senchateabar.com/pages/in-store-menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "In-store menu (images)",
+        "url": "https://senchateabar.com/pages/in-store-menu"
+      }
+    ]
+  },
+  "b3a3f532ea": {
+    "about": "Sencha Tea Bar's shop at Uptown Minneapolis. The tea company publishes one in-store menu for its shops, with a matcha list made with ceremonial matcha.",
+    "matcha": "The in-store menu says its matcha drinks are made with ceremonial matcha, hot or iced.",
+    "menu": [
+      {
+        "name": "Matcha milk tea",
+        "price": "$8.50 / $9.00",
+        "note": "Ceremonial matcha, simple syrup, lactose free cream. Hot or iced."
+      },
+      {
+        "name": "Blueberry oatmilk matcha",
+        "price": "$8.50 / $9.00",
+        "note": "Ceremonial matcha, blueberry, oat milk."
+      },
+      {
+        "name": "Brown sugar matcha",
+        "price": "$8.50 / $9.00",
+        "note": "Ceremonial matcha, brown sugar, lactose free cream."
+      },
+      {
+        "name": "Toasted coconut matcha",
+        "price": "$8.50 / $9.00",
+        "note": "With vanilla bean cold foam and toasted coconut flakes."
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha",
+        "url": "https://senchateabar.com/products/ceremonial-matcha",
+        "price": "$19.99",
+        "note": "2"
+      }
+    ],
+    "shopFrom": "senchateabar.com",
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ],
+      [
+        "Matcha to take home",
+        "Sells matcha or hojicha in its own online shop; see the list on this page"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://senchateabar.com/"
+      },
+      {
+        "label": "In-store menu",
+        "url": "https://senchateabar.com/pages/in-store-menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "In-store menu (images)",
+        "url": "https://senchateabar.com/pages/in-store-menu"
+      }
+    ]
+  },
+  "3f625ec001": {
+    "about": "Sencha Tea Bar's shop on Grand Avenue, St. Paul. The tea company publishes one in-store menu for its shops, with a matcha list made with ceremonial matcha.",
+    "matcha": "The in-store menu says its matcha drinks are made with ceremonial matcha, hot or iced.",
+    "menu": [
+      {
+        "name": "Matcha milk tea",
+        "price": "$8.50 / $9.00",
+        "note": "Ceremonial matcha, simple syrup, lactose free cream. Hot or iced."
+      },
+      {
+        "name": "Blueberry oatmilk matcha",
+        "price": "$8.50 / $9.00",
+        "note": "Ceremonial matcha, blueberry, oat milk."
+      },
+      {
+        "name": "Brown sugar matcha",
+        "price": "$8.50 / $9.00",
+        "note": "Ceremonial matcha, brown sugar, lactose free cream."
+      },
+      {
+        "name": "Toasted coconut matcha",
+        "price": "$8.50 / $9.00",
+        "note": "With vanilla bean cold foam and toasted coconut flakes."
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha",
+        "url": "https://senchateabar.com/products/ceremonial-matcha",
+        "price": "$19.99",
+        "note": "2"
+      }
+    ],
+    "shopFrom": "senchateabar.com",
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ],
+      [
+        "Matcha to take home",
+        "Sells matcha or hojicha in its own online shop; see the list on this page"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://senchateabar.com/"
+      },
+      {
+        "label": "In-store menu",
+        "url": "https://senchateabar.com/pages/in-store-menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "In-store menu (images)",
+        "url": "https://senchateabar.com/pages/in-store-menu"
+      }
+    ]
+  },
+  "870367f32a": {
+    "about": "Sencha Tea Bar's shop at Woodbury. The tea company publishes one in-store menu for its shops, with a matcha list made with ceremonial matcha.",
+    "matcha": "The in-store menu says its matcha drinks are made with ceremonial matcha, hot or iced.",
+    "menu": [
+      {
+        "name": "Matcha milk tea",
+        "price": "$8.50 / $9.00",
+        "note": "Ceremonial matcha, simple syrup, lactose free cream. Hot or iced."
+      },
+      {
+        "name": "Blueberry oatmilk matcha",
+        "price": "$8.50 / $9.00",
+        "note": "Ceremonial matcha, blueberry, oat milk."
+      },
+      {
+        "name": "Brown sugar matcha",
+        "price": "$8.50 / $9.00",
+        "note": "Ceremonial matcha, brown sugar, lactose free cream."
+      },
+      {
+        "name": "Toasted coconut matcha",
+        "price": "$8.50 / $9.00",
+        "note": "With vanilla bean cold foam and toasted coconut flakes."
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha",
+        "url": "https://senchateabar.com/products/ceremonial-matcha",
+        "price": "$19.99",
+        "note": "2"
+      }
+    ],
+    "shopFrom": "senchateabar.com",
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ],
+      [
+        "Matcha to take home",
+        "Sells matcha or hojicha in its own online shop; see the list on this page"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://senchateabar.com/"
+      },
+      {
+        "label": "In-store menu",
+        "url": "https://senchateabar.com/pages/in-store-menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "In-store menu (images)",
+        "url": "https://senchateabar.com/pages/in-store-menu"
+      }
+    ]
+  },
+  "fsq6a49563": {
+    "about": "WALL Café is a café at Wall 32 in Kiel whose menu has its own Matcha section.",
+    "matcha": "Its menu lists iced matcha lattes, fruit and sea salt versions, and seasonal matcha drinks with flavoured foam.",
+    "menu": [
+      {
+        "name": "Iced matcha latte",
+        "price": "€6.00"
+      },
+      {
+        "name": "Dirty matcha latte (with espresso)",
+        "price": "€6.50"
+      },
+      {
+        "name": "Iced matcha fruit",
+        "price": "€6.50"
+      },
+      {
+        "name": "Sea salt vanilla matcha",
+        "price": "€6.90"
+      },
+      {
+        "name": "White chocolate matcha",
+        "price": "€7.90",
+        "note": "With matcha foam."
+      },
+      {
+        "name": "Pumpkin spice matcha",
+        "price": "€7.90",
+        "note": "With vanilla foam."
+      },
+      {
+        "name": "Cinnamon roll matcha",
+        "price": "€7.90",
+        "note": "With vanilla foam."
+      },
+      {
+        "name": "Spekulatius matcha",
+        "price": "€7.90",
+        "note": "With vanilla foam."
+      }
+    ],
+    "hours": [
+      "Mon to Thu: 10:00 to 19:00",
+      "Fri and Sat: 10:00 to 22:00",
+      "Sun: 10:00 to 19:00"
+    ],
+    "hoursFrom": "website",
+    "links": [
+      {
+        "label": "Menu",
+        "url": "https://wall-cafe.de/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu page",
+        "url": "https://wall-cafe.de/menu"
+      }
+    ]
+  },
+  "063e6e7766": {
+    "about": "Papu Cafe is a café on Mariankatu in Helsinki serving coffee, desserts and food, with matcha and hojicha drinks on its drinks menu.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "price": "€5.90"
+      },
+      {
+        "name": "Iced matcha latte",
+        "price": "€5.90"
+      },
+      {
+        "name": "Iced matcha strawberry latte",
+        "price": "€7.20"
+      },
+      {
+        "name": "Iced yuzu matcha latte",
+        "price": "€7.50"
+      },
+      {
+        "name": "Iced matcha cloud coco latte",
+        "price": "€7.50"
+      },
+      {
+        "name": "Hojicha latte",
+        "price": "€5.90"
+      },
+      {
+        "name": "Iced hojicha latte",
+        "price": "€6.50"
+      }
+    ],
+    "hours": [
+      "Sun to Wed: 8:30 to 17:00",
+      "Thu to Sat: 8:30 to 18:00"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Milk",
+        "Organic or oat milk; coconut, almond or soy +€1"
+      ],
+      [
+        "Syrup",
+        "+€0.70"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://papucafe.com/"
+      },
+      {
+        "label": "Drinks menu",
+        "url": "https://papucafe.com/coffee-menu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Drinks menu",
+        "url": "https://papucafe.com/coffee-menu/"
+      }
+    ]
+  },
+  "8567cd75db": {
+    "about": "Donkey Garden is an all-day café, restaurant and cocktail bar on Skra Street in Thessaloniki that describes itself as a zero food waste concept.",
+    "matcha": "Its drinks list says its matcha is ground Japanese green tea leaves.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "price": "€4.50",
+        "note": "With milk and gingerbread syrup."
+      },
+      {
+        "name": "Matcha raspberry latte",
+        "price": "€5.00"
+      },
+      {
+        "name": "Matcha lemonade",
+        "price": "€4.50",
+        "note": "With homemade lemonade."
+      },
+      {
+        "name": "Orange blue matcha",
+        "price": "€5.00",
+        "note": "Butterfly pea flower with orange juice (no green tea)."
+      },
+      {
+        "name": "Blue matcha latte",
+        "price": "€4.50",
+        "note": "Butterfly pea flower with milk (no green tea)."
+      }
+    ],
+    "hours": [
+      "Every day: 9:00 to 19:30"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "Skra 3, Thessaloniki 546 22"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.donkeygarden.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.donkeygarden.com/menus"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu page",
+        "url": "https://www.donkeygarden.com/menus"
+      }
+    ]
+  },
+  "fsq5944c69": {
+    "about": "Mojiko Saryo is a tea house in the Mojiko Yusen Building on the Mojiko waterfront in Kitakyushu, known for baked curry, with a list of matcha sweets and tea.",
+    "matcha": "Its sweets list includes whisked matcha served with a sweet, matcha soft serve, a matcha shake, a matcha parfait and, from July to September, Uji kintoki shaved ice.",
+    "menu": [
+      {
+        "name": "抹茶(菓子付き) (whisked matcha with a sweet)",
+        "price": "¥850"
+      },
+      {
+        "name": "抹茶づくし (matcha selection)",
+        "price": "¥950"
+      },
+      {
+        "name": "抹茶パフェ (matcha parfait)",
+        "price": "¥1,350"
+      },
+      {
+        "name": "抹茶シェイク (matcha shake)",
+        "price": "¥800"
+      },
+      {
+        "name": "抹茶フロート (matcha float)",
+        "price": "¥750"
+      },
+      {
+        "name": "抹茶ソフト (matcha soft serve)",
+        "price": "¥580"
+      },
+      {
+        "name": "お茶屋さんの宇治金時 (Uji kintoki shaved ice)",
+        "price": "¥750",
+        "note": "July to September."
+      },
+      {
+        "name": "ほっとグリーンティー (hot green tea)",
+        "price": "¥600"
+      },
+      {
+        "name": "グリーンティー (sweet green tea)",
+        "price": "¥550"
+      }
+    ],
+    "facts": [
+      [
+        "Prices",
+        "The menu shows prices before consumption tax"
+      ],
+      [
+        "Address",
+        "Mojiko Yusen Building 1F, 7-8 Minatomachi, Moji-ku, Kitakyushu"
+      ],
+      [
+        "Phone",
+        "093-332-7122"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://mojikosaryo.com"
+      },
+      {
+        "label": "Menu",
+        "url": "https://mojikosaryo.com/menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu page, 甘味 tab",
+        "url": "https://mojikosaryo.com/menu"
       }
     ]
   }
