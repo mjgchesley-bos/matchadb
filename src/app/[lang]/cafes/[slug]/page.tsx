@@ -282,7 +282,8 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
           <CafeMenuManager cafeId={c.id} fallbackTitle={t("cafe.menu.h2")}>
             <>
             {/* an owned page that shows its menu doesn't also say we haven't seen one */}
-            {!(claimed && !!profile?.menu?.length && (c.via === "name" || c.via === "reported")) && (
+            {/* A menu we read from the café's site makes "we could not read a menu" untrue, so that note is left out. */}
+            {!(!!profile?.menu?.length && (c.via === "name" || (claimed && c.via === "reported"))) && (
               <p className="text-sm text-ink-muted">
                 {c.via === "name" ? t("cafe.menu.name") : c.via === "reported" ? t("cafe.menu.reported") : c.via === "owner" ? t("cafe.menu.owner") : t("cafe.menu.web", { date: fmtDate(c.checked, lang) })}
               </p>
