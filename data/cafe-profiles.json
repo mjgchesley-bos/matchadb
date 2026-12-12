@@ -116145,5 +116145,2904 @@
         "url": "https://kuchatea.com/"
       }
     ]
+  },
+  "bf20660403": {
+    "about": "Awakening lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "CampFIRE Nutella matcha latte"
+      },
+      {
+        "name": "Dirty matcha cloud latte"
+      },
+      {
+        "name": "Gingerbread & Chill matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://awakening.bar/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "awakening.bar menu",
+        "url": "https://awakening.bar/menu"
+      }
+    ]
+  },
+  "e9e7a4b30c": {
+    "about": "Kybelle Cafe lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "price": "£3.90"
+      },
+      {
+        "name": "Iced matcha latte"
+      },
+      {
+        "name": "Strawberry matcha"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://kybelle.co.uk/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "kybelle.co.uk menu",
+        "url": "https://www.kybelle.co.uk/pages/menu"
+      }
+    ]
+  },
+  "dca35e2cf8": {
+    "about": "Hideaway Cafe (San Francisco) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Matcha Latte"
+      },
+      {
+        "name": "Iced Mango Matcha Latte"
+      },
+      {
+        "name": "Iced Matcha Latte"
+      },
+      {
+        "name": "Iced Raspberry Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      },
+      {
+        "name": "Lavender Matcha Latte"
+      },
+      {
+        "name": "Mango Matcha Latte"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Raspberry Matcha Latte"
+      },
+      {
+        "name": "Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://hide-awaycafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "hide-awaycafe.com menu",
+        "url": "https://hide-awaycafe.com/"
+      }
+    ]
+  },
+  "fe4a7cf7aa": {
+    "about": "CUBE CAFÉ lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Caramel cream ice matcha latte"
+      },
+      {
+        "name": "Ice matcha tea"
+      },
+      {
+        "name": "Matcha tea"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://pikmenu.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "pikmenu.com menu",
+        "url": "https://cube-cafe.pikmenu.com/en"
+      }
+    ]
+  },
+  "b2d5ab59f8": {
+    "about": "Monkey Brain lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "hot matcha latte"
+      },
+      {
+        "name": "iced mango matcha"
+      },
+      {
+        "name": "iced matcha coconut"
+      },
+      {
+        "name": "iced matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://mnkbrain.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "mnkbrain.com menu",
+        "url": "https://mnkbrain.com/pt/inicio/"
+      }
+    ]
+  },
+  "562da813e8": {
+    "about": "Café Walters lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced matcha"
+      },
+      {
+        "name": "Iced matcha mango"
+      },
+      {
+        "name": "Iced matcha strawberry"
+      },
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Matcha latte ube cloud neu"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://cafe-walters.de/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "cafe-walters.de menu",
+        "url": "https://cafe-walters.de/speisekarte/"
+      }
+    ]
+  },
+  "fsq0959008": {
+    "about": "Zahras Morgenland lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Iced matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://zahrasmorgenland.de/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "zahrasmorgenland.de menu",
+        "url": "https://www.zahrasmorgenland.de/en/#tageskarte"
+      }
+    ]
+  },
+  "d7c98ba667": {
+    "about": "Sweet Hut Bakery & Cafe (Doraville) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha Frappe"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweethut.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweethut.com menu",
+        "url": "http://www.sweethut.com/"
+      }
+    ]
+  },
+  "f7e67f56ca": {
+    "about": "Sweet Hut Bakery & Cafe (Peachtree Rd) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha Frappe"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweethut.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweethut.com menu",
+        "url": "http://www.sweethut.com/"
+      }
+    ]
+  },
+  "e6cebf59fb": {
+    "about": "Phin Coffee House (High) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Golden matcha latte"
+      },
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Matcha lemonade"
+      },
+      {
+        "name": "Ube matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://phincoffeehouse.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "phincoffeehouse.com menu",
+        "url": "https://www.phincoffeehouse.com/drink"
+      }
+    ]
+  },
+  "fsq6a56742": {
+    "about": "Phin Coffee House (Western) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Golden matcha latte"
+      },
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Matcha lemonade"
+      },
+      {
+        "name": "Ube matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://phincoffeehouse.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "phincoffeehouse.com menu",
+        "url": "https://www.phincoffeehouse.com/drink"
+      }
+    ]
+  },
+  "acf9da4dd9": {
+    "about": "Jack Gray lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Blueberry iced matcha"
+      },
+      {
+        "name": "Mango iced matcha"
+      },
+      {
+        "name": "Pistachio iced matcha"
+      },
+      {
+        "name": "Strawberry iced matcha"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://jackgray.com.au/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "jackgray.com.au menu",
+        "url": "https://www.jackgray.com.au/"
+      }
+    ]
+  },
+  "04fd7c468e": {
+    "about": "GuMo (Köln) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced banana bread matcha 14 oz"
+      },
+      {
+        "name": "Iced pumpkin spice matcha 14 oz"
+      },
+      {
+        "name": "Iced pure unsweetened matcha 14 oz"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://gumo4u.simplywebshop.de/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "gumo4u.simplywebshop.de menu",
+        "url": "https://gumo4u.simplywebshop.de/menu"
+      }
+    ]
+  },
+  "7bd12be0ba": {
+    "about": "GuMo (Ottopl) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced banana bread matcha 14 oz"
+      },
+      {
+        "name": "Iced pumpkin spice matcha 14 oz"
+      },
+      {
+        "name": "Iced pure unsweetened matcha 14 oz"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://gumo4u.simplywebshop.de/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "gumo4u.simplywebshop.de menu",
+        "url": "https://gumo4u.simplywebshop.de/menu"
+      }
+    ]
+  },
+  "d6811908d0": {
+    "about": "A.C. Perchs Tea Room lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte, hot or cold"
+      },
+      {
+        "name": "Matcha banana smoothie"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://perchstearoom.dk/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "perchstearoom.dk menu",
+        "url": "https://perchstearoom.dk/menu-norge-ny/"
+      }
+    ]
+  },
+  "c0a8942ec6": {
+    "about": "The Lab Cafe lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Strawberry matcha latte with strawberry cream top"
+      },
+      {
+        "name": "Iced ceremonial grade matcha horchata with tapioca pearls"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://thelabwa.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "thelabwa.com menu",
+        "url": "http://thelabwa.com/"
+      }
+    ]
+  },
+  "2be0f41145": {
+    "about": "Yuicery (Köln) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "(Iced) Berry Matcha Latte"
+      },
+      {
+        "name": "(Iced) Blue Vanilla Matcha Latte"
+      },
+      {
+        "name": "Iced Lavender Matcha Latte"
+      },
+      {
+        "name": "Iced Mango Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      },
+      {
+        "name": "Iced Vanilla Matcha Latte"
+      },
+      {
+        "name": "Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://yuicery.de/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "yuicery.de menu",
+        "url": "https://yuicery.de/speisekarte/"
+      }
+    ]
+  },
+  "e8c496721a": {
+    "about": "Yuícery (München) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "(Iced) Berry Matcha Latte"
+      },
+      {
+        "name": "(Iced) Blue Vanilla Matcha Latte"
+      },
+      {
+        "name": "Iced Lavender Matcha Latte"
+      },
+      {
+        "name": "Iced Mango Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      },
+      {
+        "name": "Iced Vanilla Matcha Latte"
+      },
+      {
+        "name": "Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://yuicery.de/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "yuicery.de menu",
+        "url": "https://yuicery.de/speisekarte/"
+      }
+    ]
+  },
+  "fsq5cb462f": {
+    "about": "Yuícery Hospitalstraße lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "(Iced) Berry Matcha Latte"
+      },
+      {
+        "name": "(Iced) Blue Vanilla Matcha Latte"
+      },
+      {
+        "name": "Iced Lavender Matcha Latte"
+      },
+      {
+        "name": "Iced Mango Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      },
+      {
+        "name": "Iced Vanilla Matcha Latte"
+      },
+      {
+        "name": "Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://yuicery.de/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "yuicery.de menu",
+        "url": "https://yuicery.de/speisekarte/"
+      }
+    ]
+  },
+  "8f30a8d830": {
+    "about": "Agamon Bakery & Cafe lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Banana Bread Matcha Iced/Hot"
+      },
+      {
+        "name": "Iced Matcha"
+      },
+      {
+        "name": "Iced Strawberry Matcha"
+      },
+      {
+        "name": "Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://agamonbakery.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "agamonbakery.com menu",
+        "url": "http://www.AgamonBakery.com/"
+      }
+    ]
+  },
+  "bacfbd859f": {
+    "about": "Niezłe Ziółko Cafe lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Fruity iced matcha (summer)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://niezleziolko.cafe/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "niezleziolko.cafe menu",
+        "url": "https://niezleziolko.cafe/menu/"
+      }
+    ]
+  },
+  "eb97a57bb2": {
+    "about": "Fuel Cafe (Portsmouth) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Hot and iced matcha"
+      },
+      {
+        "name": "Strawberry matcha"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://fuel-cafe.co.uk/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "fuel-cafe.co.uk menu",
+        "url": "https://fuel-cafe.co.uk/menu"
+      }
+    ]
+  },
+  "0e9f7b8019": {
+    "about": "Holita Frankfurt lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Matcha latte with a cream top"
+      },
+      {
+        "name": "Salted cream matcha latte"
+      },
+      {
+        "name": "Sparkling matcha lemonade"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://holitafrankfurt.de/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "holitafrankfurt.de menu",
+        "url": "https://holitafrankfurt.de/"
+      }
+    ]
+  },
+  "4175061d3a": {
+    "about": "Kumo Kun Japanese Delights & Coffee lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte, 0.4 l",
+        "price": "5.90€"
+      },
+      {
+        "name": "Iced matcha latte, 0.4 l",
+        "price": "5.90€"
+      },
+      {
+        "name": "Iced banana bread matcha, 0.4 l",
+        "price": "8.90€"
+      },
+      {
+        "name": "Iced blueberry matcha, 0.4 l",
+        "price": "7.90€"
+      },
+      {
+        "name": "Iced mango matcha, 0.4 l",
+        "price": "7.90€"
+      },
+      {
+        "name": "Iced strawberry matcha, 0.4 l",
+        "price": "7.90€"
+      },
+      {
+        "name": "Iced yuzu matcha, 0.4 l",
+        "price": "6.50€"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://kumokun.de/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "kumokun.de menu",
+        "url": "https://www.kumokun.de/pages/speisekarte"
+      }
+    ]
+  },
+  "fsq6a49979": {
+    "about": "Kumo Kun lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte, 0.4 l",
+        "price": "5.90€"
+      },
+      {
+        "name": "Iced matcha latte, 0.4 l",
+        "price": "5.90€"
+      },
+      {
+        "name": "Iced banana bread matcha, 0.4 l",
+        "price": "8.90€"
+      },
+      {
+        "name": "Iced blueberry matcha, 0.4 l",
+        "price": "7.90€"
+      },
+      {
+        "name": "Iced mango matcha, 0.4 l",
+        "price": "7.90€"
+      },
+      {
+        "name": "Iced strawberry matcha, 0.4 l",
+        "price": "7.90€"
+      },
+      {
+        "name": "Iced yuzu matcha, 0.4 l",
+        "price": "6.50€"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://kumokun.de/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "kumokun.de menu",
+        "url": "https://www.kumokun.de/pages/speisekarte"
+      }
+    ]
+  },
+  "b3d2d5784b": {
+    "about": "Hello Sweetness lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced regular matcha"
+      },
+      {
+        "name": "Mango iced matcha"
+      },
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Strawberry iced matcha"
+      },
+      {
+        "name": "Vanilla iced matcha"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://hellosweetnessdesserts.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "hellosweetnessdesserts.com menu",
+        "url": "http://hellosweetnessdesserts.com"
+      }
+    ]
+  },
+  "b57424c327": {
+    "about": "Emissary lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Coconut Yuzu Matcha 'Cortado'"
+      },
+      {
+        "name": "Iced mango sticky rice matcha latte"
+      },
+      {
+        "name": "Vert Matcha Latte or Tea"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://emissarycafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "emissarycafe.com menu",
+        "url": "http://emissarycafe.com/"
+      }
+    ]
+  },
+  "8c5475ad80": {
+    "about": "Matcha (Laguna Niguel) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "House Matcha Latte"
+      },
+      {
+        "name": "Matcha Frappe"
+      },
+      {
+        "name": "Matcha Latte (H/C)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://matchashoppe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "matchashoppe.com menu",
+        "url": "https://www.matchashoppe.com/menu"
+      }
+    ]
+  },
+  "ad6a372d51": {
+    "about": "Lacreme Bakery Cafe, Frisco lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Berry Matcha Latte"
+      },
+      {
+        "name": "Iced Berry Matcha Latte"
+      },
+      {
+        "name": "Iced Matcha"
+      },
+      {
+        "name": "Matcha Frappe"
+      },
+      {
+        "name": "Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://lacremebakerycafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "lacremebakerycafe.com menu",
+        "url": "https://lacremebakerycafe.com/"
+      }
+    ]
+  },
+  "b04cd32351": {
+    "about": "SEA & ROLL Sushi | Matcha lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha bloom latte – marakuja"
+      },
+      {
+        "name": "Matcha bloom latte – truskawka"
+      },
+      {
+        "name": "Matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://zamow.searoll.pl/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "zamow.searoll.pl menu",
+        "url": "http://zamow.searoll.pl/"
+      }
+    ]
+  },
+  "ba6d222ab0": {
+    "about": "Vegán Matcha Tsuki lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Juharszirupos sós matcha latte"
+      },
+      {
+        "name": "Pumpkin Spice Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://matchatsuki.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "matchatsuki.com menu",
+        "url": "http://www.matchatsuki.com/"
+      }
+    ]
+  },
+  "c8fcbea1d2": {
+    "about": "Chasen Brew — Specialty Matcha & Coffee lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Coconut Matcha Latte"
+      },
+      {
+        "name": "Mango Matcha Latte"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Matcha Tonic"
+      },
+      {
+        "name": "Pistachio Matcha Latte"
+      },
+      {
+        "name": "Spiced Matcha Latte"
+      },
+      {
+        "name": "Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://chasenbrew.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chasenbrew.com menu",
+        "url": "http://chasenbrew.com/"
+      }
+    ]
+  },
+  "056369d1d1": {
+    "about": "Chasen Brew (Tegetthoffstraße) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Coconut Matcha Latte"
+      },
+      {
+        "name": "Mango Matcha Latte"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Matcha Tonic"
+      },
+      {
+        "name": "Pistachio Matcha Latte"
+      },
+      {
+        "name": "Spiced Matcha Latte"
+      },
+      {
+        "name": "Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://chasenbrew.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chasenbrew.com menu",
+        "url": "http://chasenbrew.com/"
+      }
+    ]
+  },
+  "e13823a68e": {
+    "about": "Chasen Brew (Seilerstätte) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Coconut Matcha Latte"
+      },
+      {
+        "name": "Mango Matcha Latte"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Matcha Tonic"
+      },
+      {
+        "name": "Pistachio Matcha Latte"
+      },
+      {
+        "name": "Spiced Matcha Latte"
+      },
+      {
+        "name": "Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://chasenbrew.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chasenbrew.com menu",
+        "url": "http://chasenbrew.com/"
+      }
+    ]
+  },
+  "fsq6a024fb": {
+    "about": "Mix N' Matcha lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Matcha Latte"
+      },
+      {
+        "name": "Matcha latte with a shot of espresso"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://mixnmatcha.square.site/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "mixnmatcha.square.site menu",
+        "url": "https://mixnmatcha.square.site/"
+      }
+    ]
+  },
+  "fsq6a35797": {
+    "about": "Bliss Matcha and Beyond lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Double matcha latte"
+      },
+      {
+        "name": "Banana pudding matcha latte"
+      },
+      {
+        "name": "Cheese cloud matcha latte"
+      },
+      {
+        "name": "Guava matcha latte"
+      },
+      {
+        "name": "Jasmine double matcha latte"
+      },
+      {
+        "name": "Mango matcha latte"
+      },
+      {
+        "name": "Matcha frappe"
+      },
+      {
+        "name": "Matcha sparkling lemonade"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://blissmatchaandbeyond.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "blissmatchaandbeyond.com menu",
+        "url": "https://www.blissmatchaandbeyond.com/"
+      }
+    ]
+  },
+  "03c8378764": {
+    "about": "Spring Creek Coffee lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha tea (16, 20 or 24 oz)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://spring-creek-coffee-beulah-nd.cloveronline.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "spring-creek-coffee-beulah-nd.cloveronline.com menu",
+        "url": "https://spring-creek-coffee-beulah-nd.cloveronline.com/menu/all"
+      }
+    ]
+  },
+  "3166845c44": {
+    "about": "Blended Joe Coffee Bar lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Banana Matcha Latte"
+      },
+      {
+        "name": "Chocolate Matcha Latte"
+      },
+      {
+        "name": "Churro Matcha Latte"
+      },
+      {
+        "name": "Coconut Matcha Latte"
+      },
+      {
+        "name": "Pistachio Matcha Latte"
+      },
+      {
+        "name": "Strawberry Matcha Latte"
+      },
+      {
+        "name": "Vanilla Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://blendedjoe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "blendedjoe.com menu",
+        "url": "https://www.blendedjoe.com/coffeebarorder"
+      }
+    ]
+  },
+  "5c5e645cbd": {
+    "about": "Blended Joe lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Banana Matcha Latte"
+      },
+      {
+        "name": "Chocolate Matcha Latte"
+      },
+      {
+        "name": "Churro Matcha Latte"
+      },
+      {
+        "name": "Coconut Matcha Latte"
+      },
+      {
+        "name": "Pistachio Matcha Latte"
+      },
+      {
+        "name": "Strawberry Matcha Latte"
+      },
+      {
+        "name": "Vanilla Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://blendedjoe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "blendedjoe.com menu",
+        "url": "https://www.blendedjoe.com/coffeebarorder"
+      }
+    ]
+  },
+  "344b8013d1": {
+    "about": "Heaven DONUT lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha tea"
+      },
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Iced matcha latte"
+      },
+      {
+        "name": "Matcha tonic"
+      },
+      {
+        "name": "Raspberry matcha tonic"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://heaven-donut.pikmenu.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "heaven-donut.pikmenu.com menu",
+        "url": "https://heaven-donut.pikmenu.com/sk/heaven-donut/sk"
+      }
+    ]
+  },
+  "6487e98127": {
+    "about": "Cafe Diem NYC lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Strawberry Matcha Latte / 草莓抹茶拿鐵"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Matcha Latte / 抹茶拿鐵"
+      },
+      {
+        "name": "Pistachio matcha Latte"
+      },
+      {
+        "name": "Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://cafediemnyc.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "cafediemnyc.com menu",
+        "url": "https://cafediemnyc.com/#menu"
+      }
+    ]
+  },
+  "81349b489d": {
+    "about": "Arcus Corner lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced mango matcha"
+      },
+      {
+        "name": "Iced matcha coconut water"
+      },
+      {
+        "name": "Iced matcha framboise"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://arcuscorner.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "arcuscorner.com menu",
+        "url": "https://www.arcuscorner.com/menu"
+      }
+    ]
+  },
+  "8894ed846b": {
+    "about": "Oishinbo Restaurant And Bar lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced matcha latte"
+      },
+      {
+        "name": "Protein iced matcha"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://oishinbo-restaurant.de/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "oishinbo-restaurant.de menu",
+        "url": "https://www.oishinbo-restaurant.de/dortmund"
+      }
+    ]
+  },
+  "c03f11207e": {
+    "about": "iziwa. lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Hot matcha latte"
+      },
+      {
+        "name": "Iced matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://iziwa.co.uk/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "iziwa.co.uk menu",
+        "url": "https://iziwa.co.uk/#menu"
+      }
+    ]
+  },
+  "d3b14d5142": {
+    "about": "The Green Goose lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Blueberry Iced Matcha"
+      },
+      {
+        "name": "Iced Matcha"
+      },
+      {
+        "name": "Yuzu Iced Matcha"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://thegreengoose.com.au/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "thegreengoose.com.au menu",
+        "url": "http://www.thegreengoose.com.au/"
+      }
+    ]
+  },
+  "f00ea24ab7": {
+    "about": "oddcha San Rafael, CA lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Ceremonial grade matcha latte"
+      },
+      {
+        "name": "Matcha smoothie with Oreo brûlée swirl"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://oddcha.io/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "oddcha.io menu",
+        "url": "http://www.oddcha.io/"
+      }
+    ]
+  },
+  "66ee9e029e": {
+    "about": "Everyday Works lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Matcha, hot or iced"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://everydayworkscoffee.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "everydayworkscoffee.com menu",
+        "url": "https://www.everydayworkscoffee.com/"
+      }
+    ]
+  },
+  "8011ef1a79": {
+    "about": "Greenwoods Keizersgracht lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Coconut-Vanilla Matcha Latte"
+      },
+      {
+        "name": "Iced Coconut Mango Matcha"
+      },
+      {
+        "name": "Iced Coconut Vanilla Matcha"
+      },
+      {
+        "name": "Iced Lavender Oat Matcha"
+      },
+      {
+        "name": "Iced Mango Coconut Matcha"
+      },
+      {
+        "name": "Iced Oat Strawberry Matcha"
+      },
+      {
+        "name": "Iced Roasted Hazelnut Oat Matcha"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Oat Pistachio Matcha Latte"
+      },
+      {
+        "name": "White Chocolate & Mint Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://greenwoods.eu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "greenwoods.eu menu",
+        "url": "https://greenwoods.eu/amsterdam/menu/"
+      }
+    ]
+  },
+  "70cd2c40fa": {
+    "about": "Greenwoods Singel lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Coconut-Vanilla Matcha Latte"
+      },
+      {
+        "name": "Iced Coconut Mango Matcha"
+      },
+      {
+        "name": "Iced Coconut Vanilla Matcha"
+      },
+      {
+        "name": "Iced Lavender Oat Matcha"
+      },
+      {
+        "name": "Iced Mango Coconut Matcha"
+      },
+      {
+        "name": "Iced Oat Strawberry Matcha"
+      },
+      {
+        "name": "Iced Roasted Hazelnut Oat Matcha"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Oat Pistachio Matcha Latte"
+      },
+      {
+        "name": "White Chocolate & Mint Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://greenwoods.eu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "greenwoods.eu menu",
+        "url": "https://greenwoods.eu/amsterdam/menu/"
+      }
+    ]
+  },
+  "c6b693c46c": {
+    "about": "Gordi Restaurant Cafe & Bar lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Organic matcha latte",
+        "price": "$6.50"
+      },
+      {
+        "name": "Iced matcha",
+        "price": "$8.50"
+      },
+      {
+        "name": "Iced strawberry matcha",
+        "price": "$10"
+      },
+      {
+        "name": "Matcha banana and honey smoothie"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://gordi.com.au/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "gordi.com.au menu",
+        "url": "https://gordi.com.au/drinks-menu/"
+      }
+    ]
+  },
+  "c70ddf4b1a": {
+    "about": "Sandwichshop Amsterdam lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced matcha"
+      },
+      {
+        "name": "Matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sandwichshopamsterdam.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sandwichshopamsterdam.com menu",
+        "url": "https://www.sandwichshopamsterdam.com/drinks-amsterdam/"
+      }
+    ]
+  },
+  "2a1b536ce5": {
+    "about": "mm coffee lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "抹茶クリームラテ"
+      },
+      {
+        "name": "抹茶ラテフロート"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://mmapartment.net/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "mmapartment.net menu",
+        "url": "https://mmapartment.net/coffee/menu/toast/"
+      }
+    ]
+  },
+  "9382ff097c": {
+    "about": "Wiloo Paris lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced mango matcha"
+      },
+      {
+        "name": "Iced passion matcha"
+      },
+      {
+        "name": "Iced raspberry matcha"
+      },
+      {
+        "name": "Matcha latte anataé"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://wilooparis.fr/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "wilooparis.fr menu",
+        "url": "https://wilooparis.fr/fr"
+      }
+    ]
+  },
+  "95620d019e": {
+    "about": "Kanafani Sweets & Coffee lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Tiramisu matcha latte"
+      },
+      {
+        "name": "Iced matcha with Earl Grey syrup and cold foam"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://kanafani.ca/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "kanafani.ca menu",
+        "url": "https://kanafani.ca/menu"
+      }
+    ]
+  },
+  "d8e06c61b3": {
+    "about": "Preston's Cafe lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Hot matcha latte"
+      },
+      {
+        "name": "Iced matcha"
+      },
+      {
+        "name": "Iced matcha with raspberry cold foam"
+      },
+      {
+        "name": "Iced Biscoff matcha"
+      },
+      {
+        "name": "Iced spiced honey matcha"
+      },
+      {
+        "name": "Iced white velvet matcha"
+      },
+      {
+        "name": "Iced blueberry matcha"
+      },
+      {
+        "name": "Iced strawberry and rose matcha"
+      },
+      {
+        "name": "Iced ube matcha"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://prestonscafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "prestonscafe.com menu",
+        "url": "https://prestonscafe.com/menu"
+      }
+    ]
+  },
+  "fe9127014f": {
+    "about": "The Potter's Cup lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced matcha (12, 16, 20 or 24 oz)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://thepotterscup901.cloveronline.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "thepotterscup901.cloveronline.com menu",
+        "url": "https://thepotterscup901.cloveronline.com/menu/all"
+      }
+    ]
+  },
+  "0cea155c24": {
+    "about": "Sweet Paris Crêperie & Café (Miami Worldcenter) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "10a1e41686": {
+    "about": "Sweet Paris Crêperie & Café (Market Street) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "1df0e84d9a": {
+    "about": "Sweet Paris Crêperie & Café (Bridgeland) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "5da54b6fe9": {
+    "about": "Sweet Paris Crêperie & Café (Downtown Doral) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "628dafeaea": {
+    "about": "Sweet Paris Crêperie & Café (Woodbury) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "838376617e": {
+    "about": "Sweet Paris Crêperie & Café (Southlake Town Square) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "b052cdb0de": {
+    "about": "Sweet Paris Crêperie & Café (Mall of America) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "c23f98f1ca": {
+    "about": "Sweet Paris Crêperie & Café (Addison) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "d3d5dd9164": {
+    "about": "Sweet Paris Crêperie & Café (Scottsdale Quarter) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "df5dc0dc6d": {
+    "about": "Sweet Paris Crêperie & Café (McKinney) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "e55442bb3d": {
+    "about": "Sweet Paris Crêperie & Café (Pinnacle Hills Promenade) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "ecf7a969ee": {
+    "about": "Sweet Paris Crêperie & Café (Snider Plaza) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "fc863d7112": {
+    "about": "Sweet Paris Crêperie & Café (Galleria) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "fe91fbb95b": {
+    "about": "Sweet Paris Crêperie & Café (La Plaza Mall) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "fsq45f9fa8": {
+    "about": "Sweet Paris (San Antonio) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "fsq532247f": {
+    "about": "Sweet Paris Crêperie & Café (Sorella) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "fsq5ae1e71": {
+    "about": "Sweet Paris (Katy) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "fsq5b63a7e": {
+    "about": "Sweet Paris, Crêperie & Café (College Station) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "fsq5c0d5a3": {
+    "about": "Sweet Paris Crêperie & Café (Drexel) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "fsq5d1692e": {
+    "about": "Sweet Paris Crêperie & Café (San Antonio) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "fsq5f3eb92": {
+    "about": "Sweet Paris Creperie & Cafe (Austin) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "fsq5fbbe24": {
+    "about": "Sweet Paris (Sugar Land) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "fsq7a0c208": {
+    "about": "Sweet Paris Crêperie & Café (Friendswood) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced Lavender Dreams Matcha Latte"
+      },
+      {
+        "name": "Iced Strawberry Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://sweetparis.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "sweetparis.com menu",
+        "url": "https://www.sweetparis.com/menu"
+      }
+    ]
+  },
+  "5789bbeb42": {
+    "about": "Puhakuckó kávézó lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Fruit matcha latte"
+      },
+      {
+        "name": "Matcha tonic"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://puhakucko.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "puhakucko.com menu",
+        "url": "https://www.puhakucko.com/menus"
+      }
+    ]
+  },
+  "d34a9cd8b9": {
+    "about": "Habitat Coffee lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Ceremonial matcha and fresh mint lemonade"
+      },
+      {
+        "name": "Iced Matcha Latte"
+      },
+      {
+        "name": "Iced Matcha Mint"
+      },
+      {
+        "name": "Iced Roasted Matcha Latte"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Matcha Tea Latte"
+      },
+      {
+        "name": "Roasted Matcha Latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://habitatcoffeela.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "habitatcoffeela.com menu",
+        "url": "https://www.habitatcoffeela.com/#drinks-section"
+      }
+    ]
+  },
+  "0380cebab9": {
+    "about": "Jungle roastery lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced mango matcha latte"
+      },
+      {
+        "name": "Iced matcha latte"
+      },
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Vanilla matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://jungleroastery.sk/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "jungleroastery.sk menu",
+        "url": "https://www.jungleroastery.sk/menu/"
+      }
+    ]
+  },
+  "bab7596d5b": {
+    "about": "Jungle, Sky Park lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced mango matcha latte"
+      },
+      {
+        "name": "Iced matcha latte"
+      },
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Vanilla matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://jungleroastery.sk/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "jungleroastery.sk menu",
+        "url": "https://www.jungleroastery.sk/menu/"
+      }
+    ]
+  },
+  "2806ed48a2": {
+    "about": "Melrose Cafe BCN lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Ice Fresa matcha latte"
+      },
+      {
+        "name": "Ice Mango matcha latte"
+      },
+      {
+        "name": "Ice matcha latte"
+      },
+      {
+        "name": "Matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://themelrosecafebcn.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "themelrosecafebcn.com menu",
+        "url": "http://themelrosecafebcn.com/fr/menu-brunch/"
+      }
+    ]
+  },
+  "4c185d7be8": {
+    "about": "The Drip House Coffee lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte, 12 oz",
+        "price": "$6.50"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://driphousecoffee.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "driphousecoffee.com menu",
+        "url": "https://driphousecoffee.com/drink-menu/"
+      }
+    ]
+  },
+  "371b0444c8": {
+    "about": "Furano Cafe lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "抹茶ラテ (Matcha latte, hot or cold)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://furanocafe.jp/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "furanocafe.jp menu",
+        "url": "https://furanocafe.jp/menu.html"
+      }
+    ]
+  },
+  "cd4aa5f3d2": {
+    "about": "フラノカフェ lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "抹茶ラテ (Matcha latte, hot or cold)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://furanocafe.jp/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "furanocafe.jp menu",
+        "url": "https://furanocafe.jp/menu.html"
+      }
+    ]
+  },
+  "525e406e09": {
+    "about": "The Village Blend lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte (12 or 16 oz)"
+      },
+      {
+        "name": "Iced matcha latte (16 or 24 oz)"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://thevillageblend.net/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "thevillageblend.net menu",
+        "url": "https://www.thevillageblend.net/menu-1"
+      }
+    ]
+  },
+  "708de65bda": {
+    "about": "Alma Daily Brunch lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Iced coconut matcha cloud"
+      },
+      {
+        "name": "Iced mango matcha"
+      },
+      {
+        "name": "Iced strawberry matcha"
+      },
+      {
+        "name": "Matcha latte “Sunbeam”"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://alma-brunch.de/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "alma-brunch.de menu",
+        "url": "https://alma-brunch.de/karte/"
+      }
+    ]
+  },
+  "e301fa427d": {
+    "about": "The Tolpuddle Cafe lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Blue Matcha Latte (decaf)"
+      },
+      {
+        "name": "Earth Matcha Latte"
+      },
+      {
+        "name": "English Breakfast · Iced Strawberry Matcha"
+      },
+      {
+        "name": "Green Matcha Latte"
+      },
+      {
+        "name": "Iced Blue Matcha"
+      },
+      {
+        "name": "Iced Earth Matcha"
+      },
+      {
+        "name": "Iced Green Matcha"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://tolpuddlecafe.co.uk/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "tolpuddlecafe.co.uk menu",
+        "url": "https://tolpuddlecafe.co.uk/menu/"
+      }
+    ]
+  },
+  "fa02ace20d": {
+    "about": "MOVE Espresso + Blend lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://moveespresso.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "moveespresso.com menu",
+        "url": "https://www.moveespresso.com/menu"
+      }
+    ]
+  },
+  "032fa930f2": {
+    "about": "Parakeet Cafe (General Atomics) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Matcha americano"
+      },
+      {
+        "name": "Vanilla matcha latte"
+      },
+      {
+        "name": "Lavender matcha latte"
+      },
+      {
+        "name": "Iced mint matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://parakeetcafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "parakeetcafe.com menu",
+        "url": "https://www.parakeetcafe.com"
+      }
+    ]
+  },
+  "46f5cb63ae": {
+    "about": "Parakeet Cafe - Del Mar lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Matcha americano"
+      },
+      {
+        "name": "Vanilla matcha latte"
+      },
+      {
+        "name": "Lavender matcha latte"
+      },
+      {
+        "name": "Iced mint matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://parakeetcafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "parakeetcafe.com menu",
+        "url": "https://www.parakeetcafe.com"
+      }
+    ]
+  },
+  "50b4119f20": {
+    "about": "Parakeet Cafe (Silverado) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Matcha americano"
+      },
+      {
+        "name": "Vanilla matcha latte"
+      },
+      {
+        "name": "Lavender matcha latte"
+      },
+      {
+        "name": "Iced mint matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://parakeetcafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "parakeetcafe.com menu",
+        "url": "https://www.parakeetcafe.com"
+      }
+    ]
+  },
+  "656ec66c8c": {
+    "about": "Parakeet Juicery - La Jolla lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Matcha americano"
+      },
+      {
+        "name": "Vanilla matcha latte"
+      },
+      {
+        "name": "Lavender matcha latte"
+      },
+      {
+        "name": "Iced mint matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://parakeetcafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "parakeetcafe.com menu",
+        "url": "https://www.parakeetcafe.com"
+      }
+    ]
+  },
+  "96171255bf": {
+    "about": "Parakeet Café (La Jolla) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Matcha americano"
+      },
+      {
+        "name": "Vanilla matcha latte"
+      },
+      {
+        "name": "Lavender matcha latte"
+      },
+      {
+        "name": "Iced mint matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://parakeetcafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "parakeetcafe.com menu",
+        "url": "https://www.parakeetcafe.com"
+      }
+    ]
+  },
+  "c92ae05af3": {
+    "about": "Parakeet Cafe - Newport Beach lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Matcha americano"
+      },
+      {
+        "name": "Vanilla matcha latte"
+      },
+      {
+        "name": "Lavender matcha latte"
+      },
+      {
+        "name": "Iced mint matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://parakeetcafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "parakeetcafe.com menu",
+        "url": "https://www.parakeetcafe.com"
+      }
+    ]
+  },
+  "d38d1b1451": {
+    "about": "Parakeet Cafe (India) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Matcha americano"
+      },
+      {
+        "name": "Vanilla matcha latte"
+      },
+      {
+        "name": "Lavender matcha latte"
+      },
+      {
+        "name": "Iced mint matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://parakeetcafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "parakeetcafe.com menu",
+        "url": "https://www.parakeetcafe.com"
+      }
+    ]
+  },
+  "fa12793af9": {
+    "about": "Parakeet Cafe - Coronado lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Matcha americano"
+      },
+      {
+        "name": "Vanilla matcha latte"
+      },
+      {
+        "name": "Lavender matcha latte"
+      },
+      {
+        "name": "Iced mint matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://parakeetcafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "parakeetcafe.com menu",
+        "url": "https://www.parakeetcafe.com"
+      }
+    ]
+  },
+  "fsq64fcb86": {
+    "about": "Parakeet Cafe (Beverly Hills) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Matcha americano"
+      },
+      {
+        "name": "Vanilla matcha latte"
+      },
+      {
+        "name": "Lavender matcha latte"
+      },
+      {
+        "name": "Iced mint matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://parakeetcafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "parakeetcafe.com menu",
+        "url": "https://www.parakeetcafe.com"
+      }
+    ]
+  },
+  "fsq65b67b6": {
+    "about": "Parakeet Cafe (Los Angeles) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Matcha americano"
+      },
+      {
+        "name": "Vanilla matcha latte"
+      },
+      {
+        "name": "Lavender matcha latte"
+      },
+      {
+        "name": "Iced mint matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://parakeetcafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "parakeetcafe.com menu",
+        "url": "https://www.parakeetcafe.com"
+      }
+    ]
+  },
+  "fsq6649504": {
+    "about": "Parakeet Cafe (Carlsbad) lists matcha drinks on its own website.",
+    "menu": [
+      {
+        "name": "Matcha latte"
+      },
+      {
+        "name": "Matcha americano"
+      },
+      {
+        "name": "Vanilla matcha latte"
+      },
+      {
+        "name": "Lavender matcha latte"
+      },
+      {
+        "name": "Iced mint matcha latte"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://parakeetcafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "parakeetcafe.com menu",
+        "url": "https://www.parakeetcafe.com"
+      }
+    ]
   }
 }
