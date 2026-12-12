@@ -3004,6 +3004,17 @@
    },
    "why": "The café's About page gives its current shop as 七間町14-6 (moved July 2023); checked 2026-12-12.",
    "at": "2026-12-12"
+  },
+  "fsq69f6874": {
+   "set": {
+    "address": "3 NJ-70",
+    "city": "Cherry Hill",
+    "zip": "08034",
+    "lat": 39.9139,
+    "lng": -75.01137
+   },
+   "why": "Aoko own location page lists the Cherry Hill shop at 3 NJ-70, 08034; checked 2026-12-12",
+   "at": "2026-12-12"
   }
  }
 }
