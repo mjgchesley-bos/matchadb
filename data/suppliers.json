@@ -10010,5 +10010,190 @@
       "shipping": "Australia",
       "pricing": "After account approval"
     }
+  },
+  {
+    "slug": "zj-matcha",
+    "name": "ZJ Matcha",
+    "website": "https://zjmatcha.com",
+    "url": "https://zjmatcha.com/",
+    "brands": [],
+    "tags": [
+      "bulk",
+      "cafe",
+      "retail",
+      "private-label",
+      "ingredient"
+    ],
+    "how": [
+      "form",
+      "email"
+    ],
+    "serves": [
+      "intl"
+    ],
+    "summary": "Says it is a matcha factory in Jingshan, Hangzhou, supplying bulk and private-label matcha and hojicha powder to cafés, brands, food manufacturers and importers.",
+    "facts": [
+      "Bulk from 10 kg per grade; grades cannot be mixed to reach the minimum",
+      "Private label from 500 tins or pouches, or 2,500 stick packs, per design",
+      "Free samples of 5–10 g per grade, up to three grades; the buyer pays the courier cost",
+      "Dispatch in 7–15 working days; samples within 7 days",
+      "Grown, processed and milled in Jingshan, Hangzhou, China",
+      "No public price list; quotes within one working day",
+      "Certificate of analysis with every batch"
+    ],
+    "hq": "Jingshan, Hangzhou, China",
+    "links": [
+      {
+        "label": "Request samples",
+        "url": "https://zjmatcha.com/samples/"
+      },
+      {
+        "label": "Get a quote",
+        "url": "https://zjmatcha.com/quote/"
+      },
+      {
+        "label": "Private label",
+        "url": "https://zjmatcha.com/private-label-matcha/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Home page",
+        "url": "https://zjmatcha.com/"
+      },
+      {
+        "label": "About",
+        "url": "https://zjmatcha.com/about/"
+      },
+      {
+        "label": "Private label",
+        "url": "https://zjmatcha.com/private-label-matcha/"
+      },
+      {
+        "label": "Samples",
+        "url": "https://zjmatcha.com/samples/"
+      },
+      {
+        "label": "FAQ",
+        "url": "https://zjmatcha.com/faq/"
+      }
+    ],
+    "verified": "2026-12-13",
+    "profile": {
+      "origins": [
+        "China (Jingshan, Hangzhou)"
+      ],
+      "products": [
+        "Ceremonial, latte and culinary matcha",
+        "Organic matcha",
+        "Hojicha powder",
+        "Private label tins, pouches and stick packs"
+      ],
+      "organic": "Says organic versions of every grade are certified to EU, USDA and JAS standards",
+      "minimumOrder": "10 kg per grade; 500 units or 2,500 sticks for private label",
+      "samples": "Free, 5–10 g per grade, up to 3 grades; buyer pays the courier",
+      "documentation": "Certificate of analysis with every batch (particle size, colour, moisture, pesticide residues, heavy metals, microbiology), invoice, packing list and certificate of origin",
+      "certifications": [
+        "Lists EU Organic, USDA Organic, JAS Organic, FSSC 22000, HACCP, ISO 9001, Halal and Kosher (copies sent on request; none shown on the site)"
+      ],
+      "customers": "Cafés and drink chains, own-label brands, food manufacturers, importers and distributors",
+      "privateLabel": "30 g, 50 g and 100 g tins, stand-up pouches and 1–4 g stick packs",
+      "shipping": "Dispatch in 7–15 working days; transit time is extra",
+      "pricing": "No public price list; quoted by grade, quantity and whether organic"
+    },
+    "catalog": [
+      {
+        "name": "Ceremonial matcha",
+        "origin": "Jingshan, Hangzhou, China",
+        "uses": [
+          "Usucha",
+          "Latte",
+          "Retail tins"
+        ],
+        "notes": "Spring-harvest, shade-grown leaf for whisking and drinking straight, according to the site.",
+        "options": [
+          "10 kg minimum per grade",
+          "1 kg foil bags, 10 or 20 kg per carton"
+        ],
+        "url": "https://zjmatcha.com/ceremonial-matcha/",
+        "grade": "Ceremonial"
+      },
+      {
+        "name": "Latte matcha",
+        "origin": "Jingshan, Hangzhou, China",
+        "uses": [
+          "Latte",
+          "Frappés",
+          "Bubble tea"
+        ],
+        "notes": "Described as chosen for colour and flavour in milk and plant drinks, hot or iced, priced for daily use.",
+        "options": [
+          "10 kg minimum per grade",
+          "1 kg foil bags, 10 or 20 kg per carton"
+        ],
+        "url": "https://zjmatcha.com/latte-matcha/",
+        "grade": "Latte grade"
+      },
+      {
+        "name": "Culinary matcha",
+        "origin": "Jingshan, Hangzhou, China",
+        "uses": [
+          "Baking",
+          "Ice cream",
+          "Chocolate",
+          "Drink mixes"
+        ],
+        "notes": "Described as a stronger-tasting grade made to hold colour and flavour in baked and frozen products.",
+        "options": [
+          "10 kg minimum per grade",
+          "1 kg foil bags, 10 or 20 kg per carton"
+        ],
+        "url": "https://zjmatcha.com/culinary-matcha/",
+        "grade": "Culinary"
+      },
+      {
+        "name": "Organic matcha",
+        "origin": "Jingshan, Hangzhou, China",
+        "uses": [
+          "Usucha",
+          "Latte",
+          "Baking"
+        ],
+        "notes": "Organic versions of the ceremonial, latte and culinary grades.",
+        "options": [
+          "10 kg minimum per grade",
+          "1 kg foil bags, 10 or 20 kg per carton"
+        ],
+        "url": "https://zjmatcha.com/organic-matcha/",
+        "badges": [
+          "Says certified EU, USDA and JAS organic"
+        ]
+      },
+      {
+        "name": "Hojicha powder",
+        "origin": "Jingshan, Hangzhou, China",
+        "uses": [
+          "Latte",
+          "Desserts",
+          "Ice cream"
+        ],
+        "notes": "Roasted green tea milled to a fine powder, described as nutty and low in bitterness.",
+        "options": [
+          "10 kg minimum per grade",
+          "1 kg foil bags, 10 or 20 kg per carton"
+        ],
+        "url": "https://zjmatcha.com/hojicha-powder/"
+      },
+      {
+        "name": "Private label",
+        "origin": "Jingshan, Hangzhou, China",
+        "notes": "Any of the powders packed under the buyer's brand in the same factory.",
+        "options": [
+          "30 g, 50 g or 100 g tins or pouches: from 500 units",
+          "1–4 g stick packs: from 2,500 sticks"
+        ],
+        "url": "https://zjmatcha.com/private-label-matcha/"
+      }
+    ]
   }
 ]
