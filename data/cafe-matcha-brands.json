@@ -1559,5 +1559,25 @@
     "71ea9084d5"
    ]
   }
+ ],
+ "saintmaxime.la": [
+  {
+   "brand": "Ippodo",
+   "quote": "Saint Maxime Coffee rotates between Ippodo, Sakaya, and Monami (Maru brand) depending on availability and the drink build.",
+   "page": "https://saintmaxime.la/matcha-venice-beach/",
+   "product": null,
+   "cafes": [
+    "832ef93fa8"
+   ]
+  },
+  {
+   "brand": "Sakaya",
+   "quote": "Saint Maxime Coffee rotates between Ippodo, Sakaya, and Monami (Maru brand) depending on availability and the drink build.",
+   "page": "https://saintmaxime.la/matcha-venice-beach/",
+   "product": null,
+   "cafes": [
+    "832ef93fa8"
+   ]
+  }
  ]
 }
