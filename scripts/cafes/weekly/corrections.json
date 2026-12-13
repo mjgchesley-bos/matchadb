@@ -3015,6 +3015,16 @@
    },
    "why": "Aoko own location page lists the Cherry Hill shop at 3 NJ-70, 08034; checked 2026-12-12",
    "at": "2026-12-12"
+  },
+  "fsq6a36b1e": {
+   "set": {
+    "url": "",
+    "menu": null,
+    "ev": [],
+    "via": "name"
+   },
+   "why": "Carried the website of Matcharia in Kalamazoo, Michigan, so showed its menu in Malta",
+   "at": "2026-12-13"
   }
  }
 }

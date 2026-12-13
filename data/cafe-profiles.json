@@ -5489,8 +5489,54 @@
   "ee0e574b99": {
     "menu": [
       {
-        "name": "Red Bean, Mochi & Matcha Cream",
-        "price": "$13.00"
+        "name": "Matcha latte",
+        "price": "$6.25 hot / $6.75 iced"
+      },
+      {
+        "name": "Matcha latte with salted cheese cream",
+        "price": "$7.50"
+      },
+      {
+        "name": "Matcha latte with strawberry cream",
+        "price": "$7.75"
+      },
+      {
+        "name": "Matcha latte with pistachio cream",
+        "price": "$7.75"
+      },
+      {
+        "name": "Jasmine tea with matcha cream",
+        "price": "$7.00"
+      },
+      {
+        "name": "Dirty matcha cream latte",
+        "price": "$7.75"
+      },
+      {
+        "name": "Hojicha latte",
+        "price": "$6.00 hot / $6.50 iced"
+      },
+      {
+        "name": "Hojicha latte with salted cheese cream",
+        "price": "$7.25"
+      }
+    ],
+    "hours": [
+      "Monday–Thursday 11:00am–4:30pm",
+      "Friday–Sunday 10:00am–5:30pm"
+    ],
+    "hoursFrom": "website",
+    "about": "Tadaima Mission serves matcha, as listed on its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://tadaimasf.com/san-francisco-suite-b-tadaima-sf-drink-menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "tadaimasf.com",
+        "url": "https://tadaimasf.com/san-francisco-suite-b-tadaima-sf-drink-menu"
       }
     ]
   },
@@ -25302,8 +25348,17 @@
       {
         "label": "bl3nd.hr/amoffer",
         "url": "https://www.bl3nd.hr/amoffer"
+      },
+      {
+        "label": "bl3nd.hr",
+        "url": "https://www.bl3nd.hr/visit"
       }
-    ]
+    ],
+    "hours": [
+      "Monday–Friday 7am–7pm",
+      "Saturday 8am–3pm"
+    ],
+    "hoursFrom": "website"
   },
   "1a447929a9": {
     "about": "Black Elephant Coffee (Los Angeles) is a coffee shop in Los Angeles. Its website lists 3 matcha or hojicha items, including MATCHA (HOT OR ICED), MATCHA ROSE LATTE (ORGANIC), MATCHA LAVENDER LATTE (ORGANIC).",
@@ -30473,8 +30528,16 @@
       {
         "label": "cafe-hanon.com/en/matcha-cafe-hanon",
         "url": "https://cafe-hanon.com/en/matcha-cafe-hanon/"
+      },
+      {
+        "label": "cafe-hanon.com",
+        "url": "https://cafe-hanon.com/matcha-cafe-hanon/"
       }
-    ]
+    ],
+    "hours": [
+      "8:00–17:00 (L.O. 16:00)"
+    ],
+    "hoursFrom": "website"
   },
   "aa1977b9a7": {
     "about": "GINZA Cafe Hanon 銀座 カフェ is a café in 中央区.",
@@ -40013,34 +40076,56 @@
   },
   "fsq69bd5e8": {
     "about": "Enclave Cafe is a café in Cleveland. Its website lists 9 matcha or hojicha items, including matcha latte - 6.5, pumpkin spice matcha latte - 8, apple cinnamon matcha latte - 7.5.",
-    "matcha": "From its website: “We serve only ceremonial grade matcha from traditional farms in Japan - most of which have been operated by the same families for generations.”",
+    "matcha": "Ceremonial-grade matcha from family farms in Japan, brought in from Uji and whisked to order.",
     "menu": [
       {
-        "name": "matcha latte - 6.5"
+        "name": "Usucha",
+        "price": "$5 and up",
+        "note": "Just matcha and water, hot or iced"
       },
       {
-        "name": "pumpkin spice matcha latte - 8"
+        "name": "Matcha latte",
+        "price": "$6.50",
+        "note": "Hot or iced"
       },
       {
-        "name": "apple cinnamon matcha latte - 7.5"
+        "name": "Pumpkin spice matcha latte",
+        "price": "$8"
       },
       {
-        "name": "iced strawberry matcha latte - 8"
+        "name": "Apple cinnamon matcha latte",
+        "price": "$7.50",
+        "note": "Iced only, with Ohio apple cider"
       },
       {
-        "name": "iced blueberry matcha latte - 7.5"
+        "name": "Iced strawberry matcha latte",
+        "price": "$8"
       },
       {
-        "name": "black sesame matcha latte - 7.5"
+        "name": "Iced blueberry matcha latte",
+        "price": "$7.50"
       },
       {
-        "name": "salted maple matcha latte - 7"
+        "name": "Black sesame matcha latte",
+        "price": "$7.50"
       },
       {
-        "name": "matcha berry lemonade - 7.5"
+        "name": "Salted maple matcha latte",
+        "price": "$7",
+        "note": "Smoked salt and dark maple"
       },
       {
-        "name": "matcha and coconut water - 7"
+        "name": "Matcha spritzer",
+        "price": "$7",
+        "note": "Mineral water and fruit syrup"
+      },
+      {
+        "name": "Matcha berry lemonade",
+        "price": "$7.50"
+      },
+      {
+        "name": "Matcha and coconut water",
+        "price": "$7"
       }
     ],
     "links": [
@@ -40062,7 +40147,15 @@
         "label": "enclavecafe.com home page",
         "url": "https://www.enclavecafe.com/"
       }
-    ]
+    ],
+    "hours": [
+      "Monday–Tuesday closed",
+      "Wednesday–Thursday 7am–3pm",
+      "Friday 7am–4pm",
+      "Saturday 9am–4pm",
+      "Sunday 9am–3pm"
+    ],
+    "hoursFrom": "website"
   },
   "fsq6a3289f": {
     "about": "Emeri Matcha Bar is a café in Vancouver. It sells matcha to take home through its own online shop. In its own words: “learn how we source, taste, and curate first-harvest matcha from Japan — thoughtfully selected to suit a range of tastes and shared with our community”.",
@@ -49471,28 +49564,44 @@
     "about": "Matcha Magic (Tempe) is a café in Tempe. Its website lists 8 matcha or hojicha items, including MATCHA LATTE, STRAWBERRY MATCHA LATTE, TOASTED MATCHAMALLOW LATTE. In its own words: “See the menu for Matcha Magic in Bellevue, WA. Offering organic, ceremonial matcha, acai bowls and more”.",
     "menu": [
       {
-        "name": "MATCHA LATTE"
+        "name": "Ceremonial matcha",
+        "note": "Whisked with water"
       },
       {
-        "name": "STRAWBERRY MATCHA LATTE"
+        "name": "Matcha latte",
+        "note": "Lightly sweetened"
       },
       {
-        "name": "TOASTED MATCHAMALLOW LATTE"
+        "name": "Strawberry matcha latte",
+        "note": "House-made strawberry purée"
       },
       {
-        "name": "MATCHA LEMONADE"
+        "name": "Matcha horchata"
       },
       {
-        "name": "BANANA CREAM MATCHA"
+        "name": "Toasted matchamallow latte"
       },
       {
-        "name": "MATCHA MAGIC LATTE"
+        "name": "Matcha colada"
       },
       {
-        "name": "BLUEBERRY MATCHA"
+        "name": "Purple rain",
+        "note": "Lavender, ube, milk and matcha sweet cream"
       },
       {
-        "name": "BANANA MATCHA"
+        "name": "Matcha lemonade"
+      },
+      {
+        "name": "Double matcha"
+      },
+      {
+        "name": "Banana cream matcha"
+      },
+      {
+        "name": "Blueberry matcha"
+      },
+      {
+        "name": "Banana matcha smoothie"
       }
     ],
     "facts": [
@@ -52579,6 +52688,10 @@
       {
         "label": "kagetea.be/buy-matcha-belgium",
         "url": "https://www.kagetea.be/buy-matcha-belgium"
+      },
+      {
+        "label": "kagetea.be",
+        "url": "https://www.kagetea.be/tea-bar"
       }
     ],
     "shop": [
@@ -52598,7 +52711,11 @@
         "url": "https://www.kagetea.be/shop"
       }
     ],
-    "shopFrom": "kagetea.be"
+    "shopFrom": "kagetea.be",
+    "hours": [
+      "Open daily, including bank holidays, 10:00–18:00"
+    ],
+    "hoursFrom": "website"
   },
   "a0577732c2": {
     "about": "Kahii is a café in Sydney. In its own words: “Kahii is a Japanese kissaten and cocktail bar at 364 Kent Street, Sydney CBD. Coffee and matcha Mon to Fri, the bar from 5pm Tue to Sat. Walk in”.",
@@ -59715,7 +59832,11 @@
         "label": "leramatcha.com/info",
         "url": "https://leramatcha.com/info"
       }
-    ]
+    ],
+    "hours": [
+      "Monday–Sunday 09:00–17:00"
+    ],
+    "hoursFrom": "website"
   },
   "cd2a8cc3c3": {
     "about": "LERA Matcha Amsterdam Flagship is a café in Amsterdam. In its own words: “LERA makes ceremonial matcha part of daily life, from our Amsterdam matcha stores to tins at home. Our story, how we source and the people behind it”.",
@@ -62998,7 +63119,7 @@
   },
   "724fe271d1": {
     "about": "Makers Daily is a café in Sydney. It sells matcha to take home through its own online shop.",
-    "matcha": "From its website: “We source our matcha from Shizuoka, Japan, ensuring we provide only the finest matcha.” “ceremonial grade matcha from shizuoka, japan — first harvest, stone-ground, unsweetened.”",
+    "matcha": "First-harvest, stone-ground ceremonial matcha from Shizuoka, Japan.",
     "shop": [
       {
         "name": "Makers Ceremonial Grade Matcha",
@@ -63033,7 +63154,11 @@
         "url": "http://makersdaily.com.au/products/makers-ceremonial-grade-matcha"
       }
     ],
-    "shopFrom": "makersdaily.com.au"
+    "shopFrom": "makersdaily.com.au",
+    "hours": [
+      "Daily 7am–4pm"
+    ],
+    "hoursFrom": "website"
   },
   "5b533a696a": {
     "about": "Małe Fusy // Piątkowo is a coffee shop in Poznań. Its website lists 5 matcha or hojicha items, including Matcha latte, Matcha Iced Latte, Matcha Coco Mango.",
@@ -64979,32 +65104,49 @@
     "matcha": "From its website: “Ceremonial Yame matcha paired with our house-made roasted banana and brown butter-inspired syrup, with warm notes of vanilla, caramelized brown sugar, and freshly baked banana bread.” “Our signature latte made with ceremonial matcha and milk.”",
     "menu": [
       {
-        "name": "Jasmine Matcha Cloud",
+        "name": "Matcha latte",
+        "price": "$6.00",
+        "note": "Ceremonial matcha and milk"
+      },
+      {
+        "name": "Strawberry matcha latte",
+        "price": "$6.85"
+      },
+      {
+        "name": "Cardamom matcha latte",
         "price": "$7.00"
       },
       {
-        "name": "Hojicha Einspanner",
+        "name": "Raspberry matcha latte",
+        "price": "$7.50"
+      },
+      {
+        "name": "Earl Grey matcha latte",
+        "price": "$7.50"
+      },
+      {
+        "name": "Apple brown sugar matcha",
+        "price": "$7.50"
+      },
+      {
+        "name": "Jasmine matcha cloud",
+        "price": "$7.00"
+      },
+      {
+        "name": "Pink coconut matcha cloud",
+        "price": "$8.00"
+      },
+      {
+        "name": "Matcha einspänner",
+        "price": "$8.00"
+      },
+      {
+        "name": "Earl Grey matcha einspänner",
+        "price": "$8.00"
+      },
+      {
+        "name": "Hojicha einspänner",
         "price": "$7.85"
-      },
-      {
-        "name": "Matcha Einspanner",
-        "price": "$8.00"
-      },
-      {
-        "name": "Earl Grey Matcha Latte",
-        "price": "$7.50"
-      },
-      {
-        "name": "Earl Grey Matcha Einspanner",
-        "price": "$8.00"
-      },
-      {
-        "name": "Apple Brown Sugar Matcha",
-        "price": "$7.50"
-      },
-      {
-        "name": "Banana Bread Matcha",
-        "price": "$8.00"
       }
     ],
     "links": [
@@ -70472,73 +70614,50 @@
       }
     ]
   },
-  "fsq6a36b1e": {
-    "about": "Matcharia (St Julian's) is a café in St Julian's. Its website lists 5 matcha or hojicha items, including Matcha Latte 6.5, Traditional Matcha Tea 5, Strawberry Matcha 7.",
-    "menu": [
-      {
-        "name": "Matcha Latte 6.5"
-      },
-      {
-        "name": "Traditional Matcha Tea 5"
-      },
-      {
-        "name": "Strawberry Matcha 7"
-      },
-      {
-        "name": "Lavender Honey Matcha 7"
-      },
-      {
-        "name": "Pumpkin Spice Matcha 7.5 (Seasonal)"
-      }
-    ],
-    "facts": [
-      [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
-      ]
-    ],
-    "links": [
-      {
-        "label": "Website",
-        "url": "https://www.matchariacafe.com/"
-      },
-      {
-        "label": "Menu",
-        "url": "https://www.matchariacafe.com/menu"
-      }
-    ],
-    "sources": [
-      {
-        "label": "matchariacafe.com/menu",
-        "url": "https://www.matchariacafe.com/menu"
-      }
-    ]
-  },
   "fsq69406c7": {
-    "about": "Matcharía (Kalamazoo) is a café in Kalamazoo. Its website lists 5 matcha or hojicha items, including Matcha Latte 6.5, Traditional Matcha Tea 5, Strawberry Matcha 7.",
+    "about": "Matcharía is a matcha-focused café in Kalamazoo, gluten-free and dairy-free, as described on its own website.",
     "menu": [
       {
-        "name": "Matcha Latte 6.5"
+        "name": "Matcha latte",
+        "price": "$6.50",
+        "note": "Plant milk of your choice"
       },
       {
-        "name": "Traditional Matcha Tea 5"
+        "name": "Traditional matcha tea",
+        "price": "$5",
+        "note": "Matcha and water"
       },
       {
-        "name": "Strawberry Matcha 7"
+        "name": "Strawberry matcha",
+        "price": "$7",
+        "note": "Iced only, homemade strawberry purée"
       },
       {
-        "name": "Lavender Honey Matcha 7"
+        "name": "Lavender honey matcha",
+        "price": "$7"
       },
       {
-        "name": "Pumpkin Spice Matcha 7.5 (Seasonal)"
+        "name": "Golden matcha",
+        "price": "$7.50",
+        "note": "Turmeric, ginger and cinnamon"
+      },
+      {
+        "name": "Blue matcha",
+        "price": "$7.50",
+        "note": "Iced only, with blue spirulina"
+      },
+      {
+        "name": "Vegan horchata matcha",
+        "price": "$7.50",
+        "note": "Iced only"
+      },
+      {
+        "name": "Pumpkin spice matcha",
+        "price": "$7.50",
+        "note": "Seasonal"
       }
     ],
-    "facts": [
-      [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
-      ]
-    ],
+    "facts": [],
     "links": [
       {
         "label": "Website",
@@ -70554,7 +70673,13 @@
         "label": "matchariacafe.com/menu",
         "url": "https://www.matchariacafe.com/menu"
       }
-    ]
+    ],
+    "hours": [
+      "Monday closed",
+      "Tuesday–Friday 7:30am–4:00pm",
+      "Saturday–Sunday 8:00am–3:00pm"
+    ],
+    "hoursFrom": "website"
   },
   "c94156660f": {
     "about": "抹茶カフェ 宇治久兵衛 is a café in 京都市.",
@@ -72023,39 +72148,35 @@
   },
   "fsq6ac273a": {
     "about": "Milli Matcha is a café in Pasadena. Its website lists 8 matcha or hojicha items, including 01 / MATCHA FIRST, Strawberry Matcha Latte, Matcha Latte. In its own words: “Discover Millimatcha's story, investment opportunities, and contact details. Explore premium matcha products and brand insights from Pasadena”.",
-    "matcha": "From its website: “Our matcha comes from Fukuoka, Japan, with Saemidori and Okumidori at the heart of the blend.”",
+    "matcha": "Matcha from Fukuoka, Japan, with Saemidori and Okumidori at the heart of the blend.",
     "menu": [
       {
-        "name": "01 / MATCHA FIRST",
-        "price": "$8.50"
+        "name": "Matcha latte",
+        "price": "$7.00",
+        "note": "Whisked choice of matcha, sweetened with maple"
       },
       {
-        "name": "Strawberry Matcha Latte",
+        "name": "Strawberry matcha latte",
+        "price": "$8.00",
+        "note": "House strawberry purée"
+      },
+      {
+        "name": "Matcha tea",
+        "price": "$6.00",
+        "note": "Whisked over water"
+      },
+      {
+        "name": "Jasmine oat with Saemidori cream top",
+        "price": "$8.50",
+        "note": "Charcoal jasmine oat milk"
+      },
+      {
+        "name": "Coconut hibiscus with Saemidori cream top",
         "price": "$8.00"
       },
       {
-        "name": "Matcha Latte",
-        "price": "$7.00"
-      },
-      {
-        "name": "Houjicha Latte",
-        "price": "$6.50"
-      },
-      {
-        "name": "Matcha Cortado",
-        "price": "$5.00"
-      },
-      {
-        "name": "Matcha Cream Top",
-        "price": "$1.00"
-      },
-      {
-        "name": "Extra Matcha",
-        "price": "$1.00"
-      },
-      {
-        "name": "Extra Houjicha",
-        "price": "$1.00"
+        "name": "Matcha cream top",
+        "price": "+$1.00"
       }
     ],
     "links": [
@@ -72240,8 +72361,17 @@
       {
         "label": "mistteas.com/collections/matcha-tea-accessoires-1",
         "url": "https://mistteas.com/collections/matcha-tea-accessoires-1"
+      },
+      {
+        "label": "mistteas.com",
+        "url": "https://mistteas.com/pages/contact"
       }
-    ]
+    ],
+    "hours": [
+      "Tuesday–Saturday 10:00–17:30",
+      "First Sunday of the month 13:00–17:00"
+    ],
+    "hoursFrom": "website"
   },
   "3779cec357": {
     "about": "微笑庵 is a Japanese restaurant in 高崎市.",
@@ -74761,7 +74891,11 @@
         "label": "myteafusion.com home page",
         "url": "https://www.myteafusion.com/"
       }
-    ]
+    ],
+    "hours": [
+      "Monday–Sunday 11:00–21:00"
+    ],
+    "hoursFrom": "website"
   },
   "0e9568f5ca": {
     "about": "NAGOCHA Matcha Specialty & Tea House @ Vincom Landmark 81 is a tea room in Ho Chi Minh City. In its own words: “Nagocha Matcha Specialty & Tea House is the first Japanese matcha flagship store of Vietnam. Serve ceremonial-grade matcha from Uji Kyoto, Shizuoka, Fukuoka”.",
@@ -79546,8 +79680,17 @@
       {
         "label": "phinsmith.com/menu",
         "url": "https://phinsmith.com/menu/"
+      },
+      {
+        "label": "phinsmith.com",
+        "url": "https://phinsmith.com/contact/"
       }
-    ]
+    ],
+    "hours": [
+      "Monday–Friday 7am–7pm",
+      "Saturday–Sunday 8am–8pm"
+    ],
+    "hoursFrom": "website"
   },
   "e0d84da0c9": {
     "about": "Phin Smith (Garden Grove) is a coffee shop in Garden Grove. Its website lists 9 matcha or hojicha items, including MATCHA TEAS, Matcha Latte, Strawberry Matcha Latte.",
@@ -79601,8 +79744,17 @@
       {
         "label": "phinsmith.com/menu",
         "url": "https://phinsmith.com/menu/"
+      },
+      {
+        "label": "phinsmith.com",
+        "url": "https://phinsmith.com/contact/"
       }
-    ]
+    ],
+    "hours": [
+      "Monday–Thursday 8am–8pm",
+      "Friday–Sunday 8am–4pm"
+    ],
+    "hoursFrom": "website"
   },
   "1245d6fdc4": {
     "about": "Pikawa is a coffee shop in Gdańsk. Its website lists 3 matcha or hojicha items, including Matcha Latte, Matcha ice tea, matcha, honey 250 ml.",
@@ -96491,8 +96643,17 @@
       {
         "label": "thematchaclub.com online shop",
         "url": "https://thematchaclub.com/products/favorite-matcha-powder-30g-bag-ceremonial-grade"
+      },
+      {
+        "label": "thematchaclub.com",
+        "url": "https://thematchaclub.com/pages/about"
       }
-    ]
+    ],
+    "hours": [
+      "Monday–Saturday 10:00–18:00",
+      "Sunday 11:00–17:00"
+    ],
+    "hoursFrom": "website"
   },
   "fsq6ab7ce5": {
     "about": "The Matcha Club (Milano) is a café in Milano. It sells matcha to take home through its own online shop.",
@@ -96863,36 +97024,36 @@
     "about": "The Matcha Spot (Ecclesall) is a coffee shop in Sheffield. Its website lists 8 matcha or hojicha items, including White Chocolate Matcha, Blueberry Muffin Matcha, Iced Plain Matcha Latte. In its own words: “Cold whisked matcha lattes, seasonal specials and specialty espresso across Campo Lane and Ecclesall Road in Sheffield”.",
     "menu": [
       {
-        "name": "White Chocolate Matcha",
+        "name": "Iced plain matcha latte",
         "price": "£6.50"
       },
       {
-        "name": "Blueberry Muffin Matcha",
+        "name": "White chocolate matcha",
         "price": "£6.50"
       },
       {
-        "name": "Iced Plain Matcha Latte",
+        "name": "Blueberry muffin matcha",
         "price": "£6.50"
       },
       {
-        "name": "Maple and Sweet Cinnamon Matcha",
+        "name": "Classic vanilla matcha",
+        "price": "£6.50"
+      },
+      {
+        "name": "Maple and sweet cinnamon matcha",
         "price": "£7.40"
       },
       {
-        "name": "Pistachio White Hazelnut Matcha",
+        "name": "Pistachio white hazelnut matcha",
         "price": "£7.40"
       },
       {
-        "name": "Raspberry and White Chocolate Matcha",
+        "name": "Raspberry and white chocolate matcha",
         "price": "£7.40"
       },
       {
-        "name": "The Matcha Spot",
-        "price": "£2.95"
-      },
-      {
-        "name": "Shot of Matcha",
-        "price": "£0.50"
+        "name": "Mango coconut dream",
+        "price": "£7.40"
       }
     ],
     "facts": [
@@ -114610,8 +114771,18 @@
       {
         "label": "mune.be/#page-PBghRqPkG6gW2FqK",
         "url": "https://mune.be/#page-PBghRqPkG6gW2FqK"
+      },
+      {
+        "label": "mune.be",
+        "url": "https://mune.be/"
       }
-    ]
+    ],
+    "hours": [
+      "Monday–Thursday 09:00–22:00",
+      "Friday–Saturday 09:00–23:00",
+      "Sunday 09:00–23:00"
+    ],
+    "hoursFrom": "website"
   },
   "df62304a23": {
     "about": "My Boba Spot is a bubble tea shop in Yuba City. Its website lists 4 matcha or hojicha items, including Matcha Milk Tea, Brown Sugar Matcha Milk Tea, Strawberry Matcha Milk Tea.",
@@ -115177,8 +115348,16 @@
       {
         "label": "shodaiparis.fr/?page_id=11",
         "url": "https://shodaiparis.fr/?page_id=11"
+      },
+      {
+        "label": "shodaiparis.fr",
+        "url": "https://shodaiparis.fr/?page_id=13"
       }
-    ]
+    ],
+    "hours": [
+      "Monday–Sunday 12:00–22:30"
+    ],
+    "hoursFrom": "website"
   },
   "fsq6a1e012": {
     "about": "Shodai Matcha Montmartre is a restaurant in Paris. Its website lists 14 matcha or hojicha items, including Uji Matcha / eau / sucre, Uji Matcha / eau, matcha / lait.",
@@ -124153,7 +124332,18 @@
     "about": "Cataleya Casa Del Matcha lists matcha drinks on its own website.",
     "menu": [
       {
-        "name": "Hot matcha latte"
+        "name": "Usucha",
+        "price": "$4.00",
+        "note": "A concentrated shot of first-harvest matcha and a little water"
+      },
+      {
+        "name": "Americano",
+        "price": "$5.00",
+        "note": "First-harvest matcha whisked with water"
+      },
+      {
+        "name": "Hot matcha latte",
+        "price": "$7.00"
       }
     ],
     "links": [
@@ -124166,8 +124356,17 @@
       {
         "label": "casadelmatcha.com menu",
         "url": "https://www.casadelmatcha.com"
+      },
+      {
+        "label": "casadelmatcha.com",
+        "url": "https://www.casadelmatcha.com/"
       }
-    ]
+    ],
+    "hours": [
+      "Tuesday–Friday 8am–4pm",
+      "Saturday–Sunday 9am–2pm"
+    ],
+    "hoursFrom": "website"
   },
   "0bdf71c438": {
     "about": "VE/LA Mayfair lists matcha drinks on its own website.",
@@ -127873,6 +128072,127 @@
       {
         "label": "Website",
         "url": "https://www.uji-en.co.jp"
+      }
+    ]
+  },
+  "b22351f7e3": {
+    "hours": [
+      "Open 24 hours, every day"
+    ],
+    "hoursFrom": "website",
+    "about": "Mustafa Coffee House serves matcha, as listed on its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://mustafacoffeehouse.com/contact"
+      }
+    ],
+    "sources": [
+      {
+        "label": "mustafacoffeehouse.com",
+        "url": "https://mustafacoffeehouse.com/contact"
+      }
+    ]
+  },
+  "fsq6a1b41b": {
+    "hours": [
+      "Monday–Thursday 11:00am–9:00pm",
+      "Friday–Sunday 11:00am–9:30pm"
+    ],
+    "hoursFrom": "website",
+    "about": "Matcha Mori serves matcha, as listed on its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.matcha-mori.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "matcha-mori.com",
+        "url": "https://www.matcha-mori.com/"
+      }
+    ]
+  },
+  "fsq689e5a1": {
+    "hours": [
+      "Monday–Friday 9:00–19:00",
+      "Saturday–Sunday 10:00–19:00"
+    ],
+    "hoursFrom": "website",
+    "about": "De Matcha serves matcha, as listed on its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.dematcha.us/locations"
+      }
+    ],
+    "sources": [
+      {
+        "label": "dematcha.us",
+        "url": "https://www.dematcha.us/locations"
+      }
+    ]
+  },
+  "fsq6abd731": {
+    "hours": [
+      "Sunday–Thursday 11:00–21:00",
+      "Friday 10:00–21:00",
+      "Saturday 10:00–22:00"
+    ],
+    "hoursFrom": "website",
+    "about": "De Matcha serves matcha, as listed on its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.dematcha.us/locations"
+      }
+    ],
+    "sources": [
+      {
+        "label": "dematcha.us",
+        "url": "https://www.dematcha.us/locations"
+      }
+    ]
+  },
+  "ee7c6f2773": {
+    "hours": [
+      "Monday closed",
+      "Tuesday–Saturday 7am–1pm",
+      "Sunday closed"
+    ],
+    "hoursFrom": "website",
+    "about": "Marigold Cafe & Catering serves matcha, as listed on its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.eatatmarigold.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "eatatmarigold.com",
+        "url": "https://www.eatatmarigold.com/"
+      }
+    ]
+  },
+  "fsq694061e": {
+    "hours": [
+      "Monday–Saturday 10:00–20:00",
+      "Sunday 11:00–19:00"
+    ],
+    "hoursFrom": "website",
+    "about": "De Matcha serves matcha, as listed on its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.dematcha.us/locations"
+      }
+    ],
+    "sources": [
+      {
+        "label": "dematcha.us",
+        "url": "https://www.dematcha.us/locations"
       }
     ]
   }
