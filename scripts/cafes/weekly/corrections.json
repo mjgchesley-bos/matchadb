@@ -1979,10 +1979,10 @@
   },
   "fsq692a102": {
    "set": {
-    "url": "https://taiyomatcha.com/"
+    "url": null
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "website found by name-only web check | page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
   },
   "fsq69406c7": {
    "set": {
@@ -3624,6 +3624,3002 @@
     "url": "https://www.yutori.co.jp/"
    },
    "why": "listing showed another business's website; its own menu evidence is on this address",
+   "at": "2026-12-13"
+  },
+  "a2b9b15761": {
+   "set": {
+    "url": "https://bobacucue.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4e7a3a1": {
+   "set": {
+    "url": "http://www.perkupespressollc.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4cd4792": {
+   "set": {
+    "url": "http://www.zouki.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "8704c8eb02": {
+   "set": {
+    "url": "http://funkcoffeefood.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "0e0074f2b4": {
+   "set": {
+    "url": "http://utopia-aust.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "2f15fd015f": {
+   "set": {
+    "url": "https://anyday.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4c2ec9d": {
+   "set": {
+    "url": "https://www.thejadeteapot.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "70e406231c": {
+   "set": {
+    "url": "https://juicedlife.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "35275d25b6": {
+   "set": {
+    "url": "https://chipmunksplayland.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "603ff53259": {
+   "set": {
+    "url": "https://juicedlife.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "dff4595f48": {
+   "set": {
+    "url": "https://www.barefootbarista.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq561f0bc": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsq4d0ae94": {
+   "set": {
+    "url": "http://utopia-aust.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "440d31094a": {
+   "set": {
+    "url": "http://www.zouki.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "42af4515bc": {
+   "set": {
+    "url": "http://www.walkersdoughnuts.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "ed208b31fd": {
+   "set": {
+    "url": "http://www.zouki.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4b5539d": {
+   "set": {
+    "url": "http://utopia-aust.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "2c697168d1": {
+   "set": {
+    "url": "http://utopia-aust.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "6247d50941": {
+   "set": {
+    "url": "https://juicedlife.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq689863f": {
+   "set": {
+    "url": "http://www.zouki.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "825f3b7b45": {
+   "set": {
+    "url": "http://www.calipress.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "8cc86d3b8b": {
+   "set": {
+    "url": "http://www.calipress.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "f425903870": {
+   "set": {
+    "url": "https://www.arc.unsw.edu.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "a445fcba8c": {
+   "set": {
+    "url": "https://juicedlife.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "683b17028f": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "866b2edff5": {
+   "set": {
+    "url": "https://artecoffee.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "695c364bbf": {
+   "set": {
+    "url": "https://www.nineyardscoffee.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "cf934fcba9": {
+   "set": {
+    "url": "http://www.williamswoolshed.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "8f094a86a8": {
+   "set": {
+    "url": "http://www.williamswoolshed.com.au/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "755fde9b3e": {
+   "set": {
+    "url": "https://bobacucue.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "61f940f516": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "cbd7fee135": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsq6a756b6": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "3ba64a0383": {
+   "set": {
+    "url": "https://bobacucue.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4e4e571": {
+   "set": {
+    "url": "http://www.loewshotels.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "297f3d933f": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsq4fbf432": {
+   "set": {
+    "url": "https://orcoffee.be/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "b62c328284": {
+   "set": {
+    "url": "https://orcoffee.be/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "327d1f7d48": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "2ea9017c26": {
+   "set": {
+    "url": "https://marmaladecafe.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "aad08e7fa7": {
+   "set": {
+    "url": "http://choicejuicery.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "59b7141342": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "339913f8fe": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "93f817b515": {
+   "set": {
+    "url": "https://icravecoffee.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "7f0b9f5c4e": {
+   "set": {
+    "url": "http://www.coffeeimporters.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "dfe40ab07e": {
+   "set": {
+    "url": "https://chocolatebash.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq601b4d8": {
+   "set": {
+    "url": "https://www.kokonutus.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "82acd7bd52": {
+   "set": {
+    "url": "https://reborncoffee.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "90f234f845": {
+   "set": {
+    "url": "http://www.barona.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "80aaa7a2b5": {
+   "set": {
+    "url": "https://www.fratellicafe.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "ee62e0ee89": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsq5db07b2": {
+   "set": {
+    "url": "https://vivelatarte.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq66a6d29": {
+   "set": {
+    "url": "https://www.carraras.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4b817fe": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "4bc9097175": {
+   "set": {
+    "url": "https://achillescoffeeroasters.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "44ac7fe39c": {
+   "set": {
+    "url": "http://www.zanzibarcafe.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "184a8ae9b6": {
+   "set": {
+    "url": "http://www.craftsman-wolves.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "d971b8f994": {
+   "set": {
+    "url": "http://www.craftsman-wolves.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "191168b2fa": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsq4a5e735": {
+   "set": {
+    "url": "http://www.pier39.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "cccfcb0cc1": {
+   "set": {
+    "url": "http://www.sidewalkjuice.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "f7c2e4aa45": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsq645fdc6": {
+   "set": {
+    "url": "https://icravecoffee.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq53dfbac": {
+   "set": {
+    "url": "http://www.icehusky.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "1feb42602e": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "91a8cec86b": {
+   "set": {
+    "url": "http://amitea.ca/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "516971c753": {
+   "set": {
+    "url": "https://www.scoopnroll.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "1e81896863": {
+   "set": {
+    "url": "https://demetres.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "148c6ebd99": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "f4d3125cef": {
+   "set": {
+    "url": "https://www.l2bubbletea.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "358881e54d": {
+   "set": {
+    "url": "http://www.takefivecafe.ca/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "35d140cf0a": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "78d118f6b4": {
+   "set": {
+    "url": "https://amitea.ca/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "37afc3de10": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "f5b2574afb": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "aeeb6cd40a": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "2f9e9bc877": {
+   "set": {
+    "url": "https://www.plantarestaurants.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "d63a7ae9a6": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "a5e1fa4b0c": {
+   "set": {
+    "url": "http://www.takefivecafe.ca/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4d9b7c7": {
+   "set": {
+    "url": "http://www.kekulicafe.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "93ce2a4640": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "a123d13704": {
+   "set": {
+    "url": "http://www.berryblendz.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "1d4ed93fa5": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "92a54ea655": {
+   "set": {
+    "url": "https://www.emaespressobar.cz/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5e218bf": {
+   "set": {
+    "url": "https://www.freshandtasty.cz/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5dc41bd": {
+   "set": {
+    "url": "http://leon.co/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "48c0911d7d": {
+   "set": {
+    "url": "https://www.roseavebakery.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "5cfa3a4865": {
+   "set": {
+    "url": "http://www.surfbagel.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "c42010bc7f": {
+   "set": {
+    "url": "https://www.bergstrasse-odenwald.de/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq513b2fc": {
+   "set": {
+    "url": "http://www.tomasa.de/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "eb653e9ada": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsq6207ccd": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "bcb3df194c": {
+   "set": {
+    "url": "https://www.iimori.de/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "aba4583a5c": {
+   "set": {
+    "url": "http://www.bohneundmalz.de/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "91e7c8dd14": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsq6a35212": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsq59d0f27": {
+   "set": {
+    "url": "https://groed.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "64a30218dd": {
+   "set": {
+    "url": "https://www.ms.dk/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "2d831001aa": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "6ff5ce1b27": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "dbf07c9244": {
+   "set": {
+    "url": "http://ladesayuneria.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "934908ea2e": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "dc21648d38": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "8a474bce18": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsq4e0a12d": {
+   "set": {
+    "url": "http://www.cafesnovell.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4c17489": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "b109221a5a": {
+   "set": {
+    "url": "http://www.latorre.fi/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "22ada668ac": {
+   "set": {
+    "url": "http://www.latorre.fi/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "06e877334a": {
+   "set": {
+    "url": "https://www.offerdahls.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq62894a0": {
+   "set": {
+    "url": "https://rawjuce.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "33b94ccc20": {
+   "set": {
+    "url": "https://opuscoffee.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq3abc0f4": {
+   "set": {
+    "url": "http://www.teamap.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq80bca56": {
+   "set": {
+    "url": "https://www.gelatogo.net/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq614f683": {
+   "set": {
+    "url": "http://rawjuce.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "2b928a5205": {
+   "set": {
+    "url": "https://tealuxcafe.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4bf0db2": {
+   "set": {
+    "url": "https://gardenicecafe.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq2612d00": {
+   "set": {
+    "url": "http://www.gardenicecafe.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4fb36c6": {
+   "set": {
+    "url": "http://www.gardenicecafe.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "8a62fef2ae": {
+   "set": {
+    "url": "https://www.badiani1932.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5b45f01": {
+   "set": {
+    "url": "https://en.breizhcafe.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "9f7522508f": {
+   "set": {
+    "url": "http://maisonkitsune.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "5ce906139e": {
+   "set": {
+    "url": "https://goodnews.coffee/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "0e1e7f8aa8": {
+   "set": {
+    "url": "https://www.hubsy.fr/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "6f3133a6b4": {
+   "set": {
+    "url": "https://www.quentinbailly.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "f4a1ec8af8": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "8ec2f79e78": {
+   "set": {
+    "url": "https://kingofpops.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "8f26709303": {
+   "set": {
+    "url": "https://kingofpops.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fe68ccb1f5": {
+   "set": {
+    "url": "https://kingofpops.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4f35663": {
+   "set": {
+    "url": "http://www.plazafiesta.net/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "3bf77cfd01": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "5e122bbfba": {
+   "set": {
+    "url": "https://kingofpops.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "b318df6bf5": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "f780061277": {
+   "set": {
+    "url": "https://www.kingofpops.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5926205": {
+   "set": {
+    "url": "https://kalemecrazy.net/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq698d121": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "0dad00a8c7": {
+   "set": {
+    "url": "https://www.doddingtonhall.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "7b0d007d2d": {
+   "set": {
+    "url": "https://www.redber.co.uk/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "9e65bcca20": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "f2a4ca9919": {
+   "set": {
+    "url": "http://meditateinleicester.org/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq6aca392": {
+   "set": {
+    "url": "https://www.boboandwild.co.uk/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4140025": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "a63fef8eb6": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "0644b5c6c9": {
+   "set": {
+    "url": "https://www.shoryuramen.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq50d0cd8": {
+   "set": {
+    "url": "http://www.hotelcaferoyal.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5d132e4": {
+   "set": {
+    "url": "http://www.goodlifeeatery.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "ed89d1e034": {
+   "set": {
+    "url": "https://www.hummingbirdbakery.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fe420d43d3": {
+   "set": {
+    "url": "https://www.garageroasted.co.uk/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "f62e724bcf": {
+   "set": {
+    "url": "https://t.ly/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fada5309b2": {
+   "set": {
+    "url": "https://www.leon.co/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5abe2e5": {
+   "set": {
+    "url": "https://www.cocotang.co.uk/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "ffeab97f7b": {
+   "set": {
+    "url": "https://www.thebreakfastclubcafes.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "570383c815": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "bf41570fa5": {
+   "set": {
+    "url": "https://totally-delicious.co.uk/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "b564bff14a": {
+   "set": {
+    "url": "http://judgesbakery.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq689fe32": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "da88a998d9": {
+   "set": {
+    "url": "http://www.littlealskitchen.co.uk/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "aad54f4d53": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsq6452d81": {
+   "set": {
+    "url": "https://www.naluhealthbar.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "b3a4db8e39": {
+   "set": {
+    "url": "http://www.kalapawaimarket.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5fdd32d": {
+   "set": {
+    "url": "http://www.morningglasscoffee.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "84628e04c6": {
+   "set": {
+    "url": "https://www.1hotels.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "55cdaf6b7e": {
+   "set": {
+    "url": "http://lamiebakery.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4c70365": {
+   "set": {
+    "url": "http://cremacafe.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "f64c3d8acf": {
+   "set": {
+    "url": "https://roggenart.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq616eca6": {
+   "set": {
+    "url": "https://www.juiceandberry.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "529f9750f4": {
+   "set": {
+    "url": "https://www.bearologyusa.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "120caf8d4b": {
+   "set": {
+    "url": "https://harmonyteashoppe.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq421b0c9": {
+   "set": {
+    "url": "http://www.lilcoffeecabin.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "42fe68f11a": {
+   "set": {
+    "url": "http://www.teogkaffi.is/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq7003024": {
+   "set": {
+    "url": "https://www.clickcafeshop.it/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "a2f326edf5": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsq5d9f16d": {
+   "set": {
+    "url": "https://www.machacafe.it/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5f2fbb3": {
+   "set": {
+    "url": "https://www.machacafe.it/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq50828a0": {
+   "set": {
+    "url": "http://mochicream.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "77e194c446": {
+   "set": {
+    "url": "http://www.mikuniyazengoro.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "c98714ef3b": {
+   "set": {
+    "url": "http://mitsuo-manju.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4e3386b": {
+   "set": {
+    "url": "http://www.hobsons-icecream.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "c1bfb68d56": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fb6175cadf": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsq5657ca7": {
+   "set": {
+    "url": "https://www.uogashi-meicha.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "6f49c1b03b": {
+   "set": {
+    "url": "https://tokano.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "08d3fdde45": {
+   "set": {
+    "url": "http://www.tsukiji.or.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "5bdf5c78b6": {
+   "set": {
+    "url": "http://www.tsukiji.or.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5661220": {
+   "set": {
+    "url": "http://futabado.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4f8a5e5": {
+   "set": {
+    "url": "http://www.ranchos.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsqc12fbe4": {
+   "set": {
+    "url": "http://www.iwateya.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "cd3f71495f": {
+   "set": {
+    "url": "https://maisonkitsune.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "32744a4b98": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "faf396eb0a": {
+   "set": {
+    "url": "https://jp.kurasu.kyoto/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5f0145b": {
+   "set": {
+    "url": "https://www.ranchos.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "f2a5c98914": {
+   "set": {
+    "url": "http://www.tokichi.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "22d0ec52fa": {
+   "set": {
+    "url": "http://kyoto-kinone.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "feefc1c2ed": {
+   "set": {
+    "url": "http://www.ippodo-tea.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "a300bf0b89": {
+   "set": {
+    "url": "http://www.asahido.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "6b30691fd6": {
+   "set": {
+    "url": "http://umezono-kyoto.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq9c0d128": {
+   "set": {
+    "url": "http://www.kyo-yakiguri.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "e3f3f35b83": {
+   "set": {
+    "url": "http://www.giontsujiri.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "9b63aa345a": {
+   "set": {
+    "url": "http://www.quil-fait-bon.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4e7d404": {
+   "set": {
+    "url": "http://tobu-skh.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "7b3dd2ab55": {
+   "set": {
+    "url": "https://www.uji-en.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fac04df6dc": {
+   "set": {
+    "url": "http://honda.junnama-shokupan.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "0acff20223": {
+   "set": {
+    "url": "http://binya-coffee.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq722223e": {
+   "set": {
+    "url": "http://www.hobsons-icecream.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "abeccb7f0c": {
+   "set": {
+    "url": "http://www.miyakeshouten.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5b4ead7": {
+   "set": {
+    "url": "http://www.tourindou100.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "e512dcbc60": {
+   "set": {
+    "url": "http://www.rainbowhat.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "35f63a49cb": {
+   "set": {
+    "url": "http://honda.junnama-shokupan.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "5f9898190d": {
+   "set": {
+    "url": "https://www.iconic-stage.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq62f2378": {
+   "set": {
+    "url": "https://www.snowpeak.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "0bf22370ce": {
+   "set": {
+    "url": "https://www.co193toffee.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "83c644acf5": {
+   "set": {
+    "url": "http://gransta.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "21d23df718": {
+   "set": {
+    "url": "http://www.furusato-tax.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "d9fe7d5093": {
+   "set": {
+    "url": "http://www.mary.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "346ed70772": {
+   "set": {
+    "url": "http://www.ippodo-tea.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "661d3e7f00": {
+   "set": {
+    "url": "http://www.giontsujiri.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "f2982fa732": {
+   "set": {
+    "url": "http://www.mihashi.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq58f9acd": {
+   "set": {
+    "url": "http://www.anacrowneplaza-nagoya.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "34a4d8c22b": {
+   "set": {
+    "url": "http://myokoen.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsqfa05937": {
+   "set": {
+    "url": "http://www.sweetsmagic.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "0cef339642": {
+   "set": {
+    "url": "http://www.okonomiyaki-gu.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "a3bc37f82c": {
+   "set": {
+    "url": "http://www.cafe-objet.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "2452fde7e0": {
+   "set": {
+    "url": "http://www.hobsons-icecream.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5729b5d": {
+   "set": {
+    "url": "https://girafe-crepe.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "d5a4802e57": {
+   "set": {
+    "url": "https://www.mumokuteki.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "7a67fc58c4": {
+   "set": {
+    "url": "http://www.okonomiyaki-gu.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "ef7efd3073": {
+   "set": {
+    "url": "http://choucream-enfant.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "62a553154d": {
+   "set": {
+    "url": "http://www.ekimarusweets.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "bcd89eb649": {
+   "set": {
+    "url": "http://canele.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "bf6ec4c703": {
+   "set": {
+    "url": "https://www.mercedesme.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "95b4430a7b": {
+   "set": {
+    "url": "http://iyemonsalon.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "64d810c4c4": {
+   "set": {
+    "url": "http://www1.kcn.ne.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "573fcf59a2": {
+   "set": {
+    "url": "http://honda.junnama-shokupan.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq55f1346": {
+   "set": {
+    "url": "http://www.kushitani.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "9b408f3064": {
+   "set": {
+    "url": "http://www.kushitani.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "089263a328": {
+   "set": {
+    "url": "http://www.okonomiyaki-gu.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "05afd07767": {
+   "set": {
+    "url": "http://www.tokichi.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4f34062": {
+   "set": {
+    "url": "http://www.hobsons-icecream.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq6176bbd": {
+   "set": {
+    "url": "http://www.hobsons-icecream.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "a6a32257c5": {
+   "set": {
+    "url": "http://des-reves.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4ceb814": {
+   "set": {
+    "url": "http://www.tam.ne.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5d51116": {
+   "set": {
+    "url": "http://www.elysee-hikaru.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "a586e8f6f0": {
+   "set": {
+    "url": "http://www.snowbrand-p.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq6a78c1c": {
+   "set": {
+    "url": "http://www.shotani.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "c9806ddb1c": {
+   "set": {
+    "url": "http://www.shotani.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "2a14f6d6a5": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "1af8809744": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "4578ab142c": {
+   "set": {
+    "url": "http://www.sakura21.info/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq9f17b8c": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fe00816642": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "f675f62752": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "e2dc0d2eab": {
+   "set": {
+    "url": "http://www.oublie.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "5188b528e4": {
+   "set": {
+    "url": "https://bbq-olivechickencafe.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "e5213b0935": {
+   "set": {
+    "url": "http://www.iyemonsalon.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "cdd3aea3ab": {
+   "set": {
+    "url": "http://sky1997.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "6f917e90b0": {
+   "set": {
+    "url": "http://www.hobsons-icecream.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "e89edf2404": {
+   "set": {
+    "url": "http://www.yuicha.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "28aca02022": {
+   "set": {
+    "url": "http://gkb.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "3c825c96d4": {
+   "set": {
+    "url": "http://www.iyemonsalon.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fe1a4d5c7e": {
+   "set": {
+    "url": "http://www.suya.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5935047": {
+   "set": {
+    "url": "https://www.fasola.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "4f8a1d2735": {
+   "set": {
+    "url": "http://www.araienhonten.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq573af6a": {
+   "set": {
+    "url": "http://www.korot.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq03988c6": {
+   "set": {
+    "url": "http://www.kyo-yakiguri.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq6224428": {
+   "set": {
+    "url": "https://www.sennennoki.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "8d7ff79374": {
+   "set": {
+    "url": "http://www.rainbowhat.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "5330741d6d": {
+   "set": {
+    "url": "http://www.benbeya.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "94e844fbf3": {
+   "set": {
+    "url": "http://www.miyataya.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "1d732d572f": {
+   "set": {
+    "url": "http://www.miyataya.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "174339facb": {
+   "set": {
+    "url": "http://tkp-food.net/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4bd6b7f": {
+   "set": {
+    "url": "http://miyataya.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "a92cd53546": {
+   "set": {
+    "url": "http://miyataya.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "4854191667": {
+   "set": {
+    "url": "http://www.espresso-americano.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "4f25c5ebd0": {
+   "set": {
+    "url": "http://foodgroup-hakuwa.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "a4f8d07feb": {
+   "set": {
+    "url": "http://idecafe.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "80472d8f62": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "610615f869": {
+   "set": {
+    "url": "http://www.saiundo.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "04a7ade31b": {
+   "set": {
+    "url": "https://unidonuts.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq53d2264": {
+   "set": {
+    "url": "http://www.gateau-yokohama.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsqc0ec739": {
+   "set": {
+    "url": "http://www.espresso-americano.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4bdbb8f": {
+   "set": {
+    "url": "http://www.gateau-yokohama.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq3efc6ee": {
+   "set": {
+    "url": "http://www.yokohama-bunmeido.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq0e83c11": {
+   "set": {
+    "url": "http://www.yokohama-bunmeido.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "3cef2f6149": {
+   "set": {
+    "url": "https://yakiniku-watami.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "d69030516b": {
+   "set": {
+    "url": "http://www1.kcn.ne.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "3148bd7eed": {
+   "set": {
+    "url": "http://www1.kcn.ne.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsqf547143": {
+   "set": {
+    "url": "http://www.francois.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "82e45471cd": {
+   "set": {
+    "url": "https://www.iki-espresso.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "a9abf111b9": {
+   "set": {
+    "url": "http://www.hobsons-icecream.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4ec88a2": {
+   "set": {
+    "url": "http://www.gokoku.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "9c794df79e": {
+   "set": {
+    "url": "http://cafe.pontiamo.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "567eb676ff": {
+   "set": {
+    "url": "http://www.daimaruya.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "36e0524964": {
+   "set": {
+    "url": "https://zaza-chuokan.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "0bd7c5c261": {
+   "set": {
+    "url": "https://www.act-okura.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "056e530310": {
+   "set": {
+    "url": "http://www.clark-shiegel.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "b1e2b90051": {
+   "set": {
+    "url": "http://www.streamer.coffee/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4d43c94": {
+   "set": {
+    "url": "http://www.okashinokurata.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "2e1cfad0aa": {
+   "set": {
+    "url": "https://kenohido.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4c410d5": {
+   "set": {
+    "url": "http://www.m-inuyama-h.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq74f6b15": {
+   "set": {
+    "url": "http://www1.kcn.ne.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "14f05bd166": {
+   "set": {
+    "url": "http://www1.kcn.ne.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "c9ec7c8e98": {
+   "set": {
+    "url": "http://www.kintuba.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq68783ef": {
+   "set": {
+    "url": "http://www.morihachi.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "5f812f8e06": {
+   "set": {
+    "url": "https://www.snowpeak.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq0eb052b": {
+   "set": {
+    "url": "http://streamer.coffee/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5fe7af5": {
+   "set": {
+    "url": "https://kimitowhip.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq51a65f3": {
+   "set": {
+    "url": "http://www.shotani.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "94a2ec0790": {
+   "set": {
+    "url": "http://www.kobe-nishimura.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "f61949f409": {
+   "set": {
+    "url": "https://honda.junnama-shokupan.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "3dab4ed973": {
+   "set": {
+    "url": "http://honda.junnama-shokupan.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq6a10728": {
+   "set": {
+    "url": "https://kobe-nishimura.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "ccd5726e3c": {
+   "set": {
+    "url": "http://www.shirobara.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4f92792": {
+   "set": {
+    "url": "http://www.shirobara.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "43bcfc169d": {
+   "set": {
+    "url": "https://teaway.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "bb53f0292f": {
+   "set": {
+    "url": "https://www.syouki.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "683d59e9d1": {
+   "set": {
+    "url": "http://www.coffee-sya-noda.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "05900a040f": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "81ebb9094f": {
+   "set": {
+    "url": "http://www.okashinokurata.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "cbcbf8ae54": {
+   "set": {
+    "url": "https://www.uji-en.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "dd922f0687": {
+   "set": {
+    "url": "http://www.moaart.or.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "232c8f9d36": {
+   "set": {
+    "url": "http://www.hattori-coffee.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "30beabbed7": {
+   "set": {
+    "url": "http://www.chihiro.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "2ce97609fa": {
+   "set": {
+    "url": "https://kodawarimonikka.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "1e2a5431a7": {
+   "set": {
+    "url": "http://www.hagishi.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "ac7c52400b": {
+   "set": {
+    "url": "http://www.hagishi.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "33ac069e0d": {
+   "set": {
+    "url": "https://www.akasaka-tops.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "4e2d57e4a9": {
+   "set": {
+    "url": "https://www.anafesta.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "d4c28abd7c": {
+   "set": {
+    "url": "https://www.mos.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "7dbb813e1d": {
+   "set": {
+    "url": "http://www.matsudairagou.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq3fdd466": {
+   "set": {
+    "url": "http://www.mochicream.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq51551a4": {
+   "set": {
+    "url": "http://www.rin-style.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "238a62462b": {
+   "set": {
+    "url": "https://sakata.mypl.net/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq99b5517": {
+   "set": {
+    "url": "https://kimitowhip.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "98b66e0191": {
+   "set": {
+    "url": "http://www.kintuba.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5348d01": {
+   "set": {
+    "url": "http://www.kanazawahakomachi.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fae8a7cde9": {
+   "set": {
+    "url": "http://kintuba.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "8e2f0ae0d5": {
+   "set": {
+    "url": "http://www.morihachi.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "06a68d31f1": {
+   "set": {
+    "url": "http://www.kintuba.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "b4d5e01db9": {
+   "set": {
+    "url": "http://www.honma-bread.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "3b9b557a57": {
+   "set": {
+    "url": "http://www.sekishuan.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "01a0becf28": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsq5f28194": {
+   "set": {
+    "url": "http://www.shotani.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "40deda8ea9": {
+   "set": {
+    "url": "http://www.kochi-ice.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "aa311abe7c": {
+   "set": {
+    "url": "http://www.sunaba.coffee/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "2b536e21ce": {
+   "set": {
+    "url": "http://www.sunaba.coffee/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "578c9886f5": {
+   "set": {
+    "url": "http://www.hattori-coffee.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "e278a7dfe3": {
+   "set": {
+    "url": "http://www.hattori-coffee.co.jp/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq1a94276": {
+   "set": {
+    "url": "http://www.umaimohonpo.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq16b6de8": {
+   "set": {
+    "url": "http://coffeemama.co.kr/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "7dc446f9d5": {
+   "set": {
+    "url": "http://rubyscafe.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "acf414cdc0": {
+   "set": {
+    "url": "https://www.oberweis.lu/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4c7e3b3": {
+   "set": {
+    "url": "http://www.oberweis.lu/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5703dc7": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "1b129d50b1": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsq4cfd253": {
+   "set": {
+    "url": "https://www.prgmichigan.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "30aac603c4": {
+   "set": {
+    "url": "https://waterstreetcoffee.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "754770b552": {
+   "set": {
+    "url": "https://www.peoplesorganic.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq51311e0": {
+   "set": {
+    "url": "http://www.ginkgocoffee.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "6d92d1036d": {
+   "set": {
+    "url": "https://shibamcoffee.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fba16fd367": {
+   "set": {
+    "url": "http://www.florencecoffeeco.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "41308dc391": {
+   "set": {
+    "url": "https://kingofpops.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "526fd2f399": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fdbec5ebcf": {
+   "set": {
+    "url": "http://andiasicecream.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "9012c2e8ee": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "456c416a9f": {
+   "set": {
+    "url": "https://www.schmackarys.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "b7d1776122": {
+   "set": {
+    "url": "http://www.overeasykitchen.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5dddd44": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "2fa6e89f54": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsqabc4787": {
+   "set": {
+    "url": "http://www.de.nl/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "5140f1badf": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "3732fc7b76": {
+   "set": {
+    "url": "http://www.de.nl/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4ccc191": {
+   "set": {
+    "url": "http://www.de.nl/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "d4b2d04e8a": {
+   "set": {
+    "url": "http://www.de.nl/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "d41e250f05": {
+   "set": {
+    "url": "https://www.flyingstarcafe.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "3431431833": {
+   "set": {
+    "url": "https://www.teamap.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4ba616a": {
+   "set": {
+    "url": "http://www.smoothiexchange.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "5959aff0f8": {
+   "set": {
+    "url": "https://bobacucue.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "101981c113": {
+   "set": {
+    "url": "http://boraborausa.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "b4cc1f5989": {
+   "set": {
+    "url": "http://www.soulbrew.coffee/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "cfa24ca80f": {
+   "set": {
+    "url": "https://www.honeybrains.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "443838c4fe": {
+   "set": {
+    "url": "https://www.honeybrains.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "b48f6d9ae5": {
+   "set": {
+    "url": "http://javaloveroasters.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq54e8c56": {
+   "set": {
+    "url": "http://www.teamap.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "cbcb9a5443": {
+   "set": {
+    "url": "https://bobacucue.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq3adac4b": {
+   "set": {
+    "url": "http://ontheriseartisanbreads.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "63a7dafb1e": {
+   "set": {
+    "url": "http://www.teamap.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "686e0ce917": {
+   "set": {
+    "url": "http://www.teamap.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "aca95c60bc": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "6d31db7cb4": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsq6a75b16": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "803d488b0d": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "090eedb15a": {
+   "set": {
+    "url": "http://www.allentownfarmersmarket.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "75aa69c354": {
+   "set": {
+    "url": "https://www.riverscasino.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5adf8c3": {
+   "set": {
+    "url": "http://www.saludjuicery.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "2b9e5733b8": {
+   "set": {
+    "url": "http://www.goodnessbowls.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "8048d4e508": {
+   "set": {
+    "url": "http://lajkonik-pik.pl/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "3c817f02ab": {
+   "set": {
+    "url": "http://www.lajkonik-pik.pl/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "b4e49b4ef9": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "9fd14d39e1": {
+   "set": {
+    "url": "https://www.artcaravel.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "ab853969ea": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "44974735d3": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "cdc366c48a": {
+   "set": {
+    "url": "https://kingofpops.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "14f954a1ad": {
+   "set": {
+    "url": "http://kingofpops.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "97f0537159": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsq4f2e5ed": {
+   "set": {
+    "url": "http://johanochnystrom.se/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5073e3f": {
+   "set": {
+    "url": "http://johanochnystrom.se/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "4c8c28f281": {
+   "set": {
+    "url": "https://eandrose.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "74854df508": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "8ec013ab60": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsqa81e9be": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "fsq70f795e": {
+   "set": {
+    "url": "http://domoishi.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "e69be8c452": {
+   "set": {
+    "url": "http://www.tinyboxwoods.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq60d778a": {
+   "set": {
+    "url": "https://www.tinyboxwoods.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "dcdcb22fe8": {
+   "set": {
+    "url": "http://www.tinyboxwoods.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq5e6c032": {
+   "set": {
+    "url": "https://www.rustikacafe.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "ff15047bee": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "a2eb43f433": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "4c79f3ec0c": {
+   "set": {
+    "url": "http://www.kerbeylanecafe.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "5c909ad103": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "54c5de1b4f": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "a9a15c6149": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "9128eb7e13": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "b632dad211": {
+   "set": {
+    "url": "http://www.dailyrisecoffee.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "15a0e378a2": {
+   "set": {
+    "url": "https://www.domoishi.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "d121619e06": {
+   "set": {
+    "url": "https://avenueespresso.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "b644aafc17": {
+   "set": {
+    "url": "https://www.macrinabakery.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq4ca77c1": {
+   "set": {
+    "url": "http://www.teamap.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
+   "at": "2026-12-13"
+  },
+  "fsq6481208": {
+   "set": {
+    "url": null
+   },
+   "why": "page on its own website returned not found twice; link removed",
+   "at": "2026-12-13"
+  },
+  "3e73d023fa": {
+   "set": {
+    "url": "https://www.macrinabakery.com/"
+   },
+   "why": "page on its own website returned not found twice; linked to the home page",
    "at": "2026-12-13"
   }
  }
