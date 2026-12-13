@@ -354,5 +354,106 @@
   },
   "url": "https://obubutea.com/shop/green-tea/matcha/samidori-matcha-100g-ziplock-bag/",
   "checked": "2026-12-13"
+ },
+ "Shogyokuen||Toyomukashi": {
+  "facts": {
+   "origin": "Kyotanabe, Kyoto."
+  },
+  "url": "https://yunomi.life/products/shogyokuen-matcha-toyomukashi-premium-ceremonial-grade",
+  "checked": "2026-12-13"
+ },
+ "Furuichi Seicha||Okuyu - Standard Ceremonial Grade - Okumidori Single Cultivar Kagoshima Modern Matcha": {
+  "facts": {
+   "origin": "Kagoshima"
+  },
+  "url": "https://yunomi.life/products/furuichi-seicha-okuyu",
+  "checked": "2026-12-13"
+ },
+ "Furuichi Seicha||Higasa - Premium Barista Grade ( ) Kagoshima Modern Matcha (begins shipping in Oct)": {
+  "grade": "Latte grade",
+  "facts": {
+   "origin": "Kagoshima"
+  },
+  "url": "https://yunomi.life/products/furuichi-matcha-higasa",
+  "checked": "2026-12-13"
+ },
+ "Furuichi Seicha||Chihiro - Saemidori Green Tea Powder (Fukamushicha Tea Leaf Matcha)": {
+  "facts": {
+   "origin": "Kagoshima"
+  },
+  "url": "https://yunomi.life/products/0950-furuichi-seicha-matcha-himawari-premium-barista-grade",
+  "checked": "2026-12-13"
+ },
+ "Furuichi Seicha||Hinata Green Tea Powder - Standard Barista Grade (Fukamushicha Tea Leaf Midori Matcha)": {
+  "grade": "Latte grade",
+  "facts": {
+   "origin": "Kagoshima"
+  },
+  "url": "https://yunomi.life/products/0419-furuichi-seicha-hinata-green-tea-powder-standard-barista-grade-fukamushicha-tea-leaf-midori-matcha",
+  "checked": "2026-12-13"
+ },
+ "Matsuda Seicha||Shibata Saemidori Single Cultivar Modern Matcha": {
+  "facts": {
+   "harvest": "Spring.",
+   "origin": "Ibaraki, Kagoshima, Kumamoto."
+  },
+  "url": "https://yunomi.life/products/0881-matsuda-seicha-shibata-saemidori-single-cultivar-modern-matcha",
+  "checked": "2026-12-13"
+ },
+ "Matsuda Seicha||Asuka - Standard Barista Grade Modern Matcha": {
+  "facts": {
+   "harvest": "Spring+Summer",
+   "origin": "Ibaraki, Kagoshima, Kumamoto"
+  },
+  "url": "https://yunomi.life/products/1103-k2-matsuda-seicha-asuka-naturally-grown-matcha-standard-barista-grade",
+  "checked": "2026-12-13"
+ },
+ "Kanes Tea||Zuishin - Naturally Grown, Limited Batch Single Cultivar Samidori Modern Matcha from Shizuoka, Premium Barita Grade": {
+  "facts": {
+   "processing": "Stone-ground",
+   "origin": "Shizuoka"
+  },
+  "url": "https://yunomi.life/products/0690-kanes-tea-zuishin-naturally-grown-single-cultivar-samidori-modern-matcha-from-shizuoka",
+  "checked": "2026-12-13"
+ },
+ "Kanes Tea||Shizuoka no Aji - Igaguri - Toasty Standard Ceremonial Grade Modern Matcha": {
+  "facts": {
+   "origin": "Shizuoka"
+  },
+  "url": "https://yunomi.life/products/shizuoka-no-aji-igaguri-matcha",
+  "checked": "2026-12-13"
+ },
+ "Kanes Tea||Shizuoka no Aji - Kamio - Premium Ceremonial Grade Modern Matcha, Tsuyuhikari Single Cultivar": {
+  "facts": {
+   "origin": "Shizuoka"
+  },
+  "url": "https://yunomi.life/products/shizuoka-no-aji-kamio",
+  "checked": "2026-12-13"
+ },
+ "Kanes Tea||Ebino - Naturally Grown, Single Cultivar Okumidori Modern Matcha from Kirishima, Kagoshima - Premium Ceremonial Grade": {
+  "facts": {
+   "processing": "Stone-ground",
+   "origin": "Kirishima, Kagoshima"
+  },
+  "url": "https://yunomi.life/products/kanes-tea-ebino-naturally-grown-single-cultivar-okumidori-modern-matcha-from-kirishima-kagoshima-premium-ceremonial-grade",
+  "checked": "2026-12-13"
+ },
+ "Yunomi.Matcha||Mino no Aji - Tanigumi - Standard Barista Grade - Stone Milled Modern Matcha": {
+  "grade": "Latte grade",
+  "region": "Gifu",
+  "facts": {
+   "processing": "Stone-ground",
+   "origin": "Ibi, Gifu"
+  },
+  "url": "https://yunomi.life/products/1107-yunomi-matcha-nishio-no-aji-standard-barista-grade-stone-milled-modern-matcha",
+  "checked": "2026-12-13"
+ },
+ "Yunomi.Matcha||Mino no Aji - Shirakawa - Premium Barista Grade - Stone Milled Modern Matcha": {
+  "grade": "Latte grade",
+  "facts": {
+   "origin": "Shirakawa, Gifu"
+  },
+  "url": "https://yunomi.life/products/1108-yunomi-matcha-mino-no-aji-shirakawa-premium-barista-grade-stone-milled-modern-matcha",
+  "checked": "2026-12-13"
  }
 }
