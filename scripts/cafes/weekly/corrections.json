@@ -1304,10 +1304,10 @@
   },
   "fsq64f43c9": {
    "set": {
-    "url": "https://www.cafe-machan.com/"
+    "url": null
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "website found by name-only web check | website address is dead or parked",
+   "at": "2026-12-13"
   },
   "fsq5af00ff": {
    "set": {
@@ -1505,10 +1505,10 @@
   },
   "fsq6a024c7": {
    "set": {
-    "url": "https://www.shinrinteabar.nl"
+    "url": null
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "website found by name-only web check | website address is dead or parked",
+   "at": "2026-12-13"
   },
   "d6645184aa": {
    "set": {
@@ -1686,10 +1686,10 @@
   },
   "fsq6941c9f": {
    "set": {
-    "url": "http://baikosmatcha.net/"
+    "url": null
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "website found by name-only web check | website address is dead or parked",
+   "at": "2026-12-13"
   },
   "fsq6470f54": {
    "set": {
@@ -3024,6 +3024,592 @@
     "via": "name"
    },
    "why": "Carried the website of Matcharia in Kalamazoo, Michigan, so showed its menu in Malta",
+   "at": "2026-12-13"
+  },
+  "8e0eb2f535": {
+   "set": {
+    "lat": 36.11046,
+    "lng": 140.11375
+   },
+   "why": "map pin was 100+ km from the address and postcode",
+   "at": "2026-12-13"
+  },
+  "9750c3609c": {
+   "set": {
+    "lat": 35.66949,
+    "lng": 139.76744
+   },
+   "why": "map pin was 100+ km from the address and postcode",
+   "at": "2026-12-13"
+  },
+  "5d7ad765b2": {
+   "set": {
+    "lat": 34.67714,
+    "lng": 135.49641
+   },
+   "why": "map pin was 100+ km from the address and postcode",
+   "at": "2026-12-13"
+  },
+  "eaf20011a8": {
+   "set": {
+    "lat": 43.01204,
+    "lng": 141.39511
+   },
+   "why": "map pin was 100+ km from the address and postcode",
+   "at": "2026-12-13"
+  },
+  "bcd70a51c6": {
+   "set": {
+    "lat": 35.57034,
+    "lng": 139.39516
+   },
+   "why": "map pin was 100+ km from the address and postcode",
+   "at": "2026-12-13"
+  },
+  "b02a40ce1d": {
+   "set": {
+    "lat": -43.53189,
+    "lng": 172.62959
+   },
+   "why": "map pin was 100+ km from the address and postcode",
+   "at": "2026-12-13"
+  },
+  "3a8318b3a0": {
+   "set": {
+    "lat": 34.8123,
+    "lng": 137.78497
+   },
+   "why": "map pin was 100+ km from the address and postcode",
+   "at": "2026-12-13"
+  },
+  "0b71333ddd": {
+   "set": {
+    "lat": 34.68585,
+    "lng": 135.19525
+   },
+   "why": "map pin was 100+ km from the address and postcode",
+   "at": "2026-12-13"
+  },
+  "c152898f94": {
+   "set": {
+    "lat": 34.71926,
+    "lng": 135.0189
+   },
+   "why": "map pin was 100+ km from the address and postcode",
+   "at": "2026-12-13"
+  },
+  "0b1c08efcd": {
+   "set": {
+    "lat": 31.57621,
+    "lng": 130.55555
+   },
+   "why": "map pin was 100+ km from the address and postcode",
+   "at": "2026-12-13"
+  },
+  "fsq56f9279": {
+   "set": {
+    "city": "New Malden"
+   },
+   "why": "address and postcode KT3 4BY are New Malden, not Beverley",
+   "at": "2026-12-13"
+  },
+  "b207688cb2": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "45a6a5b944": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "abad9049ee": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "fsq5a7fa3d": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "b384f0aa1a": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "706ce9ef40": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "fsq5d449de": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "a17392f2e8": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "6edb11bfa6": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "fsq5ec9756": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "8e849ce691": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "fsqc4e2c08": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "c4007f7b25": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "fsq4ea8460": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "aed8f4ef2c": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "7ee410a519": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "fa2d9208d2": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "426844eea9": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "a91990295c": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "e686fd1523": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "9975e4a4d9": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "f174b8424a": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "d5d424cae4": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "d1d000474d": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "1c410bdd23": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "30238c8c56": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "83d9b72764": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "2683d42b60": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "fsq7738d48": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "43c7969f38": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "fsq58745be": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "fsq571dc01": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "8e3c2a9d5d": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "fsq4e2e444": {
+   "set": {
+    "url": null,
+    "menu": null,
+    "platform": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "c01ef08b0a": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "990898997a": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "fsq4da1565": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "0d5de58fe7": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "4faa587aa7": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "a607261af5": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "fsq4bd2aa6": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "a606652d2a": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "34b3829f80": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "ef199a2466": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "91e1be643b": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "fsqfa83888": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "53a3a26edb": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "02266ecc9f": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "a8cedd62a6": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "fsq5480450": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "992ef3cd1d": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "73428f8af0": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "16bbd3ecd2": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "1165db901b": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "f5ed8bd1fa": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "fsq5817731": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "daba39499b": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "21af38f4fa": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "40d3e35e19": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "d7b96e4f3b": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "b24570a714": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "01101881f8": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "cd6615827f": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "9f23a94efe": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "aa8fe9b7e8": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "dbc7204f3f": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "d4e10b6fe6": {
+   "set": {
+    "url": null
+   },
+   "why": "website address is dead or parked",
+   "at": "2026-12-13"
+  },
+  "4edc3fbee7": {
+   "set": {
+    "url": null,
+    "menu": null
+   },
+   "why": "website address is dead or parked",
    "at": "2026-12-13"
   }
  }

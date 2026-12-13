@@ -24495,9 +24495,9 @@
 "at": "2026-11-12"
 },
 "fsq6a77e6a": {
-"d": "KEEP",
-"r": "name-only web check: United Matcha open in Mitsuwa food court, 665 Paularino Ave, daily hours",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "duplicate of fd903c9961 (same business, same address)",
+"at": "2026-12-13"
 },
 "fsq6a2a17c": {
 "d": "KEEP",
@@ -25408,9 +25408,9 @@
 "at": "2026-11-12"
 },
 "fsq66a240a": {
-"d": "KEEP",
-"r": "name-only web check: Same shop as La Matchateria at Apodaca 6 (name variant, duplicate listing)",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "duplicate of b986f3a519 (same business, same address)",
+"at": "2026-12-13"
 },
 "fsq6a43d65": {
 "d": "KEEP",
@@ -26509,8 +26509,8 @@
 },
 "fsq585f5c0": {
 "d": "REMOVE",
-"r": "duplicate of MACCHA HOUSE 京都河原町 (04f1baae30): same address, 382 米屋町",
-"at": "2026-12-12"
+"r": "duplicate of 04f1baae30 (same business, same address)",
+"at": "2026-12-13"
 },
 "fsq6a3cbb9": {
 "d": "KEEP",
@@ -26549,8 +26549,8 @@
 },
 "fsq5d2351e": {
 "d": "REMOVE",
-"r": "duplicate of MACCHA HOUSE 京都河原町 (04f1baae30): same address, 382 米屋町",
-"at": "2026-12-12"
+"r": "duplicate of 04f1baae30 (same business, same address)",
+"at": "2026-12-13"
 },
 "3c9c136911": {
 "d": "KEEP",
@@ -26713,9 +26713,9 @@
 "at": "2026-11-12"
 },
 "fsq63410f6": {
-"d": "KEEP",
-"r": "name-only web check: Matcha-an Mikuni main store, Fukui: matcha dessert specialist, open Thu to Mon",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "duplicate of 2936798021 (same business, same address)",
+"at": "2026-12-13"
 },
 "ac3e7782b2": {
 "d": "REMOVE",
@@ -27648,9 +27648,9 @@
 "at": "2026-11-12"
 },
 "fsq6a56d94": {
-"d": "KEEP",
-"r": "name-only web check: Kyo Matcha Dinkytown, open, matcha drinks and desserts, 406 14th Ave SE",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "duplicate of 6ef35ca498 (same business, same address)",
+"at": "2026-12-13"
 },
 "6ef35ca498": {
 "d": "KEEP",
@@ -28503,9 +28503,9 @@
 "at": "2026-11-12"
 },
 "fsq68546c6": {
-"d": "KEEP",
-"r": "name-only web check: Matcha Magic Capitol Hill matcha bar; Yelp listing active, 2026 reviews",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "duplicate of 201cb60b0e (same business, same address)",
+"at": "2026-12-13"
 },
 "63f745d2a0": {
 "d": "KEEP",
@@ -29953,9 +29953,9 @@
 "at": "2026-11-12"
 },
 "fsq4b86c2d": {
-"d": "KEEP",
-"r": "second pass: Venue news says Matcha added to its offerings",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "duplicate of 88723b96f1 (same business, same address)",
+"at": "2026-12-13"
 },
 "88723b96f1": {
 "d": "KEEP",
@@ -30063,9 +30063,9 @@
 "at": "2026-11-12"
 },
 "25bd61813c": {
-"d": "KEEP",
-"r": "second pass: Matcha Edition chocolate sold at chocolatier cafe",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "duplicate of ec3d6d3d94 (same business, same address)",
+"at": "2026-12-13"
 },
 "6c499dac8c": {
 "d": "KEEP",
@@ -30078,9 +30078,9 @@
 "at": "2026-11-12"
 },
 "fsq4be29ae": {
-"d": "KEEP",
-"r": "second pass: Shop sells Matcha Tee Ingwerstabchen chocolate product",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "duplicate of f83d36d5cd (same business, same address)",
+"at": "2026-12-13"
 },
 "1b054a9e67": {
 "d": "REMOVE",
@@ -30368,9 +30368,9 @@
 "at": "2026-11-12"
 },
 "1c0c767e30": {
-"d": "KEEP",
-"r": "second pass: Cocktail menu includes matcha syrup drink",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "duplicate of 76c65988a2 (same business, same address)",
+"at": "2026-12-13"
 },
 "76c65988a2": {
 "d": "KEEP",
@@ -33986,9 +33986,9 @@
 "at": "2026-11-12"
 },
 "fsq514ebb4": {
-"d": "KEEP",
-"r": "second pass: Customer review names matcha mousse cake sold",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "duplicate of d8cb3940d0 (same business, same address)",
+"at": "2026-12-13"
 },
 "d8cb3940d0": {
 "d": "KEEP",
@@ -36595,9 +36595,9 @@
 "at": "2026-11-13"
 },
 "fsq5f1cf04": {
-"d": "KEEP",
-"r": "NZ audit: live own-site matcha text this week; triaged for retail/chain/dessert-only",
-"at": "2026-11-13"
+"d": "REMOVE",
+"r": "duplicate of 0a5ea6be44 (same business, same address)",
+"at": "2026-12-13"
 },
 "34420dbd48": {
 "d": "KEEP",
@@ -60206,12 +60206,9 @@
 "q": "をサンド。 ひと口でカカオの豊かな風味が広がる、トップスならではの焼菓子です。 6月21日まで 2026/4/7 4月13日(月)より、 「抹茶ケーキ」 を発売いたします。 国産黒糖を使用したスポンジで、粒あんと抹茶クリームをサンドしました。 宇治抹茶が香る和のケーキです。 2025/10/27 10月31日(金)より"
 },
 "fsq659e6e1": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site; live re-read:",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://www.kotaropie.com/",
-"q": "と濃厚なキャラメルカスタードをたっぷり敷き詰め焼き上げました。 パインアップルパイ パインとダマンドがたっぷり入ったアップルパイです。 桜と抹茶のアップルパイ 濃厚な抹茶とほんのり香る桜がマッチした春を感じるアップルパイ。 とろける桃のアップルパイ クリーミーで濃厚なクリームと甘酸っぱい桃のフィリングを合わせた、とろけ"
+"d": "REMOVE",
+"r": "duplicate of d65f51cd31 (same business, same address)",
+"at": "2026-12-13"
 },
 "fsq6821c53": {
 "d": "KEEP",
@@ -60251,12 +60248,9 @@
 "q": "、プルニエのモンブランは渋皮混じりの茶色です。２種類の和栗ペーストをブレンドして、アーモンド入りメレンゲ、栗の渋皮煮の上に絞っています。 【抹茶のスフレ】 *The vert* スフレというのはシュー生地とメレンゲを合わせて焼いたフンワリ、しっとりのスフレ生地のことです。抹茶のムース、小倉餡を巻いて、和風のケーキになり"
 },
 "fsq5b9c85a": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://www.prunier.jp/menu.php",
-"q": "、プルニエのモンブランは渋皮混じりの茶色です。２種類の和栗ペーストをブレンドして、アーモンド入りメレンゲ、栗の渋皮煮の上に絞っています。 【抹茶のスフレ】 *The vert* スフレというのはシュー生地とメレンゲを合わせて焼いたフンワリ、しっとりのスフレ生地のことです。抹茶のムース、小倉餡を巻いて、和風のケーキになり"
+"d": "REMOVE",
+"r": "duplicate of b12d0112b0 (same business, same address)",
+"at": "2026-12-13"
 },
 "ab12c3d43c": {
 "d": "KEEP",
@@ -61003,12 +60997,9 @@
 "q": "、法人様進物、個人様進物など様々なご用途に合わせご提案させていただきます。 ※ご愛顧賜りました茶菓席の営業は、メニュー内容（季節のお菓子とお抹茶のセット）を一部変更し、カウンター席にてご用意しております。 ※紫野和久傳 丸の内店は、新国際ビルでの営業は2019年1月4日（元日のみ休業）にて終了し、2019年1月5日より"
 },
 "fsq4c6cf77": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://www.giontsujiri.co.jp/products/",
-"q": "、抹茶菓子、あめなどお茶を使った 各種和洋菓子をお届けしております。厳選したお茶の豊かな風味をお菓子でもお楽しみください。 ご購入はこちら 抹茶の風味豊かな涼感あふれる人気のアイスで"
+"d": "REMOVE",
+"r": "duplicate of e3f3f35b83 (same business, same address)",
+"at": "2026-12-13"
 },
 "202b9f534d": {
 "d": "KEEP",
@@ -61915,12 +61906,9 @@
 "q": "0 完熟バナナにチョコレートをたっぷりトッピング。ベストマッチの⼈気メニューです。 チョコバナナ・ワッフル 抹茶あずき・ワッフル ￥900 抹茶アイス、あずき、ホイップクリームをトッピングした贅沢な和⾵ワッフルです。 抹茶あずき・ワッフル メープル・ワッフル ￥650 ⽣クリームにメープ"
 },
 "fsq4e9a665": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "http://sanssouci-kitanaka.com/gaiyo.html",
-"q": "> 携帯版はこちら！ 携帯電話で上記のQRコードを読み取りアクセス。 スマホはこちら！ スマートフォンは上記のQRコードからアクセス。 《お抹茶の力》 抹茶は大変なヘルシー食材です。煎じて飲む他のお茶とは違い、緑茶を石うすでひいて粉にして摂取するため、健康維持やアンチエイジングのためのビタミンA、B2、C、E、葉酸が壊"
+"d": "REMOVE",
+"r": "duplicate of 32d107a4c7 (same business, same address)",
+"at": "2026-12-13"
 },
 "fsq5962c44": {
 "d": "KEEP",
@@ -62523,12 +62511,9 @@
 "q": "材料 卵・乳・小麦 消費期限 3日間 西尾抹茶チーズロール 半熟タイプのチーズ生地に 愛知県西尾産抹茶クリームで巻きました。 濃厚なチーズと抹茶の香りが口の中で広がります。 サイズ 17cm 特定原材料 卵・乳・小麦 消費"
 },
 "0af8d6184c": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://nou-brand.com/rollcake",
-"q": "材料 卵・乳・小麦 消費期限 3日間 西尾抹茶チーズロール 半熟タイプのチーズ生地に 愛知県西尾産抹茶クリームで巻きました。 濃厚なチーズと抹茶の香りが口の中で広がります。 サイズ 17cm 特定原材料 卵・乳・小麦 消費"
+"d": "REMOVE",
+"r": "duplicate of fsq4def1f8 (same business, same address)",
+"at": "2026-12-13"
 },
 "141afe969a": {
 "d": "KEEP",
@@ -62659,12 +62644,9 @@
 "q": "日替わりパスタ スパイスが食欲そそる スパイシーカレー 明太子とバターの濃厚クリーム 明太子クリームオムライス 白玉のもっちもち食感 白玉抹茶パフェ コーヒーとの相性◯ チーズケーキ ツチカフェの 人気メニューをご紹介 不動の人気No.1！ 日替わりプレート 3種類のソースをご用意 日替わりパスタ スパイスが食欲そそ"
 },
 "b56250b8eb": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://kaze-mansion.com/tsuchi-cafe/",
-"q": "日替わりパスタ スパイスが食欲そそる スパイシーカレー 明太子とバターの濃厚クリーム 明太子クリームオムライス 白玉のもっちもち食感 白玉抹茶パフェ コーヒーとの相性◯ チーズケーキ ツチカフェの 人気メニューをご紹介 不動の人気No.1！ 日替わりプレート 3種類のソースをご用意 日替わりパスタ スパイスが食欲そそ"
+"d": "REMOVE",
+"r": "duplicate of fsqa5ef3e2 (same business, same address)",
+"at": "2026-12-13"
 },
 "bd7e52c6e3": {
 "d": "KEEP",
@@ -62955,12 +62937,9 @@
 "q": "イ 260円 むき栗 260円 栗の形をしたお菓子です。中は白餡とまるまる一粒の栗の甘露煮です。 大納言 小豆・抹茶 各1,450円 小豆と抹茶の２種類あります。 どちらもつぶあんがたっぷり入っていて、食べ応えがあります。 カステラ（半斤） プレーン・抹茶・よもぎ・大納言 各910円 カステ"
 },
 "627d8ecf91": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://www.kazunoli-mulata.com/macaron",
-"q": "をしていない海外産レモン（ １２月頃から７月までは国産無農薬レモン使用） 抹茶 フランス、ブルターニュ産の極上塩（フルールドセル）が、宇治の抹茶の苦味の下に隠れたまろやかさを引き出します ​キャラメル どこか懐かしいミルクキャラメル味をフランス、ブルター"
+"d": "REMOVE",
+"r": "duplicate of bad47e21de (same business, same address)",
+"at": "2026-12-13"
 },
 "bad47e21de": {
 "d": "KEEP",
@@ -63027,12 +63006,9 @@
 "q": "定)メロンのタルト (夏秋限定)シャインマスカットと巨峰のタルト 焼き菓子 野崎小唄 マドレーヌ バタークッキー ローゼン はちみつバウム 抹茶のケーキ 栗つつみケーキ 焼ショコラ フランスパンのラスク フィナンシェ ぶどう畑 収穫祭 17年17果実 オリジナル ショコラアントルメ 生キャラメルシフォン ご馳走ロール"
 },
 "fsqc5e86c9": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "http://cake-dimple.com/menu",
-"q": "・乳製品 保存方法：冷蔵 抹茶 ホール 2800円（税込） カット 390円（税込） 甲賀市の丸安茶業さんの滋賀県産抹茶を贅沢に使った、濃い抹茶の味を感じられる、しっかりくっきりした味わいです。 飲み込んだ"
+"d": "REMOVE",
+"r": "duplicate of 19b884290a (same business, same address)",
+"at": "2026-12-13"
 },
 "fsq59f0e34": {
 "d": "KEEP",
@@ -63443,12 +63419,9 @@
 "q": "シロクマじゃなくて白しか氷 990円 出汁自慢のきつねうどん 650円(税抜) にゅうめん ¥800(税抜) あん団子 1皿¥500 濃い抹茶ソフトクリーム ¥450 昔なつかしのいちご ¥500(税抜) 宇治ミルク金時 700円 かき氷 400円〜 わらび餅 350円〜 ぶっかけうどん・そば 1000円(税抜) み"
 },
 "fsq513566a": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://nara-shogaku.jp/",
-"q": "ーヌ」 大和園の最高級大和抹茶を使用した贅沢なテリーヌが出来ました！抹茶スイーツ界の先駆けである、TREEE’S KYOTO・木村氏が、大和抹茶の香りや旨味、その魅力を余す"
+"d": "REMOVE",
+"r": "duplicate of 52c65f113d (same business, same address)",
+"at": "2026-12-13"
 },
 "b2ae6222bf": {
 "d": "KEEP",
@@ -63771,12 +63744,9 @@
 "q": "です！… シューショート プチシューが乗ったちょっとリッチなショートケーキです。たっぷりのカスタードクリームといちごもサンドされてます！… 抹茶のティラミス マスカルポーネムースと抹茶を組み合わせました！抹茶のビスキュイ、小松産きなこ、求肥、クロッカンなど色々な味や食感を楽しめます。… 抹茶のシフォン マルフジの昔から"
 },
 "fsq4df331f": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://www.marufuji.cc/menu",
-"q": "です！… シューショート プチシューが乗ったちょっとリッチなショートケーキです。たっぷりのカスタードクリームといちごもサンドされてます！… 抹茶のティラミス マスカルポーネムースと抹茶を組み合わせました！抹茶のビスキュイ、小松産きなこ、求肥、クロッカンなど色々な味や食感を楽しめます。… 抹茶のシフォン マルフジの昔から"
+"d": "REMOVE",
+"r": "duplicate of da18252ce6 (same business, same address)",
+"at": "2026-12-13"
 },
 "f635e04f85": {
 "d": "KEEP",
@@ -64920,12 +64890,9 @@
 "q": "Y 季節野菜のドライカレー MOJITO COFFEE モヒートコーヒー COFFEE VANILLA KINTOKI コーヒーバニラ金時 MATCHA PUDDING PARFAIT 抹茶プリンパフェ --> Popular Menu POUR OVER COFFEE ハンドドリップコーヒー LATTE ラテ WON"
 },
 "fsq61664f5": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://orangecat-wihl.com/menu_category/recommend/",
-"q": "Y 季節野菜のドライカレー MOJITO COFFEE モヒートコーヒー COFFEE VANILLA KINTOKI コーヒーバニラ金時 MATCHA PUDDING PARFAIT 抹茶プリンパフェ --> Popular Menu POUR OVER COFFEE ハンドドリップコーヒー LATTE ラテ WON"
+"d": "REMOVE",
+"r": "duplicate of adaa6b2cb9 (same business, same address)",
+"at": "2026-12-13"
 },
 "bb160ece9e": {
 "d": "KEEP",
@@ -66511,12 +66478,9 @@
 "q": "ログ パティスリー シュークルグラス patisserie sucreglace 能登大納言サンド 能登大納言小豆を米粉（石川県産）を使った抹茶の生地にクリームとサンドしました。 当店1番人気商品！おすすめです！ 夏季は製造していません。 こちらの商品は5月中旬頃から9月末まで製造をお休みさせていただいております。 能"
 },
 "78836383e8": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://fukokuen.com/menu/",
-"q": "・ご飯 ・季節の小鉢１品 ・香の物 ※通常の三輪素麺（三輪素麺 神杉）への変更が可能です。 Sweets スウィーツ 夏季限定 生麩と大和抹茶のかき氷 ～練乳添え～ 1,300円 かき氷は10:00～11:00、14:00～15:45の限定メニューとなります。 ※かき氷メニューのお取り置きは致しかねます。 ・挽きたて"
+"d": "REMOVE",
+"r": "duplicate of 1369f54734 (same business, same address)",
+"at": "2026-12-13"
 },
 "9ef8cb6074": {
 "d": "KEEP",
@@ -66615,12 +66579,9 @@
 "q": "にも苺が練り込んであります。 1550円(税込) チョコレートロール チョコ好きにはたまらない濃厚チョコレートロール。 1550円(税込) 抹茶ロール お抹茶のスポンジで和三盆クリームとあずき、栗を巻いた上品なロールケーキ。 1550円(税込) プチロール 食べきりサイズのロールケーキ。生クリーム・チョコ・いちご・抹茶"
 },
 "fsq4c8369a": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://www.double-chefs.com/menu/index.php?p=petit",
-"q": "にも苺が練り込んであります。 1550円(税込) チョコレートロール チョコ好きにはたまらない濃厚チョコレートロール。 1550円(税込) 抹茶ロール お抹茶のスポンジで和三盆クリームとあずき、栗を巻いた上品なロールケーキ。 1550円(税込) プチロール 食べきりサイズのロールケーキ。生クリーム・チョコ・いちご・抹茶"
+"d": "REMOVE",
+"r": "duplicate of e90a530efb (same business, same address)",
+"at": "2026-12-13"
 },
 "30fed9ef04": {
 "d": "KEEP",
@@ -66932,20 +66893,14 @@
 "q": "ーズカルボナーラ 和風たらこスパゲッティ わさびーんず マグロポキマリネ サーモンポキマリネ バニラアイス ストロベリーアイス モカアイス 抹茶アイス ガトーショコラ ガトーフロマージュ 苺のマカロン 店舗により取り扱いのないものもございます シーシャハウス トップ ドリンク・フードメニュー ご予約 What's Sh"
 },
 "fsq4dcbc4d": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://columba.co.jp/SHOP/30008.html",
-"q": "やかな口あたりをどうぞお楽しみください。 かたいけの 福井で“お元気ですか？”“ごきげんいかがですか？”などのあいさつの時に用いる言葉です。抹茶の香り芳ばしいふんわりとしたスポンジケーキにあずきが入ったとってもかるいホイップクリームをサンド。ちょっとユニークな組み合わせ。 てなわん “こんなにうまいもん選ぶ人は、さすが"
+"d": "REMOVE",
+"r": "duplicate of 731be5dc38 (same business, same address)",
+"at": "2026-12-13"
 },
 "fsq4dcca89": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://columba.co.jp/SHOP/30008.html",
-"q": "やかな口あたりをどうぞお楽しみください。 かたいけの 福井で“お元気ですか？”“ごきげんいかがですか？”などのあいさつの時に用いる言葉です。抹茶の香り芳ばしいふんわりとしたスポンジケーキにあずきが入ったとってもかるいホイップクリームをサンド。ちょっとユニークな組み合わせ。 てなわん “こんなにうまいもん選ぶ人は、さすが"
+"d": "REMOVE",
+"r": "duplicate of 556fc7e031 (same business, same address)",
+"at": "2026-12-13"
 },
 "731be5dc38": {
 "d": "KEEP",
@@ -66972,12 +66927,9 @@
 "q": "式サイト TEL : 084-954-6654 NEWS PETIT GATEAU , 新作ケーキ スリーズ 2025.05.31 未分類 抹茶パフェ 2025.05.30 PETIT GATEAU 桜ティベール 2023.02.26 PETIT GATEAU 苺とピスタチオ 2022.10.01 MORE ABOUT"
 },
 "fsqbbb3472": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "http://pompadours.jp/",
-"q": "茶漬け 梅茶漬け さけ茶漬け タイ茶漬け 焼きオニギリ茶漬け たこわさ茶漬け 納豆茶漬け じゃこ茶漬け デザート 各種ケーキ バニラアイス 抹茶アイス ベルギーチョコレートアイス ピスタチオアイス 生チョコアイス デニッシュアイス フォンダンショコラ チョコレートパフェ フルーツパフェ ＊＊＊コース・飲み放題・テイクア"
+"d": "REMOVE",
+"r": "duplicate of 8f4f392ebc (same business, same address)",
+"at": "2026-12-13"
 },
 "692b43233c": {
 "d": "KEEP",
@@ -67084,12 +67036,9 @@
 "q": "菓子/焼き菓子 MORE Gift ギフト MORE 人気商品 ゆめたまご ふわふわのスフレ生地にムースをサンドしました。 バニラ、チョコ、抹茶の3種類をご用意しております。 小さいお子様にも大人気の商品となっておりますので、是非ご賞味ください。 洋菓子のセーヌ 昔から愛されてきたロングセラーのケーキをはじめ、新しい感"
 },
 "fsq4f65830": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://www.coffee-sya-noda.com/menu/",
-"q": "原料を吟味した、カラダに優しいスイーツです。 ケーキ 税込750円 のだロール ショートケーキ ザッハトルテ カマンベール ミルクレープ 抹茶ロール ノワゼット カシスショコラ 博多阪急店・ソラリアプラザ店 限定 スイーツセット 1,800円 珈琲舎のだ自家製 焼菓子各種 税込350円〜 Kiriのクリームチーズを使"
+"d": "REMOVE",
+"r": "duplicate of b5d2e00c7a (same business, same address)",
+"at": "2026-12-13"
 },
 "fsq4c1c7e3": {
 "d": "KEEP",
@@ -67660,12 +67609,9 @@
 "q": "日: 2024年4月21日 kingfarm_gp こんにちは KingFarmCafeからお知らせです♪ 【その１】 新メニュー 『いちご抹茶パフェ』スタート！！ 香嘉園さんの挽きたて抹茶とKing Farmの採れたていちごを使ったこの時期だけの限定メニューです♪ 是非ご賞味ください♪ 【その２】 いちごタルト販売開"
 },
 "fsq4e1d876": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://www.cake-okayasu.com/menu.html",
-"q": "ご用意されております。お客様のお好きなタイミングでおかけいただき、違ったお味をお楽しみ下さい。 西尾産高級抹茶を使用したスウィーツ 西尾市は抹茶の産地であり、全国的にも高いシェアを誇っています。その西尾市で収穫された高級抹茶のみを使用したスウィーツを多数制作しています。中でも抹茶ロール"
+"d": "REMOVE",
+"r": "duplicate of fb4a5ca5a1 (same business, same address)",
+"at": "2026-12-13"
 },
 "74cac50f81": {
 "d": "KEEP",
@@ -67828,12 +67774,9 @@
 "q": "ルコール飲料 キリンビール（おつまみ付） 750円 デザート アイスクリーム (バニラ・イチゴ・抹茶) 750円 モカパフェ 1,000円 抹茶パフェ 1,000円 プリンアラモード 970円 あんみつ豆 850円 クリームあんみつ豆 900円 軽食 ミックスサンド （ハム&"
 },
 "fsq4b654d9": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://takase-yogashi.com/honten9f_caffe/",
-"q": "ルコール飲料 キリンビール（おつまみ付） 750円 デザート アイスクリーム (バニラ・イチゴ・抹茶) 750円 モカパフェ 1,000円 抹茶パフェ 1,000円 プリンアラモード 970円 あんみつ豆 850円 クリームあんみつ豆 900円 軽食 ミックスサンド （ハム&"
+"d": "REMOVE",
+"r": "duplicate of 3c64349919 (same business, same address)",
+"at": "2026-12-13"
 },
 "1fa1cfa2f2": {
 "d": "KEEP",
@@ -68321,12 +68264,9 @@
 "q": "ざいます。予め最寄りの店舗にお問い合わせくださいませ。 ※一部価格の異なる店舗がございます。 480円（税込）445円（税別） なめらか宇治抹茶プリン レギュラー商品 なめらか宇治抹茶プリン 販売期間 2026/11/01～2027/01/31 まで 豊かな抹茶の香りをお楽しみいただけるよう軽い口当たりに仕上げたなめら"
 },
 "fsq54d9b4e": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "http://nagasaki.wakabadou.com/menu.html",
-"q": "茶本来のさわやかな味わいを引き立てます。 抹茶黒豆玄米茶 ¥ 600 抹茶入玄米茶に上質な丹波種の黒豆をブレンド。甘く香ばしい豆とまろやかな抹茶の風味。 自家製ジンジャーエール ¥ 500 自家製ジンジャー"
+"d": "REMOVE",
+"r": "duplicate of 82de66a698 (same business, same address)",
+"at": "2026-12-13"
 },
 "28e1d35be5": {
 "d": "KEEP",
@@ -68662,12 +68602,9 @@
 "q": "0 円(税込) バナナムースとメープルブリュレに濃厚チョコムースの相性抜群の組み合わせです♪ 抹茶とホワイトチョコ 580 円(税込) 濃い抹茶のスポンジと抹茶のムースとホワイトチョコムースをアーモンドダイス入りの抹茶チョコでコーティングしました ☆新商品☆ アールグレイ"
 },
 "e3d1242084": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://careme.co.jp/menu",
-"q": "0 円(税込) バナナムースとメープルブリュレに濃厚チョコムースの相性抜群の組み合わせです♪ 抹茶とホワイトチョコ 580 円(税込) 濃い抹茶のスポンジと抹茶のムースとホワイトチョコムースをアーモンドダイス入りの抹茶チョコでコーティングしました ☆新商品☆ アールグレイ"
+"d": "REMOVE",
+"r": "duplicate of af85b97f65 (same business, same address)",
+"at": "2026-12-13"
 },
 "af85b97f65": {
 "d": "KEEP",
@@ -70083,12 +70020,9 @@
 "q": "込） 3,900 円 ＊冷蔵商品 わらび餅（12個入） 百四十年の長い経験と技術をもつ自慢のわらび餅 泉仙では創業時より、お料理の始まりにお抹茶とわらび餅をお出ししています。 自慢の胡麻豆腐と同じく１４０年の長い歴史を持... 詳細表示 販売価格（税込） 700 円 ＊常温商品 ごまどうふ6個セット 京都で胡麻豆腐と言"
 },
 "d94976c3c1": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: restaurant that shows no matcha drink (a bare mention, a dessert or a 'matcha milk' is not enough",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://kyoto-izusen.com/shop.html",
-"q": "込） 3,900 円 ＊冷蔵商品 わらび餅（12個入） 百四十年の長い経験と技術をもつ自慢のわらび餅 泉仙では創業時より、お料理の始まりにお抹茶とわらび餅をお出ししています。 自慢の胡麻豆腐と同じく１４０年の長い歴史を持... 詳細表示 販売価格（税込） 700 円 ＊常温商品 ごまどうふ6個セット 京都で胡麻豆腐と言"
+"d": "REMOVE",
+"r": "duplicate of 5f62f6d4b1 (same business, same address)",
+"at": "2026-12-13"
 },
 "9cc7f2b5e6": {
 "d": "KEEP",
@@ -74063,12 +73997,9 @@
 "q": "0 大濠公園駅から200m 徒歩3分 地図を見る CAFE MENU #DRINK CAFELATTE カフェラテ ¥650 #DRINK MATCHA LATTE 抹茶ラテ ¥730 #DRINK cream puff シュークリーム ¥350 #SWEETS PUDDING(+ICECREAM) 大濠プリン(+アイ"
 },
 "f6fcc7928f": {
-"d": "KEEP",
-"r": "owner spot-check 2026-11-19: matcha drink/priced item on its own site (new venue found from map data)",
-"at": "2026-11-19",
-"rule": "H",
-"ev": "https://www.loosecaboosemissoula.com/",
-"q": "50 Toddy $3.75 $4.00 $4.25 $5.00 Energy Drink $4.00 $4.25 $4.50 $5.00 Matcha $4.25 $4.50 $4.75 $5.25 Extras 10oz 12oz 16oz 24oz Alternative Milks $0.75 $0.75 $0"
+"d": "REMOVE",
+"r": "duplicate of 6a1cbb221e (same business, same address)",
+"at": "2026-12-13"
 },
 "c5c80e6f69": {
 "d": "KEEP",
@@ -75373,12 +75304,9 @@
 "q": null
 },
 "c1815a9cfb": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: ",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": null,
-"q": null
+"d": "REMOVE",
+"r": "duplicate of eb5fdb80e3 (same business, same address)",
+"at": "2026-12-13"
 },
 "e9169d9b8b": {
 "d": "KEEP",
@@ -76042,12 +75970,9 @@
 "q": null
 },
 "fsq6080f69": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: ",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": null,
-"q": null
+"d": "REMOVE",
+"r": "duplicate of 0b70ce4d1b (same business, same address)",
+"at": "2026-12-13"
 },
 "585a561745": {
 "d": "KEEP",
@@ -76947,12 +76872,9 @@
 "q": null
 },
 "fsq4df4288": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: ",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": null,
-"q": null
+"d": "REMOVE",
+"r": "duplicate of a6803ce742 (same business, same address)",
+"at": "2026-12-13"
 },
 "3656000143": {
 "d": "KEEP",
@@ -78551,12 +78473,9 @@
 "q": null
 },
 "fsq5bf7e77": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: ",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": null,
-"q": null
+"d": "REMOVE",
+"r": "duplicate of 74458ec200 (same business, same address)",
+"at": "2026-12-13"
 },
 "fsq4ce75fd": {
 "d": "KEEP",
@@ -78759,12 +78678,9 @@
 "q": null
 },
 "fsq4b89dff": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: ",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": null,
-"q": null
+"d": "REMOVE",
+"r": "duplicate of c5ec8d2299 (same business, same address)",
+"at": "2026-12-13"
 },
 "cb2193b660": {
 "d": "KEEP",
@@ -79308,12 +79224,9 @@
 "q": null
 },
 "fsq5a46a9d": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: ",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": null,
-"q": null
+"d": "REMOVE",
+"r": "duplicate of 67706104dd (same business, same address)",
+"at": "2026-12-13"
 },
 "17416bd149": {
 "d": "KEEP",
@@ -79673,12 +79586,9 @@
 "q": null
 },
 "fsq4febe0b": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: ",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": null,
-"q": null
+"d": "REMOVE",
+"r": "duplicate of ebe1acd3f7 (same business, same address)",
+"at": "2026-12-13"
 },
 "fsq4edda7a": {
 "d": "KEEP",
@@ -82524,6 +82434,1051 @@
 "fsq4bb5231": {
 "d": "REMOVE",
 "r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"fsq566d91a": {
+"d": "REMOVE",
+"r": "duplicate of d455b0f08f (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq56b7c6c": {
+"d": "REMOVE",
+"r": "duplicate of 6c31d22300 (same business, same address)",
+"at": "2026-12-13"
+},
+"770fc03f51": {
+"d": "REMOVE",
+"r": "duplicate of fsq55b6e52 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4c5770b": {
+"d": "REMOVE",
+"r": "duplicate of c2cb3286d8 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5d21804": {
+"d": "REMOVE",
+"r": "duplicate of e219010a80 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5c16d26": {
+"d": "REMOVE",
+"r": "duplicate of 867f428e6d (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq3c6b70d": {
+"d": "REMOVE",
+"r": "duplicate of 04fc6db6f6 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq62ec920": {
+"d": "REMOVE",
+"r": "duplicate of c83a5c03e6 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq87cbf6c": {
+"d": "REMOVE",
+"r": "duplicate of ed1d32ae1b (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq54046c3": {
+"d": "REMOVE",
+"r": "duplicate of fsqfb5fc72 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4b8ad9f": {
+"d": "REMOVE",
+"r": "duplicate of 8cc77f2ec7 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5debb36": {
+"d": "REMOVE",
+"r": "duplicate of d797be49e0 (same business, same address)",
+"at": "2026-12-13"
+},
+"0565708772": {
+"d": "REMOVE",
+"r": "duplicate of d815b66950 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5562045": {
+"d": "REMOVE",
+"r": "duplicate of 2af344c627 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq6577bcf": {
+"d": "REMOVE",
+"r": "duplicate of ed70916c02 (same business, same address)",
+"at": "2026-12-13"
+},
+"267a091dd2": {
+"d": "REMOVE",
+"r": "duplicate of d971b8f994 (same business, same address)",
+"at": "2026-12-13"
+},
+"731b920bb4": {
+"d": "REMOVE",
+"r": "duplicate of cc516544c4 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq6a753f8": {
+"d": "REMOVE",
+"r": "duplicate of 8184d313b2 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq6470ee8": {
+"d": "REMOVE",
+"r": "duplicate of f796ded6e9 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq6a78b4d": {
+"d": "REMOVE",
+"r": "duplicate of 5193eb8265 (same business, same address)",
+"at": "2026-12-13"
+},
+"02a16dcecc": {
+"d": "REMOVE",
+"r": "duplicate of 7f9017b5c8 (same business, same address)",
+"at": "2026-12-13"
+},
+"8bd6449734": {
+"d": "REMOVE",
+"r": "duplicate of d0175a3a6f (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4cc5d13": {
+"d": "REMOVE",
+"r": "duplicate of 9caf3e0127 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq60f4839": {
+"d": "REMOVE",
+"r": "duplicate of dc96fa8d42 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq69d95b7": {
+"d": "REMOVE",
+"r": "duplicate of 14da68aad8 (same business, same address)",
+"at": "2026-12-13"
+},
+"9857591063": {
+"d": "REMOVE",
+"r": "duplicate of dfcaa233cd (same business, same address)",
+"at": "2026-12-13"
+},
+"c0221ecc3d": {
+"d": "REMOVE",
+"r": "duplicate of 9aee30d582 (same business, same address)",
+"at": "2026-12-13"
+},
+"2ccc7a8fa0": {
+"d": "REMOVE",
+"r": "duplicate of fsq696009a (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4be1fee": {
+"d": "REMOVE",
+"r": "duplicate of 39eb1d68d8 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4d62b66": {
+"d": "REMOVE",
+"r": "duplicate of f42d55f196 (same business, same address)",
+"at": "2026-12-13"
+},
+"b13559eb22": {
+"d": "REMOVE",
+"r": "duplicate of 122fe08b77 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4e6cdda": {
+"d": "REMOVE",
+"r": "duplicate of fbd2e948b8 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5edaa55": {
+"d": "REMOVE",
+"r": "duplicate of c36327ba0e (same business, same address)",
+"at": "2026-12-13"
+},
+"12ea640402": {
+"d": "REMOVE",
+"r": "duplicate of d92e98144e (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4caf26c": {
+"d": "REMOVE",
+"r": "duplicate of c650a76c64 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq60254dd": {
+"d": "REMOVE",
+"r": "duplicate of cc07f54c8a (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq9a558d4": {
+"d": "REMOVE",
+"r": "duplicate of cc07f54c8a (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq62cb5c6": {
+"d": "REMOVE",
+"r": "duplicate of 43249c2dfd (same business, same address)",
+"at": "2026-12-13"
+},
+"fsqcf7a0ad": {
+"d": "REMOVE",
+"r": "duplicate of 8e4887ba40 (same business, same address)",
+"at": "2026-12-13"
+},
+"96fe49357e": {
+"d": "REMOVE",
+"r": "duplicate of 8d194435c5 (same business, same address)",
+"at": "2026-12-13"
+},
+"619357f2fe": {
+"d": "REMOVE",
+"r": "duplicate of 8d194435c5 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4b7aeff": {
+"d": "REMOVE",
+"r": "duplicate of d22e0d829b (same business, same address)",
+"at": "2026-12-13"
+},
+"e12144b63a": {
+"d": "REMOVE",
+"r": "duplicate of 3a7740fc0f (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq7de2360": {
+"d": "REMOVE",
+"r": "duplicate of d33102909d (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4cb90a4": {
+"d": "REMOVE",
+"r": "duplicate of dce34f919f (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq54ab7e9": {
+"d": "REMOVE",
+"r": "duplicate of 4f3d948815 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq517256a": {
+"d": "REMOVE",
+"r": "duplicate of e53f075de6 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5392ebf": {
+"d": "REMOVE",
+"r": "duplicate of fsq68fbc5f (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4b373b8": {
+"d": "REMOVE",
+"r": "duplicate of daa5cf5385 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq29df345": {
+"d": "REMOVE",
+"r": "duplicate of 6e1dd7accc (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq90ed9a8": {
+"d": "REMOVE",
+"r": "duplicate of 2b2b33b873 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4bfd65b": {
+"d": "REMOVE",
+"r": "duplicate of 9dcecab131 (same business, same address)",
+"at": "2026-12-13"
+},
+"b850cfa9cb": {
+"d": "REMOVE",
+"r": "duplicate of dd27c6a5a8 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq22cf6cd": {
+"d": "REMOVE",
+"r": "duplicate of 9662e35a1f (same business, same address)",
+"at": "2026-12-13"
+},
+"8d4ad02ba3": {
+"d": "REMOVE",
+"r": "duplicate of f67f60170c (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4b768c3": {
+"d": "REMOVE",
+"r": "duplicate of 454c55cc74 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq426640e": {
+"d": "REMOVE",
+"r": "duplicate of bf06335822 (same business, same address)",
+"at": "2026-12-13"
+},
+"4e73119acb": {
+"d": "REMOVE",
+"r": "duplicate of bcf5160855 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4be6f4c": {
+"d": "REMOVE",
+"r": "duplicate of 8835ba8fbc (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq61ebe40": {
+"d": "REMOVE",
+"r": "duplicate of 9696b906a9 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq595bc8e": {
+"d": "REMOVE",
+"r": "duplicate of 7f36371857 (same business, same address)",
+"at": "2026-12-13"
+},
+"1eb2499b41": {
+"d": "REMOVE",
+"r": "duplicate of 9b2818e123 (same business, same address)",
+"at": "2026-12-13"
+},
+"de9a518716": {
+"d": "REMOVE",
+"r": "duplicate of 2157e8cf9a (same business, same address)",
+"at": "2026-12-13"
+},
+"c8d0988e36": {
+"d": "REMOVE",
+"r": "duplicate of dc8e2064e0 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5d1cceb": {
+"d": "REMOVE",
+"r": "duplicate of dba74eb8a8 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4b6d7b4": {
+"d": "REMOVE",
+"r": "duplicate of fsq1cd8710 (same business, same address)",
+"at": "2026-12-13"
+},
+"528e2fccf7": {
+"d": "REMOVE",
+"r": "duplicate of 8c56f9c6c9 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq64023ce": {
+"d": "REMOVE",
+"r": "duplicate of 643cf1da08 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq639b1bd": {
+"d": "REMOVE",
+"r": "duplicate of a37163ce0b (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5aa40f4": {
+"d": "REMOVE",
+"r": "duplicate of 2c08bc66e6 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq66869f1": {
+"d": "REMOVE",
+"r": "duplicate of bf578d02d0 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq52de778": {
+"d": "REMOVE",
+"r": "duplicate of 36a520cb13 (same business, same address)",
+"at": "2026-12-13"
+},
+"9cdaec4dee": {
+"d": "REMOVE",
+"r": "duplicate of 1a105f833c (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq585d51f": {
+"d": "REMOVE",
+"r": "duplicate of f08e7b1bc6 (same business, same address)",
+"at": "2026-12-13"
+},
+"64f7ef2810": {
+"d": "REMOVE",
+"r": "duplicate of 83b996988a (same business, same address)",
+"at": "2026-12-13"
+},
+"b1e265df2a": {
+"d": "REMOVE",
+"r": "duplicate of aea37b6ffa (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq53ef9f3": {
+"d": "REMOVE",
+"r": "duplicate of 9a0c1bf3ce (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq8c75fa2": {
+"d": "REMOVE",
+"r": "duplicate of 529d31d29a (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4c41a56": {
+"d": "REMOVE",
+"r": "duplicate of 5db8c63f79 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4f08782": {
+"d": "REMOVE",
+"r": "duplicate of 6cafada051 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsqa390f3f": {
+"d": "REMOVE",
+"r": "duplicate of 976a039602 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4e40438": {
+"d": "REMOVE",
+"r": "duplicate of fsqe66b305 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq439f96c": {
+"d": "REMOVE",
+"r": "duplicate of 99bfdaebf4 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq28a29ae": {
+"d": "REMOVE",
+"r": "duplicate of d233226e4d (same business, same address)",
+"at": "2026-12-13"
+},
+"fsqb3f16b2": {
+"d": "REMOVE",
+"r": "duplicate of fsq4cdfc8b (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4d7274a": {
+"d": "REMOVE",
+"r": "duplicate of 17a37e54cd (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq3d09f05": {
+"d": "REMOVE",
+"r": "duplicate of 41cec6b644 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq9785b2a": {
+"d": "REMOVE",
+"r": "duplicate of dc04610c14 (same business, same address)",
+"at": "2026-12-13"
+},
+"a0d2909154": {
+"d": "REMOVE",
+"r": "duplicate of c2d4b3927b (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4bde576": {
+"d": "REMOVE",
+"r": "duplicate of ee976653f3 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq51bfe21": {
+"d": "REMOVE",
+"r": "duplicate of 253845b2cb (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4bdb9fb": {
+"d": "REMOVE",
+"r": "duplicate of 701afa4d06 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5180909": {
+"d": "REMOVE",
+"r": "duplicate of 70b37468ba (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5000f0b": {
+"d": "REMOVE",
+"r": "duplicate of d46aa6f420 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq55472f0": {
+"d": "REMOVE",
+"r": "duplicate of 8c0a83dd32 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq58f8483": {
+"d": "REMOVE",
+"r": "duplicate of 730b65c50c (same business, same address)",
+"at": "2026-12-13"
+},
+"7f8d6611fa": {
+"d": "REMOVE",
+"r": "duplicate of b196e56713 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5be51ca": {
+"d": "REMOVE",
+"r": "duplicate of 47ded2568f (same business, same address)",
+"at": "2026-12-13"
+},
+"481c243e18": {
+"d": "REMOVE",
+"r": "duplicate of fcad18d181 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4bc188d": {
+"d": "REMOVE",
+"r": "duplicate of ef4f92704c (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq267e240": {
+"d": "REMOVE",
+"r": "duplicate of 96598e0ec1 (same business, same address)",
+"at": "2026-12-13"
+},
+"fd32dbb381": {
+"d": "REMOVE",
+"r": "duplicate of b0de248527 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq56c7e7b": {
+"d": "REMOVE",
+"r": "duplicate of 9605426d70 (same business, same address)",
+"at": "2026-12-13"
+},
+"c5d8336c90": {
+"d": "REMOVE",
+"r": "duplicate of fsq5304e88 (same business, same address)",
+"at": "2026-12-13"
+},
+"0f0aa50dd4": {
+"d": "REMOVE",
+"r": "duplicate of fsq5304e88 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq62382b5": {
+"d": "REMOVE",
+"r": "duplicate of 5ac32cd16c (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq503de54": {
+"d": "REMOVE",
+"r": "duplicate of a28614f202 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq58a3c9e": {
+"d": "REMOVE",
+"r": "duplicate of c5c669e39c (same business, same address)",
+"at": "2026-12-13"
+},
+"265c571252": {
+"d": "REMOVE",
+"r": "duplicate of a3bc37f82c (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4dea191": {
+"d": "REMOVE",
+"r": "duplicate of 938127616f (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5f40879": {
+"d": "REMOVE",
+"r": "duplicate of 8787ecb8cc (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4bd0413": {
+"d": "REMOVE",
+"r": "duplicate of 56172db5b3 (same business, same address)",
+"at": "2026-12-13"
+},
+"e2c4861fde": {
+"d": "REMOVE",
+"r": "duplicate of 6a9ecddfe2 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4ff97c7": {
+"d": "REMOVE",
+"r": "duplicate of ea7f09121f (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4f347fa": {
+"d": "REMOVE",
+"r": "duplicate of 180c3d7401 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5a0b8fa": {
+"d": "REMOVE",
+"r": "duplicate of fsq5b8c94f (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4b63c01": {
+"d": "REMOVE",
+"r": "duplicate of f492729c07 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq566687d": {
+"d": "REMOVE",
+"r": "duplicate of 994acb9815 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4d6894b": {
+"d": "REMOVE",
+"r": "duplicate of a204689852 (same business, same address)",
+"at": "2026-12-13"
+},
+"521c74da75": {
+"d": "REMOVE",
+"r": "duplicate of 7528a16a3c (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5bee21b": {
+"d": "REMOVE",
+"r": "duplicate of fd5cfcf36c (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq51c3c45": {
+"d": "REMOVE",
+"r": "duplicate of 1c91435355 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq610e23d": {
+"d": "REMOVE",
+"r": "duplicate of 50f54fb80e (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5c60f50": {
+"d": "REMOVE",
+"r": "duplicate of f2ea07e71e (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4c8c817": {
+"d": "REMOVE",
+"r": "duplicate of 0922477d3a (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq591f9b2": {
+"d": "REMOVE",
+"r": "duplicate of b930ac38a7 (same business, same address)",
+"at": "2026-12-13"
+},
+"08e45946b4": {
+"d": "REMOVE",
+"r": "duplicate of fsq4bad83d (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq553709c": {
+"d": "REMOVE",
+"r": "duplicate of 91c7c59a80 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq58a96b2": {
+"d": "REMOVE",
+"r": "duplicate of 9a5f1e5204 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq51ee1fa": {
+"d": "REMOVE",
+"r": "duplicate of dafffa8b28 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4c009c4": {
+"d": "REMOVE",
+"r": "duplicate of ca0669ddc2 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsqcc5123a": {
+"d": "REMOVE",
+"r": "duplicate of 8d29759971 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4f51a65": {
+"d": "REMOVE",
+"r": "duplicate of a956b70249 (same business, same address)",
+"at": "2026-12-13"
+},
+"472d44c92c": {
+"d": "REMOVE",
+"r": "duplicate of 4a8ec37a32 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq62ef557": {
+"d": "REMOVE",
+"r": "duplicate of cdec15ba56 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4c70d22": {
+"d": "REMOVE",
+"r": "duplicate of 90d83024e8 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5a0ecec": {
+"d": "REMOVE",
+"r": "duplicate of 3c563409bf (same business, same address)",
+"at": "2026-12-13"
+},
+"06c6443754": {
+"d": "REMOVE",
+"r": "duplicate of 27e1534d9a (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5784a8d": {
+"d": "REMOVE",
+"r": "duplicate of fsqe767e41 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4d0f6e5": {
+"d": "REMOVE",
+"r": "duplicate of 8aa82a2a1e (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4cae7aa": {
+"d": "REMOVE",
+"r": "duplicate of aa3a2c16eb (same business, same address)",
+"at": "2026-12-13"
+},
+"75ea2d234f": {
+"d": "REMOVE",
+"r": "duplicate of 9a1f3c698c (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5233d8c": {
+"d": "REMOVE",
+"r": "duplicate of 28219eef42 (same business, same address)",
+"at": "2026-12-13"
+},
+"f98a44c6fc": {
+"d": "REMOVE",
+"r": "duplicate of d3b2e18356 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4dba983": {
+"d": "REMOVE",
+"r": "duplicate of 756a2f1997 (same business, same address)",
+"at": "2026-12-13"
+},
+"a646a28ff0": {
+"d": "KEEP",
+"r": "the listing kept for MACCHA HOUSE Zenkoji (fsq64fe9ad is the duplicate)",
+"at": "2026-12-13"
+},
+"71ea9084d5": {
+"d": "REMOVE",
+"r": "duplicate of 4fb19bbe9c (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq50aef5a": {
+"d": "REMOVE",
+"r": "duplicate of a9363282a0 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq97e5b3a": {
+"d": "REMOVE",
+"r": "duplicate of 82dc3ea4f4 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5d47f47": {
+"d": "REMOVE",
+"r": "duplicate of d1115c3557 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5d330ff": {
+"d": "REMOVE",
+"r": "duplicate of d93309aa2c (same business, same address)",
+"at": "2026-12-13"
+},
+"1ddcf9e5a4": {
+"d": "REMOVE",
+"r": "duplicate of 1447b7d40e (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5d82992": {
+"d": "REMOVE",
+"r": "duplicate of cc8c0c2c22 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5b42319": {
+"d": "REMOVE",
+"r": "duplicate of 882a8a6871 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq550ad27": {
+"d": "REMOVE",
+"r": "duplicate of f8aeea4b10 (same business, same address)",
+"at": "2026-12-13"
+},
+"45bdd47155": {
+"d": "REMOVE",
+"r": "duplicate of fsq69ecdee (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq56e6afc": {
+"d": "REMOVE",
+"r": "duplicate of 6763b78bed (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4282596": {
+"d": "REMOVE",
+"r": "duplicate of 8d269338e6 (same business, same address)",
+"at": "2026-12-13"
+},
+"9d7a3810d8": {
+"d": "REMOVE",
+"r": "duplicate of d392ce45bb (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4f92ec5": {
+"d": "REMOVE",
+"r": "duplicate of e89398f4e4 (same business, same address)",
+"at": "2026-12-13"
+},
+"8ec11a99ca": {
+"d": "REMOVE",
+"r": "duplicate of cd2a8cc3c3 (same business, same address)",
+"at": "2026-12-13"
+},
+"9903983686": {
+"d": "REMOVE",
+"r": "duplicate of d6dd467495 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4b9d0f9": {
+"d": "REMOVE",
+"r": "duplicate of 88a3690768 (same business, same address)",
+"at": "2026-12-13"
+},
+"b48f78a7e6": {
+"d": "REMOVE",
+"r": "duplicate of f95e615ab2 (same business, same address)",
+"at": "2026-12-13"
+},
+"afbbb75119": {
+"d": "REMOVE",
+"r": "duplicate of c1c3588cd9 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq514b8f8": {
+"d": "REMOVE",
+"r": "duplicate of 0c2901bcbb (same business, same address)",
+"at": "2026-12-13"
+},
+"fsqe77bc8d": {
+"d": "REMOVE",
+"r": "duplicate of b0c6f3f3ec (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4bc3129": {
+"d": "REMOVE",
+"r": "duplicate of 40229c681f (same business, same address)",
+"at": "2026-12-13"
+},
+"0380cebab9": {
+"d": "REMOVE",
+"r": "duplicate of bab7596d5b (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4aa7ebc": {
+"d": "REMOVE",
+"r": "duplicate of 02e28aeace (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4de4e79": {
+"d": "REMOVE",
+"r": "duplicate of 86abded0e7 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5dbde2b": {
+"d": "REMOVE",
+"r": "duplicate of 1f61a3d564 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq6a74f3a": {
+"d": "REMOVE",
+"r": "duplicate of 32da5ce38a (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq61d065e": {
+"d": "REMOVE",
+"r": "duplicate of e630a7d831 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq57057ef": {
+"d": "REMOVE",
+"r": "duplicate of 7ec2f2b105 (same business, same address)",
+"at": "2026-12-13"
+},
+"d9b8bb8c6a": {
+"d": "REMOVE",
+"r": "duplicate of fsq5883ddb (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5ee90f6": {
+"d": "REMOVE",
+"r": "duplicate of 7f2384b4f7 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq69b5944": {
+"d": "REMOVE",
+"r": "duplicate of 9778c72e0a (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq510085b": {
+"d": "REMOVE",
+"r": "duplicate of 1e81896863 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq56e9cf3": {
+"d": "REMOVE",
+"r": "duplicate of 342e6440cf (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq565674a": {
+"d": "REMOVE",
+"r": "duplicate of b51b520387 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq6341924": {
+"d": "REMOVE",
+"r": "duplicate of 7a5a1bc50b (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4c38b59": {
+"d": "REMOVE",
+"r": "duplicate of 35f9858600 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4f895d9": {
+"d": "REMOVE",
+"r": "duplicate of 59cb65962a (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5fbdad0": {
+"d": "REMOVE",
+"r": "duplicate of 1a1bd4bb01 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4f200a9": {
+"d": "REMOVE",
+"r": "duplicate of 907f28a773 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq595756f": {
+"d": "REMOVE",
+"r": "duplicate of 6c5b8a6e10 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq50adac0": {
+"d": "REMOVE",
+"r": "duplicate of f82f94e0b5 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq591f367": {
+"d": "REMOVE",
+"r": "duplicate of fsq6a2754d (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4b17fed": {
+"d": "REMOVE",
+"r": "duplicate of 7227350e60 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5fecc45": {
+"d": "REMOVE",
+"r": "duplicate of da3227f906 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq6422732": {
+"d": "REMOVE",
+"r": "duplicate of 0855c7fa96 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4ab992b": {
+"d": "REMOVE",
+"r": "duplicate of 95780e2df3 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5920924": {
+"d": "REMOVE",
+"r": "duplicate of e273d8bdf7 (same business, same address)",
+"at": "2026-12-13"
+},
+"76aaf1e96b": {
+"d": "REMOVE",
+"r": "duplicate of fsqf9bafdf (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq50069f0": {
+"d": "REMOVE",
+"r": "duplicate of c310f74ce2 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq55cf4cb": {
+"d": "REMOVE",
+"r": "duplicate of 9a57ee482f (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq698a639": {
+"d": "REMOVE",
+"r": "duplicate of fb9974839e (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5c0cb34": {
+"d": "REMOVE",
+"r": "duplicate of 55a246e0f2 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq9070f9d": {
+"d": "REMOVE",
+"r": "duplicate of c2ca7f5aa4 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq4b7647b": {
+"d": "REMOVE",
+"r": "duplicate of ba886b711e (same business, same address)",
+"at": "2026-12-13"
+},
+"fsqaa82b23": {
+"d": "REMOVE",
+"r": "duplicate of c78c037af1 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq261266e": {
+"d": "REMOVE",
+"r": "duplicate of 402014fcc9 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5b864db": {
+"d": "REMOVE",
+"r": "duplicate of a160e235e2 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq584f38c": {
+"d": "REMOVE",
+"r": "duplicate of 0568167d98 (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq5cba8e6": {
+"d": "REMOVE",
+"r": "duplicate of d7d691dca9 (same business, same address)",
+"at": "2026-12-13"
+},
+"0caadb10e0": {
+"d": "REMOVE",
+"r": "duplicate of 15a7f5a550 (same business, same address)",
+"at": "2026-12-13"
+},
+"c1bad27253": {
+"d": "REMOVE",
+"r": "duplicate of fsq51435bb (same business, same address)",
+"at": "2026-12-13"
+},
+"fsq0af1679": {
+"d": "REMOVE",
+"r": "duplicate of 3e5cead6c8 (same business, same address)",
 "at": "2026-12-13"
 }
 }
