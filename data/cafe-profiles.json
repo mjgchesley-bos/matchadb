@@ -38048,18 +38048,66 @@
     ]
   },
   "f14e917d40": {
-    "about": "Grean Matcha is a tea room in Seattle.",
-    "matcha": "From its website: “We serve a rotating selection of specialty matcha and hojicha from across Japan, alongside seasonal matcha, original drinks, and light bites.”",
+    "about": "Grean Matcha is a matcha and hojicha café on University Way NE in Seattle, serving iced drinks and in-house bakes.",
+    "matcha": "Its signature ceremonial blend is Saemidori and Okumidori, stone ground, from Nishio in Aichi, Japan. Hojicha comes from Uji and Yame.",
     "links": [
       {
         "label": "Website",
-        "url": "http://drinkgrean.com/"
+        "url": "https://www.drinkgrean.com/"
       }
     ],
     "sources": [
       {
         "label": "drinkgrean.com home page",
         "url": "https://www.drinkgrean.com/"
+      },
+      {
+        "label": "drinkgrean.com menu (PDF)",
+        "url": "https://www.drinkgrean.com/s/letter_grean_menu_white_AUG.pdf"
+      }
+    ],
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "price": "$7.50",
+        "note": "Iced; oat milk at no extra charge"
+      },
+      {
+        "name": "Jasmine matcha",
+        "price": "$8.00",
+        "note": "Cold whisked with jasmine tea"
+      },
+      {
+        "name": "Strawberry matcha",
+        "price": "$8.50",
+        "note": "With strawberry compote made in house"
+      },
+      {
+        "name": "Matcha cheese top",
+        "price": "$8.50",
+        "note": "Matcha latte with a sweet cream cheese top"
+      },
+      {
+        "name": "Banana bread matcha",
+        "price": "$8.50",
+        "note": "With house-made banana bread purée"
+      },
+      {
+        "name": "Strawberry jasmine matcha",
+        "price": "$8.50"
+      },
+      {
+        "name": "Uji hojicha latte",
+        "price": "$7.50"
+      },
+      {
+        "name": "Yame hojicha latte",
+        "price": "$7.50"
+      },
+      {
+        "name": "Hojicha cheese top",
+        "price": "$8.50",
+        "note": "With Uji or Yame hojicha"
       }
     ]
   },
@@ -60703,26 +60751,122 @@
     ]
   },
   "04f1baae30": {
-    "about": "MACCHA HOUSE 抹茶館 京都河原町 is a café in 京都市.",
-    "matcha": "From its website: “京都の老舗『森半』の厳選された香り高い宇治抹茶を使用しております。”",
+    "about": "MACCHA HOUSE 抹茶館 京都河原町 is a matcha café in Kyoto serving whisked matcha, matcha lattes and floats, Uji matcha tiramisu, parfait and soft serve. Each bowl of matcha is prepared one at a time.",
+    "matcha": "Uses Uji matcha from Morihan, a Kyoto tea house founded in 1836. The menu names Morihan's Jōbetsugi, Matsu-no-sono and Unryū for whisked bowls.",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "Address",
+        "京都府京都市中京区河原町通四条上ル米屋町382-2"
+      ],
+      [
+        "Phone",
+        "075-253-1540"
+      ],
+      [
+        "Seats",
+        "24"
+      ],
+      [
+        "Takeaway",
+        "Available"
       ]
     ],
     "links": [
       {
         "label": "Website",
-        "url": "http://maccha-house.com/"
+        "url": "https://maccha-house.com/1174/"
       }
     ],
     "sources": [
       {
-        "label": "maccha-house.com/1174",
+        "label": "maccha-house.com shop page",
         "url": "https://maccha-house.com/1174/"
+      },
+      {
+        "label": "maccha-house.com menu (PDF)",
+        "url": "https://maccha-house.com/1174/wp-content/uploads/sites/2/2024/05/fef4a20320373c4029a773d7c1fc08ba.pdf"
       }
-    ]
+    ],
+    "menu": [
+      {
+        "name": "Matcha, whisked (Morihan Jōbetsugi), with sweets",
+        "price": "¥1,000",
+        "note": "Elegant sweetness and a fresh aroma"
+      },
+      {
+        "name": "Matcha, whisked (Morihan Matsu-no-sono), with sweets",
+        "price": "¥1,100",
+        "note": "Bright green, moderately rich"
+      },
+      {
+        "name": "Matcha, whisked (Morihan Unryū), with sweets",
+        "price": "¥1,200",
+        "note": "Young first-harvest buds, slowly stone ground"
+      },
+      {
+        "name": "Iced matcha",
+        "price": "¥650"
+      },
+      {
+        "name": "Matcha latte, hot or iced",
+        "price": "¥700",
+        "note": "Soy or oat milk +¥150"
+      },
+      {
+        "name": "Matcha brown sugar latte, hot or iced",
+        "price": "¥800"
+      },
+      {
+        "name": "Matcha chocolate latte, hot or iced",
+        "price": "¥850"
+      },
+      {
+        "name": "Matcha latte with red bean and rice dumplings, hot or iced",
+        "price": "¥900"
+      },
+      {
+        "name": "Matcha brown sugar float",
+        "price": "¥900"
+      },
+      {
+        "name": "Matcha chocolate float",
+        "price": "¥950"
+      },
+      {
+        "name": "Matcha float with red bean and rice dumplings",
+        "price": "¥1,000"
+      },
+      {
+        "name": "Matcha genmaicha, hot or iced",
+        "price": "¥700"
+      },
+      {
+        "name": "Uji matcha tiramisu",
+        "price": "¥950",
+        "note": "¥1,350 as a set with a drink"
+      },
+      {
+        "name": "Matcha House parfait",
+        "price": "¥1,650",
+        "note": "¥2,050 as a set with a drink"
+      },
+      {
+        "name": "Rich matcha soft serve",
+        "price": "¥700"
+      },
+      {
+        "name": "Matcha soft serve with red bean and rice dumplings",
+        "price": "¥850"
+      },
+      {
+        "name": "Matcha soft serve with kinako and warabi mochi",
+        "price": "¥850"
+      }
+    ],
+    "hours": [
+      "Every day: 11:00 to 20:30 (last order 20:00)"
+    ],
+    "hoursFrom": "website"
   },
   "a646a28ff0": {
     "about": "MACCHA HOUSE 抹茶館 善光寺仲見世通り店 is a café in 長野市.",
