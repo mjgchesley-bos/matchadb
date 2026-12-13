@@ -29163,14 +29163,14 @@
 "at": "2026-11-12"
 },
 "f38d550dbd": {
-"d": "KEEP",
-"r": "second pass: Matcha hot or iced listed on menu",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "carried a different business's website and menu; no matcha evidence of its own",
+"at": "2026-12-13"
 },
 "fsq9b52eac": {
-"d": "KEEP",
-"r": "second pass: Matcha hot or iced listed on menu",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "carried a different business's website and menu; no matcha evidence of its own",
+"at": "2026-12-13"
 },
 "fsq1c49fff": {
 "d": "KEEP",
@@ -36150,9 +36150,9 @@
 "at": "2026-11-13"
 },
 "fsq51d0d64": {
-"d": "KEEP",
-"r": "NZ audit: live own-site matcha text this week; triaged for retail/chain/dessert-only",
-"at": "2026-11-13"
+"d": "REMOVE",
+"r": "only matcha evidence was a bot-block page quoting our own crawler name",
+"at": "2026-12-13"
 },
 "1b5474d824": {
 "d": "KEEP",
@@ -36200,14 +36200,14 @@
 "at": "2026-11-13"
 },
 "64b0872ed4": {
-"d": "KEEP",
-"r": "NZ audit: live own-site matcha text this week; triaged for retail/chain/dessert-only",
-"at": "2026-11-13"
+"d": "REMOVE",
+"r": "only matcha evidence was a bot-block page quoting our own crawler name",
+"at": "2026-12-13"
 },
 "fsq4b5ce36": {
-"d": "KEEP",
-"r": "NZ audit: live own-site matcha text this week; triaged for retail/chain/dessert-only",
-"at": "2026-11-13"
+"d": "REMOVE",
+"r": "only matcha evidence was a bot-block page quoting our own crawler name",
+"at": "2026-12-13"
 },
 "6f601e0de9": {
 "d": "KEEP",
@@ -48854,12 +48854,9 @@
 "q": "購須知 購物問答Q&A 聯絡我們 媒體報導 登入 建立帳戶 返回首頁 康僑博客 Search 🎁 滿 £40 英國本島免運｜滿 £45 贈抹茶太陽餅1 顆 網站導覽 kang chiao Home Catalog 訂購須知 購物問答Q&A 聯絡我們 媒體報導 登入 搜尋 購物車 購物車 您的購物車 關閉購物車 Cam"
 },
 "fsq1f35702": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: retail-only venue stays on the map as take-home (own site lists matcha powder with a price)",
-"at": "2026-11-19",
-"rule": "R7",
-"ev": "https://www.theteapot.co.uk/green-tea/",
-"q": "8.25 Quick view Add to Cart Matcha Tea 30g Japanese MSRP: Was: Now:  Now: £19.95"
+"d": "REMOVE",
+"r": "only matcha evidence is another company's online shop (retail, not a drink)",
+"at": "2026-12-13"
 },
 "e04372be2b": {
 "d": "REMOVE",
@@ -59250,12 +59247,9 @@
 "q": "Matcha Cake"
 },
 "4a4e8acda0": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://www.swffm.de/essen-trinken/speiseplaene/mia-food-beverage",
-"q": "tscore im Studierendenwerk Frankfurt am Main finden Sie hier . 4,50 € Matcha Pudding (E, G, H) CO₂ CO 2 Ausstoß 308 g Wasser 10.54 l Tierwohl Regenwald Weitere"
+"d": "REMOVE",
+"r": "carried a different business's website and menu; no matcha evidence of its own",
+"at": "2026-12-13"
 },
 "f672955bfe": {
 "d": "KEEP",
@@ -68458,12 +68452,9 @@
 "q": "o.1商品 メロンパン 200円 （税込） 黒砂糖たっぷりの生地にチーズが合う！ 霧島抹茶あんパン 200円 （税込） 生地に包まれた濃厚な抹茶のあんがたまらない！ くるチーあん 220円 （税込） くるみとチーズとあんを組み合わせた大人気のパン 黒糖チーズ 220"
 },
 "fdcab29bc9": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://www.coffee-sya-noda.com/menu/",
-"q": "原料を吟味した、カラダに優しいスイーツです。 ケーキ 税込750円 のだロール ショートケーキ ザッハトルテ カマンベール ミルクレープ 抹茶ロール ノワゼット カシスショコラ 博多阪急店・ソラリアプラザ店 限定 スイーツセット 1,800円 珈琲舎のだ自家製 焼菓子各種 税込350円〜 Kiriのクリームチーズを使"
+"d": "REMOVE",
+"r": "carried a different business's website and menu; no matcha evidence of its own",
+"at": "2026-12-13"
 },
 "fsq54bb68a": {
 "d": "KEEP",
@@ -83479,6 +83470,161 @@
 "fsq0af1679": {
 "d": "REMOVE",
 "r": "duplicate of 3e5cead6c8 (same business, same address)",
+"at": "2026-12-13"
+},
+"b69cc5cd1e": {
+"d": "REMOVE",
+"r": "carried a different business's website and menu; no matcha evidence of its own",
+"at": "2026-12-13"
+},
+"fsqd1d5884": {
+"d": "REMOVE",
+"r": "carried a different business's website and menu; no matcha evidence of its own",
+"at": "2026-12-13"
+},
+"fsq4fd7ae4": {
+"d": "REMOVE",
+"r": "carried a different business's website and menu; no matcha evidence of its own",
+"at": "2026-12-13"
+},
+"3beb390283": {
+"d": "REMOVE",
+"r": "carried a different business's website and menu; no matcha evidence of its own",
+"at": "2026-12-13"
+},
+"62f1fc45f1": {
+"d": "REMOVE",
+"r": "carried a different business's website and menu; no matcha evidence of its own",
+"at": "2026-12-13"
+},
+"fsqe1a4277": {
+"d": "REMOVE",
+"r": "carried a different business's website and menu; no matcha evidence of its own",
+"at": "2026-12-13"
+},
+"0172d7a7cf": {
+"d": "REMOVE",
+"r": "carried a different business's website and menu; no matcha evidence of its own",
+"at": "2026-12-13"
+},
+"9152f5df00": {
+"d": "REMOVE",
+"r": "carried a different business's website and menu; no matcha evidence of its own",
+"at": "2026-12-13"
+},
+"bd9b1120e2": {
+"d": "REMOVE",
+"r": "carried a Mos Burger store page and its menu; no matcha evidence of its own",
+"at": "2026-12-13"
+},
+"2c29568d59": {
+"d": "REMOVE",
+"r": "carried a Mos Burger store page and its menu; no matcha evidence of its own",
+"at": "2026-12-13"
+},
+"505d3932bc": {
+"d": "REMOVE",
+"r": "carried a Mos Burger store page and its menu; no matcha evidence of its own",
+"at": "2026-12-13"
+},
+"161900519c": {
+"d": "REMOVE",
+"r": "carried a Mos Burger store page and its menu; no matcha evidence of its own",
+"at": "2026-12-13"
+},
+"d699c9bd9e": {
+"d": "REMOVE",
+"r": "carried a Mos Burger store page and its menu; no matcha evidence of its own",
+"at": "2026-12-13"
+},
+"fd9a0fc0d4": {
+"d": "REMOVE",
+"r": "carried a Mos Burger store page and its menu; no matcha evidence of its own",
+"at": "2026-12-13"
+},
+"fsq0f1d93d": {
+"d": "REMOVE",
+"r": "only matcha evidence is another company's online shop (retail, not a drink)",
+"at": "2026-12-13"
+},
+"fsq572f43d": {
+"d": "REMOVE",
+"r": "only matcha evidence is another company's online shop (retail, not a drink)",
+"at": "2026-12-13"
+},
+"fsq921e9e5": {
+"d": "REMOVE",
+"r": "only matcha evidence is another company's online shop (retail, not a drink)",
+"at": "2026-12-13"
+},
+"604eb9abae": {
+"d": "REMOVE",
+"r": "only matcha evidence is an Amazon page",
+"at": "2026-12-13"
+},
+"eb27902932": {
+"d": "REMOVE",
+"r": "only matcha evidence is an Amazon page",
+"at": "2026-12-13"
+},
+"4a8e344731": {
+"d": "REMOVE",
+"r": "only matcha evidence is an Amazon page",
+"at": "2026-12-13"
+},
+"300e34b9a3": {
+"d": "REMOVE",
+"r": "only matcha evidence is an app directory's New York listing",
+"at": "2026-12-13"
+},
+"26e3bdeb32": {
+"d": "REMOVE",
+"r": "only matcha evidence is an app directory's New York listing",
+"at": "2026-12-13"
+},
+"fsq4dde865": {
+"d": "REMOVE",
+"r": "only matcha evidence is Keurig product pages, not a drink served here",
+"at": "2026-12-13"
+},
+"fsq799db58": {
+"d": "REMOVE",
+"r": "only matcha evidence is Keurig product pages, not a drink served here",
+"at": "2026-12-13"
+},
+"2e02577e29": {
+"d": "REMOVE",
+"r": "only matcha evidence is Keurig product pages, not a drink served here",
+"at": "2026-12-13"
+},
+"fsqb8cbd07": {
+"d": "REMOVE",
+"r": "only matcha evidence is Keurig product pages, not a drink served here",
+"at": "2026-12-13"
+},
+"f0415bfa0b": {
+"d": "REMOVE",
+"r": "only matcha evidence is Keurig product pages, not a drink served here",
+"at": "2026-12-13"
+},
+"909a5c8d05": {
+"d": "REMOVE",
+"r": "only matcha evidence is Keurig product pages, not a drink served here",
+"at": "2026-12-13"
+},
+"c6caa91799": {
+"d": "REMOVE",
+"r": "only matcha evidence is Keurig product pages, not a drink served here",
+"at": "2026-12-13"
+},
+"b6641e9191": {
+"d": "REMOVE",
+"r": "only matcha evidence is Keurig product pages, not a drink served here",
+"at": "2026-12-13"
+},
+"a870adba86": {
+"d": "REMOVE",
+"r": "only matcha evidence is Keurig product pages, not a drink served here",
 "at": "2026-12-13"
 }
 }
