@@ -30,6 +30,7 @@ import { supplierBySlug } from "@/lib/suppliers";
 import { accentStyle, cafeMediaUrl, DAYS } from "@/lib/cafe-owner-page";
 import { SocialIcons } from "@/components/SocialIcons";
 import { formatHours } from "@/lib/hours-format";
+import { checkedHours } from "@/lib/checked-hours";
 import { goneCafe } from "@/lib/cafe-gone";
 import { CafeGone } from "@/components/CafeGone";
 import { OwnerFreshness } from "@/components/OwnerFreshness";
@@ -263,7 +264,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   const ownerHours = owner ? DAYS.filter(([k]) => owner.page.hours[k]).map(([k, name]) => `${name}: ${owner.page.hours[k]}`) : [];
   const hours = ownerHours.length ? ownerHours : (profile?.hours ?? extra?.hours ?? null);
   // Japan: the hours as the café's own website writes them, when no other source has them (scripts/cafes/weekly/jp_hours.py)
-  const siteHours: JpHours | null = !(hours && hours.length) ? (cc === "JP" ? jpHours(c.id) : euHours(c.id)) : null;
+  const siteHours: JpHours | null = !(hours && hours.length) ? ((cc === "JP" ? jpHours(c.id) : euHours(c.id)) ?? checkedHours(c.id)) : null;
   // Japan: the café's own menu, item names and prices as its website writes them (scripts/cafes/weekly/jp_menus.py).
   // An owner's page and a researched profile menu come first: ours is only shown when neither has one.
   const siteMenu: JpMenu | null = !owner && !(profile?.menu && profile.menu.length > 0) ? (cc === "JP" ? jpMenu(c.id) : euMenu(c.id)) : null;
