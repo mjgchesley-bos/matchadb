@@ -29478,9 +29478,9 @@
 "at": "2026-11-12"
 },
 "fsq33a8ca5": {
-"d": "KEEP",
-"r": "second pass: Roaster shop nav lists Matcha tea products",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "carried another business's website (2026-12-13)",
+"at": "2026-12-13"
 },
 "3af1f5f70f": {
 "d": "KEEP",
@@ -29493,9 +29493,9 @@
 "at": "2026-11-12"
 },
 "fsq72e9ddf": {
-"d": "KEEP",
-"r": "second pass: Bakery cake flavour list includes Matcha Cake",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "carried another business's website (2026-12-13)",
+"at": "2026-12-13"
 },
 "fsq5d2e8df": {
 "d": "KEEP",
@@ -31118,9 +31118,9 @@
 "at": "2026-11-12"
 },
 "a3311b8dbc": {
-"d": "KEEP",
-"r": "second pass: Roaster e-shop category Te e Matcha with Matcha",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "carried another business's website (2026-12-13)",
+"at": "2026-12-13"
 },
 "b44e325335": {
 "d": "KEEP",
@@ -32718,9 +32718,9 @@
 "at": "2026-11-12"
 },
 "4094fbd6a1": {
-"d": "KEEP",
-"r": "second pass: Menu prices list Dirty Matcha and Matcha Latte",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "carried another business's website (2026-12-13)",
+"at": "2026-12-13"
 },
 "e6db60de25": {
 "d": "REMOVE",
@@ -82384,6 +82384,146 @@
 "dd6235c2aa": {
 "d": "REMOVE",
 "r": "listed as Mizu Matcha Cambridge at Moge Tee's address (Boston audit)",
+"at": "2026-12-13"
+},
+"74057f191c": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"e8ddaaa35d": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"94e16a2488": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"5b1e4df9df": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"fsq4b64611": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"a130ab3455": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"fsq4dbe901": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"b7c100db78": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"fsq4ee8b02": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"b1dae68ff9": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"a81ebbf868": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"fsq50d61ad": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"3c56ec2db3": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"05b66d0e0a": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"19adcac35c": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"6e32261833": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"9f0b54d9c4": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"1fdef46adf": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"48f8775cba": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"fsq969dbc9": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"fsq5206491": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"4ea2760468": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"fsq5d318f9": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"c7a2d131e1": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"944c605803": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"fsq52826e0": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"e46fd9534b": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
+"at": "2026-12-13"
+},
+"fsq4bb5231": {
+"d": "REMOVE",
+"r": "carried another business's website; no matcha evidence of its own (shared-website check 2026-12-13)",
 "at": "2026-12-13"
 }
 }
