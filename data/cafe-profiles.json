@@ -3683,13 +3683,29 @@
     "shop": [
       {
         "name": "Organic Ceremonial Grade Matcha – 50g Tin",
-        "price": "A$44",
-        "url": "https://chaya.co/product/ceremonial-grade-matcha/"
+        "price": "A$44 / 50 g",
+        "url": "https://chaya.co/product/ceremonial-grade-matcha/",
+        "note": "Ceremonial, Uji/Kyoto, organic"
       },
       {
-        "name": "Premium Organic Everyday Matcha – 50g Tin",
-        "price": "A$19.99",
-        "url": "https://chaya.co/product/organic-everyday-matcha/"
+        "name": "SALE: Premium Organic Everyday Matcha – 50g Tin",
+        "price": "A$19.99 / 50 g",
+        "url": "https://chaya.co/product/organic-everyday-matcha/",
+        "note": "Japan, organic"
+      }
+    ],
+    "shopFrom": "chaya.co",
+    "sources": [
+      {
+        "label": "chaya.co online shop",
+        "url": "https://chaya.co/product/ceremonial-grade-matcha/"
+      }
+    ],
+    "about": "Chaya Green Tea sells matcha in its own online shop.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://chaya.co/"
       }
     ]
   },
@@ -4347,6 +4363,32 @@
       {
         "name": "Matcha 803 Eur",
         "price": "€18,00"
+      }
+    ],
+    "shop": [
+      {
+        "name": "MATCHA 803",
+        "price": "€18 / 100 g",
+        "url": "https://norimatcha.com/products/matcha-803"
+      },
+      {
+        "name": "MATCHA 805",
+        "price": "€38 / 100 g",
+        "url": "https://norimatcha.com/products/matcha-805"
+      }
+    ],
+    "shopFrom": "norimatcha.com",
+    "sources": [
+      {
+        "label": "norimatcha.com online shop",
+        "url": "https://norimatcha.com/products/matcha-803"
+      }
+    ],
+    "about": "Nori Matcha Stone sells matcha in its own online shop.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://norimatcha.com/"
       }
     ]
   },
@@ -7997,6 +8039,46 @@
       {
         "name": "Organic Japanese Matcha Tea",
         "price": "$12.00"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha Tea",
+        "price": "$25 / 28.4 g · $45.99 / 56.7 g · $85 / 113.4 g",
+        "url": "http://www.greenhilltea.com/products/ceremonial-matcha-tea",
+        "note": "Ceremonial"
+      },
+      {
+        "name": "Japanese Matcha Tea",
+        "price": "$12 / 28.4 g · $38 / 113.4 g",
+        "url": "http://www.greenhilltea.com/products/japanese-matcha-tea",
+        "note": "Japan"
+      },
+      {
+        "name": "Organic Japanese Matcha Tea",
+        "price": "$12 / 28.4 g · $38 / 113.4 g",
+        "url": "http://www.greenhilltea.com/products/organic-japanese-matcha-tea",
+        "note": "Japan, organic"
+      },
+      {
+        "name": "Organic Matcha Green Tea Powder",
+        "price": "$20 / 113.4 g · $35 / 226.8 g",
+        "url": "http://www.greenhilltea.com/products/organic-matcha-green-tea-powder",
+        "note": "organic"
+      }
+    ],
+    "shopFrom": "greenhilltea.com",
+    "sources": [
+      {
+        "label": "greenhilltea.com online shop",
+        "url": "http://www.greenhilltea.com/products/ceremonial-matcha-tea"
+      }
+    ],
+    "about": "Madhufalla sells matcha in its own online shop.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.greenhilltea.com"
       }
     ]
   },
@@ -15230,11 +15312,95 @@
       {
         "label": "Matcha Mate's contact page",
         "url": "https://matchamate.com.au/pages/contact"
+      },
+      {
+        "label": "matchamate.com.au online shop",
+        "url": "https://matchamate.com.au/products/asa-refill-30g"
       }
     ],
     "hours": [
       "Mon–Sat, 9:30am to 4pm (the drink bar often closes around 3:30pm or when sold out)"
-    ]
+    ],
+    "shop": [
+      {
+        "name": "Matcha Mate's ASA First-Harvest Matcha Blend Refill 30G",
+        "price": "A$52 / 30 g",
+        "url": "https://matchamate.com.au/products/asa-refill-30g",
+        "note": "First harvest"
+      },
+      {
+        "name": "Matcha Mate's ASA First-Harvest Uji Matcha Blend 30G",
+        "price": "A$52 / 30 g",
+        "url": "https://matchamate.com.au/products/asa",
+        "note": "Uji, First harvest"
+      },
+      {
+        "name": "Matcha Mate's GOKU First-Harvest Uji Single Cultivar Gokou Matcha 30G",
+        "price": "A$50 / 30 g",
+        "url": "https://matchamate.com.au/products/goku",
+        "note": "Gokou, Uji, First harvest"
+      },
+      {
+        "name": "Matcha Mate's HIKARI First-Harvest Signature House Blend Matcha 30G",
+        "price": "A$38 / 30 g",
+        "url": "https://matchamate.com.au/products/hikari",
+        "note": "First harvest"
+      },
+      {
+        "name": "Matcha Mate's HIKARI First-Harvest Signature Matcha Refill 30G",
+        "price": "A$38 / 30 g",
+        "url": "https://matchamate.com.au/products/hikari-refill-30g",
+        "note": "First harvest"
+      },
+      {
+        "name": "Matcha Mate's HOSHI First-Harvest Yame Single Cultivar Tsuyu Hikari Matcha 30G",
+        "price": "A$55 / 30 g",
+        "url": "https://matchamate.com.au/products/hoshi",
+        "note": "Tsuyuhikari, Yame, First harvest"
+      },
+      {
+        "name": "Matcha Mate's MARU First and Second-Harvest Matcha Blend 50G",
+        "price": "A$28 / 50 g",
+        "url": "https://matchamate.com.au/products/maru"
+      },
+      {
+        "name": "Matcha Mate's MINAMI First-Harvest Matcha Blend Refill 30G",
+        "price": "A$38 / 30 g",
+        "url": "https://matchamate.com.au/products/minami-refill-30g",
+        "note": "First harvest"
+      },
+      {
+        "name": "Matcha Mate's MINAMI First-Harvest Uji Matcha Blend 30G",
+        "price": "A$38 / 30 g",
+        "url": "https://matchamate.com.au/products/minami",
+        "note": "Uji, First harvest"
+      },
+      {
+        "name": "Matcha Mate's NANAKO First-Harvest Kyoto Matcha Blend 30G",
+        "price": "A$43 / 30 g",
+        "url": "https://matchamate.com.au/products/nanako",
+        "note": "Kyoto, First harvest"
+      },
+      {
+        "name": "Matcha Mate's NANAKO First-Harvest Matcha Blend Refill 30G",
+        "price": "A$43 / 30 g",
+        "url": "https://matchamate.com.au/products/nanako-refill-30g",
+        "note": "First harvest"
+      },
+      {
+        "name": "Matcha Mate's OSU First-Harvest Kyoto Matcha Refill 30G",
+        "price": "A$48 / 30 g",
+        "url": "https://matchamate.com.au/products/osu-refill-30g",
+        "note": "Kyoto, First harvest"
+      },
+      {
+        "name": "Matcha Mate's OSU First-Harvest Kyoto Single Cultivar Okumidori Matcha 30G",
+        "price": "A$48 / 30 g",
+        "url": "https://matchamate.com.au/products/osu",
+        "note": "Okumidori, Kyoto, First harvest"
+      }
+    ],
+    "shopFrom": "matchamate.com.au"
   },
   "f048ca9a41": {
     "about": "Izumi Matcha says its mission is to bring the highest quality authentic Japanese matcha to America: find the best producers in Japan, source their matcha, use it in the drinks and sell it in the shop. Drinks are made with natural ingredients and no syrups or artificial ingredients, per its drinks page. Orders are placed on a kiosk in the shop.",
@@ -17859,8 +18025,25 @@
       {
         "label": "Nagomi About page",
         "url": "https://nagomi-matchacafe.com/pages/about"
+      },
+      {
+        "label": "nagomi-matchacafe.com online shop",
+        "url": "https://nagomi-matchacafe.com/products/なごみのまっちゃ-パウチ型"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "なごみの抹茶（パウチ型）",
+        "price": "¥1,880 / 30 g · ¥4,000 / 100 g",
+        "url": "https://nagomi-matchacafe.com/products/なごみのまっちゃ-パウチ型"
+      },
+      {
+        "name": "和みの抹茶缶｜30g・100g",
+        "price": "¥2,800 / 30 g · ¥6,500 / 100 g",
+        "url": "https://nagomi-matchacafe.com/products/和みの抹茶缶-30g-100g"
+      }
+    ],
+    "shopFrom": "nagomi-matchacafe.com"
   },
   "1042437499": {
     "about": "Matcha Garden is a matcha-only café on the second floor of the Todoroki Building in central Matsumoto. Guests can whisk their own matcha at the table, with staff showing first-timers how, and it also rents kimono for a walk around the castle town.",
@@ -22348,54 +22531,138 @@
     "matcha": "From its website: “Embark on a captivating journey with AOI Matcha through our exclusive “Nishio Tours in Japan.” “In 2021, we expanded our operations to Kyoto, known for its prestigious Uji matcha.”",
     "shop": [
       {
-        "name": "Chef’s Premium Matcha (FM-EX), 1 kg Bag",
-        "url": "http://www.aoimatcha.com/products/chef-s-premium-matcha-1kg",
-        "price": "$295.80"
-      },
-      {
-        "name": "Café Matcha 2 (FM-2), 1 kg Bag",
-        "url": "http://www.aoimatcha.com/products/cafe-matcha-2-1kg",
-        "price": "$114.80"
-      },
-      {
         "name": "Café Matcha 1 (FM-1), 1 kg Bag",
-        "url": "http://www.aoimatcha.com/products/cafe-matcha-1-1kg",
-        "price": "$162.80"
-      },
-      {
-        "name": "Hojicha Powder, 100 g Bag",
-        "url": "http://www.aoimatcha.com/products/hojicha-powder-100g-bag",
-        "price": "$20.00"
-      },
-      {
-        "name": "Matcha Serenity, 1 kg Bag",
-        "url": "http://www.aoimatcha.com/products/matcha-serenity-1-kg-bag",
-        "price": "$360.80"
-      },
-      {
-        "name": "Café Matcha 2, 1 kg Bag",
-        "url": "http://www.aoimatcha.com/products/cafe-matcha-2-1kg-1",
-        "price": "$160.00"
+        "price": "$162.80 / 1 kg",
+        "url": "https://aoimatcha.com/products/cafe-matcha-1-1kg"
       },
       {
         "name": "Café Matcha 1, 1 kg Bag",
-        "url": "http://www.aoimatcha.com/products/cafe-matcha-1-1kg-1",
-        "price": "$220.00"
+        "price": "$220 / 1 kg",
+        "url": "https://aoimatcha.com/products/cafe-matcha-1-1kg-1"
       },
       {
-        "name": "Sweet Hojicha, 1 kg Bag",
-        "url": "http://www.aoimatcha.com/products/sweet-hojicha-1kg",
-        "price": "$44.90"
+        "name": "Café Matcha 2 (FM-2), 1 kg Bag",
+        "price": "$114.80 / 1 kg",
+        "url": "https://aoimatcha.com/products/cafe-matcha-2-1kg"
       },
       {
-        "name": "Organic Matcha Coconut Milk, 1 kg Bag",
-        "url": "http://www.aoimatcha.com/products/organic-matcha-coconut-milk-1kg",
-        "price": "$64.90"
+        "name": "Chef’s Premium Matcha, 100 g Bag",
+        "price": "$70 / 100 g",
+        "url": "https://aoimatcha.com/products/chef-s-premium-matcha-100g"
+      },
+      {
+        "name": "Matcha Delight, 30 g Tin",
+        "price": "$46.62 / 30 g",
+        "url": "https://aoimatcha.com/products/matcha-delight-30g",
+        "note": "Ceremonial"
+      },
+      {
+        "name": "Matcha Delight, 30 g Tin, 10 units/case",
+        "price": "$208 / 30 g",
+        "url": "https://aoimatcha.com/products/matcha-delight-30g-tin-10-units-case",
+        "note": "Ceremonial"
+      },
+      {
+        "name": "Matcha Serenity, 30 g Tin",
+        "price": "$35.82 / 30 g",
+        "url": "https://aoimatcha.com/products/matcha-serenity-30g",
+        "note": "Ceremonial"
+      },
+      {
+        "name": "Matcha Serenity, 30 g Tin, 10 units/case",
+        "price": "$148 / 30 g",
+        "url": "https://aoimatcha.com/products/matcha-serenity-30g-tin-10-units-case",
+        "note": "Ceremonial"
+      },
+      {
+        "name": "Matcha Supreme, 30 g Tin",
+        "price": "$59.80 / 30 g",
+        "url": "https://aoimatcha.com/products/matcha-supreme-30g",
+        "note": "Ceremonial"
+      },
+      {
+        "name": "Organic Café Matcha 1 (OR-1), 1 kg Bag",
+        "price": "$233.80 / 1 kg",
+        "url": "https://aoimatcha.com/products/organic-cafe-matcha-1-1kg",
+        "note": "organic"
+      },
+      {
+        "name": "Organic Matcha OR-Exclusive (OR-EX), 1 kg Bag",
+        "price": "$280.80 / 1 kg",
+        "url": "https://aoimatcha.com/products/organic-matcha-or-exclusive-1kg",
+        "note": "organic"
+      },
+      {
+        "name": "Sweet Matcha Green Tea, 1 kg Bag",
+        "price": "$38 / 1 kg",
+        "url": "https://aoimatcha.com/products/sweet-matcha-green-tea-1kg-1",
+        "note": "Japan"
+      },
+      {
+        "name": "Sweet Matcha Green Tea, 200 g Bag",
+        "price": "$19.90 / 200 g",
+        "url": "https://aoimatcha.com/products/matcha-blueberry-200g-copy",
+        "note": "Japan"
+      },
+      {
+        "name": "Matcha Blueberry, 1 kg Bag",
+        "price": "$42 / 1 kg",
+        "url": "https://aoimatcha.com/products/matcha-blueberry-1kg-1",
+        "note": "Latte or flavoured powder, Japan"
+      },
+      {
+        "name": "Matcha Blueberry, 200 g Bag, 25 units/case",
+        "price": "$400 / 200 g",
+        "url": "https://aoimatcha.com/products/matcha-blueberry-200g-1",
+        "note": "Latte or flavoured powder, Japan"
+      },
+      {
+        "name": "Matcha Latte, 1 kg Bag",
+        "price": "$38 / 1 kg",
+        "url": "https://aoimatcha.com/products/matcha-latte-1kg-1",
+        "note": "Latte or flavoured powder"
+      },
+      {
+        "name": "Matcha Strawberry, 1 kg Bag",
+        "price": "$42 / 1 kg",
+        "url": "https://aoimatcha.com/products/matcha-strawberry-1kg-copy",
+        "note": "Latte or flavoured powder, Japan"
+      },
+      {
+        "name": "Matcha Strawberry, 200 g Bag",
+        "price": "$24.90 / 200 g",
+        "url": "https://aoimatcha.com/products/matcha-strawberry-200g",
+        "note": "Latte or flavoured powder, Japan"
+      },
+      {
+        "name": "Matcha Strawberry, 200 g Bag, 25 units/case",
+        "price": "$400 / 200 g",
+        "url": "https://aoimatcha.com/products/matcha-strawberry-200g-copy",
+        "note": "Latte or flavoured powder, Japan"
       },
       {
         "name": "Organic Matcha Raspberry, 1 kg Bag",
-        "url": "http://www.aoimatcha.com/products/organic-matcha-raspberry-1kg",
-        "price": "$64.90"
+        "price": "$64.90 / 1 kg",
+        "url": "https://aoimatcha.com/products/organic-matcha-raspberry-1kg",
+        "note": "Latte or flavoured powder, Japan, organic"
+      },
+      {
+        "name": "Organic Matcha Raspberry, 1 kg Bag",
+        "price": "$42 / 1 kg",
+        "url": "https://aoimatcha.com/products/organic-matcha-raspberry-1kg-1",
+        "note": "Latte or flavoured powder, Japan, organic"
+      },
+      {
+        "name": "Organic Matcha Vanilla, 1 kg Bag",
+        "price": "$64.90 / 1 kg",
+        "url": "https://aoimatcha.com/products/organic-matcha-vanilla-1kg",
+        "note": "Latte or flavoured powder, Japan, organic"
+      },
+      {
+        "name": "Organic Matcha Vanilla, 1 kg Bag",
+        "price": "$42 / 1 kg",
+        "url": "https://aoimatcha.com/products/organic-matcha-vanilla-1kg-1",
+        "note": "Latte or flavoured powder, Japan, organic"
       }
     ],
     "facts": [
@@ -22418,8 +22685,13 @@
       {
         "label": "aoimatcha.com/pages/manufacturing",
         "url": "https://aoimatcha.com/pages/manufacturing"
+      },
+      {
+        "label": "aoimatcha.com online shop",
+        "url": "https://aoimatcha.com/products/cafe-matcha-1-1kg"
       }
-    ]
+    ],
+    "shopFrom": "aoimatcha.com"
   },
   "fsq6a197de": {
     "about": "Aomori Homemade Matcha & Café is a café in London. Its website lists 8 matcha or hojicha items, including Creamy oat matcha, lightly sweetened, Yuzu matcha soda, bright zest, HOJICHA.",
@@ -22483,19 +22755,21 @@
     "about": "Arômes et Gourmandises is a tea room in Troyes. It sells matcha to take home through its own online shop.",
     "shop": [
       {
+        "name": "Matcha Impérial Japon BIO en boîte de 40g",
+        "price": "€23 / 40 g",
+        "url": "https://aromes-et-gourmandises.com/boutique/thes/the-vert/the-vert-nature/matcha-patissier/",
+        "note": "organic"
+      },
+      {
         "name": "Matcha Japonais de Cérémonie « Hisui » Bio en vrac par 100g",
+        "price": "€25.50 / 100 g",
         "url": "https://aromes-et-gourmandises.com/boutique/thes/the-vert/the-vert-nature/matcha-japonais-de-ceremonie-hisui-bio-en-vrac-par-100g/",
-        "price": "25.50 EUR"
+        "note": "Ceremonial, organic"
       },
       {
         "name": "Matcha pâtissier en vrac par 100g",
-        "url": "https://aromes-et-gourmandises.com/boutique/thes/the-vert/the-vert-nature/matcha-patissier-en-vrac-par-100g/",
-        "price": "24.00 EUR"
-      },
-      {
-        "name": "Matcha Impérial Japon BIO en boîte de 40g",
-        "url": "https://aromes-et-gourmandises.com/boutique/thes/the-vert/the-vert-nature/matcha-patissier/",
-        "price": "23.00 EUR"
+        "price": "€24 / 100 g",
+        "url": "https://aromes-et-gourmandises.com/boutique/thes/the-vert/the-vert-nature/matcha-patissier-en-vrac-par-100g/"
       }
     ],
     "facts": [
@@ -22514,8 +22788,13 @@
       {
         "label": "aromes-et-gourmandises.com home page",
         "url": "https://aromes-et-gourmandises.com/"
+      },
+      {
+        "label": "aromes-et-gourmandises.com online shop",
+        "url": "https://aromes-et-gourmandises.com/boutique/thes/the-vert/the-vert-nature/matcha-patissier/"
       }
-    ]
+    ],
+    "shopFrom": "aromes-et-gourmandises.com"
   },
   "0ac87817df": {
     "about": "Arro Coffee (Oxford) is a coffee shop in London.",
@@ -23399,9 +23678,9 @@
     "shop": [
       {
         "name": "Ceremonial Matcha",
+        "price": "$81 / 100 g · $298 / 500 g",
         "url": "https://aurarae.co/products/ceremonial-matcha-1",
-        "price": "$81.00",
-        "note": "100g"
+        "note": "Ceremonial"
       }
     ],
     "facts": [
@@ -23428,8 +23707,13 @@
       {
         "label": "aurarae.co home page",
         "url": "https://aurarae.co/"
+      },
+      {
+        "label": "aurarae.co online shop",
+        "url": "https://aurarae.co/products/ceremonial-matcha-1"
       }
-    ]
+    ],
+    "shopFrom": "aurarae.co"
   },
   "904302aa5c": {
     "about": "AUSTEA is a bubble tea shop in Austin.",
@@ -23456,21 +23740,20 @@
     "shop": [
       {
         "name": "Hot Matcha",
-        "url": "https://awecherrycoffee.com/products/hot-matcha",
-        "price": "$4.50",
-        "note": "World Bank / Small (12 oz) / W"
+        "price": "$4.50 / 340.2 g · $5 / 453.6 g",
+        "url": "https://www.awecherrycoffee.com/products/hot-matcha"
       },
       {
         "name": "Mango Matcha",
-        "url": "https://awecherrycoffee.com/products/mango-matcha",
-        "price": "$4.50",
-        "note": "World Bank / Small (12 oz) / W"
+        "price": "$4.50 / 340.2 g · $5 / 453.6 g",
+        "url": "https://www.awecherrycoffee.com/products/mango-matcha",
+        "note": "Latte or flavoured powder"
       },
       {
         "name": "Strawberry Matcha",
-        "url": "https://awecherrycoffee.com/products/strawberry-matcha",
-        "price": "$4.50",
-        "note": "World Bank / Small (12 oz) / W"
+        "price": "$4.50 / 340.2 g · $5 / 453.6 g",
+        "url": "https://www.awecherrycoffee.com/products/strawberry-matcha",
+        "note": "Latte or flavoured powder"
       }
     ],
     "facts": [
@@ -23489,8 +23772,13 @@
       {
         "label": "awecherrycoffee.com home page",
         "url": "https://awecherrycoffee.com/"
+      },
+      {
+        "label": "awecherrycoffee.com online shop",
+        "url": "https://www.awecherrycoffee.com/products/hot-matcha"
       }
-    ]
+    ],
+    "shopFrom": "awecherrycoffee.com"
   },
   "1ef2d9a312": {
     "about": "Ayala Coffee: Specialty Coffee & Cafe is a coffee shop in Union.",
@@ -24142,9 +24430,9 @@
     "shop": [
       {
         "name": "Premium Ceremonial Matcha",
+        "price": "€44.95 / 50 g · €199 / 250 g",
         "url": "http://www.barlecake.be/products/matcha",
-        "price": "€44.95",
-        "note": "50g"
+        "note": "Ceremonial"
       }
     ],
     "facts": [
@@ -24167,8 +24455,13 @@
       {
         "label": "barlecake.be home page",
         "url": "https://barlecake.be/"
+      },
+      {
+        "label": "barlecake.be online shop",
+        "url": "http://www.barlecake.be/products/matcha"
       }
-    ]
+    ],
+    "shopFrom": "barlecake.be"
   },
   "a1d735c1a6": {
     "about": "Bayt Al Mocha is a coffee shop in Dearborn. Its website lists 2 matcha or hojicha items, including Matcha Frappe, Matcha Latte.",
@@ -24267,15 +24560,14 @@
     "shop": [
       {
         "name": "Rishi Organic Barista Matcha",
+        "price": "$43.05 / 100 g",
         "url": "http://www.beanheadscoffee.com/products/rishi-organic-barista-matcha",
-        "price": "$43.05",
-        "note": "Matcha Green Tea Powder 100g B"
+        "note": "organic"
       },
       {
         "name": "Rishi Tea Sweet Matcha",
-        "url": "http://www.beanheadscoffee.com/products/rishi-tea-sweet-matcha",
-        "price": "$86.00",
-        "note": "Sweet Matcha 1kg Bag"
+        "price": "$86 / 1 kg",
+        "url": "http://www.beanheadscoffee.com/products/rishi-tea-sweet-matcha"
       }
     ],
     "facts": [
@@ -24294,8 +24586,13 @@
       {
         "label": "beanheadscoffee.com home page",
         "url": "https://beanheadscoffee.com/"
+      },
+      {
+        "label": "beanheadscoffee.com online shop",
+        "url": "http://www.beanheadscoffee.com/products/rishi-organic-barista-matcha"
       }
-    ]
+    ],
+    "shopFrom": "beanheadscoffee.com"
   },
   "885348ae30": {
     "about": "Beans & Butter Coffeehouse is a coffee shop in Lawrenceville. In its own words: “Craving a delicious cup of coffee, matcha, or tea? Maybe an artisan crafted almond croissant, muffin, coffeecake, or brioche bun? We've got you!”.",
@@ -34345,34 +34642,34 @@
     "hoursFrom": "website",
     "shop": [
       {
-        "name": "Peggies Japanese Matcha Vanilla",
-        "url": "http://www.clementcoffee.com/products/peggies-japanese-matcha-vanilla",
-        "price": "A$12.00",
-        "note": "30g pouch"
-      },
-      {
-        "name": "Peggies Japanese Matcha Strawberry",
-        "url": "http://www.clementcoffee.com/products/peggies-japanese-matcha-strawberry",
-        "price": "A$12.00",
-        "note": "30g pouch"
+        "name": "Peggies Ceremonial Grade Japanese Matcha",
+        "price": "A$22 / 30 g · A$60 / 90 g",
+        "url": "https://clementcoffee.com/products/peggies-ceremonial-grade-japanese-matcha-1",
+        "note": "Ceremonial, Japan"
       },
       {
         "name": "Peggies Japanese Matcha Blueberry",
-        "url": "http://www.clementcoffee.com/products/peggies-japanese-matcha-blueberry",
-        "price": "A$12.00",
-        "note": "30g pouch"
+        "price": "A$12 / 30 g · A$30 / 90 g",
+        "url": "https://clementcoffee.com/products/peggies-japanese-matcha-blueberry",
+        "note": "Latte or flavoured powder, Japan"
       },
       {
         "name": "Peggies Japanese Matcha Peach",
-        "url": "http://www.clementcoffee.com/products/peggies-japanese-matcha-peach",
-        "price": "A$12.00",
-        "note": "30g pouch"
+        "price": "A$12 / 30 g · A$30 / 90 g",
+        "url": "https://clementcoffee.com/products/peggies-japanese-matcha-peach",
+        "note": "Latte or flavoured powder, Japan"
       },
       {
-        "name": "Peggies Ceremonial Grade Japanese Matcha",
-        "url": "http://www.clementcoffee.com/products/peggies-ceremonial-grade-japanese-matcha-1",
-        "price": "A$22.00",
-        "note": "30g pouch"
+        "name": "Peggies Japanese Matcha Strawberry",
+        "price": "A$12 / 30 g · A$30 / 90 g",
+        "url": "https://clementcoffee.com/products/peggies-japanese-matcha-strawberry",
+        "note": "Latte or flavoured powder, Japan"
+      },
+      {
+        "name": "Peggies Japanese Matcha Vanilla",
+        "price": "A$12 / 30 g · A$30 / 90 g",
+        "url": "https://clementcoffee.com/products/peggies-japanese-matcha-vanilla",
+        "note": "Latte or flavoured powder, Japan"
       }
     ],
     "facts": [
@@ -34391,8 +34688,13 @@
       {
         "label": "clementcoffee.com home page",
         "url": "https://clementcoffee.com/"
+      },
+      {
+        "label": "clementcoffee.com online shop",
+        "url": "https://clementcoffee.com/products/peggies-ceremonial-grade-japanese-matcha-1"
       }
-    ]
+    ],
+    "shopFrom": "clementcoffee.com"
   },
   "fsq69b5961": {
     "about": "Click & Chew is a café in Dieppe. Its website lists 7 matcha or hojicha items, including Hot Blueberry Matcha Latté, Iced Blueberry Matcha Latté, Iced Matcha Latte.",
@@ -35239,19 +35541,27 @@
     "matcha": "From its website: “Our matcha is sourced from the lush tea fields of Uji, Japan, and stone-ground from the youngest, shade-grown leaves for a smooth, vibrant, umami-rich cup.” “Taiao is our range of plant-based ceremonial matcha, superfood lattes, and chai — made with natural ingredients and no artificial additives.”",
     "shop": [
       {
-        "name": "Taiao Pure Ceremonial Grade Matcha 150g",
-        "url": "https://coffeeperfection.ie/product/taiao-pure-ceremonial-grade-matcha-250g/",
-        "price": "110.00 EUR"
+        "name": "Matcha Organic Green Tea Powder 100g",
+        "price": "€14.50 / 100 g",
+        "url": "https://coffeeperfection.ie/product/matcha-organic-green-tea-powder-100g/",
+        "note": "organic"
       },
       {
         "name": "Taiao Barista Premium Matcha 1kg",
-        "url": "https://coffeeperfection.ie/product/taiao-barista-premium-matcha-1kg/",
-        "price": "85.00 EUR"
+        "price": "€85 / 1 kg",
+        "url": "https://coffeeperfection.ie/product/taiao-barista-premium-matcha-1kg/"
       },
       {
-        "name": "Matcha Organic Green Tea Powder 100g",
-        "url": "https://coffeeperfection.ie/product/matcha-organic-green-tea-powder-100g/",
-        "price": "14.50 EUR"
+        "name": "Taiao Pure Ceremonial Grade Matcha 150g",
+        "price": "€110 / 150 g",
+        "url": "https://coffeeperfection.ie/product/taiao-pure-ceremonial-grade-matcha-250g/",
+        "note": "Ceremonial, Uji"
+      },
+      {
+        "name": "Taiao Mint & Liquorice Matcha 250g",
+        "price": "€29 / 250 g",
+        "url": "https://coffeeperfection.ie/product/taiao-mint-liquorice-matcha-250g/",
+        "note": "Latte or flavoured powder"
       }
     ],
     "shopFrom": "coffeeperfection.ie",
@@ -35275,6 +35585,10 @@
       {
         "label": "coffeeperfection.ie/taiao-signature-drinks",
         "url": "https://coffeeperfection.ie/taiao-signature-drinks/"
+      },
+      {
+        "label": "coffeeperfection.ie online shop",
+        "url": "https://coffeeperfection.ie/product/matcha-organic-green-tea-powder-100g/"
       }
     ]
   },
@@ -35283,19 +35597,27 @@
     "matcha": "From its website: “Our matcha is sourced from the lush tea fields of Uji, Japan, and stone-ground from the youngest, shade-grown leaves for a smooth, vibrant, umami-rich cup.” “Taiao is our range of plant-based ceremonial matcha, superfood lattes, and chai — made with natural ingredients and no artificial additives.”",
     "shop": [
       {
-        "name": "Taiao Pure Ceremonial Grade Matcha 150g",
-        "url": "https://coffeeperfection.ie/product/taiao-pure-ceremonial-grade-matcha-250g/",
-        "price": "110.00 EUR"
+        "name": "Matcha Organic Green Tea Powder 100g",
+        "price": "€14.50 / 100 g",
+        "url": "https://coffeeperfection.ie/product/matcha-organic-green-tea-powder-100g/",
+        "note": "organic"
       },
       {
         "name": "Taiao Barista Premium Matcha 1kg",
-        "url": "https://coffeeperfection.ie/product/taiao-barista-premium-matcha-1kg/",
-        "price": "85.00 EUR"
+        "price": "€85 / 1 kg",
+        "url": "https://coffeeperfection.ie/product/taiao-barista-premium-matcha-1kg/"
       },
       {
-        "name": "Matcha Organic Green Tea Powder 100g",
-        "url": "https://coffeeperfection.ie/product/matcha-organic-green-tea-powder-100g/",
-        "price": "14.50 EUR"
+        "name": "Taiao Pure Ceremonial Grade Matcha 150g",
+        "price": "€110 / 150 g",
+        "url": "https://coffeeperfection.ie/product/taiao-pure-ceremonial-grade-matcha-250g/",
+        "note": "Ceremonial, Uji"
+      },
+      {
+        "name": "Taiao Mint & Liquorice Matcha 250g",
+        "price": "€29 / 250 g",
+        "url": "https://coffeeperfection.ie/product/taiao-mint-liquorice-matcha-250g/",
+        "note": "Latte or flavoured powder"
       }
     ],
     "shopFrom": "coffeeperfection.ie",
@@ -35319,6 +35641,10 @@
       {
         "label": "coffeeperfection.ie/taiao-signature-drinks",
         "url": "https://coffeeperfection.ie/taiao-signature-drinks/"
+      },
+      {
+        "label": "coffeeperfection.ie online shop",
+        "url": "https://coffeeperfection.ie/product/matcha-organic-green-tea-powder-100g/"
       }
     ]
   },
@@ -35327,19 +35653,27 @@
     "matcha": "From its website: “Our matcha is sourced from the lush tea fields of Uji, Japan, and stone-ground from the youngest, shade-grown leaves for a smooth, vibrant, umami-rich cup.” “Taiao is our range of plant-based ceremonial matcha, superfood lattes, and chai — made with natural ingredients and no artificial additives.”",
     "shop": [
       {
-        "name": "Taiao Pure Ceremonial Grade Matcha 150g",
-        "url": "https://coffeeperfection.ie/product/taiao-pure-ceremonial-grade-matcha-250g/",
-        "price": "110.00 EUR"
+        "name": "Matcha Organic Green Tea Powder 100g",
+        "price": "€14.50 / 100 g",
+        "url": "https://coffeeperfection.ie/product/matcha-organic-green-tea-powder-100g/",
+        "note": "organic"
       },
       {
         "name": "Taiao Barista Premium Matcha 1kg",
-        "url": "https://coffeeperfection.ie/product/taiao-barista-premium-matcha-1kg/",
-        "price": "85.00 EUR"
+        "price": "€85 / 1 kg",
+        "url": "https://coffeeperfection.ie/product/taiao-barista-premium-matcha-1kg/"
       },
       {
-        "name": "Matcha Organic Green Tea Powder 100g",
-        "url": "https://coffeeperfection.ie/product/matcha-organic-green-tea-powder-100g/",
-        "price": "14.50 EUR"
+        "name": "Taiao Pure Ceremonial Grade Matcha 150g",
+        "price": "€110 / 150 g",
+        "url": "https://coffeeperfection.ie/product/taiao-pure-ceremonial-grade-matcha-250g/",
+        "note": "Ceremonial, Uji"
+      },
+      {
+        "name": "Taiao Mint & Liquorice Matcha 250g",
+        "price": "€29 / 250 g",
+        "url": "https://coffeeperfection.ie/product/taiao-mint-liquorice-matcha-250g/",
+        "note": "Latte or flavoured powder"
       }
     ],
     "shopFrom": "coffeeperfection.ie",
@@ -35363,6 +35697,10 @@
       {
         "label": "coffeeperfection.ie/taiao-signature-drinks",
         "url": "https://coffeeperfection.ie/taiao-signature-drinks/"
+      },
+      {
+        "label": "coffeeperfection.ie online shop",
+        "url": "https://coffeeperfection.ie/product/matcha-organic-green-tea-powder-100g/"
       }
     ]
   },
@@ -35940,9 +36278,34 @@
     "about": "Cross Roast Experience Store is a coffee shop in Antwerpen. It sells matcha to take home through its own online shop.",
     "shop": [
       {
-        "name": "Songbird &#8211; Groene thee &#8211; Matcha Mango &#8211; 1 kg",
-        "url": "https://www.crossroast.be/product/groene-thee-matcha-mango-1-kg/",
-        "price": "53.40 EUR"
+        "name": "Matcha – China – Kook – Japanese Style – 65 gr",
+        "price": "€11.90 / 65 g",
+        "url": "https://www.crossroast.be/product/matcha-china-kook-japanese-style-65-gr/",
+        "note": "Japan"
+      },
+      {
+        "name": "Matcha – Japan – Beginners matcha – Original – 30 gr",
+        "price": "€25 / 30 g",
+        "url": "https://www.crossroast.be/product/matcha-japan-beginners-matcha-orignal-30-gr/",
+        "note": "Japan"
+      },
+      {
+        "name": "Matcha – Japan – Platinum matcha – Organic – 30 gr",
+        "price": "€39 / 30 g",
+        "url": "https://www.crossroast.be/product/matcha-japan-platinum-matcha-organic-30-gr/",
+        "note": "Japan, organic"
+      },
+      {
+        "name": "Matcha – Japan – Premium matcha – Organic – 30 gr",
+        "price": "€32 / 30 g",
+        "url": "https://www.crossroast.be/product/matcha-japan-premium-matcha-organic-30-gr/",
+        "note": "Japan, organic"
+      },
+      {
+        "name": "Songbird – Groene thee – Matcha Mango – 100 gr",
+        "price": "€7.50 / 100 g",
+        "url": "https://www.crossroast.be/product/groene-thee-matcha-mango-100-gr/",
+        "note": "Latte or flavoured powder"
       }
     ],
     "facts": [
@@ -35961,8 +36324,13 @@
       {
         "label": "crossroast.be home page",
         "url": "https://www.crossroast.be/"
+      },
+      {
+        "label": "crossroast.be online shop",
+        "url": "https://www.crossroast.be/product/matcha-china-kook-japanese-style-65-gr/"
       }
-    ]
+    ],
+    "shopFrom": "crossroast.be"
   },
   "1ffa81fe56": {
     "about": "Crosto is a coffee shop in Pasching. Its website lists 5 matcha or hojicha items, including Strawberry Matcha, Cocos Matcha, Lavendel Matcha.",
@@ -36094,64 +36462,57 @@
     "about": "Cultivate Tea is a tea room in Vancouver. It sells matcha to take home through its own online shop. In its own words: “Rare tea, matcha, and ceramics sourced directly from growers in Japan, China, and Taiwan. Tasting room in Vancouver. Ships across Canada and the US”.",
     "shop": [
       {
-        "name": "Osmanthus Hojicha",
-        "url": "http://www.cultivatetea.com/products/osmanthus-hojicha",
-        "price": "CA$18.00",
-        "note": "6g Taster"
+        "name": "Matcha \"Hana\"",
+        "price": "C$60 / 50 g · C$92 / 100 g · C$176 / 200 g",
+        "url": "http://www.cultivatetea.com/products/matcha-hana-for-matcha-latte"
       },
       {
-        "name": "Ogatama Hojicha",
-        "url": "http://www.cultivatetea.com/products/ogatama-hojicha",
-        "price": "CA$25.00",
-        "note": "10g"
-      },
-      {
-        "name": "Miyazaki Oolong Hojicha",
-        "url": "http://www.cultivatetea.com/products/miyazaki-oolong-hojicha",
-        "price": "CA$30.00",
-        "note": "100g"
-      },
-      {
-        "name": "Seasonal Hojicha \"Shizu 7132\"",
-        "url": "http://www.cultivatetea.com/products/noma-fuji-kaori-copy",
-        "price": "CA$58.00",
-        "note": "60g Bag"
-      },
-      {
-        "name": "Genmaicha Matcha",
-        "url": "http://www.cultivatetea.com/products/genmaicha-matcha",
-        "price": "CA$16.00",
-        "note": "Taster Pack 10g"
+        "name": "Matcha \"Hikari\"",
+        "price": "C$60 / 50 g · C$92 / 100 g · C$176 / 200 g",
+        "url": "http://www.cultivatetea.com/products/matcha-hikari"
       },
       {
         "name": "Matcha \"Yamekaze\"",
-        "url": "http://www.cultivatetea.com/products/matcha-yamekaze",
-        "price": "CA$18.00",
-        "note": "Taster Pack 10g"
+        "price": "C$18 / 10 g · C$68 / 100 g · C$128 / 200 g · C$280 / 500 g",
+        "url": "http://www.cultivatetea.com/products/matcha-yamekaze"
       },
       {
-        "name": "Matcha Velvet 7 \"Seimei\"",
+        "name": "Matcha Velvet 7  \"Kirari\"",
+        "price": "C$48 / 30 g · C$80 / 50 g",
+        "url": "http://www.cultivatetea.com/products/matcha-velvet-7-kirari"
+      },
+      {
+        "name": "Matcha Velvet 7  \"Oku Yutaka\"",
+        "price": "C$52 / 30 g · C$86 / 50 g",
+        "url": "http://www.cultivatetea.com/products/matcha-velvet-7-oku-yutaka"
+      },
+      {
+        "name": "Matcha Velvet 7  \"Ooiwase\"",
+        "price": "C$52 / 30 g · C$86 / 50 g",
+        "url": "http://www.cultivatetea.com/products/matcha-velvet-7-ooiwase"
+      },
+      {
+        "name": "Matcha Velvet 7  \"Saeakari\"",
+        "price": "C$52 / 30 g · C$86 / 50 g",
+        "url": "http://www.cultivatetea.com/products/matcha-velvet-7-saeakari"
+      },
+      {
+        "name": "Matcha Velvet 7  \"Saemidori\"",
+        "price": "C$48 / 30 g · C$80 / 50 g",
+        "url": "http://www.cultivatetea.com/products/shincha-matcha-saemidori",
+        "note": "Saemidori"
+      },
+      {
+        "name": "Matcha Velvet 7  \"Seimei\"",
+        "price": "C$52 / 30 g · C$86 / 50 g",
         "url": "http://www.cultivatetea.com/products/matcha-velvet-7-seimei",
-        "price": "CA$52.00",
-        "note": "30g bag"
+        "note": "Seimei"
       },
       {
-        "name": "Matcha Velvet 7 \"Saeakari\"",
-        "url": "http://www.cultivatetea.com/products/matcha-velvet-7-saeakari",
-        "price": "CA$52.00",
-        "note": "30g bag"
-      },
-      {
-        "name": "Matcha Velvet 7 \"Tsuyu Hikari\"",
+        "name": "Matcha Velvet 7  \"Tsuyu Hikari\"",
+        "price": "C$52 / 30 g · C$86 / 50 g",
         "url": "http://www.cultivatetea.com/products/matcha-velvet-7-tsuyu-hikari",
-        "price": "CA$52.00",
-        "note": "30g bag"
-      },
-      {
-        "name": "Matcha Velvet 7 \"Ooiwase\"",
-        "url": "http://www.cultivatetea.com/products/matcha-velvet-7-ooiwase",
-        "price": "CA$52.00",
-        "note": "30g bag"
+        "note": "Tsuyuhikari"
       }
     ],
     "facts": [
@@ -36170,8 +36531,13 @@
       {
         "label": "cultivatetea.com home page",
         "url": "https://cultivatetea.com/"
+      },
+      {
+        "label": "cultivatetea.com online shop",
+        "url": "http://www.cultivatetea.com/products/matcha-hana-for-matcha-latte"
       }
-    ]
+    ],
+    "shopFrom": "cultivatetea.com"
   },
   "53f189ce9d": {
     "about": "Culture Coffee (Salisbury) is a café in Salisbury. Its website lists 8 matcha or hojicha items, including Green Matcha Latte, Pistachio Matcha Latte, Matcha Rose Latte.",
@@ -37437,63 +37803,70 @@
     ],
     "shop": [
       {
-        "name": "小川珈琲様 製菓用抹茶グレードA 1kg",
-        "url": "https://dmatcha.jp/products/oc-matcha-1kg",
-        "price": "¥30,000"
+        "name": "【JAS有機認証】京都宇治和束産・抹茶ごこう（20g袋/缶）",
+        "price": "¥5,500 / 20 g",
+        "url": "https://dmatcha.jp/products/matcha-3",
+        "note": "Gokou, Uji/Kyoto, organic"
       },
       {
-        "name": "【JAS有機認証】ラテ用・製菓用抹茶《100g・砂糖無し》",
-        "url": "https://dmatcha.jp/products/matcha-latte-wholesale100g",
-        "price": "¥4,000",
-        "note": "100g"
+        "name": "【JAS有機認証】京都宇治和束産・抹茶さみどり（20g袋/缶）",
+        "price": "¥5,500 / 20 g",
+        "url": "https://dmatcha.jp/products/matcha-1",
+        "note": "Samidori, Uji/Kyoto, organic"
       },
       {
-        "name": "【業務用／お得用★製菓・ほうじ茶ラテに】ほうじ茶パウダー（100g）《京都宇治和束茶》",
-        "url": "https://dmatcha.jp/products/houjicha-latte-100g",
-        "price": "¥1,800",
-        "note": "100g"
-      },
-      {
-        "name": "【業務用／お得用★製菓・ほうじ茶ラテに】ほうじ茶パウダー（1kg）《京都宇治和束茶》",
-        "url": "https://dmatcha.jp/products/houjicha-powder-1kg",
-        "price": "¥9,500",
-        "note": "1kg"
-      },
-      {
-        "name": "京都宇治和束産・抹茶「宇治みどり」(20g)",
-        "url": "https://dmatcha.jp/products/matcha-ujimidori",
-        "price": "¥5,500",
-        "note": "20g袋入り"
-      },
-      {
-        "name": "京都宇治和束産・抹茶「宇治ひかり」(20g)",
-        "url": "https://dmatcha.jp/products/matcha-ujihikari",
-        "price": "¥5,500",
-        "note": "20g袋入り"
-      },
-      {
-        "name": "京都宇治和束産・抹茶「てんみょう」(20g)",
-        "url": "https://dmatcha.jp/products/matcha-tenmyo",
-        "price": "¥5,500",
-        "note": "20g袋入り"
-      },
-      {
-        "name": "【業務用／製菓用】ほうじ茶パウダー (1kg)《砂糖無し》《京都宇治和束茶》",
-        "url": "https://dmatcha.jp/products/houjicha-powder-1kg-1",
-        "price": "¥9,500",
-        "note": "1kg"
-      },
-      {
-        "name": "【製菓・ラテ用】ほうじ茶パウダー（100g）《砂糖無し》《京都宇治和束茶》",
-        "url": "https://dmatcha.jp/products/houjicha-powder-100g",
-        "price": "¥1,800",
-        "note": "100g"
+        "name": "【業務用】有機JAS認証・抹茶品種「おくみどり」(100g)《京都宇治和束産》",
+        "price": "¥18,000 / 100 g",
+        "url": "https://dmatcha.jp/products/matcha-2-wholesale",
+        "note": "Okumidori, Uji/Kyoto, organic"
       },
       {
         "name": "【業務用】有機JAS認証・抹茶品種「ごこう」(100g)《京都宇治和束産》",
+        "price": "¥25,000 / 100 g",
         "url": "https://dmatcha.jp/products/matcha-3-wholesale",
-        "price": "¥25,000",
-        "note": "100g（袋入り）"
+        "note": "Gokou, Uji/Kyoto, organic"
+      },
+      {
+        "name": "【業務用】有機JAS認証・抹茶品種「さみどり」(100g)《京都宇治和束産》",
+        "price": "¥25,000 / 100 g",
+        "url": "https://dmatcha.jp/products/matcha-1-wholesale",
+        "note": "Samidori, Uji/Kyoto, organic"
+      },
+      {
+        "name": "京都宇治和束産・抹茶「てんみょう」(20g)",
+        "price": "¥5,500 / 20 g",
+        "url": "https://dmatcha.jp/products/matcha-tenmyo",
+        "note": "Uji/Kyoto"
+      },
+      {
+        "name": "京都宇治和束産・抹茶「宇治ひかり」(20g)",
+        "price": "¥5,500 / 20 g",
+        "url": "https://dmatcha.jp/products/matcha-ujihikari",
+        "note": "Uji/Kyoto"
+      },
+      {
+        "name": "京都宇治和束産・抹茶「宇治みどり」(20g)",
+        "price": "¥5,500 / 20 g",
+        "url": "https://dmatcha.jp/products/matcha-ujimidori",
+        "note": "Ujimidori, Uji/Kyoto"
+      },
+      {
+        "name": "小川珈琲様　製菓用抹茶グレードA 1kg",
+        "price": "¥30,000 / 1 kg",
+        "url": "https://dmatcha.jp/products/oc-matcha-1kg",
+        "note": "Culinary"
+      },
+      {
+        "name": "【JAS有機認証】ラテ用・製菓用抹茶《100g・砂糖無し》",
+        "price": "¥4,000 / 100 g",
+        "url": "https://dmatcha.jp/products/matcha-latte-wholesale100g",
+        "note": "Latte or flavoured powder, Culinary, organic"
+      },
+      {
+        "name": "【業務用／お得用】有機JAS認証・ラテ用製菓用抹茶《1kg・砂糖無し》《京都宇治和束茶》",
+        "price": "¥35,000 / 1 kg",
+        "url": "https://dmatcha.jp/products/matcha-latte-wholesale1kg",
+        "note": "Latte or flavoured powder, Culinary, Uji/Kyoto, organic"
       }
     ],
     "shopFrom": "dmatcha.jp",
@@ -37529,6 +37902,10 @@
       {
         "label": "dmatcha.jp/collections/cakes",
         "url": "https://dmatcha.jp/collections/cakes"
+      },
+      {
+        "label": "dmatcha.jp online shop",
+        "url": "https://dmatcha.jp/products/matcha-3"
       }
     ]
   },
@@ -37555,63 +37932,70 @@
     ],
     "shop": [
       {
-        "name": "小川珈琲様 製菓用抹茶グレードA 1kg",
-        "url": "https://dmatcha.jp/products/oc-matcha-1kg",
-        "price": "¥30,000"
+        "name": "【JAS有機認証】京都宇治和束産・抹茶ごこう（20g袋/缶）",
+        "price": "¥5,500 / 20 g",
+        "url": "https://dmatcha.jp/products/matcha-3",
+        "note": "Gokou, Uji/Kyoto, organic"
       },
       {
-        "name": "【JAS有機認証】ラテ用・製菓用抹茶《100g・砂糖無し》",
-        "url": "https://dmatcha.jp/products/matcha-latte-wholesale100g",
-        "price": "¥4,000",
-        "note": "100g"
+        "name": "【JAS有機認証】京都宇治和束産・抹茶さみどり（20g袋/缶）",
+        "price": "¥5,500 / 20 g",
+        "url": "https://dmatcha.jp/products/matcha-1",
+        "note": "Samidori, Uji/Kyoto, organic"
       },
       {
-        "name": "【業務用／お得用★製菓・ほうじ茶ラテに】ほうじ茶パウダー（100g）《京都宇治和束茶》",
-        "url": "https://dmatcha.jp/products/houjicha-latte-100g",
-        "price": "¥1,800",
-        "note": "100g"
-      },
-      {
-        "name": "【業務用／お得用★製菓・ほうじ茶ラテに】ほうじ茶パウダー（1kg）《京都宇治和束茶》",
-        "url": "https://dmatcha.jp/products/houjicha-powder-1kg",
-        "price": "¥9,500",
-        "note": "1kg"
-      },
-      {
-        "name": "京都宇治和束産・抹茶「宇治みどり」(20g)",
-        "url": "https://dmatcha.jp/products/matcha-ujimidori",
-        "price": "¥5,500",
-        "note": "20g袋入り"
-      },
-      {
-        "name": "京都宇治和束産・抹茶「宇治ひかり」(20g)",
-        "url": "https://dmatcha.jp/products/matcha-ujihikari",
-        "price": "¥5,500",
-        "note": "20g袋入り"
-      },
-      {
-        "name": "京都宇治和束産・抹茶「てんみょう」(20g)",
-        "url": "https://dmatcha.jp/products/matcha-tenmyo",
-        "price": "¥5,500",
-        "note": "20g袋入り"
-      },
-      {
-        "name": "【業務用／製菓用】ほうじ茶パウダー (1kg)《砂糖無し》《京都宇治和束茶》",
-        "url": "https://dmatcha.jp/products/houjicha-powder-1kg-1",
-        "price": "¥9,500",
-        "note": "1kg"
-      },
-      {
-        "name": "【製菓・ラテ用】ほうじ茶パウダー（100g）《砂糖無し》《京都宇治和束茶》",
-        "url": "https://dmatcha.jp/products/houjicha-powder-100g",
-        "price": "¥1,800",
-        "note": "100g"
+        "name": "【業務用】有機JAS認証・抹茶品種「おくみどり」(100g)《京都宇治和束産》",
+        "price": "¥18,000 / 100 g",
+        "url": "https://dmatcha.jp/products/matcha-2-wholesale",
+        "note": "Okumidori, Uji/Kyoto, organic"
       },
       {
         "name": "【業務用】有機JAS認証・抹茶品種「ごこう」(100g)《京都宇治和束産》",
+        "price": "¥25,000 / 100 g",
         "url": "https://dmatcha.jp/products/matcha-3-wholesale",
-        "price": "¥25,000",
-        "note": "100g（袋入り）"
+        "note": "Gokou, Uji/Kyoto, organic"
+      },
+      {
+        "name": "【業務用】有機JAS認証・抹茶品種「さみどり」(100g)《京都宇治和束産》",
+        "price": "¥25,000 / 100 g",
+        "url": "https://dmatcha.jp/products/matcha-1-wholesale",
+        "note": "Samidori, Uji/Kyoto, organic"
+      },
+      {
+        "name": "京都宇治和束産・抹茶「てんみょう」(20g)",
+        "price": "¥5,500 / 20 g",
+        "url": "https://dmatcha.jp/products/matcha-tenmyo",
+        "note": "Uji/Kyoto"
+      },
+      {
+        "name": "京都宇治和束産・抹茶「宇治ひかり」(20g)",
+        "price": "¥5,500 / 20 g",
+        "url": "https://dmatcha.jp/products/matcha-ujihikari",
+        "note": "Uji/Kyoto"
+      },
+      {
+        "name": "京都宇治和束産・抹茶「宇治みどり」(20g)",
+        "price": "¥5,500 / 20 g",
+        "url": "https://dmatcha.jp/products/matcha-ujimidori",
+        "note": "Ujimidori, Uji/Kyoto"
+      },
+      {
+        "name": "小川珈琲様　製菓用抹茶グレードA 1kg",
+        "price": "¥30,000 / 1 kg",
+        "url": "https://dmatcha.jp/products/oc-matcha-1kg",
+        "note": "Culinary"
+      },
+      {
+        "name": "【JAS有機認証】ラテ用・製菓用抹茶《100g・砂糖無し》",
+        "price": "¥4,000 / 100 g",
+        "url": "https://dmatcha.jp/products/matcha-latte-wholesale100g",
+        "note": "Latte or flavoured powder, Culinary, organic"
+      },
+      {
+        "name": "【業務用／お得用】有機JAS認証・ラテ用製菓用抹茶《1kg・砂糖無し》《京都宇治和束茶》",
+        "price": "¥35,000 / 1 kg",
+        "url": "https://dmatcha.jp/products/matcha-latte-wholesale1kg",
+        "note": "Latte or flavoured powder, Culinary, Uji/Kyoto, organic"
       }
     ],
     "shopFrom": "dmatcha.jp",
@@ -37647,6 +38031,10 @@
       {
         "label": "dmatcha.jp/collections/cakes",
         "url": "https://dmatcha.jp/collections/cakes"
+      },
+      {
+        "label": "dmatcha.jp online shop",
+        "url": "https://dmatcha.jp/products/matcha-3"
       }
     ]
   },
@@ -40355,9 +40743,9 @@
     "shop": [
       {
         "name": "Organic Matcha Powder – Ceremonial Grade",
+        "price": "A$30 / 30 g · A$45 / 50 g · A$85 / 100 g",
         "url": "http://flinchcoffeeplay.com.au/products/organic-matcha-powder-ceremonial-grade",
-        "price": "A$30.00",
-        "note": "30g"
+        "note": "Ceremonial, organic"
       }
     ],
     "facts": [
@@ -40380,8 +40768,13 @@
       {
         "label": "flinchcoffeeplay.com.au home page",
         "url": "https://flinchcoffeeplay.com.au/"
+      },
+      {
+        "label": "flinchcoffeeplay.com.au online shop",
+        "url": "http://flinchcoffeeplay.com.au/products/organic-matcha-powder-ceremonial-grade"
       }
-    ]
+    ],
+    "shopFrom": "flinchcoffeeplay.com.au"
   },
   "fsq69864a8": {
     "about": "floe cafe - Matcha & Bingsoo is a café in Fullerton. Its website lists 6 matcha or hojicha items, including Biscoff Matcha Latte, Matcha Cloud, Double Matcha Cloud.",
@@ -40938,9 +41331,8 @@
     "shop": [
       {
         "name": "Le Matcha Fripsquare - série limitée",
-        "url": "http://www.fripsquarecafe.com/products/matcha-en-poudre",
-        "price": "47.50 CHF",
-        "note": "50g = 25 matchas"
+        "price": "47.50 CHF / 50 g · 87.50 CHF / 100 g · 207 CHF / 250 g",
+        "url": "http://www.fripsquarecafe.com/products/matcha-en-poudre"
       }
     ],
     "shopFrom": "fripsquarecafe.com",
@@ -40968,6 +41360,10 @@
       {
         "label": "fripsquarecafe.com home page",
         "url": "https://fripsquarecafe.com/"
+      },
+      {
+        "label": "fripsquarecafe.com online shop",
+        "url": "http://www.fripsquarecafe.com/products/matcha-en-poudre"
       }
     ]
   },
@@ -40977,9 +41373,8 @@
     "shop": [
       {
         "name": "Le Matcha Fripsquare - série limitée",
-        "url": "http://www.fripsquarecafe.com/products/matcha-en-poudre",
-        "price": "47.50 CHF",
-        "note": "50g = 25 matchas"
+        "price": "47.50 CHF / 50 g · 87.50 CHF / 100 g · 207 CHF / 250 g",
+        "url": "http://www.fripsquarecafe.com/products/matcha-en-poudre"
       }
     ],
     "shopFrom": "fripsquarecafe.com",
@@ -41007,6 +41402,10 @@
       {
         "label": "fripsquarecafe.com home page",
         "url": "https://fripsquarecafe.com/"
+      },
+      {
+        "label": "fripsquarecafe.com online shop",
+        "url": "http://www.fripsquarecafe.com/products/matcha-en-poudre"
       }
     ]
   },
@@ -41630,63 +42029,76 @@
     "matcha": "From its website: “原料は北川半兵衛商店の宇治抹茶、宇治ほうじ茶を使用しております。”",
     "shop": [
       {
-        "name": "極上ほうじ茶 25g 缶",
-        "url": "https://gion-kitagwahanbee.com/products/hojicha007-1-1",
-        "price": "¥1,680"
-      },
-      {
-        "name": "抹茶玄米茶 茶葉 100g",
-        "url": "https://gion-kitagwahanbee.com/products/genmai003",
-        "price": "¥1,980",
-        "note": "100g"
-      },
-      {
-        "name": "北川半兵衛商店 抹茶 粉末 パウダー「後昔」缶 / 20g / 40g / 200g / 400g /",
-        "url": "https://gion-kitagwahanbee.com/products/matcha051-1-1",
-        "price": "¥1,037",
-        "note": "20g"
-      },
-      {
-        "name": "北川半兵衛商店 抹茶 粉末 パウダー「祝の白」缶 / 20g / 40g / 200g / 400g",
-        "url": "https://gion-kitagwahanbee.com/products/matcha055-1-1",
-        "price": "¥864",
-        "note": "20g"
-      },
-      {
-        "name": "北川半兵衛商店 抹茶 粉末 パウダー「瑞鳳」缶 / 20g / 40g / 200g / 400g /",
-        "url": "https://gion-kitagwahanbee.com/products/北川半兵衛商店-抹茶-粉末-パウダー-瑞鳳",
-        "price": "¥1,469",
-        "note": "20g"
-      },
-      {
-        "name": "北川半兵衛商店 抹茶 粉末 パウダー「千代昔」缶 / 20g / 40g / 200g / 400g /",
-        "url": "https://gion-kitagwahanbee.com/products/matcha039-1-1",
-        "price": "¥2,138",
-        "note": "20g"
-      },
-      {
-        "name": "北川半兵衛商店 抹茶 粉末 パウダー「初昔」缶 / 20g / 40g / 200g / 400g /",
-        "url": "https://gion-kitagwahanbee.com/products/matcha047-1-1",
-        "price": "¥1,253",
-        "note": "20g"
-      },
-      {
-        "name": "北川半兵衛商店 抹茶 粉末 パウダー「龍雲」缶 / 20g / 40g / 200g / 400g /",
-        "url": "https://gion-kitagwahanbee.com/products/matcha031-1-1",
-        "price": "¥2,376",
-        "note": "20g"
-      },
-      {
-        "name": "北川半兵衛商店 抹茶 粉末 パウダー「青海白」裏千家お好み薄茶 缶 / 20g / 40g / 200g / 400g /",
-        "url": "https://gion-kitagwahanbee.com/products/matcha035-1-1",
-        "price": "¥2,138",
-        "note": "20g"
+        "name": "北川半兵衛商店 抹茶 粉末 パウダー 「八雲」缶 / 20g / 40g / 200g / 400g /",
+        "price": "¥3,240 / 20 g · ¥6,221 / 40 g · ¥30,240 / 200 g · ¥62,208 / 400 g",
+        "url": "https://gion-kitagwahanbee.com/products/matcha019-1-1"
       },
       {
         "name": "北川半兵衛商店 抹茶 粉末 パウダー 「千世木の昔」 缶 / 20g / 40g / 200g / 400g /",
-        "url": "https://gion-kitagwahanbee.com/products/matcha027-1-1",
-        "price": "¥2,722",
-        "note": "20g"
+        "price": "¥2,722 / 20 g · ¥5,184 / 40 g · ¥25,056 / 200 g · ¥50,112 / 400 g",
+        "url": "https://gion-kitagwahanbee.com/products/matcha027-1-1"
+      },
+      {
+        "name": "北川半兵衛商店 抹茶 粉末 パウダー 「千寿昔」 裏千家お好み濃茶 缶 / 20g / 40g / 200g / 400g /",
+        "price": "¥2,722 / 20 g · ¥5,184 / 40 g · ¥25,056 / 200 g · ¥50,112 / 400 g",
+        "url": "https://gion-kitagwahanbee.com/products/matcha023-1-1"
+      },
+      {
+        "name": "北川半兵衛商店 抹茶 粉末 パウダー 「幾代の昔」缶 / 20g / 40g / 200g / 400g /",
+        "price": "¥3,672 / 20 g · ¥5,789 / 40 g · ¥34,560 / 200 g · ¥57,888 / 400 g",
+        "url": "https://gion-kitagwahanbee.com/products/matcha015-1-1"
+      },
+      {
+        "name": "北川半兵衛商店 抹茶 粉末 パウダー 「旭の昔」缶 / 20g / 40g / 200g / 400g /",
+        "price": "¥4,104 / 20 g · ¥7,949 / 40 g · ¥38,880 / 200 g · ¥77,760 / 400 g",
+        "url": "https://gion-kitagwahanbee.com/products/matcha011-1-1"
+      },
+      {
+        "name": "北川半兵衛商店 抹茶 粉末 パウダー「あさひ」缶 / 20g / 40g / 200g / 400g /",
+        "price": "¥5,659 / 20 g · ¥11,232 / 40 g · ¥56,160 / 200 g · ¥112,320 / 400 g",
+        "url": "https://gion-kitagwahanbee.com/products/matcha007-1-1",
+        "note": "Asahi"
+      },
+      {
+        "name": "北川半兵衛商店 抹茶 粉末 パウダー「初昔」缶 / 20g / 40g / 200g / 400g /",
+        "price": "¥1,253 / 20 g · ¥2,246 / 40 g · ¥11,448 / 200 g · ¥22,896 / 400 g",
+        "url": "https://gion-kitagwahanbee.com/products/matcha047-1-1"
+      },
+      {
+        "name": "北川半兵衛商店 抹茶 粉末 パウダー「千代昔」缶 / 20g / 40g / 200g / 400g /",
+        "price": "¥2,138 / 20 g · ¥3,802 / 40 g · ¥18,144 / 200 g · ¥36,288 / 400 g",
+        "url": "https://gion-kitagwahanbee.com/products/matcha039-1-1"
+      },
+      {
+        "name": "北川半兵衛商店 抹茶 粉末 パウダー「後昔」缶 / 20g / 40g / 200g / 400g /",
+        "price": "¥1,037 / 20 g · ¥1,685 / 40 g · ¥8,208 / 200 g · ¥16,416 / 400 g",
+        "url": "https://gion-kitagwahanbee.com/products/matcha051-1-1"
+      },
+      {
+        "name": "北川半兵衛商店 抹茶 粉末 パウダー「瑞鳳」缶 / 20g / 40g / 200g / 400g /",
+        "price": "¥1,469 / 20 g · ¥2,678 / 40 g · ¥13,608 / 200 g · ¥27,216 / 400 g",
+        "url": "https://gion-kitagwahanbee.com/products/北川半兵衛商店-抹茶-粉末-パウダー-瑞鳳"
+      },
+      {
+        "name": "北川半兵衛商店 抹茶 粉末 パウダー「祝の白」缶  / 20g / 40g / 200g / 400g",
+        "price": "¥864 / 20 g · ¥1,296 / 40 g · ¥5,400 / 200 g · ¥10,800 / 400 g",
+        "url": "https://gion-kitagwahanbee.com/products/matcha055-1-1"
+      },
+      {
+        "name": "北川半兵衛商店 抹茶 粉末 パウダー「青海白」裏千家お好み薄茶 缶 / 20g / 40g / 200g / 400g /",
+        "price": "¥2,138 / 20 g · ¥3,802 / 40 g · ¥18,144 / 200 g · ¥36,288 / 400 g",
+        "url": "https://gion-kitagwahanbee.com/products/matcha035-1-1"
+      },
+      {
+        "name": "北川半兵衛商店 抹茶 粉末 パウダー「龍雲」缶 / 20g / 40g / 200g / 400g /",
+        "price": "¥2,376 / 20 g · ¥4,493 / 40 g · ¥21,600 / 200 g · ¥43,200 / 400 g",
+        "url": "https://gion-kitagwahanbee.com/products/matcha031-1-1"
+      },
+      {
+        "name": "宇治抹茶グリーンティー 粉末 / 100g / 240g / 500g /",
+        "price": "¥1,480 / 100 g · ¥3,480 / 240 g · ¥6,980 / 500 g",
+        "url": "https://gion-kitagwahanbee.com/products/green001",
+        "note": "Uji"
       }
     ],
     "facts": [
@@ -41709,8 +42121,13 @@
       {
         "label": "gion-kitagwahanbee.com home page",
         "url": "https://gion-kitagwahanbee.com/"
+      },
+      {
+        "label": "gion-kitagwahanbee.com online shop",
+        "url": "https://gion-kitagwahanbee.com/products/matcha019-1-1"
       }
-    ]
+    ],
+    "shopFrom": "gion-kitagwahanbee.com"
   },
   "a5fe3a6110": {
     "about": "祇をん ひつじカフェ is a coffee shop in 京都市. Its website lists 7 matcha or hojicha items, including 抹茶パフェ, 宇治のほうじ茶をたっぷり使った香り高いアイス, 洗練された高級な抹茶を使用しております.",
@@ -41771,8 +42188,9 @@
     "shop": [
       {
         "name": "Matcha Kagoshima 30g",
+        "price": "€40 / 30 g",
         "url": "https://www.giusmin.it/prodotto/matcha-kagoshima-30g/",
-        "price": "40.00 EUR"
+        "note": "Saemidori, Kagoshima"
       }
     ],
     "facts": [
@@ -41795,8 +42213,13 @@
       {
         "label": "giusmin.it home page",
         "url": "https://www.giusmin.it/"
+      },
+      {
+        "label": "giusmin.it online shop",
+        "url": "https://www.giusmin.it/prodotto/matcha-kagoshima-30g/"
       }
-    ]
+    ],
+    "shopFrom": "giusmin.it"
   },
   "b3ad9bb4d7": {
     "about": "Give & Take Coffee is a coffee shop in Charlottesville. Its website lists 4 matcha or hojicha items, including Fruit Cereal Matcha, Matcha Tea, Matcha Latte. In its own words: “Visit Give & Take for specialty coffee, matcha, and tea at 416 West Main Street, Unit A in Charlottesville. Open every day, 7:30am–4pm”.",
@@ -42712,27 +43135,27 @@
     "shop": [
       {
         "name": "Ceremonial Matcha Tea",
+        "price": "$25 / 28.4 g · $45.99 / 56.7 g · $85 / 113.4 g",
         "url": "http://www.greenhilltea.com/products/ceremonial-matcha-tea",
-        "price": "$25.00",
-        "note": "1 oz. Bag"
+        "note": "Ceremonial"
       },
       {
         "name": "Japanese Matcha Tea",
+        "price": "$12 / 28.4 g · $38 / 113.4 g",
         "url": "http://www.greenhilltea.com/products/japanese-matcha-tea",
-        "price": "$12.00",
-        "note": "1 oz. Bag"
-      },
-      {
-        "name": "Organic Matcha Green Tea Powder",
-        "url": "http://www.greenhilltea.com/products/organic-matcha-green-tea-powder",
-        "price": "$20.00",
-        "note": "4 oz. Bag"
+        "note": "Japan"
       },
       {
         "name": "Organic Japanese Matcha Tea",
+        "price": "$12 / 28.4 g · $38 / 113.4 g",
         "url": "http://www.greenhilltea.com/products/organic-japanese-matcha-tea",
-        "price": "$12.00",
-        "note": "1 oz. Bag"
+        "note": "Japan, organic"
+      },
+      {
+        "name": "Organic Matcha Green Tea Powder",
+        "price": "$20 / 113.4 g · $35 / 226.8 g",
+        "url": "http://www.greenhilltea.com/products/organic-matcha-green-tea-powder",
+        "note": "organic"
       }
     ],
     "shopFrom": "greenhilltea.com",
@@ -42756,6 +43179,10 @@
       {
         "label": "greenhilltea.com home page",
         "url": "https://www.greenhilltea.com/"
+      },
+      {
+        "label": "greenhilltea.com online shop",
+        "url": "http://www.greenhilltea.com/products/ceremonial-matcha-tea"
       }
     ]
   },
@@ -43253,9 +43680,8 @@
     "shop": [
       {
         "name": "Nuditea Matcha",
-        "url": "https://www.gustatory.co/products/nuditea-matcha-subscription",
-        "price": "£22.00",
-        "note": "Ceremonial Grade Matcha (30g)"
+        "price": "£22 / 30 g · £45 / 125 g",
+        "url": "https://www.gustatory.co/products/nuditea-matcha-subscription"
       }
     ],
     "facts": [
@@ -43274,8 +43700,13 @@
       {
         "label": "gustatory.co/products/gift-a-drink",
         "url": "https://www.gustatory.co/products/gift-a-drink"
+      },
+      {
+        "label": "gustatory.co online shop",
+        "url": "https://www.gustatory.co/products/nuditea-matcha-subscription"
       }
-    ]
+    ],
+    "shopFrom": "gustatory.co"
   },
   "268ef8249e": {
     "about": "Habibi House Cafe is a café in Falls Church. Its website lists 7 matcha or hojicha items, including pistachio iced matcha with pistachio cold foam, iced matcha with fig, iced matcha with mango. In its own words: “Family-owned Middle Eastern coffee shop in Bailey's Crossroads, Falls Church. Pistachio and Biscoff cloud lattes, matcha, Turkish coffee, Chai Adeni, manakeesh and knafeh cheesecake. Order online for pickup”.",
@@ -51525,51 +51956,56 @@
     "shop": [
       {
         "name": "Aiya - Ceremonial Grade Matcha",
+        "price": "C$45 / 40 g",
         "url": "http://justmatcha.com/products/aiya-ceremonial-grade-matcha",
-        "price": "CA$45.00",
-        "note": "40g"
-      },
-      {
-        "name": "Hachi Matcha Silver 100g Bag",
-        "url": "http://justmatcha.com/products/hachi-matcha-silver-100g-bag",
-        "price": "CA$175.00"
-      },
-      {
-        "name": "Hachi Matcha Bronze 100g Bag",
-        "url": "http://justmatcha.com/products/hachi-matcha-bronze-100g-bag",
-        "price": "CA$99.00"
-      },
-      {
-        "name": "Hachi Matcha Cooking Grade 100g Bag",
-        "url": "http://justmatcha.com/products/hachi-matcha-cooking-grade-100g-bag",
-        "price": "CA$35.00"
-      },
-      {
-        "name": "Hachi Matcha Olympians - Bronze, Silver & Gold",
-        "url": "http://justmatcha.com/products/hachi-matcha-olympians-bronze-silver-gold",
-        "price": "CA$119.00",
-        "note": "20 gram"
-      },
-      {
-        "name": "Amoda Organic Ceremonial Matcha",
-        "url": "http://justmatcha.com/products/amoda-organic-ceremonial-matcha",
-        "price": "CA$37.00"
-      },
-      {
-        "name": "Aiya Cooking Grade Matcha",
-        "url": "http://justmatcha.com/products/aiya-cooking-grade-matcha",
-        "price": "CA$28.00"
-      },
-      {
-        "name": "Aiya - Organic Ceremonial Matcha",
-        "url": "http://justmatcha.com/products/aiya-organic-ceremonial-matcha",
-        "price": "CA$47.00"
+        "note": "Ceremonial"
       },
       {
         "name": "Hachi Matcha - Bronze",
-        "url": "http://justmatcha.com/products/hachi-matcha-bronze",
-        "price": "CA$26.00",
-        "note": "20 g"
+        "price": "C$26 / 20 g · C$52 / 40 g · C$99 / 100 g",
+        "url": "http://justmatcha.com/products/hachi-matcha-bronze"
+      },
+      {
+        "name": "Hachi Matcha - Gold",
+        "price": "C$57 / 20 g · C$110 / 40 g",
+        "url": "http://justmatcha.com/products/hachi-matcha-gold"
+      },
+      {
+        "name": "Hachi Matcha - Organic",
+        "price": "C$25 / 20 g · C$49 / 40 g",
+        "url": "http://justmatcha.com/products/hachi-matcha-organic",
+        "note": "organic"
+      },
+      {
+        "name": "Hachi Matcha - Platinum",
+        "price": "C$79 / 20 g · C$155 / 40 g",
+        "url": "http://justmatcha.com/products/hachi-matcha-platinum"
+      },
+      {
+        "name": "Hachi Matcha - Silver",
+        "price": "C$40 / 20 g · C$79 / 40 g",
+        "url": "http://justmatcha.com/products/hachi-matcha-silver"
+      },
+      {
+        "name": "Hachi Matcha Bronze 100g Bag",
+        "price": "C$99 / 100 g",
+        "url": "http://justmatcha.com/products/hachi-matcha-bronze-100g-bag"
+      },
+      {
+        "name": "Hachi Matcha Cooking Grade 100g Bag",
+        "price": "C$35 / 100 g",
+        "url": "http://justmatcha.com/products/hachi-matcha-cooking-grade-100g-bag",
+        "note": "Culinary"
+      },
+      {
+        "name": "Hachi Matcha Olympians - Bronze, Silver & Gold",
+        "price": "C$119 / 20 g · C$233 / 40 g",
+        "url": "http://justmatcha.com/products/hachi-matcha-olympians-bronze-silver-gold"
+      },
+      {
+        "name": "Hachi Matcha Silver 100g Bag",
+        "price": "C$175 / 100 g",
+        "url": "http://justmatcha.com/products/hachi-matcha-silver-100g-bag"
       }
     ],
     "facts": [
@@ -51588,16 +52024,21 @@
       {
         "label": "justmatcha.com home page",
         "url": "https://justmatcha.com/"
+      },
+      {
+        "label": "justmatcha.com online shop",
+        "url": "http://justmatcha.com/products/aiya-ceremonial-grade-matcha"
       }
-    ]
+    ],
+    "shopFrom": "justmatcha.com"
   },
   "31e7e58c08": {
     "about": "Kafe King is a coffee shop in Praha. It sells matcha to take home through its own online shop.",
     "shop": [
       {
         "name": "Vintage Teas Matcha 100 g",
-        "url": "https://www.kafeking.cz/produkt/vintage-teas-matcha-100-g/",
-        "price": "350.00 CZK"
+        "price": "350 CZK / 100 g",
+        "url": "https://www.kafeking.cz/produkt/vintage-teas-matcha-100-g/"
       }
     ],
     "shopFrom": "kafeking.cz",
@@ -51621,6 +52062,10 @@
       {
         "label": "kafeking.cz home page",
         "url": "https://www.kafeking.cz/"
+      },
+      {
+        "label": "kafeking.cz online shop",
+        "url": "https://www.kafeking.cz/produkt/vintage-teas-matcha-100-g/"
       }
     ]
   },
@@ -51629,8 +52074,8 @@
     "shop": [
       {
         "name": "Vintage Teas Matcha 100 g",
-        "url": "https://www.kafeking.cz/produkt/vintage-teas-matcha-100-g/",
-        "price": "350.00 CZK"
+        "price": "350 CZK / 100 g",
+        "url": "https://www.kafeking.cz/produkt/vintage-teas-matcha-100-g/"
       }
     ],
     "shopFrom": "kafeking.cz",
@@ -51654,6 +52099,10 @@
       {
         "label": "kafeking.cz home page",
         "url": "https://www.kafeking.cz/"
+      },
+      {
+        "label": "kafeking.cz online shop",
+        "url": "https://www.kafeking.cz/produkt/vintage-teas-matcha-100-g/"
       }
     ]
   },
@@ -51662,13 +52111,14 @@
     "shop": [
       {
         "name": "Japan matcha Hotaru pulver (100g)",
+        "price": "1,025 NOK / 100 g",
         "url": "https://www.kaffehusetas.no/produkt/japan-matcha-hotaru-pulver-100g/",
-        "price": "1025.00 NOK"
+        "note": "Japan"
       },
       {
         "name": "Matcha Hotaru Pulver 30g",
-        "url": "https://www.kaffehusetas.no/produkt/matcha-hotaru-pulver-30g/",
-        "price": "599.00 NOK"
+        "price": "599 NOK / 30 g",
+        "url": "https://www.kaffehusetas.no/produkt/matcha-hotaru-pulver-30g/"
       }
     ],
     "facts": [
@@ -51687,21 +52137,28 @@
       {
         "label": "kaffehusetas.no home page",
         "url": "https://www.kaffehusetas.no/"
+      },
+      {
+        "label": "kaffehusetas.no online shop",
+        "url": "https://www.kaffehusetas.no/produkt/japan-matcha-hotaru-pulver-100g/"
       }
-    ]
+    ],
+    "shopFrom": "kaffehusetas.no"
   },
   "4b0696e391": {
     "about": "Kaffeporten is a coffee shop in København. It sells matcha to take home through its own online shop. In its own words: “Matcha the. Japansk pulver the med den smukke grønne farve og de mange egenskaber. Drik den som the eller lav en skøn latte”.",
     "shop": [
       {
-        "name": "KAFFEPORTENS matcha sæt &#8211; 50g økologisk matcha fra Uji med tilbehør",
+        "name": "KAFFEPORTENS matcha sæt – 50g økologisk matcha fra Uji med tilbehør",
+        "price": "599 DKK / 50 g",
         "url": "https://kaffeporten.dk/vare/kaffeportens-matcha-saet-50g-oekologisk-matcha-fra-uji-med-tilbehoer/",
-        "price": "599.00 DKK"
+        "note": "Uji"
       },
       {
         "name": "Kaffeportens økologiske matcha 20g",
+        "price": "129 DKK / 20 g",
         "url": "https://kaffeporten.dk/vare/kaffeportens-oekologiske-matcha-20g/",
-        "price": "129.00 DKK"
+        "note": "Ceremonial"
       }
     ],
     "facts": [
@@ -51720,8 +52177,13 @@
       {
         "label": "kaffeporten.dk/vare-kategori/matcha-te",
         "url": "https://kaffeporten.dk/vare-kategori/matcha-te/"
+      },
+      {
+        "label": "kaffeporten.dk online shop",
+        "url": "https://kaffeporten.dk/vare/kaffeportens-matcha-saet-50g-oekologisk-matcha-fra-uji-med-tilbehoer/"
       }
-    ]
+    ],
+    "shopFrom": "kaffeporten.dk"
   },
   "b799ddf924": {
     "about": "Kage - Specialty Tea Bar is a tea room in Bruxelles. In its own words: “High quality Japanese and Chinese matcha & specialty teas. Shop online with fast delivery in Belgium or visit our tea shops in Brussels”.",
@@ -53186,18 +53648,20 @@
     "shop": [
       {
         "name": "Matcha Cocina ECO · Japón · 100 g",
-        "url": "https://kfeshop.es/tienda/matcha-cocina-eco-japon/",
-        "price": "17.95 EUR"
-      },
-      {
-        "name": "Matcha Japón Premium ECO · Kagoshima · 50 g",
-        "url": "https://kfeshop.es/tienda/matcha-japones-premium-eco-kagoshima/",
-        "price": "29.95 EUR"
+        "price": "€17.95 / 100 g",
+        "url": "https://kfeshop.es/tienda/matcha-cocina-eco-japon/"
       },
       {
         "name": "Matcha Japón ECO · Kagoshima · 50 g",
+        "price": "€24.95 / 50 g",
         "url": "https://kfeshop.es/tienda/matcha-japones-eco-kagoshima/",
-        "price": "24.95 EUR"
+        "note": "Kagoshima"
+      },
+      {
+        "name": "Matcha Japón Premium ECO · Kagoshima · 50 g",
+        "price": "€29.95 / 50 g",
+        "url": "https://kfeshop.es/tienda/matcha-japones-premium-eco-kagoshima/",
+        "note": "Kagoshima"
       }
     ],
     "facts": [
@@ -53214,14 +53678,11 @@
     ],
     "sources": [
       {
-        "label": "kfeshop.es/matcha",
-        "url": "https://kfeshop.es/matcha/"
-      },
-      {
-        "label": "kfeshop.es/sobre-nosotros",
-        "url": "https://kfeshop.es/sobre-nosotros/"
+        "label": "kfeshop.es online shop",
+        "url": "https://kfeshop.es/tienda/matcha-cocina-eco-japon/"
       }
-    ]
+    ],
+    "shopFrom": "kfeshop.es"
   },
   "e51b297329": {
     "about": "Kiji is a tea room in Paris. It sells matcha to take home through its own online shop. In its own words: “Découvrez les matcha japonais d'exception sur Kiji, la boutique en ligne spécialisée en France. Qualité supérieure et variété de choix garanties, pour une expérience de thé et matcha unique et authentique”.",
@@ -56142,63 +56603,100 @@
     "matcha": "From its website: “Free Matcha Workshops Once a month, we offer a free matcha experience for foreign and domestic customers alike at our store in Uji, Kyoto, Japan.”",
     "shop": [
       {
-        "name": "Organic Hojicha Powder (Best Before:2027.02.02)",
-        "url": "https://kyotoyamasan-onlinestore.com/products/organic-hojicha-powder-best-before-2027-02-02",
-        "price": "$13.99",
-        "note": "100g(3.5oz)"
-      },
-      {
-        "name": "Dorayaki (Matcha Flavor) 184g(6.49oz)",
-        "url": "https://kyotoyamasan-onlinestore.com/products/dorayaki-matcha-flavor-184g-6-49oz",
-        "price": "$18.28"
-      },
-      {
-        "name": "Organic Hojicha Powder (Best Before:2027.04.30)",
-        "url": "https://kyotoyamasan-onlinestore.com/products/organic-hojicha-powder-copy",
-        "price": "$16.40",
-        "note": "80g(2.8oz)"
-      },
-      {
-        "name": "Organic Matcha HAYATE",
-        "url": "https://kyotoyamasan-onlinestore.com/products/organic-matcha-hayate",
-        "price": "$32.00",
-        "note": "100g(3.5oz)"
-      },
-      {
-        "name": "Ceremonial Stone-Ground Matcha TAMAKAZURA",
-        "url": "https://kyotoyamasan-onlinestore.com/products/ceremonial-stone-ground-matcha-tamakazura",
-        "price": "$20.99",
-        "note": "30g"
+        "name": "Authentic Japanese Tea Ceremonial Grade Uji Matcha ASAGAO 50g(1.76oz)",
+        "price": "$28 / 50 g",
+        "url": "https://kyotoyamasan-onlinestore.com/products/ceremonial-grade-uji-matcha-asagao-50g-1-76oz",
+        "note": "Ceremonial, Uji"
       },
       {
         "name": "Ceremonial Stone-Ground Matcha FUJIBAKAMA",
+        "price": "$18.99 / 30 g · $125 / 500 g · $210 / 1 kg",
         "url": "https://kyotoyamasan-onlinestore.com/products/ceremonial-stone-ground-matcha-fujibakama",
-        "price": "$18.99",
-        "note": "30g"
+        "note": "Ceremonial"
       },
       {
-        "name": "Uji Ceremonial Matcha – Premium Collection",
-        "url": "https://kyotoyamasan-onlinestore.com/products/kyoto-ceremonial-matcha-premium-collection",
-        "price": "$210.00",
-        "note": "SUIREI / 500g"
+        "name": "Ceremonial Stone-Ground Matcha TAMAKAZURA",
+        "price": "$20.99 / 30 g · $165 / 500 g · $230 / 1 kg",
+        "url": "https://kyotoyamasan-onlinestore.com/products/ceremonial-stone-ground-matcha-tamakazura",
+        "note": "Ceremonial"
       },
       {
-        "name": "Organic Ceremonial Grade Matcha Mai",
-        "url": "https://kyotoyamasan-onlinestore.com/products/organic-ceremonial-grade-matcha-mai",
-        "price": "$29.00",
-        "note": "30g"
+        "name": "First-Harvest Japanese Ceremonial Matcha SUMA",
+        "price": "$20 / 30 g · $248 / 500 g · $397 / 1 kg",
+        "url": "https://kyotoyamasan-onlinestore.com/products/ceremonial-grade-matcha-suma-30g",
+        "note": "Ceremonial, Japan, First harvest"
+      },
+      {
+        "name": "Japan Organic Matcha HOMARE High Grade Green Tea Powder",
+        "price": "$65 / 30 g · $95 / 100 g · $750 / 1 kg",
+        "url": "https://kyotoyamasan-onlinestore.com/products/japan-organic-matcha-homare-high-grade-green-tea-powder",
+        "note": "Japan, organic"
+      },
+      {
+        "name": "Japanese Culinary Matcha KAGARIBI",
+        "price": "$80 / 500 g · $130 / 1 kg",
+        "url": "https://kyotoyamasan-onlinestore.com/products/japanese-culinary-matcha-kagaribi-100g",
+        "note": "Culinary, Japan"
       },
       {
         "name": "Japanese Uji Matcha",
+        "price": "$28 / 50 g · $36 / 100 g · $45 / 200 g",
         "url": "https://kyotoyamasan-onlinestore.com/products/japanese-uji-matcha",
-        "price": "$28.00",
-        "note": "Ceremonial Grade ASAGAO 50g"
+        "note": "Uji"
       },
       {
-        "name": "Premium Uji Hojicha Latte Powder",
-        "url": "https://kyotoyamasan-onlinestore.com/products/premium-uji-hojicha-latte-powder-100g",
-        "price": "$25.99",
-        "note": "100g"
+        "name": "Organic Ceremonial Grade Matcha BI",
+        "price": "$32 / 30 g · $55 / 100 g · $198 / 500 g · $360 / 1 kg",
+        "url": "https://kyotoyamasan-onlinestore.com/products/organic-ceremonial-grade-matcha-bi",
+        "note": "Ceremonial, organic"
+      },
+      {
+        "name": "Organic Ceremonial Grade Matcha Mai",
+        "price": "$29 / 30 g",
+        "url": "https://kyotoyamasan-onlinestore.com/products/organic-ceremonial-grade-matcha-mai",
+        "note": "Ceremonial, organic"
+      },
+      {
+        "name": "Organic Kukicha Tea with Matcha (Loose Leaf) 100g(3.5oz)",
+        "price": "$19.80 / 100 g",
+        "url": "https://kyotoyamasan-onlinestore.com/products/organic-kukicha-tea-with-matcha-loose-leaf-100g-3-5oz",
+        "note": "organic"
+      },
+      {
+        "name": "Organic Matcha HAYATE",
+        "price": "$32 / 100 g · $150 / 500 g",
+        "url": "https://kyotoyamasan-onlinestore.com/products/organic-matcha-hayate",
+        "note": "organic"
+      },
+      {
+        "name": "Uji Ceremonial Matcha – Premium Collection",
+        "price": "$210 / 500 g · $395 / 1 kg",
+        "url": "https://kyotoyamasan-onlinestore.com/products/kyoto-ceremonial-matcha-premium-collection",
+        "note": "Ceremonial, Uji"
+      },
+      {
+        "name": "Uji Matcha MATSUKAZE",
+        "price": "$36 / 100 g · $150 / 500 g · $270 / 1 kg",
+        "url": "https://kyotoyamasan-onlinestore.com/products/uji-matcha-matsukaze-100g",
+        "note": "Uji"
+      },
+      {
+        "name": "Uji Matcha USUGUMO",
+        "price": "$40 / 200 g · $160 / 1 kg",
+        "url": "https://kyotoyamasan-onlinestore.com/products/uji-matcha-usugumo-200g",
+        "note": "Uji"
+      },
+      {
+        "name": "Dorayaki (Matcha Flavor) 184g(6.49oz)",
+        "price": "$18.28 / 184 g",
+        "url": "https://kyotoyamasan-onlinestore.com/products/dorayaki-matcha-flavor-184g-6-49oz",
+        "note": "Latte or flavoured powder"
+      },
+      {
+        "name": "Premium Uji Matcha Latte Powder",
+        "price": "$25.99 / 100 g · $230 / 1 kg",
+        "url": "https://kyotoyamasan-onlinestore.com/products/matcha-latte-100g",
+        "note": "Latte or flavoured powder, Uji"
       }
     ],
     "facts": [
@@ -56221,8 +56719,13 @@
       {
         "label": "kyotoyamasan-onlinestore.com home page",
         "url": "https://kyotoyamasan-onlinestore.com/"
+      },
+      {
+        "label": "kyotoyamasan-onlinestore.com online shop",
+        "url": "https://kyotoyamasan-onlinestore.com/products/ceremonial-grade-uji-matcha-asagao-50g-1-76oz"
       }
-    ]
+    ],
+    "shopFrom": "kyotoyamasan-onlinestore.com"
   },
   "f01e246042": {
     "about": "Kyto Coffee & Roastery | Kywa Matcha B2b is a café in Düsseldorf. It sells matcha to take home through its own online shop. In its own words: “Dein Lieblingsmatcha im Abo: alle 4 Wochen frisch geliefert und bei jeder Lieferung 15 % sparen. Bequem im Kundenkonto verwalten”.",
@@ -60316,64 +60819,76 @@
     "matcha": "From its website: “Our organic matcha comes from Kagoshima, Japan's leading region for premium organic tea.” “Explore our organic Japanese matcha alongside celebrated teas from Marukyu Koyamaen and Hoshino Seichaen—thoughtfully curated in Los Angeles.”",
     "shop": [
       {
-        "name": "Marukyu Koyamaen Low Caffeine Matcha",
-        "url": "https://lunamatcha.com/products/marukyu-koyamaen-low-caffeine-matcha",
-        "price": "$40.00",
-        "note": "20g Tin"
-      },
-      {
-        "name": "Hojicha Powder A 100g",
-        "url": "https://lunamatcha.com/products/marukyu-koyamaen-hojicha-powder-a-100g",
-        "price": "$39.00",
-        "note": "100g Bag"
-      },
-      {
-        "name": "Hojicha Powder B 100g",
-        "url": "https://lunamatcha.com/products/marukyu-koyamaen-hojicha-powder-b-100g",
-        "price": "$37.00",
-        "note": "100g Bag"
-      },
-      {
-        "name": "Yame no Hana Matcha",
-        "url": "https://lunamatcha.com/products/hoshino-seichaen-yame-no-hana-matcha",
-        "price": "$44.99",
-        "note": "20g Bag"
-      },
-      {
         "name": "Hoshi no Tsuyu Matcha",
-        "url": "https://lunamatcha.com/products/hoshino-seichaen-hoshi-no-tsuyu-matcha",
-        "price": "$54.00",
-        "note": "20g Tin"
+        "price": "$54 / 20 g",
+        "url": "https://lunamatcha.com/products/hoshino-seichaen-hoshi-no-tsuyu-matcha"
       },
       {
         "name": "Ike no Shiro Matcha",
-        "url": "https://lunamatcha.com/products/hoshino-seichaen-ike-no-shiro-matcha",
-        "price": "$59.00",
-        "note": "20g Tin"
+        "price": "$59 / 20 g",
+        "url": "https://lunamatcha.com/products/hoshino-seichaen-ike-no-shiro-matcha"
       },
       {
-        "name": "Marukyu Koyamaen Matcha Towa - Baking & Culinary Series",
-        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-towa-baking-culinary-series",
-        "price": "$15.99",
-        "note": "100g Bag"
+        "name": "Marukyu Koyamaen Matcha Aoarashi",
+        "price": "$39.99 / 40 g · $79 / 100 g",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-aoarashi-100g-bag-luna-matcha"
       },
       {
-        "name": "Marukyu Koyamaen Matcha Suisen - Baking & Culinary Series",
-        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-suisen-baking-culinary-series",
-        "price": "$19.99",
-        "note": "100g Bag"
+        "name": "Marukyu Koyamaen Matcha Isuzu",
+        "price": "$48 / 40 g · $95 / 100 g",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-isuzu-100g-bag-luna-matcha"
       },
       {
-        "name": "Marukyu Koyamaen Matcha Rindo - Latte & Culinary Series",
-        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-rindo-latte-culinary-series",
-        "price": "$35.00",
-        "note": "100g Bag"
+        "name": "Marukyu Koyamaen Matcha Wako",
+        "price": "$38 / 20 g · $67 / 40 g · $145 / 100 g",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-wako-40g-can-luna-matcha"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Yugen",
+        "price": "$29.99 / 20 g · $49 / 40 g · $105 / 100 g",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-yugen-luna-matcha"
+      },
+      {
+        "name": "Premium Daily (雅) – Organic Ceremonial Matcha",
+        "price": "$45 / 30 g · $99 / 100 g",
+        "url": "https://lunamatcha.com/products/luna-matcha-premium-daily-matcha-雅",
+        "note": "Ceremonial, organic"
+      },
+      {
+        "name": "UMAMI BURST ( 旨 ) - Organic Ceremonial Matcha",
+        "price": "$49 / 30 g · $109 / 100 g · $420 / 1 kg",
+        "url": "https://lunamatcha.com/products/matcha-umami-burst",
+        "note": "Ceremonial, organic"
+      },
+      {
+        "name": "Yame no Hana Matcha",
+        "price": "$44.99 / 20 g",
+        "url": "https://lunamatcha.com/products/hoshino-seichaen-yame-no-hana-matcha",
+        "note": "Yame"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Byakuren - Latte & Culinary Series",
+        "price": "$35.99 / 100 g · $260 / 1 kg",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-byakuren",
+        "note": "Latte or flavoured powder, Culinary"
       },
       {
         "name": "Marukyu Koyamaen Matcha Midorigi - Latte & Culinary Series",
+        "price": "$44 / 100 g · $310 / 1 kg",
         "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-midorigi-latte-culinary-series",
-        "price": "$44.00",
-        "note": "100g Bag"
+        "note": "Latte or flavoured powder, Culinary"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Rindo - Latte & Culinary Series",
+        "price": "$35 / 100 g · $230 / 1 kg",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-rindo-latte-culinary-series",
+        "note": "Latte or flavoured powder, Culinary"
+      },
+      {
+        "name": "Symphony (和) – Organic Matcha for Lattes",
+        "price": "$39 / 30 g · $89 / 100 g · $260 / 1 kg",
+        "url": "https://lunamatcha.com/products/matcha-ultimate-symphony",
+        "note": "Latte or flavoured powder, Latte, organic"
       }
     ],
     "facts": [
@@ -60396,8 +60911,13 @@
       {
         "label": "lunamatcha.com home page",
         "url": "https://lunamatcha.com/"
+      },
+      {
+        "label": "lunamatcha.com online shop",
+        "url": "https://lunamatcha.com/products/hoshino-seichaen-hoshi-no-tsuyu-matcha"
       }
-    ]
+    ],
+    "shopFrom": "lunamatcha.com"
   },
   "48c0338918": {
     "about": "Lunch Club is a café in Sandefjord. Its website lists 5 matcha or hojicha items, including MATCHA PISTACHIO LATTE, MATCHA VANILLA LATTE, MATCHA LATTE.",
@@ -61503,13 +62023,15 @@
     "shop": [
       {
         "name": "100% Certified Organic Japanese Matcha Powder 30g Tin (Premium Grade)",
+        "price": "A$29.95 / 30 g",
         "url": "https://www.madhatterteashop.com.au/product/organic-japanese-matcha-powder-30g-tin-premium-grade/",
-        "price": "29.95 AUD"
+        "note": "Ceremonial, Japan, organic"
       },
       {
         "name": "Japanese Matcha High Grade Powder Grade A 30g Tin",
+        "price": "A$21.95 / 30 g",
         "url": "https://www.madhatterteashop.com.au/product/japanese-matcha-powder-grade-a-30g-tin/",
-        "price": "21.95 AUD"
+        "note": "Japan"
       }
     ],
     "facts": [
@@ -61526,10 +62048,11 @@
     ],
     "sources": [
       {
-        "label": "madhatterteashop.com.au home page",
-        "url": "https://www.madhatterteashop.com.au/"
+        "label": "madhatterteashop.com.au online shop",
+        "url": "https://www.madhatterteashop.com.au/product/organic-japanese-matcha-powder-30g-tin-premium-grade/"
       }
-    ]
+    ],
+    "shopFrom": "madhatterteashop.com.au"
   },
   "fsq6a74d6a": {
     "about": "Madi's Matcha is a café in Wyckoff.",
@@ -62016,9 +62539,9 @@
     "shop": [
       {
         "name": "Makers Ceremonial Grade Matcha",
+        "price": "A$39.99 / 30 g · A$54.99 / 50 g · A$94.99 / 100 g · A$380 / 500 g",
         "url": "http://makersdaily.com.au/products/makers-ceremonial-grade-matcha",
-        "price": "A$39.99",
-        "note": "30g"
+        "note": "Ceremonial"
       }
     ],
     "facts": [
@@ -62041,8 +62564,13 @@
       {
         "label": "makersdaily.com.au/collections/products",
         "url": "https://makersdaily.com.au/collections/products"
+      },
+      {
+        "label": "makersdaily.com.au online shop",
+        "url": "http://makersdaily.com.au/products/makers-ceremonial-grade-matcha"
       }
-    ]
+    ],
+    "shopFrom": "makersdaily.com.au"
   },
   "5b533a696a": {
     "about": "Małe Fusy // Piątkowo is a coffee shop in Poznań. Its website lists 5 matcha or hojicha items, including Matcha latte, Matcha Iced Latte, Matcha Coco Mango.",
@@ -62230,8 +62758,47 @@
       {
         "label": "mandragoracafeyte.es home page",
         "url": "https://www.mandragoracafeyte.es/"
+      },
+      {
+        "label": "mandragoracafeyte.es online shop",
+        "url": "https://www.mandragoracafeyte.es/te-matcha-por-unidad/matcha-con-colageno-y-magnesio-lata-300-gr-matchaco/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "MATCHA CON COLÁGENO Y MAGNESIO lata 300 gr. MATCHA&CO",
+        "price": "€28.95 / 300 g",
+        "url": "https://www.mandragoracafeyte.es/te-matcha-por-unidad/matcha-con-colageno-y-magnesio-lata-300-gr-matchaco/"
+      },
+      {
+        "name": "MATCHA CON COLÁGENO Y MAGNESIO lata 312 gr. (VAINILLA) MATCHA&CO",
+        "price": "€28.95 / 312 g",
+        "url": "https://www.mandragoracafeyte.es/te-matcha-por-unidad/matcha-con-colageno-y-magnesio-lata-312-gr-vainilla-matchaco/"
+      },
+      {
+        "name": "Té Verde MATCHA JAPÓN PREMIUM lata 30 gr. MATCHA&CO",
+        "price": "€14.95 / 30 g",
+        "url": "https://www.mandragoracafeyte.es/te-matcha-por-unidad/te-verde-matcha-japon-premium-lata-30-gr-matchaco/"
+      },
+      {
+        "name": "Té Verde MATCHA JAPÓN PREMIUM lata 80 gr. MATCHA&CO",
+        "price": "€32.95 / 80 g",
+        "url": "https://www.mandragoracafeyte.es/te-matcha-por-unidad/te-verde-matcha-japon-premium-lata-80-gr-matchaco/"
+      },
+      {
+        "name": "Té Verde MATCHA JAPÓN VAINILLA lata 30 gr. MATCHA&CO",
+        "price": "€9.96 / 30 g",
+        "url": "https://www.mandragoracafeyte.es/te-matcha-por-unidad/te-verde-matcha-japon-vainilla-lata-30-gr-matchaco/",
+        "note": "Uji"
+      },
+      {
+        "name": "Té Verde MATCHA JAPÓN VAINILLA lata 80 gr. MATCHA&CO",
+        "price": "€17.95 / 80 g",
+        "url": "https://www.mandragoracafeyte.es/te-matcha-por-unidad/te-verde-matcha-japon-vainilla-lata-80-gr-matchaco/",
+        "note": "Uji"
+      }
+    ],
+    "shopFrom": "mandragoracafeyte.es"
   },
   "84cf1dc940": {
     "about": "串焼き 満天　六角編 is a Japanese restaurant in 京都市. Its website lists 4 matcha or hojicha items, including まろやかな泡と深みのある抹茶の風味, 抹茶カルーアミルク, 抹茶モンブラン.",
@@ -62352,8 +62919,9 @@
     "shop": [
       {
         "name": "MARGO'S CEREMONIAL MATCHA 30g",
-        "url": "http://margosamsterdam.com/products/margos-ceremonial-matcha-30g",
-        "price": "€35.00"
+        "price": "€35 / 30 g",
+        "url": "https://www.margosamsterdam.com/products/margos-ceremonial-matcha-30g",
+        "note": "Ceremonial, Uji, First harvest"
       }
     ],
     "shopFrom": "margosamsterdam.com",
@@ -62381,6 +62949,10 @@
       {
         "label": "margosamsterdam.com home page",
         "url": "https://margosamsterdam.com/"
+      },
+      {
+        "label": "margosamsterdam.com online shop",
+        "url": "https://www.margosamsterdam.com/products/margos-ceremonial-matcha-30g"
       }
     ]
   },
@@ -62390,8 +62962,9 @@
     "shop": [
       {
         "name": "MARGO'S CEREMONIAL MATCHA 30g",
-        "url": "http://margosamsterdam.com/products/margos-ceremonial-matcha-30g",
-        "price": "€35.00"
+        "price": "€35 / 30 g",
+        "url": "https://www.margosamsterdam.com/products/margos-ceremonial-matcha-30g",
+        "note": "Ceremonial, Uji, First harvest"
       }
     ],
     "shopFrom": "margosamsterdam.com",
@@ -62419,6 +62992,10 @@
       {
         "label": "margosamsterdam.com home page",
         "url": "https://margosamsterdam.com/"
+      },
+      {
+        "label": "margosamsterdam.com online shop",
+        "url": "https://www.margosamsterdam.com/products/margos-ceremonial-matcha-30g"
       }
     ]
   },
@@ -63259,62 +63836,133 @@
     "matcha": "From its website: “Exklusive Herkunft: Unser Matcha stammt aus der japanischen Präfektur Miyazaki – so garantieren wir höchste Qualität und Authentizität” “Frisch & aromatisch: Unser Matcha wird in speziellen Aromaschutzdosen in Japan verpackt, sodass du das volle, unverfälschte Geschmackserlebnis und alle Nährstoffe genießen kannst”",
     "shop": [
       {
-        "name": "HOJICHA PULVER",
-        "url": "http://www.matcha-magic.de/products/hojicha-pulver",
-        "price": "€9.90",
-        "note": "30g / 1 x 30g"
+        "name": "CEREMONIAL PREMIUM QUALITY - MATCHA HORIZON",
+        "price": "€34.90 / 30 g",
+        "url": "http://www.matcha-magic.de/products/matcha-horizon",
+        "note": "Ceremonial"
       },
       {
-        "name": "HOJICHA CAPS (Nespresso®-compatible)",
-        "url": "http://www.matcha-magic.de/products/hojicha-caps-nespresso-kompatibel-1",
-        "price": "€8.90",
-        "note": "10 x 1,5g"
-      },
-      {
-        "name": "CEREMONIAL QUALITY - MATCHA SAMURAI (SP) - BULK 1 KG",
-        "url": "http://www.matcha-magic.de/products/copy-of-matcha-sp-premium-quality-bulk-1kg",
-        "price": "€249.00"
-      },
-      {
-        "name": "PREMIUM CULINARY QUALITY - MATCHA ZEN - SAMPLE",
-        "url": "http://www.matcha-magic.de/products/premium-culinary-quality-matcha-zen-sample",
-        "price": "€19.90",
-        "note": "100g"
-      },
-      {
-        "name": "CULINARY QUALITY - MATCHA X - SAMPLE",
-        "url": "http://www.matcha-magic.de/products/culinary-quality-matcha-x-sample",
-        "price": "€14.90",
-        "note": "100g"
+        "name": "CEREMONIAL PREMIUM QUALITY - MATCHA HORIZON (VIN) - BULK 1 KG",
+        "price": "€365 / 1 kg",
+        "url": "http://www.matcha-magic.de/products/copy-of-matcha-vin-premium-ceremonial-bulk-1kg",
+        "note": "Ceremonial"
       },
       {
         "name": "CEREMONIAL PREMIUM QUALITY - MATCHA HORIZON - SAMPLE",
+        "price": "€34.90 / 30 g",
         "url": "http://www.matcha-magic.de/products/ceremonial-premium-quality-matcha-horizon-sample",
-        "price": "€34.90",
-        "note": "30g"
+        "note": "Ceremonial"
       },
       {
-        "name": "CEREMONIAL QUALITY - MATCHA TENNO - SAMPLE",
-        "url": "http://www.matcha-magic.de/products/ceremonial-quality-matcha-tenno-sample",
-        "price": "€27.90",
-        "note": "30g"
+        "name": "CEREMONIAL QUALITY - MATCHA SAMURAI",
+        "price": "€22.90 / 30 g · €54.90 / 80 g",
+        "url": "http://www.matcha-magic.de/products/matcha-samurai",
+        "note": "Ceremonial"
+      },
+      {
+        "name": "CEREMONIAL QUALITY - MATCHA SAMURAI (SP) - BULK 1 KG",
+        "price": "€249 / 1 kg",
+        "url": "http://www.matcha-magic.de/products/copy-of-matcha-sp-premium-quality-bulk-1kg",
+        "note": "Ceremonial"
       },
       {
         "name": "CEREMONIAL QUALITY - MATCHA SAMURAI - SAMPLE",
+        "price": "€22.90 / 30 g",
         "url": "http://www.matcha-magic.de/products/premium-quality-matcha-samurai-sample",
-        "price": "€22.90",
-        "note": "30g"
+        "note": "Ceremonial"
+      },
+      {
+        "name": "CEREMONIAL QUALITY - MATCHA TENNO",
+        "price": "€27.90 / 30 g · €66.90 / 80 g",
+        "url": "http://www.matcha-magic.de/products/matcha-tenno",
+        "note": "Ceremonial"
+      },
+      {
+        "name": "CEREMONIAL QUALITY - MATCHA TENNO (CER) - BULK 1 KG",
+        "price": "€299 / 1 kg",
+        "url": "http://www.matcha-magic.de/products/copy-of-matcha-uji-ceremonial-quality-bulk-1kg",
+        "note": "Ceremonial"
+      },
+      {
+        "name": "CEREMONIAL QUALITY - MATCHA TENNO - SAMPLE",
+        "price": "€27.90 / 30 g",
+        "url": "http://www.matcha-magic.de/products/ceremonial-quality-matcha-tenno-sample",
+        "note": "Ceremonial"
+      },
+      {
+        "name": "COLD BREW TEA (TENCHA + MATCHA)",
+        "price": "€14.90 / 80 g",
+        "url": "http://www.matcha-magic.de/products/cold-brew-tea-tencha-matcha"
+      },
+      {
+        "name": "CULINARY QUALITY - MATCHA X - SAMPLE",
+        "price": "€14.90 / 100 g",
+        "url": "http://www.matcha-magic.de/products/culinary-quality-matcha-x-sample",
+        "note": "Culinary"
+      },
+      {
+        "name": "MATCHA GOURMET",
+        "price": "€19.90 / 30 g · €47.90 / 80 g",
+        "url": "http://www.matcha-magic.de/products/gourmet"
+      },
+      {
+        "name": "MATCHA HORIZON",
+        "price": "€34.90 / 30 g",
+        "url": "http://www.matcha-magic.de/products/horizon"
+      },
+      {
+        "name": "MATCHA SAMURAI",
+        "price": "€22.90 / 30 g · €54.90 / 80 g",
+        "url": "http://www.matcha-magic.de/products/samurai"
+      },
+      {
+        "name": "MATCHA TENNO",
+        "price": "€27.90 / 30 g · €66.90 / 80 g",
+        "url": "http://www.matcha-magic.de/products/tenno"
+      },
+      {
+        "name": "MATCHA X",
+        "price": "€14.90 / 100 g",
+        "url": "http://www.matcha-magic.de/products/matcha-x"
+      },
+      {
+        "name": "MATCHA ZEN",
+        "price": "€19.90 / 100 g",
+        "url": "http://www.matcha-magic.de/products/zen"
+      },
+      {
+        "name": "PREMIUM CULINARY QUALITY - MATCHA ZEN",
+        "price": "€19.90 / 100 g",
+        "url": "http://www.matcha-magic.de/products/premium-culinary-quality-matcha-zen",
+        "note": "Culinary"
+      },
+      {
+        "name": "PREMIUM CULINARY QUALITY - MATCHA ZEN - SAMPLE",
+        "price": "€19.90 / 100 g",
+        "url": "http://www.matcha-magic.de/products/premium-culinary-quality-matcha-zen-sample",
+        "note": "Culinary"
+      },
+      {
+        "name": "PREMIUM QUALITY - MATCHA GOURMET",
+        "price": "€19.90 / 30 g · €47.90 / 80 g",
+        "url": "http://www.matcha-magic.de/products/copy-of-matcha-gourmet"
       },
       {
         "name": "PREMIUM QUALITY - MATCHA GOURMET - SAMPLE",
-        "url": "http://www.matcha-magic.de/products/traditional-quality-matcha-gourmet-sample",
-        "price": "€19.90",
-        "note": "30g"
+        "price": "€19.90 / 30 g",
+        "url": "http://www.matcha-magic.de/products/traditional-quality-matcha-gourmet-sample"
       },
       {
-        "name": "HOJICHA LATTE POWDER - BULK 1 KG",
-        "url": "http://www.matcha-magic.de/products/hojicha-latte-bulk-1kg",
-        "price": "€49.00"
+        "name": "MATCHA LATTE",
+        "price": "€19.90 / 200 g",
+        "url": "http://www.matcha-magic.de/products/matcha-latte-1",
+        "note": "Latte or flavoured powder"
+      },
+      {
+        "name": "MATCHA LATTE",
+        "price": "€19.90 / 200 g",
+        "url": "http://www.matcha-magic.de/products/matcha-latte",
+        "note": "Latte or flavoured powder"
       }
     ],
     "facts": [
@@ -63333,8 +63981,13 @@
       {
         "label": "matcha-magic.de/products/tenno",
         "url": "https://www.matcha-magic.de/products/tenno"
+      },
+      {
+        "label": "matcha-magic.de online shop",
+        "url": "http://www.matcha-magic.de/products/matcha-horizon"
       }
-    ]
+    ],
+    "shopFrom": "matcha-magic.de"
   },
   "fsq5fbb91a": {
     "about": "抹茶共和国 is a dessert shop in 京都市.",
@@ -67561,21 +68214,19 @@
     "shop": [
       {
         "name": "Matcha CULINAIRE",
-        "url": "https://matchalogy.ca/products/matcha-culinaire",
-        "price": "CA$22.00",
-        "note": "45g"
+        "price": "C$22 / 45 g · C$38 / 100 g",
+        "url": "https://matchalogy.ca/products/matcha-culinaire"
       },
       {
         "name": "Matcha CÉRÉMONIAL",
+        "price": "C$40 / 45 g · C$76 / 100 g",
         "url": "https://matchalogy.ca/products/matcha-ceremonial",
-        "price": "CA$40.00",
-        "note": "45g"
+        "note": "Ceremonial"
       },
       {
         "name": "Matcha LATTÉ",
-        "url": "https://matchalogy.ca/products/matcha-latte",
-        "price": "CA$30.00",
-        "note": "45g"
+        "price": "C$30 / 45 g · C$56 / 100 g",
+        "url": "https://matchalogy.ca/products/matcha-latte"
       }
     ],
     "facts": [
@@ -67594,8 +68245,13 @@
       {
         "label": "matchalogy.ca/en",
         "url": "https://matchalogy.ca/en"
+      },
+      {
+        "label": "matchalogy.ca online shop",
+        "url": "https://matchalogy.ca/products/matcha-culinaire"
       }
-    ]
+    ],
+    "shopFrom": "matchalogy.ca"
   },
   "d38e6e76ae": {
     "about": "Matcha Maiden is a coffee shop in St Kilda. It sells matcha to take home through its own online shop.",
@@ -68389,64 +69045,81 @@
     "matcha": "From its website: “We work closely with them to bring you the finest matcha from both the Uji region in Kyoto and Yame in Fukuoka.” “At Matcha Mate our matcha is sourced directly from trusted farmers and a respected tea company in Japan.”",
     "shop": [
       {
-        "name": "Matcha Mate's NANAKO First-Harvest Matcha Blend Refill 30G",
-        "url": "https://matchamate.com.au/products/nanako-refill-30g",
-        "price": "A$43.00",
-        "note": "Refill Pouch | 30g / Okumidori"
-      },
-      {
-        "name": "Matcha Mate's HIKARI First-Harvest Signature Matcha Refill 30G",
-        "url": "https://matchamate.com.au/products/hikari-refill-30g",
-        "price": "A$38.00",
-        "note": "Refill Pouch | 30g / Okumidori"
-      },
-      {
         "name": "Matcha Mate's ASA First-Harvest Matcha Blend Refill 30G",
+        "price": "A$52 / 30 g",
         "url": "https://matchamate.com.au/products/asa-refill-30g",
-        "price": "A$52.00",
-        "note": "Refill Pouch | 30g / Okumidori"
+        "note": "First harvest"
       },
       {
-        "name": "Matcha Mate's MINAMI First-Harvest Matcha Blend Refill 30G",
-        "url": "https://matchamate.com.au/products/minami-refill-30g",
-        "price": "A$38.00",
-        "note": "Refill Pouch | 30g / Yabukita "
-      },
-      {
-        "name": "Matcha Mate's OSU First-Harvest Kyoto Matcha Refill 30G",
-        "url": "https://matchamate.com.au/products/osu-refill-30g",
-        "price": "A$48.00",
-        "note": "Refill Pouch | 30g / Okumidori"
-      },
-      {
-        "name": "Matcha Mate's HOSHI First-Harvest Yame Single Cultivar Tsuyu Hikari Matcha 30G",
-        "url": "https://matchamate.com.au/products/hoshi",
-        "price": "A$55.00",
-        "note": "30g / Tsuyu Hikari / Floral | "
+        "name": "Matcha Mate's ASA First-Harvest Uji Matcha Blend 30G",
+        "price": "A$52 / 30 g",
+        "url": "https://matchamate.com.au/products/asa",
+        "note": "Uji, First harvest"
       },
       {
         "name": "Matcha Mate's GOKU First-Harvest Uji Single Cultivar Gokou Matcha 30G",
+        "price": "A$50 / 30 g",
         "url": "https://matchamate.com.au/products/goku",
-        "price": "A$50.00",
-        "note": "30g / Gokou / Smoky Almond | S"
-      },
-      {
-        "name": "Matcha Mate's NANAKO First-Harvest Kyoto Matcha Blend 30G",
-        "url": "https://matchamate.com.au/products/nanako",
-        "price": "A$43.00",
-        "note": "30g / Okumidori | Saemidori | "
-      },
-      {
-        "name": "Matcha Mate's Super Dark Roast HOJICHA First-Harvest Roasted Kyoto Tea Powder 50",
-        "url": "https://matchamate.com.au/products/hojicha-sdr",
-        "price": "A$28.00",
-        "note": "50g / Super Dark Roast / Suita"
+        "note": "Gokou, Uji, First harvest"
       },
       {
         "name": "Matcha Mate's HIKARI First-Harvest Signature House Blend Matcha 30G",
+        "price": "A$38 / 30 g",
         "url": "https://matchamate.com.au/products/hikari",
-        "price": "A$38.00",
-        "note": "30g / Okumidori | Saemidori | "
+        "note": "First harvest"
+      },
+      {
+        "name": "Matcha Mate's HIKARI First-Harvest Signature Matcha Refill 30G",
+        "price": "A$38 / 30 g",
+        "url": "https://matchamate.com.au/products/hikari-refill-30g",
+        "note": "First harvest"
+      },
+      {
+        "name": "Matcha Mate's HOSHI First-Harvest Yame Single Cultivar Tsuyu Hikari Matcha 30G",
+        "price": "A$55 / 30 g",
+        "url": "https://matchamate.com.au/products/hoshi",
+        "note": "Tsuyuhikari, Yame, First harvest"
+      },
+      {
+        "name": "Matcha Mate's MARU First and Second-Harvest Matcha Blend 50G",
+        "price": "A$28 / 50 g",
+        "url": "https://matchamate.com.au/products/maru"
+      },
+      {
+        "name": "Matcha Mate's MINAMI First-Harvest Matcha Blend Refill 30G",
+        "price": "A$38 / 30 g",
+        "url": "https://matchamate.com.au/products/minami-refill-30g",
+        "note": "First harvest"
+      },
+      {
+        "name": "Matcha Mate's MINAMI First-Harvest Uji Matcha Blend 30G",
+        "price": "A$38 / 30 g",
+        "url": "https://matchamate.com.au/products/minami",
+        "note": "Uji, First harvest"
+      },
+      {
+        "name": "Matcha Mate's NANAKO First-Harvest Kyoto Matcha Blend 30G",
+        "price": "A$43 / 30 g",
+        "url": "https://matchamate.com.au/products/nanako",
+        "note": "Kyoto, First harvest"
+      },
+      {
+        "name": "Matcha Mate's NANAKO First-Harvest Matcha Blend Refill 30G",
+        "price": "A$43 / 30 g",
+        "url": "https://matchamate.com.au/products/nanako-refill-30g",
+        "note": "First harvest"
+      },
+      {
+        "name": "Matcha Mate's OSU First-Harvest Kyoto Matcha Refill 30G",
+        "price": "A$48 / 30 g",
+        "url": "https://matchamate.com.au/products/osu-refill-30g",
+        "note": "Kyoto, First harvest"
+      },
+      {
+        "name": "Matcha Mate's OSU First-Harvest Kyoto Single Cultivar Okumidori Matcha 30G",
+        "price": "A$48 / 30 g",
+        "url": "https://matchamate.com.au/products/osu",
+        "note": "Okumidori, Kyoto, First harvest"
       }
     ],
     "shopFrom": "matchamate.com.au",
@@ -68474,6 +69147,10 @@
       {
         "label": "matchamate.com.au/collections/for-drinking",
         "url": "https://matchamate.com.au/collections/for-drinking"
+      },
+      {
+        "label": "matchamate.com.au online shop",
+        "url": "https://matchamate.com.au/products/asa-refill-30g"
       }
     ]
   },
@@ -68525,56 +69202,72 @@
     "about": "MatchaMo Cafe - Matcha & Specialty Coffee is a dessert shop in Milano. It sells matcha to take home through its own online shop. In its own words: “Vuoi il gusto autentico del matcha? Prova le nostre creme spalmabili e delizie matcha. Qualità premium e sapore irresistibile. Ordina ora!”.",
     "shop": [
       {
-        "name": "N03 NUTTY MATCHA",
-        "url": "http://matchamo.eu/products/n03-nutty-matcha",
-        "price": "€20.00",
-        "note": "20g con lattina"
-      },
-      {
-        "name": "N01 DAILY MATCHA",
-        "url": "http://matchamo.eu/products/n01-daily-matcha",
-        "price": "€14.50",
-        "note": "20g con lattina"
-      },
-      {
         "name": "Crema Matcha Morning 150g - Senza Zuccheri Senza Dolcificanti",
-        "url": "http://matchamo.eu/products/crema-matcha-vegan-250g-senza-zuccheri-aggiunti-copia",
-        "price": "€16.90"
-      },
-      {
-        "name": "MATCHAMO CAFE EDITION – Matcha Cerimoniale 50g con lattina",
-        "url": "http://matchamo.eu/products/matchamo-cafe-edition-matcha-cerimoniale-50g-con-lattina",
-        "price": "€32.90"
-      },
-      {
-        "name": "MATCHAMO CAFE EDITION – Matcha Cerimoniale 500g",
-        "url": "http://matchamo.eu/products/matchamo-cafe-edition-matcha-cerimoniale-500g",
-        "price": "€179.90"
-      },
-      {
-        "name": "MATCHAMO CAFE EDITION – Matcha Cerimoniale 250g",
-        "url": "http://matchamo.eu/products/matchamo-cafe-edition-matcha-cerimoniale-250g",
-        "price": "€99.90"
-      },
-      {
-        "name": "N02 EVERYDAY MATCHA 50g",
-        "url": "http://matchamo.eu/products/matchamo-cafe-edition-matcha-cerimoniale-50g",
-        "price": "€28.90"
-      },
-      {
-        "name": "Crema Matcha 5 pz - 40g",
-        "url": "http://matchamo.eu/products/crema-matcha-5-pz-40g",
-        "price": "€25.00"
+        "price": "€16.90 / 150 g",
+        "url": "http://matchamo.eu/products/crema-matcha-vegan-250g-senza-zuccheri-aggiunti-copia"
       },
       {
         "name": "Crema Matcha Vegan 250g - Senza Zuccheri Aggiunti",
-        "url": "http://matchamo.eu/products/crema-matcha-vegan-40g-senza-zuccheri-aggiunti-copia",
-        "price": "€16.90"
+        "price": "€16.90 / 250 g",
+        "url": "http://matchamo.eu/products/crema-matcha-vegan-40g-senza-zuccheri-aggiunti-copia"
       },
       {
-        "name": "Crema Matcha Vegan 40g - Senza Zuccheri Aggiunti",
-        "url": "http://matchamo.eu/products/crema-matcha-vegan-copia",
-        "price": "€6.90"
+        "name": "MATCHAMO CAFE EDITION – Matcha Cerimoniale 250g",
+        "price": "€99.90 / 250 g",
+        "url": "http://matchamo.eu/products/matchamo-cafe-edition-matcha-cerimoniale-250g"
+      },
+      {
+        "name": "MATCHAMO CAFE EDITION – Matcha Cerimoniale 500g",
+        "price": "€179.90 / 500 g",
+        "url": "http://matchamo.eu/products/matchamo-cafe-edition-matcha-cerimoniale-500g"
+      },
+      {
+        "name": "MATCHAMO CAFE EDITION – Matcha Cerimoniale 50g con lattina",
+        "price": "€32.90 / 50 g",
+        "url": "http://matchamo.eu/products/matchamo-cafe-edition-matcha-cerimoniale-50g-con-lattina"
+      },
+      {
+        "name": "N01 DAILY MATCHA",
+        "price": "€14.50 / 20 g · €25 / 50 g",
+        "url": "http://matchamo.eu/products/n01-daily-matcha"
+      },
+      {
+        "name": "N02 EVERYDAY MATCHA 50g",
+        "price": "€28.90 / 50 g",
+        "url": "http://matchamo.eu/products/matchamo-cafe-edition-matcha-cerimoniale-50g"
+      },
+      {
+        "name": "N03 NUTTY MATCHA",
+        "price": "€20 / 20 g · €38 / 50 g",
+        "url": "http://matchamo.eu/products/n03-nutty-matcha"
+      },
+      {
+        "name": "N04 UJI MATCHA 30g",
+        "price": "€33.90 / 30 g",
+        "url": "http://matchamo.eu/products/matcha-in-polvere-grado-cerimoniale-giappone-copia",
+        "note": "Uji"
+      },
+      {
+        "name": "Refill Family Pack (30g x2) - Matcha in Polvere Grado Cerimoniale",
+        "price": "€58.80 / 30 g",
+        "url": "http://matchamo.eu/products/refill-family-pack-matcha-in-polvere-grado-cerimoniale"
+      },
+      {
+        "name": "Refill Matcha in Polvere Grado Cerimoniale PREMIUM - 30gr",
+        "price": "€29.90 / 30 g",
+        "url": "http://matchamo.eu/products/matcha-in-polvere-grado-cerimoniale-premium-refill-30gr"
+      },
+      {
+        "name": "Crema Matcha Latte 250g - Senza Zuccheri Aggiunti",
+        "price": "€16.90 / 250 g",
+        "url": "http://matchamo.eu/products/crema-matcha-the-original-copia",
+        "note": "Latte or flavoured powder"
+      },
+      {
+        "name": "Crema Matcha Latte 40g - Senza Zuccheri Aggiunti",
+        "price": "€6.90 / 40 g",
+        "url": "http://matchamo.eu/products/crema-matcha-latte-250g-senza-zuccheri-aggiunti-copia",
+        "note": "Latte or flavoured powder"
       }
     ],
     "shopFrom": "matchamo.eu",
@@ -68598,6 +69291,10 @@
       {
         "label": "matchamo.eu home page",
         "url": "https://www.matchamo.eu/"
+      },
+      {
+        "label": "matchamo.eu online shop",
+        "url": "http://matchamo.eu/products/crema-matcha-vegan-250g-senza-zuccheri-aggiunti-copia"
       }
     ]
   },
@@ -68605,56 +69302,72 @@
     "about": "Matchamo is a café in Milano. It sells matcha to take home through its own online shop. In its own words: “Vuoi il gusto autentico del matcha? Prova le nostre creme spalmabili e delizie matcha. Qualità premium e sapore irresistibile. Ordina ora!”.",
     "shop": [
       {
-        "name": "N03 NUTTY MATCHA",
-        "url": "http://matchamo.eu/products/n03-nutty-matcha",
-        "price": "€20.00",
-        "note": "20g con lattina"
-      },
-      {
-        "name": "N01 DAILY MATCHA",
-        "url": "http://matchamo.eu/products/n01-daily-matcha",
-        "price": "€14.50",
-        "note": "20g con lattina"
-      },
-      {
         "name": "Crema Matcha Morning 150g - Senza Zuccheri Senza Dolcificanti",
-        "url": "http://matchamo.eu/products/crema-matcha-vegan-250g-senza-zuccheri-aggiunti-copia",
-        "price": "€16.90"
-      },
-      {
-        "name": "MATCHAMO CAFE EDITION – Matcha Cerimoniale 50g con lattina",
-        "url": "http://matchamo.eu/products/matchamo-cafe-edition-matcha-cerimoniale-50g-con-lattina",
-        "price": "€32.90"
-      },
-      {
-        "name": "MATCHAMO CAFE EDITION – Matcha Cerimoniale 500g",
-        "url": "http://matchamo.eu/products/matchamo-cafe-edition-matcha-cerimoniale-500g",
-        "price": "€179.90"
-      },
-      {
-        "name": "MATCHAMO CAFE EDITION – Matcha Cerimoniale 250g",
-        "url": "http://matchamo.eu/products/matchamo-cafe-edition-matcha-cerimoniale-250g",
-        "price": "€99.90"
-      },
-      {
-        "name": "N02 EVERYDAY MATCHA 50g",
-        "url": "http://matchamo.eu/products/matchamo-cafe-edition-matcha-cerimoniale-50g",
-        "price": "€28.90"
-      },
-      {
-        "name": "Crema Matcha 5 pz - 40g",
-        "url": "http://matchamo.eu/products/crema-matcha-5-pz-40g",
-        "price": "€25.00"
+        "price": "€16.90 / 150 g",
+        "url": "http://matchamo.eu/products/crema-matcha-vegan-250g-senza-zuccheri-aggiunti-copia"
       },
       {
         "name": "Crema Matcha Vegan 250g - Senza Zuccheri Aggiunti",
-        "url": "http://matchamo.eu/products/crema-matcha-vegan-40g-senza-zuccheri-aggiunti-copia",
-        "price": "€16.90"
+        "price": "€16.90 / 250 g",
+        "url": "http://matchamo.eu/products/crema-matcha-vegan-40g-senza-zuccheri-aggiunti-copia"
       },
       {
-        "name": "Crema Matcha Vegan 40g - Senza Zuccheri Aggiunti",
-        "url": "http://matchamo.eu/products/crema-matcha-vegan-copia",
-        "price": "€6.90"
+        "name": "MATCHAMO CAFE EDITION – Matcha Cerimoniale 250g",
+        "price": "€99.90 / 250 g",
+        "url": "http://matchamo.eu/products/matchamo-cafe-edition-matcha-cerimoniale-250g"
+      },
+      {
+        "name": "MATCHAMO CAFE EDITION – Matcha Cerimoniale 500g",
+        "price": "€179.90 / 500 g",
+        "url": "http://matchamo.eu/products/matchamo-cafe-edition-matcha-cerimoniale-500g"
+      },
+      {
+        "name": "MATCHAMO CAFE EDITION – Matcha Cerimoniale 50g con lattina",
+        "price": "€32.90 / 50 g",
+        "url": "http://matchamo.eu/products/matchamo-cafe-edition-matcha-cerimoniale-50g-con-lattina"
+      },
+      {
+        "name": "N01 DAILY MATCHA",
+        "price": "€14.50 / 20 g · €25 / 50 g",
+        "url": "http://matchamo.eu/products/n01-daily-matcha"
+      },
+      {
+        "name": "N02 EVERYDAY MATCHA 50g",
+        "price": "€28.90 / 50 g",
+        "url": "http://matchamo.eu/products/matchamo-cafe-edition-matcha-cerimoniale-50g"
+      },
+      {
+        "name": "N03 NUTTY MATCHA",
+        "price": "€20 / 20 g · €38 / 50 g",
+        "url": "http://matchamo.eu/products/n03-nutty-matcha"
+      },
+      {
+        "name": "N04 UJI MATCHA 30g",
+        "price": "€33.90 / 30 g",
+        "url": "http://matchamo.eu/products/matcha-in-polvere-grado-cerimoniale-giappone-copia",
+        "note": "Uji"
+      },
+      {
+        "name": "Refill Family Pack (30g x2) - Matcha in Polvere Grado Cerimoniale",
+        "price": "€58.80 / 30 g",
+        "url": "http://matchamo.eu/products/refill-family-pack-matcha-in-polvere-grado-cerimoniale"
+      },
+      {
+        "name": "Refill Matcha in Polvere Grado Cerimoniale PREMIUM - 30gr",
+        "price": "€29.90 / 30 g",
+        "url": "http://matchamo.eu/products/matcha-in-polvere-grado-cerimoniale-premium-refill-30gr"
+      },
+      {
+        "name": "Crema Matcha Latte 250g - Senza Zuccheri Aggiunti",
+        "price": "€16.90 / 250 g",
+        "url": "http://matchamo.eu/products/crema-matcha-the-original-copia",
+        "note": "Latte or flavoured powder"
+      },
+      {
+        "name": "Crema Matcha Latte 40g - Senza Zuccheri Aggiunti",
+        "price": "€6.90 / 40 g",
+        "url": "http://matchamo.eu/products/crema-matcha-latte-250g-senza-zuccheri-aggiunti-copia",
+        "note": "Latte or flavoured powder"
       }
     ],
     "shopFrom": "matchamo.eu",
@@ -68678,6 +69391,10 @@
       {
         "label": "matchamo.eu home page",
         "url": "https://www.matchamo.eu/"
+      },
+      {
+        "label": "matchamo.eu online shop",
+        "url": "http://matchamo.eu/products/crema-matcha-vegan-250g-senza-zuccheri-aggiunti-copia"
       }
     ]
   },
@@ -71379,9 +72096,9 @@
     "shop": [
       {
         "name": "Otsuka Seicha Matcha — Kakegawa, Shizuoka · 50 g · Pre-order",
-        "url": "http://www.moakpancakes.nl/products/otsuka-seicha-matcha-shizuoka-50g",
-        "price": "€25.00",
-        "note": "50 g"
+        "price": "€25 / 50 g",
+        "url": "https://www.moakpancakes.nl/products/otsuka-seicha-matcha-shizuoka-50g",
+        "note": "Ceremonial, Shizuoka"
       }
     ],
     "shopFrom": "moakpancakes.nl",
@@ -71409,6 +72126,10 @@
       {
         "label": "moakpancakes.nl home page",
         "url": "https://moakpancakes.nl/"
+      },
+      {
+        "label": "moakpancakes.nl online shop",
+        "url": "https://www.moakpancakes.nl/products/otsuka-seicha-matcha-shizuoka-50g"
       }
     ]
   },
@@ -71418,9 +72139,9 @@
     "shop": [
       {
         "name": "Otsuka Seicha Matcha — Kakegawa, Shizuoka · 50 g · Pre-order",
-        "url": "http://www.moakpancakes.nl/products/otsuka-seicha-matcha-shizuoka-50g",
-        "price": "€25.00",
-        "note": "50 g"
+        "price": "€25 / 50 g",
+        "url": "https://www.moakpancakes.nl/products/otsuka-seicha-matcha-shizuoka-50g",
+        "note": "Ceremonial, Shizuoka"
       }
     ],
     "shopFrom": "moakpancakes.nl",
@@ -71448,6 +72169,10 @@
       {
         "label": "moakpancakes.nl home page",
         "url": "https://moakpancakes.nl/"
+      },
+      {
+        "label": "moakpancakes.nl online shop",
+        "url": "https://www.moakpancakes.nl/products/otsuka-seicha-matcha-shizuoka-50g"
       }
     ]
   },
@@ -71457,9 +72182,9 @@
     "shop": [
       {
         "name": "Otsuka Seicha Matcha — Kakegawa, Shizuoka · 50 g · Pre-order",
-        "url": "http://www.moakpancakes.nl/products/otsuka-seicha-matcha-shizuoka-50g",
-        "price": "€25.00",
-        "note": "50 g"
+        "price": "€25 / 50 g",
+        "url": "https://www.moakpancakes.nl/products/otsuka-seicha-matcha-shizuoka-50g",
+        "note": "Ceremonial, Shizuoka"
       }
     ],
     "shopFrom": "moakpancakes.nl",
@@ -71487,6 +72212,10 @@
       {
         "label": "moakpancakes.nl home page",
         "url": "https://moakpancakes.nl/"
+      },
+      {
+        "label": "moakpancakes.nl online shop",
+        "url": "https://www.moakpancakes.nl/products/otsuka-seicha-matcha-shizuoka-50g"
       }
     ]
   },
@@ -71496,9 +72225,9 @@
     "shop": [
       {
         "name": "Otsuka Seicha Matcha — Kakegawa, Shizuoka · 50 g · Pre-order",
-        "url": "http://www.moakpancakes.nl/products/otsuka-seicha-matcha-shizuoka-50g",
-        "price": "€25.00",
-        "note": "50 g"
+        "price": "€25 / 50 g",
+        "url": "https://www.moakpancakes.nl/products/otsuka-seicha-matcha-shizuoka-50g",
+        "note": "Ceremonial, Shizuoka"
       }
     ],
     "shopFrom": "moakpancakes.nl",
@@ -71526,6 +72255,10 @@
       {
         "label": "moakpancakes.nl home page",
         "url": "https://moakpancakes.nl/"
+      },
+      {
+        "label": "moakpancakes.nl online shop",
+        "url": "https://www.moakpancakes.nl/products/otsuka-seicha-matcha-shizuoka-50g"
       }
     ]
   },
@@ -72890,9 +73623,15 @@
     "shop": [
       {
         "name": "Ceremonial Japanese Matcha",
+        "price": "$35 / 40 g · $70 / 80 g",
         "url": "https://movementcoffee.com/products/ceremonial-grade-japanese-matcha",
-        "price": "$35.00",
-        "note": "40 Grams Loose"
+        "note": "Ceremonial, Japan"
+      },
+      {
+        "name": "Sweetened Japanese Matcha",
+        "price": "$22 / 80 g",
+        "url": "https://movementcoffee.com/products/sweetened-matcha",
+        "note": "Latte or flavoured powder, Japan"
       }
     ],
     "facts": [
@@ -72911,8 +73650,13 @@
       {
         "label": "movementcoffee.com home page",
         "url": "https://movementcoffee.com/"
+      },
+      {
+        "label": "movementcoffee.com online shop",
+        "url": "https://movementcoffee.com/products/ceremonial-grade-japanese-matcha"
       }
-    ]
+    ],
+    "shopFrom": "movementcoffee.com"
   },
   "fsq69e55d1": {
     "about": "MOWOOD Matcha Donut is a tea room in Redmond. Its website lists 11 matcha or hojicha items, including Ube Tiramisu Matcha, Ube Matcha, Matcha Latte.",
@@ -73666,16 +74410,14 @@
     ],
     "shop": [
       {
-        "name": "和みの抹茶缶｜30g・100g",
-        "url": "https://nagomi-matchacafe.com/products/和みの抹茶缶-30g-100g",
-        "price": "¥2,800",
-        "note": "30g"
+        "name": "なごみの抹茶（パウチ型）",
+        "price": "¥1,880 / 30 g · ¥4,000 / 100 g",
+        "url": "https://nagomi-matchacafe.com/products/なごみのまっちゃ-パウチ型"
       },
       {
-        "name": "なごみの抹茶（パウチ型）",
-        "url": "https://nagomi-matchacafe.com/products/なごみのまっちゃ-パウチ型",
-        "price": "¥1,880",
-        "note": "30g: 1880円"
+        "name": "和みの抹茶缶｜30g・100g",
+        "price": "¥2,800 / 30 g · ¥6,500 / 100 g",
+        "url": "https://nagomi-matchacafe.com/products/和みの抹茶缶-30g-100g"
       }
     ],
     "shopFrom": "nagomi-matchacafe.com",
@@ -73711,6 +74453,10 @@
       {
         "label": "nagomi-matchacafe.com/pages/about",
         "url": "https://nagomi-matchacafe.com/pages/about"
+      },
+      {
+        "label": "nagomi-matchacafe.com online shop",
+        "url": "https://nagomi-matchacafe.com/products/なごみのまっちゃ-パウチ型"
       }
     ]
   },
@@ -75056,15 +75802,13 @@
     "shop": [
       {
         "name": "MATCHA 803",
-        "url": "https://norimatcha.com/products/matcha-803",
-        "price": "€18.00",
-        "note": "100g"
+        "price": "€18 / 100 g",
+        "url": "https://norimatcha.com/products/matcha-803"
       },
       {
         "name": "MATCHA 805",
-        "url": "https://norimatcha.com/products/matcha-805",
-        "price": "€38.00",
-        "note": "100g"
+        "price": "€38 / 100 g",
+        "url": "https://norimatcha.com/products/matcha-805"
       }
     ],
     "shopFrom": "norimatcha.com",
@@ -75088,6 +75832,10 @@
       {
         "label": "norimatcha.com/pages/about-us",
         "url": "https://norimatcha.com/pages/about-us"
+      },
+      {
+        "label": "norimatcha.com online shop",
+        "url": "https://norimatcha.com/products/matcha-803"
       }
     ]
   },
@@ -76002,9 +76750,9 @@
     "shop": [
       {
         "name": "Ceremonial Matcha aus Kagoshima, Japan",
+        "price": "€22 / 25 g · €75 / 100 g · €179 / 250 g · €299 / 500 g",
         "url": "http://olor-coffee.com/products/matcha",
-        "price": "€22.00",
-        "note": "25g"
+        "note": "Ceremonial, Kagoshima"
       }
     ],
     "facts": [
@@ -76023,8 +76771,13 @@
       {
         "label": "olor-coffee.com/products/matcha",
         "url": "https://olor-coffee.com/products/matcha"
+      },
+      {
+        "label": "olor-coffee.com online shop",
+        "url": "http://olor-coffee.com/products/matcha"
       }
-    ]
+    ],
+    "shopFrom": "olor-coffee.com"
   },
   "8349ceb676": {
     "about": "Oma Beaurepaire is a café in Paris. Its website lists 4 matcha or hojicha items, including Matcha latte, Iced matcha latte, Mango matcha.",
@@ -81296,21 +82049,22 @@
     "about": "Rogue Wave Coffee is a coffee shop in Edmonton. It sells matcha to take home through its own online shop.",
     "shop": [
       {
-        "name": "ORIGAMI - Matcha 2-Pack | Yame Top Ceremonial Grade & Kagoshima Ceremonial Grade",
-        "url": "http://www.roguewavecoffee.ca/products/origami-matcha-2-pack",
-        "price": "CA$92.00"
+        "name": "ORIGAMI - Kagoshima Matcha 145 | Ceremonial Grade Matcha - 30g",
+        "price": "C$39 / 30 g",
+        "url": "https://www.roguewavecoffee.ca/products/origami-kagoshima-matcha-145-top-ceremonial-grade-matcha-30g",
+        "note": "Ceremonial, Yabukita/Yutakamidori, Kagoshima, First harvest"
       },
       {
-        "name": "ORIGAMI - Kagoshima Matcha 145 | Ceremonial Grade Matcha - 30g",
-        "url": "http://www.roguewavecoffee.ca/products/origami-kagoshima-matcha-145-top-ceremonial-grade-matcha-30g",
-        "price": "CA$39.00",
-        "note": "Kagoshima Matcha 145"
+        "name": "ORIGAMI - Matcha 2-Pack | Yame Top Ceremonial Grade & Kagoshima Ceremonial Grade - 30g each",
+        "price": "C$92 / 30 g",
+        "url": "https://www.roguewavecoffee.ca/products/origami-matcha-2-pack",
+        "note": "Ceremonial, Saemidori/Yabukita/Yutakamidori, Kagoshima/Yame, First harvest"
       },
       {
         "name": "ORIGAMI - Yame Matcha Saemidori 195 | Top Ceremonial Grade Matcha - 30g",
-        "url": "http://www.roguewavecoffee.ca/products/origami-yame-matcha-saemidori-195-top-ceremonial-grade-matcha-30g",
-        "price": "CA$59.00",
-        "note": "Yame Matcha Saemidori 195"
+        "price": "C$59 / 30 g",
+        "url": "https://www.roguewavecoffee.ca/products/origami-yame-matcha-saemidori-195-top-ceremonial-grade-matcha-30g",
+        "note": "Ceremonial, Saemidori, Yame"
       }
     ],
     "facts": [
@@ -81329,8 +82083,13 @@
       {
         "label": "roguewavecoffee.ca home page",
         "url": "https://roguewavecoffee.ca/"
+      },
+      {
+        "label": "roguewavecoffee.ca online shop",
+        "url": "https://www.roguewavecoffee.ca/products/origami-kagoshima-matcha-145-top-ceremonial-grade-matcha-30g"
       }
-    ]
+    ],
+    "shopFrom": "roguewavecoffee.ca"
   },
   "fsq6a8db88": {
     "about": "rōk (New York) is a tea room in New York. In its own words: “#1 Matcha in LA. Discover premium matcha and coffee at rōk coffee and tea with multiple LA locations. Enjoy high-quality matcha and exclusive blends”.",
@@ -85070,14 +85829,16 @@
     "about": "Simara Blends (Perth) is a tea room in Perth. It sells matcha to take home through its own online shop.",
     "shop": [
       {
-        "name": "SUPERIOR MATCHA 1KG (5X200G)",
-        "url": "https://simarablends.com/shop/superior-matcha-1kg-5x200g/",
-        "price": "360.00 AUD"
+        "name": "PREMIUM MATCHA 1KG (5X200G)",
+        "price": "A$245 / 1 kg",
+        "url": "https://simarablends.com/shop/premium-matcha-1kg/",
+        "note": "Kagoshima/Shizuoka"
       },
       {
-        "name": "PREMIUM MATCHA 1KG (5X200G)",
-        "url": "https://simarablends.com/shop/premium-matcha-1kg/",
-        "price": "245.00 AUD"
+        "name": "SUPERIOR MATCHA 1KG (5X200G)",
+        "price": "A$360 / 1 kg",
+        "url": "https://simarablends.com/shop/superior-matcha-1kg-5x200g/",
+        "note": "Shizuoka, First harvest"
       }
     ],
     "shopFrom": "simarablends.com",
@@ -85101,6 +85862,10 @@
       {
         "label": "simarablends.com home page",
         "url": "https://simarablends.com/"
+      },
+      {
+        "label": "simarablends.com online shop",
+        "url": "https://simarablends.com/shop/premium-matcha-1kg/"
       }
     ]
   },
@@ -85108,14 +85873,16 @@
     "about": "Simara Blends (Fremantle) is a tea room in Fremantle. It sells matcha to take home through its own online shop.",
     "shop": [
       {
-        "name": "SUPERIOR MATCHA 1KG (5X200G)",
-        "url": "https://simarablends.com/shop/superior-matcha-1kg-5x200g/",
-        "price": "360.00 AUD"
+        "name": "PREMIUM MATCHA 1KG (5X200G)",
+        "price": "A$245 / 1 kg",
+        "url": "https://simarablends.com/shop/premium-matcha-1kg/",
+        "note": "Kagoshima/Shizuoka"
       },
       {
-        "name": "PREMIUM MATCHA 1KG (5X200G)",
-        "url": "https://simarablends.com/shop/premium-matcha-1kg/",
-        "price": "245.00 AUD"
+        "name": "SUPERIOR MATCHA 1KG (5X200G)",
+        "price": "A$360 / 1 kg",
+        "url": "https://simarablends.com/shop/superior-matcha-1kg-5x200g/",
+        "note": "Shizuoka, First harvest"
       }
     ],
     "shopFrom": "simarablends.com",
@@ -85139,6 +85906,10 @@
       {
         "label": "simarablends.com home page",
         "url": "https://simarablends.com/"
+      },
+      {
+        "label": "simarablends.com online shop",
+        "url": "https://simarablends.com/shop/premium-matcha-1kg/"
       }
     ]
   },
@@ -87322,14 +88093,16 @@
     "hoursFrom": "website",
     "shop": [
       {
-        "name": "Ceremonial Matcha — 50 g",
-        "url": "https://storyofmatcha.ch/product/ceremonial-matcha-50g/",
-        "price": "60.00 CHF"
+        "name": "Ceremonial Matcha — 40 g",
+        "price": "48 CHF / 40 g",
+        "url": "https://storyofmatcha.ch/product/ceremonial-matcha-40g/",
+        "note": "Ceremonial, Kyoto, First harvest"
       },
       {
-        "name": "Ceremonial Matcha — 40 g",
-        "url": "https://storyofmatcha.ch/product/ceremonial-matcha-40g/",
-        "price": "48.00 CHF"
+        "name": "Ceremonial Matcha — 50 g",
+        "price": "60 CHF / 50 g",
+        "url": "https://storyofmatcha.ch/product/ceremonial-matcha-50g/",
+        "note": "Ceremonial, Kyoto, First harvest"
       }
     ],
     "facts": [
@@ -87352,8 +88125,13 @@
       {
         "label": "storyofmatcha.ch home page",
         "url": "https://storyofmatcha.ch/"
+      },
+      {
+        "label": "storyofmatcha.ch online shop",
+        "url": "https://storyofmatcha.ch/product/ceremonial-matcha-40g/"
       }
-    ]
+    ],
+    "shopFrom": "storyofmatcha.ch"
   },
   "9f5fe6d748": {
     "about": "Suá Superette is a café in Los Angeles. Its website lists 6 matcha or hojicha items, including MATCHA TEA, MATCHA LATTE, HOJICHA LATTE. In its own words: “We are a Sichuan-inspired cafe and market in Larchmont Village, L.A., offering all-natural and organic Chinese meals, matcha, coffee, and pantry goods”.",
@@ -89956,62 +90734,88 @@
     "about": "Teaflower is a tea room in München. It sells matcha to take home through its own online shop. In its own words: “Hochwertiger Matcha Tee in vielen Geschmacksrichtungen ✓ Premium Qualität ✓ Fein gemahlen ✓ Jetzt Matcha online entdecken & genießen!”.",
     "shop": [
       {
-        "name": "Japan Aichi Matcha Bio PREMIUM",
-        "url": "http://www.teaflower.de/products/gruner-tee-bio-japan-aichi-matcha-bio",
-        "price": "€35.50",
-        "note": "30 g"
+        "name": "China Matcha - Xiao Lu Bio 100g",
+        "price": "€24.90 / 100 g",
+        "url": "http://www.teaflower.de/products/china-matcha-xiao-lu-bio",
+        "note": "organic"
       },
       {
-        "name": "Matcha Latte - Getränkemischung 200g",
-        "url": "http://www.teaflower.de/products/matcha-latte-getrankemischung-200g",
-        "price": "€14.90"
+        "name": "Japan Aichi Matcha Bio PREMIUM",
+        "price": "€35.50 / 30 g",
+        "url": "http://www.teaflower.de/products/gruner-tee-bio-japan-aichi-matcha-bio",
+        "note": "Aichi, organic"
       },
       {
         "name": "Japan Kyoto Matcha Cha No Yu BIO",
+        "price": "€43.50 / 30 g",
         "url": "http://www.teaflower.de/products/japan-kyoto-matcha-cha-no-yu-bio",
-        "price": "€43.50",
-        "note": "30 g"
+        "note": "Kyoto, organic"
       },
       {
-        "name": "Matcha Mango - Fruchtgummi",
-        "url": "http://www.teaflower.de/products/matcha-mango-fruchtgummi",
-        "price": "€5.50",
-        "note": "125 g"
+        "name": "Matcha Ananas Geschmack",
+        "price": "€11.50 / 30 g",
+        "url": "http://www.teaflower.de/products/matcha-ananas-geschmack"
       },
       {
-        "name": "China Matcha - Xiao Lu Bio 100g",
-        "url": "http://www.teaflower.de/products/china-matcha-xiao-lu-bio",
-        "price": "€24.90"
+        "name": "Matcha Bio - Japan Matcha Kasumi - Daily Pleasure Biotee",
+        "price": "€34 / 30 g",
+        "url": "http://www.teaflower.de/products/matcha-bio-japan-matcha-kasumi-daily-pleasure",
+        "note": "Japan, organic"
       },
       {
-        "name": "Grüner Tee - Matcha Latte natürlich",
-        "url": "http://www.teaflower.de/products/gruner-tee-matcha-latte-naturlich",
-        "price": "€4.40",
-        "note": "50 g"
+        "name": "Matcha Bio - Japan Matcha Shizouka",
+        "price": "€28.50 / 30 g",
+        "url": "http://www.teaflower.de/products/matcha-bio-japan-matcha-shizouka",
+        "note": "Japan, organic"
       },
       {
-        "name": "Grüner Tee - Matcha Curkuma Colada natürlich",
-        "url": "http://www.teaflower.de/products/gruner-tee-matcha-curkuma-colada-naturlich",
-        "price": "€4.00",
-        "note": "50 g"
+        "name": "Matcha Bio - Wazuka Premium Japan Bio Matcha",
+        "price": "€39.50 / 30 g",
+        "url": "http://www.teaflower.de/products/matcha-bio-wazuka-premium-japan",
+        "note": "Japan, organic"
       },
       {
-        "name": "Matcha Erdbeere - Fruchtgummi",
-        "url": "http://www.teaflower.de/products/matcha-erdbeere-fruchtgummi",
-        "price": "€5.50",
-        "note": "125 g"
+        "name": "Matcha Karamell Geschmack",
+        "price": "€11.50 / 30 g",
+        "url": "http://www.teaflower.de/products/matcha-karamell-geschmack"
       },
       {
-        "name": "Matcha Zitrone - Fruchtgummi",
-        "url": "http://www.teaflower.de/products/matcha-zitrone-fruchtgummi",
-        "price": "€5.50",
-        "note": "125 g"
+        "name": "Matcha Passionsfrucht Geschmack natürlich",
+        "price": "€11.50 / 30 g",
+        "url": "http://www.teaflower.de/products/matcha-passionsfrucht-geschmack-naturlich"
       },
       {
-        "name": "Matcha Latte - Fruchtgummi",
-        "url": "http://www.teaflower.de/products/matcha-latte-fruchtgummi",
-        "price": "€5.50",
-        "note": "125 g"
+        "name": "Matcha Pfirsich Geschmack",
+        "price": "€11.50 / 30 g",
+        "url": "http://www.teaflower.de/products/matcha-pfirsich-geschmack"
+      },
+      {
+        "name": "Matcha Vanille Geschmack",
+        "price": "€11.50 / 30 g",
+        "url": "http://www.teaflower.de/products/matcha-vanille-geschmack"
+      },
+      {
+        "name": "Matcha Zitrone natürlich",
+        "price": "€11.50 / 30 g",
+        "url": "http://www.teaflower.de/products/matcha-zitrone-naturlich"
+      },
+      {
+        "name": "Matcha Latte - Getränkemischung 200g",
+        "price": "€14.90 / 200 g",
+        "url": "http://www.teaflower.de/products/matcha-latte-getrankemischung-200g",
+        "note": "Latte or flavoured powder"
+      },
+      {
+        "name": "Matcha Mango Geschmack",
+        "price": "€11.50 / 30 g",
+        "url": "http://www.teaflower.de/products/matcha-mango-geschmack",
+        "note": "Latte or flavoured powder"
+      },
+      {
+        "name": "Matcha Orange Geschmack",
+        "price": "€11.50 / 30 g",
+        "url": "http://www.teaflower.de/products/matcha-orange-geschmack",
+        "note": "Latte or flavoured powder"
       }
     ],
     "facts": [
@@ -90030,8 +90834,13 @@
       {
         "label": "teaflower.de/collections/matcha-tee",
         "url": "https://www.teaflower.de/collections/matcha-tee"
+      },
+      {
+        "label": "teaflower.de online shop",
+        "url": "http://www.teaflower.de/products/china-matcha-xiao-lu-bio"
       }
-    ]
+    ],
+    "shopFrom": "teaflower.de"
   },
   "ad2e0dfb42": {
     "about": "Teafy ® is a coffee shop in Melbourne. It sells matcha to take home through its own online shop. In its own words: “Certified organic Japanese matcha, hojicha and sencha from our family farm in Shizuoka and from Uji. Lab tested in Australia, shipped fast from Melbourne”.",
@@ -90981,13 +91790,15 @@
     "shop": [
       {
         "name": "Matcha Emerald Kirishima Supreme BIO 50 g",
+        "price": "€44 / 50 g",
         "url": "https://www.tearitual.es/tienda/matcha/matcha-emerald-kirishima-supreme-bio-50-g/",
-        "price": "44.00 EUR"
+        "note": "Kirishima, organic"
       },
       {
         "name": "Matcha Keiko Premium Bio 30 g",
+        "price": "€31 / 30 g",
         "url": "https://www.tearitual.es/tienda/matcha/keiko-tea-matcha-premium-30-gramos/",
-        "price": "31.00 EUR"
+        "note": "organic"
       }
     ],
     "facts": [
@@ -91006,8 +91817,13 @@
       {
         "label": "tearitual.es home page",
         "url": "https://www.tearitual.es/"
+      },
+      {
+        "label": "tearitual.es online shop",
+        "url": "https://www.tearitual.es/tienda/matcha/matcha-emerald-kirishima-supreme-bio-50-g/"
       }
-    ]
+    ],
+    "shopFrom": "tearitual.es"
   },
   "4bf811ebd5": {
     "about": "Teascape Coffee and Tea Bar is a café in Anaheim. Its website lists 10 matcha or hojicha items, including MATCHA HOT CHOCOLATE, Matcha Coffee, Vietnamese phin style topped with matcha foam.",
@@ -91609,54 +92425,76 @@
     "about": "Teaz-Ceai Cu Zambet is a tea room in Piatra Neamț. It sells matcha to take home through its own online shop.",
     "shop": [
       {
-        "name": "Japan Matcha Shifter Tin",
-        "url": "https://teaz.ro/produs/japan-matcha-shifter-tin/",
-        "price": "136.00 RON"
+        "name": "Japan #1 Culinary Matcha Organic* 250g",
+        "price": "334 RON / 250 g",
+        "url": "https://teaz.ro/produs/japan-1-culinary-matcha-organic-250-g/",
+        "note": "Culinary, Japan, organic"
+      },
+      {
+        "name": "Japan Aichi Premium Matcha Organic* 30g",
+        "price": "142 RON / 30 g",
+        "url": "https://teaz.ro/produs/japan-aichi-premium-matcha-organic-30-g/",
+        "note": "Saemidori/Yabukita, Aichi, First harvest, organic"
+      },
+      {
+        "name": "Japan Matcha Megumi – Ceremonial Organic* 30g",
+        "price": "200 RON / 30 g",
+        "url": "https://teaz.ro/produs/japan-matcha-megumi-ceremonial-organic-30-g/",
+        "note": "Ceremonial, Japan, organic"
+      },
+      {
+        "name": "Japan Miyazaki Ceremonial Matcha Organic* 30g",
+        "price": "230 RON / 30 g",
+        "url": "https://teaz.ro/produs/japan-miyazaki-ceremonial-matcha-organic/",
+        "note": "Ceremonial, Okumidori, Japan, First harvest, organic"
       },
       {
         "name": "Japan Miyazaki Kakushin Premium Matcha Organic* 100g",
+        "price": "366 RON / 100 g",
         "url": "https://teaz.ro/produs/japan-miyazaki-kakushin-premium-matcha-organic-100g/",
-        "price": "366.00 RON"
+        "note": "Okumidori, Japan, First harvest, organic"
       },
       {
         "name": "Japan Miyazaki Kakushin Premium Matcha Organic* 30g",
+        "price": "157 RON / 30 g",
         "url": "https://teaz.ro/produs/japan-miyazaki-kakushin-premium-matcha-organic-30g/",
-        "price": "157.00 RON"
-      },
-      {
-        "name": "Japan Uji Ceremonial Matcha Organic* 100g",
-        "url": "https://teaz.ro/produs/japan-uji-ceremonial-matcha-organic-100g/",
-        "price": "390.00 RON"
+        "note": "Okumidori, Japan, First harvest, organic"
       },
       {
         "name": "Japan Miyazaki Premium Matcha Organic* 30g",
+        "price": "190 RON / 30 g",
         "url": "https://teaz.ro/produs/japan-miyazaki-premium-matcha-organic-30g/",
-        "price": "190.00 RON"
+        "note": "Yabukita, Japan, First harvest, organic"
       },
       {
-        "name": "Japan Uji Ceremonial Matcha Organic* 25g",
-        "url": "https://teaz.ro/produs/japan-uji-ceremonial-matcha-organic-25g/",
-        "price": "132.00 RON"
+        "name": "Japan Uji Ceremonial Matcha Organic* 100g",
+        "price": "390 RON / 100 g",
+        "url": "https://teaz.ro/produs/japan-uji-ceremonial-matcha-organic-100g/",
+        "note": "Ceremonial, Samidori/Uji Hikari, Uji, First harvest, organic"
       },
       {
         "name": "Japan Uji Ceremonial Matcha Organic* 30g",
+        "price": "174 RON / 30 g",
         "url": "https://teaz.ro/produs/japan-uji-ceremonial-matcha-organic-30-g/",
-        "price": "174.00 RON"
-      },
-      {
-        "name": "Japan Uji Premium Matcha Organic* 25g",
-        "url": "https://teaz.ro/produs/japan-uji-premium-matcha-organic-25g/",
-        "price": "114.00 RON"
+        "note": "Ceremonial, Samidori/Uji Hikari, Uji, First harvest, organic"
       },
       {
         "name": "Japan Uji Premium Matcha Organic* 100g",
+        "price": "355 RON / 100 g",
         "url": "https://teaz.ro/produs/japan-uji-premium-matcha-organic-100g/",
-        "price": "355.00 RON"
+        "note": "Uji, First harvest, organic"
+      },
+      {
+        "name": "Japan Uji Premium Matcha Organic* 25g",
+        "price": "114 RON / 25 g",
+        "url": "https://teaz.ro/produs/japan-uji-premium-matcha-organic-25g/",
+        "note": "Uji, First harvest, organic"
       },
       {
         "name": "Japan Uji Premium Matcha Organic* 30g",
+        "price": "151 RON / 30 g",
         "url": "https://teaz.ro/produs/japan-uji-premium-matcha-organic-30-g/",
-        "price": "151.00 RON"
+        "note": "Uji, First harvest, organic"
       }
     ],
     "shopFrom": "teaz.ro",
@@ -91680,6 +92518,10 @@
       {
         "label": "teaz.ro home page",
         "url": "https://teaz.ro/"
+      },
+      {
+        "label": "teaz.ro online shop",
+        "url": "https://teaz.ro/produs/japan-1-culinary-matcha-organic-250-g/"
       }
     ]
   },
@@ -91687,54 +92529,76 @@
     "about": "Teaz TeaShop is a tea room in Piatra Neamț. It sells matcha to take home through its own online shop.",
     "shop": [
       {
-        "name": "Japan Matcha Shifter Tin",
-        "url": "https://teaz.ro/produs/japan-matcha-shifter-tin/",
-        "price": "136.00 RON"
+        "name": "Japan #1 Culinary Matcha Organic* 250g",
+        "price": "334 RON / 250 g",
+        "url": "https://teaz.ro/produs/japan-1-culinary-matcha-organic-250-g/",
+        "note": "Culinary, Japan, organic"
+      },
+      {
+        "name": "Japan Aichi Premium Matcha Organic* 30g",
+        "price": "142 RON / 30 g",
+        "url": "https://teaz.ro/produs/japan-aichi-premium-matcha-organic-30-g/",
+        "note": "Saemidori/Yabukita, Aichi, First harvest, organic"
+      },
+      {
+        "name": "Japan Matcha Megumi – Ceremonial Organic* 30g",
+        "price": "200 RON / 30 g",
+        "url": "https://teaz.ro/produs/japan-matcha-megumi-ceremonial-organic-30-g/",
+        "note": "Ceremonial, Japan, organic"
+      },
+      {
+        "name": "Japan Miyazaki Ceremonial Matcha Organic* 30g",
+        "price": "230 RON / 30 g",
+        "url": "https://teaz.ro/produs/japan-miyazaki-ceremonial-matcha-organic/",
+        "note": "Ceremonial, Okumidori, Japan, First harvest, organic"
       },
       {
         "name": "Japan Miyazaki Kakushin Premium Matcha Organic* 100g",
+        "price": "366 RON / 100 g",
         "url": "https://teaz.ro/produs/japan-miyazaki-kakushin-premium-matcha-organic-100g/",
-        "price": "366.00 RON"
+        "note": "Okumidori, Japan, First harvest, organic"
       },
       {
         "name": "Japan Miyazaki Kakushin Premium Matcha Organic* 30g",
+        "price": "157 RON / 30 g",
         "url": "https://teaz.ro/produs/japan-miyazaki-kakushin-premium-matcha-organic-30g/",
-        "price": "157.00 RON"
-      },
-      {
-        "name": "Japan Uji Ceremonial Matcha Organic* 100g",
-        "url": "https://teaz.ro/produs/japan-uji-ceremonial-matcha-organic-100g/",
-        "price": "390.00 RON"
+        "note": "Okumidori, Japan, First harvest, organic"
       },
       {
         "name": "Japan Miyazaki Premium Matcha Organic* 30g",
+        "price": "190 RON / 30 g",
         "url": "https://teaz.ro/produs/japan-miyazaki-premium-matcha-organic-30g/",
-        "price": "190.00 RON"
+        "note": "Yabukita, Japan, First harvest, organic"
       },
       {
-        "name": "Japan Uji Ceremonial Matcha Organic* 25g",
-        "url": "https://teaz.ro/produs/japan-uji-ceremonial-matcha-organic-25g/",
-        "price": "132.00 RON"
+        "name": "Japan Uji Ceremonial Matcha Organic* 100g",
+        "price": "390 RON / 100 g",
+        "url": "https://teaz.ro/produs/japan-uji-ceremonial-matcha-organic-100g/",
+        "note": "Ceremonial, Samidori/Uji Hikari, Uji, First harvest, organic"
       },
       {
         "name": "Japan Uji Ceremonial Matcha Organic* 30g",
+        "price": "174 RON / 30 g",
         "url": "https://teaz.ro/produs/japan-uji-ceremonial-matcha-organic-30-g/",
-        "price": "174.00 RON"
-      },
-      {
-        "name": "Japan Uji Premium Matcha Organic* 25g",
-        "url": "https://teaz.ro/produs/japan-uji-premium-matcha-organic-25g/",
-        "price": "114.00 RON"
+        "note": "Ceremonial, Samidori/Uji Hikari, Uji, First harvest, organic"
       },
       {
         "name": "Japan Uji Premium Matcha Organic* 100g",
+        "price": "355 RON / 100 g",
         "url": "https://teaz.ro/produs/japan-uji-premium-matcha-organic-100g/",
-        "price": "355.00 RON"
+        "note": "Uji, First harvest, organic"
+      },
+      {
+        "name": "Japan Uji Premium Matcha Organic* 25g",
+        "price": "114 RON / 25 g",
+        "url": "https://teaz.ro/produs/japan-uji-premium-matcha-organic-25g/",
+        "note": "Uji, First harvest, organic"
       },
       {
         "name": "Japan Uji Premium Matcha Organic* 30g",
+        "price": "151 RON / 30 g",
         "url": "https://teaz.ro/produs/japan-uji-premium-matcha-organic-30-g/",
-        "price": "151.00 RON"
+        "note": "Uji, First harvest, organic"
       }
     ],
     "shopFrom": "teaz.ro",
@@ -91758,6 +92622,10 @@
       {
         "label": "teaz.ro home page",
         "url": "https://teaz.ro/"
+      },
+      {
+        "label": "teaz.ro online shop",
+        "url": "https://teaz.ro/produs/japan-1-culinary-matcha-organic-250-g/"
       }
     ]
   },
@@ -92333,9 +93201,9 @@
     "shop": [
       {
         "name": "Matcha Shizuoka - Premium Ceremonial Grade Matcha - 「抹茶」｜静岡",
-        "url": "http://www.teetao.fi/products/matcha-shizuoka-premium-ceremonial-grade-matcha-抹茶-静岡",
-        "price": "€15.80",
-        "note": "30g"
+        "price": "€15.80 / 30 g · €25 / 50 g · €48.50 / 100 g",
+        "url": "https://teetao.fi/products/matcha-shizuoka-premium-ceremonial-grade-matcha-抹茶-静岡",
+        "note": "Ceremonial, Shizuoka"
       }
     ],
     "facts": [
@@ -92362,8 +93230,13 @@
       {
         "label": "teetao.fi home page",
         "url": "https://www.teetao.fi/"
+      },
+      {
+        "label": "teetao.fi online shop",
+        "url": "https://teetao.fi/products/matcha-shizuoka-premium-ceremonial-grade-matcha-抹茶-静岡"
       }
-    ]
+    ],
+    "shopFrom": "teetao.fi"
   },
   "64770f218a": {
     "about": "Tekla - kawa i winyle is a café in Warszawa. Its website lists 5 matcha or hojicha items, including Matcha Latte, Ice Matcha Late, Hojicha Latte.",
@@ -92569,21 +93442,19 @@
     "shop": [
       {
         "name": "Matcha",
-        "url": "https://terracafecompany.com/products/latte-copy",
-        "price": "$5.50",
-        "note": "Small 12oz"
-      },
-      {
-        "name": "Matcha Frappe",
-        "url": "https://terracafecompany.com/products/matcha-frappe",
-        "price": "$8.50",
-        "note": "Large 20oz"
+        "price": "$5.50 / 340.2 g · $6.50 / 453.6 g · $7.25 / 567 g",
+        "url": "https://www.terracafecompany.com/products/latte-copy"
       },
       {
         "name": "Matcha Cloud",
-        "url": "https://terracafecompany.com/products/matcha-cloud",
-        "price": "$7.50",
-        "note": "Medium 16oz"
+        "price": "$7.50 / 453.6 g",
+        "url": "https://www.terracafecompany.com/products/matcha-cloud"
+      },
+      {
+        "name": "Matcha Frappe",
+        "price": "$8.50 / 567 g",
+        "url": "https://www.terracafecompany.com/products/matcha-frappe",
+        "note": "Latte or flavoured powder"
       }
     ],
     "facts": [
@@ -92606,8 +93477,13 @@
       {
         "label": "terracafecompany.com/pages/menu",
         "url": "https://terracafecompany.com/pages/menu"
+      },
+      {
+        "label": "terracafecompany.com online shop",
+        "url": "https://www.terracafecompany.com/products/latte-copy"
       }
-    ]
+    ],
+    "shopFrom": "terracafecompany.com"
   },
   "181364922a": {
     "about": "Tetereta is a tea room in Vilagarcía de Arousa. It sells matcha to take home through its own online shop.",
@@ -92646,10 +93522,14 @@
     "about": "Té & Aromas (Calle De Embajadores) is a tea room in Madrid. It sells matcha to take home through its own online shop.",
     "shop": [
       {
+        "name": "BOMBONES DE MATCHA",
+        "price": "€5.50 / 100 g",
+        "url": "https://teyaromas.com/products/bombones-de-matcha"
+      },
+      {
         "name": "MATCHA FRESA",
-        "url": "https://teyaromas.com/products/matcha-fresa",
-        "price": "€18.90",
-        "note": "100G"
+        "price": "€18.90 / 100 g",
+        "url": "https://teyaromas.com/products/matcha-fresa"
       }
     ],
     "shopFrom": "teyaromas.com",
@@ -92673,6 +93553,10 @@
       {
         "label": "teyaromas.com home page",
         "url": "https://teyaromas.com/"
+      },
+      {
+        "label": "teyaromas.com online shop",
+        "url": "https://teyaromas.com/products/bombones-de-matcha"
       }
     ]
   },
@@ -92680,10 +93564,14 @@
     "about": "Té & Aromas (Calle del Conde de Romanones) is a tea room in Madrid. It sells matcha to take home through its own online shop.",
     "shop": [
       {
+        "name": "BOMBONES DE MATCHA",
+        "price": "€5.50 / 100 g",
+        "url": "https://teyaromas.com/products/bombones-de-matcha"
+      },
+      {
         "name": "MATCHA FRESA",
-        "url": "https://teyaromas.com/products/matcha-fresa",
-        "price": "€18.90",
-        "note": "100G"
+        "price": "€18.90 / 100 g",
+        "url": "https://teyaromas.com/products/matcha-fresa"
       }
     ],
     "shopFrom": "teyaromas.com",
@@ -92707,6 +93595,10 @@
       {
         "label": "teyaromas.com home page",
         "url": "https://teyaromas.com/"
+      },
+      {
+        "label": "teyaromas.com online shop",
+        "url": "https://teyaromas.com/products/bombones-de-matcha"
       }
     ]
   },
@@ -94347,14 +95239,16 @@
     "matcha": "From its website: “Dedicated to the culture of matcha, we work directly with tea gardens whose legacy continues to shape Japanese tea.”",
     "shop": [
       {
-        "name": "Organic Matcha Powder 50g",
-        "url": "https://thematchaclub.com/products/favorite-matcha-powder-30g-bag-100g-bag-ceremonial-grade-copy",
-        "price": "57.00 CHF"
+        "name": "Organic Matcha Powder 20g",
+        "price": "25 CHF / 20 g",
+        "url": "https://thematchaclub.com/products/favorite-matcha-powder-30g-bag-ceremonial-grade",
+        "note": "organic"
       },
       {
-        "name": "Organic Matcha Powder 20g",
-        "url": "https://thematchaclub.com/products/favorite-matcha-powder-30g-bag-ceremonial-grade",
-        "price": "25.00 CHF"
+        "name": "Organic Matcha Powder 50g",
+        "price": "57 CHF / 50 g",
+        "url": "https://thematchaclub.com/products/favorite-matcha-powder-30g-bag-100g-bag-ceremonial-grade-copy",
+        "note": "organic"
       }
     ],
     "shopFrom": "thematchaclub.com",
@@ -94378,6 +95272,10 @@
       {
         "label": "thematchaclub.com/pages/about-1",
         "url": "https://thematchaclub.com/pages/about-1"
+      },
+      {
+        "label": "thematchaclub.com online shop",
+        "url": "https://thematchaclub.com/products/favorite-matcha-powder-30g-bag-ceremonial-grade"
       }
     ]
   },
@@ -94386,14 +95284,16 @@
     "matcha": "From its website: “Dedicated to the culture of matcha, we work directly with tea gardens whose legacy continues to shape Japanese tea.”",
     "shop": [
       {
-        "name": "Organic Matcha Powder 50g",
-        "url": "https://thematchaclub.com/products/favorite-matcha-powder-30g-bag-100g-bag-ceremonial-grade-copy",
-        "price": "57.00 CHF"
+        "name": "Organic Matcha Powder 20g",
+        "price": "25 CHF / 20 g",
+        "url": "https://thematchaclub.com/products/favorite-matcha-powder-30g-bag-ceremonial-grade",
+        "note": "organic"
       },
       {
-        "name": "Organic Matcha Powder 20g",
-        "url": "https://thematchaclub.com/products/favorite-matcha-powder-30g-bag-ceremonial-grade",
-        "price": "25.00 CHF"
+        "name": "Organic Matcha Powder 50g",
+        "price": "57 CHF / 50 g",
+        "url": "https://thematchaclub.com/products/favorite-matcha-powder-30g-bag-100g-bag-ceremonial-grade-copy",
+        "note": "organic"
       }
     ],
     "shopFrom": "thematchaclub.com",
@@ -94417,6 +95317,10 @@
       {
         "label": "thematchaclub.com/pages/about-1",
         "url": "https://thematchaclub.com/pages/about-1"
+      },
+      {
+        "label": "thematchaclub.com online shop",
+        "url": "https://thematchaclub.com/products/favorite-matcha-powder-30g-bag-ceremonial-grade"
       }
     ]
   },
@@ -94425,14 +95329,16 @@
     "matcha": "From its website: “Dedicated to the culture of matcha, we work directly with tea gardens whose legacy continues to shape Japanese tea.”",
     "shop": [
       {
-        "name": "Organic Matcha Powder 50g",
-        "url": "https://thematchaclub.com/products/favorite-matcha-powder-30g-bag-100g-bag-ceremonial-grade-copy",
-        "price": "57.00 CHF"
+        "name": "Organic Matcha Powder 20g",
+        "price": "25 CHF / 20 g",
+        "url": "https://thematchaclub.com/products/favorite-matcha-powder-30g-bag-ceremonial-grade",
+        "note": "organic"
       },
       {
-        "name": "Organic Matcha Powder 20g",
-        "url": "https://thematchaclub.com/products/favorite-matcha-powder-30g-bag-ceremonial-grade",
-        "price": "25.00 CHF"
+        "name": "Organic Matcha Powder 50g",
+        "price": "57 CHF / 50 g",
+        "url": "https://thematchaclub.com/products/favorite-matcha-powder-30g-bag-100g-bag-ceremonial-grade-copy",
+        "note": "organic"
       }
     ],
     "shopFrom": "thematchaclub.com",
@@ -94456,6 +95362,10 @@
       {
         "label": "thematchaclub.com/pages/about-1",
         "url": "https://thematchaclub.com/pages/about-1"
+      },
+      {
+        "label": "thematchaclub.com online shop",
+        "url": "https://thematchaclub.com/products/favorite-matcha-powder-30g-bag-ceremonial-grade"
       }
     ]
   },
@@ -100880,16 +101790,15 @@
     "about": "Wonderful Matcha is a tea room in La Grange. It sells matcha to take home through its own online shop.",
     "shop": [
       {
-        "name": "Yame Master Blend Matcha",
-        "url": "http://www.wonderfulmatcha.com/products/supreme-master-blend-matcha-copy",
-        "price": "$42.00",
-        "note": "1 Ounce Tin"
+        "name": "Single Origin Blend Matcha",
+        "price": "$50 / 56.7 g · $80 / 113.4 g",
+        "url": "http://www.wonderfulmatcha.com/products/single-origin-blend-2oz-82sr3"
       },
       {
-        "name": "Single Origin Blend Matcha",
-        "url": "http://www.wonderfulmatcha.com/products/single-origin-blend-2oz-82sr3",
-        "price": "$50.00",
-        "note": "2 Ounces / Tin"
+        "name": "Yame Master Blend Matcha",
+        "price": "$42 / 28.4 g",
+        "url": "http://www.wonderfulmatcha.com/products/supreme-master-blend-matcha-copy",
+        "note": "Yame"
       }
     ],
     "facts": [
@@ -100908,8 +101817,13 @@
       {
         "label": "wonderfulmatcha.com home page",
         "url": "https://www.wonderfulmatcha.com/"
+      },
+      {
+        "label": "wonderfulmatcha.com online shop",
+        "url": "http://www.wonderfulmatcha.com/products/single-origin-blend-2oz-82sr3"
       }
-    ]
+    ],
+    "shopFrom": "wonderfulmatcha.com"
   },
   "636283a7a3": {
     "about": "Wonky Blends | South Austin is a café in Austin. Its website lists 3 matcha or hojicha items, including Saffron Matcha Latte, Matcha Americano, Matcha Latte.",
@@ -101499,29 +102413,34 @@
     "about": "Yugen Tea is a café in Vilnius. It sells matcha to take home through its own online shop.",
     "shop": [
       {
-        "name": "Meistro Uejima-san Imperial matcha, 30g/ 80g",
-        "url": "https://www.yugentea.lt/product/meistro-uejima-san-imperial-matcha-30g-80g/",
-        "price": "52.00 EUR"
-      },
-      {
-        "name": "Meistro Osada-san okumidori matcha, 20g",
-        "url": "https://www.yugentea.lt/product/osada-san-okumidori-matcha-20g/",
-        "price": "18.00 EUR"
-      },
-      {
-        "name": "Meistro Uejima-san samidori matcha, 30g/ 100g",
-        "url": "https://www.yugentea.lt/product/meistro-uejima-san-samidori-matcha-30g-100g/",
-        "price": "32.60 EUR"
+        "name": "Meistro Akky-san ceremoninė Gokou matcha, 25g",
+        "price": "€27.90 / 25 g",
+        "url": "https://www.yugentea.lt/product/ceremonine-matcha/",
+        "note": "Ceremonial, Gokou"
       },
       {
         "name": "Meistro Akky-san okumidori matcha, 25g",
+        "price": "€29.90 / 25 g",
         "url": "https://www.yugentea.lt/product/okumidori-matcha/",
-        "price": "29.90 EUR"
+        "note": "Okumidori/Gokou"
       },
       {
-        "name": "Meistro Akky-san ceremoninė Gokou matcha, 25g",
-        "url": "https://www.yugentea.lt/product/ceremonine-matcha/",
-        "price": "27.90 EUR"
+        "name": "Meistro Osada-san okumidori matcha, 20g",
+        "price": "€18 / 20 g",
+        "url": "https://www.yugentea.lt/product/osada-san-okumidori-matcha-20g/",
+        "note": "Okumidori"
+      },
+      {
+        "name": "Meistro Uejima-san Imperial matcha, 30g/ 80g",
+        "price": "€52 / 30 g",
+        "url": "https://www.yugentea.lt/product/meistro-uejima-san-imperial-matcha-30g-80g/",
+        "note": "Samidori/Gokou/Uji Hikari"
+      },
+      {
+        "name": "Meistro Uejima-san samidori matcha, 30g/ 100g",
+        "price": "€32.60 / 30 g",
+        "url": "https://www.yugentea.lt/product/meistro-uejima-san-samidori-matcha-30g-100g/",
+        "note": "Samidori"
       }
     ],
     "facts": [
@@ -101540,8 +102459,13 @@
       {
         "label": "yugentea.lt home page",
         "url": "https://www.yugentea.lt/"
+      },
+      {
+        "label": "yugentea.lt online shop",
+        "url": "https://www.yugentea.lt/product/ceremonine-matcha/"
       }
-    ]
+    ],
+    "shopFrom": "yugentea.lt"
   },
   "a4868ea14c": {
     "about": "雪の晶 is a dessert shop in 福岡市. Its website lists 3 matcha or hojicha items, including 高級抹茶を使用した風味豊かな抹茶フレーバー, 抹茶ロール, 抹茶ミルクシェイク.",
@@ -115250,8 +116174,8 @@
     "shop": [
       {
         "name": "Matcha Premium 100gr",
-        "price": "15,90€",
-        "url": "https://www.teytal.com/"
+        "price": "€15.90 / 100 g",
+        "url": "http://teytal.com/products/matcha-teytal"
       }
     ],
     "shopFrom": "teytal.com",
@@ -115266,6 +116190,10 @@
       {
         "label": "teytal.com product page",
         "url": "https://www.teytal.com/"
+      },
+      {
+        "label": "teytal.com online shop",
+        "url": "http://teytal.com/products/matcha-teytal"
       }
     ]
   },
@@ -115430,28 +116358,28 @@
     "shop": [
       {
         "name": "TÉ MATCHA ECO 30GR",
-        "price": "9,95 €",
-        "url": "https://teacolors.es/categoria/matcha/"
+        "price": "€9.95 / 30 g",
+        "url": "https://teacolors.es/producto/te-matcha-eco-30gr/"
       },
       {
         "name": "TÉ MATCHA ECO 30GR GR PREMIUM",
-        "price": "14,95 €",
-        "url": "https://teacolors.es/categoria/matcha/"
+        "price": "€14.95 / 30 g",
+        "url": "https://teacolors.es/producto/te-matcha-eco-30gr-gr-premium/"
       },
       {
         "name": "TÉ MATCHA ECO 80GR",
-        "price": "17,95 €",
-        "url": "https://teacolors.es/categoria/matcha/"
+        "price": "€17.95 / 80 g",
+        "url": "https://teacolors.es/producto/te-matcha-eco-80gr/"
       },
       {
         "name": "TÉ MATCHA ECO 80GR PREMIUM",
-        "price": "32,95 €",
-        "url": "https://teacolors.es/categoria/matcha/"
+        "price": "€32.95 / 80 g",
+        "url": "https://teacolors.es/producto/te-matcha-eco-80gr-premium/"
       },
       {
         "name": "TÉ MATCHA VAINILLA ECO 80 GR",
-        "price": "17,95 €",
-        "url": "https://teacolors.es/categoria/matcha/"
+        "price": "€17.95 / 80 g",
+        "url": "https://teacolors.es/producto/te-matcha-vainilla-eco-80-gr/"
       }
     ],
     "shopFrom": "teacolors.es",
@@ -115466,6 +116394,10 @@
       {
         "label": "teacolors.es product page",
         "url": "https://teacolors.es/categoria/matcha/"
+      },
+      {
+        "label": "teacolors.es online shop",
+        "url": "https://teacolors.es/producto/te-matcha-eco-30gr/"
       }
     ]
   },
@@ -115501,8 +116433,9 @@
     "shop": [
       {
         "name": "Ceremonial Matcha Tea Organic – Ιαπωνία 30g",
-        "price": "20.00€",
-        "url": "https://www.alexandroscoffees.gr/product-category/%cf%84%cf%83%ce%ac%ce%b9/matcha-tea/"
+        "price": "€20 / 30 g",
+        "url": "https://www.alexandroscoffees.gr/product/matcha-tea-organic-30g/",
+        "note": "Ceremonial, organic"
       }
     ],
     "shopFrom": "alexandroscoffees.gr",
@@ -115517,6 +116450,10 @@
       {
         "label": "alexandroscoffees.gr product page",
         "url": "https://www.alexandroscoffees.gr/product-category/%cf%84%cf%83%ce%ac%ce%b9/matcha-tea/"
+      },
+      {
+        "label": "alexandroscoffees.gr online shop",
+        "url": "https://www.alexandroscoffees.gr/product/matcha-tea-organic-30g/"
       }
     ]
   },
@@ -115524,13 +116461,14 @@
     "shop": [
       {
         "name": "Matcha 100% pure Japan Simara 200 gram",
-        "price": "€ 43,55",
-        "url": "https://www.brandsmakoffie.nl/webshop/"
+        "price": "€43.55 / 200 g",
+        "url": "https://www.brandsmakoffie.nl/matcha-100-pure-japan-simara-200-gram/",
+        "note": "Japan"
       },
       {
         "name": "Matcha Simara 250 gram",
-        "price": "€ 35,45",
-        "url": "https://www.brandsmakoffie.nl/webshop/"
+        "price": "€35.45 / 250 g",
+        "url": "https://www.brandsmakoffie.nl/matcha-simara-250-gram/"
       }
     ],
     "shopFrom": "brandsmakoffie.nl",
@@ -115545,6 +116483,10 @@
       {
         "label": "brandsmakoffie.nl product page",
         "url": "https://www.brandsmakoffie.nl/webshop/"
+      },
+      {
+        "label": "brandsmakoffie.nl online shop",
+        "url": "https://www.brandsmakoffie.nl/matcha-100-pure-japan-simara-200-gram/"
       }
     ]
   },
@@ -115580,8 +116522,9 @@
     "shop": [
       {
         "name": "Ceremonial Matcha Tea Organic – Ιαπωνία 30g",
-        "price": "20.00€",
-        "url": "https://www.alexandroscoffees.gr/product-category/%cf%84%cf%83%ce%ac%ce%b9/matcha-tea/"
+        "price": "€20 / 30 g",
+        "url": "https://www.alexandroscoffees.gr/product/matcha-tea-organic-30g/",
+        "note": "Ceremonial, organic"
       }
     ],
     "shopFrom": "alexandroscoffees.gr",
@@ -115596,6 +116539,10 @@
       {
         "label": "alexandroscoffees.gr product page",
         "url": "https://www.alexandroscoffees.gr/product-category/%cf%84%cf%83%ce%ac%ce%b9/matcha-tea/"
+      },
+      {
+        "label": "alexandroscoffees.gr online shop",
+        "url": "https://www.alexandroscoffees.gr/product/matcha-tea-organic-30g/"
       }
     ]
   },
@@ -123943,6 +124890,315 @@
       {
         "label": "aromacraftcoffee.com menu",
         "url": "https://www.aromacraftcoffee.com/menu"
+      }
+    ]
+  },
+  "2ffdae1caa": {
+    "shop": [
+      {
+        "name": "Asahina Kirari matcha – prémium matcha – 30g dobozban – Fujieda, Japán",
+        "price": "9,500 HUF / 30 g",
+        "url": "https://flyingbirdteahouse.hu/termek/asahina-kirari-matcha-premium-matcha-30g-dobozban-okabe-japan/",
+        "note": "Saemidori/Tsuyuhikari"
+      },
+      {
+        "name": "Asahina RYUUSEI – „Meteor” Matcha – Shizuoka, Okabe | 40g",
+        "price": "8,800 HUF / 40 g",
+        "url": "https://flyingbirdteahouse.hu/termek/asahina-ryuusei-meteor-matcha-shizuoka-okabe-40g-2/",
+        "note": "Shizuoka"
+      },
+      {
+        "name": "Asahina Tsuyuhikari matcha – prémium matcha – 30g dobozban – Fujieda, Japán",
+        "price": "9,500 HUF / 30 g",
+        "url": "https://flyingbirdteahouse.hu/termek/asahina-tsuyuhikari-matcha-premium-matcha-30g-dobozban-fujieda-japan/",
+        "note": "Tsuyuhikari"
+      },
+      {
+        "name": "Bikouen Matcha Eiho 永保 – “Örök Oltalom” Kyoto, Uji 20gr",
+        "price": "14,500 HUF / 20 g",
+        "url": "https://flyingbirdteahouse.hu/termek/bikouen-matcha-eiho-%e6%b0%b8%e4%bf%9d-orok-oltalom-kyoto-uji-20gr/",
+        "note": "Uji/Kyoto"
+      },
+      {
+        "name": "Bikouen Matcha Hiun 飛雲 Fátyol Felhő | 40g-os fémdoboz, Kyoto, Uji",
+        "price": "11,900 HUF / 40 g",
+        "url": "https://flyingbirdteahouse.hu/termek/bikouen-matcha-hiun-%e9%a3%9b%e9%9b%b2-fatyol-felho-40g-os-femdoboz-kyoto-uji-2/",
+        "note": "Uji/Kyoto"
+      },
+      {
+        "name": "Bikouen Matcha Hyakka 百華- “Százszorszép” – 20gr-os koicha fémdobozban",
+        "price": "16,900 HUF / 20 g",
+        "url": "https://flyingbirdteahouse.hu/termek/bikouen-matcha-hyakka-%e7%99%be%e8%8f%af-szazszorszep-bloom-20gr-os-femdobozban-2/"
+      },
+      {
+        "name": "Bikouen Matcha Ikujyaku 憶昔 – Uji koicha matcha 20g",
+        "price": "17,600 HUF / 20 g",
+        "url": "https://flyingbirdteahouse.hu/termek/bikouen-matcha-ikujyaku-%e6%86%b6%e6%98%94-uji-koicha-matcha-20g/",
+        "note": "Uji"
+      },
+      {
+        "name": "Bikouen Matcha Oimatsu 老松 – „Öreg Fenyő” – 40gr fémdobozban. Kyoto, Uji",
+        "price": "17,900 HUF / 40 g",
+        "url": "https://flyingbirdteahouse.hu/termek/bikouen-matcha-oimatsu-%e8%80%81%e6%9d%be-oreg-fenyo-40gr-femdobozban-kyoto-uji/",
+        "note": "Uji/Kyoto"
+      },
+      {
+        "name": "Bikouen Matcha Umonji 宇文字 | 40g-os fémdobozban. Kyoto, Uji",
+        "price": "13,900 HUF / 40 g",
+        "url": "https://flyingbirdteahouse.hu/termek/bikouen-matcha-umonji-%e5%ae%87%e6%96%87%e5%ad%97-40g-os-femdobozban-kyoto-uji-2/",
+        "note": "Uji/Kyoto"
+      },
+      {
+        "name": "Bikouen Matcha – Mori no Shiro 森の白, Fehér Erdő | 40g",
+        "price": "10,800 HUF / 40 g",
+        "url": "https://flyingbirdteahouse.hu/termek/bikouen-matcha-mori-no-shiro-%e6%a3%ae%e3%81%ae%e7%99%bd-feher-erdo-40g-2/"
+      },
+      {
+        "name": "Maiougi Matcha – Asahina tea – 40g visszazárható tasakban – prémium shizuokai matcha",
+        "price": "9,800 HUF / 40 g",
+        "url": "https://flyingbirdteahouse.hu/termek/maiougi-matcha-asahina-tea-40g-visszazarhato-tasakban-premium-shizuokai-matcha/",
+        "note": "Shizuoka"
+      },
+      {
+        "name": "Master’s Blend Asahina organikus prémium matcha – 30g – Okabe, Japán",
+        "price": "8,200 HUF / 30 g",
+        "url": "https://flyingbirdteahouse.hu/termek/masters-blend-asahina-organikus-premium-matcha-30g-okabe-japan-2/"
+      },
+      {
+        "name": "Matcha Hanakago, Asahina tea 40g-os visszazárható tasakban – frissítő shizuokai matcha",
+        "price": "8,400 HUF / 40 g",
+        "url": "https://flyingbirdteahouse.hu/termek/matcha-hanakago-asahina-tea-40g-os-visszazarhato-tasakban-frissito-shizuokai-matcha-2/",
+        "note": "Shizuoka"
+      },
+      {
+        "name": "Matcha Temari – Asahina tea 40g, visszazárható tasakban – Okabe, Japán",
+        "price": "7,800 HUF / 40 g",
+        "url": "https://flyingbirdteahouse.hu/termek/matcha-temari-asahina-tea-40g-visszazarhato-tasakban-okabe-japan-4/"
+      },
+      {
+        "name": "Organic Asahina Matcha – Bársonyos, krémes textúrájú bio matcha, prémium kategória – 40g",
+        "price": "9,600 HUF / 40 g",
+        "url": "https://flyingbirdteahouse.hu/termek/organic-asahina-matcha-barsonyos-kremes-texturaju-bio-matcha-premium-kategoria-40g-2/",
+        "note": "organic"
+      },
+      {
+        "name": "Uji Matcha Obuku – lágy aroma, 40g fémdobozban – Kyoto",
+        "price": "11,800 HUF / 40 g",
+        "url": "https://flyingbirdteahouse.hu/termek/uji-matcha-obuku-lagy-aroma-40g-femdobozban-kyoto/",
+        "note": "Okumidori, Uji/Kyoto"
+      },
+      {
+        "name": "Uji Matcha SHO – Yamakita Yuji teamester teája, Uji, Kyoto – 30g",
+        "price": "10,500 HUF / 30 g",
+        "url": "https://flyingbirdteahouse.hu/termek/uji-matcha-sho-yamakita-yuji-teamester-teaja-uji-kyoto-30g/",
+        "note": "Uji/Kyoto"
+      },
+      {
+        "name": "Uji Matcha Saemidori – Yamakita Yuji teamester teája, Uji, Kyoto 30g",
+        "price": "9,800 HUF / 30 g",
+        "url": "https://flyingbirdteahouse.hu/termek/uji-matcha-saemidori-yamakita-yuji-teamester-teaja-uji-kyoto-30g/",
+        "note": "Saemidori, Uji/Kyoto"
+      },
+      {
+        "name": "Bikouen Kyonoka Matcha, prémium latte matcha! | 80g",
+        "price": "13,900 HUF / 80 g",
+        "url": "https://flyingbirdteahouse.hu/termek/bikouen-kyonoka-matcha-premium-latte-matcha-80g/",
+        "note": "Latte or flavoured powder"
+      }
+    ],
+    "shopFrom": "flyingbirdteahouse.hu",
+    "sources": [
+      {
+        "label": "flyingbirdteahouse.hu online shop",
+        "url": "https://flyingbirdteahouse.hu/termek/asahina-kirari-matcha-premium-matcha-30g-dobozban-okabe-japan/"
+      }
+    ],
+    "about": "Flying Bird Tea House sells matcha in its own online shop.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.flyingbirdteahouse.hu/"
+      }
+    ]
+  },
+  "20663064db": {
+    "shop": [
+      {
+        "name": "MATCHA NK. Profesionali pakuotė 1 kg KAINA SU PVM!",
+        "price": "€190 / 1 kg",
+        "url": "http://ikigaitea.lt/products/matcha-gerimams-profesionali-pakuote-1"
+      },
+      {
+        "name": "NAUJIENA!      IKIGAI Tea MATCHA MIYAZAKI, 25 g",
+        "price": "€36 / 25 g",
+        "url": "http://ikigaitea.lt/products/ikigai-tea-matcha-miyazaki"
+      }
+    ],
+    "shopFrom": "ikigaitea.lt",
+    "sources": [
+      {
+        "label": "ikigaitea.lt online shop",
+        "url": "http://ikigaitea.lt/products/matcha-gerimams-profesionali-pakuote-1"
+      }
+    ],
+    "about": "IkigaiTea.lt sells matcha in its own online shop.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://ikigaitea.lt/"
+      }
+    ]
+  },
+  "83f884a906": {
+    "shop": [
+      {
+        "name": "AYASHIRABE MATCHA",
+        "price": "$31.50 / 43 g",
+        "url": "https://www.kitchoan.com/product/ayashirabe-matcha/"
+      },
+      {
+        "name": "MATCHA BAUMKUCHEN",
+        "price": "$31 / 303 g",
+        "url": "https://www.kitchoan.com/product/matcha-baumkuchen/"
+      },
+      {
+        "name": "MATCHA CASTELLA",
+        "price": "$31 / 300 g",
+        "url": "https://www.kitchoan.com/product/matcha-castella/"
+      },
+      {
+        "name": "MATCHA CHEESE BOUCHEE(MANMARI)",
+        "price": "$26.70 / 34 g",
+        "url": "https://www.kitchoan.com/product/matcha-cheese-boucheemanmari/"
+      },
+      {
+        "name": "MATCHA SENBEI",
+        "price": "$31.50 / 36 g",
+        "url": "https://www.kitchoan.com/product/matcha-senbei/"
+      }
+    ],
+    "shopFrom": "kitchoan.com",
+    "sources": [
+      {
+        "label": "kitchoan.com online shop",
+        "url": "https://www.kitchoan.com/product/ayashirabe-matcha/"
+      }
+    ],
+    "about": "K Minamoto sells matcha in its own online shop.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.kitchoan.com/"
+      }
+    ]
+  },
+  "38e1fa74af": {
+    "shop": [
+      {
+        "name": "AYASHIRABE MATCHA",
+        "price": "$31.50 / 43 g",
+        "url": "https://www.kitchoan.com/product/ayashirabe-matcha/"
+      },
+      {
+        "name": "MATCHA BAUMKUCHEN",
+        "price": "$31 / 303 g",
+        "url": "https://www.kitchoan.com/product/matcha-baumkuchen/"
+      },
+      {
+        "name": "MATCHA CASTELLA",
+        "price": "$31 / 300 g",
+        "url": "https://www.kitchoan.com/product/matcha-castella/"
+      },
+      {
+        "name": "MATCHA CHEESE BOUCHEE(MANMARI)",
+        "price": "$26.70 / 34 g",
+        "url": "https://www.kitchoan.com/product/matcha-cheese-boucheemanmari/"
+      },
+      {
+        "name": "MATCHA SENBEI",
+        "price": "$31.50 / 36 g",
+        "url": "https://www.kitchoan.com/product/matcha-senbei/"
+      }
+    ],
+    "shopFrom": "kitchoan.com",
+    "sources": [
+      {
+        "label": "kitchoan.com online shop",
+        "url": "https://www.kitchoan.com/product/ayashirabe-matcha/"
+      }
+    ],
+    "about": "Minamoto Kitchoan (San Jose) sells matcha in its own online shop.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.kitchoan.com"
+      }
+    ]
+  },
+  "88c82c40d5": {
+    "shop": [
+      {
+        "name": "AYASHIRABE MATCHA",
+        "price": "$31.50 / 43 g",
+        "url": "https://www.kitchoan.com/product/ayashirabe-matcha/"
+      },
+      {
+        "name": "MATCHA BAUMKUCHEN",
+        "price": "$31 / 303 g",
+        "url": "https://www.kitchoan.com/product/matcha-baumkuchen/"
+      },
+      {
+        "name": "MATCHA CASTELLA",
+        "price": "$31 / 300 g",
+        "url": "https://www.kitchoan.com/product/matcha-castella/"
+      },
+      {
+        "name": "MATCHA CHEESE BOUCHEE(MANMARI)",
+        "price": "$26.70 / 34 g",
+        "url": "https://www.kitchoan.com/product/matcha-cheese-boucheemanmari/"
+      },
+      {
+        "name": "MATCHA SENBEI",
+        "price": "$31.50 / 36 g",
+        "url": "https://www.kitchoan.com/product/matcha-senbei/"
+      }
+    ],
+    "shopFrom": "kitchoan.com",
+    "sources": [
+      {
+        "label": "kitchoan.com online shop",
+        "url": "https://www.kitchoan.com/product/ayashirabe-matcha/"
+      }
+    ],
+    "about": "Minamoto Kitchoan (Honolulu) sells matcha in its own online shop.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.kitchoan.com/"
+      }
+    ]
+  },
+  "f7b6317d2b": {
+    "shop": [
+      {
+        "name": "Premium Matcha Kotobuki 40gr",
+        "price": "€39 / 40 g",
+        "url": "https://teabyteacoachken.be/product/premium-matcha-kotobuki-40gr-2/",
+        "note": "Ceremonial, First harvest"
+      }
+    ],
+    "shopFrom": "teabyteacoachken.be",
+    "sources": [
+      {
+        "label": "teabyteacoachken.be online shop",
+        "url": "https://teabyteacoachken.be/product/premium-matcha-kotobuki-40gr-2/"
+      }
+    ],
+    "about": "Tea By Teacoach.ken sells matcha in its own online shop.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "www.teabyteacoachken.be"
       }
     ]
   }
