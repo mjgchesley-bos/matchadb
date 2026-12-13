@@ -22,7 +22,10 @@ export type SupplierPage = {
   order_url: string | null;
   links: Record<string, string>;
   section_order?: string[] | null;   // the owner's card order (null: standard)
+  certificates?: SupplierCertificate[] | null;   // shown at the top of the page (supabase/supplier_certificates.sql)
 };
+export type SupplierCertificate = { path: string; name: string };
+export const MAX_CERTIFICATES = 8;
 export type SupplierPhoto = { id: string; path: string; caption: string | null; sort: number };
 export type SupplierFile = { id: string; path: string; label: string; kind: "pdf" | "image"; sort: number };
 export type SupplierProduct = PublicProduct;

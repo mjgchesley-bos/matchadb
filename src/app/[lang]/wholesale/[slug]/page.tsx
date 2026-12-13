@@ -42,6 +42,7 @@ import { getSupplierOwnerData, supplierHasOwner } from "@/lib/supplier-owner-ser
 import { ownedPageFreshness } from "@/lib/cafe-owner-page-server";
 import { OwnerFreshness } from "@/components/OwnerFreshness";
 import { SupplierOwnerSections } from "@/components/SupplierOwnerSections";
+import { SupplierCertificates } from "@/components/SupplierCertificates";
 import { ClaimButton } from "@/components/ClaimButton";
 import { WholesaleMessageButton } from "@/components/WholesaleMessageButton";
 import { ShortlistButton, WholesaleShortlistTray } from "@/components/WholesaleShortlist";
@@ -133,6 +134,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
         </div>
         {owner?.page.tagline && <p className="mt-3 font-display text-lg text-forest">{owner.page.tagline}</p>}
         {hasOwner && <p className="mt-3"><span className="inline-flex items-center gap-1.5 rounded-full border border-matcha bg-matcha-soft px-3 py-0.5 text-xs font-medium text-forest">&#10003; Verified supplier account</span></p>}
+        {owner?.page.certificates && <SupplierCertificates name={s.name} items={owner.page.certificates} />}
         <p className="mt-4 max-w-3xl text-lg text-ink-muted leading-relaxed">{s.summary}</p>
         <p className="mt-5 flex flex-wrap items-center gap-3 border-t border-line pt-5">
           <a

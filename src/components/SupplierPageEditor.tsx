@@ -10,7 +10,7 @@ import { OK_IMAGE, shrinkImage, shrinkLogo } from "@/lib/image-upload";
 import { DemoCtx, useSb } from "@/lib/demo";
 import { DEMO_SUPPLIER } from "@/lib/demo-supplier-data";
 import { cafeMediaUrl } from "@/lib/cafe-owner-page";
-import { SUPPLIER_NETWORKS, SUPPLIER_TERMS, type SupplierFile, type SupplierPage, type SupplierPhoto } from "@/lib/supplier-owner-page";
+import { MAX_CERTIFICATES, SUPPLIER_NETWORKS, SUPPLIER_TERMS, type SupplierCertificate, type SupplierFile, type SupplierPage, type SupplierPhoto } from "@/lib/supplier-owner-page";
 
 // The wholesaler's editor: the business profile a supplier customises (logo, cover photo, about, ordering terms, contact and links, photos, catalog files, products).
 // It is the wholesale twin of the café page editor. Everything saved appears on the supplier's /wholesale/<slug> page (supabase/supplier_pages.sql).
@@ -34,6 +34,7 @@ export function SupplierPageEditor() {
   const [photos, setPhotos] = useState<SupplierPhoto[]>([]);
   const [files, setFiles] = useState<SupplierFile[]>([]);
   const [fileLabel, setFileLabel] = useState("Catalog");
+  const [certName, setCertName] = useState("");
   const [msg, setMsg] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [dirty, setDirty] = useState(false);
@@ -181,6 +182,44 @@ export function SupplierPageEditor() {
     setBusy(false);
   };
 
+  const certs = page.certificates ?? [];
+  const saveCerts = async (next: SupplierCertificate[]) => {
+    const { error } = await supabase().from("supplier_pages").upsert({ slug: sup.slug, certificates: next }, { onConflict: "slug" });
+    if (error) return false;
+    setPage((p) => (p ? { ...p, certificates: next } : p));
+    await revalidate();
+    return true;
+  };
+  const addCerts = async (list: FileList | null) => {
+    if (!list || !list.length) return;
+    setBusy(true);
+    setMsg(null);
+    let next = certs, note = "Certificate saved. It shows at the top of your page within about 5 minutes.";
+    for (const file of [...list]) {
+      if (next.length >= MAX_CERTIFICATES) { note = `You can add up to ${MAX_CERTIFICATES} certificates.`; break; }
+      const isPdf = file.type === "application/pdf";
+      if (!isPdf && !OK_IMAGE.test(file.type)) { note = "Certificates must be a JPEG, PNG or WebP picture, or a PDF."; break; }
+      if (isPdf && file.size > 8 * 1024 * 1024) { note = "That PDF is over 8 MB. Try a smaller one."; break; }
+      let path: string | null;
+      try { path = isPdf ? await put(file, "pdf", "application/pdf") : await put(await shrinkImage(file, 2000), "jpg", "image/jpeg"); }
+      catch { note = "That picture couldn't be read. Try a JPEG or PNG."; break; }
+      if (!path) { note = "The upload didn't go through. Try a smaller file."; break; }
+      const name = (list.length === 1 && certName.trim()) || file.name.replace(/\.[^.]+$/, "").trim() || "Certificate";
+      const grown = [...next, { path, name: name.slice(0, 60) }];
+      if (!(await saveCerts(grown))) { await rm(path); note = "That didn't save. Please try again."; break; }
+      next = grown;
+    }
+    setCertName("");
+    setMsg(note);
+    setBusy(false);
+  };
+  const delCert = async (c: SupplierCertificate) => {
+    setBusy(true);
+    if (await saveCerts(certs.filter((x) => x.path !== c.path))) await rm(c.path);
+    else setMsg("That didn't save. Please try again.");
+    setBusy(false);
+  };
+
   const addFile = async (file: File | undefined) => {
     if (!file) return;
     const isPdf = file.type === "application/pdf";
@@ -242,6 +281,36 @@ export function SupplierPageEditor() {
             <input type="file" accept="image/jpeg,image/png,image/webp" className="sr-only" onChange={(e) => { void setImage("cover", e.target.files?.[0]); e.target.value = ""; }} />
           </label>
           {page.cover_path && <button type="button" disabled={busy} onClick={() => void clearImage("cover")} className="text-sm text-ink-muted underline hover:text-ink disabled:opacity-50">Remove cover photo</button>}
+        </div>
+      </section>
+
+      <section className={box} aria-labelledby="sce-h">
+        <h2 id="sce-h" className={h2}>Certificates</h2>
+        <p className="mt-1 text-sm text-ink-muted">Organic, JAS, food safety, lab results. Pictures or PDFs, up to {MAX_CERTIFICATES}. They show at the top of your page as soon as you add them. Cover any private details first, because anyone can open them.</p>
+        {certs.length > 0 && (
+          <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4">
+            {certs.map((c) => (
+              <li key={c.path} className="flex flex-col gap-2">
+                <a href={cafeMediaUrl(c.path)} target="_blank" rel="noopener noreferrer" className="block">
+                  {c.path.endsWith(".pdf") ? (
+                    <span className="flex h-32 items-center justify-center rounded-sm border border-line bg-paper font-mono text-sm text-forest">PDF</span>
+                  ) : (
+                    // eslint-disable-next-line @next/next/no-img-element -- certificate picture
+                    <img src={cafeMediaUrl(c.path)} alt={c.name} className="h-32 w-full rounded-sm border border-line bg-paper object-contain p-1" />
+                  )}
+                </a>
+                <p className="break-words text-sm text-ink">{c.name}</p>
+                <button type="button" disabled={busy} onClick={() => void delCert(c)} className="self-start text-sm text-ink-muted underline hover:text-ink disabled:opacity-50">Remove</button>
+              </li>
+            ))}
+          </ul>
+        )}
+        <div className="mt-3 flex flex-wrap items-center gap-3">
+          <label className={lbl}>Name it<input maxLength={60} value={certName} onChange={(e) => setCertName(e.target.value)} placeholder="e.g. JAS Organic 2026" className={`${input} !mt-0 w-56`} /></label>
+          <label className={`${pill} ${busy || certs.length >= MAX_CERTIFICATES ? "pointer-events-none opacity-60" : ""}`}>
+            Upload certificates
+            <input type="file" multiple accept="application/pdf,image/jpeg,image/png,image/webp" className="sr-only" onChange={(e) => { void addCerts(e.target.files); e.target.value = ""; }} />
+          </label>
         </div>
       </section>
 
