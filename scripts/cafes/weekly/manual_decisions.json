@@ -26508,9 +26508,9 @@
 "at": "2026-11-12"
 },
 "fsq585f5c0": {
-"d": "KEEP",
-"r": "name-only web check: MACCHA HOUSE Kawaramachi store, matcha tiramisu and matcha drinks",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "duplicate of MACCHA HOUSE 京都河原町 (04f1baae30): same address, 382 米屋町",
+"at": "2026-12-12"
 },
 "fsq6a3cbb9": {
 "d": "KEEP",
@@ -26548,9 +26548,9 @@
 "at": "2026-11-12"
 },
 "fsq5d2351e": {
-"d": "KEEP",
-"r": "name-only web check: MACCHA HOUSE 抹茶館 Kawaramachi: matcha dessert and drink shop, open daily",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "duplicate of MACCHA HOUSE 京都河原町 (04f1baae30): same address, 382 米屋町",
+"at": "2026-12-12"
 },
 "3c9c136911": {
 "d": "KEEP",
@@ -31963,9 +31963,9 @@
 "at": "2026-11-12"
 },
 "a7d5eaeab5": {
-"d": "KEEP",
-"r": "second pass: Sells matcha-blended green tea product",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "closed: own site lists this branch as closed",
+"at": "2026-12-13"
 },
 "fsq4da1565": {
 "d": "KEEP",
@@ -59336,12 +59336,9 @@
 "q": "MATCHA CAKE - FREEDOM CAKES Volver Tienda tartas Tartas Veganas para Eventos y Bodas Tarta"
 },
 "003a08200e": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://www.ceciliesices.com/specialty-gourmet",
-"q": "owered green tea to pack-a-punch (gluten free) ​ Matcha Mochi Crisp a matcha cream ice with the addition of choc. crisp pearls and mochi pieces; powere"
+"d": "REMOVE",
+"r": "dessert only: no matcha drink verified",
+"at": "2026-12-13"
 },
 "b80f7cd961": {
 "d": "KEEP",
@@ -66640,12 +66637,9 @@
 "q": "苺のショートケーキ 520円+TAX 季節ケーキ4月頃～9月頃 ない場合もあります ブルーベリーのベイクドチーズタルト 480円+TAX 抹茶のモンブラン 500円+TAX 季節ケーキ10月頃～4月頃 ない場合もあります 杏子のキャラメルチーズタルト 500円+TAX 栗のモンブラン 460円+TAX 季節ケーキ６月"
 },
 "d720df79dd": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site; live re-read:",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "http://www.chachacha.co.jp/",
-"q": "る黒糖の甘みにほうじ茶の渋みがベストマッチ。 切り立て本わらび餅黒糖抹茶 できたての本わらび餅をその場でいただけます。コクのある黒糖の甘みに抹茶の苦みが絶妙に合います。 切り立て本わらび餅きな粉 できたての本わらび餅をその場でいただけます。コクのあ"
+"d": "REMOVE",
+"r": "closed: own site says the Fezan store at this address closed 2026-08-31",
+"at": "2026-12-13"
 },
 "d7c80af637": {
 "d": "KEEP",
@@ -82081,24 +82075,104 @@
 "r": "owner checked 2026-12-08: no",
 "at": "2026-12-08"
 },
-"fsq6288e7b": {
-"d": "REMOVE",
-"r": "duplicate of Matchasome Torstraße (1cc794c3ea); Happy Matcha is a drink name (2026-12-11)",
-"at": "2026-12-11"
-},
-"fsq585f5c0": {
-"d": "REMOVE",
-"r": "duplicate of MACCHA HOUSE 京都河原町 (04f1baae30): same address, 382 米屋町",
-"at": "2026-12-12"
-},
-"fsq5d2351e": {
-"d": "REMOVE",
-"r": "duplicate of MACCHA HOUSE 京都河原町 (04f1baae30): same address, 382 米屋町",
-"at": "2026-12-12"
-},
 "2d59f34189": {
 "d": "REMOVE",
 "r": "closed: own ordering site announces Greenology New Canaan has closed",
 "at": "2026-12-12"
+},
+"5be515eae9": {
+"d": "REMOVE",
+"r": "closed: own site says the counter is permanently closed",
+"at": "2026-12-13"
+},
+"30012b0715": {
+"d": "REMOVE",
+"r": "closed: own site says the retail location is permanently closed",
+"at": "2026-12-13"
+},
+"f82fb210e3": {
+"d": "REMOVE",
+"r": "closed: own site says it has closed its doors",
+"at": "2026-12-13"
+},
+"36208499ec": {
+"d": "REMOVE",
+"r": "closed: own site says this restaurant is permanently closed",
+"at": "2026-12-13"
+},
+"da0b3200e7": {
+"d": "REMOVE",
+"r": "closed: own site says the cafe has closed, events only",
+"at": "2026-12-13"
+},
+"2e637f9b35": {
+"d": "REMOVE",
+"r": "closed: own site says the shop is closed, beans sold only",
+"at": "2026-12-13"
+},
+"01643af1a6": {
+"d": "REMOVE",
+"r": "closed: own site says the shop is closed",
+"at": "2026-12-13"
+},
+"fsqdfb6f37": {
+"d": "REMOVE",
+"r": "closed: own site says it closed at the end of 2024",
+"at": "2026-12-13"
+},
+"24e8a5c745": {
+"d": "REMOVE",
+"r": "closed: own site announced closing at the end of May 2026",
+"at": "2026-12-13"
+},
+"ee577c7184": {
+"d": "REMOVE",
+"r": "closed: own site says permanently closed",
+"at": "2026-12-13"
+},
+"fsq49d36a6": {
+"d": "REMOVE",
+"r": "closed: own site announced final retail day June 14 2026",
+"at": "2026-12-13"
+},
+"f6762d9733": {
+"d": "REMOVE",
+"r": "closed: own site says the teashop at this address is permanently closed",
+"at": "2026-12-13"
+},
+"89e7d8a313": {
+"d": "REMOVE",
+"r": "closed: own site says this address is permanently closed",
+"at": "2026-12-13"
+},
+"296d0ee996": {
+"d": "REMOVE",
+"r": "closed: own site says permanently closed",
+"at": "2026-12-13"
+},
+"7f59cf352e": {
+"d": "REMOVE",
+"r": "closed: own site says the Clyde Hill shop is permanently closed",
+"at": "2026-12-13"
+},
+"1b225e37c1": {
+"d": "REMOVE",
+"r": "not a venue: local news website",
+"at": "2026-12-13"
+},
+"dc50fb6de9": {
+"d": "REMOVE",
+"r": "restaurant/bakery: matcha in dessert only, no matcha drink",
+"at": "2026-12-13"
+},
+"fsq4bbfa13": {
+"d": "REMOVE",
+"r": "restaurant: matcha in dessert only, no matcha drink",
+"at": "2026-12-13"
+},
+"c3605f8106": {
+"d": "REMOVE",
+"r": "restaurant: matcha in cocktail or dessert only, no matcha drink",
+"at": "2026-12-13"
 }
 }
