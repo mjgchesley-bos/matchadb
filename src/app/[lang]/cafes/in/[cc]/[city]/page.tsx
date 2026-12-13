@@ -1,3 +1,5 @@
+import { cityPhoto } from "@/lib/photos";
+import { PhotoBanner } from "@/components/PhotoBanner";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/PageUI";
 import { CityLead } from "@/components/PageLead";
@@ -151,6 +153,7 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
     notFound();
   }
   const e = found;
+  const banner = cityPhoto(e.cc, e.slug, e.cafes.filter((c) => c.state === "東京都").length * 2 > e.cafes.length ? "東京都" : "");
   const place = placeOf(e, lang);
   const cafes = [...e.cafes].sort((a, b) => a.name.localeCompare(b.name));
   const en = lang === "en";
@@ -221,6 +224,7 @@ export default async function CafeCity({ params }: { params: Promise<Params> }) 
       <nav aria-label={t("prod.crumb.aria")} className="mb-5 text-sm text-ink-muted">
         <Link href={`/cafes/in/${cc.toLowerCase()}`} className="hover:text-matcha">{t("pl.backCountry", { place: countryName(e.cc, lang) })}</Link>
       </nav>
+      {banner && <PhotoBanner photo={banner} className="mb-4" />}
       <CityLead label={`Map of matcha cafés in ${place}`} spots={cafes.map((c) => ({ id: c.id, name: c.name, lat: c.lat, lng: c.lng }))} />
       <header className="mt-8">
         <h1 className="font-display text-4xl font-semibold leading-[1.02] text-ink text-balance sm:text-6xl">{t("pl.city.h1", { place })}</h1>

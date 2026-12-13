@@ -98,7 +98,7 @@ export default async function ResearchPage({
         }}
       />
 
-      <PageHero eyebrow={t("footer.research")} title={t("rs.h1")} lede={t("rs.lead", { n: fmtNum(lang, facets.total) })} />
+      <PageHero image="whisking-close" eyebrow={t("footer.research")} title={t("rs.h1")} lede={t("rs.lead", { n: fmtNum(lang, facets.total) })} />
 
       <section className="my-6 rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm sm:p-6" aria-label={t("rs.search.aria")}>
         <ResearchSearch defaultValue={filters.q} formId="research-filters" />

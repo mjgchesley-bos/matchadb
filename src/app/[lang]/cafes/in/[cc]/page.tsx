@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { PageHero, Panel } from "@/components/PageUI";
+import { countryPhoto } from "@/lib/photos";
 import Link from "@/i18n/Link";
 import { notFound } from "next/navigation";
 import { cityPath, getPlaceIndex, otherPages, otherCafes, cityLabel } from "@/lib/cafe-places";
@@ -69,7 +70,7 @@ export default async function CafeCountry({ params }: { params: Promise<Params> 
   const states = [...byState.entries()].filter(([st]) => st).sort((x, y) => y[1].reduce((n, e) => n + e.cafes.length, 0) - x[1].reduce((n, e) => n + e.cafes.length, 0));
   return (
     <main className="flex-1 max-w-4xl mx-auto w-full px-6 py-10">
-      <PageHero eyebrow={t("pl.back")} title={t("pl.country.h1", { place })} lede={t("pl.country.desc", { n: total.toLocaleString("en-US"), place })} />
+      <PageHero image={countryPhoto(cc)} eyebrow={t("pl.back")} title={t("pl.country.h1", { place })} lede={t("pl.country.desc", { n: total.toLocaleString("en-US"), place })} />
       {up === "JP" && (
         <Panel id="prefectures" title={t("pref.by")} className="mt-6">
           <p className="flex flex-wrap gap-2 text-sm">

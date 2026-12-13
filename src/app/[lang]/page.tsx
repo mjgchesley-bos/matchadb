@@ -22,6 +22,7 @@ import { HomeCardArt } from "@/components/HomeCardArt";
 import { BrandMarquee } from "@/components/BrandMarquee";
 import { SiteSearch } from "@/components/SiteSearch";
 import { HeroLoop } from "@/components/HeroLoop";
+import { homeAlts, photoSrc } from "@/lib/photos";
 import { getT } from "@/i18n/server";
 import { isLocale, fmtNum, type Locale } from "@/i18n/config";
 import { pageAlternates } from "@/i18n/seo";
@@ -128,7 +129,7 @@ export default async function Home({
             </p>
             <div className="mt-7 max-w-md"><SiteSearch variant="hero" /></div>
           </div>
-          <HeroLoop alts={(["h.loop.1", "h.loop.2", "h.loop.3", "h.loop.5", "h.loop.6", "h.loop.7", "h.loop.8", "h.loop.9", "h.loop.10"] as const).map((k) => t(k))} />
+          <HeroLoop alts={homeAlts(lang)} />
         </div>
       </section>
 
@@ -178,7 +179,7 @@ export default async function Home({
           {([["Tea", "open-tin", "tea"], ["Lattes", "pour-iced-latte", "lattes"], ["Culinary", "sifting-powder", "kitchen"]] as const).map(([use, img, key]) => (
             <Link key={use} href={`/browse?use=${use}`} className="group block overflow-hidden rounded-[6px] border border-line bg-paper-raised">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={`/images/hero-loop/${img}-700.webp`} alt="" loading="lazy" className="block aspect-[4/3] w-full object-cover" />
+              <img src={photoSrc(img, 700)} alt="" loading="lazy" className="block aspect-[4/3] w-full object-cover" />
               <span className="flex items-center justify-between gap-3 px-5 py-4">
                 <span><span className="block text-xl font-semibold text-ink">{t(`h.use.${key}`)}</span><span className="block text-sm text-ink-muted">{t(`h.use.${key}.d`)}</span></span>
                 <span aria-hidden="true" className="text-xl text-matcha transition-transform group-hover:translate-x-1">&rarr;</span>

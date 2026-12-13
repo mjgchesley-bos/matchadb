@@ -31,7 +31,7 @@ export default async function CafePlaces({ params }: { params: Promise<{ lang: s
   const list = [...countries.entries()].sort((a, b) => b[1] - a[1]);
   return (
     <main className="flex-1 max-w-4xl mx-auto w-full px-6 py-10">
-      <PageHero eyebrow={t("nav.cafes.long")} title={t("pl.countries.h1")} tiles={[[t("nav.cafes.long"), String(list.length)]]} />
+      <PageHero image="cafe-smile" eyebrow={t("nav.cafes.long")} title={t("pl.countries.h1")} tiles={[[t("nav.cafes.long"), String(list.length)]]} />
       <ul className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
         {list.map(([cc, n]) => (
           <li key={cc} className="flex items-baseline justify-between gap-3 rounded-md border-2 border-line bg-paper-raised px-4 py-3 shadow-sm hover:border-matcha hover:bg-matcha-soft">

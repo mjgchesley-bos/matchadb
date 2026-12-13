@@ -1,3 +1,5 @@
+import { searchPhoto } from "@/lib/photos";
+import { PhotoBanner } from "@/components/PhotoBanner";
 import type { Metadata } from "next";
 import Link from "@/i18n/Link";
 import { searchAll } from "@/lib/site-search";
@@ -15,9 +17,11 @@ export default async function SearchPage({ params, searchParams }: { params: Pro
   const lang = await langOf(params);
   const t = getT(lang);
   const q = ((await searchParams).q ?? "").trim().slice(0, 80);
+  const banner = searchPhoto(q);
   const res = (q.length >= 2 ? await searchAll(q, { scale: 5 }) : null) as { groups: { key: string; hits: { label: string; sub?: string; href: string }[] }[]; closest: boolean } | null;
   return (
     <main className="mx-auto w-full max-w-4xl flex-1 px-6 py-10">
+      {banner && <PhotoBanner photo={banner} className="mb-6" />}
       <p className="font-mono text-xs uppercase tracking-[0.2em] text-forest">{t("search.title")}</p>
       <h1 className="mt-1 font-display text-3xl font-semibold text-ink sm:text-4xl">{q ? `“${q}”` : t("search.title")}</h1>
       <form action={localePath(lang, "/search")} role="search" className="mt-5 flex gap-2">

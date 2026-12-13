@@ -29,7 +29,7 @@ export default async function RegionsIndexPage({ params }: { params: Promise<{ l
 
   return (
     <main className="flex-1 max-w-4xl mx-auto w-full px-6 py-12">
-      <PageHero eyebrow={t("footer.regions")} title={t("rg.idx.h1")} lede={t("rg.idx.lead")} />
+      <PageHero image="farmhouse-terraces" eyebrow={t("footer.regions")} title={t("rg.idx.h1")} lede={t("rg.idx.lead")} />
 
       <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
         {summaries.map((s) => {

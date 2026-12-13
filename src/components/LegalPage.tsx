@@ -1,3 +1,4 @@
+import type { PhotoSlug } from "@/lib/photos";
 import { getT } from "@/i18n/server";
 import type { Locale } from "@/i18n/config";
 import { PageHero } from "@/components/PageUI";
@@ -9,6 +10,7 @@ export function LegalPage({
   updated,
   lang = "en",
   englishOnly = false,
+  image,
   children,
 }: {
   eyebrow: string;
@@ -17,12 +19,13 @@ export function LegalPage({
   lang?: Locale;
   // Shows a notice that this page is only available in English (legal text is not machine-translated).
   englishOnly?: boolean;
+  image?: PhotoSlug;
   children: React.ReactNode;
 }) {
   const t = getT(lang);
   return (
     <main className="flex-1 max-w-4xl mx-auto w-full px-6 py-10">
-      <PageHero eyebrow={eyebrow} title={title} lede={updated ? t("legal.updated", { date: updated }) : undefined} />
+      <PageHero image={image} eyebrow={eyebrow} title={title} lede={updated ? t("legal.updated", { date: updated }) : undefined} />
       {englishOnly && lang !== "en" && (
         <p lang="en" className="mt-4 rounded-sm border-2 border-line bg-paper-raised px-4 py-3 text-sm text-ink-muted">
           {getT("en")("page.englishOnly")}

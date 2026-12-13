@@ -22,7 +22,7 @@ export default async function AboutPage({ params }: { params: Promise<{ lang: st
   const t = getT(lang);
   const { brandCount, productCount } = await getStats();
   return (
-    <LegalPage lang={lang} eyebrow={t("about.eyebrow")} title={t("about.title")}>
+    <LegalPage image="open-tin" lang={lang} eyebrow={t("about.eyebrow")} title={t("about.title")}>
       <p>{t("about.p1", { products: fmtNum(lang, productCount), brands: fmtNum(lang, brandCount) })}</p>
 
       <h2>{t("about.h.data")}</h2>

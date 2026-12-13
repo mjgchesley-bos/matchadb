@@ -48,7 +48,7 @@ export default async function GuidesIndex({ params }: { params: Promise<{ lang: 
           },
         }}
       />
-      <PageHero image="scooping-gloves" eyebrow={t("footer.guides")} title={t("g.idx.h1")} lede={t("g.idx.lead")} />
+      <PageHero image="scoop-into-bowl" eyebrow={t("footer.guides")} title={t("g.idx.h1")} lede={t("g.idx.lead")} />
 
       <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-4">
         {loaded.map(({ guide, ctx }) => (

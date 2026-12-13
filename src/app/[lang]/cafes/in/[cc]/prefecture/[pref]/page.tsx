@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "@/i18n/Link";
 import { PageHero, Panel } from "@/components/PageUI";
+import { prefecturePhoto } from "@/lib/photos";
 import { JsonLd } from "@/components/JsonLd";
 import { cityPath } from "@/lib/cafe-places";
 import { districtLabel, getPrefectures, jpHours, muniLabel, prefLabel, visitorAreas, type PrefArea } from "@/lib/jp-places";
@@ -129,6 +130,7 @@ export default async function CafePrefecture({ params }: { params: Promise<Param
         }}
       />
       <PageHero
+        image={prefecturePhoto(p.slug)}
         eyebrow={countryName("JP", lang)}
         title={t("pref.h1", { place })}
         lede={t("pref.desc", { n: p.cafes.length.toLocaleString("en-US"), m: p.areas.length, place })}

@@ -1,14 +1,15 @@
 import type { ReactNode } from "react";
+import { PhotoBanner } from "@/components/PhotoBanner";
+import type { PhotoSlug } from "@/lib/photos";
 
 // The shared building blocks every MatchaDB page uses, so pages look like one site: a hero panel at the top, bordered panels for each section
 // (mono uppercase header), and outlined stat tiles. Plain server markup, no scripts.
 export const PANEL = "rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm sm:p-6";
 
-export function PageHero({ eyebrow, title, lede, tiles, image = "farmhouse-terraces", children }: { eyebrow?: string; title: ReactNode; lede?: ReactNode; tiles?: [string, string][]; image?: string; children?: ReactNode }) {
+export function PageHero({ eyebrow, title, lede, tiles, image = "farmhouse-terraces", children }: { eyebrow?: string; title: ReactNode; lede?: ReactNode; tiles?: [string, string][]; image?: PhotoSlug; children?: ReactNode }) {
   return (
     <header className="border-b border-line pb-6">
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={`/images/hero-loop/${image}-1200.webp`} srcSet={`/images/hero-loop/${image}-700.webp 700w, /images/hero-loop/${image}-1200.webp 1200w`} sizes="(min-width: 1100px) 1050px, 100vw" alt="" className="block h-48 w-full rounded-[6px] object-cover sm:h-80" />
+      <PhotoBanner photo={image} />
       {eyebrow && <p className="mt-6 text-xs font-semibold uppercase tracking-[0.12em] text-forest">{eyebrow}</p>}
       <h1 className="mt-2 text-3xl font-semibold leading-tight tracking-[-0.03em] text-ink text-balance sm:text-5xl">{title}</h1>
       {lede && <p className="mt-3 max-w-3xl text-lg leading-relaxed text-ink-muted">{lede}</p>}

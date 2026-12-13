@@ -41,7 +41,7 @@ export default async function TopicsIndex({ params }: { params: Promise<{ lang: 
         <span aria-hidden="true"> / </span>
         <span className="text-ink-muted">{t("rt.idx.crumb")}</span>
       </nav>
-      <PageHero title={t("rt.idx.h1")} lede={t("rt.idx.lead")} />
+      <PageHero image="bowl-whisk-dark" title={t("rt.idx.h1")} lede={t("rt.idx.lead")} />
       <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
         {topics.map(({ tp, sum }) => (
           <Link key={tp.slug} href={`/research/topics/${tp.slug}`} className="rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm hover:border-matcha hover:bg-matcha-soft transition-colors">

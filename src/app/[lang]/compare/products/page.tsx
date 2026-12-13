@@ -68,7 +68,7 @@ export default async function CompareProducts({ params, searchParams }: { params
 
   return (
     <main className="flex-1 max-w-6xl mx-auto w-full px-6 py-10">
-      <PageHero title={t("cmpp.h1")} />
+      <PageHero image="tin-on-wood" title={t("cmpp.h1")} />
       {/* Phones: nothing scrolls sideways, so each fact is a block with one line per product. Larger screens get the side-by-side table. */}
       <div className="mt-6 rounded-md border-2 border-line bg-paper-raised p-4 shadow-sm sm:hidden">
         {rows.map((r) => (

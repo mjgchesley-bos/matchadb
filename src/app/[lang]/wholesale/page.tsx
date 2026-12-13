@@ -48,7 +48,7 @@ export default async function WholesalePage({ params }: { params: Promise<{ lang
           },
         }}
       />
-      <PageHero image="pour-whisks-counter" eyebrow={t("footer.wholesale")} title={t("ws.h1")} lede={t(independent === 1 ? "ws.lead.one" : "ws.lead.other", { from: fromBrands, brands: brandCount, n: independent })}>
+      <PageHero image="farmhouse-terraces" eyebrow={t("footer.wholesale")} title={t("ws.h1")} lede={t(independent === 1 ? "ws.lead.one" : "ws.lead.other", { from: fromBrands, brands: brandCount, n: independent })}>
         {/* the caveats stay on the page (and in its HTML), one tap away */}
         <details className="mt-3 text-sm text-ink-muted">
           <summary className="w-fit cursor-pointer font-medium text-matcha underline underline-offset-2 hover:text-forest">{t("ws.lead2.more")}</summary>

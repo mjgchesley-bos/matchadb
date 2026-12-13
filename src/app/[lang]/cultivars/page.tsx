@@ -1,3 +1,4 @@
+import { PhotoBanner } from "@/components/PhotoBanner";
 import Image from "next/image";
 import { CULTIVAR_EXTRAS } from "@/lib/cultivar-extras";
 import { imagesFor } from "@/lib/cultivar-images";
@@ -46,6 +47,7 @@ export default async function CultivarsIndex({ params }: { params: Promise<{ lan
           },
         }}
       />
+      <PhotoBanner photo="fresh-leaves-hands" className="mb-6" />
       <header className="rounded-md border-2 border-matcha bg-gradient-to-br from-matcha-soft to-paper-raised p-5 shadow-sm sm:p-8">
         <p className="font-mono text-xs tracking-[0.2em] uppercase text-forest mb-2">{t("footer.cultivars")}</p>
         <h1 className="font-display text-3xl sm:text-5xl font-semibold text-ink leading-tight text-balance">{t("cv.idx.h1")}</h1>
