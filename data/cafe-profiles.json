@@ -60487,26 +60487,116 @@
     ]
   },
   "322ccbfba8": {
-    "about": "MACCHA HOUSE 抹茶館 WITH HARAJUKU is a café in 渋谷区.",
-    "matcha": "From its website: “京都の老舗『森半』の厳選された香り高い宇治抹茶を使用しております。”",
+    "about": "Maccha House on the second floor of WITH HARAJUKU, a minute from Harajuku station, serves matcha you can whisk yourself, matcha drinks in three strengths, tiramisu and soft serve.",
+    "matcha": "Morihan, a Kyoto tea house founded in 1836, supplies the Uji matcha. The menu names Jōbetsugi, Matsu-no-sono and Unryū for bowls.",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "Address",
+        "東京都渋谷区神宮前1丁目14-30 WITH HARAJUKU 2F"
+      ],
+      [
+        "Phone",
+        "03-5786-0705"
+      ],
+      [
+        "Seats",
+        "30"
+      ],
+      [
+        "Takeaway",
+        "Available"
       ]
     ],
     "links": [
       {
         "label": "Website",
-        "url": "http://maccha-house.com/"
+        "url": "https://maccha-house.com/cr1339/"
       }
     ],
     "sources": [
       {
-        "label": "maccha-house.com/1174",
-        "url": "https://maccha-house.com/1174/"
+        "label": "maccha-house.com shop page",
+        "url": "https://maccha-house.com/cr1339/"
+      },
+      {
+        "label": "maccha-house.com menu (PDF)",
+        "url": "https://maccha-house.com/cr1339/wp-content/uploads/sites/15/2024/04/cffbe7d5c52b97f29f5c867e0ea10cf7.pdf"
       }
-    ]
+    ],
+    "menu": [
+      {
+        "name": "Uji matcha tiramisu",
+        "price": "¥950",
+        "note": "¥1,350 as a set with a drink"
+      },
+      {
+        "name": "Matcha strawberry tiramisu",
+        "price": "¥950",
+        "note": "¥1,350 as a set with a drink"
+      },
+      {
+        "name": "Matcha, Morihan Jōbetsugi",
+        "price": "¥1,100",
+        "note": "Whisk it yourself; comes with sweets. Elegant sweetness, fresh aroma"
+      },
+      {
+        "name": "Matcha, Morihan Matsu-no-sono",
+        "price": "¥1,200",
+        "note": "Whisk it yourself; comes with sweets. Bright green, moderately rich"
+      },
+      {
+        "name": "Matcha, Morihan Unryū",
+        "price": "¥1,300",
+        "note": "Whisk it yourself; comes with sweets. Young first-harvest buds, stone ground"
+      },
+      {
+        "name": "Matcha latte, hot or iced",
+        "price": "¥750",
+        "note": "Three strengths: light, recommended or rich. Price shown is recommended"
+      },
+      {
+        "name": "Matcha brown sugar latte, hot or iced",
+        "price": "¥850",
+        "note": "Three strengths: light, recommended or rich. Price shown is recommended"
+      },
+      {
+        "name": "Matcha chocolate latte, hot or iced",
+        "price": "¥850",
+        "note": "Three strengths: light, recommended or rich. Price shown is recommended"
+      },
+      {
+        "name": "Matcha latte with red bean and rice dumplings, hot or iced",
+        "price": "¥900",
+        "note": "Three strengths: light, recommended or rich. Price shown is recommended"
+      },
+      {
+        "name": "Iced matcha",
+        "price": "¥650"
+      },
+      {
+        "name": "Matcha genmaicha, hot or iced",
+        "price": "¥700"
+      },
+      {
+        "name": "Matcha House parfait",
+        "price": "¥1,650",
+        "note": "¥2,050 as a set with a drink"
+      },
+      {
+        "name": "Rich matcha soft serve",
+        "price": "¥700"
+      },
+      {
+        "name": "Matcha and milk mixed soft serve",
+        "price": "¥650"
+      }
+    ],
+    "hours": [
+      "Mon to Fri: 10:30 to 19:30",
+      "Sat and Sun: 10:30 to 20:00",
+      "Last order 30 minutes before closing"
+    ],
+    "hoursFrom": "website"
   },
   "7873aec63b": {
     "about": "MACCHA HOUSE 抹茶館 京都祇園四条 is a café in 京都市.",
@@ -60531,26 +60621,126 @@
     ]
   },
   "a80ff844c8": {
-    "about": "MACCHA HOUSE 抹茶館 京都清水産寧坂 is a café in 京都市.",
-    "matcha": "From its website: “京都の老舗『森半』の厳選された香り高い宇治抹茶を使用しております。”",
+    "about": "Maccha House near Kiyomizu-dera on Sanneizaka is a three-level matcha café with terrace seats.",
+    "matcha": "Morihan, a Kyoto tea house founded in 1836, supplies the Uji matcha. The menu names Jōbetsugi, Matsu-no-sono and Unryū for bowls.",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "Address",
+        "京都府京都市東山区清水3丁目337"
+      ],
+      [
+        "Phone",
+        "075-532-5630"
+      ],
+      [
+        "Seats",
+        "96, including 24 on the terrace"
+      ],
+      [
+        "Takeaway",
+        "Available"
       ]
     ],
     "links": [
       {
         "label": "Website",
-        "url": "http://maccha-house.com/"
+        "url": "https://maccha-house.com/1179/"
       }
     ],
     "sources": [
       {
-        "label": "maccha-house.com/1174",
-        "url": "https://maccha-house.com/1174/"
+        "label": "maccha-house.com shop page",
+        "url": "https://maccha-house.com/1179/"
+      },
+      {
+        "label": "maccha-house.com menu (PDF)",
+        "url": "https://maccha-house.com/1179/wp-content/uploads/sites/7/2024/05/f529e9dde05fc77a4980c61cbeaa6bf9.pdf"
       }
-    ]
+    ],
+    "menu": [
+      {
+        "name": "Matcha, Morihan Jōbetsugi",
+        "price": "¥1,000",
+        "note": "Comes with sweets. Elegant sweetness, fresh aroma"
+      },
+      {
+        "name": "Matcha, Morihan Matsu-no-sono",
+        "price": "¥1,100",
+        "note": "Comes with sweets. Bright green, moderately rich"
+      },
+      {
+        "name": "Matcha, Morihan Unryū",
+        "price": "¥1,200",
+        "note": "Comes with sweets. Young first-harvest buds, stone ground"
+      },
+      {
+        "name": "Matcha latte, hot or iced",
+        "price": "¥700",
+        "note": "Soy or oat milk +¥150"
+      },
+      {
+        "name": "Matcha brown sugar latte, hot or iced",
+        "price": "¥800"
+      },
+      {
+        "name": "Matcha chocolate latte, hot or iced",
+        "price": "¥850"
+      },
+      {
+        "name": "Matcha latte with red bean and rice dumplings, hot or iced",
+        "price": "¥900"
+      },
+      {
+        "name": "Matcha brown sugar float",
+        "price": "¥900"
+      },
+      {
+        "name": "Matcha chocolate float",
+        "price": "¥950"
+      },
+      {
+        "name": "Matcha float with red bean and rice dumplings",
+        "price": "¥1,000"
+      },
+      {
+        "name": "Iced matcha",
+        "price": "¥650"
+      },
+      {
+        "name": "Matcha genmaicha, hot or iced",
+        "price": "¥700"
+      },
+      {
+        "name": "Uji matcha tiramisu",
+        "price": "¥950",
+        "note": "¥1,350 as a set with a drink"
+      },
+      {
+        "name": "Matcha House parfait",
+        "price": "¥1,650",
+        "note": "¥2,050 as a set with a drink"
+      },
+      {
+        "name": "Rich matcha soft serve",
+        "price": "¥700"
+      },
+      {
+        "name": "Matcha and milk mixed soft serve",
+        "price": "¥650"
+      },
+      {
+        "name": "Matcha soft serve with red bean and rice dumplings",
+        "price": "¥850"
+      },
+      {
+        "name": "Matcha soft serve with kinako and warabi mochi",
+        "price": "¥850"
+      }
+    ],
+    "hours": [
+      "Every day: 10:30 to 18:00 (last order 17:30)"
+    ],
+    "hoursFrom": "website"
   },
   "fsq5978619": {
     "about": "MACCHA HOUSE 抹茶館 なんばウォーク店 is a tea room in 大阪市.",
@@ -60575,48 +60765,233 @@
     ]
   },
   "fsq5baf16a": {
-    "about": "MACCHA HOUSE 抹茶館 酒々井プレミアム・アウトレット is a café in 酒々井町.",
-    "matcha": "From its website: “京都の老舗『森半』の厳選された香り高い宇治抹茶を使用しております。”",
+    "about": "Maccha House at Shisui Premium Outlets serves matcha you can whisk yourself, freshly whisked matcha drinks, matcha warabi mochi and soft serve.",
+    "matcha": "Morihan, a Kyoto tea house founded in 1836, supplies the Uji matcha. The menu names Jōbetsugi, Matsu-no-sono and Unryū for bowls.",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "Address",
+        "千葉県印旛郡酒々井町飯積2-4-1 酒々井プレミアムアウトレット 2600区"
+      ],
+      [
+        "Phone",
+        "043-481-6220"
+      ],
+      [
+        "Seats",
+        "76"
+      ],
+      [
+        "Wi-Fi",
+        "Available"
+      ],
+      [
+        "Takeaway",
+        "Available"
       ]
     ],
     "links": [
       {
         "label": "Website",
-        "url": "http://maccha-house.com/"
+        "url": "https://maccha-house.com/1180/"
       }
     ],
     "sources": [
       {
-        "label": "maccha-house.com/1174",
-        "url": "https://maccha-house.com/1174/"
+        "label": "maccha-house.com shop page",
+        "url": "https://maccha-house.com/1180/"
+      },
+      {
+        "label": "maccha-house.com menu (PDF)",
+        "url": "https://maccha-house.com/1180/wp-content/uploads/sites/8/2024/05/a61c2d4e0af4f5e788cf091e6ebfb4a8.pdf"
       }
-    ]
+    ],
+    "menu": [
+      {
+        "name": "Matcha nama warabi mochi",
+        "price": "¥924",
+        "note": "¥1,364 with a drink; ¥961 boxed to take home"
+      },
+      {
+        "name": "Matcha, Morihan Jōbetsugi",
+        "price": "¥1,089",
+        "note": "Whisk it yourself; comes with sweets. Elegant sweetness, fresh aroma"
+      },
+      {
+        "name": "Matcha, Morihan Matsu-no-sono",
+        "price": "¥1,199",
+        "note": "Whisk it yourself; comes with sweets. Bright green, moderately rich"
+      },
+      {
+        "name": "Matcha, Morihan Unryū",
+        "price": "¥1,309",
+        "note": "Whisk it yourself; comes with sweets. Young first-harvest buds, stone ground"
+      },
+      {
+        "name": "Matcha latte, hot or iced",
+        "price": "¥759",
+        "note": "Three strengths: light, recommended or rich. Price shown is recommended"
+      },
+      {
+        "name": "Matcha brown sugar latte, hot or iced",
+        "price": "¥869",
+        "note": "Three strengths: light, recommended or rich. Price shown is recommended"
+      },
+      {
+        "name": "Matcha chocolate latte, hot or iced",
+        "price": "¥869",
+        "note": "Three strengths: light, recommended or rich. Price shown is recommended"
+      },
+      {
+        "name": "Matcha latte with red bean and rice dumplings, hot or iced",
+        "price": "¥924",
+        "note": "Three strengths: light, recommended or rich. Price shown is recommended"
+      },
+      {
+        "name": "Iced matcha",
+        "price": "¥649"
+      },
+      {
+        "name": "Matcha genmaicha, hot or iced",
+        "price": "¥704"
+      },
+      {
+        "name": "Uji matcha tiramisu",
+        "price": "¥924",
+        "note": "¥1,364 as a set with a drink"
+      },
+      {
+        "name": "Matcha House parfait",
+        "price": "¥1,639",
+        "note": "¥2,079 as a set with a drink"
+      },
+      {
+        "name": "Rich matcha soft serve",
+        "price": "¥704"
+      },
+      {
+        "name": "Matcha and milk mixed soft serve",
+        "price": "¥649"
+      }
+    ],
+    "hours": [
+      "Every day: 09:30 to 20:00 (last order 19:30)",
+      "Closing days follow the outlet mall"
+    ],
+    "hoursFrom": "website"
   },
   "fsq59463e1": {
-    "about": "Maccha House 抹茶館 is a café in 入間市.",
-    "matcha": "From its website: “京都の老舗『森半』の厳選された香り高い宇治抹茶を使用しております。”",
+    "about": "Maccha House at Mitsui Outlet Park Iruma serves whisked matcha, lattes, tiramisu and soft serve, plus Kyoto-style set meals.",
+    "matcha": "Morihan, a Kyoto tea house founded in 1836, supplies the Uji matcha. The menu names Jōbetsugi, Matsu-no-sono and Unryū for bowls.",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "Address",
+        "埼玉県入間市宮寺3169-1 三井アウトレットパーク入間2F"
+      ],
+      [
+        "Phone",
+        "042-909-3013"
+      ],
+      [
+        "Seats",
+        "74"
+      ],
+      [
+        "Takeaway",
+        "Available"
       ]
     ],
     "links": [
       {
         "label": "Website",
-        "url": "http://maccha-house.com/"
+        "url": "https://maccha-house.com/1176/"
       }
     ],
     "sources": [
       {
-        "label": "maccha-house.com/1174",
-        "url": "https://maccha-house.com/1174/"
+        "label": "maccha-house.com shop page",
+        "url": "https://maccha-house.com/1176/"
+      },
+      {
+        "label": "maccha-house.com menu (PDF)",
+        "url": "https://maccha-house.com/1176/wp-content/uploads/sites/4/2024/05/4c1f91d560fd0bdff878b5c4e586c689.pdf"
       }
-    ]
+    ],
+    "menu": [
+      {
+        "name": "Matcha, Morihan Jōbetsugi",
+        "price": "¥979",
+        "note": "Comes with sweets. Elegant sweetness, fresh aroma"
+      },
+      {
+        "name": "Matcha, Morihan Matsu-no-sono",
+        "price": "¥1,089",
+        "note": "Comes with sweets. Bright green, moderately rich"
+      },
+      {
+        "name": "Matcha, Morihan Unryū",
+        "price": "¥1,199",
+        "note": "Comes with sweets. Young first-harvest buds, stone ground"
+      },
+      {
+        "name": "Matcha latte, hot or iced",
+        "price": "¥704"
+      },
+      {
+        "name": "Matcha brown sugar latte, hot or iced",
+        "price": "¥814"
+      },
+      {
+        "name": "Matcha chocolate latte, hot or iced",
+        "price": "¥814"
+      },
+      {
+        "name": "Matcha latte with red bean and rice dumplings, hot or iced",
+        "price": "¥869"
+      },
+      {
+        "name": "Matcha brown sugar float",
+        "price": "¥869"
+      },
+      {
+        "name": "Matcha chocolate float",
+        "price": "¥869"
+      },
+      {
+        "name": "Matcha float with red bean and rice dumplings",
+        "price": "¥924"
+      },
+      {
+        "name": "Iced matcha",
+        "price": "¥649"
+      },
+      {
+        "name": "Matcha genmaicha, hot or iced",
+        "price": "¥704"
+      },
+      {
+        "name": "Uji matcha tiramisu",
+        "price": "¥924",
+        "note": "¥1,364 as a set with a drink"
+      },
+      {
+        "name": "Matcha House parfait",
+        "price": "¥1,639",
+        "note": "¥2,079 as a set with a drink"
+      },
+      {
+        "name": "Rich matcha soft serve",
+        "price": "¥704"
+      },
+      {
+        "name": "Matcha and milk mixed soft serve",
+        "price": "¥649"
+      }
+    ],
+    "hours": [
+      "Every day: 10:00 to 21:00",
+      "Closing days follow the mall"
+    ],
+    "hoursFrom": "website"
   },
   "fsq5af00ff": {
     "about": "MACCHA HOUSE 抹茶館 神戸ハーバーランドumie MOSAIC is a café in 神戸市.",
@@ -60729,26 +61104,123 @@
     ]
   },
   "fsq69ead2e": {
-    "about": "MACCHA HOUSE is a tea room in 鎌倉市.",
-    "matcha": "From its website: “京都の老舗『森半』の厳選された香り高い宇治抹茶を使用しております。”",
+    "about": "Maccha House near Komachi-dori in Kamakura serves matcha you can whisk yourself, lattes and floats, matcha warabi mochi, soft serve and set meals.",
+    "matcha": "Morihan, a Kyoto tea house founded in 1836, supplies the Uji matcha. The menu names Jōbetsugi, Matsu-no-sono and Unryū for bowls.",
     "facts": [
       [
-        "One website, several shops",
-        "This information is from the website all its shops share, so it may differ at this one"
+        "Address",
+        "神奈川県鎌倉市雪ノ下1丁目4-26 WELLHOUSE 1F"
+      ],
+      [
+        "Phone",
+        "0467-60-5331"
+      ],
+      [
+        "Takeaway",
+        "Available"
       ]
     ],
     "links": [
       {
         "label": "Website",
-        "url": "http://maccha-house.com/"
+        "url": "https://maccha-house.com/cr1500/"
       }
     ],
     "sources": [
       {
-        "label": "maccha-house.com/1174",
-        "url": "https://maccha-house.com/1174/"
+        "label": "maccha-house.com shop page",
+        "url": "https://maccha-house.com/cr1500/"
+      },
+      {
+        "label": "maccha-house.com menu (PDF)",
+        "url": "https://maccha-house.com/cr1500/wp-content/uploads/sites/20/2024/05/7055216ca34e729a76f4101a3154267a.pdf"
       }
-    ]
+    ],
+    "menu": [
+      {
+        "name": "Matcha, Morihan Jōbetsugi",
+        "price": "¥1,100",
+        "note": "Whisk it yourself; comes with sweets. Elegant sweetness, fresh aroma"
+      },
+      {
+        "name": "Matcha, Morihan Matsu-no-sono",
+        "price": "¥1,200",
+        "note": "Whisk it yourself; comes with sweets. Bright green, moderately rich"
+      },
+      {
+        "name": "Matcha, Morihan Unryū",
+        "price": "¥1,300",
+        "note": "Whisk it yourself; comes with sweets. Young first-harvest buds, stone ground"
+      },
+      {
+        "name": "Matcha latte, hot or iced",
+        "price": "¥700",
+        "note": "Soy or oat milk +¥150"
+      },
+      {
+        "name": "Matcha brown sugar latte, hot or iced",
+        "price": "¥800"
+      },
+      {
+        "name": "Matcha chocolate latte, hot or iced",
+        "price": "¥850"
+      },
+      {
+        "name": "Matcha latte with red bean and rice dumplings, hot or iced",
+        "price": "¥900"
+      },
+      {
+        "name": "Matcha brown sugar float",
+        "price": "¥900"
+      },
+      {
+        "name": "Matcha chocolate float",
+        "price": "¥950"
+      },
+      {
+        "name": "Matcha float with red bean and rice dumplings",
+        "price": "¥1,000"
+      },
+      {
+        "name": "Iced matcha",
+        "price": "¥650"
+      },
+      {
+        "name": "Matcha genmaicha, hot or iced",
+        "price": "¥700"
+      },
+      {
+        "name": "Uji matcha tiramisu",
+        "price": "¥950",
+        "note": "¥1,350 as a set with a drink"
+      },
+      {
+        "name": "Matcha House parfait",
+        "price": "¥1,650",
+        "note": "¥2,050 as a set with a drink"
+      },
+      {
+        "name": "Matcha nama warabi mochi",
+        "price": "¥950",
+        "note": "¥1,350 with a drink; ¥1,000 boxed to take home"
+      },
+      {
+        "name": "Rich matcha soft serve",
+        "price": "¥700"
+      },
+      {
+        "name": "Matcha soft serve with red bean and rice dumplings",
+        "price": "¥850"
+      },
+      {
+        "name": "Matcha soft serve with kinako and warabi mochi",
+        "price": "¥850"
+      }
+    ],
+    "hours": [
+      "Every day: 10:00 to 18:00 (last order 17:30)"
+    ],
+    "hoursFrom": "website"
   },
   "04f1baae30": {
     "about": "MACCHA HOUSE 抹茶館 京都河原町 is a matcha café in Kyoto serving whisked matcha, matcha lattes and floats, Uji matcha tiramisu, parfait and soft serve. Each bowl of matcha is prepared one at a time.",

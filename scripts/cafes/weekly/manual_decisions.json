@@ -26507,6 +26507,11 @@
 "r": "name-only web check: Matcha-ya Honpo listings show relocation; none at this pin",
 "at": "2026-11-12"
 },
+"fsq64fe9ad": {
+"d": "REMOVE",
+"r": "duplicate of MACCHA HOUSE 善光寺仲見世通り店 (a646a28ff0): same address, 元善町482",
+"at": "2026-12-12"
+},
 "fsq585f5c0": {
 "d": "KEEP",
 "r": "name-only web check: MACCHA HOUSE Kawaramachi store, matcha tiramisu and matcha drinks",
