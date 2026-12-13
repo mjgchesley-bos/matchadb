@@ -26938,13 +26938,29 @@
       {
         "label": "bobabox.co.uk home page",
         "url": "https://bobabox.co.uk/"
+      },
+      {
+        "label": "bobabox.co.uk online shop",
+        "url": "https://bobabox.co.uk/powders/matcha-powder/1457-premium-pure-matcha-powder-500g.html"
       }
     ],
     "shop": [
       {
         "name": "Premium - Pure Matcha (500g bag)",
-        "price": "£61.99",
-        "url": "https://bobabox.co.uk/126-matcha-powder"
+        "price": "£61.99 / 500 g",
+        "url": "https://bobabox.co.uk/powders/matcha-powder/1457-premium-pure-matcha-powder-500g.html"
+      },
+      {
+        "name": "AQ Matcha Flavoured Powder (1kg bag)",
+        "price": "£16.19 / 1 kg",
+        "url": "https://bobabox.co.uk/powders/aq-powder-range/1322-aq-matcha-flavoured-powder-1kg-bag.html",
+        "note": "Latte or flavoured powder"
+      },
+      {
+        "name": "AQ Matcha Green Tea Flavoured Powder (Vegan) (1kg bag)",
+        "price": "£16.69 / 1 kg",
+        "url": "https://bobabox.co.uk/powders/aq-powder-range/1691-aq-matcha-green-tea-powder-vegan.html",
+        "note": "Latte or flavoured powder"
       }
     ],
     "shopFrom": "bobabox.co.uk"
@@ -40678,19 +40694,20 @@
     ],
     "sources": [
       {
-        "label": "finditmatch-a.com/shop/p/product-2-5c6mb-j8mng-csp87",
-        "url": "https://www.finditmatch-a.com/shop/p/product-2-5c6mb-j8mng-csp87"
-      },
-      {
         "label": "finditmatch-a.com home page",
         "url": "https://www.finditmatch-a.com/"
+      },
+      {
+        "label": "finditmatch-a.com online shop",
+        "url": "https://www.finditmatch-a.com/shop/p/product-2-5c6mb-j8mng-csp87"
       }
     ],
     "shop": [
       {
-        "name": "Matcha | A House Blend 40g.",
-        "price": "$58.00",
-        "url": "https://www.finditmatch-a.com/"
+        "name": "Matcha | A House Blend 40g. — MATCH I A",
+        "price": "$58 / 40 g",
+        "url": "https://www.finditmatch-a.com/shop/p/product-2-5c6mb-j8mng-csp87",
+        "note": "Kyoto"
       }
     ],
     "shopFrom": "finditmatch-a.com"
@@ -62771,11 +62788,6 @@
         "url": "https://www.mandragoracafeyte.es/te-matcha-por-unidad/matcha-con-colageno-y-magnesio-lata-300-gr-matchaco/"
       },
       {
-        "name": "MATCHA CON COLÁGENO Y MAGNESIO lata 312 gr. (VAINILLA) MATCHA&CO",
-        "price": "€28.95 / 312 g",
-        "url": "https://www.mandragoracafeyte.es/te-matcha-por-unidad/matcha-con-colageno-y-magnesio-lata-312-gr-vainilla-matchaco/"
-      },
-      {
         "name": "Té Verde MATCHA JAPÓN PREMIUM lata 30 gr. MATCHA&CO",
         "price": "€14.95 / 30 g",
         "url": "https://www.mandragoracafeyte.es/te-matcha-por-unidad/te-verde-matcha-japon-premium-lata-30-gr-matchaco/"
@@ -62786,16 +62798,22 @@
         "url": "https://www.mandragoracafeyte.es/te-matcha-por-unidad/te-verde-matcha-japon-premium-lata-80-gr-matchaco/"
       },
       {
+        "name": "MATCHA CON COLÁGENO Y MAGNESIO lata 312 gr. (VAINILLA) MATCHA&CO",
+        "price": "€28.95 / 312 g",
+        "url": "https://www.mandragoracafeyte.es/te-matcha-por-unidad/matcha-con-colageno-y-magnesio-lata-312-gr-vainilla-matchaco/",
+        "note": "Latte or flavoured powder"
+      },
+      {
         "name": "Té Verde MATCHA JAPÓN VAINILLA lata 30 gr. MATCHA&CO",
         "price": "€9.96 / 30 g",
         "url": "https://www.mandragoracafeyte.es/te-matcha-por-unidad/te-verde-matcha-japon-vainilla-lata-30-gr-matchaco/",
-        "note": "Uji"
+        "note": "Latte or flavoured powder, Uji"
       },
       {
         "name": "Té Verde MATCHA JAPÓN VAINILLA lata 80 gr. MATCHA&CO",
         "price": "€17.95 / 80 g",
         "url": "https://www.mandragoracafeyte.es/te-matcha-por-unidad/te-verde-matcha-japon-vainilla-lata-80-gr-matchaco/",
-        "note": "Uji"
+        "note": "Latte or flavoured powder, Uji"
       }
     ],
     "shopFrom": "mandragoracafeyte.es"
@@ -68226,7 +68244,8 @@
       {
         "name": "Matcha LATTÉ",
         "price": "C$30 / 45 g · C$56 / 100 g",
-        "url": "https://matchalogy.ca/products/matcha-latte"
+        "url": "https://matchalogy.ca/products/matcha-latte",
+        "note": "Latte or flavoured powder"
       }
     ],
     "facts": [
@@ -85832,13 +85851,13 @@
         "name": "PREMIUM MATCHA 1KG (5X200G)",
         "price": "A$245 / 1 kg",
         "url": "https://simarablends.com/shop/premium-matcha-1kg/",
-        "note": "Kagoshima/Shizuoka"
+        "note": "Latte or flavoured powder, Kagoshima/Shizuoka"
       },
       {
         "name": "SUPERIOR MATCHA 1KG (5X200G)",
         "price": "A$360 / 1 kg",
         "url": "https://simarablends.com/shop/superior-matcha-1kg-5x200g/",
-        "note": "Shizuoka, First harvest"
+        "note": "Latte or flavoured powder, Shizuoka, First harvest"
       }
     ],
     "shopFrom": "simarablends.com",
@@ -85876,13 +85895,13 @@
         "name": "PREMIUM MATCHA 1KG (5X200G)",
         "price": "A$245 / 1 kg",
         "url": "https://simarablends.com/shop/premium-matcha-1kg/",
-        "note": "Kagoshima/Shizuoka"
+        "note": "Latte or flavoured powder, Kagoshima/Shizuoka"
       },
       {
         "name": "SUPERIOR MATCHA 1KG (5X200G)",
         "price": "A$360 / 1 kg",
         "url": "https://simarablends.com/shop/superior-matcha-1kg-5x200g/",
-        "note": "Shizuoka, First harvest"
+        "note": "Latte or flavoured powder, Shizuoka, First harvest"
       }
     ],
     "shopFrom": "simarablends.com",
@@ -90529,14 +90548,19 @@
     ],
     "sources": [
       {
-        "label": "tea-and-coffee.shop/view/item/000000000012",
-        "url": "https://www.tea-and-coffee.shop/view/item/000000000012"
-      },
-      {
-        "label": "tea-and-coffee.shop home page",
-        "url": "https://www.tea-and-coffee.shop/"
+        "label": "tea-and-coffee.shop online shop",
+        "url": "https://www.tea-and-coffee.shop/shopdetail/000000000012/"
       }
-    ]
+    ],
+    "shop": [
+      {
+        "name": "【お抹茶の味が濃いっ！】森半 濃い抹茶パウダー [500g]",
+        "price": "¥2,516 / 500 g",
+        "url": "https://www.tea-and-coffee.shop/shopdetail/000000000012/",
+        "note": "Uji/Kyoto"
+      }
+    ],
+    "shopFrom": "tea-and-coffee.shop"
   },
   "1d75c5fd5d": {
     "about": "Tea And Ty is a tea room in Rennes. It sells matcha to take home through its own online shop.",
@@ -90780,19 +90804,9 @@
         "url": "http://www.teaflower.de/products/matcha-karamell-geschmack"
       },
       {
-        "name": "Matcha Passionsfrucht Geschmack natürlich",
-        "price": "€11.50 / 30 g",
-        "url": "http://www.teaflower.de/products/matcha-passionsfrucht-geschmack-naturlich"
-      },
-      {
         "name": "Matcha Pfirsich Geschmack",
         "price": "€11.50 / 30 g",
         "url": "http://www.teaflower.de/products/matcha-pfirsich-geschmack"
-      },
-      {
-        "name": "Matcha Vanille Geschmack",
-        "price": "€11.50 / 30 g",
-        "url": "http://www.teaflower.de/products/matcha-vanille-geschmack"
       },
       {
         "name": "Matcha Zitrone natürlich",
@@ -90815,6 +90829,18 @@
         "name": "Matcha Orange Geschmack",
         "price": "€11.50 / 30 g",
         "url": "http://www.teaflower.de/products/matcha-orange-geschmack",
+        "note": "Latte or flavoured powder"
+      },
+      {
+        "name": "Matcha Passionsfrucht Geschmack natürlich",
+        "price": "€11.50 / 30 g",
+        "url": "http://www.teaflower.de/products/matcha-passionsfrucht-geschmack-naturlich",
+        "note": "Latte or flavoured powder"
+      },
+      {
+        "name": "Matcha Vanille Geschmack",
+        "price": "€11.50 / 30 g",
+        "url": "http://www.teaflower.de/products/matcha-vanille-geschmack",
         "note": "Latte or flavoured powder"
       }
     ],
@@ -93529,7 +93555,8 @@
       {
         "name": "MATCHA FRESA",
         "price": "€18.90 / 100 g",
-        "url": "https://teyaromas.com/products/matcha-fresa"
+        "url": "https://teyaromas.com/products/matcha-fresa",
+        "note": "Latte or flavoured powder"
       }
     ],
     "shopFrom": "teyaromas.com",
@@ -93571,7 +93598,8 @@
       {
         "name": "MATCHA FRESA",
         "price": "€18.90 / 100 g",
-        "url": "https://teyaromas.com/products/matcha-fresa"
+        "url": "https://teyaromas.com/products/matcha-fresa",
+        "note": "Latte or flavoured powder"
       }
     ],
     "shopFrom": "teyaromas.com",
@@ -115455,9 +115483,9 @@
   "5dae64765d": {
     "shop": [
       {
-        "name": "Matcha Tea ONLY - 20 Grams",
-        "price": "$25.00",
-        "url": "https://www.matchacitachi.com/shop"
+        "name": "Matcha Tea ONLY - 20 Grams — MatchaCita",
+        "price": "$25 / 20 g",
+        "url": "https://www.matchacitachi.com/shop/p/matcha-tea-set-3tm3k"
       }
     ],
     "shopFrom": "matchacitachi.com",
@@ -115472,15 +115500,19 @@
       {
         "label": "matchacitachi.com product page",
         "url": "https://www.matchacitachi.com/shop"
+      },
+      {
+        "label": "matchacitachi.com online shop",
+        "url": "https://www.matchacitachi.com/shop/p/matcha-tea-set-3tm3k"
       }
     ]
   },
   "bdf55e7031": {
     "shop": [
       {
-        "name": "Matcha Tea ONLY - 20 Grams",
-        "price": "$25.00",
-        "url": "https://www.matchacitachi.com/shop"
+        "name": "Matcha Tea ONLY - 20 Grams — MatchaCita",
+        "price": "$25 / 20 g",
+        "url": "https://www.matchacitachi.com/shop/p/matcha-tea-set-3tm3k"
       }
     ],
     "shopFrom": "matchacitachi.com",
@@ -115495,6 +115527,10 @@
       {
         "label": "matchacitachi.com product page",
         "url": "https://www.matchacitachi.com/shop"
+      },
+      {
+        "label": "matchacitachi.com online shop",
+        "url": "https://www.matchacitachi.com/shop/p/matcha-tea-set-3tm3k"
       }
     ]
   },
@@ -116238,14 +116274,16 @@
   "430345abe0": {
     "shop": [
       {
-        "name": "Premium Matcha Latte Powder (Japan) 200gr",
-        "price": "$28.50",
-        "url": "https://teassential.com.au/"
+        "name": "Premium Matcha Latte Powder (Japan - Shizuoka) 1KG",
+        "price": "A$120 / 1 kg",
+        "url": "https://teassential.com.au/shop/premium-matcha-latte-powder-japan-1kg-kyoto/",
+        "note": "Latte or flavoured powder, Shizuoka"
       },
       {
-        "name": "Mamacha (Ceremonial Matcha Aichi – 100gr)",
-        "price": "$43.50",
-        "url": "https://teassential.com.au/shop/premium-matcha-latte-powder-japan-1kg-kyoto/"
+        "name": "Premium Matcha Latte Powder (Japan) 200gr",
+        "price": "A$28.50 / 200 g",
+        "url": "https://teassential.com.au/shop/matcha-latte-powder-japan-200gr/",
+        "note": "Latte or flavoured powder, Japan"
       }
     ],
     "shopFrom": "teassential.com.au",
@@ -116260,6 +116298,10 @@
       {
         "label": "teassential.com.au product page",
         "url": "https://teassential.com.au/"
+      },
+      {
+        "label": "teassential.com.au online shop",
+        "url": "https://teassential.com.au/shop/premium-matcha-latte-powder-japan-1kg-kyoto/"
       }
     ]
   },
@@ -116379,7 +116421,8 @@
       {
         "name": "TÉ MATCHA VAINILLA ECO 80 GR",
         "price": "€17.95 / 80 g",
-        "url": "https://teacolors.es/producto/te-matcha-vainilla-eco-80-gr/"
+        "url": "https://teacolors.es/producto/te-matcha-vainilla-eco-80-gr/",
+        "note": "Latte or flavoured powder"
       }
     ],
     "shopFrom": "teacolors.es",
@@ -116953,13 +116996,13 @@
     "shop": [
       {
         "name": "抹茶No.１００　２０ｇ",
-        "price": "¥1,242",
-        "url": "https://www.hamasashoten.com/SHOP/114110/list.html"
+        "price": "¥1,242 / 20 g",
+        "url": "https://www.hamasashoten.com/SHOP/114110/list.html#m-1"
       },
       {
         "name": "抹茶No.５０　２０ｇ",
-        "price": "¥702",
-        "url": "https://www.hamasashoten.com/SHOP/114110/list.html"
+        "price": "¥702 / 20 g",
+        "url": "https://www.hamasashoten.com/SHOP/114110/list.html#m-2"
       }
     ],
     "shopFrom": "hamasashoten.com",
@@ -116974,6 +117017,10 @@
       {
         "label": "hamasashoten.com product page",
         "url": "https://www.hamasashoten.com/SHOP/114110/list.html"
+      },
+      {
+        "label": "hamasashoten.com online shop",
+        "url": "https://www.hamasashoten.com/SHOP/114110/list.html#m-1"
       }
     ]
   },
