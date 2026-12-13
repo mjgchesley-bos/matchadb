@@ -29308,9 +29308,9 @@
 "at": "2026-11-12"
 },
 "1981a1d6da": {
-"d": "KEEP",
-"r": "second pass: Bakery cookie flavour Matcha Almond on menu",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
 },
 "9c5323c56f": {
 "d": "KEEP",
@@ -36835,9 +36835,9 @@
 "at": "2026-11-13"
 },
 "fsq4ca3efe": {
-"d": "KEEP",
-"r": "NZ audit: live own-site matcha text this week; triaged for retail/chain/dessert-only",
-"at": "2026-11-13"
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
 },
 "5bc542012b": {
 "d": "KEEP",
@@ -58699,12 +58699,9 @@
 "q": "pped ricotta GLUTEN FREE PANCAKES three gf pancakes / powder sugar GF MATCHA PANCAKES gf pancakes/ matcha coconut cream cheese sauce/ toasted coconut/ fresh ber"
 },
 "407bb74630": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://cafe-maji.local-cafes.com/",
-"q": "a eclair that came complimentary with the coffee. The highly marketed matcha tiramisu, I'd wanna try if I were to go again. The ONLY thief of a star is th misle"
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
 },
 "fa8b9e6979": {
 "d": "KEEP",
@@ -58995,12 +58992,9 @@
 "q": "our popular PABLO mini Chocolate with a melty chocolate filling. Mini Matcha Tart A close look at these PABLO mini Matcha makes Matcha lovers unable to stand st"
 },
 "45b1210370": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://food96.com/place/tokyo-cheesecake-cafe",
-"q": "who works there owns it. Ask for Kevin he owns the store Hi, is there matcha cake made everyday? Can you purchase the whole cake or is it only by slice? I'm pre"
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
 },
 "fsq4e62376": {
 "d": "KEEP",
@@ -69236,12 +69230,9 @@
 "q": "hipped cream, chocolate sauce and crushed chocolate. 135 kr Japansese matcha Waffle Matcha ice cream made with real matcha from Kyoto, Japan, served with banana"
 },
 "ecaae22b55": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://c-city-donuts.edan.io/",
-"q": "counter. Each one looked better than the last! I ended up choosing a matcha donut, and it was simply incredible—light and not too heavy, with a subtle sweetnes"
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
 },
 "fsq4cd4780": {
 "d": "KEEP",
@@ -82173,6 +82164,221 @@
 "c3605f8106": {
 "d": "REMOVE",
 "r": "restaurant: matcha in cocktail or dessert only, no matcha drink",
+"at": "2026-12-13"
+},
+"52ad99395e": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"fsq4e126aa": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"46178bad82": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"fsq57a292b": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"e570786b6e": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"a2cc36ed8a": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"fsq5cc8d6e": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"533d90eff6": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"28f57e0ac0": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"720e13d46b": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"9b838eb627": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"0485af3235": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"9b4fc7995b": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"fsq4c69abf": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"9108c0bbe0": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"264d0172f5": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"1e1c06ae3e": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"1536affa28": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"102297d53c": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"a722154190": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"e6cb488b08": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"7a080cff58": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"05879e3f57": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"4699973d6c": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"05d129c179": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"11eeaae373": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"0afd48240f": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"3f5a342f70": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"a89b82bfe3": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"4a88b537f3": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"73087c7b9d": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"9b8e45bb97": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"fsq60a0210": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"4db20bf4e5": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"fsq5c6c539": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"4d404c0b00": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"bce6beadaa": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"71d12f0a80": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"22a3194eb7": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"e4df7f3b68": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"8f23d2bffd": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"93869549a9": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
+"at": "2026-12-13"
+},
+"fsq547b868": {
+"d": "REMOVE",
+"r": "no matcha drink: only evidence was an auto-generated directory page, not the business",
 "at": "2026-12-13"
 }
 }
