@@ -97,44 +97,6 @@ con = duckdb.connect()
 cafes = []
 stats = Counter()
 
-def merge(old, new):
-    if old is None: return new
-    if old.get("status") == "ok" and new.get("status") != "ok": return old
-    if new.get("status") == "ok" and old.get("status") != "ok": return new
-    if new.get("status") != "ok": return new
-    hits = list(old.get("hits", []))
-    urls = {h["url"] for h in hits}
-    for h in new.get("hits", []):
-        if h["url"] not in urls: hits.append(h)
-    return {**old, "hits": hits, "matcha": bool(hits), "pages": old.get("pages", 0) + new.get("pages", 0),
-            "platform": old.get("platform") or new.get("platform"), "pdf": old.get("pdf") or new.get("pdf"), "at": max(old["at"], new["at"])}
-
-def merge_weekly(old, new):
-    """Results from the weekly refresh. A failed fetch never removes anything. A fresh read that finds matcha replaces the old hits
-    (menus change). A fresh read that finds none NEVER removes the listing (since 2026-11-19); it is only counted."""
-    if old is None: return new
-    if new.get("status") != "ok" or old.get("via") == "manual": return old     # hand-verified evidence is never overwritten by a crawl
-    if new.get("via") != "render" and any(h.get("r") for h in old.get("hits", [])): return old      # a plain fetch cannot see a JavaScript menu, so it cannot contradict a rendered one
-    if new.get("matcha"): return {**new, "miss": 0, "platform": new.get("platform") or old.get("platform"), "pdf": new.get("pdf") or old.get("pdf")}
-    if old.get("status") == "ok" and old.get("matcha"):
-        # OWNER RULE 2026-11-19 (category F audit): a read that finds no matcha NEVER removes a listing by itself. In the audit 5 of 6 such venues
-        # really had matcha on their menu (JavaScript menus, ordering platforms, images); only a human look or other hard evidence removes a venue.
-        miss = old.get("miss", 0) + 1
-        return {**old, "miss": miss}
-    return new
-
-res = {}
-for cf in CRAWL_FILES:
-    if not os.path.exists(cf): continue
-    for line in open(cf, encoding="utf8"):
-        line = line.strip()
-        if not line: continue
-        try: r = json.loads(line)
-        except Exception: continue
-        if r.get("via") == "render":
-            for _h in r.get("hits", []): _h["r"] = 1      # evidence read from a JavaScript-rendered ordering-platform menu
-        res[r["host"]] = (merge_weekly if os.path.basename(cf).startswith("w_") else merge)(res.get(r["host"]), r)
-crawled = len(res)
 SKIP_HIT = re.compile(r"[/_-](cart|account|login|gift|careers|jobs|privacy|terms|policies|catering|blog|press|news|wholesale|franchise|investors?)\b", re.I)
 # Only the page PATH counts: a site whose domain contains 'catering' or 'blog' (paradise-catering.com, ryugetsudo-blog.com) is still the cafe's own site.
 # Ordering platforms put the cafe's own name in the path (order.toasttab.com/online/cafe-a-la-cart, /press-cafe): those URLs are real menus, never filtered.
@@ -157,6 +119,52 @@ def _recipe_hit(x):
     if x.get("kind") == "home": return False
     sn = [s for s in x.get("snippets", []) if M_RE.search(s)]
     return bool(sn) and all(RECIPE_SNIP.search(s) for s in sn)
+def usable(r):
+    """Does this read give evidence the map can show? A menu that only loads in the browser gives hits with nothing to quote."""
+    hits = [x for x in r.get("hits", []) if not _skip_hit(x["url"]) and not _recipe_hit(x)]
+    return bool(evidence({"hits": hits}))
+
+def merge(old, new):
+    if old is None: return new
+    if old.get("status") == "ok" and new.get("status") != "ok": return old
+    if new.get("status") == "ok" and old.get("status") != "ok": return new
+    if new.get("status") != "ok": return new
+    hits = list(old.get("hits", []))
+    urls = {h["url"] for h in hits}
+    for h in new.get("hits", []):
+        if h["url"] not in urls: hits.append(h)
+    return {**old, "hits": hits, "matcha": bool(hits), "pages": old.get("pages", 0) + new.get("pages", 0),
+            "platform": old.get("platform") or new.get("platform"), "pdf": old.get("pdf") or new.get("pdf"), "at": max(old["at"], new["at"])}
+
+def merge_weekly(old, new):
+    """Results from the weekly refresh. A failed fetch never removes anything. A fresh read that finds matcha replaces the old hits
+    (menus change). A fresh read that finds none NEVER removes the listing (since 2026-11-19); it is only counted."""
+    if old is None: return new
+    if new.get("status") != "ok" or old.get("via") == "manual": return old     # hand-verified evidence is never overwritten by a crawl
+    if new.get("via") != "render" and any(h.get("r") for h in old.get("hits", [])): return old      # a plain fetch cannot see a JavaScript menu, so it cannot contradict a rendered one
+    if new.get("matcha") and old.get("matcha") and not usable(new) and usable(old):
+        # 2026-12-13: a re-read that finds matcha but nothing to quote replaced the good menu text, and the café fell off the map (133 on 12-01)
+        return {**old, "miss": old.get("miss", 0) + 1}
+    if new.get("matcha"): return {**new, "miss": 0, "platform": new.get("platform") or old.get("platform"), "pdf": new.get("pdf") or old.get("pdf")}
+    if old.get("status") == "ok" and old.get("matcha"):
+        # OWNER RULE 2026-11-19 (category F audit): a read that finds no matcha NEVER removes a listing by itself. In the audit 5 of 6 such venues
+        # really had matcha on their menu (JavaScript menus, ordering platforms, images); only a human look or other hard evidence removes a venue.
+        miss = old.get("miss", 0) + 1
+        return {**old, "miss": miss}
+    return new
+
+res = {}
+for cf in CRAWL_FILES:
+    if not os.path.exists(cf): continue
+    for line in open(cf, encoding="utf8"):
+        line = line.strip()
+        if not line: continue
+        try: r = json.loads(line)
+        except Exception: continue
+        if r.get("via") == "render":
+            for _h in r.get("hits", []): _h["r"] = 1      # evidence read from a JavaScript-rendered ordering-platform menu
+        res[r["host"]] = (merge_weekly if os.path.basename(cf).startswith("w_") else merge)(res.get(r["host"]), r)
+crawled = len(res)
 for _h, _r in res.items():
     if _r.get("hits"):
         _r["hits"] = [x for x in _r["hits"] if not _skip_hit(x["url"]) and not _recipe_hit(x)]
@@ -241,6 +249,10 @@ for _f in _glob.glob(os.path.join(PUB_DIR, "*.json")):
     except Exception: pass
 # ids that already have a row whose own website shows matcha: the fallback below is only for venues that would otherwise have no evidence at all
 _HAS_EV = set()
+# CARRIED VENUES (2026-12-13): a listed café whose record the place data stops supplying is not thereby closed. Its published record is kept here
+# and stays on the map while its own website still shows matcha. Removals (ledger, manual decisions, removed_geo, chain rules) apply as usual.
+_CARRIED_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "carried_venues.json")
+_CARRIED = json.load(open(_CARRIED_FILE, encoding="utf-8")) if os.path.exists(_CARRIED_FILE) else {}
 for _r in rows:
     if _r[10]:
         _rr0 = res.get(host_of(_r[10]))
@@ -254,7 +266,7 @@ for (id_, name, cat, cc, address, city, state, zip_, lat, lng, website, phone, c
     if cc in HKTW: stats["hktw_not_allowlisted"] += 1; continue      # Hong Kong & Taiwan: allowlist region, only outlets from a brand's own store list (2026-12-01)
     if cc in SEA: stats["sea_not_allowlisted"] += 1; continue      # Southeast Asia is an allowlist region: only reviewed leads are listed, never raw place rows (LESSONS 2026-11-30)
     if region_of(cc) is None: continue
-    if conf is not None and conf < 0.3: continue
+    if conf is not None and conf < 0.3 and id_.replace("-", "")[:10] not in _PUBIDS and id_.replace("-", "")[:10] not in _CARRIED: continue
     name = clean(name)
     if not name: continue
     # a street address written in Japanese / Korean / Chinese script outside Japan and Korea = the place data put the wrong country on it
@@ -311,6 +323,26 @@ if os.path.exists(LEADS_FILE):
     print("OpenStreetMap leads dropped as chain outlets:", len(_osm_chain), [(_l["name"], _l.get("city")) for _l in _osm_chain][:20])
     cafes.extend(leads)
     stats["leads"] = len(leads)
+
+_SRC_IDS = {r[0].replace("-", "")[:10] for r in rows}
+_have = {c["id"] for c in cafes} | {l["id"] for l in leads} if os.path.exists(LEADS_FILE) else {c["id"] for c in cafes}
+for _f in _glob.glob(os.path.join(PUB_DIR, "*.json")):
+    for _x in json.load(open(_f, encoding="utf-8")):
+        if _x["id"] not in _SRC_IDS and _x["id"] not in _have and not _x.get("via"): _CARRIED[_x["id"]] = _x
+json.dump(_CARRIED, open(_CARRIED_FILE, "w", encoding="utf-8"), ensure_ascii=False, sort_keys=True, separators=(",", ":"))
+for _i, _x in _CARRIED.items():
+    if _i in _SRC_IDS or _i in _have or not _x.get("url"): continue
+    _h = host_of(_x["url"])
+    _r = res.get(_h)
+    if not (_r and _r.get("status") == "ok" and _r.get("matcha")): continue
+    if _h not in SELECT_HOSTS and (host_rows[_h] >= 25 or _h in CHAIN_HOSTS or _chain_key(_x["name"], _x.get("city")) in NAME_CHAINS): continue
+    if not_a_cafe(_x["name"], _x.get("cat"), _h): continue
+    _ev = evidence(_r)
+    if not _ev: continue
+    cafes.append({**{k: v for k, v in _x.items() if k != "shared"}, "shared": 0, "checked": _r.get("at") or _x.get("checked"),
+                  "ev": [{**e, "s": [q for q in e["s"] if "MatchaDBBot" not in q and "matchadb.com" not in q.lower()][: (3 if n == 0 else 1)]} for n, e in enumerate(_ev[:2])],
+                  "menu": next((e["u"] for e in _ev if e["k"] == "menu"), None)})
+    stats["carried: source dropped the record"] += 1
 
 # A lead is a venue we added on purpose (its own site / the brand's location page). A venue the audit rejected must not shadow it in the
 # near-duplicate check below (same name within ~165 m is dropped as a duplicate; the rejected one is removed later, so both vanished: La La Land West 3rd St).

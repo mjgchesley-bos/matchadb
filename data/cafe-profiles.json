@@ -5320,6 +5320,24 @@
         "name": "Matcha with lavender and lime",
         "price": "$6.99"
       }
+    ],
+    "hours": [
+      "Monday–Saturday 7:00am–8:00pm",
+      "Sunday 8:00am–8:00pm"
+    ],
+    "hoursFrom": "website",
+    "about": "La Grekka Cafe Riverwalk serves matcha, as listed on its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://lagrekka.com/contact/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "lagrekka.com",
+        "url": "https://lagrekka.com/contact/"
+      }
     ]
   },
   "09cb99d122": {
@@ -78116,8 +78134,16 @@
       {
         "label": "orii-matcha.com/pages/about",
         "url": "https://www.orii-matcha.com/pages/about"
+      },
+      {
+        "label": "orii-matcha.com",
+        "url": "https://www.orii-matcha.com/"
       }
-    ]
+    ],
+    "hours": [
+      "Monday–Saturday 10:00–19:00"
+    ],
+    "hoursFrom": "website"
   },
   "a3311b8dbc": {
     "about": "Oro Caffe Athens is a coffee shop in Ίλιον. It sells matcha to take home through its own online shop.",
@@ -80685,8 +80711,19 @@
       {
         "label": "qatracoffee.com home page",
         "url": "https://qatracoffee.com/"
+      },
+      {
+        "label": "qatracoffee.com",
+        "url": "https://qatracoffee.com/contacts"
       }
-    ]
+    ],
+    "hours": [
+      "Monday–Thursday 6:30am–10pm",
+      "Friday 6:30am–12am",
+      "Saturday 7am–12am",
+      "Sunday 8am–10pm"
+    ],
+    "hoursFrom": "website"
   },
   "8d3d286662": {
     "about": "Qatra Specialty Coffee (Clemmons) is a coffee shop in Clemmons. Its website lists 10 matcha or hojicha items, including Matcha Latte, Iced Lavender Matcha, Iced Strawberry Matcha.",
@@ -107358,8 +107395,18 @@
       {
         "label": "lalalacafe.com/lalalamenu",
         "url": "https://lalalacafe.com/lalalamenu"
+      },
+      {
+        "label": "lalalacafe.com",
+        "url": "https://lalalacafe.com/"
       }
-    ]
+    ],
+    "hours": [
+      "Monday–Thursday 7:00am–5:00pm",
+      "Friday 7:00am–6:00pm",
+      "Saturday–Sunday 8:00am–6:00pm"
+    ],
+    "hoursFrom": "website"
   },
   "178b12e0d2": {
     "about": "Life Alive Organic Cafe Union Square is a café in Somerville. Its website lists 4 matcha or hojicha items, including Banana Bread Matcha, Strawberry Dream Matcha, Hot Matcha. In its own words: “Discover feel-good organic bowls and smoothies alongside a hand-crafted coffee and matcha bar designed to fuel your vibrant life”.",
@@ -128193,6 +128240,69 @@
       {
         "label": "dematcha.us",
         "url": "https://www.dematcha.us/locations"
+      }
+    ]
+  },
+  "1b1a6bbca0": {
+    "hours": [
+      "Monday–Thursday 7:00am–8:00pm",
+      "Friday 7:00am–9:00pm",
+      "Saturday 8:00am–9:00pm",
+      "Sunday 8:00am–5:00pm"
+    ],
+    "hoursFrom": "website",
+    "about": "Oak + Bean serves matcha, as listed on its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.oakandbeanco.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "oakandbeanco.com",
+        "url": "https://www.oakandbeanco.com/"
+      }
+    ]
+  },
+  "7f0a666341": {
+    "hours": [
+      "Monday–Thursday 4:00pm–10:00pm",
+      "Friday–Saturday 1:00pm–12:00am",
+      "Sunday 1:00pm–10:00pm"
+    ],
+    "hoursFrom": "website",
+    "about": "Yovie Frozen Yogurt & Matcha serves matcha, as listed on its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.yovie.com.au/locations"
+      }
+    ],
+    "sources": [
+      {
+        "label": "yovie.com.au",
+        "url": "https://www.yovie.com.au/locations"
+      }
+    ]
+  },
+  "62cbd33d4e": {
+    "hours": [
+      "Tuesday–Wednesday 11:30am–4:00pm",
+      "Thursday–Sunday 10:30am–6:30pm"
+    ],
+    "hoursFrom": "website",
+    "about": "Kichiya serves matcha, as listed on its own website.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.kichiya.co.uk/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "kichiya.co.uk",
+        "url": "https://www.kichiya.co.uk/"
       }
     ]
   }
