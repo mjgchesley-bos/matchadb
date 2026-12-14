@@ -19,5 +19,19 @@
     "reason": "Could not confirm a real, independently-existing brand named \"Aoya\" -- exhaustive research (web search, Amazon/Etsy/eBay/Walmart, social media, and a fresh re-check) found no official site, retailer listing, or social account under that exact name. Only two near-name matches kept surfacing (\"Aiya,\" already its own separate documented brand here, and \"AOI Tea Company,\" a real Nishio-based wholesale matcha manufacturer not currently in this database), but the entry has zero other data (no source_url, no price, empty disclosed fields) to responsibly determine which one -- if either -- it was actually meant to be. Removed rather than guess-merged into either real company, since misattribution would be worse than dropping it.",
     "sourceUrl": null,
     "checkedDate": "2026-07-24"
+  },
+  {
+    "brand": "Nio Teas",
+    "product": "Latte Matcha",
+    "reason": "Listed twice: same product page as /products/510, which is kept.",
+    "sourceUrl": "https://nioteas.com/products/latte-matcha-100g",
+    "checkedDate": "2026-12-13"
+  },
+  {
+    "brand": "Fukujuen",
+    "product": "Kotobuki-no-Shiro",
+    "reason": "Listed twice: same product page as /products/113, which is kept.",
+    "sourceUrl": "https://global.fukujuen.com/products/powdered-japanese-tea-matcha-kotobuki-no-shiro-20g",
+    "checkedDate": "2026-12-13"
   }
 ]

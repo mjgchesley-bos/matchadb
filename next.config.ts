@@ -37,6 +37,11 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Products that were listed twice: the old address goes to the one that was kept.
+      { source: "/products/499", destination: "/products/510", permanent: true },
+      { source: "/:lang(ja|ko|zh|es|fr|de)/products/499", destination: "/:lang/products/510", permanent: true },
+      { source: "/products/1121", destination: "/products/113", permanent: true },
+      { source: "/:lang(ja|ko|zh|es|fr|de)/products/1121", destination: "/:lang/products/113", permanent: true },
       { source: "/en", destination: "/", permanent: true },
       { source: "/en/:path*", destination: "/:path*", permanent: true },
       {

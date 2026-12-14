@@ -3,7 +3,21 @@
 import fs from "node:fs";
 import path from "node:path";
 
+// data/product-fixes.json is for values the research data has wrong: these do overwrite.
+function applyProductFixes(db, dataDir) {
+  const file = path.join(dataDir, "product-fixes.json");
+  if (!fs.existsSync(file)) return;
+  for (const [key, f] of Object.entries(JSON.parse(fs.readFileSync(file, "utf-8")))) {
+    const [brand, name] = key.split("||");
+    db.run(
+      "UPDATE products SET cultivar=COALESCE(?,cultivar), region=COALESCE(?,region) WHERE product_name=? AND brand_id=(SELECT id FROM brands WHERE name=?)",
+      [f.cultivar ?? null, f.region ?? null, name, brand]
+    );
+  }
+}
+
 export function applyProductFacts(db, dataDir) {
+  applyProductFixes(db, dataDir);
   const file = path.join(dataDir, "product-facts.json");
   if (!fs.existsSync(file)) return 0;
   const all = JSON.parse(fs.readFileSync(file, "utf-8"));
