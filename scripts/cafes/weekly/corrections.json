@@ -6621,6 +6621,15 @@
    },
    "why": "page on its own website returned not found twice; linked to the home page",
    "at": "2026-12-13"
+  },
+  "b8069d68ee": {
+   "set": {
+    "address": "Schallmooser Hauptstraße 31",
+    "lat": 47.80642,
+    "lng": 13.05412
+   },
+   "why": "Moved from number 21 to 31; reported by email 2026-12-14 and confirmed on realitea.at; pin from OpenStreetMap.",
+   "at": "2026-12-14"
   }
  }
 }
