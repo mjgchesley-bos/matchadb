@@ -537,7 +537,7 @@ export const fr: Partial<Record<Key, string>> = {
   "cafes.how.p2": "Nous ne pouvons pas voir ce qui est en stock aujourd'hui et les cartes changent : consultez la carte ou appelez avant de vous déplacer. Les grandes chaînes ne figurent pas encore sur la carte. Les notes et avis viennent des membres de MatchaDB, et l'inscription n'est pas une recommandation. Une erreur ou un café manquant ? {tell}. Vous cherchez du matcha à acheter et à préparer chez vous ? {search}.",
   "cafes.how.tell": "Dites-le-nous",
   "cafes.how.search": "Cherchez dans toute la base de données",
-  "cafes.how.attrib": "Données de lieux : Overture Maps Foundation (CDLA Permissive 2.0), avec les contributions de Meta et Microsoft, entre autres. Quelques établissements trouvés par recherche web sont localisés avec © les contributeurs d'OpenStreetMap (ODbL). Certaines adresses manquantes en proviennent aussi.",
+  "cafes.how.attrib": "Données de lieux : Overture Maps Foundation (CDLA Permissive 2.0), avec les contributions de Meta et Microsoft, entre autres. Quelques établissements trouvés par recherche web sont localisés avec © les contributeurs d'OpenStreetMap (ODbL). Certaines adresses manquantes en proviennent aussi. Certaines adresses sont vérifiées à partir des données publiques ouvertes du Japon, des États-Unis, du Canada et de la France.",
   "cafe.notFound": "Café introuvable",
   "cafe.meta.title": "{name} : matcha à {loc}",
   "cafe.meta.desc.web": "{name} ({where}) mentionne le matcha sur son propre site. Voyez où il se trouve, obtenez l'itinéraire et lisez les notes, avis et photos des membres.",

@@ -553,7 +553,7 @@ export const ko: Partial<Record<Key, string>> = {
   "cafes.how.p2": "오늘의 재고는 확인할 수 없고 메뉴도 바뀔 수 있으니, 방문 전에 메뉴를 확인하거나 전화로 문의하세요. 대형 체인은 아직 지도에 포함되지 않았습니다. 평점과 리뷰는 MatchaDB 회원이 남긴 것이며, 목록에 올랐다고 해서 추천한다는 뜻은 아닙니다. 잘못된 정보나 빠진 카페를 발견했다면 {tell}. 집에서 만들어 마실 말차를 찾고 있다면 {search}.",
   "cafes.how.tell": "알려 주세요",
   "cafes.how.search": "전체 데이터베이스를 검색해 보세요",
-  "cafes.how.attrib": "장소 데이터: Overture Maps Foundation(CDLA Permissive 2.0), Meta와 Microsoft 등의 기여 포함. 웹 검색으로 찾은 일부 가게의 위치는 © OpenStreetMap contributors(ODbL)를 사용했습니다. 일부 누락된 도로명 주소도 여기에서 가져왔습니다.",
+  "cafes.how.attrib": "장소 데이터: Overture Maps Foundation(CDLA Permissive 2.0), Meta와 Microsoft 등의 기여 포함. 웹 검색으로 찾은 일부 가게의 위치는 © OpenStreetMap contributors(ODbL)를 사용했습니다. 일부 누락된 도로명 주소도 여기에서 가져왔습니다. 일부 주소는 일본, 미국, 캐나다, 프랑스의 정부 공개 데이터와 대조해 확인합니다.",
   "cafe.notFound": "카페를 찾을 수 없습니다",
   "cafe.meta.title": "{name}: {loc}의 말차",
   "cafe.meta.desc.web": "{where}에 있는 {name}은(는) 공식 웹사이트에 말차를 소개하고 있습니다. 위치, 길찾기, 회원 평점·리뷰·사진을 확인하세요.",

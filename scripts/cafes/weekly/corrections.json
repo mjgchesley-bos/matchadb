@@ -2170,9 +2170,10 @@
   },
   "fsq6a5f86d": {
    "set": {
-    "url": "https://luckysemb.com/"
+    "url": "https://luckysemb.com/",
+    "address": "15807 Biscayne Blvd Ste 111"
    },
-   "why": "website found by name-only web check",
+   "why": "website found by name-only web check Conflicting address, newest wins: Florida licensed restaurants, the café's own site shows it today.",
    "at": "2026-11-12"
   },
   "fsq68a21d3": {
@@ -7354,6 +7355,97 @@
     "address": "1989 West Antelope Drive"
    },
    "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq692dc21": {
+   "set": {
+    "address": "10350 124 Street NW"
+   },
+   "why": "Conflicting address, newest wins: Edmonton business licences, dated 2026-11-10, ours 2026-10-02.",
+   "at": "2026-12-14"
+  },
+  "a703a93966": {
+   "set": {
+    "address": "1111 New York Ave"
+   },
+   "why": "Conflicting address, newest wins: Florida licensed restaurants, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "49da141159": {
+   "set": {
+    "address": "北区麻生町2丁目1-5"
+   },
+   "why": "Conflicting address, newest wins: Sapporo City, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "59bec689f9": {
+   "set": {
+    "address": "吉祥寺本町1丁目1番3号"
+   },
+   "why": "Conflicting address, newest wins: Tokyo Metropolitan, dated 2026-11-30, ours 2026-10-15.",
+   "at": "2026-12-14"
+  },
+  "fsq4af85ca": {
+   "set": {
+    "address": "105 Love Lane"
+   },
+   "why": "Conflicting address, newest wins: New York State food stores, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "7cb3003473": {
+   "set": {
+    "address": "23 rue de Sabin"
+   },
+   "why": "Conflicting address, newest wins: French company register, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "8f62d84eea": {
+   "set": {
+    "address": "8 place du General de Gaulle"
+   },
+   "why": "Conflicting address, newest wins: French company register, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "9849cc6ce1": {
+   "set": {
+    "address": "1 rue Millet"
+   },
+   "why": "Conflicting address, newest wins: French company register, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "19d44a42b2": {
+   "set": {
+    "address": "739 boulevard Ferdinand de Lesseps"
+   },
+   "why": "Conflicting address, newest wins: French company register, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "596c18958a": {
+   "set": {
+    "address": "7 rue Fontange"
+   },
+   "why": "Conflicting address, newest wins: French company register, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "20b5d01af2": {
+   "set": {
+    "address": "10 rue de la Tremoille"
+   },
+   "why": "Conflicting address, newest wins: French company register, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq64ccf9f": {
+   "set": {
+    "address": "35 rue Galande"
+   },
+   "why": "Conflicting address, newest wins: French company register, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "a924e31b9e": {
+   "set": {
+    "address": "99 rue du Chateau d'Eau"
+   },
+   "why": "Conflicting address, newest wins: French company register, the café's own site shows it today.",
    "at": "2026-12-14"
   }
  }

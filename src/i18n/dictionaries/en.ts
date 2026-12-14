@@ -599,7 +599,7 @@ export const en = {
   "cafes.how.p2": "We can't see what is in stock today, and menus change, so check the menu or call ahead. Large chains aren't on the map yet. Ratings and reviews come from MatchaDB members, and listing is not an endorsement. Spot a mistake or a missing café? {tell}. Looking for matcha to buy and make at home? {search}.",
   "cafes.how.tell": "Tell us",
   "cafes.how.search": "Search the full database",
-  "cafes.how.attrib": "Place data: Overture Maps Foundation (CDLA Permissive 2.0), with contributions from Meta and Microsoft, among others. A few venues found through web searches are placed using © OpenStreetMap contributors (ODbL). Some missing street addresses also come from it.",
+  "cafes.how.attrib": "Place data: Overture Maps Foundation (CDLA Permissive 2.0), with contributions from Meta and Microsoft, among others. A few venues found through web searches are placed using © OpenStreetMap contributors (ODbL). Some missing street addresses also come from it. Some addresses are checked against government open data in Japan, the United States, Canada and France.",
   "cafe.notFound": "Café not found",
   "cafe.meta.title": "{name}: Matcha in {loc}",
   "cafe.meta.desc.web": "{name} at {where} lists matcha on its own website. See where, get directions, and read member ratings, reviews and photos.",

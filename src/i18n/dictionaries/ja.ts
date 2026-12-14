@@ -554,7 +554,7 @@ export const ja: Partial<Record<Key, string>> = {
   "cafes.how.p2": "現在の在庫は確認できず、メニューも変わるため、来店前にメニューをご確認いただくか、お電話でお問い合わせください。大手チェーンはまだ地図に含まれていません。評価とレビューはMatchaDB会員によるもので、掲載は推薦を意味しません。誤りや載っていないカフェを見つけたら、{tell}。ご自宅用の抹茶をお探しなら、{search}。",
   "cafes.how.tell": "お知らせください",
   "cafes.how.search": "全データベースを検索できます",
-  "cafes.how.attrib": "場所データ：Overture Maps Foundation（CDLA Permissive 2.0）。MetaやMicrosoftなどの提供データを含みます。ウェブ検索で見つかった一部の店舗の位置には © OpenStreetMap contributors（ODbL）を使用しています。一部の店舗で欠けていた住所もここから補っています。",
+  "cafes.how.attrib": "場所データ：Overture Maps Foundation（CDLA Permissive 2.0）。MetaやMicrosoftなどの提供データを含みます。ウェブ検索で見つかった一部の店舗の位置には © OpenStreetMap contributors（ODbL）を使用しています。一部の店舗で欠けていた住所もここから補っています。一部の住所は、日本・米国・カナダ・フランスの行政オープンデータと照合しています。",
   "cafe.notFound": "カフェが見つかりません",
   "cafe.meta.title": "{name}：{loc}の抹茶",
   "cafe.meta.desc.web": "{name}（{where}）は公式サイトに抹茶を掲載しています。場所、経路、会員の評価・レビュー・写真をご覧ください。",
