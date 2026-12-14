@@ -20,6 +20,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { findWeights, multipackGrams } from "./price-extract.mjs";
+import { politeFetch, mergeResult } from "./polite-fetch.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DB_PATH = path.join(__dirname, "..", "data", "matcha.db");
@@ -31,38 +32,6 @@ const STRATEGY = strategyArg ? strategyArg.split("=")[1] : null;
 if (!STRATEGY) {
   console.error("Usage: node scripts/scrape-live-prices.mjs --strategy=<shopify_var_meta|json_ld|...>");
   process.exit(1);
-}
-
-const USER_AGENT =
-  "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36";
-const HEADERS = {
-  "User-Agent": USER_AGENT,
-  Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8",
-  "Accept-Language": "en-US,en;q=0.9",
-};
-const CHALLENGE_RE =
-  /verifying your connection|just a moment|checking your browser|attention required|access denied|captcha/i;
-
-async function fetchWithRetry(url, attempts = 3) {
-  for (let i = 0; i < attempts; i++) {
-    try {
-      const res = await fetch(url, { headers: HEADERS, signal: AbortSignal.timeout(15000) });
-      const html = await res.text();
-      const blocked =
-        res.status === 429 || res.status === 403 || res.status === 503 || CHALLENGE_RE.test(html.slice(0, 2000));
-      if (blocked) {
-        if (i < attempts - 1) {
-          await new Promise((r) => setTimeout(r, 4000 * (i + 1)));
-          continue;
-        }
-        return { blocked: true, status: res.status };
-      }
-      return { ok: true, status: res.status, html };
-    } catch (err) {
-      if (i === attempts - 1) return { error: String(err.message || err) };
-      await new Promise((r) => setTimeout(r, 2000 * (i + 1)));
-    }
-  }
 }
 
 // Extracts the FULL `{...}` object starting at `startIndex` (which must
@@ -184,10 +153,11 @@ function gramsFromLabel(label) {
 }
 
 async function scrapeOne(product) {
-  const res = await fetchWithRetry(product.source_url, RETRY_FAILED ? 4 : 3);
-  if (res?.blocked) return { ...product, status: "blocked", httpStatus: res.status };
-  if (res?.error) return { ...product, status: "fetch_error", detail: res.error };
-  if (!res?.ok) return { ...product, status: "fetch_failed" };
+  const res = await politeFetch(product.source_url);
+  if (res.blocked) return { ...product, status: "blocked", httpStatus: res.status };
+  if (res.disallowed) return { ...product, status: "robots_disallowed" };
+  if (res.notFound) return { ...product, status: "not_found", httpStatus: res.status };
+  if (res.error) return { ...product, status: "fetch_error", detail: res.error };
 
   const rawVariants = STRATEGY === "json_ld" ? extractJsonLd(res.html) : extractShopifyVarMeta(res.html);
   if (!rawVariants || rawVariants.length === 0) {
@@ -241,11 +211,9 @@ async function main() {
     console.log(`Segment "${STRATEGY}": ${rows.length} products across ${domainsInSegment.size} domains`);
   }
 
-  // Group by domain, process domains in parallel but serialize + delay
-  // within each domain so a busy 40-product domain doesn't get hammered.
-  // Retry mode is much more conservative: fewer concurrent domains, longer
-  // delay between requests -- these are exactly the domains that already
-  // proved they rate-limit under the normal pace.
+  // Group by domain: one request at a time to each shop, with a pause between them, and only a few
+  // shops at once (many share one host, which counts our requests together). A shop that refuses
+  // is left alone for the rest of the run.
   const byDomain = new Map();
   for (const p of rows) {
     const d = new URL(p.source_url).hostname.replace(/^www\./, "");
@@ -255,28 +223,32 @@ async function main() {
 
   const results = [];
   let done = 0;
-  const perRequestDelay = RETRY_FAILED ? 2500 : 500;
+  const PER_SHOP_DELAY_MS = 6000;
+  const SHOPS_AT_ONCE = 3;
   async function runDomain(domainProducts) {
+    let refused = false;
     for (const p of domainProducts) {
-      const r = await scrapeOne(p);
+      const r = refused ? { ...p, status: "skipped_after_refusal" } : await scrapeOne(p);
       results.push(r);
       done++;
       if (done % 25 === 0) console.log(`  ...${done}/${rows.length}`);
-      await new Promise((r) => setTimeout(r, perRequestDelay));
+      if (refused) continue;
+      if (r.status === "blocked") {
+        refused = true;
+        console.log(`  ${new URL(p.source_url).hostname} refused (${r.httpStatus}): leaving it for this run`);
+      }
+      await new Promise((r) => setTimeout(r, PER_SHOP_DELAY_MS));
     }
   }
 
-  const domainGroups = [...byDomain.values()];
-  const CONCURRENT_DOMAINS = RETRY_FAILED ? 2 : 6;
-  for (let i = 0; i < domainGroups.length; i += CONCURRENT_DOMAINS) {
-    await Promise.all(domainGroups.slice(i, i + CONCURRENT_DOMAINS).map(runDomain));
-  }
+  const queue = [...byDomain.values()];
+  await Promise.all(Array.from({ length: SHOPS_AT_ONCE }, async () => {
+    while (queue.length) await runDomain(queue.shift());
+  }));
 
   // Merge into existing live-prices.json, keyed by product id, without
   // clobbering results from other segments already scraped.
-  for (const r of results) {
-    existing[r.id] = r;
-  }
+  for (const r of results) mergeResult(existing, r);
   fs.writeFileSync(OUT_PATH, JSON.stringify(existing, null, 2));
 
   const byStatus = {};
