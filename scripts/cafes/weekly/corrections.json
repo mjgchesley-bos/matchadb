@@ -4673,9 +4673,10 @@
   },
   "fsq5abe2e5": {
    "set": {
-    "url": "https://www.cocotang.co.uk/"
+    "url": "https://www.cocotang.co.uk/",
+    "address": "8 Byard Lane"
    },
-   "why": "page on its own website returned not found twice; linked to the home page",
+   "why": "page on its own website returned not found twice; linked to the home page Conflicting address, newest wins: UK FSA, the café's own site shows it today.",
    "at": "2026-12-13"
   },
   "ffeab97f7b": {
@@ -4827,9 +4828,10 @@
   },
   "fsq5d9f16d": {
    "set": {
-    "url": "https://www.machacafe.it/"
+    "url": "https://www.machacafe.it/",
+    "address": "Via Savona 25"
    },
-   "why": "page on its own website returned not found twice; linked to the home page",
+   "why": "page on its own website returned not found twice; linked to the home page Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
    "at": "2026-12-13"
   },
   "fsq5f2fbb3": {
@@ -6876,6 +6878,482 @@
     "address": "23 West Broad Street"
    },
    "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/13800396734).",
+   "at": "2026-12-14"
+  },
+  "e4008f379e": {
+   "set": {
+    "address": "13-17 Manning Street"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "3ff92aefa9": {
+   "set": {
+    "address": "Rue Pont du Nil 9"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq69f853b": {
+   "set": {
+    "address": "Kortrijksesteenweg 1202A"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "b1ca6f8bbe": {
+   "set": {
+    "address": "12901 Harbor Boulevard"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "140fdb1e78": {
+   "set": {
+    "address": "18515 South Western Avenue"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "e1727f61f3": {
+   "set": {
+    "address": "377 2nd St"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "586b236370": {
+   "set": {
+    "address": "5615 College Avenue"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "91523442c7": {
+   "set": {
+    "address": "16215 Pine Valley Lane"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq5777f7f": {
+   "set": {
+    "address": "1707 Towne Centre Boulevard NW"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq5fee1bf": {
+   "set": {
+    "address": "8570 Woodbine Avenue"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "b535a62342": {
+   "set": {
+    "address": "5033 Main Street"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "9c540130e4": {
+   "set": {
+    "address": "818 Bute Street"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq6872c42": {
+   "set": {
+    "address": "1150 Kingsway"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, updated 2026-10-12, ours 2026-07-27.",
+   "at": "2026-12-14"
+  },
+  "fsq4b861e0": {
+   "set": {
+    "address": "Bahnhofstrasse 4"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "9c067a67b0": {
+   "set": {
+    "address": "náměstí F. X. Svobody 54"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsqb04e697": {
+   "set": {
+    "address": "Burgstraße 31"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, updated 2026-07-22, ours 2026-07-15.",
+   "at": "2026-12-14"
+  },
+  "35d45d9bfc": {
+   "set": {
+    "address": "Bonner Talweg 46B"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq69d95ab": {
+   "set": {
+    "address": "Bleichstraße 45"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, updated 2026-10-31, ours 2026-10-13.",
+   "at": "2026-12-14"
+  },
+  "c7c4877d2e": {
+   "set": {
+    "address": "Gadamerplatz 1"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "33dff018ae": {
+   "set": {
+    "address": "Hauptstraße 68"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "425a021a68": {
+   "set": {
+    "address": "Fleischhauerstraße 62"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "b433a0c39b": {
+   "set": {
+    "address": "Düsseldorfer Straße 52"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "eccdf5ea6e": {
+   "set": {
+    "address": "Hauptstraße 14"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "3fb5930ad7": {
+   "set": {
+    "address": "Carrer de Constança 63"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, updated 2026-11-29, ours 2026-10-15.",
+   "at": "2026-12-14"
+  },
+  "1ac74dd0df": {
+   "set": {
+    "address": "2328 Gulf Gate Drive"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "d631232ab0": {
+   "set": {
+    "address": "2161 1st Avenue South"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "f5a12ac955": {
+   "set": {
+    "address": "8 Rue Boulegon"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "acab927c0f": {
+   "set": {
+    "address": "132 Avenue de Lombez"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq6a7a061": {
+   "set": {
+    "address": "30 The Broadway Stanmore"
+   },
+   "why": "Conflicting address, newest wins: UK FSA, updated 2026-09-03, ours 2026-08-10.",
+   "at": "2026-12-14"
+  },
+  "81a38fff2c": {
+   "set": {
+    "address": "15 Oakdene Parade"
+   },
+   "why": "Conflicting address, newest wins: UK FSA, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "1bc9f58ac9": {
+   "set": {
+    "address": "8 Crump Street"
+   },
+   "why": "Conflicting address, newest wins: UK FSA, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "3e0717c974": {
+   "set": {
+    "address": "343 Upper Richmond Road West"
+   },
+   "why": "Conflicting address, newest wins: UK FSA, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "91cc3edab5": {
+   "set": {
+    "address": "70 Regent Street"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fc89c4bc5c": {
+   "set": {
+    "address": "68 High Street"
+   },
+   "why": "Conflicting address, newest wins: UK FSA, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fa2f14823c": {
+   "set": {
+    "address": "28 - 32 St Michael's Street"
+   },
+   "why": "Conflicting address, newest wins: UK FSA, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "72cc11d5a6": {
+   "set": {
+    "address": "666b Liverpool Road"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "d2febaf009": {
+   "set": {
+    "address": "2503 Waukegan Road"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq575b1a5": {
+   "set": {
+    "address": "2026 S Clark St"
+   },
+   "why": "Conflicting address, newest wins: Chicago food inspections, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "1856f59cd0": {
+   "set": {
+    "address": "Austurmörk 15"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "32d22caef4": {
+   "set": {
+    "address": "750 Martin Luther King Junior Boulevard"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "aa3633bb96": {
+   "set": {
+    "address": "Singel 20"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq575d337": {
+   "set": {
+    "address": "Stationsweg 136A"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq55943ce": {
+   "set": {
+    "address": "Markt 5"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "3ce741fdfb": {
+   "set": {
+    "address": "36-14 30 Avenue"
+   },
+   "why": "Conflicting address, newest wins: NYC health inspections, updated 2026-11-17, ours 2026-10-15.",
+   "at": "2026-12-14"
+  },
+  "fsq655a496": {
+   "set": {
+    "address": "31-89 Steinway Street"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, updated 2026-07-10, ours 2024-10-07.",
+   "at": "2026-12-14"
+  },
+  "8362621343": {
+   "set": {
+    "address": "3207 Broadway"
+   },
+   "why": "Conflicting address, newest wins: NYC health inspections, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq60256a4": {
+   "set": {
+    "address": "193 Prospect Park West"
+   },
+   "why": "Conflicting address, newest wins: NYC health inspections, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq58a9c81": {
+   "set": {
+    "address": "85-36 Grand Avenue"
+   },
+   "why": "Conflicting address, newest wins: NYC health inspections, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "ad79f38ea1": {
+   "set": {
+    "address": "84-73 Parsons Boulevard"
+   },
+   "why": "Conflicting address, newest wins: NYC health inspections, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "24974897d8": {
+   "set": {
+    "address": "240 Mulberry Street"
+   },
+   "why": "Conflicting address, newest wins: NYC health inspections, updated 2026-11-16, ours 2026-10-15.",
+   "at": "2026-12-14"
+  },
+  "bf56da8317": {
+   "set": {
+    "address": "530 1 Avenue"
+   },
+   "why": "Conflicting address, newest wins: NYC health inspections, updated 2026-10-29, ours 2026-10-15.",
+   "at": "2026-12-14"
+  },
+  "fa20f43106": {
+   "set": {
+    "address": "954 3 Avenue"
+   },
+   "why": "Conflicting address, newest wins: NYC health inspections, updated 2026-10-29, ours 2026-10-15.",
+   "at": "2026-12-14"
+  },
+  "fsq5d03930": {
+   "set": {
+    "address": "1440 Broadway"
+   },
+   "why": "Conflicting address, newest wins: NYC health inspections, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq61b56dd": {
+   "set": {
+    "address": "1563 Decatur Street"
+   },
+   "why": "Conflicting address, newest wins: NYC health inspections, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq5d4a356": {
+   "set": {
+    "address": "3406 State Street"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq4b5f0ff": {
+   "set": {
+    "address": "916 Marion Street"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "420a2afa37": {
+   "set": {
+    "address": "320 East Pine Grove Road"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq4b9b5be": {
+   "set": {
+    "address": "Szeroka 11/13"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "db3b02c52b": {
+   "set": {
+    "address": "Rua das Portas de Santo Antão 78"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "f1ec7a9a47": {
+   "set": {
+    "address": "Rua António Cândido 15C"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "5ec0b2f35b": {
+   "set": {
+    "address": "Rua do Passeio Alegre 368"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "62c2e9abd5": {
+   "set": {
+    "address": "320 Broad Street"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq4ba103b": {
+   "set": {
+    "address": "1200 Apple Street"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, updated 2026-09-17, ours 2026-09-06.",
+   "at": "2026-12-14"
+  },
+  "02261e25be": {
+   "set": {
+    "address": "717 North Harwood Street"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "1b1a50a1f7": {
+   "set": {
+    "address": "2820 Elm Street"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq696bb66": {
+   "set": {
+    "address": "905 East Criner Street"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "98882cae41": {
+   "set": {
+    "address": "9749 Westheimer Road"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "92feb9ae2b": {
+   "set": {
+    "address": "1989 West Antelope Drive"
+   },
+   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
    "at": "2026-12-14"
   }
  }
