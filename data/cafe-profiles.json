@@ -128305,5 +128305,96 @@
         "url": "https://www.kichiya.co.uk/"
       }
     ]
+  },
+  "45bb4d5ce0": {
+    "about": "CHACHA is a modern Japanese tea house in Pererenan, Bali, serving sencha, hojicha and matcha that the owner selects from across Japan, with wagashi and light Japanese food. The Japanese owner, an architect, designed the house, which has tatami and traditional tea utensils. It opened in November 2026.",
+    "matcha": "The house describes its matcha as carefully selected organic matcha, with the finest ceremonial grade served to dine-in guests. Matcha comes with a wagashi set, in a tasting flight and as a latte (oat milk on request). In the reservation-only Matcha Discovery Experience, guests grind matcha on a stone mill, whisk it and taste three ceremonial-grade matchas.",
+    "menu": [
+      {
+        "name": "Matcha with wagashi set",
+        "price": "",
+        "note": "Dine-in."
+      },
+      {
+        "name": "Matcha latte",
+        "price": "",
+        "note": "Takeaway. Oat milk on request."
+      },
+      {
+        "name": "Japanese tea tasting flight",
+        "price": "",
+        "note": "Sencha, hojicha and matcha."
+      },
+      {
+        "name": "Matcha Discovery Experience",
+        "price": "Rp1,000,000",
+        "note": "Per person, reservation only and prepaid. Stone-mill grinding, three matchas, sweets and Nitro Tea."
+      },
+      {
+        "name": "Japanese Tea Feast",
+        "price": "Rp800,000",
+        "note": "Per person, reservation only and prepaid. Tea tasting with mochi, gyokuro and ochazuke."
+      },
+      {
+        "name": "Nitro sencha or hojicha",
+        "price": "",
+        "note": "The house says it is the first nitro tea in Bali."
+      },
+      {
+        "name": "Wagashi",
+        "price": "",
+        "note": "Includes Rain Drop, New Wave, Rice Terrace, warabi mochi and kinako mochi."
+      }
+    ],
+    "hours": [
+      "8 AM to 5 PM"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Format",
+        "Japanese tea house"
+      ],
+      [
+        "Seats",
+        "3 counter seats and a tatami space for up to 4"
+      ],
+      [
+        "Reservations",
+        "By WhatsApp; recommended for dine-in, required for the two courses"
+      ],
+      [
+        "Opened",
+        "November 2026"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://chacha-bali.com/"
+      },
+      {
+        "label": "Courses and reservations",
+        "url": "https://chacha-bali.com/premium"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://instagram.com/chacha.pererenan"
+      },
+      {
+        "label": "WhatsApp",
+        "url": "https://wa.me/6281125280888"
+      }
+    ],
+    "sources": [
+      {
+        "label": "CHACHA Pererenan (the tea house itself)",
+        "url": "https://chacha-bali.com/"
+      },
+      {
+        "label": "CHACHA: premium experiences",
+        "url": "https://chacha-bali.com/premium"
+      }
+    ]
   }
 }
