@@ -5442,7 +5442,7 @@
  {
   "product_name": "Matcha de cérémonie - Matsu - 松",
   "price_size_grams": 30.0,
-  "price_native": 19.0,
+  "price_native": 22.0,
   "price_currency": "EUR",
   "price_needs_review": 0,
   "price_review_reason": null,
@@ -5454,7 +5454,7 @@
   "source_url": "http://www.kiji.paris/products/matcha-de-ceremonie-matsu",
   "has_contradictions": 0,
   "not_found": 0,
-  "disclosed_json": "{\"page_title\": \"Matcha de cérémonie - Matsu - 松 30g\", \"price\": \"EUR 19\", \"net_weight\": \"30 g\"}",
+  "disclosed_json": "{\"page_title\": \"Matcha de cérémonie - Matsu - 松 30g\", \"price\": \"EUR 22\", \"net_weight\": \"30 g\"}",
   "page_notes": "From the company's own shop page, read 2026-12-12.",
   "price_link_only": 0,
   "tasting_notes": null,
@@ -5470,9 +5470,9 @@
   "sizes": [
    {
     "size_grams": 30.0,
-    "price_native": 19.0,
+    "price_native": 22.0,
     "price_currency": "EUR",
-    "all_amounts_json": "[19.0]"
+    "all_amounts_json": "[22.0]"
    }
   ],
   "usd_native": false
@@ -14754,7 +14754,7 @@
  {
   "product_name": "Organic Uji Matcha Ujihikari – Hand-Picked Single-Cultivar Ceremonial",
   "price_size_grams": 20.0,
-  "price_native": 135.0,
+  "price_native": 136.0,
   "price_currency": "AUD",
   "price_needs_review": 0,
   "price_review_reason": null,
@@ -14766,7 +14766,7 @@
   "source_url": "https://ujimatchatea.com/products/organic-ujihikari-handpicked-ceremonial-uji-matcha-20g",
   "has_contradictions": 0,
   "not_found": 0,
-  "disclosed_json": "{\"page_title\": \"Organic Uji Matcha Ujihikari – Hand-Picked Single-Cultivar Ceremonial (20g)\", \"price\": \"AUD 135\", \"net_weight\": \"20 g\", \"origin\": \"Uji\", \"cultivars\": \"Uji Hikari\", \"harvest\": \"First harvest\"}",
+  "disclosed_json": "{\"page_title\": \"Organic Uji Matcha Ujihikari – Hand-Picked Single-Cultivar Ceremonial (20g)\", \"price\": \"AUD 136\", \"net_weight\": \"20 g\", \"origin\": \"Uji\", \"cultivars\": \"Uji Hikari\", \"harvest\": \"First harvest\"}",
   "page_notes": "From the company's own shop page, read 2026-12-12.",
   "price_link_only": 0,
   "tasting_notes": null,
@@ -14782,9 +14782,9 @@
   "sizes": [
    {
     "size_grams": 20.0,
-    "price_native": 135.0,
+    "price_native": 136.0,
     "price_currency": "AUD",
-    "all_amounts_json": "[135.0]"
+    "all_amounts_json": "[136.0]"
    }
   ],
   "usd_native": false
