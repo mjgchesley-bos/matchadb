@@ -537,7 +537,7 @@ export const es: Partial<Record<Key, string>> = {
   "cafes.how.p2": "No podemos ver qué hay hoy en existencias y las cartas cambian, así que consulta la carta o llama antes de ir. Las grandes cadenas aún no están en el mapa. Las valoraciones y reseñas provienen de miembros de MatchaDB, y aparecer en la lista no es un respaldo. ¿Has visto un error o falta algún café? {tell}. ¿Buscas matcha para comprar y preparar en casa? {search}.",
   "cafes.how.tell": "Cuéntanoslo",
   "cafes.how.search": "Busca en la base de datos completa",
-  "cafes.how.attrib": "Datos de lugares: Overture Maps Foundation (CDLA Permissive 2.0), con contribuciones de Meta y Microsoft, entre otros. Algunos locales hallados mediante búsquedas web se ubican con © colaboradores de OpenStreetMap (ODbL).",
+  "cafes.how.attrib": "Datos de lugares: Overture Maps Foundation (CDLA Permissive 2.0), con contribuciones de Meta y Microsoft, entre otros. Algunos locales hallados mediante búsquedas web se ubican con © colaboradores de OpenStreetMap (ODbL). Algunas direcciones que faltaban también proceden de ahí.",
   "cafe.notFound": "Café no encontrado",
   "cafe.meta.title": "{name}: matcha en {loc}",
   "cafe.meta.desc.web": "{name}, en {where}, incluye matcha en su propia web. Mira dónde está, cómo llegar y lee valoraciones, reseñas y fotos de los miembros.",

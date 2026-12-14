@@ -553,7 +553,7 @@ export const zh: Partial<Record<Key, string>> = {
   "cafes.how.p2": "我们无法得知今天有哪些库存，菜单也会变化，所以请在前往前查看菜单或先打电话确认。大型连锁店暂未收录到地图上。评分和点评来自 MatchaDB 会员，收录不代表推荐。发现错误或遗漏的咖啡馆？{tell}。想买抹茶回家自己做？{search}。",
   "cafes.how.tell": "告诉我们",
   "cafes.how.search": "搜索完整数据库",
-  "cafes.how.attrib": "地点数据：Overture Maps Foundation（CDLA Permissive 2.0），含 Meta、Microsoft 等的贡献。通过网络搜索发现的少数店铺，其位置使用了 © OpenStreetMap contributors（ODbL）。",
+  "cafes.how.attrib": "地点数据：Overture Maps Foundation（CDLA Permissive 2.0），含 Meta、Microsoft 等的贡献。通过网络搜索发现的少数店铺，其位置使用了 © OpenStreetMap contributors（ODbL）。部分缺失的街道地址也来自该来源。",
   "cafe.notFound": "未找到该咖啡馆",
   "cafe.meta.title": "{name}：{loc}的抹茶",
   "cafe.meta.desc.web": "位于 {where} 的 {name} 在自家官网上列有抹茶。查看位置、路线，以及会员评分、点评和照片。",

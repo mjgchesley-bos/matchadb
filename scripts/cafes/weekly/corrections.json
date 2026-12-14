@@ -303,7 +303,8 @@
   },
   "fsq6898c18": {
    "set": {
-    "url": "https://www.horizon-cafe.com/"
+    "url": "https://www.horizon-cafe.com/",
+    "address": "6089 Avenue De Chateaubriand"
    },
    "why": "website found by name-only web check",
    "at": "2026-11-12"
@@ -824,7 +825,8 @@
   },
   "fsq6867eb4": {
    "set": {
-    "url": "https://www.miyumatcha.com/"
+    "url": "https://www.miyumatcha.com/",
+    "address": "Veres Pálné utca 8"
    },
    "why": "website found by name-only web check",
    "at": "2026-11-12"
@@ -6629,6 +6631,251 @@
     "lng": 13.05412
    },
    "why": "Moved from number 21 to 31; reported by email 2026-12-14 and confirmed on realitea.at; pin from OpenStreetMap.",
+   "at": "2026-12-14"
+  },
+  "b29cf0a89c": {
+   "set": {
+    "address": "25 Dawson Street"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/13602074448).",
+   "at": "2026-12-14"
+  },
+  "fsqa19e05e": {
+   "set": {
+    "address": "Obere Sparchen 18"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (way/130848839).",
+   "at": "2026-12-14"
+  },
+  "259801b476": {
+   "set": {
+    "address": "4699 East Speedway Boulevard"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (way/230395077).",
+   "at": "2026-12-14"
+  },
+  "d5f6eaae2e": {
+   "set": {
+    "address": "Vismijnstraat 95"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/6924341413).",
+   "at": "2026-12-14"
+  },
+  "fsq6817bc6": {
+   "set": {
+    "address": "1040 North Park Street"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/14013777777).",
+   "at": "2026-12-14"
+  },
+  "fsq625bec3": {
+   "set": {
+    "address": "Schaffhauserstrasse 152"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/8199027204).",
+   "at": "2026-12-14"
+  },
+  "fsq5a15680": {
+   "set": {
+    "address": "Rue des Communaux 20"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/7101689245).",
+   "at": "2026-12-14"
+  },
+  "fsq62dc41a": {
+   "set": {
+    "address": "27985 Bear Creek Road"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/2276402058).",
+   "at": "2026-12-14"
+  },
+  "fsq666ec9d": {
+   "set": {
+    "address": "Eberswalder Straße 2"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/4821654121).",
+   "at": "2026-12-14"
+  },
+  "fsq674b069": {
+   "set": {
+    "address": "Schellingstraße 15"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/2335129587).",
+   "at": "2026-12-14"
+  },
+  "fsq6831ebc": {
+   "set": {
+    "address": "Altheimer Eck 9"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/10716766905).",
+   "at": "2026-12-14"
+  },
+  "fsq66cca59": {
+   "set": {
+    "address": "Rabet 15"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (way/151604015).",
+   "at": "2026-12-14"
+  },
+  "fsq62a4a4d": {
+   "set": {
+    "address": "Vordere Ledergasse 8"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/9360209384).",
+   "at": "2026-12-14"
+  },
+  "f45ad93c25": {
+   "set": {
+    "address": "Dendarikale kalea 30"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/5055529919).",
+   "at": "2026-12-14"
+  },
+  "fsq68383c1": {
+   "set": {
+    "address": "Calle de Argumosa 26"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/12215770781).",
+   "at": "2026-12-14"
+  },
+  "fsq6782693": {
+   "set": {
+    "address": "Carrer de les Monges de Santa Caterina 8"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/13949363301).",
+   "at": "2026-12-14"
+  },
+  "fsq697f760": {
+   "set": {
+    "address": "Yrjönkatu 25"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/14412692076).",
+   "at": "2026-12-14"
+  },
+  "fsq5d6fd9b": {
+   "set": {
+    "address": "23 Bridge Street"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/6432252107).",
+   "at": "2026-12-14"
+  },
+  "264d0cc65e": {
+   "set": {
+    "address": "54-56 Morningside Road"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/2904476992).",
+   "at": "2026-12-14"
+  },
+  "ad3c164c45": {
+   "set": {
+    "address": "72 High Street"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (way/756355932).",
+   "at": "2026-12-14"
+  },
+  "fsq68e22ec": {
+   "set": {
+    "address": "39 Priory Road"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (way/59418816).",
+   "at": "2026-12-14"
+  },
+  "fsq6475b14": {
+   "set": {
+    "address": "18 Richmond Street"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (way/1091080924).",
+   "at": "2026-12-14"
+  },
+  "fsq5b18fd0": {
+   "set": {
+    "address": "63 Circular Road"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (way/378328435).",
+   "at": "2026-12-14"
+  },
+  "fsq687cadd": {
+   "set": {
+    "address": "399 King Street"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/13916973158).",
+   "at": "2026-12-14"
+  },
+  "9b0dfa2f57": {
+   "set": {
+    "address": "2 Knight's Hill"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/2997557695).",
+   "at": "2026-12-14"
+  },
+  "fsq68ab0a5": {
+   "set": {
+    "address": "1 Red Lion Street"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (way/432864205).",
+   "at": "2026-12-14"
+  },
+  "fsq591ffde": {
+   "set": {
+    "address": "Ηφαίστου 39"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/5338960422).",
+   "at": "2026-12-14"
+  },
+  "fsq67528f8": {
+   "set": {
+    "address": "2250 Kalākaua Avenue"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/14132698391).",
+   "at": "2026-12-14"
+  },
+  "a6e60bf6da": {
+   "set": {
+    "address": "2570 Kalākaua Avenue"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/13294465821).",
+   "at": "2026-12-14"
+  },
+  "eae6f7f56c": {
+   "set": {
+    "address": "250 Waikoloa Beach Drive"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/13480275201).",
+   "at": "2026-12-14"
+  },
+  "eeff5bd800": {
+   "set": {
+    "address": "76 E Kentucky Street"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (way/1053670674).",
+   "at": "2026-12-14"
+  },
+  "fsq62a2ff1": {
+   "set": {
+    "address": "Lungarno Soderini 5"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/4717289292).",
+   "at": "2026-12-14"
+  },
+  "fsq621bc32": {
+   "set": {
+    "address": "Via Monte di Pietà 17c"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/4736079502).",
+   "at": "2026-12-14"
+  },
+  "18f66b2ee3": {
+   "set": {
+    "address": "Ginnekenstraat 143"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/9137204208).",
+   "at": "2026-12-14"
+  },
+  "e7f6f3a878": {
+   "set": {
+    "address": "23 West Broad Street"
+   },
+   "why": "Street address was empty; taken from the OpenStreetMap record of the same name at the pin (node/13800396734).",
    "at": "2026-12-14"
   }
  }
