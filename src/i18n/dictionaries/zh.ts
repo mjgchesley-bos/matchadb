@@ -1770,6 +1770,7 @@ export const zh: Partial<Record<Key, string>> = {
   "h.use.kitchen": "下厨用",
   "h.use.kitchen.d": "烘焙和烹饪",
   "br.fact.products": "产品数",
+  "br.fact.others": "其他茶与冲调粉",
   "br.fact.per30": "每30克价格",
   "br.fact.grades": "等级",
   "br.fact.range": "{lo}–{hi}",

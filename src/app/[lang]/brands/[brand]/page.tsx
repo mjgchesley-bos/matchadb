@@ -1,3 +1,4 @@
+import { productKind } from "@/lib/product-kinds";
 import type { Metadata } from "next";
 import Link from "@/i18n/Link";
 import { PRODUCERS } from "@/lib/producers";
@@ -46,7 +47,7 @@ export async function generateMetadata({
   const products = await getBrandProducts(brandName);
   if (products.length === 0) return {};
 
-  const n = products.length;
+  const n = (products.filter((p) => !productKind(p.brand_name, p.product_name)).length) || products.length;
   const plain = /matcha|抹茶|말차/i.test(brandName);
   const title = t(`br.title.${plain ? "plain." : ""}${n === 1 ? "one" : "other"}` as "br.title.one", { brand: brandName, n });
   const comparable = (await getComparablePrices())
@@ -98,7 +99,11 @@ export default async function BrandPage({
   const allComparable = await getComparablePrices();
   const brandComparable = allComparable.filter((c) => c.brand === brandName);
   const priceCtx = lang === "en" ? brandPriceContext(brandName, allComparable) : null;
-  const summary = getBrandSummary({ brand: brandName, products, comparable: brandComparable }, lang, t, tv);
+  // Counts, grades and sentences describe the brand's matcha; hojicha, mixes and the like are counted apart.
+  const onlyMatcha = products.filter((p) => !productKind(p.brand_name, p.product_name));
+  const matcha = onlyMatcha.length ? onlyMatcha : products;
+  const others = products.length - matcha.length;
+  const summary = getBrandSummary({ brand: brandName, products: matcha, comparable: brandComparable }, lang, t, tv);
   const logoPath = getBrandLogoPath(brandName);
   const comparisons = comparisonsFor(brandName);
   const stockists = storesForBrand(brandName);
@@ -110,14 +115,14 @@ export default async function BrandPage({
   const retailers = stockists.filter((s) => s.kind !== "brand-shop");
   const MAX_CARDS = 12;
   // Answer-first facts (English only), built from this brand's own data, shown on the page and marked up as an FAQ.
-  const grades = [...new Set(products.map((p) => p.grade).filter(Boolean))].map((g) => tv("grade", g as string).toLowerCase());
+  const grades = [...new Set(matcha.map((p) => p.grade).filter(Boolean))].map((g) => tv("grade", g as string).toLowerCase());
   const per30 = brandComparable.map((c) => c.pricePerGram).sort((a, b) => a - b);
   const faq: { q: string; a: string }[] = [];
   const nm = /matcha|抹茶|말차/i.test(brandName) ? brandName : `${brandName} matcha`;
   if (lang === "en") {
     if (per30.length) faq.push({ q: `How much does ${nm} cost?`, a: per30.length > 1 ? `Across ${per30.length} products with a stated size, ${nm} costs ${usd30(per30[0])} to ${usd30(per30[per30.length - 1])} per 30 g (the typical tin size).` : `The one ${nm} with a stated size works out to ${usd30(per30[0])} per 30 g (the typical tin size).` });
     if (priceCtx) faq.push({ q: `Is ${nm} expensive?`, a: `${brandName}'s typical product is ${usd30(priceCtx.brandMedian)} per 30 g, against ${usd30(priceCtx.allMedian)} for the median matcha tracked here. It ranks ${priceCtx.rank} of ${priceCtx.of} brands from cheapest to most expensive (median price per 30 g, brands with 2+ priced products).` });
-    if (grades.length) faq.push({ q: `What grades does ${nm} come in?`, a: `${brandName} lists ${grades.length === 1 ? "one grade" : "these grades"}: ${grades.join(", ")}. MatchaDB tracks ${products.length} ${brandName} product${products.length === 1 ? "" : "s"}.` });
+    if (grades.length) faq.push({ q: `What grades does ${nm} come in?`, a: `${brandName} lists ${grades.length === 1 ? "one grade" : "these grades"}: ${grades.join(", ")}. MatchaDB tracks ${matcha.length} ${brandName} matcha product${matcha.length === 1 ? "" : "s"}.` });
     const where = [ownShops.length ? `${ownShops.length} brand-owned shop${ownShops.length === 1 ? "" : "s"}` : "", retailers.length ? `${retailers.length} retailer${retailers.length === 1 ? "" : "s"}` : "", onlineResellers.length ? `${onlineResellers.length} online reseller${onlineResellers.length === 1 ? "" : "s"}` : ""].filter(Boolean);
     if (where.length) faq.push({ q: `Where can I buy ${nm}?`, a: `MatchaDB lists ${where.join(" and ")} for ${brandName}, plus the brand's own product pages linked above.` });
   }
@@ -178,7 +183,8 @@ export default async function BrandPage({
         <h1 className="mt-4 text-4xl sm:text-6xl font-semibold tracking-[-0.035em] text-ink">{brandName}</h1>
         <dl className="mt-6 flex flex-wrap gap-x-12 gap-y-4">
           {([
-            [t("br.fact.products"), String(products.length)],
+            [t("br.fact.products"), String(matcha.length)],
+            ...(others ? [[t("br.fact.others"), String(others)]] : []),
             ...(per30.length ? [[t("br.fact.per30"), per30.length > 1 ? t("br.fact.range", { lo: usd30(per30[0]), hi: usd30(per30[per30.length - 1]) }) : usd30(per30[0])]] : []),
             ...(grades.length ? [[t("br.fact.grades"), grades.join(", ")]] : []),
           ] as [string, string][]).map(([k, v]) => (

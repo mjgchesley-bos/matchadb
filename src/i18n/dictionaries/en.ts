@@ -1941,6 +1941,7 @@ export const en = {
   "h.use.kitchen": "In the kitchen",
   "h.use.kitchen.d": "Baking and cooking",
   "br.fact.products": "Products",
+  "br.fact.others": "Other teas and mixes",
   "br.fact.per30": "Price per 30 g",
   "br.fact.grades": "Grades",
   "br.fact.range": "{lo} to {hi}",

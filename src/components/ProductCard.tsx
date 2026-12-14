@@ -2,6 +2,7 @@ import Link from "@/i18n/Link";
 import type { ProductRow } from "@/lib/db";
 import { formatPrice } from "@/lib/price";
 import { usd30 } from "@/lib/unit-price";
+import { productKind, productKindLabel } from "@/lib/product-kinds";
 import { getExternalLinkInfo } from "@/lib/links";
 import { ShippingChip } from "./ShippingNote";
 import { BrandLogo } from "./product-cards";
@@ -16,6 +17,7 @@ export function ProductCard({ product: p, lang = "en", showListed = false, hideB
   const tv = getTV(lang);
   const linkLabel = link ? (link.hostname.includes("amazon.") ? t("pc.viewAmazon") : t("pc.viewProduct")) : "";
   const price = formatPrice(p, t("price.converted"));
+  const kind = productKind(p.brand_name, p.product_name);
   const soft = "rounded-full bg-matcha-soft px-2.5 py-0.5 font-medium text-forest";
   return (
     <div className="flex flex-col rounded-[10px] border border-line bg-paper-raised p-5 transition-colors hover:border-matcha">
@@ -29,7 +31,8 @@ export function ProductCard({ product: p, lang = "en", showListed = false, hideB
         <span className="mt-1.5 text-[1.05rem] font-semibold leading-snug text-ink">{p.product_name}</span>
         <SellerStars productId={p.id} source={link?.hostname} showListed={showListed} lang={lang} />
         <div className="mt-3 mb-3 flex flex-wrap gap-1.5 text-xs">
-          {p.grade && <span className="rounded-full bg-matcha px-2.5 py-0.5 font-semibold text-paper">{tv("grade", p.grade)}</span>}
+          {kind && <span className="rounded-full border border-line bg-paper px-2.5 py-0.5 font-semibold text-ink">{productKindLabel(kind, lang)}</span>}
+          {p.grade && !kind && <span className="rounded-full bg-matcha px-2.5 py-0.5 font-semibold text-paper">{tv("grade", p.grade)}</span>}
           {p.region && <span className={soft}>{tv("region", p.region)}</span>}
           {(JSON.parse(p.flavor_tags) as string[]).slice(0, 1).map((tag) => (
             <span key={tag} className={soft}>{tv("flavor", tag)}</span>

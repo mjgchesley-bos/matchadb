@@ -10,6 +10,7 @@ import { BRAND_RECOGNITION_SCORES, DEFAULT_RECOGNITION_SCORE, getBrandRecognitio
 import type { BrandMatchaInfo } from "./store-types";
 import { SUPPLIERS } from "./suppliers";
 import { applyOwnerListings, fetchOwnerListings } from "./b2c-overlay";
+import { PRODUCT_KIND_ENTRIES, productKind } from "./product-kinds";
 
 // The built database plus the products business owners list (b2c-overlay.ts). The owners' list is checked at most every
 // OWNER_TTL_MS; the database is rebuilt in memory only when that list changes.
@@ -35,6 +36,10 @@ async function refreshDb(): Promise<Database> {
   if (current && (rows === null || sig === current.sig)) return current.db;
   const db = new SQL.Database(new Uint8Array(file));   // a copy: sql.js writes into the buffer it is given
   applyOwnerListings(db, rows ?? []);
+  // Hojicha, latte mixes and the like keep their package price but get no per-gram price, so no matcha comparison counts them.
+  for (const [brand, name] of PRODUCT_KIND_ENTRIES) {
+    db.run("UPDATE products SET price_per_gram = NULL WHERE product_name = ? AND brand_id IN (SELECT id FROM brands WHERE name = ?)", [name, brand]);
+  }
   const old = current?.db;
   current = { db, sig };
   comparablePricesCache = null;
@@ -530,19 +535,20 @@ export async function getComparablePrices(): Promise<ComparablePrice[]> {
   const rows = rowsToObjects<{
     id: number;
     brand: string;
+    product_name: string;
     region: string | null;
     grade: string | null;
     price_usd: number;
     price_size_grams: number;
   }>(
     db.exec(
-      `SELECT p.id, b.name as brand, p.region, p.grade, p.price_usd, p.price_size_grams
+      `SELECT p.id, b.name as brand, p.product_name, p.region, p.grade, p.price_usd, p.price_size_grams
        FROM products p JOIN brands b ON p.brand_id = b.id
        WHERE p.not_found = 0 AND p.price_needs_review = 0 AND p.price_link_only = 0
          AND p.price_usd > 0 AND p.price_size_grams > 0 AND p.owner_seller IS NULL`   // another seller's price isn't the brand's price
     )
   );
-  comparablePricesCache = rows.map((r) => ({
+  comparablePricesCache = rows.filter((r) => !productKind(r.brand, r.product_name)).map((r) => ({
     id: r.id,
     brand: r.brand,
     region: r.region,
@@ -581,6 +587,7 @@ export async function getRegionSummary(region: string): Promise<RegionSummary | 
   const db = await getDb();
   const rows = rowsToObjects<{
     brand_name: string;
+    product_name: string;
     price_usd: number | null;
     price_size_grams: number | null;
     price_needs_review: number;
@@ -590,7 +597,7 @@ export async function getRegionSummary(region: string): Promise<RegionSummary | 
     flavor_tags: string;
   }>(
     db.exec(
-      `SELECT b.name as brand_name, p.price_usd, p.price_size_grams, p.price_needs_review,
+      `SELECT b.name as brand_name, p.product_name, p.price_usd, p.price_size_grams, p.price_needs_review,
               p.price_link_only, p.grade, p.organic_certified, p.flavor_tags
        FROM products p JOIN brands b ON p.brand_id = b.id
        WHERE p.region = ? AND p.not_found = 0`,
@@ -611,7 +618,8 @@ export async function getRegionSummary(region: string): Promise<RegionSummary | 
         r.price_size_grams != null &&
         r.price_size_grams > 0 &&
         r.price_needs_review === 0 &&
-        r.price_link_only === 0
+        r.price_link_only === 0 &&
+        !productKind(r.brand_name, r.product_name)
     )
     .map((r) => r.price_usd! / r.price_size_grams!)
     .sort((a, b) => a - b);

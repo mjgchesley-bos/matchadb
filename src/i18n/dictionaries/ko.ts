@@ -1770,6 +1770,7 @@ export const ko: Partial<Record<Key, string>> = {
   "h.use.kitchen": "주방에서",
   "h.use.kitchen.d": "베이킹과 요리용",
   "br.fact.products": "제품 수",
+  "br.fact.others": "기타 차·믹스",
   "br.fact.per30": "30g당 가격",
   "br.fact.grades": "등급",
   "br.fact.range": "{lo}~{hi}",

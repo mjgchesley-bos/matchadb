@@ -1,5 +1,6 @@
 "use client";
 
+import { productKind } from "@/lib/product-kinds";
 import { useId } from "react";
 
 // The drawn package itself, on a table with a little powder and a bamboo scoop: a stand-up pouch with a press-seal top, a Japanese matcha can
@@ -29,8 +30,10 @@ export function PackageArt({ kind, brand, name, grade, grams, scale, wide, alt }
   const size = small ? 15 : 24;
   const brandLines = wrap(brand.toUpperCase(), 18, 2);
 
-  const full = `${grade ? `${grade} · ` : ""}MATCHA`.toUpperCase();
-  const line = full.length <= 22 || !grade ? full : grade.toUpperCase();   // a long grade drops the word "matcha" to stay on the label
+  const teaKind = productKind(brand, name);
+  const word = teaKind ? { hojicha: "HOJICHA", genmaicha: "GENMAICHA", mix: "MIX", flavoured: "FLAVOURED", blend: "TEA BLEND", set: "SET", other: "" }[teaKind] : null;
+  const full = word ?? `${grade ? `${grade} · ` : ""}MATCHA`.toUpperCase();
+  const line = word !== null || full.length <= 22 || !grade ? full : grade.toUpperCase();   // a long grade drops the word "matcha" to stay on the label
 
   // the printed label, centred on x=200; `top` is where it starts
   const label = (top: number) => (

@@ -1754,6 +1754,7 @@ export const fr: Partial<Record<Key, string>> = {
   "h.use.kitchen": "En cuisine",
   "h.use.kitchen.d": "Pâtisserie et cuisine",
   "br.fact.products": "Produits",
+  "br.fact.others": "Autres thés et préparations",
   "br.fact.per30": "Prix pour 30 g",
   "br.fact.grades": "Grades",
   "br.fact.range": "de {lo} à {hi}",

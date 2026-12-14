@@ -1,3 +1,4 @@
+import { productKind } from "./product-kinds";
 import fs from "node:fs";
 import path from "node:path";
 import { getDb } from "./db";
@@ -179,6 +180,8 @@ export async function getMapLocations(): Promise<MapLocation[]> {
         region: v[9] as string | null, organic: v[10] as number, flavors: (v[11] as string) ?? "[]", disclosed: v[12] as string | null,
       }))
     : [];
+
+  for (const r of rows) if (productKind(r.brand, r.name)) r.size = null;   // no per-gram price for hojicha, mixes and the like
 
   const out: MapLocation[] = [];
 

@@ -10,6 +10,7 @@ import { ownedPageFreshness } from "@/lib/cafe-owner-page-server";
 import { OWNER_ID_BASE } from "@/lib/b2c-overlay";
 import { getProductById, getRelatedProducts, getBrandProducts, getComparablePrices, recheckOwnerListings } from "@/lib/db";
 import { getPriceInsight } from "@/lib/product-insight";
+import { productKind, productKindLabel } from "@/lib/product-kinds";
 import { formatPrice, formatPriceVariant } from "@/lib/price";
 import { getExternalLinkInfo } from "@/lib/links";
 import { BrandLogo, gradeLabel } from "@/components/product-cards";
@@ -66,7 +67,8 @@ function buildProductDescription(product: Product | null, t: TFn, tv: TVFn, lang
 // chars); keep the whole title near 60 characters so it isn't truncated.
 function buildProductTitle(product: Product, t: TFn): string {
   const hasMatcha = /matcha|抹茶|말차|맛차/i.test(product.product_name);
-  const base = t(hasMatcha ? "prod.title.plain" : "prod.title.matcha", { product: product.product_name, brand: product.brand_name });
+  // Hojicha, genmaicha and the like are not called matcha just because this is a matcha database.
+  const base = t(hasMatcha || productKind(product.brand_name, product.product_name) ? "prod.title.plain" : "prod.title.matcha", { product: product.product_name, brand: product.brand_name });
   const suffix = t("prod.title.suffix");
   return base.length + suffix.length + 11 <= 60 ? base + suffix : base;
 }
@@ -366,7 +368,8 @@ export default async function ProductDetailPage({
   const insight = getPriceInsight(product.id, await getComparablePrices(), lang, t, tv);
 
   const stats: { label: string; value: string; href?: string }[] = [];
-  if (product.grade) stats.push({ label: t("prod.stat.grade"), value: gradeLabel(product.grade, tv) });
+  const kind = productKind(product.brand_name, product.product_name);
+  if (product.grade && !kind) stats.push({ label: t("prod.stat.grade"), value: gradeLabel(product.grade, tv) });
   if (product.cultivar) {
     const cultivarSlug = cultivarSlugFor(product.cultivar);
     stats.push({ label: t("prod.stat.cultivar"), value: product.cultivar, href: cultivarSlug ? `/cultivars/${cultivarSlug}` : undefined });
@@ -484,9 +487,10 @@ export default async function ProductDetailPage({
           </p>
           <h1 className="mt-2.5 font-display text-4xl font-semibold leading-[1.02] text-ink text-balance sm:text-6xl">{product.product_name}</h1>
           {factsLine && <p className="mt-3 max-w-[42em] text-lg leading-relaxed text-ink-muted">{factsLine}</p>}
-          {(product.grade || product.region || product.cultivar || product.flavorTags.length > 0 || product.organic_certified === 1) && (
+          {(kind || product.grade || product.region || product.cultivar || product.flavorTags.length > 0 || product.organic_certified === 1) && (
             <div className="mt-4 flex flex-wrap gap-1.5">
-              {product.grade && <span className="rounded-full bg-matcha px-3 py-1 text-xs font-semibold text-paper">{gradeLabel(product.grade, tv)}</span>}
+              {kind && <span className="rounded-full border border-line bg-paper px-3 py-1 text-xs font-semibold text-ink">{productKindLabel(kind, lang)}</span>}
+              {product.grade && !kind && <span className="rounded-full bg-matcha px-3 py-1 text-xs font-semibold text-paper">{gradeLabel(product.grade, tv)}</span>}
               {product.region && <span className={CHIP}>{tv("region", product.region)}</span>}
               {product.cultivar && <span className={CHIP}>{product.cultivar}</span>}
               {product.flavorTags.map((tag) => (

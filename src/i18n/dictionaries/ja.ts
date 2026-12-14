@@ -1771,6 +1771,7 @@ export const ja: Partial<Record<Key, string>> = {
   "h.use.kitchen": "料理に",
   "h.use.kitchen.d": "お菓子作りや料理に",
   "br.fact.products": "商品数",
+  "br.fact.others": "その他のお茶・ミックス",
   "br.fact.per30": "30gあたりの価格",
   "br.fact.grades": "グレード",
   "br.fact.range": "{lo}〜{hi}",
