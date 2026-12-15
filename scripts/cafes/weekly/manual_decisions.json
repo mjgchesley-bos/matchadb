@@ -30463,9 +30463,9 @@
 "at": "2026-11-12"
 },
 "e6c332f9a2": {
-"d": "KEEP",
-"r": "second pass: Matcha menu section on Boul'Mich menu",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
 },
 "f7c6173154": {
 "d": "KEEP",
@@ -34977,9 +34977,9 @@
 "at": "2026-11-12"
 },
 "195651916e": {
-"d": "KEEP",
-"r": "NYC audit: Matcha Latte at Lazy Sundaes! 📍11 Waverly Place, New York, NY",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
 },
 "3b75eb59ba": {
 "d": "REMOVE",
@@ -35992,9 +35992,9 @@
 "at": "2026-11-13"
 },
 "15514f7ede": {
-"d": "KEEP",
-"r": "NZ audit: live own-site matcha text this week; triaged for retail/chain/dessert-only",
-"at": "2026-11-13"
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
 },
 "7e3f2ffc51": {
 "d": "KEEP",
@@ -68764,12 +68764,9 @@
 "q": "抹茶ティラミス"
 },
 "b4f10251f8": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://birchwoodcafe.com/pasteles-de-cafeteria/",
-"q": "o el cheesecake o el carrot cake, hasta opciones más exóticas como el matcha roll o el pastel de tres leches, las cafeterías suelen tener algo para todos los gu"
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
 },
 "fsq5ba6827": {
 "d": "KEEP",
@@ -68950,12 +68947,9 @@
 "q": ", sweetened red bean, sweetened condensed milk, sliced almond, mochi, matcha ice cream Berries Festival Choice of waffle, seasonal berries, maple syrup, maple g"
 },
 "84f9801d13": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://www.kuludesserts.com/menu",
-"q": ", sweetened red bean, sweetened condensed milk, sliced almond, mochi, matcha ice cream Berries Festival Choice of waffle, seasonal berries, maple syrup, maple g"
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
 },
 "231ff62c2f": {
 "d": "KEEP",
@@ -71621,12 +71615,9 @@
 "q": "16.26 Matcha Kansai (Stone Ground Japanese Green Tea) - 100g pouch Regular price price $71.50"
 },
 "186883faaf": {
-"d": "KEEP",
-"r": "owner rule 2026-11-18: sells raw matcha product on its own site: take-home",
-"at": "2026-11-18",
-"rule": "R5",
-"ev": "http://www.highwirecoffee.com",
-"q": "16.26 Matcha Kansai (Stone Ground Japanese Green Tea) - 100g pouch Regular price price $71.50"
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
 },
 "d37cc48b7a": {
 "d": "KEEP",
@@ -84940,6 +84931,466 @@
 "e9101f0593": {
 "d": "REMOVE",
 "r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"3e58740908": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"21220fac05": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"69ba36e5b0": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"ef0bb1e536": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"97ffd08c49": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"52a4e4799e": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"3d03fcbf78": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"36128f7e56": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"57bde88d19": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"2411e2eb67": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"b1bd006d14": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"397591b313": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"9bdcb53344": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"b649efed3e": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"7f7b495294": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"68716e4ec0": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"a1b8757e6e": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"218ee2041c": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"45781178f8": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"11a88a9fc9": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"3929cf92a1": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"65a2ef1155": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"5db04d195f": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"75af371747": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"657d2bb9ec": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"edddee9efc": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"04a1049ff6": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"7840992328": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"44ac7fe39c": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"c8b2471b7e": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"9ff4ead79d": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"0dee1e23b4": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"da4959a1ea": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"a9ff21d5e8": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"30c10042ea": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"9310e8831e": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"9ae7c5d977": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"8b6620d32f": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"408df36e2d": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"09b1308941": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"846c961ced": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"5bd4877de3": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"897d5834eb": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"b051b55f07": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"aa5b55043f": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"51901c678a": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"04a2b9e217": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"21326cba7b": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"5168dca739": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"21091b08c9": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"ecaf0df8d9": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"2463c8575c": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"fc3e1dd904": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"807ed58212": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"4aa6e25cb8": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"fada5309b2": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"aa8c861d1d": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"172795a5ad": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"4ec59b8aa4": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"ae9b6639a0": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"12c7da7357": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"28e61dbc73": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"5ec55b3c06": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"08673d1871": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"11ce449337": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"d04aaa279c": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"e17e43482b": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"e32a86f7ab": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"aad2387cb2": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"d6ef8b0a5e": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"9e73b9dc61": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"26dddd7ebf": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"c3d8b84bce": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"34472dea94": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"e334c13174": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"4feef526de": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"f142d92404": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"9aa36b415c": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"32707e3e64": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"f762cffe27": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"d80d2d14c5": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"6ac5b2dd07": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"1f4566a827": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"f11c72bcca": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"37c637216e": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"575564cdd6": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"6070625ad8": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"2a98499c0e": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and address)",
+"at": "2026-12-14"
+},
+"634f82a98f": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and address)",
+"at": "2026-12-14"
+},
+"d1bda8f95f": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and address)",
+"at": "2026-12-14"
+},
+"db29eec642": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and address)",
+"at": "2026-12-14"
+},
+"f886d5d145": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and address)",
 "at": "2026-12-14"
 }
 }
