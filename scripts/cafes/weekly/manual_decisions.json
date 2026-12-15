@@ -28833,9 +28833,9 @@
 "at": "2026-11-12"
 },
 "8dffb2f3d1": {
-"d": "KEEP",
-"r": "second pass: Matcha listed among drinks on menu",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "closed: marked closed on OpenStreetMap and the cafe's own site no longer shows this address",
+"at": "2026-12-14"
 },
 "1334f690dc": {
 "d": "REMOVE",
@@ -83986,6 +83986,46 @@
 "009a1130d7": {
 "d": "REMOVE",
 "r": "closed: the Danish food register and the cafe's own site no longer show a shop at this address",
+"at": "2026-12-14"
+},
+"9039639edf": {
+"d": "REMOVE",
+"r": "closed: marked closed on OpenStreetMap and listed as closed on Yelp",
+"at": "2026-12-14"
+},
+"50abdac14f": {
+"d": "REMOVE",
+"r": "closed: marked closed on OpenStreetMap and a local post says it did not renew its lease",
+"at": "2026-12-14"
+},
+"8174358ba0": {
+"d": "REMOVE",
+"r": "closed: marked closed on OpenStreetMap and marked closed on Tabelog",
+"at": "2026-12-14"
+},
+"56d97e5f29": {
+"d": "REMOVE",
+"r": "closed: marked closed on OpenStreetMap and listed as closed on Yelp and HappyCow",
+"at": "2026-12-14"
+},
+"0e4ac02e18": {
+"d": "REMOVE",
+"r": "closed: marked closed on OpenStreetMap and listed as closed on Yelp, store closing post",
+"at": "2026-12-14"
+},
+"6e0a22dc0f": {
+"d": "REMOVE",
+"r": "closed: marked closed on OpenStreetMap and listed as closed on Yelp",
+"at": "2026-12-14"
+},
+"79290a7d68": {
+"d": "REMOVE",
+"r": "closed: marked closed on OpenStreetMap and taken over in 2023 and listed as closed",
+"at": "2026-12-14"
+},
+"78a768c1fc": {
+"d": "REMOVE",
+"r": "closed: marked closed on OpenStreetMap and the cafe's own site shows only a pop-up elsewhere",
 "at": "2026-12-14"
 }
 }
