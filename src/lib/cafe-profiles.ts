@@ -1,3 +1,4 @@
+import { matchaItems } from "./matcha-only";
 import { verifiedFacts } from "./blocked-phones";
 import fs from "node:fs";
 import path from "node:path";
@@ -43,7 +44,9 @@ export function getCafeProfile(id: string): CafeProfile | null {
       all = {};
     }
   }
-  return all?.[id] ?? null;
+  const p = all?.[id];
+  if (!p) return null;
+  return p.menu ? { ...p, menu: matchaItems(p.menu) } : p;  // matcha items only (src/lib/matcha-only.ts)
 }
 
 // Facts read from a café's own website by the crawl (data/cafe-extras.json, keyed by café id): phone, opening hours, a one-line

@@ -1,5 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
+import { matchaRows } from "./matcha-only";
 
 // Europe (2026-12-04): menu items with prices and opening hours, as each café's own website writes them
 // (data/eu-menus.json and data/eu-hours.json, read by scripts/cafes/weekly/eu_pages.py from the text a visitor can see).
@@ -21,7 +22,15 @@ function load<T>(name: "eu-hours" | "eu-menus"): Record<string, T> {
   return cache[name] as Record<string, T>;
 }
 export const euHours = (id: string): EuHours | null => load<EuHours>("eu-hours")[id] ?? null;
-export const euMenu = (id: string): EuMenu | null => load<EuMenu>("eu-menus")[id] ?? null;
+const euMenuCache = new Map<string, EuMenu | null>();
+export function euMenu(id: string): EuMenu | null {
+  if (euMenuCache.has(id)) return euMenuCache.get(id)!;
+  const m = load<EuMenu>("eu-menus")[id];
+  const rows = m ? matchaRows(m.i) : [];
+  const out = m && rows.length ? { ...m, i: rows } : null;  // matcha items only; a menu with none is no menu
+  euMenuCache.set(id, out);
+  return out;
+}
 
 // The countries whose local-language café and city pages are listed in the sitemaps and carry local search words in their titles.
 export const LOCAL_LANG: Record<string, "de" | "fr" | "es" | "ko"> = { DE: "de", AT: "de", FR: "fr", ES: "es", KR: "ko" };

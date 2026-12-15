@@ -1,3 +1,4 @@
+import { matchaRows } from "./matcha-only";
 import fs from "node:fs";
 import path from "node:path";
 import { getCafesInFile } from "@/lib/cafes";
@@ -132,5 +133,8 @@ export function jpMenu(id: string): JpMenu | null {
       menus = {};
     }
   }
-  return menus[id] ?? null;
+  const m = menus[id];
+  if (!m) return null;
+  const rows = matchaRows(m.i);  // matcha items only (src/lib/matcha-only.ts)
+  return rows.length ? { ...m, i: rows } : null;
 }
