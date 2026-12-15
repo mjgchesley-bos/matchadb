@@ -7155,9 +7155,11 @@
   },
   "72cc11d5a6": {
    "set": {
-    "address": "666b Liverpool Road"
+    "address": "666b Liverpool Road",
+    "name": "The Squirrel Tea Room",
+    "zip": "PR8 3LT"
    },
-   "why": "Conflicting address, newest wins: OpenStreetMap, the café's own site shows it today.",
+   "why": "the cafe's own website and the UK register agree",
    "at": "2026-12-14"
   },
   "d2febaf009": {
@@ -9832,6 +9834,245 @@
     "phone": "+13078713871"
    },
    "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "dea04bf12f": {
+   "set": {
+    "address": "1 South Caldeen Road",
+    "zip": "ML5 4EG",
+    "lat": 55.85463,
+    "lng": -4.01412,
+    "city": "Coatbridge"
+   },
+   "why": "moved: the cafe's own website gives this address",
+   "at": "2026-12-14"
+  },
+  "f9c79938c0": {
+   "set": {
+    "address": "4 Regents Court",
+    "zip": "DH8 5FA",
+    "lat": 54.85095,
+    "lng": -1.84792
+   },
+   "why": "moved: the cafe's own website gives this address",
+   "at": "2026-12-14"
+  },
+  "0389c21584": {
+   "set": {
+    "address": "The Sadie Centre, Hitchin Road",
+    "zip": "SG6 3NA",
+    "lat": 51.96413,
+    "lng": -0.24245
+   },
+   "why": "moved: the cafe's own website gives this address",
+   "at": "2026-12-14"
+  },
+  "28455a8add": {
+   "set": {
+    "address": "2-4 Brigg Street",
+    "zip": "NR2 1QN",
+    "lat": 52.62688,
+    "lng": 1.29312,
+    "name": "Moya Bubble Tea"
+   },
+   "why": "moved: the cafe's own website gives this address",
+   "at": "2026-12-14"
+  },
+  "99391bf4a9": {
+   "set": {
+    "address": "5 Margaret Street",
+    "zip": "W1W 8RG",
+    "lat": 51.51734,
+    "lng": -0.13861
+   },
+   "why": "moved: the cafe's own website gives this address",
+   "at": "2026-12-14"
+  },
+  "fsq6a14189": {
+   "set": {
+    "address": "14 Terrace Road",
+    "zip": "SK17 6DU"
+   },
+   "why": "the cafe's own website and the UK register agree",
+   "at": "2026-12-14"
+  },
+  "fsq4dc16cc": {
+   "set": {
+    "address": "4 The Mews, St Owen Street",
+    "zip": "HR1 2JB"
+   },
+   "why": "the cafe's own website and the UK register agree",
+   "at": "2026-12-14"
+  },
+  "e5a1fcaa2a": {
+   "set": {
+    "name": "Heidi"
+   },
+   "why": "renamed: the site and the UK register show Heidi at this address",
+   "at": "2026-12-14"
+  },
+  "fsq587a28c": {
+   "set": {
+    "address": "62A High Street",
+    "zip": "OX28 6HJ"
+   },
+   "why": "address filled from the UK food hygiene register (same name, same spot)",
+   "at": "2026-12-14"
+  },
+  "0f8dde66be": {
+   "set": {
+    "address": "Bridge End",
+    "zip": "TD15 1HA",
+    "url": ""
+   },
+   "why": "address filled from the UK food hygiene register (same name, same spot)",
+   "at": "2026-12-14"
+  },
+  "fsq5040d95": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "fsq5e3af3d": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "d5776a6b93": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "9cea9cb5a5": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "e33fce1cd8": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "fsq0f000c5": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "fsq5055b2c": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "1cf8c2295a": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "faa234eb82": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "fsq5f0340c": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "fsq4ff6938": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "6bc09f19d1": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "4eddf412f0": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "945fc51702": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "d68e3b3b15": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "d6af9ad3cc": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "f4d707e04d": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "5e986a1195": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "4a9b939406": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "fsq5d2a875": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
+   "at": "2026-12-14"
+  },
+  "fsq4cb4229": {
+   "set": {
+    "url": ""
+   },
+   "why": "website link was not the cafe's own site",
    "at": "2026-12-14"
   }
  }
