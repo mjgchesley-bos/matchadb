@@ -127145,7 +127145,7 @@
       {
         "name": "Banana Cream Top Matcha",
         "price": "$8.50",
-        "note": "Caramelized banana cream top, brown sugar and sea salt. Iced only."
+        "note": "Caramelized banana cream top, brown sugar and sea salt. Iced only, organic heavy cream. Iced only."
       },
       {
         "name": "House-made Chai Latte",
@@ -127211,6 +127211,56 @@
         "name": "Maple + Butter crêpe",
         "price": "$7",
         "note": ""
+      },
+      {
+        "name": "Espresso",
+        "price": "$4",
+        "note": "Classic espresso shot."
+      },
+      {
+        "name": "Americano",
+        "price": "$4.50",
+        "note": "Hot or iced."
+      },
+      {
+        "name": "Macchiato",
+        "price": "$4.50",
+        "note": ""
+      },
+      {
+        "name": "Cortado",
+        "price": "$5",
+        "note": ""
+      },
+      {
+        "name": "Cappuccino",
+        "price": "$5.50",
+        "note": ""
+      },
+      {
+        "name": "Mocha",
+        "price": "$6.75",
+        "note": ""
+      },
+      {
+        "name": "Herbal tea",
+        "price": "$5",
+        "note": "Herbal tea, green tea, and August Uncommon black tea."
+      },
+      {
+        "name": "Banana Cream Top Latte",
+        "price": "$7.50",
+        "note": "Iced latte with banana cream top. Iced only."
+      },
+      {
+        "name": "Strawberry Latte",
+        "price": "$7.50",
+        "note": "House strawberry. Iced only."
+      },
+      {
+        "name": "Rose on Rose Omelette",
+        "price": "",
+        "note": "French omelette with egg, bruschetta, arugula, avocado, chives and champagne vinaigrette; price not listed."
       }
     ],
     "hours": [
@@ -127233,6 +127283,14 @@
       [
         "Food",
         "Uncle Dan crêpes"
+      ],
+      [
+        "Sweeteners",
+        "House-made organic simple, vanilla bean and lavender syrups; organic maple, honey and agave"
+      ],
+      [
+        "Menu note",
+        "The café says prices can change at the trailer; check the counter or Instagram for today's availability"
       ]
     ],
     "links": [
@@ -128342,12 +128400,12 @@
       {
         "name": "Matcha Discovery Experience",
         "price": "Rp1,000,000",
-        "note": "Per person, reservation only and prepaid. Stone-mill grinding, three matchas, sweets and Nitro Tea."
+        "note": "Per person, reservation only and prepaid. Stone-mill grinding, three ceremonial matchas with matcha sweets, oshiruko, Nitro Tea and a keepsake matcha tin."
       },
       {
         "name": "Japanese Tea Feast",
         "price": "Rp800,000",
-        "note": "Per person, reservation only and prepaid. Tea tasting with mochi, gyokuro and ochazuke."
+        "note": "Per person, reservation only and prepaid. Nitro Tea, three teas with three mochi, gyokuro, edible tea leaves, ochazuke and two mini bottles of cold tea to take home."
       },
       {
         "name": "Nitro sencha or hojicha",
@@ -128358,6 +128416,41 @@
         "name": "Wagashi",
         "price": "",
         "note": "Includes Rain Drop, New Wave, Rice Terrace, warabi mochi and kinako mochi."
+      },
+      {
+        "name": "Sencha tasting flight of three",
+        "price": "",
+        "note": "A different colour, aroma and flavour from each region. Dine-in."
+      },
+      {
+        "name": "Hopscotch",
+        "price": "",
+        "note": "Wagashi of chocolate ganache and matcha."
+      },
+      {
+        "name": "Ochazuke",
+        "price": "",
+        "note": "Konjac rice with savoury toppings, Japanese tea poured over it."
+      },
+      {
+        "name": "Isobeyaki",
+        "price": "",
+        "note": "Grilled mochi with soy sauce and nori, bonito flakes on the side."
+      },
+      {
+        "name": "Hojicha latte",
+        "price": "",
+        "note": "Takeaway. Oat milk on request."
+      },
+      {
+        "name": "Yuzu sparkling sencha",
+        "price": "",
+        "note": "Takeaway and delivery."
+      },
+      {
+        "name": "Cold brew tea, 1 L bottles",
+        "price": "",
+        "note": "Sencha or hojicha. Delivery."
       }
     ],
     "hours": [
@@ -128380,6 +128473,14 @@
       [
         "Opened",
         "November 2026"
+      ],
+      [
+        "Premium courses",
+        "One course per person; each visit is limited to 2 hours; cancellations by the day before are refunded; no pets or outside food or drink"
+      ],
+      [
+        "Delivery",
+        "Order on GoFood"
       ]
     ],
     "links": [
