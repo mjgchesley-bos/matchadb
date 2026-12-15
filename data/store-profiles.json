@@ -149,5 +149,469 @@
       }
     ],
     "checked": "2026-12-15"
+  },
+  "blue-willow-teaspot-berkeley-ca": {
+    "about": "Blue Willow Teaspot is a neighborhood tea shop in Berkeley, California, with a rotating collection of over 50 loose-leaf teas that it says are sustainably grown, single origin and sourced directly from growers it knows. It describes the room as a mix of a family living room and a traditional tea house, with a Japanese tea room and a private tasting room that can be reserved, and it runs tastings, tea ceremonies and pop-up events.",
+    "matcha": "It sells stone-ground ceremonial matcha it says is sourced ethically from Japan's gardens and freshly milled monthly: Shohaku, Wazuka Uji Jade, Kinrin and the seasonal Harukasumi (spring) and Tsubokiri (a koicha grade), plus Forest Dew for lattes and a Culinary grade from Uji for baking. It also publishes a step-by-step guide to preparing matcha in the style of chanoyu, and has hosted matcha workshops with a producer from Uji.",
+    "hours": [
+      "Saturday to Thursday: 11am to 6pm",
+      "Friday: 11am to 8pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "In the shop",
+        "Teas, herbals, matcha, lattes, local pastries and teaware. Teas are also sold to take home."
+      ],
+      [
+        "Japanese Tea Room",
+        "A tea room for intimate tea experiences that can be reserved, as can the private tasting room; walk-ins are welcome elsewhere on weekdays."
+      ],
+      [
+        "Events",
+        "Tastings, tea ceremonies and pop-ups, listed on its events calendar."
+      ],
+      [
+        "Shipping",
+        "Says free shipping on retail orders over $99."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Blue Willow Tea website",
+        "url": "https://www.bluewillowtea.com/"
+      },
+      {
+        "label": "Matcha collection",
+        "url": "https://www.bluewillowtea.com/collections/matcha"
+      },
+      {
+        "label": "Visit the Teaspot",
+        "url": "https://www.bluewillowtea.com/pages/visit-us"
+      },
+      {
+        "label": "Making matcha: a step-by-step guide",
+        "url": "https://www.bluewillowtea.com/collections/making-matcha-a-step-by-step-guide"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Shohaku stone-ground ceremonial matcha, 40 g",
+        "price": "$46.00",
+        "note": "Also offered as a 100 g bag.",
+        "url": "https://www.bluewillowtea.com/collections/matcha/products/shohaku-stone-ground-ceremonial-matcha"
+      },
+      {
+        "name": "Wazuka Uji Jade stone-ground matcha, 30 g",
+        "price": "$58.00",
+        "note": "",
+        "url": "https://www.bluewillowtea.com/collections/matcha/products/wazuka-uji-jade-matcha"
+      },
+      {
+        "name": "Kinrin stone-ground ceremonial matcha, 40 g tin",
+        "price": "$50.00",
+        "note": "",
+        "url": "https://www.bluewillowtea.com/collections/matcha/products/kinrin-ceremonial-matcha"
+      },
+      {
+        "name": "Ceremonial matcha Harukasumi (Spring Cloud), 40 g tin",
+        "price": "$54.00",
+        "note": "Limited spring matcha from Uji, Kyoto.",
+        "url": "https://www.bluewillowtea.com/collections/matcha/products/ceremonial-matcha-harukasumi-spring-cloud"
+      },
+      {
+        "name": "Ceremonial matcha Tsubokiri, koicha grade, 40 g tin",
+        "price": "$68.00",
+        "note": "Limited fall koicha from Uji, Kyoto.",
+        "url": "https://www.bluewillowtea.com/collections/matcha/products/ceremonial-matcha-tsubokiri-koicha-grade"
+      },
+      {
+        "name": "Forest Dew ceremonial latte matcha, 30 g",
+        "price": "$36.00",
+        "note": "Offered for lattes; also in an 80 g size.",
+        "url": "https://www.bluewillowtea.com/collections/matcha/products/forest-dew-ceremonial-latte-matcha"
+      },
+      {
+        "name": "Culinary grade matcha powder, 4 oz canister",
+        "price": "$40.00",
+        "note": "Uji matcha for cooking and baking.",
+        "url": "https://www.bluewillowtea.com/collections/matcha/products/culinary-grade-matcha-powder"
+      },
+      {
+        "name": "Complete matcha starter kit",
+        "price": "$65.00",
+        "note": "",
+        "url": "https://www.bluewillowtea.com/collections/matcha/products/complete-matcha-starter-kit"
+      }
+    ],
+    "sources": [
+      {
+        "label": "bluewillowtea.com/collections/matcha",
+        "url": "https://www.bluewillowtea.com/collections/matcha"
+      },
+      {
+        "label": "bluewillowtea.com/pages/visit-us",
+        "url": "https://www.bluewillowtea.com/pages/visit-us"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "kettl-greenpoint": {
+    "about": "Kettl Greenpoint is Kettl's flagship café in North Brooklyn. It shows a curated catalog of loose teas, matcha and ceramics, with to-go service, a communal table and a six-seat tasting counter for exploring Japanese tea.",
+    "matcha": "Kettl says all its teas are sourced directly from growers and producers it knows and visits several times a year, and that its matcha collection reflects a network of artisan farmers. Its brewing guide and collection name single-cultivar matchas from individual farms, including Gokasho organic Samidori, Saemidori and Uji Hikari from the Furukawa couple, an Okumidori from Yasuharu Maeno in Shiga, and a matcha from the Ikeda family in Satsuma, Kagoshima. It also lists Hibiki, a koicha-grade matcha produced by Shinya Yamaguchi in Yame, Fukuoka, and Okuju, which it calls its first fully custom matcha.",
+    "hours": [
+      "Monday to Friday: 9am to 7pm",
+      "Saturday: 9am to 8pm",
+      "Sunday: 9am to 7pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Shipping",
+        "Says orders over $150 ship free in the US and subscriptions ship free."
+      ],
+      [
+        "Address",
+        "70 Greenpoint Ave, Brooklyn, NY 11222 (phone 917-909-1309)"
+      ],
+      [
+        "Other Kettl spaces",
+        "Kettl Matcha Sen Mon Ten (38 Norman Ave), Kettl Studio (64 Meserole Ave, not a public space) and Kettl Los Feliz"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Kettl website",
+        "url": "https://kettl.co/"
+      },
+      {
+        "label": "Matcha collection",
+        "url": "https://kettl.co/collections/matcha-green-tea"
+      },
+      {
+        "label": "Locations and hours",
+        "url": "https://kettl.co/pages/locations"
+      },
+      {
+        "label": "Matcha brewing guide",
+        "url": "https://kettl.co/pages/matcha-brewing-guide"
+      }
+    ],
+    "sources": [
+      {
+        "label": "kettl.co/pages/locations",
+        "url": "https://kettl.co/pages/locations"
+      },
+      {
+        "label": "kettl.co/collections/matcha-green-tea",
+        "url": "https://kettl.co/collections/matcha-green-tea"
+      },
+      {
+        "label": "kettl.co/pages/matcha-brewing-guide",
+        "url": "https://kettl.co/pages/matcha-brewing-guide"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "kettl-sen-mon-ten": {
+    "about": "Kettl Matcha Sen Mon Ten is a Brooklyn space Kettl designed for interaction, exploration and education about everything matcha. It hosts Kettl's partners for talks, classes and tastings, and has to-go service and a private tasting counter. Its classes include a 120-minute class on making a matcha latte with whisking, milk steaming and freehand latte art, held there.",
+    "matcha": "Kettl says all its teas are sourced directly from growers and producers it knows and visits several times a year, and that its matcha collection reflects a network of artisan farmers. Its brewing guide and collection name single-cultivar matchas from individual farms, including Gokasho organic Samidori, Saemidori and Uji Hikari from the Furukawa couple, an Okumidori from Yasuharu Maeno in Shiga, and a matcha from the Ikeda family in Satsuma, Kagoshima. It also lists Hibiki, a koicha-grade matcha produced by Shinya Yamaguchi in Yame, Fukuoka, and Okuju, which it calls its first fully custom matcha. It says its flagship matcha at this space is presented in collaboration with Yamamasa Koyamaen.",
+    "hours": [
+      "Monday to Thursday: 10am to 6pm",
+      "Friday to Sunday: 9am to 7pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Shipping",
+        "Says orders over $150 ship free in the US and subscriptions ship free."
+      ],
+      [
+        "Address",
+        "38 Norman Avenue, Brooklyn, NY 11222 (phone 917-909-0105)"
+      ],
+      [
+        "Reservations",
+        "Reservations are offered for the tasting counter on its site."
+      ],
+      [
+        "Classes",
+        "Hands-on classes at this space, listed on its site."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Kettl website",
+        "url": "https://kettl.co/"
+      },
+      {
+        "label": "Matcha collection",
+        "url": "https://kettl.co/collections/matcha-green-tea"
+      },
+      {
+        "label": "Locations and hours",
+        "url": "https://kettl.co/pages/locations"
+      },
+      {
+        "label": "Matcha brewing guide",
+        "url": "https://kettl.co/pages/matcha-brewing-guide"
+      },
+      {
+        "label": "Class: crafting the perfect matcha latte",
+        "url": "https://kettl.co/products/class-crafting-the-perfect-matcha-latte"
+      }
+    ],
+    "sources": [
+      {
+        "label": "kettl.co/pages/locations",
+        "url": "https://kettl.co/pages/locations"
+      },
+      {
+        "label": "kettl.co/collections/matcha-green-tea",
+        "url": "https://kettl.co/collections/matcha-green-tea"
+      },
+      {
+        "label": "kettl.co/pages/matcha-brewing-guide",
+        "url": "https://kettl.co/pages/matcha-brewing-guide"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "kettl-los-feliz": {
+    "about": "Kettl Los Feliz is Kettl's flagship café in Los Angeles, with a curated catalog of its best-selling teas, sweets and ceramics. It has to-go service, communal seating, an elevated mezzanine and a four-seat tasting counter.",
+    "matcha": "Kettl says all its teas are sourced directly from growers and producers it knows and visits several times a year, and that its matcha collection reflects a network of artisan farmers. Its brewing guide and collection name single-cultivar matchas from individual farms, including Gokasho organic Samidori, Saemidori and Uji Hikari from the Furukawa couple, an Okumidori from Yasuharu Maeno in Shiga, and a matcha from the Ikeda family in Satsuma, Kagoshima. It also lists Hibiki, a koicha-grade matcha produced by Shinya Yamaguchi in Yame, Fukuoka, and Okuju, which it calls its first fully custom matcha.",
+    "hours": [
+      "Every day: 8am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Shipping",
+        "Says orders over $150 ship free in the US and subscriptions ship free."
+      ],
+      [
+        "Address",
+        "4677 Hollywood Blvd, Los Angeles, CA 90027 (phone 323-407-6155)"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Kettl website",
+        "url": "https://kettl.co/"
+      },
+      {
+        "label": "Matcha collection",
+        "url": "https://kettl.co/collections/matcha-green-tea"
+      },
+      {
+        "label": "Locations and hours",
+        "url": "https://kettl.co/pages/locations"
+      },
+      {
+        "label": "Matcha brewing guide",
+        "url": "https://kettl.co/pages/matcha-brewing-guide"
+      }
+    ],
+    "sources": [
+      {
+        "label": "kettl.co/pages/locations",
+        "url": "https://kettl.co/pages/locations"
+      },
+      {
+        "label": "kettl.co/collections/matcha-green-tea",
+        "url": "https://kettl.co/collections/matcha-green-tea"
+      },
+      {
+        "label": "kettl.co/pages/matcha-brewing-guide",
+        "url": "https://kettl.co/pages/matcha-brewing-guide"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "paru-san-diego-ca": {
+    "about": "PARU is a San Diego tea company founded by Amy Truong and Lani Gobaleza, who met on a study abroad trip in Japan in 2010 and relaunched the idea in 2017 with pop-ups and a monthly tea subscription. It sells specialty loose-leaf teas, matcha and tisanes, most from family-owned gardens in East and Southeast Asia, plus its own modern blends. It says San Diego Magazine named it Best Tea in San Diego in 2018 and 2019. Its retail shop is in La Jolla.",
+    "matcha": "PARU sells several ceremonial matchas by the tin plus a larger blend for lattes and baking. It says its House-Milled Ceremonial Matcha 32 is freshly milled in San Diego and blended by its tea master from two cultivars, and that 10K is made from samidori grown in Kyoto. It also sells its own matcha tools and offers a Japanese tea ceremony page and an in-store matcha bowl.",
+    "hours": [
+      "Wednesday to Sunday: 10am to 5pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Shop",
+        "Retail shop in La Jolla for single-origin teas and original blends."
+      ],
+      [
+        "Awards",
+        "Says Forest Matcha won a Silver Prize at the 2019 Japanese Tea Selection in Paris."
+      ],
+      [
+        "Organic",
+        "Says Kokoro Matcha is grown on a JAS-certified organic farm."
+      ]
+    ],
+    "links": [
+      {
+        "label": "PARU website",
+        "url": "https://paruteabar.com/"
+      },
+      {
+        "label": "Matcha collection",
+        "url": "https://paruteabar.com/collections/matcha"
+      },
+      {
+        "label": "About PARU",
+        "url": "https://paruteabar.com/pages/about"
+      },
+      {
+        "label": "In-store matcha bowl",
+        "url": "https://paruteabar.com/pages/in-store-bowl-matcha"
+      },
+      {
+        "label": "Japanese tea ceremony",
+        "url": "https://paruteabar.com/pages/japanese-tea-ceremony"
+      }
+    ],
+    "shop": [
+      {
+        "name": "House-Milled Ceremonial Matcha 32, 30 g tin",
+        "price": "$64.00",
+        "note": "About 15 servings; milled in San Diego from two cultivars including Okumidori.",
+        "url": "https://paruteabar.com/products/house-milled-32"
+      },
+      {
+        "name": "10K Ceremonial Matcha, 30 g tin",
+        "price": "$45.00",
+        "note": "Samidori from Kyoto. A 100 g value size is $135.00.",
+        "url": "https://paruteabar.com/products/10k-ceremonial-matcha"
+      },
+      {
+        "name": "Kokoro Matcha, 30 g tin",
+        "price": "$45.00",
+        "note": "Ceremonial matcha it says is from a JAS-certified organic farm.",
+        "url": "https://paruteabar.com/products/kokoro-matcha"
+      },
+      {
+        "name": "Forest Matcha, 20 g tin",
+        "price": "$58.00",
+        "note": "Limited stock; says it won Silver at the 2019 Japanese Tea Selection, Paris.",
+        "url": "https://paruteabar.com/products/forest-matcha"
+      },
+      {
+        "name": "Velvet Matcha, 20 g tin",
+        "price": "$49.00",
+        "note": "Limited stock; for traditional preparation.",
+        "url": "https://paruteabar.com/products/velvet-matcha"
+      },
+      {
+        "name": "Premium-grade matcha for baking and lattes, 175 g",
+        "price": "$54.00",
+        "note": "About 60 servings; samidori blended in Kyotanabe.",
+        "url": "https://paruteabar.com/products/premium-matcha"
+      },
+      {
+        "name": "Matcha tool kit, 3 pieces",
+        "price": "$53.00",
+        "note": "Natural or dark bamboo.",
+        "url": "https://paruteabar.com/products/matcha-tool-kit"
+      },
+      {
+        "name": "PARU chasen (matcha whisk), natural bamboo",
+        "price": "$29.00",
+        "note": "",
+        "url": "https://paruteabar.com/products/matcha-whisk-chasen"
+      }
+    ],
+    "sources": [
+      {
+        "label": "paruteabar.com/collections/matcha",
+        "url": "https://paruteabar.com/collections/matcha"
+      },
+      {
+        "label": "paruteabar.com/pages/about",
+        "url": "https://paruteabar.com/pages/about"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "3-leaf-tea-auburn-ny": {
+    "about": "3 Leaf Tea is an online matcha shop and café in Auburn, New York, in the Finger Lakes. It launched online in January 2015 under founder and owner Luciana Torous, and opened its downtown Auburn shop seven months later.",
+    "matcha": "3 Leaf sells matcha it says is imported directly from Shizuoka, Uji and Yame in Japan, with no sugar or fillers. Its Premium Grade is the base for all of its flavored blends, which are made in small batches. It also sells Matcha Reserve, a Yame harvest from Mr. Saito that it says it was the first US company to import. For storage it advises keeping matcha in the fridge for up to six months, in its original packaging or a lightproof, airtight container.",
+    "facts": [
+      [
+        "Sizes",
+        "Most matcha comes as a 15 g sampler, a 30 g bag (15 servings) or a 60 g bag (30 servings)."
+      ],
+      [
+        "Flavors",
+        "About a dozen flavored matchas, including banana, birthday cake, blueberry, cardamom, cinnamon, coconut, lemonade, maple, mint, peach and raspberry, all made from its premium matcha with natural flavor and no added sugar, it says."
+      ]
+    ],
+    "links": [
+      {
+        "label": "3 Leaf Tea website",
+        "url": "https://threeleaftea.com/"
+      },
+      {
+        "label": "Matcha collection",
+        "url": "https://threeleaftea.com/collections/matcha"
+      },
+      {
+        "label": "Our story",
+        "url": "https://threeleaftea.com/pages/our-story"
+      },
+      {
+        "label": "How to prepare matcha",
+        "url": "https://threeleaftea.com/pages/preparation"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Premium Grade Matcha, 30 g",
+        "price": "$12.95",
+        "note": "Also 60 g at $21.95 and a 15 g sampler at $7.50. Its base matcha: sweet, smooth, vegetal.",
+        "url": "https://threeleaftea.com/products/premium-matcha"
+      },
+      {
+        "name": "Matcha Reserve, 30 g",
+        "price": "$25.95",
+        "note": "Yame harvest; nutty and smooth. A 15 g sampler is $14.50.",
+        "url": "https://threeleaftea.com/products/matcha-reserve"
+      },
+      {
+        "name": "Coconut Matcha, 30 g",
+        "price": "$12.95",
+        "note": "Its top seller and first flavor.",
+        "url": "https://threeleaftea.com/products/coconut-matcha"
+      },
+      {
+        "name": "Blueberry Matcha, 30 g",
+        "price": "$12.95",
+        "note": "",
+        "url": "https://threeleaftea.com/products/blueberry-matcha"
+      },
+      {
+        "name": "Flavored Matcha Starter Pack",
+        "price": "",
+        "note": "Sampler of flavors; see its page for the price.",
+        "url": "https://threeleaftea.com/products/flavored-matcha-starter-pack"
+      },
+      {
+        "name": "Fan Favorites Matcha Sampler",
+        "price": "",
+        "note": "",
+        "url": "https://threeleaftea.com/products/fan-favorites"
+      }
+    ],
+    "sources": [
+      {
+        "label": "threeleaftea.com/collections/matcha",
+        "url": "https://threeleaftea.com/collections/matcha"
+      },
+      {
+        "label": "threeleaftea.com/pages/our-story",
+        "url": "https://threeleaftea.com/pages/our-story"
+      }
+    ],
+    "checked": "2026-12-15"
   }
 }
