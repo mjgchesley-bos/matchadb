@@ -5416,5 +5416,52 @@
       }
     ],
     "checked": "2026-12-15"
+  },
+  "vida-pour-tea-greensboro-nc": {
+    "about": "Vida pour Tea is a Greensboro, North Carolina tea shop at 412 State St that custom-blends teas, serves locally roasted coffee and treats from Triad bakeries, and uses local Greensboro honey. Sarah Chapman is the owner and creator.",
+    "matcha": "Vida pour Tea sells an organic ceremonial matcha canister that it says is sourced from a single origin in Japan, in 2 oz and 3 oz sizes, plus a traditional bamboo matcha set, a 6-piece Japanese matcha ceremony set, mini matcha bowls and a bamboo scoop.",
+    "hours": [
+      "Tuesday to Saturday: 10am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "412 State St, Greensboro, NC 27405 (phone 336-676-4552)"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Vida pour Tea website",
+        "url": "https://www.vidapourtea.com/"
+      },
+      {
+        "label": "Matcha",
+        "url": "https://www.vidapourtea.com/matcha"
+      },
+      {
+        "label": "About",
+        "url": "https://www.vidapourtea.com/about"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Organic ceremonial matcha canister",
+        "price": "from $36.00",
+        "note": "Sizes 2 oz and 3 oz.",
+        "url": "https://www.vidapourtea.com/matcha/f5ej3m47zud032mirx9ngb8bjad533"
+      }
+    ],
+    "sources": [
+      {
+        "label": "vidapourtea.com/matcha",
+        "url": "https://www.vidapourtea.com/matcha"
+      },
+      {
+        "label": "vidapourtea.com/about",
+        "url": "https://www.vidapourtea.com/about"
+      }
+    ],
+    "checked": "2026-12-15"
   }
 }
