@@ -29368,9 +29368,9 @@
 "at": "2026-11-12"
 },
 "62cd53a410": {
-"d": "KEEP",
-"r": "second pass: Seasonal matcha drinks named on coffee shop menu",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and address)",
+"at": "2026-12-14"
 },
 "a4201d86e0": {
 "d": "KEEP",
@@ -69514,12 +69514,9 @@
 "q": "nice cream ANANAS poke&cream SAUMON cahuète poke and cream nice cream MATCHA THE VERT poke&cream About us LIEU DE SERVICE AUBENAS - entrepôt du bricolage"
 },
 "cd83d575ca": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: restaurant that shows no matcha drink (a bare mention, a dessert or a 'matcha milk' is not enough",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://www.nobinobi-streetfood.com/notre-carte/",
-"q": "Cotton Cheesecake - Matcha 🍰"
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and address)",
+"at": "2026-12-14"
 },
 "1340dcc28b": {
 "d": "KEEP",
@@ -85631,6 +85628,66 @@
 "14627efe28": {
 "d": "REMOVE",
 "r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and address)",
+"at": "2026-12-14"
+},
+"358881e54d": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"02e51bde7a": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"3389991720": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"fa0d080e29": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"8ba86ad55e": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"396ff00da6": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"2904eca24f": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"f12e8a3038": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"ef346b6409": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"882a8a6871": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"137266a6f8": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
+"at": "2026-12-14"
+},
+"7567faca8d": {
+"d": "REMOVE",
+"r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
 "at": "2026-12-14"
 }
 }
