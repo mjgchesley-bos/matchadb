@@ -127280,6 +127280,16 @@
         "note": ""
       },
       {
+        "name": "Herbal infusions",
+        "price": "€2.50",
+        "note": ""
+      },
+      {
+        "name": "Hot chocolate",
+        "price": "€3.00",
+        "note": "Can be ordered in a can for €0.50 more."
+      },
+      {
         "name": "Espresso",
         "price": "€2.00",
         "note": ""
@@ -127328,6 +127338,10 @@
     ],
     "hoursFrom": "website",
     "facts": [
+      [
+        "Decaf",
+        "Available"
+      ],
       [
         "Coffee",
         "Cafés El Globo's Café Circular programme, roasted in Asturias"
