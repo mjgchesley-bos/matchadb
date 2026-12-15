@@ -6986,7 +6986,12 @@
     "lat": 37.85596009,
     "lng": -122.28846998,
     "url": "https://www.teance.com/",
-    "brands": [],
+    "brands": [
+      {
+        "name": "Marukyu Koyamaen",
+        "evidence": "https://www.teance.com/tea/green-tea-matcha/marukyu-koyamaen-matcha/"
+      }
+    ],
     "evidence": "https://www.teance.com/tea/green-tea-matcha/marukyu-koyamaen-matcha/",
     "note": "Its own website lists matcha powder for sale with a price.",
     "checked": "2026-11-18"
@@ -7445,7 +7450,12 @@
     "lat": 43.08018994,
     "lng": -73.78562546,
     "url": "http://www.saratogateaandhoney.com/",
-    "brands": [],
+    "brands": [
+      {
+        "name": "Marukyu Koyamaen",
+        "evidence": "https://www.saratogateaandhoney.com/collections/matcha-green-tea"
+      }
+    ],
     "evidence": "http://www.saratogateaandhoney.com/collections/matcha-green-tea",
     "note": "Its own website lists matcha powder for sale with a price.",
     "checked": "2026-11-18"
