@@ -10370,5 +10370,423 @@
       "shipping": "Not described on the pages read",
       "pricing": "Not published; request through the contact form"
     }
+  },
+  {
+    "slug": "sugimoto-tea",
+    "name": "Sugimoto Tea",
+    "website": "https://www.sugimotousa.com",
+    "url": "https://wholesale.sugimotousa.com/pages/bulk-supply",
+    "brands": [],
+    "tags": [
+      "bulk",
+      "cafe",
+      "retail",
+      "private-label"
+    ],
+    "how": [
+      "portal",
+      "form"
+    ],
+    "serves": [
+      "us"
+    ],
+    "summary": "Says it supplies wholesale matcha and other Japanese green teas, in bulk cases and under private label, from a head office in Japan and a US office in Redmond, Washington.",
+    "facts": [
+      "Bulk matcha and green tea by the 15–30 kg case for large orders",
+      "Wholesale buyers apply for an account; the wholesale catalog and prices are behind a login",
+      "Says it offers private label and help with labeling requirements",
+      "Lists organic (Japanese and USDA), Kosher, Non-GMO and FSSC 22000 certifications",
+      "Tea is nitrogen-flushed and vacuum-sealed in Japan, then kept refrigerated at its US office",
+      "Says it delivers free to local businesses around greater Seattle"
+    ],
+    "hq": "Japan, with a US office in Redmond, Washington",
+    "links": [
+      {
+        "label": "Bulk supply",
+        "url": "https://wholesale.sugimotousa.com/pages/bulk-supply"
+      },
+      {
+        "label": "Wholesale services",
+        "url": "https://wholesale.sugimotousa.com/pages/wholesale-services"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bulk supply",
+        "url": "https://wholesale.sugimotousa.com/pages/bulk-supply"
+      },
+      {
+        "label": "Wholesale services",
+        "url": "https://wholesale.sugimotousa.com/pages/wholesale-services"
+      },
+      {
+        "label": "Wholesale",
+        "url": "https://www.sugimotousa.com/wholesale"
+      }
+    ],
+    "verified": "2026-12-15",
+    "profile": {
+      "origins": [
+        "Japan"
+      ],
+      "products": [
+        "Wholesale matcha",
+        "Other Japanese green teas",
+        "Organic matcha"
+      ],
+      "organic": "Says it holds Japanese and USDA organic certification and works with farmers moving fields to organic",
+      "minimumOrder": "Bulk by the 15–30 kg case; low minimums for wholesale accounts are mentioned but not quantified",
+      "samples": "Not stated on the pages read",
+      "documentation": "Not stated on the pages read",
+      "certifications": [
+        "Lists Organic, Kosher, Non-GMO and FSSC 22000 (no certificates shown)"
+      ],
+      "customers": "Businesses applying for a wholesale account",
+      "privateLabel": "Says it offers private label and labeling help",
+      "shipping": "Ships from its Redmond, WA office; free local delivery around Seattle",
+      "pricing": "Wholesale prices shown only after logging in"
+    }
+  },
+  {
+    "slug": "newby-teas",
+    "name": "Newby Teas",
+    "website": "https://www.newbyteas.com",
+    "url": "https://www.newbyteas.com/en-us/pages/matcha-supply",
+    "brands": [],
+    "tags": [
+      "bulk",
+      "cafe"
+    ],
+    "how": [
+      "form",
+      "email",
+      "portal"
+    ],
+    "summary": "Says it supplies Uji matcha in bulk to hotels, restaurants, cafés and spas, with menu development and staff training.",
+    "facts": [
+      "Matcha is sourced from Uji, Japan, shade-grown and stone-ground",
+      "Professional-grade matcha offered in bulk quantities; sizes not stated on the page",
+      "Each batch is milled to order in Japan and sealed in nitrogen-flushed packaging",
+      "Says it builds bespoke matcha programmes and trains staff in preparation and service",
+      "Offers training sessions and matcha workshops",
+      "Wholesale customers can log in; contact is by email or phone"
+    ],
+    "links": [
+      {
+        "label": "Matcha supply",
+        "url": "https://www.newbyteas.com/en-us/pages/matcha-supply"
+      },
+      {
+        "label": "Tea for business",
+        "url": "https://www.newbyteas.com/en-us/pages/tea-for-business"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Matcha supply",
+        "url": "https://www.newbyteas.com/en-us/pages/matcha-supply"
+      },
+      {
+        "label": "Tea for business",
+        "url": "https://www.newbyteas.com/en-us/pages/tea-for-business"
+      },
+      {
+        "label": "About",
+        "url": "https://www.newbyteas.com/en-us/pages/about-us"
+      }
+    ],
+    "verified": "2026-12-15",
+    "profile": {
+      "origins": [
+        "Japan (Uji)"
+      ],
+      "products": [
+        "Bulk Uji matcha for hospitality"
+      ],
+      "organic": "Not stated on the pages read",
+      "minimumOrder": "Not stated on the pages read",
+      "samples": "Not stated on the pages read",
+      "documentation": "Not stated on the pages read",
+      "certifications": [],
+      "customers": "Hotels, restaurants, cafés and spas",
+      "privateLabel": "Not stated on the pages read",
+      "shipping": "Milled to order in Japan; ships from its offices (US contact in New York)",
+      "pricing": "Not published; log in or contact sales"
+    }
+  },
+  {
+    "slug": "soar-organics",
+    "name": "Soar Organics",
+    "website": "https://soarorganics.com",
+    "url": "https://soarorganics.com/en-us/pages/wholesale",
+    "brands": [],
+    "tags": [
+      "bulk",
+      "cafe",
+      "retail"
+    ],
+    "how": [
+      "form",
+      "email",
+      "online"
+    ],
+    "summary": "Says it runs a wholesale and bulk program for grocers, specialty stores and cafés, selling organic matcha and hojicha in retail sizes and 500 g bulk bags.",
+    "facts": [
+      "Organic matcha and hojicha from Japanese regions, in retail (30–100 g) and bulk (500 g) packs",
+      "No minimum on bulk products; order from 500 g on the website",
+      "Retail wholesale: first order minimum of 20 units",
+      "Orders above 3 kg go through a wholesale form for custom pricing",
+      "Samples for verified businesses, subject to availability; flat $12 shipping on samples"
+    ],
+    "links": [
+      {
+        "label": "Wholesale",
+        "url": "https://soarorganics.com/en-us/pages/wholesale"
+      },
+      {
+        "label": "Bulk collection",
+        "url": "https://soarorganics.com/en-us/collections/bulk"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wholesale",
+        "url": "https://soarorganics.com/en-us/pages/wholesale"
+      },
+      {
+        "label": "Bulk collection",
+        "url": "https://soarorganics.com/en-us/collections/bulk"
+      },
+      {
+        "label": "Home",
+        "url": "https://soarorganics.com/en-us"
+      }
+    ],
+    "verified": "2026-12-15",
+    "profile": {
+      "origins": [
+        "Japan"
+      ],
+      "products": [
+        "Organic matcha",
+        "Organic hojicha"
+      ],
+      "organic": "Says its matcha and hojicha are certified organic",
+      "minimumOrder": "Bulk: none (from 500 g). Retail packs: 20 units on a first order",
+      "samples": "For verified businesses, subject to availability; $12 flat shipping",
+      "documentation": "Not stated on the pages read",
+      "certifications": [],
+      "customers": "Grocers, specialty stores and cafés",
+      "privateLabel": "Not stated on the pages read",
+      "shipping": "Not stated on the pages read",
+      "pricing": "Public bulk prices on its site; custom pricing above 3 kg"
+    }
+  },
+  {
+    "slug": "gui-tea-group",
+    "name": "Gui Tea Group",
+    "website": "https://www.guiteamatcha.com",
+    "url": "https://www.guiteamatcha.com/matcha-powder/organic-matcha/organic-matcha-bulk.html",
+    "brands": [],
+    "tags": [
+      "bulk",
+      "private-label",
+      "ingredient"
+    ],
+    "how": [
+      "form",
+      "email"
+    ],
+    "serves": [
+      "intl"
+    ],
+    "summary": "Says it is a matcha producer in Tongren, Guizhou, China, with more than 60 tencha processing lines, supplying bulk and customised matcha to businesses.",
+    "facts": [
+      "Says it has more than 60 tencha processing lines and a matcha capacity of over 2,000 tons a year",
+      "Lists organic matcha bulk with HACCP, FSSC 22000, ISO 22000, Kosher, Halal, Rainforest Alliance, USDA Organic and EU Organic",
+      "Customised matcha and packaging: minimum order and fees depend on the customisation",
+      "Says it sends samples before mass production",
+      "Says it exports to more than 40 countries",
+      "Request a quote by form, email or phone"
+    ],
+    "hq": "Tongren, Guizhou, China",
+    "links": [
+      {
+        "label": "Organic matcha bulk",
+        "url": "https://www.guiteamatcha.com/matcha-powder/organic-matcha/organic-matcha-bulk.html"
+      },
+      {
+        "label": "Contact",
+        "url": "https://www.guiteamatcha.com/contact-us"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Home",
+        "url": "https://www.guiteamatcha.com/"
+      },
+      {
+        "label": "About us",
+        "url": "https://www.guiteamatcha.com/about-us"
+      },
+      {
+        "label": "Organic matcha bulk",
+        "url": "https://www.guiteamatcha.com/matcha-powder/organic-matcha/organic-matcha-bulk.html"
+      }
+    ],
+    "verified": "2026-12-15",
+    "profile": {
+      "origins": [
+        "China (Guizhou)"
+      ],
+      "products": [
+        "Organic matcha bulk",
+        "Matcha powder",
+        "Customised matcha packaging"
+      ],
+      "organic": "Lists USDA and EU organic",
+      "minimumOrder": "Depends on customisation and packaging; not stated",
+      "samples": "Sent before mass production, according to the site",
+      "documentation": "Not stated on the pages read",
+      "certifications": [
+        "Lists HACCP, FSSC 22000, ISO 22000, Kosher, Halal, Rainforest Alliance, USDA Organic and EU Organic (no certificates shown)"
+      ],
+      "customers": "Businesses wanting bulk or customised matcha",
+      "privateLabel": "Customised products and packaging",
+      "shipping": "Not stated on the pages read",
+      "pricing": "Quote on request"
+    }
+  },
+  {
+    "slug": "matcha-village",
+    "name": "Matcha Village",
+    "website": "https://matchavillage.com",
+    "url": "https://matchavillage.com/",
+    "brands": [],
+    "tags": [
+      "bulk",
+      "private-label",
+      "ingredient"
+    ],
+    "how": [
+      "form",
+      "email"
+    ],
+    "serves": [
+      "intl"
+    ],
+    "summary": "Says it is a matcha-only producer in Jingshan, Hangzhou, founded in 2015, offering wholesale and OEM/ODM matcha through its international arm, Green Soul.",
+    "facts": [
+      "Says its international arm, Green Soul by Matcha Village, focuses on wholesale with OEM/ODM services",
+      "Packs from 1 kg retail packs to 20 kg bulk cartons",
+      "Offers European-standard and organic series; says it passed German Kiwa-BCS and US USDA-NOP organic certification",
+      "Says it exports to more than 50 countries and regions",
+      "Says every batch is tested for heavy metals, pesticides, microbiology, moisture, colour and particle size",
+      "Customised packaging including foil bags and tin cans"
+    ],
+    "hq": "Jingshan, Hangzhou, China",
+    "links": [
+      {
+        "label": "Contact",
+        "url": "https://matchavillage.com/contact/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Home",
+        "url": "https://matchavillage.com/"
+      },
+      {
+        "label": "About us",
+        "url": "https://matchavillage.com/about-us/"
+      },
+      {
+        "label": "Contact",
+        "url": "https://matchavillage.com/contact/"
+      }
+    ],
+    "verified": "2026-12-15",
+    "profile": {
+      "origins": [
+        "China (Jingshan, Hangzhou)"
+      ],
+      "products": [
+        "European-standard matcha",
+        "Organic matcha",
+        "Ceremonial to culinary grades"
+      ],
+      "organic": "Says it passed Kiwa-BCS and USDA-NOP organic certification (no certificate shown)",
+      "minimumOrder": "Not stated; packs run from 1 kg to 20 kg cartons",
+      "samples": "Not stated on the pages read",
+      "documentation": "Says each batch is tested; reports not shown",
+      "certifications": [],
+      "customers": "Wholesale buyers and brands needing OEM/ODM",
+      "privateLabel": "OEM/ODM with custom foil bags and tins",
+      "shipping": "Not stated on the pages read",
+      "pricing": "Not published; ask the supplier"
+    }
+  },
+  {
+    "slug": "tealife-singapore",
+    "name": "Tealife (Japanese Tea Singapore)",
+    "website": "https://japanesetea.sg",
+    "url": "https://japanesetea.sg/matcha/matcha-wholesale",
+    "brands": [],
+    "tags": [
+      "cafe",
+      "retail",
+      "ingredient"
+    ],
+    "how": [
+      "form",
+      "email",
+      "online"
+    ],
+    "serves": [
+      "sea"
+    ],
+    "summary": "Says it imports Japanese tea into Singapore and offers wholesale pricing on selected matcha and hojicha for cafés, restaurants, bakeries and dessert shops.",
+    "facts": [
+      "Wholesale pricing applies at about 5–10 pieces and above, depending on the product",
+      "Wholesale range includes its own SEN matcha blend for lattes, hojicha powder and loose-leaf Japanese tea",
+      "Marukyu Koyamaen matcha is on limited wholesale because of shortages; ask before ordering",
+      "Says it has supplied more than 100,000 servings of matcha to cafés, restaurants and bakeries in Singapore",
+      "Says it has been importing and selling Japanese tea for over 6 years",
+      "Shop shows prices in several currencies"
+    ],
+    "hq": "Singapore",
+    "links": [
+      {
+        "label": "Matcha wholesale",
+        "url": "https://japanesetea.sg/matcha/matcha-wholesale"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Matcha wholesale",
+        "url": "https://japanesetea.sg/matcha/matcha-wholesale"
+      }
+    ],
+    "verified": "2026-12-15",
+    "profile": {
+      "origins": [
+        "Japan"
+      ],
+      "products": [
+        "SEN matcha blend",
+        "Hojicha powder",
+        "Loose-leaf Japanese tea",
+        "Marukyu Koyamaen matcha (limited)"
+      ],
+      "organic": "Not stated on the pages read",
+      "minimumOrder": "Wholesale pricing from roughly 5–10 pieces, by product",
+      "samples": "Not stated on the pages read",
+      "documentation": "Not stated on the pages read",
+      "certifications": [],
+      "customers": "Cafés, coffee chains, restaurants, hotels, bakeries, gelato and dessert shops, gifting and event companies",
+      "privateLabel": "Not stated on the pages read",
+      "shipping": "Not stated on the pages read",
+      "pricing": "Wholesale pricing on request"
+    }
   }
 ]
