@@ -1,0 +1,153 @@
+{
+  "mem-tea-imports": {
+    "about": "MEM Tea Imports began in 1999, when founder Mark Eli Mooradian, after selling his coffee and espresso company, set out to source, import and teach about tea with what he calls integrity. It started by supplying chefs, restaurants, cafés and hotels with tea and training. The company says it now runs tea programs for over 1,200 cafés, restaurants and other businesses around New England and the US, from a wholesale operation in Wakefield, Massachusetts, and also runs its own tea shop and training center in Davis Square, North Cambridge. It says its team tastes over two thousand teas from hundreds of farms a year.",
+    "matcha": "MEM sources its matcha from Marukyu Koyamaen, whose private tea estate in Uji, Kyoto dates back to 1704, and calls itself the largest US distributor of Koyamaen matcha. It lists two ceremonial-grade tins (Aoarashi and Yugen), a Premium grade it describes as assertive enough for lattes but smooth enough to drink on its own, and a Culinary grade for lattes and baking. It also sells the tools: a bamboo scoop (chashaku), whisk (chasen), bowls, matcha sets and a sifter. For wholesale it says it supplies ceremonial-grade matcha to cafés along with staff training on serving it. It advises keeping matcha in the refrigerator or freezer.",
+    "hours": [
+      "Tuesday to Friday: 11am to 6pm",
+      "Saturday: 11am to 4pm",
+      "Sunday: 11am to 4pm, open Sundays through December 20 only (as the shop states)"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "In the shop",
+        "Over 100 loose-leaf teas, tea bags, teaware and accessories. Teas of the day are brewed fresh to sip while you browse and are 15% off in-store, it says."
+      ],
+      [
+        "Training center",
+        "Runs staff trainings at its North Cambridge shop; its reps also visit customers on site."
+      ],
+      [
+        "Wholesale",
+        "Tastings, staff training and tea menus for cafés and restaurants. Office: 910 Main St, Wakefield, MA 01880 (Mon-Fri 9-5 ET), 617-627-9500."
+      ],
+      [
+        "Founded",
+        "1999"
+      ],
+      [
+        "Organic / Fair Trade",
+        "Not a certified organic or fair trade company; says it sources from producers who are certified or meet the requirements."
+      ],
+      [
+        "Allergens",
+        "Uses no wheat or dairy to make its teas, but is not a gluten-, dairy- or nut-free facility."
+      ],
+      [
+        "Samples",
+        "Sample bags of its teas, listed on its site (about $3-6 for 10 g)."
+      ],
+      [
+        "Gift cards",
+        "Online gift cards: $10, $25, $50, $100."
+      ]
+    ],
+    "links": [
+      {
+        "label": "MEM Tea Imports website",
+        "url": "https://memteaimports.com/"
+      },
+      {
+        "label": "Matcha at MEM Tea",
+        "url": "https://memteaimports.com/pages/matcha"
+      },
+      {
+        "label": "Visiting the shop",
+        "url": "https://memteaimports.com/pages/shop-in-person"
+      },
+      {
+        "label": "About MEM Tea",
+        "url": "https://memteaimports.com/pages/about-mem-tea"
+      },
+      {
+        "label": "Wholesale program",
+        "url": "https://memteaimports.com/pages/wholesale-about"
+      },
+      {
+        "label": "Where to buy and drink MEM Tea",
+        "url": "https://memteaimports.com/pages/where-to-buy-drink"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Aoarashi (Marukyu Koyamaen), 40 g tin",
+        "price": "$38.00",
+        "note": "Ceremonial grade. Its tasting notes: light and smooth, baby spinach and cucumber.",
+        "url": "https://memteaimports.com/products/matcha-aoarashi-marukyu-koyamaen-ingredient-grade-40-g-tin"
+      },
+      {
+        "name": "Yugen (Marukyu Koyamaen), 40 g tin",
+        "price": "$50.00",
+        "note": "Ceremonial grade. Its tasting notes: rich and creamy, steamed broccoli and asparagus, reminiscent of gyokuro.",
+        "url": "https://memteaimports.com/products/matcha-aoarashi-marukyu-koyamaen-ceremonial-grade-40-g-tin-copy"
+      },
+      {
+        "name": "Premium (Marukyu Koyamaen), 2 oz bag",
+        "price": "$24.00",
+        "note": "Soft and smooth with grassy, vegetal notes; it says it works for lattes or on its own.",
+        "url": "https://memteaimports.com/products/matcha-premium"
+      },
+      {
+        "name": "Culinary (Marukyu Koyamaen), 4 oz bag",
+        "price": "$28.00",
+        "note": "Culinary grade for lattes, baking and ice cream.",
+        "url": "https://memteaimports.com/products/matcha-ingredient-grade"
+      },
+      {
+        "name": "Bamboo matcha scoop (chashaku)",
+        "price": "$5.75",
+        "url": "https://memteaimports.com/products/bamboo-matcha-scoop-chashaku"
+      },
+      {
+        "name": "Bamboo matcha whisk (chasen)",
+        "price": "$15.00",
+        "url": "https://memteaimports.com/products/bamboo-matcha-whisk-chasen"
+      },
+      {
+        "name": "Forest green matcha bowl (chawan)",
+        "price": "$30.00",
+        "url": "https://memteaimports.com/products/forest-green-matcha-bowl"
+      },
+      {
+        "name": "Mint speckled matcha set",
+        "price": "$47.25",
+        "note": "16 oz bowl, whisk and scoop.",
+        "url": "https://memteaimports.com/products/mint-speckled-matcha-set"
+      },
+      {
+        "name": "Cream matcha set with spout",
+        "price": "$54.00",
+        "note": "16 oz spouted bowl, whisk and scoop.",
+        "url": "https://memteaimports.com/products/cream-matcha-set-w-spout"
+      },
+      {
+        "name": "Matcha sifter",
+        "price": "$8.00",
+        "url": "https://memteaimports.com/products/matcha-sifter"
+      }
+    ],
+    "sources": [
+      {
+        "label": "memteaimports.com/pages/matcha",
+        "url": "https://memteaimports.com/pages/matcha"
+      },
+      {
+        "label": "memteaimports.com/pages/about-mem-tea",
+        "url": "https://memteaimports.com/pages/about-mem-tea"
+      },
+      {
+        "label": "memteaimports.com/pages/shop-in-person",
+        "url": "https://memteaimports.com/pages/shop-in-person"
+      },
+      {
+        "label": "memteaimports.com/pages/wholesale-about",
+        "url": "https://memteaimports.com/pages/wholesale-about"
+      },
+      {
+        "label": "memteaimports.com/pages/frequently-asked-questions",
+        "url": "https://memteaimports.com/pages/frequently-asked-questions"
+      }
+    ],
+    "checked": "2026-12-15"
+  }
+}
