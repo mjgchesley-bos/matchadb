@@ -28838,9 +28838,9 @@
 "at": "2026-11-12"
 },
 "1334f690dc": {
-"d": "KEEP",
-"r": "second pass: Matcha listed among drinks on menu",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "closed: listed closed on Yelp; city register location ended",
+"at": "2026-12-14"
 },
 "e3a698f78e": {
 "d": "KEEP",
@@ -33736,9 +33736,9 @@
 "at": "2026-11-12"
 },
 "85437f46f6": {
-"d": "KEEP",
-"r": "second pass: Menu tile labelled matcha on coffee shop popmenu",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "closed: Block Club Chicago reported the closure (2026); listed closed on Yelp",
+"at": "2026-12-14"
 },
 "8773d3087e": {
 "d": "KEEP",
@@ -83626,5 +83626,110 @@
 "d": "REMOVE",
 "r": "only matcha evidence is Keurig product pages, not a drink served here",
 "at": "2026-12-13"
+},
+"79d4252f9d": {
+"d": "REMOVE",
+"r": "closed: Block Club Chicago reported the location closed (2023)",
+"at": "2026-12-14"
+},
+"a224744928": {
+"d": "REMOVE",
+"r": "closed: listed closed on Yelp; City of Chicago licence ended",
+"at": "2026-12-14"
+},
+"c24f2acd2f": {
+"d": "REMOVE",
+"r": "closed: listed closed on Yelp; business now at 4042 N Milwaukee (listed separately)",
+"at": "2026-12-14"
+},
+"8efcd033de": {
+"d": "REMOVE",
+"r": "closed: the cafe's own site marks 151 N Franklin closed",
+"at": "2026-12-14"
+},
+"d301c947b6": {
+"d": "REMOVE",
+"r": "closed: listed closed on Yelp; City of Chicago licence ended",
+"at": "2026-12-14"
+},
+"425116b103": {
+"d": "REMOVE",
+"r": "closed: own site now lists only the Montrose shop",
+"at": "2026-12-14"
+},
+"7706cb75ad": {
+"d": "REMOVE",
+"r": "duplicate: old address, same venue now listed at 2618 W 48th St",
+"at": "2026-12-14"
+},
+"a7aa432ef9": {
+"d": "REMOVE",
+"r": "closed: listed closed on Yelp; City of Chicago licence ended",
+"at": "2026-12-14"
+},
+"d8d1aba45e": {
+"d": "REMOVE",
+"r": "closed: Block Club Chicago reported the Andersonville closure (2024)",
+"at": "2026-12-14"
+},
+"9183594a5e": {
+"d": "REMOVE",
+"r": "closed: listed closed on Yelp; City of Chicago licence ended",
+"at": "2026-12-14"
+},
+"880e278445": {
+"d": "REMOVE",
+"r": "closed: listed closed on Yelp; city register location ended",
+"at": "2026-12-14"
+},
+"ef318161b7": {
+"d": "REMOVE",
+"r": "closed: listed closed on Yelp; city register location ended",
+"at": "2026-12-14"
+},
+"fsq548614e": {
+"d": "REMOVE",
+"r": "closed: listed closed on Yelp; city register location ended",
+"at": "2026-12-14"
+},
+"738244c028": {
+"d": "REMOVE",
+"r": "closed: listed closed on Yelp; city register location ended",
+"at": "2026-12-14"
+},
+"f41592161c": {
+"d": "REMOVE",
+"r": "closed: listed closed on Yelp; DC licence closed",
+"at": "2026-12-14"
+},
+"9a61b2fd16": {
+"d": "REMOVE",
+"r": "closed: the shop posted its own farewell",
+"at": "2026-12-14"
+},
+"3228e57b08": {
+"d": "REMOVE",
+"r": "closed: listed closed on HappyCow; French company register",
+"at": "2026-12-14"
+},
+"afea2355c0": {
+"d": "REMOVE",
+"r": "closed: listed permanently closed on PagesJaunes; French company register",
+"at": "2026-12-14"
+},
+"fsq67a9fbb": {
+"d": "REMOVE",
+"r": "closed: Ouest-France reported it ceased trading; French company register",
+"at": "2026-12-14"
+},
+"ef85de299b": {
+"d": "REMOVE",
+"r": "closed: French company register; business now in Saint-Priest",
+"at": "2026-12-14"
+},
+"fsq5e5536e": {
+"d": "REMOVE",
+"r": "duplicate: same venue as Junebug Cafe Six Corners",
+"at": "2026-12-14"
 }
 }

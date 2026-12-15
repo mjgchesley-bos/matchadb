@@ -2293,10 +2293,11 @@
   },
   "2da812d701": {
    "set": {
-    "url": "https://www.matchacafe-maiko.com/eng/"
+    "url": null,
+    "name": "Matcha Toko (Stonestown)"
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "renamed: Matcha Cafe Maiko rebranded to Matcha Toko; same unit at Stonestown",
+   "at": "2026-12-14"
   },
   "fsq693f248": {
    "set": {
@@ -7602,6 +7603,26 @@
     "address": "上町3丁目6-6"
    },
    "why": "Japan permit register check: Japan health ministry permits, blank address filled: same name or phone within 60 m.",
+   "at": "2026-12-14"
+  },
+  "9d2b846b70": {
+   "set": {
+    "address": "345 6th St",
+    "zip": "94103",
+    "lat": 37.77759,
+    "lng": -122.40436
+   },
+   "why": "moved: own site gives 345 6th St (US Census geocode)",
+   "at": "2026-12-14"
+  },
+  "7b93aad4a5": {
+   "set": {
+    "address": "67 Rue Marguerite de Rochechouart",
+    "zip": "75009",
+    "lat": 48.88088,
+    "lng": 2.34633
+   },
+   "why": "moved: own description and specialtycoffee.paris give the new address (French address base geocode)",
    "at": "2026-12-14"
   }
  }
