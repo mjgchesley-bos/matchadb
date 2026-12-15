@@ -83797,5 +83797,80 @@
 "d": "REMOVE",
 "r": "closed: the cafe's own website says so (Kita-Shinoda branch)",
 "at": "2026-12-14"
+},
+"c6ea4a9d3a": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says the Darien shop is permanently closed",
+"at": "2026-12-14"
+},
+"bf340bc871": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says they have left Blackpool Sands",
+"at": "2026-12-14"
+},
+"d0bb665d87": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says the Covent Garden shop is permanently closed",
+"at": "2026-12-14"
+},
+"c301938a69": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says last day was 5 March 2026",
+"at": "2026-12-14"
+},
+"fsqd34b090": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says closed for good",
+"at": "2026-12-14"
+},
+"aee900d52c": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says Coffee Please is closing its doors",
+"at": "2026-12-14"
+},
+"fsq58a4398": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says permanently closed",
+"at": "2026-12-14"
+},
+"892f1396e7": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says closed for good on 31 October 2026",
+"at": "2026-12-14"
+},
+"70dbac3b85": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says last day as a cafe was 2 June 2024",
+"at": "2026-12-14"
+},
+"de3b47bb42": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says last day open was 11 June 2026",
+"at": "2026-12-14"
+},
+"4658a0218c": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says last day was 1 November",
+"at": "2026-12-14"
+},
+"fsq5c5378d": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says closed its doors on 3 October",
+"at": "2026-12-14"
+},
+"32eafcf32d": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says the shop closed and sells online",
+"at": "2026-12-14"
+},
+"310f9a5765": {
+"d": "REMOVE",
+"r": "moved: own site gives only 1147 N Academy, listed separately",
+"at": "2026-12-14"
+},
+"e48cdf6733": {
+"d": "REMOVE",
+"r": "moved: own site says it relocated to Princeton, listed separately",
+"at": "2026-12-14"
 }
 }
