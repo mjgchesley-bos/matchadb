@@ -30563,9 +30563,9 @@
 "at": "2026-11-12"
 },
 "7ec9f3913b": {
-"d": "KEEP",
-"r": "second pass: Matcha Latte on Local Coffee menu",
-"at": "2026-11-12"
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
 },
 "adc0523982": {
 "d": "KEEP",
@@ -68797,12 +68797,9 @@
 "q": "Flavors Matcha Gluten-free friendly · Nut free This is a traditional Matcha ice cream with slightly sweet and earthy green tea notes. Order Now Not on the menu"
 },
 "3eb2f34a7f": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://fletchersicecream.com/flavor/matcha",
-"q": "Flavors Matcha Gluten-free friendly · Nut free This is a traditional Matcha ice cream with slightly sweet and earthy green tea notes. Order Now Not on the menu"
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
 },
 "fsq635efd4": {
 "d": "KEEP",
@@ -84026,6 +84023,106 @@
 "78a768c1fc": {
 "d": "REMOVE",
 "r": "closed: marked closed on OpenStreetMap and the cafe's own site shows only a pop-up elsewhere",
+"at": "2026-12-14"
+},
+"7067341490": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"535b89a07a": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"8004442f40": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"675f38262b": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"076ba60e89": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"881a7f8f40": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"11667edf80": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"49f25c967f": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"e0bc5dfa50": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"f5cc42ba87": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"7ad1b2108b": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"9d868c69c2": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"5b40f692cb": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"bd8427f3d7": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"9b1a2475a9": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"d43555b243": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"f797c5f13b": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"0051530273": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"98c7eb876f": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
+"at": "2026-12-14"
+},
+"bc69e7a70a": {
+"d": "REMOVE",
+"r": "closed: flagged closed by Overture Maps, and Google Maps lists it as permanently closed or shows no shop at this address",
 "at": "2026-12-14"
 }
 }

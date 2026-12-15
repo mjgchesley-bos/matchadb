@@ -67,10 +67,11 @@
   "cfda552f26": {
    "set": {
     "lat": 43.77721,
-    "lng": -79.41553
+    "lng": -79.41553,
+    "phone": "+16477797599"
    },
-   "why": "pin was 111 km from its own address/city; moved to the address geocode (relevance 0.833333)",
-   "at": "2026-11-12"
+   "why": "phone from the Toronto DineSafe register (same name, same address)",
+   "at": "2026-12-14"
   },
   "ad47f66f48": {
    "set": {
@@ -340,10 +341,11 @@
   },
   "fsq691901c": {
    "set": {
-    "url": "https://matchahaus.ca/"
+    "url": "https://matchahaus.ca/",
+    "phone": "+16478389825"
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "phone from the Toronto DineSafe register (same name, same address)",
+   "at": "2026-12-14"
   },
   "fsq68fbed4": {
    "set": {
@@ -368,10 +370,11 @@
   },
   "fsq688bd17": {
    "set": {
-    "url": "https://tontonmatcha.com/"
+    "url": "https://tontonmatcha.com/",
+    "phone": "+16475318649"
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "phone from the Toronto DineSafe register (same name, same address)",
+   "at": "2026-12-14"
   },
   "fsq69b6fd7": {
    "set": {
@@ -10083,6 +10086,105 @@
     "lng": 12.57301
    },
    "why": "moved: the cafe's own website and the Danish register give this address",
+   "at": "2026-12-14"
+  },
+  "4a38e7bba9": {
+   "set": {
+    "phone": "+14166693025"
+   },
+   "why": "phone from the Toronto DineSafe register (same name, same address)",
+   "at": "2026-12-14"
+  },
+  "f02ef6a09a": {
+   "set": {
+    "phone": "+14169903196"
+   },
+   "why": "phone from the Toronto DineSafe register (same name, same address)",
+   "at": "2026-12-14"
+  },
+  "789c1bba10": {
+   "set": {
+    "phone": "+14379746592"
+   },
+   "why": "phone from the Toronto DineSafe register (same name, same address)",
+   "at": "2026-12-14"
+  },
+  "1b7f61ba8f": {
+   "set": {
+    "phone": "+16475014744"
+   },
+   "why": "phone from the Toronto DineSafe register (same name, same address)",
+   "at": "2026-12-14"
+  },
+  "dce14515bd": {
+   "set": {
+    "phone": "+16474082442"
+   },
+   "why": "phone from the Toronto DineSafe register (same name, same address)",
+   "at": "2026-12-14"
+  },
+  "ba79f96222": {
+   "set": {
+    "phone": "+16479375452"
+   },
+   "why": "phone from the Toronto DineSafe register (same name, same address)",
+   "at": "2026-12-14"
+  },
+  "fsq640a10b": {
+   "set": {
+    "phone": "+14372447056"
+   },
+   "why": "phone from the Toronto DineSafe register (same name, same address)",
+   "at": "2026-12-14"
+  },
+  "15ba603ace": {
+   "set": {
+    "phone": "+16478009179"
+   },
+   "why": "phone from the Toronto DineSafe register (same name, same address)",
+   "at": "2026-12-14"
+  },
+  "b8655e7563": {
+   "set": {
+    "phone": "+14168719020"
+   },
+   "why": "phone from the Toronto DineSafe register (same name, same address)",
+   "at": "2026-12-14"
+  },
+  "a1a1479b14": {
+   "set": {
+    "phone": "+14162713774"
+   },
+   "why": "phone from the Toronto DineSafe register (same name, same address)",
+   "at": "2026-12-14"
+  },
+  "e77bc54473": {
+   "set": {
+    "phone": "+14168269754",
+    "zip": "M6J 2Z6"
+   },
+   "why": "phone from the Toronto DineSafe register (same name, same address)",
+   "at": "2026-12-14"
+  },
+  "3a2bc675f2": {
+   "set": {
+    "phone": "+14163935201"
+   },
+   "why": "phone from the Toronto DineSafe register (same name, same address)",
+   "at": "2026-12-14"
+  },
+  "fsq6aa2e0c": {
+   "set": {
+    "phone": "+16479799493"
+   },
+   "why": "phone from the Toronto DineSafe register (same name, same address)",
+   "at": "2026-12-14"
+  },
+  "d94af47051": {
+   "set": {
+    "phone": "+14163608160"
+   },
+   "why": "phone from the Toronto DineSafe register (same name, same address)",
    "at": "2026-12-14"
   }
  }
