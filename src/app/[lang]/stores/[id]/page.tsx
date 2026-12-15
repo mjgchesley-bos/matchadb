@@ -7,6 +7,10 @@ import { JsonLd } from "@/components/JsonLd";
 import { formatPlace } from "@/lib/cafe-types";
 import { getStores, getStoreProfile } from "@/lib/stores";
 import { AboutCard } from "@/components/AboutCard";
+import { CultivarMap } from "@/components/CultivarMap";
+import { getBrandProducts } from "@/lib/db";
+import { PRODUCERS } from "@/lib/producers";
+import { REGION_COORDINATES } from "@/lib/regions";
 import { SITE_URL } from "@/lib/site";
 import { langOf } from "@/i18n/params";
 import { isLocale, type Locale } from "@/i18n/config";
@@ -37,6 +41,13 @@ export default async function StorePage({ params }: { params: Promise<{ lang: st
   if (!s) notFound();
   const place = formatPlace(s, lang);
   const profile = getStoreProfile(s.id);
+  // The brands this store carries, each with its MatchaDB brand page and, where we have written one, the producer's page and a pin for where the producer is.
+  const sourced = await Promise.all(s.brands.map(async (b) => {
+    const prod = PRODUCERS.find((p) => p.brand === b.name);
+    const region = prod ? REGION_COORDINATES[prod.base] : undefined;
+    const count = region ? (await getBrandProducts(b.name)).length : 0;
+    return { b, prod, region, count };
+  }));
   const directions = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${s.name}, ${place}`)}`;
   return (
     <main className="flex-1 max-w-3xl mx-auto w-full px-6 py-10">
@@ -97,6 +108,31 @@ export default async function StorePage({ params }: { params: Promise<{ lang: st
                 <p className="flex flex-wrap items-baseline justify-between gap-2"><span className="font-display text-lg font-semibold text-ink">{x.name}</span>{x.price && <span className="tabular-nums text-ink-muted">{x.price}</span>}</p>
                 {x.note && <p className="mt-1 text-sm text-ink-muted">{x.note}</p>}
                 <a href={x.url} target="_blank" rel="nofollow noopener noreferrer" className="mt-auto pt-3 text-sm text-matcha underline hover:text-forest">View in their shop ↗</a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {sourced.length > 0 && (
+        <section aria-labelledby="store-brands" className="mt-6 rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm sm:p-6">
+          <h2 id="store-brands" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Where the matcha comes from</h2>
+          <ul className="mt-4 flex flex-col gap-6">
+            {sourced.map(({ b, prod, region, count }) => (
+              <li key={b.name}>
+                <p className="font-display text-xl font-semibold text-ink">{b.name}</p>
+                {prod && <p className="mt-1 text-sm text-ink-muted">{prod.kind}, based in {prod.basedIn}. {prod.headline}.</p>}
+                <p className="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-sm">
+                  <Link href={`/brands/${encodeURIComponent(b.name)}`} className="text-matcha underline hover:text-forest">All {b.name} matcha on MatchaDB</Link>
+                  {prod && <Link href={`/producers/${prod.slug}`} className="text-matcha underline hover:text-forest">The story of {prod.name}</Link>}
+                  <Link href="/map" className="text-matcha underline hover:text-forest">Sourcing map</Link>
+                  <a href={b.evidence} target="_blank" rel="noopener noreferrer" className="text-matcha underline hover:text-forest">Where {s.name} says it carries it ↗</a>
+                </p>
+                {prod && region && (
+                  <div className="mt-4">
+                    <CultivarMap pins={[{ name: prod.basedIn, sub: region.country, lat: region.lat, lng: region.lng, count, href: null }]} label={`Map showing ${prod.basedIn}, where ${prod.name} is based`} one="{n} product in MatchaDB" many="{n} products in MatchaDB" openLabel="" />
+                    <p className="mt-2 text-xs text-ink-faint">The pin marks the town {prod.name} is based in, not a street address.</p>
+                  </div>
+                )}
               </li>
             ))}
           </ul>
