@@ -1671,5 +1671,1018 @@
       }
     ],
     "checked": "2026-12-15"
+  },
+  "red-blossom-tea-company-san-francisco-ca": {
+    "about": "Red Blossom Tea Company is a San Francisco tea shop in Chinatown, established in 1985, that says it works directly with farmers and craftspeople in China and Taiwan and focuses on provenance, variety, season and craft. It runs a showroom open for shopping and pickup, and a wholesale program for restaurants, hotels and cafés.",
+    "matcha": "Red Blossom says its sourcing focuses on China and Taiwan, and carries Japanese matcha as a smaller part of its range. Its Japanese Matcha comes from Nishio, Japan, shade-grown and stone-ground, in 113 g (4 oz) and 453 g (16 oz) sizes with 5 g single-serving samples; it also sells a culinary matcha, tea bowls and purple-bamboo whisks and scoops. Its matcha page notes that matcha originated in China during the Song Dynasty.",
+    "hours": [
+      "Monday and Wednesday to Friday: 11am to 5pm",
+      "Saturday and Sunday: 10am to 5pm",
+      "Tuesday: closed"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "831 Grant Ave, San Francisco, CA 94108"
+      ],
+      [
+        "Shipping",
+        "Says free domestic shipping on orders over $100."
+      ],
+      [
+        "Wholesale",
+        "Customized tea programs for restaurants, hotels, cafés and offices."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Red Blossom website",
+        "url": "https://redblossomtea.com/"
+      },
+      {
+        "label": "Matcha collection",
+        "url": "https://redblossomtea.com/collections/matcha"
+      },
+      {
+        "label": "Showroom hours",
+        "url": "https://redblossomtea.com/pages/our-showroom"
+      },
+      {
+        "label": "About us",
+        "url": "https://redblossomtea.com/pages/about-us"
+      },
+      {
+        "label": "Wholesale",
+        "url": "https://redblossomtea.com/pages/wholesale"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Japanese Matcha, 113 g (4 oz)",
+        "price": "$60.00",
+        "note": "From Nishio; also 453 g at $220.00 and a 5 g sample at $9.00.",
+        "url": "https://redblossomtea.com/products/japanese-matcha"
+      },
+      {
+        "name": "Culinary Matcha, 113 g (4 oz)",
+        "price": "$28.00",
+        "note": "From Nishio; a 5 g sample is $6.00.",
+        "url": "https://redblossomtea.com/products/culinary-matcha"
+      },
+      {
+        "name": "Matcha Starter Kit",
+        "price": "$68.00",
+        "note": "",
+        "url": "https://redblossomtea.com/products/matcha-starter-kit"
+      },
+      {
+        "name": "Snow Tea Bowl",
+        "price": "$40.00",
+        "note": "Traditional chawan.",
+        "url": "https://redblossomtea.com/products/snow-tea-bowl"
+      },
+      {
+        "name": "Purple Bamboo Matcha Whisk",
+        "price": "$22.00",
+        "note": "120 tines.",
+        "url": "https://redblossomtea.com/products/purple-bamboo-matcha-whisk"
+      }
+    ],
+    "sources": [
+      {
+        "label": "redblossomtea.com/collections/matcha",
+        "url": "https://redblossomtea.com/collections/matcha"
+      },
+      {
+        "label": "redblossomtea.com/pages/our-showroom",
+        "url": "https://redblossomtea.com/pages/our-showroom"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "tucson-tea-company-largest-selection-of-loose-leaf-tea-in-tucson-arizona-tucson-az": {
+    "about": "Tucson Tea Company is a Tucson, Arizona tea shop and online store that says it offers over 200 award-winning artisan teas, ethically sourced, and ships orders the same day.",
+    "matcha": "Tucson Tea sells a ceremonial-grade matcha it lists as shade-grown gyokuro from Kyoto, stone-ground to a fine powder, in 1.5 oz (about 40 cups) and 3 oz (about 80 cups) sizes. It also sells a bamboo whisk, a scoop and a whisk-and-scoop set.",
+    "hours": [
+      "Monday to Thursday: 11am to 7pm",
+      "Friday and Saturday: 11am to 8pm",
+      "Sunday: 10am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Shipping",
+        "Says free shipping on orders over $59, with orders shipped the same day."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Tucson Tea Company website",
+        "url": "https://tucsontea.com/"
+      },
+      {
+        "label": "Matcha collection",
+        "url": "https://tucsontea.com/collections/matcha"
+      },
+      {
+        "label": "About Tucson Tea Company",
+        "url": "https://tucsontea.com/pages/about-tucson-tea-company"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matcha, Japanese ceremonial grade, 1.5 oz",
+        "price": "$35.00",
+        "note": "About 40 cups; a 3 oz size is $65.00.",
+        "url": "https://tucsontea.com/products/matcha-japanese-ceremonial-green-tea"
+      },
+      {
+        "name": "Matcha bamboo whisk (chasen)",
+        "price": "$20.00",
+        "note": "",
+        "url": "https://tucsontea.com/products/authentic-matcha-bamboo-whisk-chasen-2"
+      },
+      {
+        "name": "Matcha bamboo whisk and scoop set",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://tucsontea.com/products/authentic-matcha-bamboo-whisks-chasen-and-bamboo-scoop-chashaku"
+      }
+    ],
+    "sources": [
+      {
+        "label": "tucsontea.com/collections/matcha",
+        "url": "https://tucsontea.com/collections/matcha"
+      },
+      {
+        "label": "tucsontea.com",
+        "url": "https://tucsontea.com/"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "wight-tea-company-baltimore-md": {
+    "about": "Wight Tea Company is a Baltimore tea blender that says it started about ten years ago when two people began blending teas for fun at their mother's suggestion. It sells loose-leaf teas, tea bags and tea powders online and has a wholesale program and a store locator listing cafés and shops that serve or sell its teas.",
+    "matcha": "Wight Tea says its ceremonial-grade matcha comes from the Uji region of Kyoto and is packed fresh in Baltimore. It describes the taste as grassy and sweet with a deep umami finish and a note of unripe banana, and suggests whisking 1.5 teaspoons (3 g) with a little water into a paste before adding more. It also sells hojicha powder and other tea powders prepared like matcha, plus whisks and a double-walled glass matcha bowl.",
+    "facts": [
+      [
+        "Allergens",
+        "Says its matcha is made in a facility that handles tree nuts."
+      ],
+      [
+        "Wholesale",
+        "Has a wholesale page for cafés and businesses."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Wight Tea website",
+        "url": "https://wighttea.com/"
+      },
+      {
+        "label": "Matcha collection",
+        "url": "https://wighttea.com/collections/matcha"
+      },
+      {
+        "label": "About",
+        "url": "https://wighttea.com/pages/about"
+      },
+      {
+        "label": "Store locator",
+        "url": "https://wighttea.com/pages/store-locator"
+      },
+      {
+        "label": "Wholesale",
+        "url": "https://wighttea.com/pages/wholesale"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial grade Japanese matcha powder, 40 g pouch",
+        "price": "$25.00",
+        "note": "About 13 drinks. A 200 g large pouch is $100.00.",
+        "url": "https://wighttea.com/products/ceremonial-grade-japanese-matcha-powder"
+      },
+      {
+        "name": "Japanese matcha powder, holiday gift tin",
+        "price": "$30.00",
+        "note": "Same Uji matcha as the pouch, in a keepsake tin.",
+        "url": "https://wighttea.com/products/matcha-powder-holiday-gift-tin"
+      },
+      {
+        "name": "Hojicha powder (roasted green tea), 40 g pouch",
+        "price": "$20.00",
+        "note": "",
+        "url": "https://wighttea.com/products/hojicha-powder-roasted-green-tea"
+      }
+    ],
+    "sources": [
+      {
+        "label": "wighttea.com/collections/matcha",
+        "url": "https://wighttea.com/collections/matcha"
+      },
+      {
+        "label": "wighttea.com/pages/about",
+        "url": "https://wighttea.com/pages/about"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "hugo-tea-company-north-kansas-city-mo": {
+    "about": "Hugo Tea Company is a North Kansas City, Missouri tea company selling loose-leaf tea selected for purity, provenance and flavor. It says every kilo it buys is traceable to the farm it came from, and publishes farm coordinates, maps and producer interviews, and it runs a wholesale program with orders that ship within about 36 hours.",
+    "matcha": "Hugo Tea sells small-batch ceremonial matcha from named producers: Matcha Wazuka from a bead-milled tencha producer in Wazuka, Kyoto, Matcha Kame from traditionally shaded Samidori leaves in Uji, Matcha Sonogi from a four-farmer cooperative in Higashisonogi, Nagasaki, and Matcha Anshun from the Anshun Royal Tea Garden in Guizhou, China. It says none of its matcha is certified organic and explains why in a post on organic versus non-organic matcha.",
+    "facts": [
+      [
+        "Traceability",
+        "Publishes farm coordinates, maps and producer interviews for its teas."
+      ],
+      [
+        "Shipping",
+        "Says free shipping on orders of $50 or more, and free international shipping on orders of $200 or more."
+      ],
+      [
+        "Wholesale",
+        "Wholesale programs for businesses; most orders ship within 36 hours."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Hugo Tea website",
+        "url": "https://hugotea.com/"
+      },
+      {
+        "label": "Matcha collection",
+        "url": "https://hugotea.com/collections/matcha"
+      },
+      {
+        "label": "Organic vs. non-organic matcha",
+        "url": "https://hugotea.com/blogs/tea-learning/organic-vs-non-organic-matcha-whats-the-real-difference"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matcha Kame, ceremonial, 30 g tin",
+        "price": "$44.00",
+        "note": "100% Samidori, traditionally shaded, from Uji.",
+        "url": "https://hugotea.com/products/matcha-kame-ceremonial-grade"
+      },
+      {
+        "name": "Matcha Wazuka, ceremonial, 80 g tin",
+        "price": "$54.00",
+        "note": "Bead-milled tencha from Wazuka, Kyoto.",
+        "url": "https://hugotea.com/products/matcha-wazuka-ceremonial-tin-80g"
+      },
+      {
+        "name": "Matcha Sonogi, ceremonial, 80 g tin",
+        "price": "$48.00",
+        "note": "Blend from a cooperative of four farms in Nagasaki.",
+        "url": "https://hugotea.com/products/sonogi-matcha"
+      },
+      {
+        "name": "Matcha Anshun, ceremonial, 80 g tin",
+        "price": "$40.00",
+        "note": "From Guizhou, China.",
+        "url": "https://hugotea.com/products/matcha-anshun"
+      }
+    ],
+    "sources": [
+      {
+        "label": "hugotea.com/collections/matcha",
+        "url": "https://hugotea.com/collections/matcha"
+      },
+      {
+        "label": "hugotea.com",
+        "url": "https://hugotea.com/"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "good-life-tea-inc-canandaigua-ny": {
+    "about": "Good Life Tea is a tea shop in Canandaigua, New York, in the Finger Lakes. Rob Obrien opened it in October 2013 with the motto Relax, Refresh, Rejuvenate; after his death in October 2020, long-time manager Susan Albert took over ownership in spring 2021, and the shop keeps his approach. It sells loose-leaf teas, teaware and matcha online and in store.",
+    "matcha": "Good Life Tea sells organic matcha powder in ceremonial and culinary grades, in 1 oz and 2 oz pouches, along with matcha bowls, a bowl set with whisk and spoon, a whisk stand set and matcha gift sets.",
+    "links": [
+      {
+        "label": "Good Life Tea website",
+        "url": "https://www.goodlifetea.com/"
+      },
+      {
+        "label": "Matcha collection",
+        "url": "https://www.goodlifetea.com/collections/green-tea-matcha"
+      },
+      {
+        "label": "About us and our tea mission",
+        "url": "https://www.goodlifetea.com/pages/about-us-and-our-tea-mission"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matcha powdered green tea, ceremonial, 2 oz pouch",
+        "price": "$25.00",
+        "note": "A 1 oz ceremonial pouch is $12.50.",
+        "url": "https://www.goodlifetea.com/products/organic-matcha-green-powdered-green-tea"
+      },
+      {
+        "name": "Matcha powdered green tea, culinary grade, 2 oz pouch",
+        "price": "$12.00",
+        "note": "A 1 oz culinary pouch is $6.00.",
+        "url": "https://www.goodlifetea.com/products/organic-matcha-green-powdered-green-tea"
+      },
+      {
+        "name": "Zen Moments matcha gift set, 3 pieces",
+        "price": "$75.00",
+        "note": "Porcelain bowl, whisk and scoop.",
+        "url": "https://www.goodlifetea.com/products/porcelain-matcha-gift-set-with-whisk-and-scoop-white-21-oz"
+      }
+    ],
+    "sources": [
+      {
+        "label": "goodlifetea.com/collections/green-tea-matcha",
+        "url": "https://www.goodlifetea.com/collections/green-tea-matcha"
+      },
+      {
+        "label": "goodlifetea.com/pages/about-us-and-our-tea-mission",
+        "url": "https://www.goodlifetea.com/pages/about-us-and-our-tea-mission"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "ku-cha-boulder": {
+    "about": "Ku Cha House of Tea is a Colorado specialty tea retailer that opened in Boulder in 2005 and says it is the largest specialty tea shop in the state, with 250+ teas and herbs plus teaware and utensils. It now has shops in Boulder, Fort Collins, downtown Denver, Lone Tree, Thornton and Lakewood. The name pairs the Chinese words for bitter (ku) and tea (cha).",
+    "matcha": "Ku Cha sells a Ceremonial Matcha Powder it describes as premium grade with a vibrant green color, delicate sweet taste and fine texture, from Shizuoka, Japan, plus matcha gift sets and the utensils for preparing matcha.",
+    "links": [
+      {
+        "label": "Ku Cha website",
+        "url": "https://www.kuchatea.com/"
+      },
+      {
+        "label": "Ceremonial matcha powder",
+        "url": "https://www.kuchatea.com/product/Ceremonial-Matcha-Powder-Green-Tea/2744"
+      },
+      {
+        "label": "Japanese tea ceremony utensils",
+        "url": "https://www.kuchatea.com/productlist/getproducts/Japanese-Tea-Ceremony"
+      },
+      {
+        "label": "About Ku Cha",
+        "url": "https://www.kuchatea.com/web/ab"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha Powder, 1 oz",
+        "price": "$36.95",
+        "note": "Premium grade matcha from Shizuoka, Japan; sample and larger sizes on the listing.",
+        "url": "https://www.kuchatea.com/product/Ceremonial-Matcha-Powder-Green-Tea/2744"
+      }
+    ],
+    "sources": [
+      {
+        "label": "kuchatea.com ceremonial matcha",
+        "url": "https://www.kuchatea.com/product/Ceremonial-Matcha-Powder-Green-Tea/2744"
+      },
+      {
+        "label": "kuchatea.com store locations",
+        "url": "https://www.kuchatea.com/"
+      },
+      {
+        "label": "kuchatea.com/web/ab",
+        "url": "https://www.kuchatea.com/web/ab"
+      }
+    ],
+    "hours": [
+      "Monday to Saturday: 10am to 8pm",
+      "Sunday: 11am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "1211 Pearl St, Boulder, CO 80302 (phone 303-443-3612)"
+      ]
+    ],
+    "checked": "2026-12-15"
+  },
+  "ku-cha-fort-collins": {
+    "about": "Ku Cha House of Tea is a Colorado specialty tea retailer that opened in Boulder in 2005 and says it is the largest specialty tea shop in the state, with 250+ teas and herbs plus teaware and utensils. It now has shops in Boulder, Fort Collins, downtown Denver, Lone Tree, Thornton and Lakewood. The name pairs the Chinese words for bitter (ku) and tea (cha).",
+    "matcha": "Ku Cha sells a Ceremonial Matcha Powder it describes as premium grade with a vibrant green color, delicate sweet taste and fine texture, from Shizuoka, Japan, plus matcha gift sets and the utensils for preparing matcha.",
+    "links": [
+      {
+        "label": "Ku Cha website",
+        "url": "https://www.kuchatea.com/"
+      },
+      {
+        "label": "Ceremonial matcha powder",
+        "url": "https://www.kuchatea.com/product/Ceremonial-Matcha-Powder-Green-Tea/2744"
+      },
+      {
+        "label": "Japanese tea ceremony utensils",
+        "url": "https://www.kuchatea.com/productlist/getproducts/Japanese-Tea-Ceremony"
+      },
+      {
+        "label": "About Ku Cha",
+        "url": "https://www.kuchatea.com/web/ab"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha Powder, 1 oz",
+        "price": "$36.95",
+        "note": "Premium grade matcha from Shizuoka, Japan; sample and larger sizes on the listing.",
+        "url": "https://www.kuchatea.com/product/Ceremonial-Matcha-Powder-Green-Tea/2744"
+      }
+    ],
+    "sources": [
+      {
+        "label": "kuchatea.com ceremonial matcha",
+        "url": "https://www.kuchatea.com/product/Ceremonial-Matcha-Powder-Green-Tea/2744"
+      },
+      {
+        "label": "kuchatea.com store locations",
+        "url": "https://www.kuchatea.com/"
+      },
+      {
+        "label": "kuchatea.com/web/ab",
+        "url": "https://www.kuchatea.com/web/ab"
+      }
+    ],
+    "hours": [
+      "Every day: 10am to 7pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "128 S College Ave, Fort Collins, CO 80524 (phone 970-472-5696)"
+      ]
+    ],
+    "checked": "2026-12-15"
+  },
+  "ku-cha-denver-16th-st": {
+    "about": "Ku Cha House of Tea is a Colorado specialty tea retailer that opened in Boulder in 2005 and says it is the largest specialty tea shop in the state, with 250+ teas and herbs plus teaware and utensils. It now has shops in Boulder, Fort Collins, downtown Denver, Lone Tree, Thornton and Lakewood. The name pairs the Chinese words for bitter (ku) and tea (cha).",
+    "matcha": "Ku Cha sells a Ceremonial Matcha Powder it describes as premium grade with a vibrant green color, delicate sweet taste and fine texture, from Shizuoka, Japan, plus matcha gift sets and the utensils for preparing matcha.",
+    "links": [
+      {
+        "label": "Ku Cha website",
+        "url": "https://www.kuchatea.com/"
+      },
+      {
+        "label": "Ceremonial matcha powder",
+        "url": "https://www.kuchatea.com/product/Ceremonial-Matcha-Powder-Green-Tea/2744"
+      },
+      {
+        "label": "Japanese tea ceremony utensils",
+        "url": "https://www.kuchatea.com/productlist/getproducts/Japanese-Tea-Ceremony"
+      },
+      {
+        "label": "About Ku Cha",
+        "url": "https://www.kuchatea.com/web/ab"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha Powder, 1 oz",
+        "price": "$36.95",
+        "note": "Premium grade matcha from Shizuoka, Japan; sample and larger sizes on the listing.",
+        "url": "https://www.kuchatea.com/product/Ceremonial-Matcha-Powder-Green-Tea/2744"
+      }
+    ],
+    "sources": [
+      {
+        "label": "kuchatea.com ceremonial matcha",
+        "url": "https://www.kuchatea.com/product/Ceremonial-Matcha-Powder-Green-Tea/2744"
+      },
+      {
+        "label": "kuchatea.com store locations",
+        "url": "https://www.kuchatea.com/"
+      },
+      {
+        "label": "kuchatea.com/web/ab",
+        "url": "https://www.kuchatea.com/web/ab"
+      }
+    ],
+    "hours": [
+      "Monday to Thursday: 10am to 7pm",
+      "Friday and Saturday: 10am to 8pm",
+      "Sunday: 11am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "500 16th Street, #132, Denver, CO 80202 (phone 303-534-0857)"
+      ]
+    ],
+    "checked": "2026-12-15"
+  },
+  "ku-cha-park-meadows": {
+    "about": "Ku Cha House of Tea is a Colorado specialty tea retailer that opened in Boulder in 2005 and says it is the largest specialty tea shop in the state, with 250+ teas and herbs plus teaware and utensils. It now has shops in Boulder, Fort Collins, downtown Denver, Lone Tree, Thornton and Lakewood. The name pairs the Chinese words for bitter (ku) and tea (cha).",
+    "matcha": "Ku Cha sells a Ceremonial Matcha Powder it describes as premium grade with a vibrant green color, delicate sweet taste and fine texture, from Shizuoka, Japan, plus matcha gift sets and the utensils for preparing matcha.",
+    "links": [
+      {
+        "label": "Ku Cha website",
+        "url": "https://www.kuchatea.com/"
+      },
+      {
+        "label": "Ceremonial matcha powder",
+        "url": "https://www.kuchatea.com/product/Ceremonial-Matcha-Powder-Green-Tea/2744"
+      },
+      {
+        "label": "Japanese tea ceremony utensils",
+        "url": "https://www.kuchatea.com/productlist/getproducts/Japanese-Tea-Ceremony"
+      },
+      {
+        "label": "About Ku Cha",
+        "url": "https://www.kuchatea.com/web/ab"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha Powder, 1 oz",
+        "price": "$36.95",
+        "note": "Premium grade matcha from Shizuoka, Japan; sample and larger sizes on the listing.",
+        "url": "https://www.kuchatea.com/product/Ceremonial-Matcha-Powder-Green-Tea/2744"
+      }
+    ],
+    "sources": [
+      {
+        "label": "kuchatea.com ceremonial matcha",
+        "url": "https://www.kuchatea.com/product/Ceremonial-Matcha-Powder-Green-Tea/2744"
+      },
+      {
+        "label": "kuchatea.com store locations",
+        "url": "https://www.kuchatea.com/"
+      },
+      {
+        "label": "kuchatea.com/web/ab",
+        "url": "https://www.kuchatea.com/web/ab"
+      }
+    ],
+    "hours": [
+      "Monday to Saturday: 10am to 8pm",
+      "Sunday: 11am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "8401 Park Meadows Center Dr, #2345, Lone Tree, CO 80124 (phone 303-649-0381)"
+      ]
+    ],
+    "checked": "2026-12-15"
+  },
+  "ohio-tea-company-canton-oh": {
+    "about": "Ohio Tea Co. is a small, family-owned tea shop in Canton, Ohio, started by Terry Gabet and David Edwards, with over 400 loose-leaf teas, tisanes, hand-blends, herbs and accessories. It shares tea knowledge with customers and ships across the contiguous US.",
+    "matcha": "Ohio Tea Co. sells several matchas, including Mizuki Reserve, a Ceremonial Matcha, Kochi Ceremonial Matcha, Ura Premium Matcha and Liquid Jade Matcha, plus flavored matchas such as peach, raspberry, blueberry and vanilla, and matcha whisks and scoops. Sizes are shown on each product page.",
+    "hours": [
+      "Monday to Saturday: 10am to 6pm",
+      "Sunday: closed"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Shipping",
+        "Says it offers a free shipping option on every order and a free monthly sample with purchase."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Ohio Tea Co. website",
+        "url": "https://www.ohioteaco.com/"
+      },
+      {
+        "label": "Matcha",
+        "url": "https://www.ohioteaco.com/Matcha-span-classhideteaGreen-Tea_c_501.html"
+      },
+      {
+        "label": "About us",
+        "url": "https://www.ohioteaco.com/about_us.html"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Mizuki Reserve Matcha",
+        "price": "$50.00",
+        "note": "Price as listed; size on the product page.",
+        "url": "https://www.ohioteaco.com/Mizuki-Reserve-Matcha-_p_805.html"
+      },
+      {
+        "name": "Ceremonial Matcha",
+        "price": "$36.00",
+        "note": "Price as listed; size on the product page.",
+        "url": "https://www.ohioteaco.com/Ceremonial-Matcha_p_1949.html"
+      },
+      {
+        "name": "Kochi Ceremonial Matcha",
+        "price": "$26.00",
+        "note": "Price as listed; size on the product page.",
+        "url": "https://www.ohioteaco.com/Kochi-Ceremonial-Matcha_p_3406.html"
+      },
+      {
+        "name": "Ura Premium Matcha",
+        "price": "$21.00",
+        "note": "Price as listed; size on the product page.",
+        "url": "https://www.ohioteaco.com/Ura-Premium-Matcha_p_3405.html"
+      },
+      {
+        "name": "Matcha Whisk",
+        "price": "$16.00",
+        "note": "",
+        "url": "https://www.ohioteaco.com/Matcha-Whisk_p_783.html"
+      },
+      {
+        "name": "Matcha Scoop",
+        "price": "$4.00",
+        "note": "",
+        "url": "https://www.ohioteaco.com/Matcha-Scoop_p_785.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ohioteaco.com matcha category",
+        "url": "https://www.ohioteaco.com/Matcha-span-classhideteaGreen-Tea_c_501.html"
+      },
+      {
+        "label": "ohioteaco.com/about_us.html",
+        "url": "https://www.ohioteaco.com/about_us.html"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "green-hill-tea-new-york-ny": {
+    "about": "Green Hill Tea is an online tea store, listed on the map at a New York address, selling organic loose-leaf teas and herbal teas. It offers free shipping and a free sample on orders over $50.",
+    "matcha": "Green Hill sells an organic matcha green tea powder it describes as creamy with an earthy, springtime and grassy flavor, alongside organic Japanese green teas such as gyokuro, premium sencha and genmaicha.",
+    "links": [
+      {
+        "label": "Green Hill Tea website",
+        "url": "https://www.greenhilltea.com/"
+      },
+      {
+        "label": "Organic matcha green tea powder",
+        "url": "https://www.greenhilltea.com/products/organic-matcha-green-tea-powder"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Organic matcha green tea powder",
+        "price": "",
+        "note": "See the listing for sizes and price.",
+        "url": "https://www.greenhilltea.com/products/organic-matcha-green-tea-powder"
+      }
+    ],
+    "sources": [
+      {
+        "label": "greenhilltea.com organic matcha",
+        "url": "https://www.greenhilltea.com/products/organic-matcha-green-tea-powder"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "artemis-tea-botanical-omaha-ne": {
+    "about": "Artemis Tea & Botanical is an Omaha, Nebraska shop selling hand-blended organic teas from small farms. Its founder describes the company as built around restoring the connection between people and plants, and its teas use whole plant parts including leaves, stems and flowers.",
+    "matcha": "Artemis sells a Ceremonial Japanese matcha it describes as a bright, vegetal barista matcha suited as a base for lattes, and a Jade Matcha it calls an Ancient Botanica blend, each in three sizes (Parvus, Norma and Grandis). It also sells Japanese matcha bowls, whisks, whisk stands and scoops.",
+    "links": [
+      {
+        "label": "Artemis Tea website",
+        "url": "https://artemistea.com/"
+      },
+      {
+        "label": "Matcha collection",
+        "url": "https://artemistea.com/collections/matcha"
+      },
+      {
+        "label": "Our story",
+        "url": "https://artemistea.com/pages/our-story"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Japanese Matcha",
+        "price": "from $18.00",
+        "note": "Parvus $18, Norma $34, Grandis $64. Bright and vegetal, for lattes.",
+        "url": "https://artemistea.com/products/ceremonial-grade-matcha"
+      },
+      {
+        "name": "Jade Matcha",
+        "price": "from $25.00",
+        "note": "Parvus $25, Norma $46, Grandis $87. An Ancient Botanica blend.",
+        "url": "https://artemistea.com/products/jade-matcha"
+      },
+      {
+        "name": "Matcha Bowl, Oribe Earthen Green, 12 oz",
+        "price": "$34.00",
+        "note": "Made in Japan.",
+        "url": "https://artemistea.com/products/matcha-bowl-oribe-earthen-green-12-oz"
+      },
+      {
+        "name": "Matcha bamboo whisk",
+        "price": "$19.00",
+        "note": "",
+        "url": "https://artemistea.com/products/matcha-bamboo-whisk"
+      }
+    ],
+    "sources": [
+      {
+        "label": "artemistea.com/collections/matcha",
+        "url": "https://artemistea.com/collections/matcha"
+      },
+      {
+        "label": "artemistea.com/pages/our-story",
+        "url": "https://artemistea.com/pages/our-story"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "shafa-blends-teas-and-spices-rockville-md": {
+    "about": "Shafa Blends is a woman-owned, family-run artisan tea and spice shop in Maryland whose name means healing in Farsi and Arabic. The family began in 2015 with a specialty tea and spice shop in Bethesda, then in late 2017 pivoted to hand-crafted tea and spice blends made in small batches, sold in store, online and wholesale.",
+    "matcha": "Shafa Blends sells a ceremonial-grade Japanese matcha it says is made from the youngest, tenderest leaves, along with a Mei matcha bowl in a gift box, a 120-prong bamboo whisk and a measuring spoon.",
+    "facts": [
+      [
+        "Shipping",
+        "Says free shipping on orders over $75 and free in-store pickup."
+      ],
+      [
+        "Wholesale",
+        "Has a wholesale page for businesses."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Shafa Blends website",
+        "url": "https://www.shafablends.com/"
+      },
+      {
+        "label": "About us",
+        "url": "https://www.shafablends.com/pages/about-us"
+      },
+      {
+        "label": "Matcha accessories",
+        "url": "https://www.shafablends.com/collections/matcha-accessories"
+      },
+      {
+        "label": "Wholesale",
+        "url": "https://www.shafablends.com/pages/wholesale"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha",
+        "price": "$22.00",
+        "note": "Japanese ceremonial grade; see the listing for the size.",
+        "url": "https://www.shafablends.com/products/ceremonial-matcha"
+      },
+      {
+        "name": "Mei Matcha Bowl",
+        "price": "$19.00",
+        "note": "Japanese ceramic, 10.1 fl oz, in a gift box.",
+        "url": "https://www.shafablends.com/products/mei-matcha-bowl"
+      },
+      {
+        "name": "Bamboo matcha whisk, 120 prong",
+        "price": "$15.00",
+        "note": "",
+        "url": "https://www.shafablends.com/products/bamboo-matcha-tea-whisk-copy"
+      }
+    ],
+    "sources": [
+      {
+        "label": "shafablends.com/pages/about-us",
+        "url": "https://www.shafablends.com/pages/about-us"
+      },
+      {
+        "label": "shafablends.com",
+        "url": "https://www.shafablends.com/"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "teaura-tea-denver-co": {
+    "about": "Teaura is a Denver tea company founded in 2014 by an engineer with a background in quality control, who says the company focuses on delivering fresh tea harvests at low prices. It sells loose-leaf teas online and through a wholesale collection.",
+    "matcha": "Teaura sells a Japanese Green Matcha Powder, described as shade-grown tea leaves stone-ground to a vibrant powder, in 2 oz, 4 oz and 8 oz sizes with lower per-ounce prices for larger sizes.",
+    "facts": [
+      [
+        "Shipping",
+        "Says free shipping on orders of $50 or more."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Teaura website",
+        "url": "https://teauratea.com/"
+      },
+      {
+        "label": "Japanese green matcha powder",
+        "url": "https://teauratea.com/collections/green/products/japanese-green-matcha-powder"
+      },
+      {
+        "label": "About us",
+        "url": "https://teauratea.com/pages/about-us"
+      },
+      {
+        "label": "Wholesale",
+        "url": "https://teauratea.com/collections/buy-wholesale"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Japanese Green Matcha Powder, 2 oz",
+        "price": "$19.98",
+        "note": "$9.99 an ounce. 4 oz is $37.96 and 8 oz is $71.92.",
+        "url": "https://teauratea.com/collections/green/products/japanese-green-matcha-powder"
+      }
+    ],
+    "sources": [
+      {
+        "label": "teauratea.com matcha powder",
+        "url": "https://teauratea.com/collections/green/products/japanese-green-matcha-powder"
+      },
+      {
+        "label": "teauratea.com/pages/about-us",
+        "url": "https://teauratea.com/pages/about-us"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "tao-of-tea-belmont": {
+    "about": "The Tao of Tea is a Portland, Oregon tea company whose Belmont Teahouse, opened in 1997, is a landmark built with bamboo, reclaimed wood and raw stone. It serves several dozen teas and herbal infusions, including gongfu tea service, and dishes such as traditional stove-top chai, dal and rice, and sells its teas online.",
+    "matcha": "The Tao of Tea's matcha range includes a Yame Matcha (Yame is one of Japan's tea regions, with a history it puts at over 600 years), a Special Grade Matcha from Kakegawa, Shizuoka, an organic Ceremonial Grade and an organic Grade A from Nishio, plus sweet and yuzu-flavored matchas and matcha teaware.",
+    "hours": [
+      "Wednesday to Sunday: 11am to 6pm",
+      "Monday and Tuesday: closed"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "3430 SE Belmont Street, Portland, OR 97214 (phone 503-736-0119)"
+      ],
+      [
+        "Closures",
+        "Closed July 4th, Thanksgiving, Christmas and New Year's Day."
+      ]
+    ],
+    "links": [
+      {
+        "label": "The Tao of Tea website",
+        "url": "https://taooftea.com/"
+      },
+      {
+        "label": "Matcha",
+        "url": "https://taooftea.com/tea-type/matcha/"
+      },
+      {
+        "label": "Matcha teaware",
+        "url": "https://taooftea.com/teaware-tea-style/matcha/"
+      },
+      {
+        "label": "Belmont Teahouse",
+        "url": "https://taooftea.com/teahouses/belmont-teahouse/"
+      },
+      {
+        "label": "Teahouse history",
+        "url": "https://taooftea.com/teahouses/history/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Yame Matcha, 1 oz tin",
+        "price": "$45.00",
+        "note": "",
+        "url": "https://taooftea.com/product/yame-matcha/"
+      },
+      {
+        "name": "Special Grade Matcha, 1 oz tin",
+        "price": "$40.00",
+        "note": "Shade-grown leaves from Kakegawa, Shizuoka.",
+        "url": "https://taooftea.com/product/special-grade-matcha/"
+      },
+      {
+        "name": "Matcha, Ceremonial Grade",
+        "price": "$32.00",
+        "note": "Organic, from Nishio; creamy, sweet, with a rich oceanic taste.",
+        "url": "https://taooftea.com/product/matcha-ceremonial-grade/"
+      },
+      {
+        "name": "Matcha, Grade A",
+        "price": "$20.00",
+        "note": "Organic, from Nishio.",
+        "url": "https://taooftea.com/product/matcha-grade-a/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "taooftea.com Belmont Teahouse",
+        "url": "https://taooftea.com/teahouses/belmont-teahouse/"
+      },
+      {
+        "label": "taooftea.com/tea-type/matcha",
+        "url": "https://taooftea.com/tea-type/matcha/"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "elmwood-inn-fine-teas-danville-ky": {
+    "about": "Elmwood Inn Fine Teas has a tasting bar and retail shop in historic downtown Danville, Kentucky, offering over 150 single-estate and blended teas. It sells loose-leaf tea, pyramid tea bags and teaware online.",
+    "matcha": "Elmwood Inn sells an organic ceremonial-grade matcha it says is made from leaves grown in the shadow of Mount Fuji, and a premium-grade organic matcha it says it sources directly from an organic garden in Japan that it visited in 2023. It also sells peach and blue raspberry flavored matchas, a matcha bundle, bamboo scoops and whisks, and a deluxe matcha-making set.",
+    "links": [
+      {
+        "label": "Elmwood Inn website",
+        "url": "https://www.elmwoodinn.com/"
+      },
+      {
+        "label": "Matcha collection",
+        "url": "https://www.elmwoodinn.com/collections/matcha"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matcha, organic ceremonial grade, 1 oz tin",
+        "price": "$24.95",
+        "note": "Grown in the shadow of Mount Fuji, it says.",
+        "url": "https://www.elmwoodinn.com/products/matcha-green-tea-organic-ceremonial-grade"
+      },
+      {
+        "name": "Matcha, organic premium grade, 1.5 oz resealable bag",
+        "price": "$12.95",
+        "note": "A 1/4 lb bag is $29.95.",
+        "url": "https://www.elmwoodinn.com/products/matcha-green-tea-premium-grade"
+      },
+      {
+        "name": "Bamboo matcha whisk",
+        "price": "$19.95",
+        "note": "",
+        "url": "https://www.elmwoodinn.com/products/bamboo-matcha-whisk"
+      },
+      {
+        "name": "Matcha scoop, bamboo",
+        "price": "$6.95",
+        "note": "",
+        "url": "https://www.elmwoodinn.com/products/matcha-scoop-bamboo"
+      }
+    ],
+    "sources": [
+      {
+        "label": "elmwoodinn.com/collections/matcha",
+        "url": "https://www.elmwoodinn.com/collections/matcha"
+      },
+      {
+        "label": "elmwoodinn.com",
+        "url": "https://www.elmwoodinn.com/"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "art-of-tea-monterey-park-ca": {
+    "about": "Art of Tea is a Los Angeles company that hand-crafts organic teas, led by Master Tea Blender Steve Schwartz, and says it sources directly from growers it knows. It sells loose tea, tea bags and matcha online.",
+    "matcha": "Art of Tea sells ceremonial-grade matcha it says is organic and ground and packed at origin in Japan, in 40 g and 80 g tins, a limited-edition Halo ceremonial matcha its founder sourced on a trip to Japan, pre-measured 2 g Matchasticks, and a Grade A matcha for lattes and baking that it says comes from China.",
+    "links": [
+      {
+        "label": "Art of Tea website",
+        "url": "https://www.artoftea.com/"
+      },
+      {
+        "label": "Halo ceremonial matcha",
+        "url": "https://www.artoftea.com/products/halo-matcha"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Grade Matcha Tin, 40 g",
+        "price": "$48.00",
+        "note": "Organic, ground and packed at origin in Japan.",
+        "url": "https://www.artoftea.com/products/art-of-tea-ceremonial-matcha-40g-tin"
+      },
+      {
+        "name": "Ceremonial Grade Matcha Tin, 80 g",
+        "price": "$77.00",
+        "note": "",
+        "url": "https://www.artoftea.com/products/ceremonial-grade-matcha-tin-80-grams"
+      },
+      {
+        "name": "Halo Ceremonial Grade, 30 g",
+        "price": "$41.00",
+        "note": "Limited edition; a 1 lb pouch is $316.00.",
+        "url": "https://www.artoftea.com/products/halo-matcha"
+      },
+      {
+        "name": "Matchasticks, 12 count box",
+        "price": "$34.00",
+        "note": "Pre-measured 2 g packets.",
+        "url": "https://www.artoftea.com/products/matchasticks"
+      },
+      {
+        "name": "Matcha Tea Grade A, 4 oz zip pouch",
+        "price": "$51.00",
+        "note": "Organic powder from China, for lattes, smoothies and baking.",
+        "url": "https://www.artoftea.com/products/matcha-grade-a"
+      }
+    ],
+    "sources": [
+      {
+        "label": "artoftea.com matcha products",
+        "url": "https://www.artoftea.com/products/halo-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
   }
 }

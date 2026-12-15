@@ -104,7 +104,7 @@ export default async function StorePage({ params }: { params: Promise<{ lang: st
           </div>
           <ul className="grid gap-3 p-5 sm:grid-cols-2 sm:p-7">
             {profile.shop.map((x) => (
-              <li key={x.url} className="flex flex-col rounded-md border-2 border-line bg-paper-raised px-4 py-3 shadow-sm">
+              <li key={x.name + x.url} className="flex flex-col rounded-md border-2 border-line bg-paper-raised px-4 py-3 shadow-sm">
                 <p className="flex flex-wrap items-baseline justify-between gap-2"><span className="font-display text-lg font-semibold text-ink">{x.name}</span>{x.price && <span className="tabular-nums text-ink-muted">{x.price}</span>}</p>
                 {x.note && <p className="mt-1 text-sm text-ink-muted">{x.note}</p>}
                 <a href={x.url} target="_blank" rel="nofollow noopener noreferrer" className="mt-auto pt-3 text-sm text-matcha underline hover:text-forest">View in their shop ↗</a>
