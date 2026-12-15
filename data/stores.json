@@ -6952,7 +6952,12 @@
     "lat": 34.04699,
     "lng": -118.2385,
     "url": "https://www.teamastermatcha.com",
-    "brands": [],
+    "brands": [
+      {
+        "name": "Hoshino Seichaen",
+        "evidence": "https://teamastermatcha.com/collections/all"
+      }
+    ],
     "evidence": "https://www.teamastermatcha.com",
     "note": "Its own website lists matcha powder for sale with a price.",
     "checked": "2026-11-18"

@@ -3256,5 +3256,2165 @@
       "Fri to Sun: 12pm to 9pm"
     ],
     "checked": "2026-12-15"
+  },
+  "cha-cha-nomad": {
+    "about": "Cha Cha Matcha is a matcha café brand with shops in New York and Los Angeles. Its site calls it your daily source of good energy, and it sells its matcha powders, tools and merchandise online with free shipping over $50.",
+    "matcha": "Cha Cha Matcha sells its own matcha powders: a Signature Blend of ceremonial-grade matchas, and single cultivars Asahi, Gokou and Somidori, plus a hojicha powder and matcha tools.",
+    "hours": [
+      "Monday to Friday: 7am to 6pm",
+      "Saturday to Sunday: 8am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "1158 Broadway, New York, NY 10001"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Cha Cha Matcha website",
+        "url": "https://chachamatcha.com/"
+      },
+      {
+        "label": "This location",
+        "url": "https://chachamatcha.com/pages/location/nomad"
+      },
+      {
+        "label": "Matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      },
+      {
+        "label": "All locations",
+        "url": "https://chachamatcha.com/pages/locations"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Cha Cha Matcha Signature Blend",
+        "price": "$52.00",
+        "note": "Its blend of ceremonial-grade matchas.",
+        "url": "https://chachamatcha.com/products/imperial-blend-matcha"
+      },
+      {
+        "name": "Asahi",
+        "price": "$82.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/cha-cha-ceremonial-grade-matcha"
+      },
+      {
+        "name": "Gokou",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/gokuo-blend-matcha"
+      },
+      {
+        "name": "Somidori",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/somidori"
+      },
+      {
+        "name": "Hojicha",
+        "price": "$32.00",
+        "note": "Roasted green tea powder.",
+        "url": "https://chachamatcha.com/products/hojicha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chachamatcha.com/pages/location/nomad",
+        "url": "https://chachamatcha.com/pages/location/nomad"
+      },
+      {
+        "label": "chachamatcha.com matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "cha-cha-noho": {
+    "about": "Cha Cha Matcha is a matcha café brand with shops in New York and Los Angeles. Its site calls it your daily source of good energy, and it sells its matcha powders, tools and merchandise online with free shipping over $50.",
+    "matcha": "Cha Cha Matcha sells its own matcha powders: a Signature Blend of ceremonial-grade matchas, and single cultivars Asahi, Gokou and Somidori, plus a hojicha powder and matcha tools.",
+    "hours": [
+      "Monday to Friday: 7am to 6pm",
+      "Saturday to Sunday: 8am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "327 Lafayette St, New York, NY 10012"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Cha Cha Matcha website",
+        "url": "https://chachamatcha.com/"
+      },
+      {
+        "label": "This location",
+        "url": "https://chachamatcha.com/pages/location/no-ho"
+      },
+      {
+        "label": "Matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      },
+      {
+        "label": "All locations",
+        "url": "https://chachamatcha.com/pages/locations"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Cha Cha Matcha Signature Blend",
+        "price": "$52.00",
+        "note": "Its blend of ceremonial-grade matchas.",
+        "url": "https://chachamatcha.com/products/imperial-blend-matcha"
+      },
+      {
+        "name": "Asahi",
+        "price": "$82.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/cha-cha-ceremonial-grade-matcha"
+      },
+      {
+        "name": "Gokou",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/gokuo-blend-matcha"
+      },
+      {
+        "name": "Somidori",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/somidori"
+      },
+      {
+        "name": "Hojicha",
+        "price": "$32.00",
+        "note": "Roasted green tea powder.",
+        "url": "https://chachamatcha.com/products/hojicha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chachamatcha.com/pages/location/no-ho",
+        "url": "https://chachamatcha.com/pages/location/no-ho"
+      },
+      {
+        "label": "chachamatcha.com matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "cha-cha-bryant-park": {
+    "about": "Cha Cha Matcha is a matcha café brand with shops in New York and Los Angeles. Its site calls it your daily source of good energy, and it sells its matcha powders, tools and merchandise online with free shipping over $50.",
+    "matcha": "Cha Cha Matcha sells its own matcha powders: a Signature Blend of ceremonial-grade matchas, and single cultivars Asahi, Gokou and Somidori, plus a hojicha powder and matcha tools.",
+    "hours": [
+      "Monday to Friday: 7am to 6pm",
+      "Saturday to Sunday: 8am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "501 5th Ave, New York, NY 10017"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Cha Cha Matcha website",
+        "url": "https://chachamatcha.com/"
+      },
+      {
+        "label": "This location",
+        "url": "https://chachamatcha.com/pages/location/bryant-park"
+      },
+      {
+        "label": "Matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      },
+      {
+        "label": "All locations",
+        "url": "https://chachamatcha.com/pages/locations"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Cha Cha Matcha Signature Blend",
+        "price": "$52.00",
+        "note": "Its blend of ceremonial-grade matchas.",
+        "url": "https://chachamatcha.com/products/imperial-blend-matcha"
+      },
+      {
+        "name": "Asahi",
+        "price": "$82.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/cha-cha-ceremonial-grade-matcha"
+      },
+      {
+        "name": "Gokou",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/gokuo-blend-matcha"
+      },
+      {
+        "name": "Somidori",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/somidori"
+      },
+      {
+        "name": "Hojicha",
+        "price": "$32.00",
+        "note": "Roasted green tea powder.",
+        "url": "https://chachamatcha.com/products/hojicha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chachamatcha.com/pages/location/bryant-park",
+        "url": "https://chachamatcha.com/pages/location/bryant-park"
+      },
+      {
+        "label": "chachamatcha.com matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "cha-cha-madison": {
+    "about": "Cha Cha Matcha is a matcha café brand with shops in New York and Los Angeles. Its site calls it your daily source of good energy, and it sells its matcha powders, tools and merchandise online with free shipping over $50.",
+    "matcha": "Cha Cha Matcha sells its own matcha powders: a Signature Blend of ceremonial-grade matchas, and single cultivars Asahi, Gokou and Somidori, plus a hojicha powder and matcha tools.",
+    "hours": [
+      "Monday to Friday: 7am to 6pm",
+      "Saturday to Sunday: 9am to 5pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "477 Madison Ave, New York, NY 10022"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Cha Cha Matcha website",
+        "url": "https://chachamatcha.com/"
+      },
+      {
+        "label": "This location",
+        "url": "https://chachamatcha.com/pages/location/madison"
+      },
+      {
+        "label": "Matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      },
+      {
+        "label": "All locations",
+        "url": "https://chachamatcha.com/pages/locations"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Cha Cha Matcha Signature Blend",
+        "price": "$52.00",
+        "note": "Its blend of ceremonial-grade matchas.",
+        "url": "https://chachamatcha.com/products/imperial-blend-matcha"
+      },
+      {
+        "name": "Asahi",
+        "price": "$82.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/cha-cha-ceremonial-grade-matcha"
+      },
+      {
+        "name": "Gokou",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/gokuo-blend-matcha"
+      },
+      {
+        "name": "Somidori",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/somidori"
+      },
+      {
+        "name": "Hojicha",
+        "price": "$32.00",
+        "note": "Roasted green tea powder.",
+        "url": "https://chachamatcha.com/products/hojicha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chachamatcha.com/pages/location/madison",
+        "url": "https://chachamatcha.com/pages/location/madison"
+      },
+      {
+        "label": "chachamatcha.com matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "cha-cha-moynihan": {
+    "about": "Cha Cha Matcha is a matcha café brand with shops in New York and Los Angeles. Its site calls it your daily source of good energy, and it sells its matcha powders, tools and merchandise online with free shipping over $50.",
+    "matcha": "Cha Cha Matcha sells its own matcha powders: a Signature Blend of ceremonial-grade matchas, and single cultivars Asahi, Gokou and Somidori, plus a hojicha powder and matcha tools.",
+    "hours": [
+      "Monday to Friday: 7am to 7pm",
+      "Saturday to Sunday: 8am to 7pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "421 8th Ave Suite 40, New York, NY 10001"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Cha Cha Matcha website",
+        "url": "https://chachamatcha.com/"
+      },
+      {
+        "label": "This location",
+        "url": "https://chachamatcha.com/pages/location/moynihan"
+      },
+      {
+        "label": "Matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      },
+      {
+        "label": "All locations",
+        "url": "https://chachamatcha.com/pages/locations"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Cha Cha Matcha Signature Blend",
+        "price": "$52.00",
+        "note": "Its blend of ceremonial-grade matchas.",
+        "url": "https://chachamatcha.com/products/imperial-blend-matcha"
+      },
+      {
+        "name": "Asahi",
+        "price": "$82.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/cha-cha-ceremonial-grade-matcha"
+      },
+      {
+        "name": "Gokou",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/gokuo-blend-matcha"
+      },
+      {
+        "name": "Somidori",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/somidori"
+      },
+      {
+        "name": "Hojicha",
+        "price": "$32.00",
+        "note": "Roasted green tea powder.",
+        "url": "https://chachamatcha.com/products/hojicha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chachamatcha.com/pages/location/moynihan",
+        "url": "https://chachamatcha.com/pages/location/moynihan"
+      },
+      {
+        "label": "chachamatcha.com matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "cha-cha-flatiron": {
+    "about": "Cha Cha Matcha is a matcha café brand with shops in New York and Los Angeles. Its site calls it your daily source of good energy, and it sells its matcha powders, tools and merchandise online with free shipping over $50.",
+    "matcha": "Cha Cha Matcha sells its own matcha powders: a Signature Blend of ceremonial-grade matchas, and single cultivars Asahi, Gokou and Somidori, plus a hojicha powder and matcha tools.",
+    "hours": [
+      "Monday to Friday: 7am to 6pm",
+      "Saturday to Sunday: 8am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "922 Broadway, New York, NY 10010"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Cha Cha Matcha website",
+        "url": "https://chachamatcha.com/"
+      },
+      {
+        "label": "This location",
+        "url": "https://chachamatcha.com/pages/location/flatiron"
+      },
+      {
+        "label": "Matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      },
+      {
+        "label": "All locations",
+        "url": "https://chachamatcha.com/pages/locations"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Cha Cha Matcha Signature Blend",
+        "price": "$52.00",
+        "note": "Its blend of ceremonial-grade matchas.",
+        "url": "https://chachamatcha.com/products/imperial-blend-matcha"
+      },
+      {
+        "name": "Asahi",
+        "price": "$82.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/cha-cha-ceremonial-grade-matcha"
+      },
+      {
+        "name": "Gokou",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/gokuo-blend-matcha"
+      },
+      {
+        "name": "Somidori",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/somidori"
+      },
+      {
+        "name": "Hojicha",
+        "price": "$32.00",
+        "note": "Roasted green tea powder.",
+        "url": "https://chachamatcha.com/products/hojicha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chachamatcha.com/pages/location/flatiron",
+        "url": "https://chachamatcha.com/pages/location/flatiron"
+      },
+      {
+        "label": "chachamatcha.com matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "cha-cha-dumbo": {
+    "about": "Cha Cha Matcha is a matcha café brand with shops in New York and Los Angeles. Its site calls it your daily source of good energy, and it sells its matcha powders, tools and merchandise online with free shipping over $50.",
+    "matcha": "Cha Cha Matcha sells its own matcha powders: a Signature Blend of ceremonial-grade matchas, and single cultivars Asahi, Gokou and Somidori, plus a hojicha powder and matcha tools.",
+    "hours": [
+      "Monday to Friday: 7am to 6pm",
+      "Saturday to Sunday: 8am to 7pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "55 Water St, Brooklyn, NY 11201"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Cha Cha Matcha website",
+        "url": "https://chachamatcha.com/"
+      },
+      {
+        "label": "This location",
+        "url": "https://chachamatcha.com/pages/location/dumbo"
+      },
+      {
+        "label": "Matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      },
+      {
+        "label": "All locations",
+        "url": "https://chachamatcha.com/pages/locations"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Cha Cha Matcha Signature Blend",
+        "price": "$52.00",
+        "note": "Its blend of ceremonial-grade matchas.",
+        "url": "https://chachamatcha.com/products/imperial-blend-matcha"
+      },
+      {
+        "name": "Asahi",
+        "price": "$82.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/cha-cha-ceremonial-grade-matcha"
+      },
+      {
+        "name": "Gokou",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/gokuo-blend-matcha"
+      },
+      {
+        "name": "Somidori",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/somidori"
+      },
+      {
+        "name": "Hojicha",
+        "price": "$32.00",
+        "note": "Roasted green tea powder.",
+        "url": "https://chachamatcha.com/products/hojicha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chachamatcha.com/pages/location/dumbo",
+        "url": "https://chachamatcha.com/pages/location/dumbo"
+      },
+      {
+        "label": "chachamatcha.com matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "cha-cha-venice": {
+    "about": "Cha Cha Matcha is a matcha café brand with shops in New York and Los Angeles. Its site calls it your daily source of good energy, and it sells its matcha powders, tools and merchandise online with free shipping over $50.",
+    "matcha": "Cha Cha Matcha sells its own matcha powders: a Signature Blend of ceremonial-grade matchas, and single cultivars Asahi, Gokou and Somidori, plus a hojicha powder and matcha tools.",
+    "hours": [
+      "Monday to Friday: 7am to 6pm",
+      "Saturday to Sunday: 8am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "1401 Abbot Kinney Blvd, Venice, CA 90291"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Cha Cha Matcha website",
+        "url": "https://chachamatcha.com/"
+      },
+      {
+        "label": "This location",
+        "url": "https://chachamatcha.com/pages/location/venice"
+      },
+      {
+        "label": "Matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      },
+      {
+        "label": "All locations",
+        "url": "https://chachamatcha.com/pages/locations"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Cha Cha Matcha Signature Blend",
+        "price": "$52.00",
+        "note": "Its blend of ceremonial-grade matchas.",
+        "url": "https://chachamatcha.com/products/imperial-blend-matcha"
+      },
+      {
+        "name": "Asahi",
+        "price": "$82.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/cha-cha-ceremonial-grade-matcha"
+      },
+      {
+        "name": "Gokou",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/gokuo-blend-matcha"
+      },
+      {
+        "name": "Somidori",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/somidori"
+      },
+      {
+        "name": "Hojicha",
+        "price": "$32.00",
+        "note": "Roasted green tea powder.",
+        "url": "https://chachamatcha.com/products/hojicha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chachamatcha.com/pages/location/venice",
+        "url": "https://chachamatcha.com/pages/location/venice"
+      },
+      {
+        "label": "chachamatcha.com matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "cha-cha-west-hollywood": {
+    "about": "Cha Cha Matcha is a matcha café brand with shops in New York and Los Angeles. Its site calls it your daily source of good energy, and it sells its matcha powders, tools and merchandise online with free shipping over $50.",
+    "matcha": "Cha Cha Matcha sells its own matcha powders: a Signature Blend of ceremonial-grade matchas, and single cultivars Asahi, Gokou and Somidori, plus a hojicha powder and matcha tools.",
+    "hours": [
+      "Monday to Friday: 7am to 6pm",
+      "Saturday to Sunday: 8am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "510 N Robertson Blvd, Los Angeles, CA 90048"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Cha Cha Matcha website",
+        "url": "https://chachamatcha.com/"
+      },
+      {
+        "label": "This location",
+        "url": "https://chachamatcha.com/pages/location/we-ho"
+      },
+      {
+        "label": "Matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      },
+      {
+        "label": "All locations",
+        "url": "https://chachamatcha.com/pages/locations"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Cha Cha Matcha Signature Blend",
+        "price": "$52.00",
+        "note": "Its blend of ceremonial-grade matchas.",
+        "url": "https://chachamatcha.com/products/imperial-blend-matcha"
+      },
+      {
+        "name": "Asahi",
+        "price": "$82.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/cha-cha-ceremonial-grade-matcha"
+      },
+      {
+        "name": "Gokou",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/gokuo-blend-matcha"
+      },
+      {
+        "name": "Somidori",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/somidori"
+      },
+      {
+        "name": "Hojicha",
+        "price": "$32.00",
+        "note": "Roasted green tea powder.",
+        "url": "https://chachamatcha.com/products/hojicha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chachamatcha.com/pages/location/we-ho",
+        "url": "https://chachamatcha.com/pages/location/we-ho"
+      },
+      {
+        "label": "chachamatcha.com matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "cha-cha-century-city": {
+    "about": "Cha Cha Matcha is a matcha café brand with shops in New York and Los Angeles. Its site calls it your daily source of good energy, and it sells its matcha powders, tools and merchandise online with free shipping over $50.",
+    "matcha": "Cha Cha Matcha sells its own matcha powders: a Signature Blend of ceremonial-grade matchas, and single cultivars Asahi, Gokou and Somidori, plus a hojicha powder and matcha tools.",
+    "hours": [
+      "Monday to Friday: 8am to 7pm",
+      "Saturday to Sunday: 9am to 7pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "10250 Santa Monica Blvd Suite 1625, Los Angeles, CA 90067"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Cha Cha Matcha website",
+        "url": "https://chachamatcha.com/"
+      },
+      {
+        "label": "This location",
+        "url": "https://chachamatcha.com/pages/location/century-city"
+      },
+      {
+        "label": "Matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      },
+      {
+        "label": "All locations",
+        "url": "https://chachamatcha.com/pages/locations"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Cha Cha Matcha Signature Blend",
+        "price": "$52.00",
+        "note": "Its blend of ceremonial-grade matchas.",
+        "url": "https://chachamatcha.com/products/imperial-blend-matcha"
+      },
+      {
+        "name": "Asahi",
+        "price": "$82.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/cha-cha-ceremonial-grade-matcha"
+      },
+      {
+        "name": "Gokou",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/gokuo-blend-matcha"
+      },
+      {
+        "name": "Somidori",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/somidori"
+      },
+      {
+        "name": "Hojicha",
+        "price": "$32.00",
+        "note": "Roasted green tea powder.",
+        "url": "https://chachamatcha.com/products/hojicha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chachamatcha.com/pages/location/century-city",
+        "url": "https://chachamatcha.com/pages/location/century-city"
+      },
+      {
+        "label": "chachamatcha.com matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "cha-cha-beverly-hills": {
+    "about": "Cha Cha Matcha is a matcha café brand with shops in New York and Los Angeles. Its site calls it your daily source of good energy, and it sells its matcha powders, tools and merchandise online with free shipping over $50.",
+    "matcha": "Cha Cha Matcha sells its own matcha powders: a Signature Blend of ceremonial-grade matchas, and single cultivars Asahi, Gokou and Somidori, plus a hojicha powder and matcha tools.",
+    "hours": [
+      "Monday to Friday: 7am to 6pm",
+      "Saturday to Sunday: 8am to 6pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "475 N Beverly Dr, Beverly Hills, CA 90210"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Cha Cha Matcha website",
+        "url": "https://chachamatcha.com/"
+      },
+      {
+        "label": "This location",
+        "url": "https://chachamatcha.com/pages/location/beverly-hills"
+      },
+      {
+        "label": "Matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      },
+      {
+        "label": "All locations",
+        "url": "https://chachamatcha.com/pages/locations"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Cha Cha Matcha Signature Blend",
+        "price": "$52.00",
+        "note": "Its blend of ceremonial-grade matchas.",
+        "url": "https://chachamatcha.com/products/imperial-blend-matcha"
+      },
+      {
+        "name": "Asahi",
+        "price": "$82.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/cha-cha-ceremonial-grade-matcha"
+      },
+      {
+        "name": "Gokou",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/gokuo-blend-matcha"
+      },
+      {
+        "name": "Somidori",
+        "price": "$72.00",
+        "note": "Single cultivar.",
+        "url": "https://chachamatcha.com/products/somidori"
+      },
+      {
+        "name": "Hojicha",
+        "price": "$32.00",
+        "note": "Roasted green tea powder.",
+        "url": "https://chachamatcha.com/products/hojicha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chachamatcha.com/pages/location/beverly-hills",
+        "url": "https://chachamatcha.com/pages/location/beverly-hills"
+      },
+      {
+        "label": "chachamatcha.com matcha powders",
+        "url": "https://chachamatcha.com/collections/cha-cha-matcha-powder"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-carrefour-laval-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-centre-eaton-de-montreal-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-champlain-place-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-chinook-centre-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-dix30-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-fairview-pointe-claire-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-les-avenues-vaudreuil-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-les-galeries-d-anjou-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-les-galeries-de-la-capitale-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-limeridge-mall-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-market-mall-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-masonville-place-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-metropolis-at-metrotown-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-oshawa-centre-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-pacific-centre-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-polo-park-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-promenades-st-bruno-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-rideau-centre-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "davidstea-royalmount-ca": {
+    "about": "DAVIDsTEA is a tea retailer with shops across Canada and an online store that ships in the US and Canada, offering free shipping on US orders of $49 or more. Its store locator shows the hours and phone number of each shop.",
+    "matcha": "DAVIDsTEA sells a wide matcha range, including Ceremonial Matcha, Organic Ceremonial, Organic Grand Cru and Organic Matcha Matsu in mini tins and larger sizes, a Barista Matcha it says is sourced from Nishio and Kyushu Island in Japan and made for lattes, flavored matchas such as pistachio and lavender, matcha samplers and kits, and matcha accessories.",
+    "facts": [
+      [
+        "Prices",
+        "Prices shown are from its US online store, in US dollars; shop prices in Canada may differ."
+      ]
+    ],
+    "links": [
+      {
+        "label": "DAVIDsTEA matcha shop",
+        "url": "https://davidstea.com/en-us/pages/matcha-shop"
+      },
+      {
+        "label": "Ceremonial and traditional matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      },
+      {
+        "label": "Store locator with hours",
+        "url": "https://davidstea.com/en-us/pages/store-locator"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha, 50 g",
+        "price": "$89.00",
+        "note": "A mini tin is $45.00.",
+        "url": "https://davidstea.com/products/ceremonial-matcha-2"
+      },
+      {
+        "name": "Organic Grand Cru Matcha, mini tin",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://davidstea.com/products/organic-ceremonial-grand-cru-matcha-mini-tea-tin"
+      },
+      {
+        "name": "Organic Matcha Matsu, 50 g",
+        "price": "$39.00",
+        "note": "Mini tin $29.00.",
+        "url": "https://davidstea.com/products/organic-matcha-matsu-1"
+      },
+      {
+        "name": "Barista Matcha, 50 g",
+        "price": "$28.98",
+        "note": "For lattes and baking.",
+        "url": "https://davidstea.com/products/barista-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "davidstea.com ceremonial matcha",
+        "url": "https://davidstea.com/en-us/collections/ceremonial-traditional-matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "point-loma-tea-san-diego-ca": {
+    "about": "Point Loma Tea is a San Diego tea shop selling loose-leaf teas, teaware and gifts online and in store.",
+    "matcha": "Point Loma Tea sells an organic ceremonial-grade matcha it describes as made from the youngest, most tender leaves, a Hario organic ceremonial matcha, Aiya matcha to-go sticks in ceremonial and sweetened versions, and a full matcha teaware range of bowls, sets, whisks and holders.",
+    "links": [
+      {
+        "label": "Point Loma Tea website",
+        "url": "https://pointlomatea.com/"
+      },
+      {
+        "label": "Matcha",
+        "url": "https://pointlomatea.com/collections/matcha"
+      },
+      {
+        "label": "Matcha bowls",
+        "url": "https://pointlomatea.com/collections/matcha-bowls-chawan"
+      },
+      {
+        "label": "Matcha sets",
+        "url": "https://pointlomatea.com/collections/matcha-sets"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matcha, ceremonial grade organic",
+        "price": "$37.00",
+        "note": "Size on the product page.",
+        "url": "https://pointlomatea.com/products/matcha-ceremonial-grade"
+      },
+      {
+        "name": "Hario organic ceremonial matcha",
+        "price": "$37.00",
+        "note": "",
+        "url": "https://pointlomatea.com/products/ario-organic-ceremonial-matcha"
+      },
+      {
+        "name": "Aiya matcha to-go sticks, ceremonial grade, unsweetened",
+        "price": "$26.40",
+        "note": "Sweetened blend $18.40.",
+        "url": "https://pointlomatea.com/products/aiya-matcha-to-go-sticks"
+      }
+    ],
+    "sources": [
+      {
+        "label": "pointlomatea.com/collections/matcha",
+        "url": "https://pointlomatea.com/collections/matcha"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "the-teahouse-santa-fe-santa-fe-nm": {
+    "about": "The Teahouse in Santa Fe is a teahouse and bistro in an adobe building with a patio, serving breakfast and brunch Thursday to Monday from 8am to 3pm, hosting private events and weddings, and selling teas online. It says New Mexico locals get a free cup of tea every Thursday and Friday before 10am.",
+    "matcha": "The Teahouse sells a Ceremonial Grade Organic Matcha, which it calls the highest grade it carries and says is made from shade-grown leaves.",
+    "links": [
+      {
+        "label": "The Teahouse website",
+        "url": "https://www.santafeteahouse.com/"
+      },
+      {
+        "label": "Private events",
+        "url": "https://www.santafeteahouse.com/pages/private-events"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Grade Matcha, organic, 1 oz",
+        "price": "$60.00",
+        "note": "",
+        "url": "https://www.santafeteahouse.com/products/matcha-koicha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "santafeteahouse.com",
+        "url": "https://www.santafeteahouse.com/"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "megan-s-pantry-albuquerque-nm": {
+    "about": "Megan's Pantry is a small Albuquerque, New Mexico maker of small-batch tea blends, essential oil candles and bath and body products, all handmade by its founder Megan and sold online with free US shipping over $50.",
+    "matcha": "Megan's Pantry sells a ceremonial-grade shade-grown Japanese matcha powder and a matcha accessory set with bowl, bamboo whisk and scoop.",
+    "links": [
+      {
+        "label": "Megan's Pantry website",
+        "url": "https://www.shopmeganspantry.com/"
+      },
+      {
+        "label": "Ceremonial grade matcha",
+        "url": "https://www.shopmeganspantry.com/products/matcha-powder-ceremonial-grade"
+      },
+      {
+        "label": "Matcha accessory set",
+        "url": "https://www.shopmeganspantry.com/products/matcha-accessory-set"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial grade matcha powder, 1 oz",
+        "price": "$15.00",
+        "note": "A 3 oz size is $37.00.",
+        "url": "https://www.shopmeganspantry.com/products/matcha-powder-ceremonial-grade"
+      },
+      {
+        "name": "Matcha accessory set",
+        "price": "",
+        "note": "Bowl, bamboo whisk and scoop.",
+        "url": "https://www.shopmeganspantry.com/products/matcha-accessory-set"
+      }
+    ],
+    "sources": [
+      {
+        "label": "shopmeganspantry.com/products/matcha-powder-ceremonial-grade",
+        "url": "https://www.shopmeganspantry.com/products/matcha-powder-ceremonial-grade"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "tea-master-matcha-cafe-and-green-tea-shop-los-angeles-ca": {
+    "about": "Tea Master Matcha is a Los Angeles matcha café and green tea shop that says it brings tea from Japanese farms in Yame, Shizuoka and Mie to Los Angeles. Its site says it was voted top matcha store by the Yelp Elite Squad, and offers free shipping on purchases of $100 or more.",
+    "matcha": "Tea Master carries matcha from Hoshino Seichaen of Yame, Fukuoka, from entry to ceremonial grades: Yame no Hana, Hoshi no Tsuyu, Seiho and Seiju (its highest tier), plus an organic premium matcha, and Hoshino Tea's Mokuren latte grade and Yamabuki versatile premium in 100 g bags. It also sells a 100-prong matcha whisk and houjicha powder.",
+    "links": [
+      {
+        "label": "Tea Master Matcha website",
+        "url": "https://teamastermatcha.com/"
+      },
+      {
+        "label": "All products",
+        "url": "https://teamastermatcha.com/collections/all"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Seiju, Hoshino Seichaen's highest-tier matcha, 40 g",
+        "price": "$90.00",
+        "note": "Made in Hoshino Village, Yame, Fukuoka.",
+        "url": "https://teamastermatcha.com/products/seiju-ceremonial-matcha"
+      },
+      {
+        "name": "Seiho matcha, 40 g",
+        "price": "$68.00",
+        "note": "For koicha and usucha.",
+        "url": "https://teamastermatcha.com/products/seihou-ceremonial-matcha"
+      },
+      {
+        "name": "Hoshi no Tsuyu matcha, 40 g",
+        "price": "$50.00",
+        "note": "",
+        "url": "https://teamastermatcha.com/products/premium-grade-matcha-hoshi-no-tsuyu"
+      },
+      {
+        "name": "Yame no Hana matcha, 40 g",
+        "price": "$40.00",
+        "note": "",
+        "url": "https://teamastermatcha.com/products/hana-premium-matcha"
+      },
+      {
+        "name": "Organic premium matcha, 40 g",
+        "price": "$33.60",
+        "note": "Hoshino Seichaen.",
+        "url": "https://teamastermatcha.com/products/organic-premium-matcha"
+      },
+      {
+        "name": "Mokuren latte-grade matcha, 100 g",
+        "price": "$57.00",
+        "note": "Hoshino Tea.",
+        "url": "https://teamastermatcha.com/products/deluxe-culinary-matcha-powder"
+      },
+      {
+        "name": "Yamabuki versatile premium matcha, 100 g",
+        "price": "$46.00",
+        "note": "Hoshino Tea.",
+        "url": "https://teamastermatcha.com/products/culinary-matcha-powder"
+      },
+      {
+        "name": "Matcha whisk, 100 prongs",
+        "price": "$22.50",
+        "note": "",
+        "url": "https://teamastermatcha.com/products/matcha-whisk-100-prongs"
+      }
+    ],
+    "sources": [
+      {
+        "label": "teamastermatcha.com/collections/all",
+        "url": "https://teamastermatcha.com/collections/all"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "luna-matcha-sawtelle": {
+    "about": "Luna Matcha is a matcha counter inside LUNE NOIR in Sawtelle Japantown, Los Angeles, selling its own organic matcha from Kagoshima, teas from Marukyu Koyamaen and Hoshino Seichaen, and handcrafted Takayama bamboo whisks.",
+    "matcha": "Luna Matcha sells its own organic matcha and hojicha from Kagoshima, Japan, including an Aroma Rich organic roasted hojicha powder, alongside Marukyu Koyamaen and Hoshino Seichaen teas, bamboo whisks and Japanese tableware.",
+    "hours": [
+      "Monday and Tuesday: 1pm to 6pm",
+      "Wednesday and Thursday: 1pm to 7pm",
+      "Friday: 1pm to 8pm",
+      "Saturday: 12pm to 7pm",
+      "Sunday: 11am to 7pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Address",
+        "2003 Sawtelle Blvd, Los Angeles, CA 90025 (inside LUNE NOIR)"
+      ],
+      [
+        "Shipping",
+        "Says retail orders of $50 or more ship free within the contiguous US."
+      ]
+    ],
+    "links": [
+      {
+        "label": "Luna Matcha website",
+        "url": "https://lunamatcha.com/"
+      },
+      {
+        "label": "Contact and store hours",
+        "url": "https://lunamatcha.com/pages/contact"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Aroma Rich organic hojicha powder, 30 g tin",
+        "price": "$29.00",
+        "note": "A 100 g bag is $65.00.",
+        "url": "https://lunamatcha.com/products/hojicha-aroma-rich"
+      },
+      {
+        "name": "Bamboo matcha whisk, 100 prongs",
+        "price": "$19.99",
+        "note": "",
+        "url": "https://lunamatcha.com/products/lunacharm-matcha-whisk-moon"
+      }
+    ],
+    "sources": [
+      {
+        "label": "lunamatcha.com/pages/contact",
+        "url": "https://lunamatcha.com/pages/contact"
+      }
+    ],
+    "checked": "2026-12-15"
   }
 }
