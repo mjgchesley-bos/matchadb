@@ -10788,5 +10788,70 @@
       "shipping": "Not stated on the pages read",
       "pricing": "Wholesale pricing on request"
     }
+  },
+  {
+    "slug": "perfectted",
+    "name": "PerfectTed",
+    "website": "https://www.perfectted.com",
+    "url": "https://www.perfectted.com/pages/work-with-us",
+    "brands": [],
+    "tags": [
+      "cafe",
+      "bulk",
+      "private-label",
+      "ingredient"
+    ],
+    "how": [
+      "form"
+    ],
+    "serves": [
+      "intl"
+    ],
+    "summary": "Says it is a London-founded matcha brand that supplies wholesale quantities to cafés, workplaces and sports venues, bulk matcha to food and drink manufacturers, and support for private-label products.",
+    "facts": [
+      "Wholesale quantities for cafés, offices, sports venues and similar",
+      "Supplies ceremonial and other grades, including culinary, as a bulk ingredient for product development",
+      "Has a team that supports private-label product development",
+      "Says it can help choose the matcha grade, quantity and format for a business",
+      "Offers team training on preparing and serving matcha",
+      "Contact through a form; no prices or minimums are published"
+    ],
+    "hq": "London, United Kingdom",
+    "links": [
+      {
+        "label": "Partner with us",
+        "url": "https://www.perfectted.com/pages/work-with-us"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Partner with us",
+        "url": "https://www.perfectted.com/pages/work-with-us"
+      },
+      {
+        "label": "About us",
+        "url": "https://www.perfectted.com/pages/new-about-us"
+      }
+    ],
+    "verified": "2026-12-15",
+    "profile": {
+      "origins": [
+        "Japan"
+      ],
+      "products": [
+        "Ceremonial grade matcha",
+        "Culinary and other grades as bulk ingredient",
+        "Matcha lattes and energy drinks"
+      ],
+      "organic": "Not stated on the pages read",
+      "minimumOrder": "Not published; quoted to fit the buyer's volume",
+      "samples": "Not stated on the pages read",
+      "documentation": "Not stated on the pages read",
+      "certifications": [],
+      "customers": "Cafés, offices, sports venues and food and drink manufacturers",
+      "privateLabel": "Supports private-label product development",
+      "shipping": "Not stated on the pages read",
+      "pricing": "Not published; ask through the form"
+    }
   }
 ]
