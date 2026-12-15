@@ -10209,5 +10209,166 @@
         "url": "https://zjmatcha.com/private-label-matcha/"
       }
     ]
+  },
+  {
+    "slug": "matcha-from-farm",
+    "name": "Matcha From Farm (Kaneju-Farm)",
+    "website": "https://www.matchafromfarm.com",
+    "url": "https://www.matchafromfarm.com/pages/wholesale",
+    "brands": [],
+    "tags": [
+      "bulk",
+      "cafe",
+      "retail",
+      "private-label"
+    ],
+    "how": [
+      "form",
+      "email"
+    ],
+    "serves": [
+      "intl"
+    ],
+    "summary": "Says it is the wholesale brand of Kaneju-Farm, a tea farm in Makinohara, Shizuoka founded in 1888, supplying single-origin Japanese matcha to cafés, retailers and private-label partners.",
+    "facts": [
+      "Wholesale from 10 kg; private label and OEM from 20 kg",
+      "Dedicated farm plots can be allocated to partners for the 2027 first-harvest season",
+      "Grown and processed at Kaneju-Farm in Makinohara, Shizuoka, with fellow Shizuoka growers",
+      "Says it sells single-origin, unblended matcha from J-GAP-certified farms and produces matcha every month",
+      "Single-cultivar bulk matcha listed on the site, including Kirari and Saemidori, plus hōjicha",
+      "Says it ships primarily from Japan, with fulfilment hubs in Malaysia and the UK; shipping listed as free",
+      "Wholesale prices are not on the wholesale page; contact them through the form or WhatsApp"
+    ],
+    "hq": "Makinohara, Shizuoka, Japan",
+    "links": [
+      {
+        "label": "Wholesale page",
+        "url": "https://www.matchafromfarm.com/pages/wholesale"
+      },
+      {
+        "label": "Contact",
+        "url": "https://www.matchafromfarm.com/pages/contact"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://www.matchafromfarm.com/pages/wholesale"
+      },
+      {
+        "label": "About us",
+        "url": "https://www.matchafromfarm.com/pages/about-us"
+      },
+      {
+        "label": "Company",
+        "url": "https://www.matchafromfarm.com/pages/company"
+      },
+      {
+        "label": "Shipping policy",
+        "url": "https://www.matchafromfarm.com/policies/shipping-policy"
+      }
+    ],
+    "verified": "2026-12-15",
+    "profile": {
+      "origins": [
+        "Japan (Makinohara, Shizuoka)"
+      ],
+      "products": [
+        "Single-cultivar bulk matcha (Kirari, Saemidori)",
+        "Bulk hōjicha",
+        "Private label and OEM matcha"
+      ],
+      "organic": "Says it works only with organic matcha; no certificate is shown on the pages read",
+      "minimumOrder": "10 kg wholesale; 20 kg private label or OEM",
+      "samples": "Not described on the wholesale page; ask through the contact form",
+      "documentation": "Not described on the pages read",
+      "certifications": [
+        "Says its farms are J-GAP certified (no certificate shown)"
+      ],
+      "customers": "Cafés, retailers and private-label partners",
+      "privateLabel": "Private label and OEM from 20 kg, with flexible packaging and labelling, according to the site",
+      "shipping": "Ships mainly from Japan; fulfilment hubs in Malaysia and the UK; shipping shown as free",
+      "pricing": "Not listed on the wholesale page; quoted on request"
+    }
+  },
+  {
+    "slug": "runming-tea",
+    "name": "Runming Tea",
+    "website": "https://runmingtea.com",
+    "url": "https://runmingtea.com/matcha/",
+    "brands": [],
+    "tags": [
+      "bulk",
+      "private-label",
+      "ingredient"
+    ],
+    "how": [
+      "form",
+      "email"
+    ],
+    "serves": [
+      "intl"
+    ],
+    "summary": "Says it supplies OEM and ODM teas from Guangzhou, China, including a list of organic-certified matcha grades from Zhejiang with a 10 kg minimum.",
+    "facts": [
+      "Matcha list shows item codes TP-001 to TP-023, most labelled organic-certified and grown in Zhejiang, China",
+      "Minimum order shown for each matcha: 10 kg",
+      "Also lists tea powders, tea bags, bubble tea ingredients and teaware",
+      "Offers OEM and ODM, including OEM matcha-to-go and matcha package options in downloadable catalogs",
+      "Says it handles EU and USDA organic-certified teas",
+      "Each product page invites buyers to request a specification and sample; prices are not published"
+    ],
+    "hq": "Guangzhou, China",
+    "links": [
+      {
+        "label": "Matcha list",
+        "url": "https://runmingtea.com/matcha/"
+      },
+      {
+        "label": "OEM catalogs",
+        "url": "https://runmingtea.com/catalog-oem/"
+      },
+      {
+        "label": "Contact",
+        "url": "https://runmingtea.com/contact-us/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Matcha list",
+        "url": "https://runmingtea.com/matcha/"
+      },
+      {
+        "label": "TP-023 product page",
+        "url": "https://runmingtea.com/matcha-list/nonpareil-green-matcha-tea/"
+      },
+      {
+        "label": "OEM catalogs",
+        "url": "https://runmingtea.com/catalog-oem/"
+      }
+    ],
+    "verified": "2026-12-15",
+    "profile": {
+      "origins": [
+        "China (Zhejiang)"
+      ],
+      "products": [
+        "Organic-certified matcha, ceremonial and standard grades",
+        "Stone-ground matcha",
+        "Flavoured and stevia matcha powders",
+        "Other tea powders and OEM tea products"
+      ],
+      "organic": "Labels most matcha as organic-certified (EU and USDA named on the site); no certificates shown",
+      "minimumOrder": "10 kg per matcha item",
+      "samples": "Buyers can request a specification and sample on each product page",
+      "documentation": "Says valid documentation for certification wording can be requested; none shown",
+      "certifications": [
+        "Lists EU and USDA organic (no certificates shown)"
+      ],
+      "customers": "Shops, cafés and brands needing OEM or ODM tea",
+      "privateLabel": "OEM and ODM with package options in downloadable catalogs",
+      "shipping": "Not described on the pages read",
+      "pricing": "Not published; request through the contact form"
+    }
   }
 ]
