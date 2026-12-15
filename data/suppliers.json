@@ -10853,5 +10853,134 @@
       "shipping": "Not stated on the pages read",
       "pricing": "Not published; ask through the form"
     }
+  },
+  {
+    "slug": "karu",
+    "name": "KĀRU Matcha",
+    "website": "https://matcha-karu.com",
+    "url": "https://matcha-karu.com/en/pages/matcha-b2b-matcha-for-cafes-restaurants-and-resale",
+    "brands": [],
+    "tags": [
+      "cafe",
+      "retail",
+      "bulk"
+    ],
+    "how": [
+      "portal",
+      "form"
+    ],
+    "serves": [
+      "eu"
+    ],
+    "summary": "Says it supplies organic Japanese matcha to cafés, restaurants and retailers in 500 g food service bags, with no minimum order and a B2B account for net and tiered prices.",
+    "facts": [
+      "500 g food service bags with no minimum order, according to the page",
+      "Its food service bestseller, Yottsu, comes from Nishio",
+      "Says it has served more than 900 food service partners since 2017",
+      "Says it ships within 24 hours on business days",
+      "Lists EU organic certification (DE-ÖKO-006) and lab testing for contaminants and radioactivity on every batch",
+      "Offers a free starter pack once a B2B account is approved, plus a team preparation video guide and recipe cards",
+      "Net and tiered prices are visible only after the B2B account is approved"
+    ],
+    "links": [
+      {
+        "label": "Matcha for cafés and retailers",
+        "url": "https://matcha-karu.com/en/pages/matcha-b2b-matcha-for-cafes-restaurants-and-resale"
+      }
+    ],
+    "sources": [
+      {
+        "label": "B2B matcha for cafés, restaurants and resale",
+        "url": "https://matcha-karu.com/en/pages/matcha-b2b-matcha-for-cafes-restaurants-and-resale"
+      }
+    ],
+    "verified": "2026-12-15",
+    "profile": {
+      "origins": [
+        "Japan (Nishio)"
+      ],
+      "products": [
+        "Organic matcha in five grades",
+        "Hojicha",
+        "Food service accessories"
+      ],
+      "organic": "Says it is EU organic certified (DE-ÖKO-006); no certificate shown",
+      "minimumOrder": "None for 500 g food service bags, according to the page",
+      "samples": "Sample pack of all five grades (€99 retail); free starter pack for approved B2B accounts",
+      "documentation": "Says every batch is lab-tested; reports not shown",
+      "certifications": [
+        "EU organic (DE-ÖKO-006), as stated; no certificate shown"
+      ],
+      "customers": "Cafés, restaurants and retailers",
+      "privateLabel": "Not stated on the page read",
+      "shipping": "Says it ships within 24 hours on business days",
+      "pricing": "Net and tiered prices after B2B approval"
+    }
+  },
+  {
+    "slug": "matcha-magic",
+    "name": "Matcha Magic",
+    "website": "https://www.matcha-magic.de",
+    "url": "https://www.matcha-magic.de/pages/b2b-matcha-grosshandel-fuer-cafes-gastronomie-und-wiederverkauf",
+    "brands": [],
+    "tags": [
+      "cafe",
+      "retail",
+      "bulk",
+      "private-label"
+    ],
+    "how": [
+      "portal",
+      "form"
+    ],
+    "serves": [
+      "eu"
+    ],
+    "summary": "Says it has sold organic Japanese matcha for over 15 years and offers a B2B shop for cafés, restaurants and resale, with bulk, own-brand, private-label and white-label options.",
+    "facts": [
+      "B2B page is titled as a matcha wholesale for cafés, gastronomy and resale (in German)",
+      "Says it offers bulk, own-brand, private-label and white-label solutions",
+      "Says its matcha is 100% organic from Japan, and it has been an organic matcha specialist for over 15 years",
+      "Private-label service covers design, packaging and branding",
+      "Business customers register for a B2B account and shop; a catalog can be downloaded",
+      "Site is in German and English"
+    ],
+    "hq": "Bayreuth, Germany",
+    "links": [
+      {
+        "label": "B2B matcha wholesale (German)",
+        "url": "https://www.matcha-magic.de/pages/b2b-matcha-grosshandel-fuer-cafes-gastronomie-und-wiederverkauf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "B2B matcha wholesale",
+        "url": "https://www.matcha-magic.de/pages/b2b-matcha-grosshandel-fuer-cafes-gastronomie-und-wiederverkauf"
+      },
+      {
+        "label": "Home",
+        "url": "https://www.matcha-magic.de/"
+      }
+    ],
+    "verified": "2026-12-15",
+    "profile": {
+      "origins": [
+        "Japan"
+      ],
+      "products": [
+        "Organic matcha in several grades",
+        "Hojicha powder",
+        "Matcha latte powder"
+      ],
+      "organic": "Says its matcha is 100% organic; no certificate shown on the page read",
+      "minimumOrder": "Not stated on the pages read",
+      "samples": "Not stated on the pages read",
+      "documentation": "Catalog download offered",
+      "certifications": [],
+      "customers": "Cafés, restaurants, retailers and brands wanting their own label",
+      "privateLabel": "Own brand, private label and white label; design, packaging and branding support",
+      "shipping": "Not stated on the pages read",
+      "pricing": "Visible after B2B registration"
+    }
   }
 ]
