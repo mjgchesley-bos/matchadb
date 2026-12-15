@@ -1073,9 +1073,10 @@
   },
   "fsq660f5c5": {
    "set": {
-    "url": "https://www.maccha-do.com/"
+    "url": "https://www.maccha-do.com/",
+    "address": "東山区清水3丁目323-4"
    },
-   "why": "website found by name-only web check",
+   "why": "website found by name-only web check Japan permit register check: Japan health ministry permits, blank address filled: same name or phone within 60 m.",
    "at": "2026-11-12"
   },
   "fsq5da97d9": {
@@ -1321,9 +1322,10 @@
   },
   "fsq6725a85": {
    "set": {
-    "url": "https://www.midori-arima.jp/oyaoma"
+    "url": "https://www.midori-arima.jp/oyaoma",
+    "address": "北区有馬町1021-1"
    },
-   "why": "website found by name-only web check",
+   "why": "website found by name-only web check Japan permit register check: Japan health ministry permits, blank address filled: same name or phone within 60 m.",
    "at": "2026-11-12"
   },
   "fsq5c3870a": {
@@ -7446,6 +7448,160 @@
     "address": "99 rue du Chateau d'Eau"
    },
    "why": "Conflicting address, newest wins: French company register, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "b5eae9b54e": {
+   "set": {
+    "address": "玉川二丁目22番12号"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, dated 2026-10-31, ours 2026-10-15.",
+   "at": "2026-12-14"
+  },
+  "005c0b2100": {
+   "set": {
+    "address": "美星町西水砂45-1"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "063a215506": {
+   "set": {
+    "address": "宮子町3409-6"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "fsq6976ede": {
+   "set": {
+    "address": "吉田975-7"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "426adf39a6": {
+   "set": {
+    "address": "大聖寺地方町1-10-13"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "c2287c0110": {
+   "set": {
+    "address": "小倉北区中井五丁目19-10"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "84d3bc0673": {
+   "set": {
+    "address": "住之江区粉浜3-17-14"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, dated 2026-10-31, ours 2026-10-15.",
+   "at": "2026-12-14"
+  },
+  "d202351c8d": {
+   "set": {
+    "address": "宇治蓮華5-6"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "de536c34a6": {
+   "set": {
+    "address": "元町1-16-1"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "ac8dbabd4c": {
+   "set": {
+    "address": "有田郡有田川町清水337-1"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, dated 2026-10-31, ours 2026-10-15.",
+   "at": "2026-12-14"
+  },
+  "7d3176c967": {
+   "set": {
+    "address": "西平井1-31-1"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, dated 2026-10-31, ours 2026-10-15.",
+   "at": "2026-12-14"
+  },
+  "fsq6a61f57": {
+   "set": {
+    "address": "田原本町3-23"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "5eb62d05aa": {
+   "set": {
+    "address": "浜町1-6-5-120"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, the café's own site shows it today.",
+   "at": "2026-12-14"
+  },
+  "35410b31b1": {
+   "set": {
+    "address": "城北町2丁目12-1"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, dated 2026-10-31, ours 2026-10-15.",
+   "at": "2026-12-14"
+  },
+  "95d2f5f8a9": {
+   "set": {
+    "address": "稗田西町9-19"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, blank address filled: same name or phone within 60 m.",
+   "at": "2026-12-14"
+  },
+  "8b43e4300e": {
+   "set": {
+    "address": "広野3-2-7"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, blank address filled: same name or phone within 60 m.",
+   "at": "2026-12-14"
+  },
+  "8b94f1596e": {
+   "set": {
+    "address": "中央区星久喜町1001番地5"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, blank address filled: same name or phone within 60 m.",
+   "at": "2026-12-14"
+  },
+  "b01ea07494": {
+   "set": {
+    "address": "亀の甲1丁目3番1号"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, blank address filled: same name or phone within 60 m.",
+   "at": "2026-12-14"
+  },
+  "01f406131b": {
+   "set": {
+    "address": "西区南幸1-5-1"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, blank address filled: same name or phone within 60 m.",
+   "at": "2026-12-14"
+  },
+  "6962e61093": {
+   "set": {
+    "address": "飯森山三丁目17-95"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, blank address filled: same name or phone within 60 m.",
+   "at": "2026-12-14"
+  },
+  "683f1542da": {
+   "set": {
+    "address": "駅南4-4-408-2"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, blank address filled: same name or phone within 60 m.",
+   "at": "2026-12-14"
+  },
+  "d8b60045f7": {
+   "set": {
+    "address": "上町3丁目6-6"
+   },
+   "why": "Japan permit register check: Japan health ministry permits, blank address filled: same name or phone within 60 m.",
    "at": "2026-12-14"
   }
  }
