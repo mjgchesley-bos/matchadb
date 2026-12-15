@@ -61340,12 +61340,9 @@
 "q": "老舗の会」出店のお知らせ 2026年10月28日 仙台三越「第58回 三越の京都銘品会 大京都展」出店のお知らせ 2026年10月16日 「抹茶わらび餅」がはじまります 2026年10月11日 日本橋三越本店「第77回 京名物 洛趣展」出店のお知らせ 2026年9月28日 【カフェ店名変更のお知らせ】 お知らせ一覧 ち"
 },
 "75a82a02de": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://iwaikiyomi.exblog.jp/i11/",
-"q": "】 2012年07月28日 >>テイクアウトメニューはこちら。 >>季節... 【憩和井のテイクアウトメニュー】京の抹茶ソフトクリーム 2012年07月28日 >>定番メニューはこちら。 >>季節限定... 【憩和井の夏季限定メニュー】 飴屋の氷。 2012年07月28日"
+"d": "REMOVE",
+"r": "closed: the cafe's own website says so (Kiyomizu Gojo shop, September 2019)",
+"at": "2026-12-14"
 },
 "f96954ed2a": {
 "d": "KEEP",
@@ -64007,12 +64004,9 @@
 "q": "春夏- 【抹茶】 愛知県西尾産の抹茶を練り込み しっとりと焼き上げました。 仕上げに乗せた抹茶クランブルの サクッとした食感をアクセントに 抹茶の奥深い味わいが広がるパウンドケーキです。 特"
 },
 "fsq5d5e3bf": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://rinrinan.com/menu/",
-"q": "されるライチ！！RinRin庵のかき氷にライチが登場！ 1,310円 (税込) 抹茶 (ふわふわ系) 京都産宇治抹茶を使用。 ほんの少しだけ抹茶の苦みを感じる大人の味に仕上げました。 1,290円 (税込) コーヒー (ふわふわ系) ホイップクリームと一緒に食"
+"d": "REMOVE",
+"r": "closed: the cafe's own website says so (5 Oct 2025)",
+"at": "2026-12-14"
 },
 "5ceb260712": {
 "d": "KEEP",
@@ -65286,12 +65280,9 @@
 "at": "2026-11-30"
 },
 "d819113294": {
-"d": "KEEP",
-"r": "owner decision 2026-11-19: shown as 'Matcha sweets' (matcha only as a dessert/food); was: owner rule 2026-11-18: matcha only as a dessert, ice cream or baked item; no matcha drink on its own site",
-"at": "2026-11-19",
-"rule": "R6",
-"ev": "https://pinberry.exblog.jp/i8/",
-"q": "4年08月28日 マンゴーとちょっぴりチーズの入ったヨーグルトムースです。テリーヌっぽく盛り... 本日のスイーツ 2013年09月04日 抹茶のムースを作りました。 ビスキュイ生地と黒豆をサンドして濃厚なお味に... もなかソフト 2013年04月25日 新しいスイーツが出来ました。 パリパリのモナカの皮に、つぶあん"
+"d": "REMOVE",
+"r": "closed: the cafe's own website says so (2024)",
+"at": "2026-12-14"
 },
 "558ab481f2": {
 "d": "KEEP",
@@ -83730,6 +83721,81 @@
 "fsq5e5536e": {
 "d": "REMOVE",
 "r": "duplicate: same venue as Junebug Cafe Six Corners",
+"at": "2026-12-14"
+},
+"6bd03c164f": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says so (23 Nov 2026)",
+"at": "2026-12-14"
+},
+"1827d10682": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says so (cafe ended 30 Dec 2024)",
+"at": "2026-12-14"
+},
+"c356949f02": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says so (2013)",
+"at": "2026-12-14"
+},
+"fsq572d787": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says so (2021)",
+"at": "2026-12-14"
+},
+"b0598d1b00": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says so (end of 2024)",
+"at": "2026-12-14"
+},
+"31ccea0a40": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says so (January 2022)",
+"at": "2026-12-14"
+},
+"5034de4a60": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says so (Motomachi shop, 15 Mar 2025)",
+"at": "2026-12-14"
+},
+"9297bdc28b": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says so (23 Sep 2026)",
+"at": "2026-12-14"
+},
+"e925bdfcf8": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says so (23 Feb 2026)",
+"at": "2026-12-14"
+},
+"a586e8f6f0": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says so (30 Nov 2026)",
+"at": "2026-12-14"
+},
+"fsq5316a6d": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says so (31 May 2020)",
+"at": "2026-12-14"
+},
+"be716ea02a": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says so (31 May 2026)",
+"at": "2026-12-14"
+},
+"f2cadcb3bb": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says so (left Kyoto; new shop not open)",
+"at": "2026-12-14"
+},
+"527cdaf5df": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says so (August 2020)",
+"at": "2026-12-14"
+},
+"77fc2c8662": {
+"d": "REMOVE",
+"r": "closed: the cafe's own website says so (Kita-Shinoda branch)",
 "at": "2026-12-14"
 }
 }

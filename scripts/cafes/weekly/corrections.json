@@ -910,10 +910,11 @@
   },
   "fsq69a512d": {
    "set": {
-    "url": "https://zenpunk-matcha.com/"
+    "url": "https://zenpunk-matcha.com/",
+    "phone": "+81358015937"
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
   },
   "fsq6aaf70b": {
    "set": {
@@ -975,10 +976,11 @@
   "fsq692c400": {
    "set": {
     "url": "https://maccha-house.com/cr1489/",
-    "address": "浅草1丁目30-6 橋本ビル 1F"
+    "address": "浅草1丁目30-6 橋本ビル 1F",
+    "phone": "+81358308317"
    },
-   "why": "MACCHA HOUSE's own shop list, read 2026-12-01",
-   "at": "2026-12-01"
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
   },
   "fsq6965a42": {
    "set": {
@@ -996,10 +998,11 @@
   },
   "fsq6904256": {
    "set": {
-    "url": "https://matchamakingjapan.com/tokyo"
+    "url": "https://matchamakingjapan.com/tokyo",
+    "phone": "+815017944675"
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
   },
   "fsq6610913": {
    "set": {
@@ -1088,10 +1091,11 @@
   },
   "4de2acb165": {
    "set": {
-    "url": "https://uji-tatsumiya.co.jp/"
+    "url": "https://uji-tatsumiya.co.jp/",
+    "phone": "+81774213131"
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
   },
   "fsq5d2351e": {
    "set": {
@@ -1214,10 +1218,11 @@
   },
   "fsq60fcd45": {
    "set": {
-    "url": "https://mabushiya.wixsite.com/mabushiya"
+    "url": "https://mabushiya.wixsite.com/mabushiya",
+    "phone": "+81569847121"
    },
-   "why": "website found by name-only web check",
-   "at": "2026-11-12"
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
   },
   "fsq68980d6": {
    "set": {
@@ -1323,10 +1328,11 @@
   "fsq6725a85": {
    "set": {
     "url": "https://www.midori-arima.jp/oyaoma",
-    "address": "北区有馬町1021-1"
+    "address": "北区有馬町1021-1",
+    "phone": "+81789075205"
    },
-   "why": "website found by name-only web check Japan permit register check: Japan health ministry permits, blank address filled: same name or phone within 60 m.",
-   "at": "2026-11-12"
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
   },
   "fsq5c3870a": {
    "set": {
@@ -7623,6 +7629,622 @@
     "lng": 2.34633
    },
    "why": "moved: own description and specialtycoffee.paris give the new address (French address base geocode)",
+   "at": "2026-12-14"
+  },
+  "49a81e9213": {
+   "set": {
+    "address": "桜区町谷1-20-17",
+    "zip": "",
+    "lat": 35.8605,
+    "lng": 139.62155,
+    "phone": "+81487114010"
+   },
+   "why": "moved: the cafe's own website gives the new address (GSI geocode)",
+   "at": "2026-12-14"
+  },
+  "fsq5546dcd": {
+   "set": {
+    "address": "大手町3-2 大手ビル1階",
+    "zip": "830-0034",
+    "lat": 33.31317,
+    "lng": 130.52385
+   },
+   "why": "moved: the cafe's own website gives the new address (GSI geocode)",
+   "at": "2026-12-14"
+  },
+  "a4868ea14c": {
+   "set": {
+    "address": "中央区渡辺通1-1-1 サンセルコ地下1階",
+    "zip": "810-0004",
+    "lat": 33.58311,
+    "lng": 130.40657
+   },
+   "why": "moved: the cafe's own website gives the new address (GSI geocode)",
+   "at": "2026-12-14"
+  },
+  "3c7dabb012": {
+   "set": {
+    "address": "紫原3丁目39-11",
+    "zip": "890-0082",
+    "lat": 31.55564,
+    "lng": 130.53471,
+    "phone": "+81992508080"
+   },
+   "why": "moved: the cafe's own website gives the new address (GSI geocode)",
+   "at": "2026-12-14"
+  },
+  "bb4baf795c": {
+   "set": {
+    "address": "中区上八丁堀7-9 本山ビル1F",
+    "zip": "730-0012",
+    "lat": 34.39847,
+    "lng": 132.46376
+   },
+   "why": "moved: the cafe's own website gives the new address (GSI geocode)",
+   "at": "2026-12-14"
+  },
+  "a1ba62bf3b": {
+   "set": {
+    "address": "門司区栄町6-8",
+    "zip": "801-0863",
+    "lat": 33.94519,
+    "lng": 130.96558,
+    "url": "https://cruisecafecanal.jp/"
+   },
+   "why": "moved: the cafe's own website gives the new address (GSI geocode)",
+   "at": "2026-12-14"
+  },
+  "fsq6ac307f": {
+   "set": {
+    "phone": "+81757416318"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "ab12c3d43c": {
+   "set": {
+    "phone": "+81246252217"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "cc67ac2078": {
+   "set": {
+    "phone": "+81586527109"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "db80598f42": {
+   "set": {
+    "phone": "+81165824000"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "b467672fff": {
+   "set": {
+    "phone": "+81334875022"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "c588981839": {
+   "set": {
+    "phone": "+81333521111"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "95eed891ea": {
+   "set": {
+    "phone": "+817064230191"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq6ac0646": {
+   "set": {
+    "phone": "+81668681126"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "1dc3f2bf42": {
+   "set": {
+    "phone": "+81752751948"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq680cb2b": {
+   "set": {
+    "phone": "+81753512093"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq66c573b": {
+   "set": {
+    "phone": "+81756065565"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "a80ff844c8": {
+   "set": {
+    "phone": "+81755325630"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "322ccbfba8": {
+   "set": {
+    "phone": "+81357860705"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq54f40e9": {
+   "set": {
+    "phone": "+81754931923"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq5a06af3": {
+   "set": {
+    "phone": "+81223410314"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "0b91b2317b": {
+   "set": {
+    "phone": "+81762862807"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "f8edcaab19": {
+   "set": {
+    "phone": "+81480470509"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq618a38a": {
+   "set": {
+    "phone": "+81935128311"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "4a993e7d88": {
+   "set": {
+    "phone": "+81362063615"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq5d7c689": {
+   "set": {
+    "phone": "+81522659418"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq647bf51": {
+   "set": {
+    "phone": "+81523073738"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "9d90901a89": {
+   "set": {
+    "phone": "+81955742454"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq6a8a60c": {
+   "set": {
+    "phone": "+815035952302"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq69f1a06": {
+   "set": {
+    "phone": "+818060798950"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "a82f7f3d29": {
+   "set": {
+    "phone": "+81462265577"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq67fb227": {
+   "set": {
+    "phone": "+815054486581"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq680887b": {
+   "set": {
+    "phone": "+818090576285"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fb75907562": {
+   "set": {
+    "phone": "+81663660858"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "dbac02a46f": {
+   "set": {
+    "phone": "+819070993130"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "111eef1bdd": {
+   "set": {
+    "phone": "+81958491000"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "93af3c41db": {
+   "set": {
+    "phone": "+81788827714"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "89cc336e82": {
+   "set": {
+    "phone": "+81774341125"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq5f389aa": {
+   "set": {
+    "phone": "+81286162733"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "cb2193b660": {
+   "set": {
+    "phone": "+81748336666"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "7d193828f9": {
+   "set": {
+    "phone": "+81297463387"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq57e7199": {
+   "set": {
+    "phone": "+81772270018"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "9d31fa1559": {
+   "set": {
+    "phone": "+81474015771"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq63df179": {
+   "set": {
+    "phone": "+81855220533"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq6caea58": {
+   "set": {
+    "phone": "+819046845239"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "f675f92a01": {
+   "set": {
+    "phone": "+815018085502"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "9601860e38": {
+   "set": {
+    "phone": "+81761486701"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "50cb190e3e": {
+   "set": {
+    "phone": "+81359372854"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "beeb933af7": {
+   "set": {
+    "phone": "+81237282036"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "6ed1feb376": {
+   "set": {
+    "phone": "+815031887940"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "ec354921d9": {
+   "set": {
+    "phone": "+815018099807"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "a7f794fa44": {
+   "set": {
+    "phone": "+81582147295"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "1d2c12bb4c": {
+   "set": {
+    "phone": "+81932364419"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "4d1d1e4b0a": {
+   "set": {
+    "phone": "+818054859241"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "4f3858e22f": {
+   "set": {
+    "phone": "+81423348208"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq65ac9ec": {
+   "set": {
+    "phone": "+81749202890"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq66addd2": {
+   "set": {
+    "phone": "+81989678175"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq5a4610c": {
+   "set": {
+    "phone": "+81253694245"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "22fc1fc723": {
+   "set": {
+    "phone": "+81112066330"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq6967a2d": {
+   "set": {
+    "phone": "+819094303122"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq66e0d2d": {
+   "set": {
+    "phone": "+81899470278"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "548e22c460": {
+   "set": {
+    "phone": "+81454538723"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "cdec15ba56": {
+   "set": {
+    "phone": "+81425199117"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "54afee2c23": {
+   "set": {
+    "phone": "+81727375916"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "f0f7e49977": {
+   "set": {
+    "phone": "+819017860288"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "b9529c1f78": {
+   "set": {
+    "phone": "+81956852127"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "589e28793c": {
+   "set": {
+    "phone": "+817093278075"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq6272363": {
+   "set": {
+    "phone": "+81568544717"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "a20995511f": {
+   "set": {
+    "phone": "+81576961700"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "74a333d0a0": {
+   "set": {
+    "phone": "+817085383293"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq69d9b91": {
+   "set": {
+    "phone": "+81587508301"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "f4cb393cee": {
+   "set": {
+    "phone": "+81460838692"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "0cdea88965": {
+   "set": {
+    "phone": "+81460838397"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq626f751": {
+   "set": {
+    "phone": "+819081534339"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq572d887": {
+   "set": {
+    "phone": "+819099835409"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "0b47197c1e": {
+   "set": {
+    "phone": "+81266796220"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "0ac448783a": {
+   "set": {
+    "phone": "+819092329455"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "e5a93085b6": {
+   "set": {
+    "phone": "+818048982654"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "ab4c88c067": {
+   "set": {
+    "phone": "+817017796416"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "266b959890": {
+   "set": {
+    "phone": "+81565477370"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq57ad447": {
+   "set": {
+    "phone": "+81267411122"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq68bd2ca": {
+   "set": {
+    "phone": "+81429788844"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "90b17097d1": {
+   "set": {
+    "phone": "+81888833833"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "fsq6af40cc": {
+   "set": {
+    "phone": "+815031619613"
+   },
+   "why": "phone read on the cafe's own website",
+   "at": "2026-12-14"
+  },
+  "feed716b70": {
+   "set": {
+    "phone": "+81756068385"
+   },
+   "why": "phone read on the cafe's own website",
    "at": "2026-12-14"
   }
  }
