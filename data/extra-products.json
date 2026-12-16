@@ -15944,5 +15944,285 @@
    }
   ],
   "usd_native": false
+ },
+ {
+  "product_name": "Maki no Shiro",
+  "price_size_grams": 100,
+  "price_native": 3150,
+  "price_currency": "JPY",
+  "price_needs_review": 0,
+  "price_review_reason": null,
+  "fx_converted": 1,
+  "grade": null,
+  "cultivar": null,
+  "region": "Uji",
+  "organic_certified": 0,
+  "source_url": "https://www.yamamasa-koyamaen.co.jp/assets/pdf/product/catalog_ja.pdf",
+  "has_contradictions": 0,
+  "not_found": 0,
+  "disclosed_json": "{\"page_title\": \"Maki no Shiro\", \"price\": \"JPY 3150\", \"net_weight\": \"100 g\"}",
+  "page_notes": "Suggested retail price before Japanese consumption tax, from Yamamasa Koyamaen's own product catalog, read 2026-12-16.",
+  "price_link_only": 0,
+  "tasting_notes": null,
+  "flavor_tags": "[]",
+  "use_tags": "[]",
+  "l_theanine_mg_g": null,
+  "l_theanine_source": null,
+  "l_theanine_note": null,
+  "egcg_mg_g": null,
+  "egcg_source": null,
+  "egcg_note": null,
+  "brand": "Yamamasa Koyamaen",
+  "sizes": [
+   {
+    "size_grams": 100,
+    "price_native": 3150,
+    "price_currency": "JPY",
+    "all_amounts_json": "[3150]"
+   },
+   {
+    "size_grams": 150,
+    "price_native": 4950,
+    "price_currency": "JPY",
+    "all_amounts_json": "[4950]"
+   },
+   {
+    "size_grams": 300,
+    "price_native": 9500,
+    "price_currency": "JPY",
+    "all_amounts_json": "[9500]"
+   },
+   {
+    "size_grams": 500,
+    "price_native": 15300,
+    "price_currency": "JPY",
+    "all_amounts_json": "[15300]"
+   },
+   {
+    "size_grams": 1000,
+    "price_native": 30000,
+    "price_currency": "JPY",
+    "all_amounts_json": "[30000]"
+   }
+  ],
+  "usd_native": false
+ },
+ {
+  "product_name": "Processing Matcha Special A",
+  "price_size_grams": 100,
+  "price_native": 2500,
+  "price_currency": "JPY",
+  "price_needs_review": 0,
+  "price_review_reason": null,
+  "fx_converted": 1,
+  "grade": "Culinary",
+  "cultivar": null,
+  "region": "Uji",
+  "organic_certified": 0,
+  "source_url": "https://www.yamamasa-koyamaen.co.jp/assets/pdf/product/catalog_ja.pdf",
+  "has_contradictions": 0,
+  "not_found": 0,
+  "disclosed_json": "{\"page_title\": \"Processing Matcha Special A\", \"price\": \"JPY 2500\", \"net_weight\": \"100 g\"}",
+  "page_notes": "Suggested retail price before Japanese consumption tax, from Yamamasa Koyamaen's own product catalog, read 2026-12-16.",
+  "price_link_only": 0,
+  "tasting_notes": null,
+  "flavor_tags": "[]",
+  "use_tags": "[]",
+  "l_theanine_mg_g": null,
+  "l_theanine_source": null,
+  "l_theanine_note": null,
+  "egcg_mg_g": null,
+  "egcg_source": null,
+  "egcg_note": null,
+  "brand": "Yamamasa Koyamaen",
+  "sizes": [
+   {
+    "size_grams": 100,
+    "price_native": 2500,
+    "price_currency": "JPY",
+    "all_amounts_json": "[2500]"
+   },
+   {
+    "size_grams": 300,
+    "price_native": 7600,
+    "price_currency": "JPY",
+    "all_amounts_json": "[7600]"
+   },
+   {
+    "size_grams": 500,
+    "price_native": 11900,
+    "price_currency": "JPY",
+    "all_amounts_json": "[11900]"
+   },
+   {
+    "size_grams": 1000,
+    "price_native": 23300,
+    "price_currency": "JPY",
+    "all_amounts_json": "[23300]"
+   }
+  ],
+  "usd_native": false
+ },
+ {
+  "product_name": "Processing Matcha Special B",
+  "price_size_grams": 100,
+  "price_native": 1800,
+  "price_currency": "JPY",
+  "price_needs_review": 0,
+  "price_review_reason": null,
+  "fx_converted": 1,
+  "grade": "Culinary",
+  "cultivar": null,
+  "region": "Uji",
+  "organic_certified": 0,
+  "source_url": "https://www.yamamasa-koyamaen.co.jp/assets/pdf/product/catalog_ja.pdf",
+  "has_contradictions": 0,
+  "not_found": 0,
+  "disclosed_json": "{\"page_title\": \"Processing Matcha Special B\", \"price\": \"JPY 1800\", \"net_weight\": \"100 g\"}",
+  "page_notes": "Suggested retail price before Japanese consumption tax, from Yamamasa Koyamaen's own product catalog, read 2026-12-16.",
+  "price_link_only": 0,
+  "tasting_notes": null,
+  "flavor_tags": "[]",
+  "use_tags": "[]",
+  "l_theanine_mg_g": null,
+  "l_theanine_source": null,
+  "l_theanine_note": null,
+  "egcg_mg_g": null,
+  "egcg_source": null,
+  "egcg_note": null,
+  "brand": "Yamamasa Koyamaen",
+  "sizes": [
+   {
+    "size_grams": 100,
+    "price_native": 1800,
+    "price_currency": "JPY",
+    "all_amounts_json": "[1800]"
+   },
+   {
+    "size_grams": 300,
+    "price_native": 5500,
+    "price_currency": "JPY",
+    "all_amounts_json": "[5500]"
+   },
+   {
+    "size_grams": 500,
+    "price_native": 8600,
+    "price_currency": "JPY",
+    "all_amounts_json": "[8600]"
+   },
+   {
+    "size_grams": 1000,
+    "price_native": 16700,
+    "price_currency": "JPY",
+    "all_amounts_json": "[16700]"
+   }
+  ],
+  "usd_native": false
+ },
+ {
+  "product_name": "Processing Matcha No. 1",
+  "price_size_grams": 100,
+  "price_native": 1500,
+  "price_currency": "JPY",
+  "price_needs_review": 0,
+  "price_review_reason": null,
+  "fx_converted": 1,
+  "grade": "Culinary",
+  "cultivar": null,
+  "region": "Uji",
+  "organic_certified": 0,
+  "source_url": "https://www.yamamasa-koyamaen.co.jp/assets/pdf/product/catalog_ja.pdf",
+  "has_contradictions": 0,
+  "not_found": 0,
+  "disclosed_json": "{\"page_title\": \"Processing Matcha No. 1\", \"price\": \"JPY 1500\", \"net_weight\": \"100 g\"}",
+  "page_notes": "Suggested retail price before Japanese consumption tax, from Yamamasa Koyamaen's own product catalog, read 2026-12-16.",
+  "price_link_only": 0,
+  "tasting_notes": null,
+  "flavor_tags": "[]",
+  "use_tags": "[]",
+  "l_theanine_mg_g": null,
+  "l_theanine_source": null,
+  "l_theanine_note": null,
+  "egcg_mg_g": null,
+  "egcg_source": null,
+  "egcg_note": null,
+  "brand": "Yamamasa Koyamaen",
+  "sizes": [
+   {
+    "size_grams": 100,
+    "price_native": 1500,
+    "price_currency": "JPY",
+    "all_amounts_json": "[1500]"
+   },
+   {
+    "size_grams": 300,
+    "price_native": 4500,
+    "price_currency": "JPY",
+    "all_amounts_json": "[4500]"
+   },
+   {
+    "size_grams": 500,
+    "price_native": 6900,
+    "price_currency": "JPY",
+    "all_amounts_json": "[6900]"
+   },
+   {
+    "size_grams": 1000,
+    "price_native": 13300,
+    "price_currency": "JPY",
+    "all_amounts_json": "[13300]"
+   }
+  ],
+  "usd_native": false
+ },
+ {
+  "product_name": "Processing Matcha No. 2",
+  "price_size_grams": 300,
+  "price_native": 3600,
+  "price_currency": "JPY",
+  "price_needs_review": 0,
+  "price_review_reason": null,
+  "fx_converted": 1,
+  "grade": "Culinary",
+  "cultivar": null,
+  "region": "Uji",
+  "organic_certified": 0,
+  "source_url": "https://www.yamamasa-koyamaen.co.jp/assets/pdf/product/catalog_ja.pdf",
+  "has_contradictions": 0,
+  "not_found": 0,
+  "disclosed_json": "{\"page_title\": \"Processing Matcha No. 2\", \"price\": \"JPY 3600\", \"net_weight\": \"300 g\"}",
+  "page_notes": "Suggested retail price before Japanese consumption tax, from Yamamasa Koyamaen's own product catalog, read 2026-12-16.",
+  "price_link_only": 0,
+  "tasting_notes": null,
+  "flavor_tags": "[]",
+  "use_tags": "[]",
+  "l_theanine_mg_g": null,
+  "l_theanine_source": null,
+  "l_theanine_note": null,
+  "egcg_mg_g": null,
+  "egcg_source": null,
+  "egcg_note": null,
+  "brand": "Yamamasa Koyamaen",
+  "sizes": [
+   {
+    "size_grams": 300,
+    "price_native": 3600,
+    "price_currency": "JPY",
+    "all_amounts_json": "[3600]"
+   },
+   {
+    "size_grams": 500,
+    "price_native": 5300,
+    "price_currency": "JPY",
+    "all_amounts_json": "[5300]"
+   },
+   {
+    "size_grams": 1000,
+    "price_native": 10000,
+    "price_currency": "JPY",
+    "all_amounts_json": "[10000]"
+   }
+  ],
+  "usd_native": false
  }
 ]

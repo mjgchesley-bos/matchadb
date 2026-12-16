@@ -36,5 +36,39 @@ export function applyExtraProducts(db, fxRate, productIdRegistry, getBrandId, da
     }
     added++;
   }
+  applyPriceFills(db, fxRate, dataDir);
   return added;
+}
+
+// data/price-fills.json: official prices for products the research dataset lists without one.
+// Only fills a gap; a product that already has a price is left alone.
+export function applyPriceFills(db, fxRate, dataDir) {
+  const file = path.join(dataDir, "price-fills.json");
+  if (!fs.existsSync(file)) return 0;
+  let filled = 0;
+  for (const f of JSON.parse(fs.readFileSync(file, "utf-8"))) {
+    const found = db.exec(
+      "SELECT p.id FROM products p JOIN brands b ON b.id=p.brand_id WHERE b.name=? AND p.product_name=? AND p.price_native IS NULL",
+      [f.brand, f.product_name]
+    );
+    if (!found.length) continue;
+    const id = found[0].values[0][0];
+    db.run("DELETE FROM product_prices WHERE product_id=?", [id]);
+    let first;
+    for (const s of f.sizes) {
+      const conv = s.price_currency === "USD" ? 0 : 1;
+      const usd = Math.round(s.price_native * RATE[s.price_currency](fxRate) * 100) / 100;
+      first ??= { ...s, usd, conv };
+      db.run(
+        "INSERT INTO product_prices (product_id,size_grams,price_native,price_currency,price_usd,fx_converted,fx_rate_date,needs_review,all_amounts_json,inferred) VALUES (?,?,?,?,?,?,?,0,?,0)",
+        [id, s.size_grams, s.price_native, s.price_currency, usd, conv, conv ? fxRate.asOf : null, s.all_amounts_json]
+      );
+    }
+    db.run(
+      "UPDATE products SET price_usd=?, price_per_gram=?, price_size_grams=?, price_native=?, price_currency=?, price_needs_review=0, price_review_reason=NULL, fx_converted=?, fx_rate_date=?, source_url=?, page_notes=?, price_link_only=0 WHERE id=?",
+      [first.usd, first.usd / first.size_grams, first.size_grams, first.price_native, first.price_currency, first.conv, first.conv ? fxRate.asOf : null, f.source_url, f.page_notes, id]
+    );
+    filled++;
+  }
+  return filled;
 }

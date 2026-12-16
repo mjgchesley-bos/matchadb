@@ -1,0 +1,298 @@
+[
+ {
+  "brand": "Yamamasa Koyamaen",
+  "product_name": "Tennouzan",
+  "source_url": "https://www.yamamasa-koyamaen.co.jp/assets/pdf/product/catalog_ja.pdf",
+  "page_notes": "Suggested retail price before Japanese consumption tax, from Yamamasa Koyamaen's own product catalog, read 2026-12-16.",
+  "sizes": [
+   {
+    "size_grams": 30,
+    "price_native": 4100,
+    "price_currency": "JPY",
+    "all_amounts_json": "[4100]"
+   },
+   {
+    "size_grams": 100,
+    "price_native": 12900,
+    "price_currency": "JPY",
+    "all_amounts_json": "[12900]"
+   },
+   {
+    "size_grams": 150,
+    "price_native": 19200,
+    "price_currency": "JPY",
+    "all_amounts_json": "[19200]"
+   },
+   {
+    "size_grams": 300,
+    "price_native": 38000,
+    "price_currency": "JPY",
+    "all_amounts_json": "[38000]"
+   },
+   {
+    "size_grams": 500,
+    "price_native": 62900,
+    "price_currency": "JPY",
+    "all_amounts_json": "[62900]"
+   }
+  ]
+ },
+ {
+  "brand": "Yamamasa Koyamaen",
+  "product_name": "Senjin no Mukashi",
+  "source_url": "https://www.yamamasa-koyamaen.co.jp/assets/pdf/product/catalog_ja.pdf",
+  "page_notes": "Suggested retail price before Japanese consumption tax, from Yamamasa Koyamaen's own product catalog, read 2026-12-16.",
+  "sizes": [
+   {
+    "size_grams": 30,
+    "price_native": 3600,
+    "price_currency": "JPY",
+    "all_amounts_json": "[3600]"
+   },
+   {
+    "size_grams": 100,
+    "price_native": 11200,
+    "price_currency": "JPY",
+    "all_amounts_json": "[11200]"
+   },
+   {
+    "size_grams": 150,
+    "price_native": 16800,
+    "price_currency": "JPY",
+    "all_amounts_json": "[16800]"
+   },
+   {
+    "size_grams": 300,
+    "price_native": 33100,
+    "price_currency": "JPY",
+    "all_amounts_json": "[33100]"
+   },
+   {
+    "size_grams": 500,
+    "price_native": 54800,
+    "price_currency": "JPY",
+    "all_amounts_json": "[54800]"
+   }
+  ]
+ },
+ {
+  "brand": "Yamamasa Koyamaen",
+  "product_name": "Shikibu no Mukashi",
+  "source_url": "https://www.yamamasa-koyamaen.co.jp/assets/pdf/product/catalog_ja.pdf",
+  "page_notes": "Suggested retail price before Japanese consumption tax, from Yamamasa Koyamaen's own product catalog, read 2026-12-16.",
+  "sizes": [
+   {
+    "size_grams": 30,
+    "price_native": 3100,
+    "price_currency": "JPY",
+    "all_amounts_json": "[3100]"
+   },
+   {
+    "size_grams": 100,
+    "price_native": 9600,
+    "price_currency": "JPY",
+    "all_amounts_json": "[9600]"
+   },
+   {
+    "size_grams": 150,
+    "price_native": 14500,
+    "price_currency": "JPY",
+    "all_amounts_json": "[14500]"
+   },
+   {
+    "size_grams": 300,
+    "price_native": 28400,
+    "price_currency": "JPY",
+    "all_amounts_json": "[28400]"
+   },
+   {
+    "size_grams": 500,
+    "price_native": 46900,
+    "price_currency": "JPY",
+    "all_amounts_json": "[46900]"
+   },
+   {
+    "size_grams": 1000,
+    "price_native": 93500,
+    "price_currency": "JPY",
+    "all_amounts_json": "[93500]"
+   }
+  ]
+ },
+ {
+  "brand": "Yamamasa Koyamaen",
+  "product_name": "Ogurayama",
+  "source_url": "https://www.yamamasa-koyamaen.co.jp/assets/pdf/product/catalog_ja.pdf",
+  "page_notes": "Suggested retail price before Japanese consumption tax, from Yamamasa Koyamaen's own product catalog, read 2026-12-16.",
+  "sizes": [
+   {
+    "size_grams": 30,
+    "price_native": 2600,
+    "price_currency": "JPY",
+    "all_amounts_json": "[2600]"
+   },
+   {
+    "size_grams": 100,
+    "price_native": 8000,
+    "price_currency": "JPY",
+    "all_amounts_json": "[8000]"
+   },
+   {
+    "size_grams": 150,
+    "price_native": 12100,
+    "price_currency": "JPY",
+    "all_amounts_json": "[12100]"
+   },
+   {
+    "size_grams": 300,
+    "price_native": 23800,
+    "price_currency": "JPY",
+    "all_amounts_json": "[23800]"
+   },
+   {
+    "size_grams": 500,
+    "price_native": 39300,
+    "price_currency": "JPY",
+    "all_amounts_json": "[39300]"
+   },
+   {
+    "size_grams": 1000,
+    "price_native": 78300,
+    "price_currency": "JPY",
+    "all_amounts_json": "[78300]"
+   }
+  ]
+ },
+ {
+  "brand": "Yamamasa Koyamaen",
+  "product_name": "Yomo no Kaori",
+  "source_url": "https://www.yamamasa-koyamaen.co.jp/assets/pdf/product/catalog_ja.pdf",
+  "page_notes": "Suggested retail price before Japanese consumption tax, from Yamamasa Koyamaen's own product catalog, read 2026-12-16.",
+  "sizes": [
+   {
+    "size_grams": 30,
+    "price_native": 2100,
+    "price_currency": "JPY",
+    "all_amounts_json": "[2100]"
+   },
+   {
+    "size_grams": 100,
+    "price_native": 6400,
+    "price_currency": "JPY",
+    "all_amounts_json": "[6400]"
+   },
+   {
+    "size_grams": 150,
+    "price_native": 9700,
+    "price_currency": "JPY",
+    "all_amounts_json": "[9700]"
+   },
+   {
+    "size_grams": 300,
+    "price_native": 19000,
+    "price_currency": "JPY",
+    "all_amounts_json": "[19000]"
+   },
+   {
+    "size_grams": 500,
+    "price_native": 31300,
+    "price_currency": "JPY",
+    "all_amounts_json": "[31300]"
+   },
+   {
+    "size_grams": 1000,
+    "price_native": 62300,
+    "price_currency": "JPY",
+    "all_amounts_json": "[62300]"
+   }
+  ]
+ },
+ {
+  "brand": "Yamamasa Koyamaen",
+  "product_name": "Samidori",
+  "source_url": "https://www.yamamasa-koyamaen.co.jp/assets/pdf/product/catalog_ja.pdf",
+  "page_notes": "Suggested retail price before Japanese consumption tax, from Yamamasa Koyamaen's own product catalog, read 2026-12-16.",
+  "sizes": [
+   {
+    "size_grams": 30,
+    "price_native": 1600,
+    "price_currency": "JPY",
+    "all_amounts_json": "[1600]"
+   },
+   {
+    "size_grams": 100,
+    "price_native": 4800,
+    "price_currency": "JPY",
+    "all_amounts_json": "[4800]"
+   },
+   {
+    "size_grams": 150,
+    "price_native": 7300,
+    "price_currency": "JPY",
+    "all_amounts_json": "[7300]"
+   },
+   {
+    "size_grams": 300,
+    "price_native": 14200,
+    "price_currency": "JPY",
+    "all_amounts_json": "[14200]"
+   },
+   {
+    "size_grams": 500,
+    "price_native": 23300,
+    "price_currency": "JPY",
+    "all_amounts_json": "[23300]"
+   },
+   {
+    "size_grams": 1000,
+    "price_native": 46300,
+    "price_currency": "JPY",
+    "all_amounts_json": "[46300]"
+   }
+  ]
+ },
+ {
+  "brand": "Yamamasa Koyamaen",
+  "product_name": "Matsukaze",
+  "source_url": "https://www.yamamasa-koyamaen.co.jp/assets/pdf/product/catalog_ja.pdf",
+  "page_notes": "Suggested retail price before Japanese consumption tax, from Yamamasa Koyamaen's own product catalog, read 2026-12-16.",
+  "sizes": [
+   {
+    "size_grams": 30,
+    "price_native": 1300,
+    "price_currency": "JPY",
+    "all_amounts_json": "[1300]"
+   },
+   {
+    "size_grams": 100,
+    "price_native": 3850,
+    "price_currency": "JPY",
+    "all_amounts_json": "[3850]"
+   },
+   {
+    "size_grams": 150,
+    "price_native": 5900,
+    "price_currency": "JPY",
+    "all_amounts_json": "[5900]"
+   },
+   {
+    "size_grams": 300,
+    "price_native": 11400,
+    "price_currency": "JPY",
+    "all_amounts_json": "[11400]"
+   },
+   {
+    "size_grams": 500,
+    "price_native": 18600,
+    "price_currency": "JPY",
+    "all_amounts_json": "[18600]"
+   },
+   {
+    "size_grams": 1000,
+    "price_native": 36700,
+    "price_currency": "JPY",
+    "all_amounts_json": "[36700]"
+   }
+  ]
+ }
+]
