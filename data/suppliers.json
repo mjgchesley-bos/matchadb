@@ -2095,7 +2095,9 @@
       "Offers OEM through to export",
       "Says all tea is traceable and tested for trace chemicals, microbes and radiation",
       "Also wholesales culinary Japanese powders such as sakura and yuzu",
-      "Office: 1-67 Uji, Uji-shi, Kyoto"
+      "Office: 1-67 Uji, Uji-shi, Kyoto",
+      "Says three generations in the Uji tea trade and an early organic tea exporter",
+      "Also wholesales hojicha powder, miso powder and Japanese loose leaf"
     ],
     "sources": [
       {
@@ -2105,6 +2107,10 @@
       {
         "label": "Samples",
         "url": "https://www.kyotoyamasan.com"
+      },
+      {
+        "label": "About",
+        "url": "https://www.kyotoyamasan.com/about/"
       }
     ],
     "verified": "2026-12-16",
@@ -4483,15 +4489,22 @@
       "Tencha from farmers in Uji, Yame and other regions",
       "Includes a matcha training course from its founder",
       "Barista matcha for lattes; single origin matcha for tea houses",
-      "Addresses in Princeton and Lawrenceville, New Jersey"
+      "Addresses in Princeton and Lawrenceville, New Jersey",
+      "Names its producers, including Kurazumi, Yamazaki, Tsuji, Sakata, Shimizu and Yoshida",
+      "Single origins list the cultivar and farmer, from Uji, Yame, Hoshino, Shizuoka and Wazuka",
+      "Cafés in Princeton and Lawrenceville, and an office in Kyoto with tasting classes"
     ],
     "sources": [
       {
         "label": "Wholesale page",
         "url": "https://ooika.co/wholesale"
+      },
+      {
+        "label": "Matcha list",
+        "url": "https://ooika.co/shop/matcha"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "serves": [
       "us"
     ],
@@ -7272,10 +7285,12 @@
       "From 1 kg to 1,000 kg and more; 250 g packs for first orders",
       "Over 20 matcha from Uji, Kagoshima and Shizuoka, organic and conventional",
       "Retail-ready 30 g, 100 g and 250 g packs; private label for larger orders",
-      "Free samples for qualified wholesale customers",
-      "Price list with volume discounts within 24 hours",
-      "Delivery in Europe in 7–14 working days, express available",
-      "Uses its matcha in its own three locations in Germany"
+      "Six grades from Culinary (1st to 3rd harvest) to Master Select",
+      "Bulk programme for brands and manufacturers from 10 kg",
+      "Wholesale prices shown after account approval, usually within one business day",
+      "Four Düsseldorf locations listed, including a matcha café in Oberkassel",
+      "Approved business customers can request samples of up to three matcha",
+      "Pays by credit card or SEPA transfer; stock held in Germany"
     ],
     "hq": "Düsseldorf, Germany",
     "sources": [
@@ -7288,7 +7303,7 @@
         "url": "https://matcha-wakaba.com/pages/wholesale-1"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Japan (Uji, Kagoshima, Shizuoka)"
@@ -7301,7 +7316,7 @@
       ],
       "organic": "Organic and conventional options",
       "minimumOrder": "From 1 kg",
-      "samples": "Free for qualified wholesale customers",
+      "samples": "Up to three matcha, for approved business customers",
       "documentation": "Certificates apply to selected products",
       "certifications": [
         "JAS",
@@ -8048,7 +8063,14 @@
       "Says matcha is stone-milled after you order",
       "Delivery currently about one month, sometimes two to three, because of order volume",
       "Works with four organic tea farms; says prices are not negotiated",
-      "Uji tea maker and wholesaler in Fushimi, Kyoto, since 1751"
+      "Uji tea maker and wholesaler in Fushimi, Kyoto, since 1751",
+      "Its OEM page says new orders are temporarily paused, with no restart date",
+      "Organic JAS matcha from ¥9,400 to ¥150,000 per kg before tax and shipping",
+      "Organic matcha cultivars include Yabukita, Okumidori, Samidori, Gokou and Saemidori",
+      "OEM from about ¥100,000 of raw material",
+      "Sample set of five organic matcha, 10 g each, ¥1,250 before tax",
+      "Lists EU, USDA and Canadian organic certification, US FDA registration and ISO 9001",
+      "Runs KANE7 Matcha Lab for tastings by reservation"
     ],
     "hq": "Fushimi, Kyoto, Japan",
     "sources": [
@@ -8063,9 +8085,13 @@
       {
         "label": "English page",
         "url": "https://www.7noshin.com/global.html"
+      },
+      {
+        "label": "OEM",
+        "url": "https://www.7noshin.com/product.html"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Japan (Uji, Kyoto)"
@@ -8079,9 +8105,13 @@
       "organic": "Organic JAS matcha",
       "minimumOrder": "1 kg",
       "samples": "Sample sets for trade buyers",
-      "documentation": "Not stated on their site",
+      "documentation": "Lists certificates and radioactivity analysis on its site",
       "certifications": [
-        "JAS Organic"
+        "JAS Organic",
+        "EU Organic",
+        "USDA Organic",
+        "Canada Organic",
+        "ISO 9001"
       ],
       "customers": "Cafés, restaurants, retailers and trading companies",
       "privateLabel": "Small-lot OEM",
@@ -8822,9 +8852,12 @@
       "20 kg bulk cartons down to retail-ready 30 g tins",
       "OEM and private label with packaging design",
       "Certificate of analysis per batch; tests for heavy metals, pesticides and microbes",
-      "Organic option and ISO 22000",
+      "ISO 22000:2018 and HACCP certified facility",
       "Free sample on request; trial orders up to multi-ton contracts",
-      "Ceremonial, café and food grades"
+      "Ceremonial, café and food grades",
+      "Guide prices per kg: culinary $25–45, café grade $45–75, ceremonial $80–140+",
+      "Says capacity is 500 tons a year",
+      "Ships by air courier or sea under EXW, FOB or CIF terms"
     ],
     "hq": "Hue, Vietnam",
     "sources": [
@@ -8835,9 +8868,13 @@
       {
         "label": "Contact page",
         "url": "https://azencha.com/contact"
+      },
+      {
+        "label": "Price guide",
+        "url": "https://azencha.com/matcha-price-per-kg"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Vietnam",
@@ -8849,17 +8886,18 @@
         "OEM and private label",
         "30 g retail tins"
       ],
-      "organic": "Organic certified option",
-      "minimumOrder": "Flexible; trial orders",
+      "organic": "Not stated on their site",
+      "minimumOrder": "5 kg per grade wholesale; OEM from 20 kg or 300 units",
       "samples": "Free on request",
       "documentation": "COA and specifications",
       "certifications": [
-        "ISO 22000"
+        "ISO 22000",
+        "HACCP"
       ],
       "customers": "Brands, cafés and distributors",
       "privateLabel": "Full OEM",
       "shipping": "Export worldwide",
-      "pricing": "On request"
+      "pricing": "Guide ranges per kg: culinary $25–45, café $45–75, ceremonial $80–140+"
     }
   },
   {
@@ -9196,7 +9234,11 @@
       "Thirteen teas, organic and conventional, each with origin and cultivars",
       "Single shipping rate to 15 countries",
       "First orders ship 1 to 1.5 months after ordering, then monthly",
-      "Lots from Kirishima (Kagoshima) and Kyoto with named cultivars"
+      "Lots from Kirishima (Kagoshima) and Kyoto with named cultivars",
+      "Also sources from Yame, Nara, Shiga, Mie, Miyazaki, Nagasaki and Shizuoka",
+      "Private label for approved partners from 100 units, with the NAKAI name on each pack",
+      "Teas finished at organic JAS certified facilities in Uji and Miyazaki",
+      "Grades: Specialty, Ceremonial Reserve and Ceremonial; no tencha sold"
     ],
     "hq": "Kyoto, Japan",
     "sources": [
@@ -9229,7 +9271,7 @@
         "JAS (organic teas)"
       ],
       "customers": "Cafés, restaurants, hotels, roasters and retailers",
-      "privateLabel": "Private label for approved partners, from 100 units",
+      "privateLabel": "For approved partners, from 100 units",
       "shipping": "From Kyoto to 15 countries",
       "pricing": "In the wholesale catalogue"
     }
