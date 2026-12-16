@@ -7106,7 +7106,12 @@
     "lat": 39.02742784,
     "lng": -94.5835135,
     "url": "http://www.teamarket.com/",
-    "brands": [],
+    "brands": [
+      {
+        "name": "Aiya",
+        "evidence": "https://teamarket.com/collections/matcha"
+      }
+    ],
     "evidence": "http://www.teamarket.com/collections/matcha",
     "note": "Its own website lists matcha powder for sale with a price.",
     "checked": "2026-11-18"
