@@ -49,9 +49,10 @@ export default async function StorePage({ params }: { params: Promise<{ lang: st
   const sourced = await Promise.all(s.brands.map(async (b) => {
     const prod = PRODUCERS.find((p) => p.brand === b.name);
     const region = prod ? REGION_COORDINATES[prod.base] : undefined;
-    const count = region ? (await getBrandProducts(b.name)).length : 0;
+    const all = await getBrandProducts(b.name);
+    const count = region ? all.length : 0;
     const items = (profile?.shop ?? []).filter((x) => brandOf(x.name) === b.name).map((x) => ({ ...x, name: x.name.split(` (${b.name})`).join("") }));
-    return { b, prod, region, count, items };
+    return { b, prod, region, count, items, range: items.length ? [] : all.filter((x) => !x.not_found).slice(0, 12), total: all.length };
   }));
   const gear = (profile?.shop ?? []).filter((x) => !brandOf(x.name));
   const directions = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${s.name}, ${place}`)}`;
@@ -108,7 +109,7 @@ export default async function StorePage({ params }: { params: Promise<{ lang: st
       {profile && (profile.about || (!sourced.length && profile.matcha)) && (
         <AboutCard id="store-about" name={s.name} story={withoutName(profile.about)} matcha={sourced.length ? null : profile.matcha} matchaLabel="The matcha" hideName />
       )}
-      {sourced.map(({ b, prod, items }) => (
+      {sourced.map(({ b, prod, items, range, total }) => (
         <section key={b.name} aria-label={`${b.name} matcha at ${s.name}`} className="mt-6 overflow-hidden rounded-md border-2 border-matcha bg-paper-raised shadow-sm">
           <div className="flex flex-wrap items-center gap-x-6 gap-y-3 border-b-2 border-matcha/30 bg-gradient-to-br from-matcha-soft to-paper-raised px-5 py-5 sm:px-7">
             <Link href={`/brands/${encodeURIComponent(b.name)}`} aria-label={`${b.name} on MatchaDB`} className="shrink-0">
@@ -127,6 +128,16 @@ export default async function StorePage({ params }: { params: Promise<{ lang: st
               {prod && <Link href={`/producers/${prod.slug}`} className="text-matcha underline hover:text-forest">The story of {prod.name}</Link>}
               <a href={b.evidence} target="_blank" rel="noopener noreferrer" className="text-matcha underline hover:text-forest">Where {s.name} says it carries it ↗</a>
             </p>
+            {items.length === 0 && range.length > 0 && (
+              <>
+                <p className="mt-5 text-sm text-ink-muted">The link above shows where {s.name} is listed with {b.name}; we have not read its full shop. This is {b.name}&rsquo;s range as MatchaDB has it{total > range.length ? ` (${range.length} of ${total})` : ""}; {s.name} may not stock every product.</p>
+                <ul className="mt-3 grid gap-2 sm:grid-cols-2">
+                  {range.map((x) => (
+                    <li key={x.id}><Link href={`/products/${x.id}`} className="block rounded-md border border-line bg-paper px-4 py-2.5 text-sm hover:bg-matcha-soft"><span className="font-medium text-ink">{x.product_name}</span>{x.grade && <span className="text-ink-muted"> · {x.grade}</span>}</Link></li>
+                  ))}
+                </ul>
+              </>
+            )}
             {items.length > 0 && (
               <>
                 <p className="mt-5 text-sm text-ink-muted">{b.name} matcha in {s.name}&rsquo;s own shop. Prices and stock are theirs and were checked {profile?.checked ?? s.checked}, so check the product page.</p>

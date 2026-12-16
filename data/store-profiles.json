@@ -5671,6 +5671,234 @@
         "price": "$19.99",
         "note": "",
         "url": "https://lunamatcha.com/products/lunacharm-matcha-whisk-moon"
+      },
+      {
+        "name": "Marukyu Koyamaen Low Caffeine Matcha",
+        "price": "from $40.00",
+        "note": "20g Tin $40.00; 40g Tin $70.00",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-low-caffeine-matcha"
+      },
+      {
+        "name": "Marukyu Koyamaen Aoarashi Matcha Starter Kit",
+        "price": "$79.99",
+        "note": "",
+        "url": "https://lunamatcha.com/products/uji-matcha-starter-kit"
+      },
+      {
+        "name": "Marukyu Koyamaen Koicha Flight – 3-Tin Tasting Set",
+        "price": "$139.99",
+        "note": "",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-koicha-matcha-tasting-set"
+      },
+      {
+        "name": "Hojicha Powder A 100g (Marukyu Koyamaen)",
+        "price": "$39.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-hojicha-powder-a-100g"
+      },
+      {
+        "name": "Hojicha Powder B 100g (Marukyu Koyamaen)",
+        "price": "$37.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-hojicha-powder-b-100g"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Towa - Baking & Culinary Series",
+        "price": "from $15.99",
+        "note": "100g Bag $15.99; 1kg Bag $150.00",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-towa-baking-culinary-series"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Suisen - Baking & Culinary Series",
+        "price": "from $19.99",
+        "note": "100g Bag $19.99; 1kg Bag $155.00",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-suisen-baking-culinary-series"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Rindo - Latte & Culinary Series",
+        "price": "from $35.00",
+        "note": "100g Bag $35.00; 1kg Bag $230.00",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-rindo-latte-culinary-series"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Midorigi - Latte & Culinary Series",
+        "price": "from $44.00",
+        "note": "100g Bag $44.00; 1kg Bag $310.00",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-midorigi-latte-culinary-series"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Ayame - Baking & Culinary Series",
+        "price": "from $24.00",
+        "note": "100g Bag $24.00; 1kg Bag $150.00",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-ayame"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Byakuren - Latte & Culinary Series",
+        "price": "from $35.99",
+        "note": "100g Bag $35.99; 1kg Bag $260.00",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-byakuren"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Wakatake - Latte & Culinary Series",
+        "price": "from $49.00",
+        "note": "100g Bag $49.00; 1kg Bag $360.00; 100g Tin $49.99",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-wakatake"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Chigi no Shiro",
+        "price": "from $47.00",
+        "note": "40g Tin $47.00; 100g Bag $95.00",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-chigi-no-shiro"
+      },
+      {
+        "name": "Marukyu Koyamaen Hojicha Tea Bags – 3g × 10 Sachets | Premium Japanese Roasted Green Tea",
+        "price": "$12.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-genmaicha-tea-bags-3g-10-sachets-premium-uji-hojicha-tea"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Sifter Can (Furui-kan)",
+        "price": "$38.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-shifter-luna-matcha"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Yugen",
+        "price": "from $29.99",
+        "note": "20g Tin $29.99; 40g Tin $49.00; 100g Bag $105.00",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-yugen-luna-matcha"
+      },
+      {
+        "name": "Marukyu Koyamaen Genmaicha Tea Bags – 3g × 10 Sachets | Premium Uji Genmaicha Tea",
+        "price": "$12.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-sencha-tea-bags-3g-10-sachets-premium-uji-genmaicha-tea"
+      },
+      {
+        "name": "Marukyu Koyamaen Sencha Tea Bags – 3g × 10 Sachets | Premium Uji Green Tea",
+        "price": "$12.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-sencha-tea-bags-3g-10-sachets-premium-uji-green-tea"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Wako",
+        "price": "from $38.00",
+        "note": "20g Tin $38.00; 40g Tin $67.00; 100g Tin $145.00; 100g Bag $129.99",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-wako-40g-can-luna-matcha"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Kinrin",
+        "price": "from $48.00",
+        "note": "20g Tin $48.00; 40g Tin $69.00",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-kinrin-40g-can-luna-matcha"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Aoarashi",
+        "price": "from $39.99",
+        "note": "40g Tin $39.99; 100g Tin $79.00; 100g Bag $75.99",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-aoarashi-100g-bag-luna-matcha"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Eiju",
+        "price": "from $59.00",
+        "note": "20g Tin $59.00; 40g Tin $94.00",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-eiju-40g-can-luna-matcha"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Unkaku",
+        "price": "from $52.00",
+        "note": "20g Tin $52.00; 40g Tin $79.00",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-unkaku-40g-can-luna-matcha"
+      },
+      {
+        "name": "Marukyu Koyamaen Matcha Isuzu",
+        "price": "from $48.00",
+        "note": "40g Tin $48.00; 100g Tin $95.00; 100g Bag $84.99",
+        "url": "https://lunamatcha.com/products/marukyu-koyamaen-matcha-isuzu-100g-bag-luna-matcha"
+      },
+      {
+        "name": "Japanese Green Tea – Fujimidori Yame Sencha (70g) (Hoshino Seichaen)",
+        "price": "$24.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/hoshino-seichaen-fujimidori-yame-sencha-70g"
+      },
+      {
+        "name": "Yame Hojicha Tea Bags – 12 Count (Hoshino Seichaen)",
+        "price": "$14.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/yame-houjicha-tea-bags"
+      },
+      {
+        "name": "Premium Japanese Green Tea Bags – Yame Sencha, 12 Count (Hoshino Seichaen)",
+        "price": "$14.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/premium-yame-sencha-tea-bags"
+      },
+      {
+        "name": "Japanese Green Tea – Murasaki Yame Sencha (100g) (Hoshino Seichaen)",
+        "price": "$29.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/japanese-green-tea-murasaki-yame-sencha-100g"
+      },
+      {
+        "name": "Yame Hojicha Large Tea Bags – 20 Count (Hoshino Seichaen)",
+        "price": "$20.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/yame-hojicha-large-tea-bags"
+      },
+      {
+        "name": "Japanese Green Tea – Hatsutsumi Early Harvest Yame Sencha (100g) (Hoshino Seichaen)",
+        "price": "$35.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/hatsutsumi-early-harvest-yame-sencha-100g"
+      },
+      {
+        "name": "Japanese Green Tea – Kurenai Yame Sencha (100g) (Hoshino Seichaen)",
+        "price": "$35.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/kurenai-yame-sencha-100g"
+      },
+      {
+        "name": "Japanese Green Tea – Yame Gyokuro (50g) (Hoshino Seichaen)",
+        "price": "$49.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/japanese-green-tea-yame-gyokuro-50g"
+      },
+      {
+        "name": "Yame Genmaicha with Matcha Large Tea Bags – 25 Count (Hoshino Seichaen)",
+        "price": "$20.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/yame-genmaicha-with-matcha-large-tea-bags"
+      },
+      {
+        "name": "Cold Brew Japanese Green Tea Bags – Yame Sencha, 18 Count (Hoshino Seichaen)",
+        "price": "$22.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/cold-brew-yame-sencha-large-tea-bags"
+      },
+      {
+        "name": "Premium Japanese Green Tea Bags – Yame Sencha, 18 Count (Hoshino Seichaen)",
+        "price": "$22.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/premium-yame-sencha-large-tea-bags"
+      },
+      {
+        "name": "Yame no Hana Matcha (Hoshino Seichaen)",
+        "price": "$44.99",
+        "note": "",
+        "url": "https://lunamatcha.com/products/hoshino-seichaen-yame-no-hana-matcha"
+      },
+      {
+        "name": "Hoshi no Tsuyu Matcha (Hoshino Seichaen)",
+        "price": "$54.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/hoshino-seichaen-hoshi-no-tsuyu-matcha"
+      },
+      {
+        "name": "Ike no Shiro Matcha (Hoshino Seichaen)",
+        "price": "$59.00",
+        "note": "",
+        "url": "https://lunamatcha.com/products/hoshino-seichaen-ike-no-shiro-matcha"
       }
     ],
     "sources": [
@@ -5724,6 +5952,123 @@
       {
         "label": "vidapourtea.com/about",
         "url": "https://www.vidapourtea.com/about"
+      }
+    ],
+    "checked": "2026-12-15"
+  },
+  "teepolku-turku-fi-e5a0b774": {
+    "about": "Teepolku is a Finnish loose-leaf tea shop in Turku with an online store in Finnish and English. It says it dominated the HCF '26 tea competitions, and its site carries an interview with Masayoshi Koyama of Yamamasa Koyamaen.",
+    "matcha": "Teepolku sells single matchas from two Uji houses: Yamamasa Koyamaen (Matsukaze, Samidori, Yomo no Kaori, Ogurayama, Shikibu no Mukashi, the new-harvest Wakaba Shin Matcha and the cold-brew Ryofu Reiyou, in 30 g and 150 g) and Horii Shichimeien (Uji Mukashi), plus a baking-grade matcha and Hoji-Matcha for cooking, and a matcha bowl.",
+    "links": [
+      {
+        "label": "Teepolku website",
+        "url": "https://teepolku.fi/fi/"
+      },
+      {
+        "label": "Matcha",
+        "url": "https://teepolku.fi/fi/teevalikoima/matcha"
+      },
+      {
+        "label": "Matcha bowls and tools",
+        "url": "https://teepolku.fi/fi/teeastiat/matcha-astiat-ja-valineet"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matcha, Leivontalaatu 100g",
+        "price": "€39",
+        "note": "",
+        "url": "https://teepolku.fi/fi/matcha-leivontalaatu-100g.html"
+      },
+      {
+        "name": "Hoji-Matcha kulinaarimatcha",
+        "price": "€19",
+        "note": "",
+        "url": "https://teepolku.fi/fi/hoji-matcha-kulinaarimatcha-50g.html"
+      },
+      {
+        "name": "Uji Mukashi, 30 g (Horii Shichimeien)",
+        "price": "€34 to €54",
+        "note": "Listed in four versions on its site, 30 g each.",
+        "url": "https://teepolku.fi/fi/matcha-uji-mukashi-horii-shichimeien-uji-30g.html"
+      },
+      {
+        "name": "Matsukaze, 150 g (Yamamasa Koyamaen)",
+        "price": "€106",
+        "note": "",
+        "url": "https://teepolku.fi/fi/matcha-matsukaze-yamamasa-koyamaen-uji-150g.html"
+      },
+      {
+        "name": "Samidori, 150 g (Yamamasa Koyamaen)",
+        "price": "€120",
+        "note": "",
+        "url": "https://teepolku.fi/fi/matcha-samidori-yamamasa-koyamaen-uji-150g.html"
+      },
+      {
+        "name": "Yomo no Kaori, 150 g (Yamamasa Koyamaen)",
+        "price": "€140",
+        "note": "",
+        "url": "https://teepolku.fi/fi/matcha-yomo-no-kaori-yamamasa-koyamaen-uji-150g.html"
+      },
+      {
+        "name": "Ogurayama, 150 g (Yamamasa Koyamaen)",
+        "price": "€173",
+        "note": "",
+        "url": "https://teepolku.fi/fi/matcha-ogurayama-yamamasa-koyamaen-uji-150g.html"
+      },
+      {
+        "name": "Shikibu no Mukashi, 150 g (Yamamasa Koyamaen)",
+        "price": "€199",
+        "note": "",
+        "url": "https://teepolku.fi/fi/matcha-shikibu-no-mukashi-yamamasa-koyamaen-uji-150g.html"
+      },
+      {
+        "name": "Shikibu no Mukashi, 30 g (Yamamasa Koyamaen)",
+        "price": "€46",
+        "note": "",
+        "url": "https://teepolku.fi/fi/matcha-shikibu-no-mukashi-yamamasa-koyamaen-uji-30g.html"
+      },
+      {
+        "name": "Ogurayama, 30 g (Yamamasa Koyamaen)",
+        "price": "€41",
+        "note": "",
+        "url": "https://teepolku.fi/fi/matcha-ogurayama-yamamasa-koyamaen-uji-30g.html"
+      },
+      {
+        "name": "Yomo no Kaori, 30 g (Yamamasa Koyamaen)",
+        "price": "€36",
+        "note": "",
+        "url": "https://teepolku.fi/fi/matcha-yomo-no-kaori-yamamasa-koyamaen-uji-30g.html"
+      },
+      {
+        "name": "Samidori, 30 g (Yamamasa Koyamaen)",
+        "price": "€31",
+        "note": "",
+        "url": "https://teepolku.fi/fi/matcha-samidori-yamamasa-koyamaen-uji-30g.html"
+      },
+      {
+        "name": "Matsukaze, 30 g (Yamamasa Koyamaen)",
+        "price": "€26",
+        "note": "",
+        "url": "https://teepolku.fi/fi/matcha-matsukaze-yamamasa-koyamaen-uji-30g.html"
+      },
+      {
+        "name": "Wakaba - Shin Matcha - Uuden Sadon Matcha, 30 g (Yamamasa Koyamaen)",
+        "price": "€46",
+        "note": "",
+        "url": "https://teepolku.fi/fi/wakaba-shin-matcha-uuden-sadon-matcha-yamamasa-koyamaen-uji-30g.html"
+      },
+      {
+        "name": "Ryofu - Reiyou Matcha - Kylmä Matcha, 30 g (Yamamasa Koyamaen)",
+        "price": "€41",
+        "note": "",
+        "url": "https://teepolku.fi/fi/ryofu-reiyou-matcha-kylma-matcha-yamamasa-koyamaen-uji-30g.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "teepolku.fi/fi/teevalikoima/matcha",
+        "url": "https://teepolku.fi/fi/teevalikoima/matcha"
       }
     ],
     "checked": "2026-12-15"

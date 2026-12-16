@@ -52510,6 +52510,86 @@
         "price": "C$175 / 100 g",
         "url": "http://justmatcha.com/products/hachi-matcha-silver-100g-bag",
         "note": "Uji/Kyoto"
+      },
+      {
+        "name": "Ippodo - Ikuyo-no-Mukashi",
+        "price": "C$33 / 20 g",
+        "url": "http://justmatcha.com/products/ippodo-ikuyo-no-mukashi"
+      },
+      {
+        "name": "Ippodo - Sayaka no Mukashi",
+        "price": "C$79 / 40 g",
+        "url": "http://justmatcha.com/products/ippodo-shoin-no-mukashi"
+      },
+      {
+        "name": "Ippodo - Ummon-no-Mukashi",
+        "price": "C$129 / 40 g",
+        "url": "http://justmatcha.com/products/ippodo-ummon-no-mukashi"
+      },
+      {
+        "name": "Aiya - Ceremonial Barista Grade 100g",
+        "price": "C$59 / 100 g",
+        "url": "http://justmatcha.com/products/aiya-ceremonial-barista-grade-100g"
+      },
+      {
+        "name": "Aiya - Organic Ceremonial Matcha",
+        "price": "C$47",
+        "url": "http://justmatcha.com/products/aiya-organic-ceremonial-matcha"
+      },
+      {
+        "name": "Aiya Cooking Grade Matcha",
+        "price": "C$28",
+        "url": "http://justmatcha.com/products/aiya-cooking-grade-matcha"
+      },
+      {
+        "name": "Aiya Matcha To-Go (single-serving packets)",
+        "price": "C$28",
+        "url": "http://justmatcha.com/products/aiya-matcha-to-go-single-serving-packets"
+      },
+      {
+        "name": "Aiya Roasted Matcha To-Go (single-serving packets)",
+        "price": "C$28",
+        "url": "http://justmatcha.com/products/aiya-roasted-matcha-to-go-single-serving-packets"
+      },
+      {
+        "name": "Aiya Sweetened Matcha To-Go (single-serving packets)",
+        "price": "C$18",
+        "url": "http://justmatcha.com/products/aiya-sweetened-matcha-to-go-single-serving-packets"
+      },
+      {
+        "name": "Aiya Matcha-To-Go Travel Kit",
+        "price": "C$35",
+        "url": "http://justmatcha.com/products/aiya-matcha-to-go-travel-kit"
+      },
+      {
+        "name": "Aiya Sweetened Matcha-To-Go Travel Kit",
+        "price": "C$29",
+        "url": "http://justmatcha.com/products/aiya-sweetened-matcha-to-go-travel-kit"
+      },
+      {
+        "name": "Hachi Matcha - Shincha 2025 Limited Edition",
+        "price": "C$69",
+        "url": "http://justmatcha.com/products/hachi-matcha-shincha-2021-limited-edition"
+      },
+      {
+        "name": "Hachi Matcha - The Complete Box Set",
+        "price": "C$234 / 20 g · C$459 / 40 g",
+        "url": "http://justmatcha.com/products/hachi-matcha-the-complete-box-set"
+      },
+      {
+        "name": "Hachi Matcha Duo - Gold & Shincha",
+        "price": "C$177",
+        "url": "http://justmatcha.com/products/hachi-matcha-duo-gold-shincha"
+      },
+      {
+        "name": "Hachi Matcha Go! Sticks",
+        "price": "C$32",
+        "url": "http://justmatcha.com/products/hachi-matcha-to-go-sticks"
+      },
+      {
+        "name": "Hachi Matcha Ultra Premium - Gold, Shincha, Platinum",
+        "price": "C$328",
+        "url": "http://justmatcha.com/products/hachi-matcha-ultra-premium-gold-shincha-platinum"
       }
     ],
     "facts": [
@@ -94692,6 +94772,21 @@
         "url": "https://www.tencha.co.uk/products/chiyonoen-tea-garden-osobuki-hojicha-powder",
         "price": "£14.00",
         "note": "50g"
+      },
+      {
+        "name": "Izumo Seicha: Izumo Midori Premium Matcha",
+        "price": "£32.00",
+        "url": "https://www.tencha.co.uk/products/izumo-seicha-izumo-midori-ceremonial-matcha"
+      },
+      {
+        "name": "Izumo Seicha: Standard Izumo Matcha",
+        "price": "£25.00",
+        "url": "https://www.tencha.co.uk/products/izumo-seicha-izumo-standard-ceremonial-matcha"
+      },
+      {
+        "name": "Azuma Tea Garden: Premium Kyoto Matcha-Infused Genmaicha",
+        "price": "£2.50 / 20 g · £8.50 / 80 g",
+        "url": "https://www.tencha.co.uk/products/azuma-tea-garden-premium-kyoto-matcha-infused-genmaicha"
       }
     ],
     "facts": [
