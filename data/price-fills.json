@@ -294,5 +294,67 @@
     "all_amounts_json": "[36700]"
    }
   ]
+ },
+ {
+  "brand": "Kanbayashi Shunsho",
+  "product_name": "Koicha Zuihou",
+  "source_url": "https://shop.shunsho.co.jp/Form/Product/ProductList.aspx?shop=0&bid=shunsho&cat=002",
+  "page_notes": "Price from Kanbayashi Shunsho's own online shop, tax included, read 2026-12-16.",
+  "sizes": [
+   {
+    "size_grams": 40,
+    "price_native": 2916,
+    "price_currency": "JPY",
+    "all_amounts_json": "[2916]"
+   },
+   {
+    "size_grams": 20,
+    "price_native": 1512,
+    "price_currency": "JPY",
+    "all_amounts_json": "[1512]"
+   }
+  ]
+ },
+ {
+  "brand": "Morihan",
+  "product_name": "Getsurin no Shiro",
+  "source_url": "https://www.tea-and-coffee.shop/view/item/000000000125",
+  "page_notes": "Price from Morihan's official online shop, tax included, read 2026-12-16.",
+  "sizes": [
+   {
+    "size_grams": 30,
+    "price_native": 2484,
+    "price_currency": "JPY",
+    "all_amounts_json": "[2484]"
+   }
+  ]
+ },
+ {
+  "brand": "Morihan",
+  "product_name": "Chikureki no Mukashi",
+  "source_url": "https://www.tea-and-coffee.shop/view/item/000000000126",
+  "page_notes": "Price from Morihan's official online shop, tax included, read 2026-12-16.",
+  "sizes": [
+   {
+    "size_grams": 30,
+    "price_native": 4320,
+    "price_currency": "JPY",
+    "all_amounts_json": "[4320]"
+   }
+  ]
+ },
+ {
+  "brand": "Morihan",
+  "product_name": "Kotoku no Mukashi",
+  "source_url": "https://www.tea-and-coffee.shop/view/item/000000000124",
+  "page_notes": "Price from Morihan's official online shop, tax included, read 2026-12-16.",
+  "sizes": [
+   {
+    "size_grams": 30,
+    "price_native": 4320,
+    "price_currency": "JPY",
+    "all_amounts_json": "[4320]"
+   }
+  ]
  }
 ]
