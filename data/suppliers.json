@@ -7978,7 +7978,9 @@
       "ISO 22000 and organic JAS, both acquired in 2024",
       "Traces each raw tea to the field and grower",
       "Over 120 years making tea in Kakegawa",
-      "Enquiries by phone or form, in person or online; site in Japanese"
+      "Enquiries by phone or form, in person or online; site in Japanese",
+      "Buys from a circle of about 17 Kakegawa farms, from first through autumn harvests",
+      "Matcha grades run from tea-ceremony use to food processing"
     ],
     "hq": "Kakegawa, Shizuoka, Japan",
     "sources": [
@@ -7989,6 +7991,10 @@
       {
         "label": "Company profile",
         "url": "https://www.maruhori.co.jp/profile/"
+      },
+      {
+        "label": "Farm partners",
+        "url": "https://www.maruhori.co.jp/farmers/"
       }
     ],
     "verified": "2026-12-16",
@@ -8106,7 +8112,11 @@
       "Product planning, design and export support",
       "Stone-milled matcha, checked by a tenth-dan tea master",
       "Sample requests through the contact form",
-      "Founded in Kyoto in 1818; English site available"
+      "Founded in Kyoto in 1818; English site available",
+      "Blended and inspected by tenth-dan tea master Keisuke Hori",
+      "Matcha designed by use: koicha, usucha, latte, cooking and everyday",
+      "Traces leaf to region and estate, with sensory and component analysis",
+      "Says it makes private-label tea for Wako of Ginza and supplies Kikunoi in Kyoto"
     ],
     "hq": "Kyoto, Japan",
     "sources": [
@@ -8117,9 +8127,21 @@
       {
         "label": "English business page",
         "url": "https://www.kyoto-chanokura.co.jp/en/business"
+      },
+      {
+        "label": "Tea quality",
+        "url": "https://www.kyoto-chanokura.co.jp/en/tea-quality"
+      },
+      {
+        "label": "Matcha",
+        "url": "https://www.kyoto-chanokura.co.jp/en/tea-matcha"
+      },
+      {
+        "label": "Tea master",
+        "url": "https://www.kyoto-chanokura.co.jp/en/tea-master"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Japan (Uji, Kyoto)"
@@ -8132,7 +8154,7 @@
       "organic": "Not stated on their site",
       "minimumOrder": "Not stated on their site",
       "samples": "By form",
-      "documentation": "Not stated on their site",
+      "documentation": "Says it traces leaf to region and estate and runs component analysis",
       "certifications": [],
       "customers": "Retailers, department stores, restaurants and overseas buyers",
       "privateLabel": "OEM and co-development",
@@ -8162,7 +8184,10 @@
       "Processing matcha and tea powders, including 10 kg packs",
       "FSSC 22000; Halal and Kosher certificates",
       "Says it produces about 3,000 tonnes of green tea a year",
-      "Based in Fujieda and Shimada, Shizuoka"
+      "Based in Fujieda and Shimada, Shizuoka",
+      "Sells its matcha under the Asahina name, with No. 1 the highest grade",
+      "Offers sterilized matcha (marked S): under 300 viable bacteria per gram and coliform-negative",
+      "Tests include sensory, amino acid and catechin analysis, microbes and colour difference"
     ],
     "sources": [
       {
@@ -8192,12 +8217,13 @@
         "Matcha",
         "Sencha, hojicha and gyokuro powders",
         "Tea extract",
-        "Private brand products"
+        "Private brand products",
+        "Sterilized (low-bacteria) matcha"
       ],
       "organic": "Certified organic ingredients available",
       "minimumOrder": "Not stated on their site",
       "samples": "Not stated on their site",
-      "documentation": "Sample inspection includes residual pesticide testing",
+      "documentation": "Residual pesticide, microbe, component and colour tests",
       "certifications": [
         "FSSC 22000",
         "Halal",
@@ -8230,15 +8256,20 @@
       "Processing-grade matcha and powdered green tea, in Japan and overseas",
       "Organic JAS since 2015, with organic sencha and matcha",
       "ISO 22000 since 2021; exporting since 2005",
-      "Kakegawa, Shizuoka tea maker, founded over 150 years ago"
+      "Kakegawa, Shizuoka tea maker, founded over 150 years ago",
+      "Tea garden in the Higashiyama district of Nissaka, Kakegawa, using the Chagusaba grass-mulch farming method"
     ],
     "sources": [
       {
         "label": "Wholesale page",
         "url": "https://www.cha8088.com/user_data/service"
+      },
+      {
+        "label": "About",
+        "url": "https://www.cha8088.com/user_data/en/corp01"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "hq": "Kakegawa, Shizuoka, Japan",
     "profile": {
       "origins": [
@@ -8289,7 +8320,10 @@
       "Organic JAS, FDA facility registration and Halal documents available",
       "Sample sets shipped internationally, usually within 1–2 weeks",
       "Replies within 2 business days, in English",
-      "Shizuoka, Fuji region: info@matcha-oroshi.com"
+      "Shizuoka, Fuji region: info@matcha-oroshi.com",
+      "Five series: Uji, Yame, a roasted nutty blend, a Shizuoka-Kagoshima blend, and hojicha",
+      "OEM cans from 240 cans; production orders take about 3–6 weeks",
+      "Phytosanitary certificates and multilingual labels for export"
     ],
     "sources": [
       {
@@ -8305,7 +8339,7 @@
     "hq": "Shizuoka, Japan",
     "profile": {
       "origins": [
-        "Japan"
+        "Japan (Uji, Yame, Shizuoka, Kagoshima)"
       ],
       "products": [
         "Ceremonial, café and confectionery matcha",
@@ -8313,7 +8347,7 @@
         "Private label"
       ],
       "organic": "Organic JAS support",
-      "minimumOrder": "Small lots accepted",
+      "minimumOrder": "Varies by grade; OEM cans from 240",
       "samples": "Sample sets, 1–2 weeks",
       "documentation": "Specifications and certificates on request",
       "certifications": [],
@@ -8415,7 +8449,13 @@
       "Whole-leaf tencha for in-store milling from 1 kg",
       "Private label cans from 100 units, sachets from 200",
       "In stock ships next business day from Tokyo; otherwise 1–2 weeks",
-      "COA, pesticide results and certificate of origin on request; 50% before shipping, 50% after"
+      "COA, pesticide results and certificate of origin on request; 50% before shipping, 50% after",
+      "Cultivars include Yutakamidori, Okumidori, Saemidori, Yabukita and Tsuyuhikari",
+      "First and second harvest, stone or machine milled",
+      "Partner program from 50 kg a month, priced FOB Tokyo",
+      "Custom-label cans in 30, 40 and 80 g; no custom blending",
+      "Tencha from US$190 per kg; 100 g mill-test sample US$19",
+      "Says shelf life is 1 year from production"
     ],
     "hq": "Tokyo",
     "sources": [
@@ -8438,9 +8478,13 @@
       {
         "label": "FAQ",
         "url": "https://rikyumatcha.co.jp/faq"
+      },
+      {
+        "label": "Origins",
+        "url": "https://rikyumatcha.co.jp/origins"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Japan (Uji, Nishio, Yame, Shizuoka, Kagoshima)"
@@ -9399,16 +9443,23 @@
       "Hands-on training, concept design and seasonal menu development",
       "100% matcha with no fillers; checked for Australian water and milk",
       "JAS, HACCP and FSSC 22000 listed",
-      "Ships Australia-wide"
+      "Ships Australia-wide",
+      "Matcha grades MO-2 to MO-7 sourced from around Mt. Fuji and other regions",
+      "Says it uses microwave sterilization and a -5°C cold chain",
+      "Offers OEM and collaborations"
     ],
     "hq": "Australia",
     "sources": [
       {
         "label": "Wholesale page",
         "url": "https://shiromatcha.com/pages/wholesale"
+      },
+      {
+        "label": "Home",
+        "url": "https://shiromatcha.com"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Japan (Shizuoka, Mt. Fuji area)"
@@ -9459,7 +9510,9 @@
       "Organic Uji ceremonial in 250 g, 500 g and 1 kg",
       "Sells SOKYO retail packs wholesale and offers OEM",
       "Entry-level to premium grades from regions across Japan",
-      "Ships by air or sea; about 7 days internationally"
+      "Ships by air or sea; about 7 days internationally",
+      "Bulk matcha includes Mie ceremonial, organic Uji and Nishio culinary",
+      "Hojicha powder from the Fuji area"
     ],
     "hq": "Japan",
     "sources": [
@@ -9472,7 +9525,7 @@
         "url": "https://sokyojapan.com/pages/easy-bulk"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Japan (Uji, Mie, Nishio)"
@@ -9716,7 +9769,8 @@
       "Also wholesales handmade matcha sweets",
       "For cafés, tearooms, restaurants, hotels, concept stores and events",
       "Apply for a wholesale account online",
-      "contact@matchado.co.uk; Edison Court, London W3"
+      "contact@matchado.co.uk; Edison Court, London W3",
+      "Says it has worked with IPPUDO, ANA and UNIQLO on collaborations and events"
     ],
     "sources": [
       {
@@ -9724,7 +9778,7 @@
         "url": "https://matchado.co.uk/pages/wholesale"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "hq": "London",
     "serves": [
       "eu"
