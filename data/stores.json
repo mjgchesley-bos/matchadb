@@ -32,6 +32,10 @@
       {
         "name": "Kettl",
         "evidence": "https://kettl.co/pages/locations"
+      },
+      {
+        "name": "Yamamasa Koyamaen",
+        "evidence": "https://kettl.co/collections/matcha-green-tea"
       }
     ],
     "note": "Kettl's matcha-focused shop, with to-go service and a private tasting counter.",
@@ -4087,6 +4091,10 @@
       {
         "name": "Blue Willow Tea",
         "evidence": "https://www.bluewillowtea.com/pages/visit-us"
+      },
+      {
+        "name": "Marukyu Koyamaen",
+        "evidence": "https://www.bluewillowtea.com/collections/matcha-deep-dive"
       }
     ],
     "note": "Blue Willow's Berkeley tea house: tea, matcha and teaware served and sold, with reservations for tastings.",
@@ -7234,7 +7242,12 @@
     "lat": 43.0305045,
     "lng": -87.9550245,
     "url": "http://rishi-tea.com",
-    "brands": [],
+    "brands": [
+      {
+        "name": "Hekisuien",
+        "evidence": "https://www.rishi-tea.com/collections/matcha-tea"
+      }
+    ],
     "evidence": "http://rishi-tea.com",
     "note": "Its own website lists matcha powder for sale with a price.",
     "checked": "2026-11-18"

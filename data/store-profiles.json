@@ -196,9 +196,9 @@
     ],
     "shop": [
       {
-        "name": "Shohaku stone-ground ceremonial matcha, 40 g",
+        "name": "Shohaku (Marukyu Koyamaen), 40 g",
         "price": "$46.00",
-        "note": "Also offered as a 100 g bag.",
+        "note": "Ceremonial grade, stone milled; its matcha guide says it is from Marukyu Koyamaen in Uji, Kyoto.",
         "url": "https://www.bluewillowtea.com/collections/matcha/products/shohaku-stone-ground-ceremonial-matcha"
       },
       {
@@ -208,9 +208,9 @@
         "url": "https://www.bluewillowtea.com/collections/matcha/products/wazuka-uji-jade-matcha"
       },
       {
-        "name": "Kinrin stone-ground ceremonial matcha, 40 g tin",
+        "name": "Kinrin (Marukyu Koyamaen), 40 g tin",
         "price": "$50.00",
-        "note": "",
+        "note": "Ceremonial grade, stone milled; its matcha guide says it is from Marukyu Koyamaen in Uji, Kyoto, for usucha or koicha.",
         "url": "https://www.bluewillowtea.com/collections/matcha/products/kinrin-ceremonial-matcha"
       },
       {
@@ -311,7 +311,87 @@
         "url": "https://kettl.co/pages/matcha-brewing-guide"
       }
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-15",
+    "shop": [
+      {
+        "name": "Hakusan Matcha (Yamamasa Koyamaen), from 30 g",
+        "price": "$45.00",
+        "note": "Its flagship matcha at Sen Mon Ten, made in collaboration with Yamamasa Koyamaen; Ogura, Uji.",
+        "url": "https://kettl.co/collections/matcha-green-tea"
+      },
+      {
+        "name": "Shunka Matcha (Yamamasa Koyamaen)",
+        "price": "$68.00",
+        "note": "Sourced exclusively for Kettl Matcha Sen Mon Ten, in collaboration with Yamamasa Koyamaen; Ogura, Uji.",
+        "url": "https://kettl.co/collections/matcha-green-tea"
+      },
+      {
+        "name": "Kiyona Matcha (Yamamasa Koyamaen), 40 g",
+        "price": "$45.00",
+        "note": "Stone milled by Masayoshi Koyama of Yamamasa Koyamaen.",
+        "url": "https://kettl.co/products/kiyona-matcha"
+      },
+      {
+        "name": "Uji Homare Matcha, 100 g",
+        "price": "$85.00",
+        "note": "Single-source first-harvest matcha from Uji.",
+        "url": "https://kettl.co/products/uji-homare-matcha"
+      },
+      {
+        "name": "Okuju Matcha, 30 g",
+        "price": "$45.00",
+        "note": "Its first fully custom matcha.",
+        "url": "https://kettl.co/products/okuju-matcha"
+      },
+      {
+        "name": "Hibiki Matcha, 20 g",
+        "price": "$52.00",
+        "note": "Koicha grade from the Hoshino Valley in Yame.",
+        "url": "https://kettl.co/products/hibiki-matcha"
+      },
+      {
+        "name": "Suiteki Matcha, 40 g",
+        "price": "$45.00",
+        "note": "Hand-harvested, from Nishio, Aichi. 100 g is $80.",
+        "url": "https://kettl.co/products/suiteki-matcha-100g"
+      },
+      {
+        "name": "Tsuchiyama Matcha, 20 g",
+        "price": "$38.00",
+        "note": "From Maruyasu in Shiga, open since 1872.",
+        "url": "https://kettl.co/products/tsuchiyama-matcha"
+      },
+      {
+        "name": "Gokasho Organic Saemidori Matcha, 20 g",
+        "price": "$85.00",
+        "note": "Single cultivar.",
+        "url": "https://kettl.co/products/saemidori-matcha-saemidorimo-cha"
+      },
+      {
+        "name": "Gokasho Organic Samidori Matcha, 20 g",
+        "price": "$70.00",
+        "note": "Single cultivar.",
+        "url": "https://kettl.co/products/organic-samidori-matcha-20g-%E6%9C%89%E6%A9%9F%E3%81%95%E3%81%BF%E3%81%A9%E3%82%8A"
+      },
+      {
+        "name": "Gokasho Organic Uji Hikari Matcha, 20 g",
+        "price": "$90.00",
+        "note": "Single cultivar.",
+        "url": "https://kettl.co/products/uji-hikari-matcha"
+      },
+      {
+        "name": "Tsubaki Matcha, 40 g",
+        "price": "$45.00",
+        "note": "Latte expression from Yame, Fukuoka.",
+        "url": "https://kettl.co/products/tsubaki-matcha-2"
+      },
+      {
+        "name": "Asanoka Organic Matcha, 100 g",
+        "price": "$75.00",
+        "note": "Single-cultivar organic for daily use.",
+        "url": "https://kettl.co/products/asanoka-organic-matcha"
+      }
+    ]
   },
   "kettl-sen-mon-ten": {
     "about": "Kettl Matcha Sen Mon Ten is a Brooklyn space Kettl designed for interaction, exploration and education about everything matcha. It hosts Kettl's partners for talks, classes and tastings, and has to-go service and a private tasting counter. Its classes include a 120-minute class on making a matcha latte with whisking, milk steaming and freehand latte art, held there.",
@@ -375,7 +455,87 @@
         "url": "https://kettl.co/pages/matcha-brewing-guide"
       }
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-15",
+    "shop": [
+      {
+        "name": "Hakusan Matcha (Yamamasa Koyamaen), from 30 g",
+        "price": "$45.00",
+        "note": "Its flagship matcha at Sen Mon Ten, made in collaboration with Yamamasa Koyamaen; Ogura, Uji.",
+        "url": "https://kettl.co/collections/matcha-green-tea"
+      },
+      {
+        "name": "Shunka Matcha (Yamamasa Koyamaen)",
+        "price": "$68.00",
+        "note": "Sourced exclusively for Kettl Matcha Sen Mon Ten, in collaboration with Yamamasa Koyamaen; Ogura, Uji.",
+        "url": "https://kettl.co/collections/matcha-green-tea"
+      },
+      {
+        "name": "Kiyona Matcha (Yamamasa Koyamaen), 40 g",
+        "price": "$45.00",
+        "note": "Stone milled by Masayoshi Koyama of Yamamasa Koyamaen.",
+        "url": "https://kettl.co/products/kiyona-matcha"
+      },
+      {
+        "name": "Uji Homare Matcha, 100 g",
+        "price": "$85.00",
+        "note": "Single-source first-harvest matcha from Uji.",
+        "url": "https://kettl.co/products/uji-homare-matcha"
+      },
+      {
+        "name": "Okuju Matcha, 30 g",
+        "price": "$45.00",
+        "note": "Its first fully custom matcha.",
+        "url": "https://kettl.co/products/okuju-matcha"
+      },
+      {
+        "name": "Hibiki Matcha, 20 g",
+        "price": "$52.00",
+        "note": "Koicha grade from the Hoshino Valley in Yame.",
+        "url": "https://kettl.co/products/hibiki-matcha"
+      },
+      {
+        "name": "Suiteki Matcha, 40 g",
+        "price": "$45.00",
+        "note": "Hand-harvested, from Nishio, Aichi. 100 g is $80.",
+        "url": "https://kettl.co/products/suiteki-matcha-100g"
+      },
+      {
+        "name": "Tsuchiyama Matcha, 20 g",
+        "price": "$38.00",
+        "note": "From Maruyasu in Shiga, open since 1872.",
+        "url": "https://kettl.co/products/tsuchiyama-matcha"
+      },
+      {
+        "name": "Gokasho Organic Saemidori Matcha, 20 g",
+        "price": "$85.00",
+        "note": "Single cultivar.",
+        "url": "https://kettl.co/products/saemidori-matcha-saemidorimo-cha"
+      },
+      {
+        "name": "Gokasho Organic Samidori Matcha, 20 g",
+        "price": "$70.00",
+        "note": "Single cultivar.",
+        "url": "https://kettl.co/products/organic-samidori-matcha-20g-%E6%9C%89%E6%A9%9F%E3%81%95%E3%81%BF%E3%81%A9%E3%82%8A"
+      },
+      {
+        "name": "Gokasho Organic Uji Hikari Matcha, 20 g",
+        "price": "$90.00",
+        "note": "Single cultivar.",
+        "url": "https://kettl.co/products/uji-hikari-matcha"
+      },
+      {
+        "name": "Tsubaki Matcha, 40 g",
+        "price": "$45.00",
+        "note": "Latte expression from Yame, Fukuoka.",
+        "url": "https://kettl.co/products/tsubaki-matcha-2"
+      },
+      {
+        "name": "Asanoka Organic Matcha, 100 g",
+        "price": "$75.00",
+        "note": "Single-cultivar organic for daily use.",
+        "url": "https://kettl.co/products/asanoka-organic-matcha"
+      }
+    ]
   },
   "kettl-los-feliz": {
     "about": "Kettl Los Feliz is Kettl's flagship café in Los Angeles, with a curated catalog of its best-selling teas, sweets and ceramics. It has to-go service, communal seating, an elevated mezzanine and a four-seat tasting counter.",
@@ -426,7 +586,87 @@
         "url": "https://kettl.co/pages/matcha-brewing-guide"
       }
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-15",
+    "shop": [
+      {
+        "name": "Hakusan Matcha (Yamamasa Koyamaen), from 30 g",
+        "price": "$45.00",
+        "note": "Its flagship matcha at Sen Mon Ten, made in collaboration with Yamamasa Koyamaen; Ogura, Uji.",
+        "url": "https://kettl.co/collections/matcha-green-tea"
+      },
+      {
+        "name": "Shunka Matcha (Yamamasa Koyamaen)",
+        "price": "$68.00",
+        "note": "Sourced exclusively for Kettl Matcha Sen Mon Ten, in collaboration with Yamamasa Koyamaen; Ogura, Uji.",
+        "url": "https://kettl.co/collections/matcha-green-tea"
+      },
+      {
+        "name": "Kiyona Matcha (Yamamasa Koyamaen), 40 g",
+        "price": "$45.00",
+        "note": "Stone milled by Masayoshi Koyama of Yamamasa Koyamaen.",
+        "url": "https://kettl.co/products/kiyona-matcha"
+      },
+      {
+        "name": "Uji Homare Matcha, 100 g",
+        "price": "$85.00",
+        "note": "Single-source first-harvest matcha from Uji.",
+        "url": "https://kettl.co/products/uji-homare-matcha"
+      },
+      {
+        "name": "Okuju Matcha, 30 g",
+        "price": "$45.00",
+        "note": "Its first fully custom matcha.",
+        "url": "https://kettl.co/products/okuju-matcha"
+      },
+      {
+        "name": "Hibiki Matcha, 20 g",
+        "price": "$52.00",
+        "note": "Koicha grade from the Hoshino Valley in Yame.",
+        "url": "https://kettl.co/products/hibiki-matcha"
+      },
+      {
+        "name": "Suiteki Matcha, 40 g",
+        "price": "$45.00",
+        "note": "Hand-harvested, from Nishio, Aichi. 100 g is $80.",
+        "url": "https://kettl.co/products/suiteki-matcha-100g"
+      },
+      {
+        "name": "Tsuchiyama Matcha, 20 g",
+        "price": "$38.00",
+        "note": "From Maruyasu in Shiga, open since 1872.",
+        "url": "https://kettl.co/products/tsuchiyama-matcha"
+      },
+      {
+        "name": "Gokasho Organic Saemidori Matcha, 20 g",
+        "price": "$85.00",
+        "note": "Single cultivar.",
+        "url": "https://kettl.co/products/saemidori-matcha-saemidorimo-cha"
+      },
+      {
+        "name": "Gokasho Organic Samidori Matcha, 20 g",
+        "price": "$70.00",
+        "note": "Single cultivar.",
+        "url": "https://kettl.co/products/organic-samidori-matcha-20g-%E6%9C%89%E6%A9%9F%E3%81%95%E3%81%BF%E3%81%A9%E3%82%8A"
+      },
+      {
+        "name": "Gokasho Organic Uji Hikari Matcha, 20 g",
+        "price": "$90.00",
+        "note": "Single cultivar.",
+        "url": "https://kettl.co/products/uji-hikari-matcha"
+      },
+      {
+        "name": "Tsubaki Matcha, 40 g",
+        "price": "$45.00",
+        "note": "Latte expression from Yame, Fukuoka.",
+        "url": "https://kettl.co/products/tsubaki-matcha-2"
+      },
+      {
+        "name": "Asanoka Organic Matcha, 100 g",
+        "price": "$75.00",
+        "note": "Single-cultivar organic for daily use.",
+        "url": "https://kettl.co/products/asanoka-organic-matcha"
+      }
+    ]
   },
   "paru-san-diego-ca": {
     "about": "PARU is a San Diego tea company founded by Amy Truong and Lani Gobaleza, who met on a study abroad trip in Japan in 2010 and relaunched the idea in 2017 with pop-ups and a monthly tea subscription. It sells specialty loose-leaf teas, matcha and tisanes, most from family-owned gardens in East and Southeast Asia, plus its own modern blends. It says San Diego Magazine named it Best Tea in San Diego in 2018 and 2019. Its retail shop is in La Jolla.",
@@ -616,7 +856,7 @@
   },
   "rishi-tea-botanicals-milwaukee-wi": {
     "about": "Rishi Tea & Botanicals is a Milwaukee tea and botanicals importer that says it works on a direct-trade basis with growers, travels to origin every year, and can trace each lot back to the farm. It says it was among the first companies to earn USDA organic certification, in November 2002.",
-    "matcha": "Rishi's matcha line covers ceremonial and everyday grades. It says its Ceremonial and Teahouse Matchas are first-harvest tencha from Kagoshima, and that its Barista and Everyday Matchas are bespoke blends of first and second flush, made for lattes and café drinks, from organic gardens in Kagoshima's volcanic soils where the leaves are shaded three to four weeks before harvest. It also offers single-cultivar matchas under the Hekisuien name (Asahi and Samidori, from Uji) and a Yame matcha, plus matcha sticks, sweet matcha and gift sets. Its own preparation tip: sift 1 tsp (1.5 g) into a bowl, add 2.5 oz (75 ml) of 160°F water and whisk.",
+    "matcha": "Rishi's matcha line covers ceremonial and everyday grades. It says its Ceremonial and Teahouse Matchas are first-harvest tencha from Kagoshima, and that its Barista and Everyday Matchas are bespoke blends of first and second flush, made for lattes and café drinks, from organic gardens in Kagoshima's volcanic soils where the leaves are shaded three to four weeks before harvest. It also offers single-cultivar matchas under the Hekisuien name (Asahi and Samidori, from Uji) and a Yame matcha, plus matcha sticks, sweet matcha and gift sets. Its own preparation tip: sift 1 tsp (1.5 g) into a bowl, add 2.5 oz (75 ml) of 160°F water and whisk. Rishi says Hekisuien, a family tea business in Uji, Kyoto established in 1867, is its exclusive source for its Hekisuien matchas.",
     "facts": [
       [
         "Address",
@@ -695,6 +935,30 @@
         "price": "$12.50",
         "note": "Matcha blended with cane sugar.",
         "url": "https://www.rishi-tea.com/products/sweet-matcha-powder"
+      },
+      {
+        "name": "Hekisuien Matcha Ukitsu, 30 g",
+        "price": "$62.00",
+        "note": "Classic Kyoto blend.",
+        "url": "https://www.rishi-tea.com/products/matcha-ukitsu"
+      },
+      {
+        "name": "Hekisuien Matcha Matsu no Midori, 30 g",
+        "price": "$45.00",
+        "note": "A family recipe it says is more than 50 years old.",
+        "url": "https://www.rishi-tea.com/products/hekisuien-matcha-matsu-no-midori"
+      },
+      {
+        "name": "Hekisuien Matcha Hekisui, 30 g",
+        "price": "$70.00",
+        "note": "",
+        "url": "https://www.rishi-tea.com/products/matcha-hekisui"
+      },
+      {
+        "name": "Hekisuien Matcha Houju, 30 g",
+        "price": "$80.00",
+        "note": "Its most premium matcha, it says.",
+        "url": "https://www.rishi-tea.com/products/matcha-houju"
       }
     ],
     "sources": [
