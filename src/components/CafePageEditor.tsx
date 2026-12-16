@@ -303,7 +303,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
       ) : (
         <>
           <div className="rounded-md outline-2 outline-dashed outline-transparent transition hover:outline-matcha/60">{view}</div>
-          <button type="button" onClick={() => setEditing(id)} aria-label={`Edit ${label}`} className={`absolute z-10 inline-flex items-center gap-1 rounded-full bg-matcha text-xs font-medium text-paper shadow-md hover:bg-forest ${small ? "-bottom-2 -right-2 h-7 w-7 justify-center" : "right-2 top-2 px-3.5 py-1.5"}`}>{small ? "✎" : <>&#9998; Edit {label}</>}</button>
+          <button type="button" onClick={() => setEditing(id)} aria-label={id === "photos" ? "Upload photos" : `Edit ${label}`} className={`absolute z-10 inline-flex items-center gap-1 rounded-full bg-matcha text-xs font-medium text-paper shadow-md hover:bg-forest ${small ? "-bottom-2 -right-2 h-7 w-7 justify-center" : "right-2 top-2 px-3.5 py-1.5"}`}>{small ? "✎" : id === "photos" ? <>+ Upload photos</> : <>&#9998; Edit {label}</>}</button>
         </>
       )}
     </div>

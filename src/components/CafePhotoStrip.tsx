@@ -35,17 +35,6 @@ export function CafeHero({ ids, name, lat, lng }: Place) {
     return (
       <div className="relative">
         <MiniMap lat={lat} lng={lng} label={`Map of ${name}`} hero />
-        <button
-          type="button"
-          onClick={() => {
-            const box = document.getElementById("comment-cafe");
-            box?.scrollIntoView({ behavior: "smooth", block: "center" });
-            box?.focus({ preventScroll: true });
-          }}
-          className="cafe-addphoto absolute left-4 top-4 border border-line-strong bg-paper-raised px-4 py-2.5 text-sm font-medium text-forest shadow-md hover:bg-matcha-soft"
-        >
-          + Add the first photo
-        </button>
       </div>
     );
   }

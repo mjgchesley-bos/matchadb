@@ -252,6 +252,7 @@ export function SupplierPageEditor() {
         <Link href={`/wholesale/${sup.slug}?v=${stamp}`} className="ml-auto w-full rounded-full bg-matcha px-6 py-3 text-center text-base font-medium text-paper shadow-sm hover:bg-forest sm:w-auto">View my public page</Link>
       </div>
 
+      <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,22rem)_minmax(0,1fr)]">
       <section className={box} aria-labelledby="sl-h">
         <h2 id="sl-h" className={h2}>Logo</h2>
         <p className="mt-1 text-sm text-ink-muted">Shown next to your name. A square or round logo with a transparent background (PNG) looks best. We shrink it to 512 px.</p>
@@ -265,22 +266,6 @@ export function SupplierPageEditor() {
             <input type="file" accept="image/jpeg,image/png,image/webp" className="sr-only" onChange={(e) => { void setImage("logo", e.target.files?.[0]); e.target.value = ""; }} />
           </label>
           {page.logo_path && <button type="button" disabled={busy} onClick={() => void clearImage("logo")} className="text-sm text-ink-muted underline hover:text-ink disabled:opacity-50">Remove logo</button>}
-        </div>
-      </section>
-
-      <section className={box} aria-labelledby="sc-h">
-        <h2 id="sc-h" className={h2}>Cover photo</h2>
-        <p className="mt-1 text-sm text-ink-muted">The big picture at the top of your page. Wide photos (about 3:1) look best.</p>
-        {page.cover_path && (
-          // eslint-disable-next-line @next/next/no-img-element -- supplier cover photo
-          <img src={cafeMediaUrl(page.cover_path)} alt="Your cover" className="mt-3 h-40 w-full rounded-sm border border-line object-cover sm:h-56" />
-        )}
-        <div className="mt-3 flex flex-wrap items-center gap-3">
-          <label className={`${pill} ${busy ? "pointer-events-none opacity-60" : ""}`}>
-            {page.cover_path ? "Change cover photo" : "Upload a cover photo"}
-            <input type="file" accept="image/jpeg,image/png,image/webp" className="sr-only" onChange={(e) => { void setImage("cover", e.target.files?.[0]); e.target.value = ""; }} />
-          </label>
-          {page.cover_path && <button type="button" disabled={busy} onClick={() => void clearImage("cover")} className="text-sm text-ink-muted underline hover:text-ink disabled:opacity-50">Remove cover photo</button>}
         </div>
       </section>
 
@@ -311,6 +296,24 @@ export function SupplierPageEditor() {
             Upload certificates
             <input type="file" multiple accept="application/pdf,image/jpeg,image/png,image/webp" className="sr-only" onChange={(e) => { void addCerts(e.target.files); e.target.value = ""; }} />
           </label>
+        </div>
+      </section>
+
+      </div>
+
+      <section className={box} aria-labelledby="sc-h">
+        <h2 id="sc-h" className={h2}>Cover photo</h2>
+        <p className="mt-1 text-sm text-ink-muted">The big picture at the top of your page. Wide photos (about 3:1) look best.</p>
+        {page.cover_path && (
+          // eslint-disable-next-line @next/next/no-img-element -- supplier cover photo
+          <img src={cafeMediaUrl(page.cover_path)} alt="Your cover" className="mt-3 h-40 w-full rounded-sm border border-line object-cover sm:h-56" />
+        )}
+        <div className="mt-3 flex flex-wrap items-center gap-3">
+          <label className={`${pill} ${busy ? "pointer-events-none opacity-60" : ""}`}>
+            {page.cover_path ? "Change cover photo" : "Upload a cover photo"}
+            <input type="file" accept="image/jpeg,image/png,image/webp" className="sr-only" onChange={(e) => { void setImage("cover", e.target.files?.[0]); e.target.value = ""; }} />
+          </label>
+          {page.cover_path && <button type="button" disabled={busy} onClick={() => void clearImage("cover")} className="text-sm text-ink-muted underline hover:text-ink disabled:opacity-50">Remove cover photo</button>}
         </div>
       </section>
 
