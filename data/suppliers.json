@@ -520,9 +520,13 @@
       {
         "label": "Wholesale page",
         "url": "https://chaism.store/pages/wholesale-contact"
+      },
+      {
+        "label": "Samples",
+        "url": "https://chaism.store/pages/faq"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "catalog": [
       {
         "name": "Ceremonial grade matcha for cafés and shops",
@@ -551,7 +555,7 @@
       ],
       "organic": "USDA organic options",
       "minimumOrder": "Not stated on their site",
-      "samples": "Not stated on their site",
+      "samples": "Ask for samples with wholesale pricing",
       "documentation": "Not stated on their site",
       "certifications": [
         "USDA Organic"
@@ -922,9 +926,13 @@
       {
         "label": "Wholesale page",
         "url": "https://drinkdona.com/pages/wholesale"
+      },
+      {
+        "label": "Testing and documents",
+        "url": "https://drinkdona.com/pages/faq"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "catalog": [
       {
         "name": "First Flush Ceremonial Matcha",
@@ -951,7 +959,7 @@
       "organic": "Not stated on their site",
       "minimumOrder": "Not stated on their site",
       "samples": "Not stated on their site",
-      "documentation": "Not stated on their site",
+      "documentation": "Says its matcha is tested regularly for radiation and heavy metals",
       "certifications": [],
       "customers": "Cafés and other businesses with a tea menu",
       "privateLabel": "Not stated on their site",
@@ -1078,7 +1086,7 @@
         "url": "https://funky-matcha.com/pages/matcha-wholesale"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "serves": [
       "eu",
       "us",
@@ -1116,7 +1124,7 @@
         "White label matcha"
       ],
       "organic": "Not stated on their site",
-      "minimumOrder": "Not stated on their site",
+      "minimumOrder": "Flexible, depending on product and format",
       "samples": "Sample pack on request",
       "documentation": "Not stated on their site",
       "certifications": [],
@@ -1154,9 +1162,13 @@
       {
         "label": "Wholesale page",
         "url": "https://golde.co/pages/wholesale"
+      },
+      {
+        "label": "Samples",
+        "url": "https://golde.co/pages/faq"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "catalog": [
       {
         "name": "Pure Matcha",
@@ -1181,7 +1193,7 @@
       ],
       "organic": "Organically grown",
       "minimumOrder": "Not stated on their site",
-      "samples": "Not stated on their site",
+      "samples": "Its FAQ says it cannot offer samples at this time",
       "documentation": "Third-party lab testing",
       "certifications": [],
       "customers": "Cafés, retail shops and corporate gifting",
@@ -2089,9 +2101,13 @@
       {
         "label": "Wholesale page",
         "url": "https://www.kyotoyamasan.com/matcha-wholesale-from-japan/"
+      },
+      {
+        "label": "Samples",
+        "url": "https://www.kyotoyamasan.com"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "serves": [
       "intl"
     ],
@@ -2147,7 +2163,7 @@
       ],
       "organic": "Organic teas offered",
       "minimumOrder": "Not stated on their site",
-      "samples": "Not stated on their site",
+      "samples": "Samples can be requested with pricing",
       "documentation": "Tested for trace chemicals, microbes and radiation",
       "certifications": [],
       "customers": "Tea businesses and cafés worldwide",
@@ -2388,9 +2404,13 @@
       {
         "label": "Wholesale page",
         "url": "https://mantramatcha.com/pages/wholesale"
+      },
+      {
+        "label": "Certifications",
+        "url": "https://mantramatcha.com/pages/faq"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Japan (near Uji)"
@@ -2403,7 +2423,9 @@
       "minimumOrder": "Not stated on their site",
       "samples": "Not stated on their site",
       "documentation": "Not stated on their site",
-      "certifications": [],
+      "certifications": [
+        "USDA Organic"
+      ],
       "customers": "Not stated on their site",
       "privateLabel": "Not stated on their site",
       "shipping": "Not stated on their site",
@@ -2717,9 +2739,13 @@
       {
         "label": "Wholesale",
         "url": "https://www.matchamaiden.com/matcha-wholesale/"
+      },
+      {
+        "label": "Certifications",
+        "url": "https://www.matchamaiden.com/faqs/"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "catalog": [
       {
         "name": "Organic Matcha Powder 1 kg",
@@ -2749,7 +2775,9 @@
       "minimumOrder": "Not stated on their site",
       "samples": "Not stated on their site",
       "documentation": "Not stated on their site",
-      "certifications": [],
+      "certifications": [
+        "JAS Organic"
+      ],
       "customers": "Cafés, studios, small businesses, distributors and manufacturers",
       "privateLabel": "Not stated on their site",
       "shipping": "Not stated on their site",
@@ -2837,9 +2865,13 @@
       {
         "label": "Wholesale page",
         "url": "https://www.matchanudewholesale.com/"
+      },
+      {
+        "label": "Certifications",
+        "url": "https://matchanude.com/pages/faq"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "hq": "Asheville, North Carolina",
     "serves": [
       "us"
@@ -2857,7 +2889,10 @@
       "minimumOrder": "Not stated on their site",
       "samples": "Sample on request; 20 g samplers sold",
       "documentation": "Third-party testing",
-      "certifications": [],
+      "certifications": [
+        "JAS Organic",
+        "USDA Organic"
+      ],
       "customers": "Retailers, cafés and wellness spaces",
       "privateLabel": "Not stated on their site",
       "shipping": "Not stated on their site",
@@ -3387,9 +3422,13 @@
       {
         "label": "Wholesale page",
         "url": "https://www.matchaeologist.com/pages/wholesale"
+      },
+      {
+        "label": "Testing and documents",
+        "url": "https://www.matchaeologist.com/pages/faqs"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "serves": [
       "us"
     ],
@@ -3430,7 +3469,7 @@
       "organic": "Not stated on their site",
       "minimumOrder": "Not stated on their site",
       "samples": "Not stated on their site",
-      "documentation": "Not stated on their site",
+      "documentation": "Says it tests regularly for bacteria and heavy metals",
       "certifications": [],
       "customers": "Baristas, chefs, pastry makers, chocolatiers and tea sommeliers",
       "privateLabel": "Not stated on their site",
@@ -3539,9 +3578,13 @@
       {
         "label": "Wholesale page",
         "url": "https://www.microingredients.com/pages/wholesale"
+      },
+      {
+        "label": "Samples",
+        "url": "https://www.microingredients.com/pages/faqs"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Not stated on their site"
@@ -3553,8 +3596,8 @@
       ],
       "organic": "Organic matcha listed",
       "minimumOrder": "Not stated on their site",
-      "samples": "Not stated on their site",
-      "documentation": "Not stated on their site",
+      "samples": "No free samples at the moment",
+      "documentation": "Says products are third-party lab tested for heavy metals and micro-organisms",
       "certifications": [],
       "customers": "Not stated on their site",
       "privateLabel": "Not stated on their site",
@@ -3888,9 +3931,13 @@
       {
         "label": "Wholesale page",
         "url": "https://namimatcha.com/pages/wholesale-application"
+      },
+      {
+        "label": "Testing and documents",
+        "url": "https://namimatcha.com/pages/faq"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "serves": [
       "us"
     ],
@@ -3938,7 +3985,7 @@
       "organic": "Organic Okumidori",
       "minimumOrder": "Not stated on their site",
       "samples": "Not stated on their site",
-      "documentation": "Not stated on their site",
+      "documentation": "Says all its matcha is tested for heavy metals and impurities",
       "certifications": [],
       "customers": "Cafés and retailers",
       "privateLabel": "Not stated on their site",
@@ -4272,9 +4319,13 @@
       {
         "label": "Wholesale page",
         "url": "https://www.ochaandco.com/en-us/pages/wholesale"
+      },
+      {
+        "label": "Certifications",
+        "url": "https://www.ochaandco.com"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "serves": [
       "us",
       "eu"
@@ -4303,7 +4354,10 @@
       "minimumOrder": "Not stated on their site",
       "samples": "Not stated on their site",
       "documentation": "Not stated on their site",
-      "certifications": [],
+      "certifications": [
+        "JAS organic (most teas)",
+        "Ecocert organic (most teas)"
+      ],
       "customers": "Cafés, retailers, hotels, restaurants and spas",
       "privateLabel": "Not stated on their site",
       "shipping": "Worldwide from Japan",
@@ -4764,7 +4818,7 @@
         "url": "https://ujimatchatea.com/pages/wholesale-matcha"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "serves": [
       "us",
       "intl"
@@ -4822,7 +4876,7 @@
       "organic": "JAS certified organic options",
       "minimumOrder": "1 kg for most grades",
       "samples": "About 800 yen each plus shipping",
-      "documentation": "Not stated on their site",
+      "documentation": "Country-specific lab testing can be arranged at cost, with the report",
       "certifications": [
         "JAS"
       ],
@@ -5770,7 +5824,7 @@
         "url": "https://taooftea.com/wholesale/"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "serves": [
       "us"
     ],
@@ -5839,7 +5893,7 @@
       ],
       "organic": "QAI organic certification",
       "minimumOrder": "$50",
-      "samples": "Not stated on their site",
+      "samples": "Tasting samples for wholesale customers, for a nominal charge",
       "documentation": "Not stated on their site",
       "certifications": [],
       "customers": "Cafés, restaurants and stores",
@@ -6531,15 +6585,21 @@
       "Online ordering through stashteabusiness.com",
       "New accounts: Wholesale@yamamotoyama.com",
       "Matcha sencha and matcha genmaicha in bags and loose leaf",
-      "US office in Los Angeles"
+      "US office in Los Angeles",
+      "Says all its teas are Kosher certified by KOF-K",
+      "Says its Pomona, California production facility is SQF accredited"
     ],
     "sources": [
       {
         "label": "Wholesale page",
         "url": "https://yamamotoyama.com/pages/wholesale"
+      },
+      {
+        "label": "About",
+        "url": "https://yamamotoyama.com/pages/about-us"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "hq": "Los Angeles, California"
   },
   {
@@ -6676,7 +6736,7 @@
         "url": "https://yunomi.life/pages/wholesale"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "serves": [
       "intl"
     ],
@@ -6714,7 +6774,7 @@
       ],
       "organic": "JAS organic options",
       "minimumOrder": "No minimum order",
-      "samples": "Not stated on their site",
+      "samples": "Generally no free samples; a discount is offered instead",
       "documentation": "Not stated on their site",
       "certifications": [
         "JAS on certified items"
@@ -7314,9 +7374,13 @@
       {
         "label": "Private label",
         "url": "https://www.kyosun.com/en/private-label/"
+      },
+      {
+        "label": "Certifications",
+        "url": "https://www.kyosun.com/en/our-certificates/"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Japan"
@@ -7331,7 +7395,10 @@
       "minimumOrder": "Shown after registration",
       "samples": "50 g samples of each grade",
       "documentation": "Published test results",
-      "certifications": [],
+      "certifications": [
+        "HACCP",
+        "Organic certificate"
+      ],
       "customers": "Retailers, businesses and start-ups",
       "privateLabel": "Flexible private label",
       "shipping": "Europe and worldwide",
@@ -7783,7 +7850,7 @@
         "url": "https://allreasons.eu/private-label"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Japan (including Yame)",
@@ -7797,7 +7864,7 @@
       ],
       "organic": "EU Organic options",
       "minimumOrder": "25 kg bulk; less in the wholesale shop",
-      "samples": "Not stated on their site",
+      "samples": "Sample orders welcome before committing to bulk",
       "documentation": "Lab tested",
       "certifications": [
         "ISO 22000",
@@ -7924,7 +7991,7 @@
         "url": "https://www.maruhori.co.jp/profile/"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Japan (Kakegawa, Shizuoka)"
@@ -7937,7 +8004,7 @@
       ],
       "organic": "Organic JAS certified",
       "minimumOrder": "A few dozen kilograms",
-      "samples": "Not stated on their site",
+      "samples": "Makes sample blends for approval in custom blend projects",
       "documentation": "Not stated on their site",
       "certifications": [
         "ISO 22000",
@@ -8109,9 +8176,13 @@
       {
         "label": "Company",
         "url": "https://meiyo.co.jp/company/"
+      },
+      {
+        "label": "Testing and documents",
+        "url": "https://meiyo.co.jp/quality/"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "hq": "Fujieda, Shizuoka, Japan",
     "profile": {
       "origins": [
@@ -8126,7 +8197,7 @@
       "organic": "Certified organic ingredients available",
       "minimumOrder": "Not stated on their site",
       "samples": "Not stated on their site",
-      "documentation": "Not stated on their site",
+      "documentation": "Sample inspection includes residual pesticide testing",
       "certifications": [
         "FSSC 22000",
         "Halal",
@@ -8230,7 +8301,7 @@
         "url": "https://matcha-oroshi.com/en/"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "hq": "Shizuoka, Japan",
     "profile": {
       "origins": [
@@ -8242,7 +8313,7 @@
         "Private label"
       ],
       "organic": "Organic JAS support",
-      "minimumOrder": "Not stated on their site",
+      "minimumOrder": "Small lots accepted",
       "samples": "Sample sets, 1–2 weeks",
       "documentation": "Specifications and certificates on request",
       "certifications": [],
@@ -8448,9 +8519,17 @@
       {
         "label": "Home page",
         "url": "https://focusgreen.eu/"
+      },
+      {
+        "label": "Samples",
+        "url": "https://focusgreen.eu/ready-matcha-latte-3in1/"
+      },
+      {
+        "label": "Order minimums",
+        "url": "https://focusgreen.eu/our-company/"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "hq": "Europe",
     "profile": {
       "origins": [
@@ -8462,8 +8541,8 @@
         "Capsules"
       ],
       "organic": "Not stated on their site",
-      "minimumOrder": "Not stated on their site",
-      "samples": "Not stated on their site",
+      "minimumOrder": "Set case by case",
+      "samples": "Product samples offered",
       "documentation": "Not stated on their site",
       "certifications": [],
       "customers": "Distributors, vending operators, offices and hotels",
@@ -8621,7 +8700,7 @@
         "url": "https://aumatcha.com.au/products/sample"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Japan (Uji, Shizuoka, Kagoshima, Nishio, Yame)"
@@ -8634,7 +8713,7 @@
       "organic": "Not stated on their site",
       "minimumOrder": "1 kg online; 10 kg for wholesale pricing",
       "samples": "$10 sample pack",
-      "documentation": "Not stated on their site",
+      "documentation": "Specifications, batch information and certificates of analysis for applicable products",
       "certifications": [],
       "customers": "Cafés, restaurants, bakeries and food makers",
       "privateLabel": "Not stated on their site",
@@ -8773,7 +8852,7 @@
         "url": "https://dolcesuperfoods.com/pages/private-label"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Not stated on their site"
@@ -8787,7 +8866,7 @@
       "organic": "Organic matcha",
       "minimumOrder": "100 units for private label",
       "samples": "Not stated on their site",
-      "documentation": "Not stated on their site",
+      "documentation": "Product spec sheets on its private-label page",
       "certifications": [
         "SQF facility"
       ],
@@ -8836,7 +8915,7 @@
         "url": "https://www.genuinetea.ca/pages/private-label"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Japan (Uji)"
@@ -8848,7 +8927,7 @@
         "Bulk tea"
       ],
       "organic": "Organic spring Okumidori",
-      "minimumOrder": "Not stated on their site",
+      "minimumOrder": "No minimum for wholesale orders; custom and private-label programs have their own minimums",
       "samples": "Not stated on their site",
       "documentation": "Not stated on their site",
       "certifications": [
@@ -9086,7 +9165,7 @@
         "url": "https://nakaimatcha.com/pages/wholesale-catalog"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Japan (Kyoto, Kirishima in Kagoshima)"
@@ -9100,8 +9179,11 @@
       "organic": "Organic and conventional",
       "minimumOrder": "2 kg for powder",
       "samples": "Kit for $24 shipping",
-      "documentation": "Not stated on their site",
-      "certifications": [],
+      "documentation": "Organic certificates and lot documents; test results for some teas",
+      "certifications": [
+        "USDA Organic (organic teas)",
+        "JAS (organic teas)"
+      ],
       "customers": "Cafés, restaurants, hotels, roasters and retailers",
       "privateLabel": "Private label for approved partners, from 100 units",
       "shipping": "From Kyoto to 15 countries",
@@ -9585,7 +9667,7 @@
         "url": "https://matchasome.com/pages/wholesale"
       }
     ],
-    "verified": "2026-12-13",
+    "verified": "2026-12-16",
     "hq": "Berlin",
     "serves": [
       "eu"
@@ -9603,7 +9685,9 @@
       "minimumOrder": "No minimum order",
       "samples": "Not stated on their site",
       "documentation": "Lab tested",
-      "certifications": [],
+      "certifications": [
+        "DE-ÖKO-070"
+      ],
       "customers": "Cafés, restaurants and retailers",
       "privateLabel": "Not stated on their site",
       "shipping": "Within 72 hours; free from €200",
@@ -10495,7 +10579,7 @@
         "url": "https://www.newbyteas.com/en-us/pages/about-us"
       }
     ],
-    "verified": "2026-12-15",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Japan (Uji)"
@@ -10506,7 +10590,7 @@
       "organic": "Not stated on the pages read",
       "minimumOrder": "Not stated on the pages read",
       "samples": "Not stated on the pages read",
-      "documentation": "Not stated on the pages read",
+      "documentation": "Says all teas are tested by Eurofins for over 600 pesticides",
       "certifications": [],
       "customers": "Hotels, restaurants, cafés and spas",
       "privateLabel": "Not stated on the pages read",
@@ -10562,7 +10646,7 @@
         "url": "https://soarorganics.com/en-us"
       }
     ],
-    "verified": "2026-12-15",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Japan"
@@ -10574,7 +10658,7 @@
       "organic": "Says its matcha and hojicha are certified organic",
       "minimumOrder": "Bulk: none (from 500 g). Retail packs: 20 units on a first order",
       "samples": "For verified businesses, subject to availability; $12 flat shipping",
-      "documentation": "Not stated on the pages read",
+      "documentation": "Says it uses independent lab testing for purity and contaminants",
       "certifications": [],
       "customers": "Grocers, specialty stores and cafés",
       "privateLabel": "Not stated on the pages read",
@@ -10705,7 +10789,7 @@
         "url": "https://matchavillage.com/contact/"
       }
     ],
-    "verified": "2026-12-15",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "China (Jingshan, Hangzhou)"
@@ -10719,7 +10803,10 @@
       "minimumOrder": "Not stated; packs run from 1 kg to 20 kg cartons",
       "samples": "Not stated on the pages read",
       "documentation": "Says each batch is tested; reports not shown",
-      "certifications": [],
+      "certifications": [
+        "EU Organic",
+        "USDA Organic"
+      ],
       "customers": "Wholesale buyers and brands needing OEM/ODM",
       "privateLabel": "OEM/ODM with custom foil bags and tins",
       "shipping": "Not stated on the pages read",
@@ -10767,7 +10854,7 @@
         "url": "https://japanesetea.sg/matcha/matcha-wholesale"
       }
     ],
-    "verified": "2026-12-15",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Japan"
@@ -10784,7 +10871,7 @@
       "documentation": "Not stated on the pages read",
       "certifications": [],
       "customers": "Cafés, coffee chains, restaurants, hotels, bakeries, gelato and dessert shops, gifting and event companies",
-      "privateLabel": "Not stated on the pages read",
+      "privateLabel": "No OEM manufacturing; white-label with its own house blends is possible",
       "shipping": "Not stated on the pages read",
       "pricing": "Wholesale pricing on request"
     }
@@ -10894,7 +10981,7 @@
         "url": "https://matcha-karu.com/en/pages/matcha-b2b-matcha-for-cafes-restaurants-and-resale"
       }
     ],
-    "verified": "2026-12-15",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Japan (Nishio)"
@@ -10912,7 +10999,7 @@
         "EU organic (DE-ÖKO-006), as stated; no certificate shown"
       ],
       "customers": "Cafés, restaurants and retailers",
-      "privateLabel": "Not stated on the page read",
+      "privateLabel": "Blank tins for your own brand from 10; your design labelled from 200 tins",
       "shipping": "Says it ships within 24 hours on business days",
       "pricing": "Net and tiered prices after B2B approval"
     }
@@ -10962,7 +11049,7 @@
         "url": "https://www.matcha-magic.de/"
       }
     ],
-    "verified": "2026-12-15",
+    "verified": "2026-12-16",
     "profile": {
       "origins": [
         "Japan"
@@ -10976,7 +11063,9 @@
       "minimumOrder": "Not stated on the pages read",
       "samples": "Not stated on the pages read",
       "documentation": "Catalog download offered",
-      "certifications": [],
+      "certifications": [
+        "DE-ÖKO-022"
+      ],
       "customers": "Cafés, restaurants, retailers and brands wanting their own label",
       "privateLabel": "Own brand, private label and white label; design, packaging and branding support",
       "shipping": "Not stated on the pages read",
