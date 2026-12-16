@@ -36,7 +36,7 @@ const OFFER_ICONS: [RegExp, React.ReactNode][] = [
 ];
 const CHECK = <path d="M5 12.500l4.500 4.500L19 7.500" />;
 
-export function AboutCard({ id, name, story, matcha, matchaLabel = "Our matcha", offers = [], facts = [], logo, className = "mt-6", split }: Props & { split?: "story" | "matcha" }) {
+export function AboutCard({ id, name, story, matcha, matchaLabel = "Our matcha", offers = [], facts = [], logo, className = "mt-6", split, hideName = false, bare = false }: Props & { split?: "story" | "matcha"; hideName?: boolean; bare?: boolean }) {
   const mono = "font-mono text-xs uppercase tracking-[0.2em] text-forest";
   const text = (story ?? "").trim();
   // the first sentence carries the card; the rest reads underneath it
@@ -65,7 +65,7 @@ export function AboutCard({ id, name, story, matcha, matchaLabel = "Our matcha",
   const side = showMatcha && !!text;
   return (
     <section aria-labelledby={id} className={`${className} overflow-hidden rounded-md border-2 border-matcha bg-paper-raised shadow-sm`}>
-      <div className="relative overflow-hidden border-b-2 border-matcha/30 bg-gradient-to-br from-matcha-soft via-matcha-soft to-paper-raised px-5 py-6 sm:px-8 sm:py-7">
+      {!bare && <div className="relative overflow-hidden border-b-2 border-matcha/30 bg-gradient-to-br from-matcha-soft via-matcha-soft to-paper-raised px-5 py-6 sm:px-8 sm:py-7">
         <span aria-hidden="true" className="pointer-events-none absolute -bottom-10 right-4 select-none font-display text-[9rem] leading-none text-matcha/10">茶</span>
         <div className="relative flex items-center gap-4">
           {logo && (
@@ -74,10 +74,10 @@ export function AboutCard({ id, name, story, matcha, matchaLabel = "Our matcha",
           )}
           <div className="min-w-0">
             <h2 id={id} className={mono}>About<span className="sr-only"> {name}</span></h2>
-            <p aria-hidden="true" className="mt-1 font-display text-2xl font-semibold leading-tight text-ink text-balance sm:text-3xl">{name}</p>
+            {!hideName && <p aria-hidden="true" className="mt-1 font-display text-2xl font-semibold leading-tight text-ink text-balance sm:text-3xl">{name}</p>}
           </div>
         </div>
-      </div>
+      </div>}
 
       {(text || showMatcha) && (
         <div className={`grid gap-6 p-5 sm:p-8 ${side ? "lg:grid-cols-[minmax(0,1.6fr)_minmax(0,1fr)] lg:gap-8" : ""}`}>

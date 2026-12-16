@@ -8,6 +8,8 @@ import { formatPlace } from "@/lib/cafe-types";
 import { getStores, getStoreProfile } from "@/lib/stores";
 import { AboutCard } from "@/components/AboutCard";
 import { CultivarMap } from "@/components/CultivarMap";
+import { MiniMap } from "@/components/MiniMap";
+import { BrandLogo } from "@/components/product-cards";
 import { getBrandProducts } from "@/lib/db";
 import { PRODUCERS } from "@/lib/producers";
 import { REGION_COORDINATES } from "@/lib/regions";
@@ -41,13 +43,17 @@ export default async function StorePage({ params }: { params: Promise<{ lang: st
   if (!s) notFound();
   const place = formatPlace(s, lang);
   const profile = getStoreProfile(s.id);
+  // Shop items that name one of the store's brands sit under that brand's card; the rest are gear and other goods.
+  const brandOf = (name: string) => s.brands.find((b) => name.toLowerCase().includes(b.name.toLowerCase()))?.name;
   // The brands this store carries, each with its MatchaDB brand page and, where we have written one, the producer's page and a pin for where the producer is.
   const sourced = await Promise.all(s.brands.map(async (b) => {
     const prod = PRODUCERS.find((p) => p.brand === b.name);
     const region = prod ? REGION_COORDINATES[prod.base] : undefined;
     const count = region ? (await getBrandProducts(b.name)).length : 0;
-    return { b, prod, region, count };
+    const items = (profile?.shop ?? []).filter((x) => brandOf(x.name) === b.name).map((x) => ({ ...x, name: x.name.split(` (${b.name})`).join("") }));
+    return { b, prod, region, count, items };
   }));
+  const gear = (profile?.shop ?? []).filter((x) => !brandOf(x.name));
   const directions = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(`${s.name}, ${place}`)}`;
   return (
     <main className="flex-1 max-w-3xl mx-auto w-full px-6 py-10">
@@ -86,57 +92,74 @@ export default async function StorePage({ params }: { params: Promise<{ lang: st
           </a>
         </p>
       </header>
-      {profile && (profile.about || profile.matcha || (profile.facts?.length ?? 0) > 0) && (
-        <AboutCard id="store-about" name={s.name} story={profile.about} matcha={profile.matcha} matchaLabel="The matcha" facts={(profile.facts ?? []) as [string, string][]} />
+      <div className="mt-6"><MiniMap lat={s.lat} lng={s.lng} label={`Map of ${s.name}`} hero /></div>
+      <div className="mt-6 grid items-start gap-6 lg:grid-cols-2">
+        {profile?.hours && profile.hours.length > 0 ? (
+          <section aria-labelledby="store-hours" className="rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm sm:p-6">
+            <h2 id="store-hours" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Opening hours</h2>
+            <ul className="mt-3 flex flex-col gap-1 text-sm text-ink">{profile.hours.map((h) => <li key={h}>{h}</li>)}</ul>
+            <p className="mt-2 text-xs text-ink-faint">From their website (checked {profile.checked ?? s.checked}); check before you go.</p>
+          </section>
+        ) : null}
+        <div className={`rounded-sm border border-line bg-paper-raised p-5 sm:p-6 ${profile?.hours?.length ? "" : "lg:col-span-2"}`}>
+          <ProductRating key={s.commentsFrom ?? s.id} cafeId={s.commentsFrom ?? s.id} productName={s.name} className="rounded-sm border border-line bg-paper px-4 py-3 max-w-md" />
+        </div>
+      </div>
+      {profile && (profile.about || (!sourced.length && profile.matcha)) && (
+        <AboutCard id="store-about" name={s.name} story={withoutName(profile.about)} matcha={sourced.length ? null : profile.matcha} matchaLabel="The matcha" hideName />
       )}
-      {profile?.hours && profile.hours.length > 0 && (
-        <section aria-labelledby="store-hours" className="mt-6 rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm sm:p-6">
-          <h2 id="store-hours" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Opening hours</h2>
-          <ul className="mt-3 flex flex-col gap-1 text-sm text-ink">{profile.hours.map((h) => <li key={h}>{h}</li>)}</ul>
-          <p className="mt-2 text-xs text-ink-faint">From their website (checked {profile.checked ?? s.checked}); check before you go.</p>
+      {sourced.map(({ b, prod, items }) => (
+        <section key={b.name} aria-label={`${b.name} matcha at ${s.name}`} className="mt-6 overflow-hidden rounded-md border-2 border-matcha bg-paper-raised shadow-sm">
+          <div className="flex flex-wrap items-center gap-x-6 gap-y-3 border-b-2 border-matcha/30 bg-gradient-to-br from-matcha-soft to-paper-raised px-5 py-5 sm:px-7">
+            <Link href={`/brands/${encodeURIComponent(b.name)}`} aria-label={`${b.name} on MatchaDB`} className="shrink-0">
+              <BrandLogo brandName={b.name} size={56} maxWidth={220} allowTallerThanSize plain />
+            </Link>
+            <div className="min-w-0">
+              <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">The matcha</h2>
+              <p className="mt-1 font-display text-xl font-semibold text-ink">{b.name}</p>
+              {prod && <p className="text-sm text-ink-muted">{prod.kind}, based in {prod.basedIn}</p>}
+            </div>
+          </div>
+          <div className="p-5 sm:p-7">
+            {sourced.length === 1 && profile?.matcha && <p className="max-w-prose text-sm leading-relaxed text-ink">{profile.matcha}</p>}
+            <p className="mt-3 flex flex-wrap gap-x-5 gap-y-1 text-sm">
+              <Link href={`/brands/${encodeURIComponent(b.name)}`} className="text-matcha underline hover:text-forest">All {b.name} matcha on MatchaDB</Link>
+              {prod && <Link href={`/producers/${prod.slug}`} className="text-matcha underline hover:text-forest">The story of {prod.name}</Link>}
+              <a href={b.evidence} target="_blank" rel="noopener noreferrer" className="text-matcha underline hover:text-forest">Where {s.name} says it carries it ↗</a>
+            </p>
+            {items.length > 0 && (
+              <>
+                <p className="mt-5 text-sm text-ink-muted">{b.name} matcha in {s.name}&rsquo;s own shop. Prices and stock are theirs and were checked {profile?.checked ?? s.checked}, so check the product page.</p>
+                <ShopGrid items={items} />
+              </>
+            )}
+          </div>
         </section>
-      )}
-      {profile?.shop && profile.shop.length > 0 && (
+      ))}
+      {gear.length > 0 && (
         <section aria-labelledby="store-shop" className="mt-6 overflow-hidden rounded-md border-2 border-gold bg-gradient-to-br from-gold-soft to-paper-raised shadow-sm">
           <div className="border-b-2 border-gold/40 px-5 py-4 sm:px-7">
-            <h2 id="store-shop" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Matcha and matcha gear</h2>
-            <p className="mt-1 text-sm text-ink-muted">Sold in {s.name}&rsquo;s own online shop. Prices and stock are theirs and were checked {profile.checked ?? s.checked}, so check the product page.</p>
+            <h2 id="store-shop" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">{sourced.length ? "Matcha gear and more" : "Matcha and matcha gear"}</h2>
+            <p className="mt-1 text-sm text-ink-muted">Sold in {s.name}&rsquo;s own online shop. Prices and stock are theirs and were checked {profile?.checked ?? s.checked}, so check the product page.</p>
           </div>
-          <ul className="grid gap-3 p-5 sm:grid-cols-2 sm:p-7">
-            {profile.shop.map((x) => (
-              <li key={x.name + x.url} className="flex flex-col rounded-md border-2 border-line bg-paper-raised px-4 py-3 shadow-sm">
-                <p className="flex flex-wrap items-baseline justify-between gap-2"><span className="font-display text-lg font-semibold text-ink">{x.name}</span>{x.price && <span className="tabular-nums text-ink-muted">{x.price}</span>}</p>
-                {x.note && <p className="mt-1 text-sm text-ink-muted">{x.note}</p>}
-                <a href={x.url} target="_blank" rel="nofollow noopener noreferrer" className="mt-auto pt-3 text-sm text-matcha underline hover:text-forest">View in their shop ↗</a>
-              </li>
-            ))}
-          </ul>
+          <div className="p-5 sm:p-7"><ShopGrid items={gear} /></div>
         </section>
       )}
-      {sourced.length > 0 && (
+      {sourced.some((x) => x.prod && x.region) && (
         <section aria-labelledby="store-brands" className="mt-6 rounded-md border-2 border-line bg-paper-raised p-5 shadow-sm sm:p-6">
           <h2 id="store-brands" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Where the matcha comes from</h2>
           <ul className="mt-4 flex flex-col gap-6">
-            {sourced.map(({ b, prod, region, count }) => (
+            {sourced.filter((x) => x.prod && x.region).map(({ b, prod, region, count }) => prod && region && (
               <li key={b.name}>
-                <p className="font-display text-xl font-semibold text-ink">{b.name}</p>
-                {prod && <p className="mt-1 text-sm text-ink-muted">{prod.kind}, based in {prod.basedIn}. {prod.headline}.</p>}
-                <p className="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-sm">
-                  <Link href={`/brands/${encodeURIComponent(b.name)}`} className="text-matcha underline hover:text-forest">All {b.name} matcha on MatchaDB</Link>
-                  {prod && <Link href={`/producers/${prod.slug}`} className="text-matcha underline hover:text-forest">The story of {prod.name}</Link>}
-                  <Link href="/map" className="text-matcha underline hover:text-forest">Sourcing map</Link>
-                  <a href={b.evidence} target="_blank" rel="noopener noreferrer" className="text-matcha underline hover:text-forest">Where {s.name} says it carries it ↗</a>
-                </p>
-                {prod && region && (
-                  <div className="mt-4">
-                    <CultivarMap pins={[{ name: prod.basedIn, sub: region.country, lat: region.lat, lng: region.lng, count, href: null }]} label={`Map showing ${prod.basedIn}, where ${prod.name} is based`} one="{n} product in MatchaDB" many="{n} products in MatchaDB" openLabel="" />
-                    <p className="mt-2 text-xs text-ink-faint">The pin marks the town {prod.name} is based in, not a street address.</p>
-                  </div>
-                )}
+                <CultivarMap pins={[{ name: prod.basedIn, sub: region.country, lat: region.lat, lng: region.lng, count, href: null }]} label={`Map showing ${prod.basedIn}, where ${prod.name} is based`} one="{n} product in MatchaDB" many="{n} products in MatchaDB" openLabel="" />
+                <p className="mt-2 text-xs text-ink-faint">The pin marks the town {prod.name} is based in, not a street address. <Link href="/map" className="underline hover:text-ink-muted">Sourcing map</Link></p>
               </li>
             ))}
           </ul>
         </section>
+      )}
+      {profile && (profile.facts?.length ?? 0) > 0 && (
+        <AboutCard id="store-facts" name={s.name} facts={(profile.facts ?? []) as [string, string][]} hideName bare />
       )}
       {profile && ((profile.links?.length ?? 0) > 0 || (profile.sources?.length ?? 0) > 0) && (
         <section aria-labelledby="store-links" className="mt-6 rounded-md border border-line bg-paper-raised p-5 sm:p-6">
@@ -149,9 +172,6 @@ export default async function StorePage({ params }: { params: Promise<{ lang: st
           )}
         </section>
       )}
-      <div className="mt-6 rounded-sm border border-line bg-paper-raised p-5 sm:p-6">
-        <ProductRating key={s.commentsFrom ?? s.id} cafeId={s.commentsFrom ?? s.id} productName={s.name} className="rounded-sm border border-line bg-paper px-4 py-3 max-w-md" />
-      </div>
       <div className="mt-6 rounded-sm border border-line bg-paper-raised p-5 sm:p-6 [&>section]:mt-0">
         <Comments targetType="cafe" targetKey={s.commentsFrom ?? s.id} subject={s.name} />
       </div>
@@ -160,4 +180,32 @@ export default async function StorePage({ params }: { params: Promise<{ lang: st
       </p>
     </main>
   );
+}
+
+type ShopItem = { name: string; price?: string; note?: string; url: string };
+function ShopGrid({ items }: { items: ShopItem[] }) {
+  return (
+    <ul className="mt-3 grid gap-3 sm:grid-cols-2">
+      {items.map((x) => (
+        <li key={x.name + x.url} className="flex flex-col rounded-md border-2 border-line bg-paper-raised px-4 py-3 shadow-sm">
+          <p className="flex flex-wrap items-baseline justify-between gap-2"><span className="font-display text-lg font-semibold text-ink">{x.name}</span>{x.price && <span className="tabular-nums text-ink-muted">{x.price}</span>}</p>
+          {x.note && <p className="mt-1 text-sm text-ink-muted">{x.note}</p>}
+          <a href={x.url} target="_blank" rel="nofollow noopener noreferrer" className="mt-auto pt-3 text-sm text-matcha underline hover:text-forest">View in their shop ↗</a>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+// The page header already names the store, so the story drops its own opening "<Name> is a ..." / "<Name> began ...": "A tea shop in ..." / "It began ...".
+function withoutName(about?: string | null): string | null {
+  if (!about) return null;
+  const m = about.match(/^((?:The )?[A-Z0-9][\w&'.\-]*(?: [\w&'.\-]+){0,5}?) (is|was|has|began|opened|runs|sells|started)\b ?([\s\S]*)$/);
+  if (!m) return about;
+  const [, , verb, rest] = m;
+  if (verb === "is" || verb === "was") {
+    const r = rest.replace(/^(a|an|the) /i, (x) => x);
+    return r.charAt(0).toUpperCase() + r.slice(1);
+  }
+  return `It ${verb} ${rest}`;
 }
