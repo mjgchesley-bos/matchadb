@@ -6905,5 +6905,1512 @@
       }
     ],
     "checked": "2026-12-16"
+  },
+  "-x-jp-017614d0": {
+    "about": "Takada Tsusen-en is a Japanese tea shop selling Uji tea online, with sweets, teaware and commercial tea.",
+    "matcha": "Its online shop has matcha, matcha utensils and commercial matcha. One Uji matcha it shows, Houn no Shiro, is sold in limited quantities.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://chachabin.co.jp/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Uji matcha Houn no Shiro",
+        "price": "¥3,030",
+        "url": "http://chachabin.co.jp/",
+        "note": "Limited quantity; tax included"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chachabin.co.jp",
+        "url": "http://chachabin.co.jp/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-aabbff2a": {
+    "about": "Gyokuundo is a Japanese tea shop offering teas from Shizuoka, Uji and Yame, with teaware and local delivery.",
+    "matcha": "The shop says its Japanese teas include matcha from Marukyu Koyamaen of Uji.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://gyokuundou.com/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "gyokuundou.com",
+        "url": "http://gyokuundou.com/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-7eda7ad3": {
+    "about": "Kamiyamaen sells Japanese tea, tea gifts, teaware and tea utensils.",
+    "matcha": "Its product list includes matcha and matcha tools: bowls, whisks and scoops.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://kamiyamaen.com"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "kamiyamaen.com",
+        "url": "http://kamiyamaen.com"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "tea-ceremony-nagomi-x-jp-0be97b8b": {
+    "about": "Tea Ceremony Nagomi holds tea ceremony experiences in Kyoto, including an Arashiyama location, with an instructor who speaks English and Japanese.",
+    "matcha": "Guests watch a tea ceremony, then whisk their own matcha, served with Japanese sweets. Its site lists adult plans from ¥3,500.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://kyoto-nagomi-tea.com/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "kyoto-nagomi-tea.com",
+        "url": "http://kyoto-nagomi-tea.com/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "maccha-house-fukuoka-jp-eac90dac": {
+    "about": "MACCHA HOUSE is a matcha café brand from Morihan, a Kyoto tea maker dating to 1836, with shops across Japan.",
+    "matcha": "It makes matcha drinks and sweets with matcha chosen by Morihan's tea masters. Its signature sweet is an Uji matcha tiramisu.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://maccha-house.com"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "maccha-house.com",
+        "url": "http://maccha-house.com"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "salon-de-kanbayashi-x-jp-cbc76bf0": {
+    "about": "Salon de Kanbayashi is Kanbayashi Shunsho's tea salon, with seasonal afternoon tea and sweets in a Taisho-era building.",
+    "matcha": "Its matcha parfait uses Kanbayashi Shunsho's Biwa no Shiro matcha in the matcha cream.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://salondekanbayashi.com/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matcha and Amaou strawberry parfait",
+        "price": "¥1,500",
+        "url": "http://salondekanbayashi.com/",
+        "note": "Tax included; seasonal"
+      },
+      {
+        "name": "Parfait with drink set",
+        "price": "¥2,000",
+        "url": "http://salondekanbayashi.com/",
+        "note": "Seasonal"
+      }
+    ],
+    "sources": [
+      {
+        "label": "salondekanbayashi.com",
+        "url": "http://salondekanbayashi.com/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-e094b2fe": {
+    "about": "Shimokita Chaen Oyama is a Shimokitazawa tea shop run by a 10th-dan tea master, with a café and shaved ice.",
+    "matcha": "It sells Marukyu Koyamaen matcha. Because of the shortage it says Uji matcha is sold in the shop only, with purchase limits and no holds.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://shimokita-chaen.com/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://shimokita-chaen.com/maccha/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Tenju (award-winning matcha), 20 g",
+        "price": "¥8,208",
+        "url": "https://shimokita-chaen.com/maccha/",
+        "note": "Listed price; stock varies"
+      },
+      {
+        "name": "Cooking matcha, value grade",
+        "price": "¥756",
+        "url": "https://shimokita-chaen.com/maccha/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "shimokita-chaen.com",
+        "url": "https://shimokita-chaen.com/maccha/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-ef8acacd": {
+    "about": "Shimokita Chaen Oyama is a Shimokitazawa tea shop run by a 10th-dan tea master, with a café and shaved ice.",
+    "matcha": "It sells Marukyu Koyamaen matcha. Because of the shortage it says Uji matcha is sold in the shop only, with purchase limits and no holds.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://shimokita-chaen.com/index.html"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://shimokita-chaen.com/maccha/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Tenju (award-winning matcha), 20 g",
+        "price": "¥8,208",
+        "url": "https://shimokita-chaen.com/maccha/",
+        "note": "Listed price; stock varies"
+      },
+      {
+        "name": "Cooking matcha, value grade",
+        "price": "¥756",
+        "url": "https://shimokita-chaen.com/maccha/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "shimokita-chaen.com",
+        "url": "https://shimokita-chaen.com/maccha/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "tsujiri-manchester-gb-0e9fef9a": {
+    "about": "TSUJIRI Manchester sells Tsujiri matcha, hojicha and Japanese loose teas, with online ordering.",
+    "matcha": "It sells Ume no Shiro matcha powder.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://tsujiri-mcr.sumupstore.com/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "http://tsujiri-mcr.sumupstore.com/page/matcha-powder-and-tea-leaves"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ume no Shiro #4 matcha powder, 100 g",
+        "price": "£88.90",
+        "url": "http://tsujiri-mcr.sumupstore.com/page/matcha-powder-and-tea-leaves"
+      },
+      {
+        "name": "Ume no Shiro #4 matcha powder, 30 g",
+        "price": "£38.50",
+        "url": "http://tsujiri-mcr.sumupstore.com/page/matcha-powder-and-tea-leaves",
+        "note": "Listed as pre-order"
+      },
+      {
+        "name": "Uji houjicha powder, 30 g",
+        "price": "£24.00",
+        "url": "http://tsujiri-mcr.sumupstore.com/page/matcha-powder-and-tea-leaves"
+      },
+      {
+        "name": "Matcha gift set",
+        "price": "£70.00",
+        "url": "http://tsujiri-mcr.sumupstore.com/page/matcha-powder-and-tea-leaves"
+      }
+    ],
+    "sources": [
+      {
+        "label": "tsujiri-mcr.sumupstore.com",
+        "url": "http://tsujiri-mcr.sumupstore.com/page/matcha-powder-and-tea-leaves"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "aiya-the-tea-wien-at-ac44466c": {
+    "about": "aiya – THE TEA is Aiya's Austrian shop for organic matcha, green tea and accessories, with online ordering.",
+    "matcha": "Its organic matcha is grown in Kagoshima and traditionally processed.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.aiyatea.com/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.aiyatea.com/produkte/matcha/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Super Premium organic matcha Ten, 30 g",
+        "price": "€60.00",
+        "url": "https://www.aiyatea.com/produkte/matcha/"
+      },
+      {
+        "name": "Premium organic matcha Horai, 30 g",
+        "price": "€50.00",
+        "url": "https://www.aiyatea.com/produkte/matcha/"
+      },
+      {
+        "name": "Ceremonial organic matcha Akashi, 30 g",
+        "price": "€40.00",
+        "url": "https://www.aiyatea.com/produkte/matcha/"
+      },
+      {
+        "name": "Ceremonial organic matcha Akashi, 80 g",
+        "price": "€95.00",
+        "url": "https://www.aiyatea.com/produkte/matcha/"
+      },
+      {
+        "name": "Everyday organic matcha Izumi, 30 g",
+        "price": "€25.00",
+        "url": "https://www.aiyatea.com/produkte/matcha/"
+      },
+      {
+        "name": "Organic cooking matcha Fuku, 100 g",
+        "price": "€38.00",
+        "url": "https://www.aiyatea.com/produkte/matcha/"
+      },
+      {
+        "name": "Organic matcha sample set, 9 g",
+        "price": "€14.00",
+        "url": "https://www.aiyatea.com/produkte/matcha/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "aiyatea.com",
+        "url": "https://www.aiyatea.com/produkte/matcha/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "amalthe-the-cafe-antibes-antibes-fr-740922ec": {
+    "about": "AMALTHÉ is a tea and coffee shop in Antibes with online ordering.",
+    "matcha": "It sells an organic Japanese ceremonial matcha.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.amalthe.fr"
+      },
+      {
+        "label": "Matcha page",
+        "url": "http://www.amalthe.fr/nos-thes/the-vert/matcha-ceremonial-du-japon-bio.html"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matcha Ceremonial du Japon BIO, 50 g",
+        "price": "€29.00",
+        "url": "http://www.amalthe.fr/nos-thes/the-vert/matcha-ceremonial-du-japon-bio.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "amalthe.fr",
+        "url": "http://www.amalthe.fr/nos-thes/the-vert/matcha-ceremonial-du-japon-bio.html"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "les-comptoirs-the-cafe-audincourt-audincourt-fr-25adf962": {
+    "about": "Les Comptoirs Thé Café is a French group of tea and coffee shops with online ordering, carrying Kusmi Tea.",
+    "matcha": "Its online range includes plain and flavoured ceremonial matcha blends from Matchatcha. These are online listings; stock in this shop may differ.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.comptoirs-the-cafe.com"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matchatcha flavoured ceremonial matcha, 80 g (vanilla, blueberry, raspberry, peach, chocolate)",
+        "price": "€38.90 each",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      },
+      {
+        "name": "Matcha sachets, about 1.2 g",
+        "price": "€2.00 each",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "comptoirs-the-cafe.com",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "les-comptoirs-the-cafe-rioz-fr-8e4a315b": {
+    "about": "Les Comptoirs Thé Café is a French group of tea and coffee shops with online ordering, carrying Kusmi Tea.",
+    "matcha": "Its online range includes plain and flavoured ceremonial matcha blends from Matchatcha. These are online listings; stock in this shop may differ.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.comptoirs-the-cafe.com/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matchatcha flavoured ceremonial matcha, 80 g (vanilla, blueberry, raspberry, peach, chocolate)",
+        "price": "€38.90 each",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      },
+      {
+        "name": "Matcha sachets, about 1.2 g",
+        "price": "€2.00 each",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "comptoirs-the-cafe.com",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "les-comptoirs-the-cafe-morteau-fr-6e70d034": {
+    "about": "Les Comptoirs Thé Café is a French group of tea and coffee shops with online ordering, carrying Kusmi Tea.",
+    "matcha": "Its online range includes plain and flavoured ceremonial matcha blends from Matchatcha. These are online listings; stock in this shop may differ.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.comptoirs-the-cafe.com/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matchatcha flavoured ceremonial matcha, 80 g (vanilla, blueberry, raspberry, peach, chocolate)",
+        "price": "€38.90 each",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      },
+      {
+        "name": "Matcha sachets, about 1.2 g",
+        "price": "€2.00 each",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "comptoirs-the-cafe.com",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "les-comptoirs-the-cafe-dijon-fr-b95af9d8": {
+    "about": "Les Comptoirs Thé Café is a French group of tea and coffee shops with online ordering, carrying Kusmi Tea.",
+    "matcha": "Its online range includes plain and flavoured ceremonial matcha blends from Matchatcha. These are online listings; stock in this shop may differ.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.comptoirs-the-cafe.com/Dijon-59.html"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matchatcha flavoured ceremonial matcha, 80 g (vanilla, blueberry, raspberry, peach, chocolate)",
+        "price": "€38.90 each",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      },
+      {
+        "name": "Matcha sachets, about 1.2 g",
+        "price": "€2.00 each",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "comptoirs-the-cafe.com",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "les-comptoirs-the-cafe-eurl-torrefacteur-arbois-fr-f63c1f28": {
+    "about": "Les Comptoirs Thé Café is a French group of tea and coffee shops with online ordering, carrying Kusmi Tea.",
+    "matcha": "Its online range includes plain and flavoured ceremonial matcha blends from Matchatcha. These are online listings; stock in this shop may differ.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.comptoirs-the-cafe.com/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matchatcha flavoured ceremonial matcha, 80 g (vanilla, blueberry, raspberry, peach, chocolate)",
+        "price": "€38.90 each",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      },
+      {
+        "name": "Matcha sachets, about 1.2 g",
+        "price": "€2.00 each",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "comptoirs-the-cafe.com",
+        "url": "https://www.comptoirs-the-cafe.com/thes/matcha-ube/matchatcha/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "cafe-richard-anthy-sur-leman-fr-8afab836": {
+    "about": "Comptoirs Richard is Café Richard's chain of coffee and tea shops.",
+    "matcha": "Its matcha range is organic, from ceremonial and cooking powder to sticks and tools.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.comptoirsrichard.fr"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.comptoirsrichard.fr/1462-matcha"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Organic ceremonial matcha Akashi, 30 g",
+        "price": "€37.00",
+        "url": "https://www.comptoirsrichard.fr/1462-matcha"
+      },
+      {
+        "name": "Organic premium cooking matcha Fuku, 100 g",
+        "price": "€37.00",
+        "url": "https://www.comptoirsrichard.fr/1462-matcha"
+      },
+      {
+        "name": "Organic matcha sticks to go, 15 g",
+        "price": "€9.95",
+        "url": "https://www.comptoirsrichard.fr/1462-matcha"
+      },
+      {
+        "name": "Bamboo matcha whisk",
+        "price": "€22.00",
+        "url": "https://www.comptoirsrichard.fr/1462-matcha"
+      },
+      {
+        "name": "Matcha spoon",
+        "price": "€5.00",
+        "url": "https://www.comptoirsrichard.fr/1462-matcha"
+      },
+      {
+        "name": "Glass matcha bowl, 500 ml",
+        "price": "€24.00",
+        "url": "https://www.comptoirsrichard.fr/1462-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "comptoirsrichard.fr",
+        "url": "https://www.comptoirsrichard.fr/1462-matcha"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "farrer-s-tea-coffee-house-kendal-gb-4c9eee90": {
+    "about": "Farrer's is a tea and coffee house with a shop and lunch service.",
+    "matcha": "Its matcha section lists matcha powders from Japan with bowl sets and tools.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.farrers.co.uk/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.farrers.co.uk/category/matcha/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Blendsmiths 100% pure ceremonial grade matcha",
+        "price": "£18.50",
+        "url": "https://www.farrers.co.uk/category/matcha/"
+      },
+      {
+        "name": "Blendsmiths Japanese matcha",
+        "price": "£23.45",
+        "url": "https://www.farrers.co.uk/category/matcha/",
+        "note": "Listed as unavailable"
+      },
+      {
+        "name": "Gohobi bamboo matcha tool set",
+        "price": "£29.95",
+        "url": "https://www.farrers.co.uk/category/matcha/"
+      },
+      {
+        "name": "Ceramic matcha bowl set, pale green",
+        "price": "£49.95",
+        "url": "https://www.farrers.co.uk/category/matcha/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "farrers.co.uk",
+        "url": "https://www.farrers.co.uk/category/matcha/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-c9434a7e": {
+    "about": "Fukujuen's Kyoto flagship has a tea shop, a tea salon, a French restaurant and tea experiences across several floors.",
+    "matcha": "It offers matcha with seasonal sweets in the tea room and a matcha experience in a tea ceremony room.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.fukujuen-kyotohonten.com"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "fukujuen-kyotohonten.com",
+        "url": "http://www.fukujuen-kyotohonten.com"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-7b57c574": {
+    "about": "This is part of Fukujuen's Kyoto flagship, which has a tea shop, tea salons and tea experiences. Listed hours are 11:00–18:00, closed Wednesdays and New Year's Day.",
+    "matcha": "The building offers matcha experiences in a tea room, with seasonal sweets.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.fukujuen-kyotohonten.com/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.fukujuen-kyotohonten.com/cafe-and-restauraunt/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "fukujuen-kyotohonten.com",
+        "url": "https://www.fukujuen-kyotohonten.com/cafe-and-restauraunt/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-56700861": {
+    "about": "A Fukujuen teahouse in Kyoto. Fukujuen sells Uji and Yamashiro teas, including matcha, gyokuro, sencha and hojicha.",
+    "matcha": "Fukujuen's online shop sells its own stone-milled matcha. These are the company's online listings.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.fukujuen.com"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Stone-milled matcha Ake, 40 g",
+        "price": "¥8,640",
+        "url": "http://www.fukujuen.com"
+      }
+    ],
+    "sources": [
+      {
+        "label": "fukujuen.com",
+        "url": "http://www.fukujuen.com"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-a7db214d": {
+    "about": "Hijikata-en is a tea shop selling Japanese tea, matcha, herbal teas and mate, in store and by mail.",
+    "matcha": "It says it has sold Marukyu Koyamaen's Uji matcha for about eighty years.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.hijikataen.com"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.hijikataen.com/matcha/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "hijikataen.com",
+        "url": "https://www.hijikataen.com/matcha/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-99dd62c5": {
+    "about": "Ishibashi-en is a tea shop in Tsukubamirai, founded in 1975. Listed hours are 10:00–18:00, closed Mondays.",
+    "matcha": "Its trademarked matcha genmaicha is blended with Yamamasa Koyamaen matcha from Kyoto.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.isibasien.gr.jp/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.isibasien.gr.jp/matchagenmai/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "isibasien.gr.jp",
+        "url": "https://www.isibasien.gr.jp/matchagenmai/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-c5d8336c": {
+    "about": "Matoi (Kaminarimon) serves shaved ice, matcha, coffee, anmitsu and parfaits.",
+    "matcha": "It whisks each bowl by hand with a bamboo whisk, and makes its matcha syrup from Uji matcha and sugar only.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.kaminarimon.jp"
+      },
+      {
+        "label": "Matcha page",
+        "url": "http://www.kaminarimon.jp/index.php?menu"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matcha and dumplings",
+        "price": "¥1,150",
+        "url": "http://www.kaminarimon.jp/index.php?menu",
+        "note": "Tax included"
+      },
+      {
+        "name": "Matcha",
+        "price": "¥850",
+        "url": "http://www.kaminarimon.jp/index.php?menu",
+        "note": "Tax included"
+      },
+      {
+        "name": "Matcha latte shaved ice",
+        "price": "¥1,400",
+        "url": "http://www.kaminarimon.jp/index.php?menu",
+        "note": "Tax included"
+      }
+    ],
+    "sources": [
+      {
+        "label": "kaminarimon.jp",
+        "url": "http://www.kaminarimon.jp/index.php?menu"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-29212571": {
+    "about": "Kikuya Chaho is a tea shop in Koriyama, Fukushima, selling Shizuoka, Uji and Yame teas and tea utensils, with delivery.",
+    "matcha": "Its matcha is mainly Uji tea from Kyoto. It also serves matcha shaved ice and soft serve.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.kikuyachaho.co.jp/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "kikuyachaho.co.jp",
+        "url": "http://www.kikuyachaho.co.jp/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "the-koomon-tokyo-x-jp-daaa13ff": {
+    "about": "The Koomon, Tokyo runs Japanese culture classes, tea gatherings and tea catering.",
+    "matcha": "It sells matcha and tea utensils and rents tea equipment.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.koomon.com/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "koomon.com",
+        "url": "http://www.koomon.com/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-c6a18a65": {
+    "about": "Chiba Sado Kaikan is a tea ceremony hall with tea rooms for hire, tea gatherings and beginner experiences.",
+    "matcha": "It sells matcha, tea utensils and tea-gathering tickets, and repairs utensils.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.sadokan.com/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "sadokan.com",
+        "url": "http://www.sadokan.com/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-eecd593c": {
+    "about": "Sugita-en is a Sayama tea grower and shop in Ome, Tokyo.",
+    "matcha": "It carries Uji matcha from Kyoto, used for tea ceremony and for sweets.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.sugitaen.com/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "sugitaen.com",
+        "url": "http://www.sugitaen.com/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "tea-company-torino-it-dfdcef45": {
+    "about": "Tea & Company is an Italian tea shop with online ordering, carrying Kusmi Tea.",
+    "matcha": "Its matcha section has matcha teas, bowls, whisks, spoons and sets.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.teaecompany.it/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "http://www.teaecompany.it/it/prodotti/mondo-matcha/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "teaecompany.it",
+        "url": "http://www.teaecompany.it/it/prodotti/mondo-matcha/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "tee-kontor-kiel-kiel-de-a317b0c4": {
+    "about": "Tee Kontor Kiel is a tea shop in Kiel with online ordering.",
+    "matcha": "Its Japanese tea range includes a section for matcha and tea powders, plus accessories.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.tee-kontor-kiel.de/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.tee-kontor-kiel.de/tee/gruener-tee/matcha-teepulver/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "tee-kontor-kiel.de",
+        "url": "https://www.tee-kontor-kiel.de/tee/gruener-tee/matcha-teepulver/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "tehuset-java-lidingo-se-ddfb4d40": {
+    "about": "Tehuset Java is a Swedish tea and coffee business with online ordering, carrying Kusmi Tea.",
+    "matcha": "Its matcha section has matcha tea, matcha latte, whisks and bowls, and starter sets. These are online listings.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.tehusetjava.se"
+      },
+      {
+        "label": "Matcha page",
+        "url": "http://www.tehusetjava.se/category/matcha"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "tehusetjava.se",
+        "url": "http://www.tehusetjava.se/category/matcha"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "tehuset-java-stockholm-se-f8f2f008": {
+    "about": "Tehuset Java is a Swedish tea and coffee business with online ordering, carrying Kusmi Tea.",
+    "matcha": "Its matcha section has matcha tea, matcha latte, whisks and bowls, and starter sets. These are online listings.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.tehusetjava.se/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "http://www.tehusetjava.se/category/matcha"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "tehusetjava.se",
+        "url": "http://www.tehusetjava.se/category/matcha"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "tehuset-java-lund-se-47f9f995": {
+    "about": "Tehuset Java is a Swedish tea and coffee business with online ordering, carrying Kusmi Tea.",
+    "matcha": "Its matcha section has matcha tea, matcha latte, whisks and bowls, and starter sets. These are online listings.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.tehusetjava.se/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "http://www.tehusetjava.se/category/matcha"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "tehusetjava.se",
+        "url": "http://www.tehusetjava.se/category/matcha"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "tehuset-java-stockholm-se-31c3ce10": {
+    "about": "Tehuset Java is a Swedish tea and coffee business with online ordering, carrying Kusmi Tea.",
+    "matcha": "Its matcha section has matcha tea, matcha latte, whisks and bowls, and starter sets. These are online listings.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.tehusetjava.se/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "http://www.tehusetjava.se/category/matcha"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "tehusetjava.se",
+        "url": "http://www.tehusetjava.se/category/matcha"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "te-te-pasion-por-el-te-sevilla-es-2916c941": {
+    "about": "té&té is a Spanish tea shop with online ordering.",
+    "matcha": "Its matcha section lists organic Japanese matcha, including a Kirishima matcha from Kagoshima.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.teyte.net"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.teyte.net/categoria-producto/te/matcha/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matcha Kirishima Bio, 100 g",
+        "price": "€15.80",
+        "url": "https://www.teyte.net/categoria-producto/te/matcha/"
+      },
+      {
+        "name": "Matcha Tekiro Bio, 30 g or 50 g",
+        "price": "€39.00–55.00",
+        "url": "https://www.teyte.net/categoria-producto/te/matcha/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "teyte.net",
+        "url": "https://www.teyte.net/categoria-producto/te/matcha/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "pasion-por-el-te-te-te-sevilla-es-e4fd6718": {
+    "about": "té&té is a Spanish tea shop with online ordering.",
+    "matcha": "Its matcha section lists organic Japanese matcha, including a Kirishima matcha from Kagoshima.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.teyte.net/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.teyte.net/categoria-producto/te/matcha/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matcha Kirishima Bio, 100 g",
+        "price": "€15.80",
+        "url": "https://www.teyte.net/categoria-producto/te/matcha/"
+      },
+      {
+        "name": "Matcha Tekiro Bio, 30 g or 50 g",
+        "price": "€39.00–55.00",
+        "url": "https://www.teyte.net/categoria-producto/te/matcha/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "teyte.net",
+        "url": "https://www.teyte.net/categoria-producto/te/matcha/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-ef635a43": {
+    "about": "Yamadaien is a tea shop in Fuji, founded in 1889, with its own tea tins and gifts. Listed hours are 9:00–18:00, closed the second and fourth Sunday.",
+    "matcha": "Visitors can grind and whisk matcha in the shop by phoning ahead. Its house blend is a sencha with Kyoto matcha.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.yamadaien.jp/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "yamadaien.jp",
+        "url": "http://www.yamadaien.jp/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-a029d45b": {
+    "about": "Yamamoto-en is a Japanese tea and coffee shop with online ordering.",
+    "matcha": "It sells matcha from Marukyu Koyamaen, Yamamasa Koyamaen and its own label.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://yamamotoen.ocnk.net/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Marukyu Koyamaen Isuzu, 1 kg",
+        "price": "¥59,400",
+        "url": "http://yamamotoen.ocnk.net/",
+        "note": "Tax included"
+      },
+      {
+        "name": "Yamamoto-en Yamabuki matcha, 100 g",
+        "price": "¥3,456",
+        "url": "http://yamamotoen.ocnk.net/",
+        "note": "Tax included"
+      },
+      {
+        "name": "Yamamoto-en Yamabuki matcha, 500 g",
+        "price": "¥16,524",
+        "url": "http://yamamotoen.ocnk.net/",
+        "note": "Tax included"
+      }
+    ],
+    "sources": [
+      {
+        "label": "yamamotoen.ocnk.net",
+        "url": "http://yamamotoen.ocnk.net/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-dd762805": {
+    "about": "Fujimien is a tea shop selling deep-steamed green tea, hojicha and Uji matcha.",
+    "matcha": "It lists Marukyu Koyamaen matcha, including Yugen for thin tea. Some items show as sold out.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://fujimienchaho.com/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "fujimienchaho.com",
+        "url": "https://fujimienchaho.com/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-0220bb90": {
+    "about": "Tokyo Handa-en is a Japanese tea shop selling sencha, gyokuro, hojicha, matcha and teaware online.",
+    "matcha": "Matcha is one of its online categories.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://handaen.official.ec/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "handaen.official.ec",
+        "url": "https://handaen.official.ec/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-303c1d8c": {
+    "about": "Yada Seicha is a Japanese tea maker that in 2014 built a plant for tencha, the leaf used for matcha.",
+    "matcha": "It sells Marukyu Koyamaen's New Year tea and matcha.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://kaneya-yadaseicha.com/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "kaneya-yadaseicha.com",
+        "url": "https://kaneya-yadaseicha.com/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-abb2990c": {
+    "about": "Kuribayashi Chaho is a shop in Miyazaki, on the approach to Miyazaki Shrine, selling tea utensils, Japanese tea, matcha and ceramics.",
+    "matcha": "It sells matcha alongside tea ceremony utensils.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://kuricha.com/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://kuricha.com/menu.html"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "kuricha.com",
+        "url": "https://kuricha.com/menu.html"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "mei-leaf-teahouse-london-gb-933881aa": {
+    "about": "Mei Leaf is a tea house with online ordering.",
+    "matcha": "Its online shop has a matcha section and matcha tools.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://meileaf.com/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://meileaf.com/teas/matcha/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "meileaf.com",
+        "url": "https://meileaf.com/teas/matcha/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-f491fcc3": {
+    "about": "Tokiwa-en is a tea shop in Fukaya with about 341 years of history, run by its 16th-generation owner.",
+    "matcha": "Matcha is one of the categories in its online shop.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://tokiwaen.thebase.in/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "tokiwaen.thebase.in",
+        "url": "https://tokiwaen.thebase.in/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-89c26ec5": {
+    "about": "Furyu is a tea business from Fukuoka with a tea studio and online shop.",
+    "matcha": "Its matcha is Hoshino matcha from Hoshino village, Yame, made by Hoshino Seichaen from hand-picked, traditionally shaded leaf.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.chahofuryu.com/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.chahofuryu.com/matcha"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Seiju matcha (thick or thin tea)",
+        "price": "",
+        "url": "https://www.chahofuryu.com/matcha"
+      },
+      {
+        "name": "Ike no Shiro matcha (thin tea)",
+        "price": "",
+        "url": "https://www.chahofuryu.com/matcha"
+      },
+      {
+        "name": "Yame no Hana matcha (practice and home use)",
+        "price": "",
+        "url": "https://www.chahofuryu.com/matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chahofuryu.com",
+        "url": "https://www.chahofuryu.com/matcha"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "fukuoka-japantea-studio-x-jp-ce4fdfad": {
+    "about": "Furyu is a tea business from Fukuoka with a tea studio and online shop.",
+    "matcha": "Its matcha is Hoshino matcha from Hoshino village, Yame, made by Hoshino Seichaen from hand-picked, traditionally shaded leaf.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.chahofuryu.com/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.chahofuryu.com/matcha"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Seiju matcha (thick or thin tea)",
+        "price": "",
+        "url": "https://www.chahofuryu.com/matcha"
+      },
+      {
+        "name": "Ike no Shiro matcha (thin tea)",
+        "price": "",
+        "url": "https://www.chahofuryu.com/matcha"
+      },
+      {
+        "name": "Yame no Hana matcha (practice and home use)",
+        "price": "",
+        "url": "https://www.chahofuryu.com/matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "chahofuryu.com",
+        "url": "https://www.chahofuryu.com/matcha"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-af8532d0": {
+    "about": "Joshuen is a Japanese tea shop selling tea, coffee, sweets and gifts.",
+    "matcha": "It sells sweets from Yamamasa Koyamaen, with matcha cookies singled out, and matcha blends.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.jyoshuen.co.jp/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matcha cookies",
+        "price": "¥432",
+        "url": "https://www.jyoshuen.co.jp/",
+        "note": "Tax included"
+      },
+      {
+        "name": "Matcha kinako protein, 300 g",
+        "price": "¥2,500",
+        "url": "https://www.jyoshuen.co.jp/",
+        "note": "Tax included"
+      },
+      {
+        "name": "Matcha genmaicha",
+        "price": "¥350",
+        "url": "https://www.jyoshuen.co.jp/",
+        "note": "Tax included"
+      }
+    ],
+    "sources": [
+      {
+        "label": "jyoshuen.co.jp",
+        "url": "https://www.jyoshuen.co.jp/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-b27d6af7": {
+    "about": "Kaneko-en is a Fuji tea shop selling deep-steamed sencha and other Japanese teas online.",
+    "matcha": "Matcha is one of its categories, with matcha-blended teas.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.kanekoen-fuji.com/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "kanekoen-fuji.com",
+        "url": "https://www.kanekoen-fuji.com/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "kissabo-contemporary-tea-bar-berlin-de-52117e4f": {
+    "about": "Kissabō is a tea bar at Kopenhagener Str. 16 in Berlin's Prenzlauer Berg. Its site lists Wednesday to Sunday, 14:00–18:00.",
+    "matcha": "Every bowl is whisked to order at the counter, from matcha grown in a single garden. The menu includes Hitoshizuku, Hitoiki and Yoi matcha and a house latte.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.kissabo.com/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.kissabo.com/matcha"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "kissabo.com",
+        "url": "https://www.kissabo.com/matcha"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "cafe-riq-x-jp-030d3bbf": {
+    "about": "RIQ is a matcha café and sweets brand with shaved ice and parfaits.",
+    "matcha": "Its menu has Uji matcha shaved ice and Uji matcha latte, hot or iced.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.riq-jp.com"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.riq-jp.com/matchcafe/menu/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Uji matcha shaved ice",
+        "price": "¥900",
+        "url": "https://www.riq-jp.com/matchcafe/menu/",
+        "note": "Prices may change"
+      },
+      {
+        "name": "Uji matcha latte",
+        "price": "¥440–500",
+        "url": "https://www.riq-jp.com/matchcafe/menu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "riq-jp.com",
+        "url": "https://www.riq-jp.com/matchcafe/menu/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "shinzen-madrid-es-bfc035ac": {
+    "about": "Shinzen is a Spanish tea shop with online ordering, also selling Japanese incense and coffee.",
+    "matcha": "Its matcha section has ceremonial and organic matcha, kits and accessories.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.shinzen.es/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.shinzen.es/matcha/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "shinzen.es",
+        "url": "https://www.shinzen.es/matcha/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "to-tsai-x-gr-6eb714ac": {
+    "about": "To Tsai is a Greek tea shop with online ordering.",
+    "matcha": "Its matcha section lists 9 Aiya matcha products, 4 matcha latte items and matcha preparation accessories.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.tea.gr/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.tea.gr/product-category/matcha/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "tea.gr",
+        "url": "https://www.tea.gr/product-category/matcha/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "tee-und-mehr-f-und-s-boger-teegeschaft-weissach-im-tal-de-bc2680a8": {
+    "about": "Teepalast (Boger) is a German tea shop with online ordering.",
+    "matcha": "Its online shop has a matcha section, including an organic beginner matcha in 100 g and an organic matcha premix.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.teepalast.de"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.teepalast.de/Matcha-Tee/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "teepalast.de",
+        "url": "https://www.teepalast.de/Matcha-Tee/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "teepalast-wilhelmshaven-de-25dcb13c": {
+    "about": "Teepalast (Boger) is a German tea shop with online ordering.",
+    "matcha": "Its online shop has a matcha section, including an organic beginner matcha in 100 g and an organic matcha premix.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.teepalast.de/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://www.teepalast.de/Matcha-Tee/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "teepalast.de",
+        "url": "https://www.teepalast.de/Matcha-Tee/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-fa85991e": {
+    "about": "Toui is a tea room in Tokyo with seats by the hour, listed at ¥2,200 for one hour and ¥3,300 for two.",
+    "matcha": "Its matcha is Saiun, packed by Marukyu Koyamaen of Uji.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.toui.tokyo/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "toui.tokyo",
+        "url": "https://www.toui.tokyo/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "palais-des-thes-chartres-fr-94372f82": {
+    "about": "The Palais des Thés shop at 49 rue du Soleil d'Or in Chartres.",
+    "matcha": "The shop lists matcha among its teas, flavoured matchas and matcha accessories.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.vitrines-chartres.com/vitrines/palais-des-thes-864.html"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "vitrines-chartres.com",
+        "url": "https://www.vitrines-chartres.com/vitrines/palais-des-thes-864.html"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "-x-jp-6a0586fb": {
+    "about": "Yamazaki-en is a tea shop near Mount Fuji selling tea, sweets and teaware online.",
+    "matcha": "It sells matcha from Okabe in Shizuoka, including an Aobane no Tsuki tin, used for everyday and practice thin tea.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://yamazakien.base.shop/"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "yamazakien.base.shop",
+        "url": "https://yamazakien.base.shop/"
+      }
+    ],
+    "checked": "2026-12-16"
   }
 }
