@@ -22990,6 +22990,11 @@
         "name": "Matcha pâtissier en vrac par 100g",
         "price": "€24 / 100 g",
         "url": "https://aromes-et-gourmandises.com/boutique/thes/the-vert/the-vert-nature/matcha-patissier-en-vrac-par-100g/"
+      },
+      {
+        "name": "Étui 15 sticks Matcha Tradition, thé vert du Japon",
+        "price": "€25",
+        "url": "https://aromes-et-gourmandises.com/boutique/thes/the-vert/the-vert-nature/matcha-tradition-the-vert-du-japon-boutique-virtuelle-aromes-et-gourmandises/"
       }
     ],
     "facts": [
@@ -37746,6 +37751,11 @@
         "name": "Ceai verde pudră BIO JAPAN MATCHA READY MIX , 30 g",
         "url": "https://demmertea.ro/produs/bio-japan-matcha-ready-mix/",
         "price": "65.00 RON"
+      },
+      {
+        "name": "Ceai verde pudră bio MATCHA ORIGINAL, Uji, Kyoto, Japonia",
+        "price": "95 lei",
+        "url": "https://demmertea.ro/produs/matcha-original/"
       }
     ],
     "facts": [
@@ -42666,6 +42676,11 @@
         "price": "€40 / 30 g",
         "url": "https://www.giusmin.it/prodotto/matcha-kagoshima-30g/",
         "note": "Saemidori, Kagoshima"
+      },
+      {
+        "name": "Il nostro Matcha",
+        "price": "€25",
+        "url": "https://www.giusmin.it/prodotto/il-nostro-matcha/"
       }
     ],
     "facts": [
@@ -52743,6 +52758,11 @@
         "price": "129 DKK / 20 g",
         "url": "https://kaffeporten.dk/vare/kaffeportens-oekologiske-matcha-20g/",
         "note": "Ceremonial"
+      },
+      {
+        "name": "Kaffeportens økologiske matcha",
+        "price": "349 kr",
+        "url": "https://kaffeporten.dk/vare/kaffeportens-oekologiske-matcha/"
       }
     ],
     "facts": [
@@ -63483,6 +63503,11 @@
         "price": "€17.95 / 80 g",
         "url": "https://www.mandragoracafeyte.es/te-matcha-por-unidad/te-verde-matcha-japon-vainilla-lata-80-gr-matchaco/",
         "note": "Latte or flavoured powder, Uji"
+      },
+      {
+        "name": "Té Verde MATCHA TAISHAN (CHINA) (ECO)",
+        "price": "€0.15",
+        "url": "https://www.mandragoracafeyte.es/te-matcha-a-granel/te-verde-matcha-taishan-china-eco/"
       }
     ],
     "shopFrom": "mandragoracafeyte.es"
@@ -86608,6 +86633,31 @@
         "name": "Té Matcha Chiyomukashi Ceremonial Uji",
         "url": "https://www.shinzen.es/tienda/te-puro/te-verde-japones/matcha-chiyomukashi-ceremonial/",
         "price": "23.50 EUR"
+      },
+      {
+        "name": "Té Matcha Premium Ujitawara",
+        "price": "€19",
+        "url": "https://www.shinzen.es/tienda/te-puro/te-verde-japones/matcha-premium-ujitawara/"
+      },
+      {
+        "name": "Té Verde Kukicha Matcha",
+        "price": "€15.50",
+        "url": "https://www.shinzen.es/tienda/te-puro/te-verde-japones/te-verde-kukicha-matcha/"
+      },
+      {
+        "name": "Té Matcha Orgánico Kawane",
+        "price": "€25",
+        "url": "https://www.shinzen.es/tienda/te-puro/te-verde-japones/matcha-kawane-organico/"
+      },
+      {
+        "name": "Té Matcha Orgánico Premium",
+        "price": "€12.50",
+        "url": "https://www.shinzen.es/tienda/te-puro/te-verde-japones/matcha-organico-premium/"
+      },
+      {
+        "name": "Té Matcha Premium Uji",
+        "price": "€13.50",
+        "url": "https://www.shinzen.es/tienda/te-puro/te-verde-japones/matcha-premium-uji/"
       }
     ],
     "facts": [
@@ -87191,6 +87241,21 @@
         "price": "A$360 / 1 kg",
         "url": "https://simarablends.com/shop/superior-matcha-1kg-5x200g/",
         "note": "Latte or flavoured powder, Shizuoka, First harvest"
+      },
+      {
+        "name": "EVERYDAY MATCHA",
+        "price": "A$29.95",
+        "url": "https://simarablends.com/shop/everyday-matcha/"
+      },
+      {
+        "name": "Superior Matcha",
+        "price": "",
+        "url": "https://simarablends.com/shop/superior-matcha/"
+      },
+      {
+        "name": "Premium Matcha",
+        "price": "",
+        "url": "https://simarablends.com/shop/premium-matcha/"
       }
     ],
     "shopFrom": "simarablends.com",
@@ -87235,6 +87300,21 @@
         "price": "A$360 / 1 kg",
         "url": "https://simarablends.com/shop/superior-matcha-1kg-5x200g/",
         "note": "Latte or flavoured powder, Shizuoka, First harvest"
+      },
+      {
+        "name": "EVERYDAY MATCHA",
+        "price": "A$29.95",
+        "url": "https://simarablends.com/shop/everyday-matcha/"
+      },
+      {
+        "name": "Superior Matcha",
+        "price": "",
+        "url": "https://simarablends.com/shop/superior-matcha/"
+      },
+      {
+        "name": "Premium Matcha",
+        "price": "",
+        "url": "https://simarablends.com/shop/premium-matcha/"
       }
     ],
     "shopFrom": "simarablends.com",
@@ -92003,6 +92083,16 @@
         "name": "Matcha Kurashiku Bio &#8211; Doypack de 30 g",
         "url": "https://teaandty.com/produit/matcha-kurashiku/",
         "price": "14.90 EUR"
+      },
+      {
+        "name": "Matcha Culinaire Bio",
+        "price": "",
+        "url": "https://teaandty.com/produit/matcha-culinaire/"
+      },
+      {
+        "name": "Matcha Cérémonie",
+        "price": "€29.90",
+        "url": "https://teaandty.com/produit/matcha-ceremonie/"
       }
     ],
     "facts": [
@@ -93234,6 +93324,11 @@
         "price": "€31 / 30 g",
         "url": "https://www.tearitual.es/tienda/matcha/keiko-tea-matcha-premium-30-gramos/",
         "note": "organic"
+      },
+      {
+        "name": "Matcha Emerald Kirishima Supreme BIO 30 Gramos",
+        "price": "€40",
+        "url": "https://www.tearitual.es/tienda/matcha/el-kirishima-matcha-supreme-bio-30-gramos/"
       }
     ],
     "facts": [
@@ -127031,6 +127126,11 @@
         "price": "13,900 HUF / 80 g",
         "url": "https://flyingbirdteahouse.hu/termek/bikouen-kyonoka-matcha-premium-latte-matcha-80g/",
         "note": "Latte or flavoured powder"
+      },
+      {
+        "name": "Bikouen Matcha Jikō 慈光- “Őszi Fények” –  Kyoto / Uji – 20 grammos dobozban",
+        "price": "14,500 Ft",
+        "url": "https://flyingbirdteahouse.hu/termek/bikouen-matcha-jiko-%e6%85%88%e5%85%89-oszi-fenyek-kyoto-uji-20-grammos-dobozban-2/"
       }
     ],
     "shopFrom": "flyingbirdteahouse.hu",
