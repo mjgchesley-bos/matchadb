@@ -6515,5 +6515,395 @@
       }
     ],
     "checked": "2026-12-15"
+  },
+  "imperial-avenue-of-teas-mulhouse-fr-f6fb39d9": {
+    "about": "Matcha, at 4 rue Mercière in Mulhouse, sells loose tea, matcha, ceremony accessories and coffee, with drinks to take away. Open Monday to Saturday, 10am to 7pm; closed Sunday.",
+    "matcha": "The shop's own matcha range has ceremonial, premium, gourmet and Horizon grades, plus flavoured blends and a genmaicha matcha. It also lists matcha lattes to take away.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://matcha-boutique.fr/"
+      },
+      {
+        "label": "Matcha range",
+        "url": "https://matcha-boutique.fr/categorie-produit/matcha/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matcha Cérémonie Bio",
+        "price": "€23.96–59.90",
+        "url": "https://matcha-boutique.fr/categorie-produit/matcha/"
+      },
+      {
+        "name": "Matcha Horizon Bio",
+        "price": "€35.96–89.90",
+        "url": "https://matcha-boutique.fr/categorie-produit/matcha/"
+      },
+      {
+        "name": "Matcha Premium Bio",
+        "price": "€13.96–34.90",
+        "url": "https://matcha-boutique.fr/categorie-produit/matcha/"
+      },
+      {
+        "name": "Matcha Gourmet Bio",
+        "price": "€19.16–47.90",
+        "url": "https://matcha-boutique.fr/categorie-produit/matcha/"
+      },
+      {
+        "name": "Genmaïcha Matcha Bio",
+        "price": "€11.25–22.50",
+        "url": "https://matcha-boutique.fr/categorie-produit/matcha/"
+      },
+      {
+        "name": "Matcha Coco, 50 g or 100 g",
+        "price": "€13.98–27.95",
+        "url": "https://matcha-boutique.fr/categorie-produit/matcha/"
+      },
+      {
+        "name": "Matcha Fraise, 50 g or 100 g",
+        "price": "€13.98–27.95",
+        "url": "https://matcha-boutique.fr/categorie-produit/matcha/"
+      },
+      {
+        "name": "Matcha Vanille, 50 g or 100 g",
+        "price": "€13.98–27.95",
+        "url": "https://matcha-boutique.fr/categorie-produit/matcha/"
+      },
+      {
+        "name": "Chasen (bamboo whisk)",
+        "price": "€13.90",
+        "url": "https://matcha-boutique.fr/categorie-produit/matcha-accessoires/"
+      },
+      {
+        "name": "Chashaku (spoon)",
+        "price": "€3.90",
+        "url": "https://matcha-boutique.fr/categorie-produit/matcha-accessoires/"
+      },
+      {
+        "name": "Whisk holder",
+        "price": "€11.10",
+        "url": "https://matcha-boutique.fr/categorie-produit/matcha-accessoires/"
+      },
+      {
+        "name": "Ceramic chawan from Japan",
+        "price": "€35.00",
+        "url": "https://matcha-boutique.fr/categorie-produit/matcha-accessoires/"
+      },
+      {
+        "name": "Japan-made matcha kit",
+        "price": "€59.00",
+        "url": "https://matcha-boutique.fr/categorie-produit/matcha-accessoires/"
+      },
+      {
+        "name": "Four-piece matcha sets",
+        "price": "€39.90",
+        "url": "https://matcha-boutique.fr/categorie-produit/matcha-accessoires/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "matcha-boutique.fr",
+        "url": "https://matcha-boutique.fr/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "boxtea-orbe-ch-0d324829": {
+    "about": "Boxtea, at Place du Marché 7 in Orbe, sells tea including a selection from Palais des Thés. Its site lists shop hours as Tuesday to Friday 9:00–12:30 and 14:00–18:30, Saturday 9:00–17:00, closed Monday.",
+    "matcha": "The one matcha item we found in the Palais des Thés selection is a genmaicha with matcha.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.boxtea.ch/"
+      },
+      {
+        "label": "Palais des Thés selection",
+        "url": "https://www.boxtea.ch/https-www-boxtea-ch-palaisdesthes"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Genmaïcha matcha",
+        "price": "CHF 20.00",
+        "url": "https://www.boxtea.ch/product-page/genma%C3%AFcha-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "boxtea.ch",
+        "url": "https://www.boxtea.ch/product-page/genma%C3%AFcha-matcha"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "tea-more-dein-online-tee-shop-tee-online-worthsee-de-07c1161f": {
+    "about": "Tea & More is a German online tea shop whose brands include Kusmi Tea and Keiko.",
+    "matcha": "Its matcha section has Japanese organic matcha, including 30 g grades from Keiko, matcha blends and ceremony accessories.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.teaandmore-online.com/"
+      },
+      {
+        "label": "Matcha section",
+        "url": "https://www.teaandmore-online.com/gruener-tee/matcha-tee.html"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Keiko Bio Matcha Supreme, 30 g",
+        "price": "€48.50",
+        "url": "https://www.teaandmore-online.com/gruener-tee/matcha-tee.html"
+      },
+      {
+        "name": "Keiko Bio Matcha Mantoku, 30 g",
+        "price": "€39.00",
+        "url": "https://www.teaandmore-online.com/gruener-tee/matcha-tee.html"
+      },
+      {
+        "name": "Keiko Bio Matcha Tekiro, 30 g",
+        "price": "€34.50",
+        "url": "https://www.teaandmore-online.com/gruener-tee/matcha-tee.html"
+      },
+      {
+        "name": "Keiko Bio Matcha Premium, 30 g",
+        "price": "€29.50",
+        "url": "https://www.teaandmore-online.com/gruener-tee/matcha-tee.html"
+      },
+      {
+        "name": "Bio Japan Original Matcha Pur, Platinum Edition",
+        "price": "€36.90",
+        "url": "https://www.teaandmore-online.com/gruener-tee/matcha-tee.html"
+      },
+      {
+        "name": "Bio Japan Premium Matcha Original",
+        "price": "€27.90",
+        "url": "https://www.teaandmore-online.com/gruener-tee/matcha-tee.html"
+      },
+      {
+        "name": "Bio Japan Matcha Original, starter edition",
+        "price": "€19.90",
+        "url": "https://www.teaandmore-online.com/gruener-tee/matcha-tee.html"
+      },
+      {
+        "name": "Japanese organic matcha samples, 5 × 2 g",
+        "price": "€10.90",
+        "url": "https://www.teaandmore-online.com/gruener-tee/matcha-tee.html"
+      },
+      {
+        "name": "Matcha for cooking",
+        "price": "€10.90",
+        "url": "https://www.teaandmore-online.com/gruener-tee/matcha-tee.html"
+      },
+      {
+        "name": "Matcha latte powder, 50 g",
+        "price": "€19.95",
+        "url": "https://www.teaandmore-online.com/gruener-tee/matcha-tee.html"
+      },
+      {
+        "name": "10 organic matcha sticks",
+        "price": "€16.00",
+        "url": "https://www.teaandmore-online.com/gruener-tee/matcha-tee.html"
+      },
+      {
+        "name": "Bamboo matcha whisk",
+        "price": "€15.00",
+        "url": "https://www.teaandmore-online.com/gruener-tee/matcha-tee.html"
+      },
+      {
+        "name": "Bamboo spoon (chashaku)",
+        "price": "€5.00",
+        "url": "https://www.teaandmore-online.com/gruener-tee/matcha-tee.html"
+      },
+      {
+        "name": "Whisk stand",
+        "price": "€15.00",
+        "url": "https://www.teaandmore-online.com/gruener-tee/matcha-tee.html"
+      },
+      {
+        "name": "Matcha bowls, Japan",
+        "price": "€14.90 and up",
+        "url": "https://www.teaandmore-online.com/gruener-tee/matcha-tee.html"
+      },
+      {
+        "name": "Matcha gift set",
+        "price": "€42.90",
+        "url": "https://www.teaandmore-online.com/gruener-tee/matcha-tee.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "teaandmore-online.com",
+        "url": "https://www.teaandmore-online.com/gruener-tee/matcha-tee.html"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "japonshop-castellon-de-la-plana-es-df32a697": {
+    "about": "Japonshop is a Spanish shop for Japanese and other Asian food and goods, with online ordering.",
+    "matcha": "The matcha items we found are ready-made drinks and sweets, not matcha powder.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.japonshop.com/"
+      },
+      {
+        "label": "Tea and matcha items",
+        "url": "https://www.japonshop.com/te"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Sangaria green tea with matcha, 340 ml",
+        "price": "€1.32",
+        "url": "https://www.japonshop.com/bebidas/te-verde-matcha-premium-sangaria-340-ml"
+      },
+      {
+        "name": "Matcha cream daifuku mochi, 210 g",
+        "price": "€4.59",
+        "url": "https://www.japonshop.com/te"
+      },
+      {
+        "name": "Matcha taiyaki, 5 pieces, 150 g",
+        "price": "€6.75",
+        "note": "Out of stock when checked",
+        "url": "https://www.japonshop.com/te"
+      }
+    ],
+    "sources": [
+      {
+        "label": "japonshop.com",
+        "url": "https://www.japonshop.com/te"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "ku-cha-cherry-creek": {
+    "about": "Ku Cha House of Tea is a Colorado loose-leaf tea and teaware shop, open since 2005.",
+    "matcha": "Its online shop sells a ceremonial matcha from Shizuoka, a second matcha powder and matcha teaware. These are the company's online listings; stock at this location may differ.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://kuchatea.com/"
+      },
+      {
+        "label": "Matcha items",
+        "url": "https://kuchatea.com/productlist/getproducts/Matcha-Gift"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Ceremonial Matcha Powder, 1 oz",
+        "price": "$36.95",
+        "note": "Shizuoka, Japan",
+        "url": "https://kuchatea.com/product/Ceremonial-Matcha-Powder-Green-Tea/2744"
+      },
+      {
+        "name": "Matcha Powder Green Tea, 1.5 oz",
+        "price": "$26.95",
+        "note": "1 lb $181.92",
+        "url": "https://kuchatea.com/productlist/getproducts/Matcha-Gift"
+      },
+      {
+        "name": "Hagi celadon matcha bowl",
+        "price": "$39.95",
+        "url": "https://kuchatea.com/productlist/getproducts/Matcha-Gift"
+      },
+      {
+        "name": "Matcha whisk",
+        "price": "$14.95",
+        "url": "https://kuchatea.com/productlist/getproducts/Matcha-Gift"
+      },
+      {
+        "name": "Whisk stand",
+        "price": "$12.95",
+        "url": "https://kuchatea.com/productlist/getproducts/Matcha-Gift"
+      },
+      {
+        "name": "Matcha spoon",
+        "price": "$7.95",
+        "url": "https://kuchatea.com/productlist/getproducts/Matcha-Gift"
+      }
+    ],
+    "sources": [
+      {
+        "label": "kuchatea.com",
+        "url": "https://kuchatea.com/productlist/getproducts/Matcha-Gift"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "teaism-washington-dc": {
+    "about": "Teaism, founded in 1996, runs teahouse restaurants in Washington and this tea shop at Penn Quarter, open 11am to 6pm, seven days a week.",
+    "matcha": "Teaism sells its own matcha: a ceremonial grade from Uji and a culinary grade from Kyoto.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.teaism.com/"
+      },
+      {
+        "label": "Tea shop",
+        "url": "https://www.teaism.com/?p=75208"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Matcha Ceremonial Grade, 40 g",
+        "price": "$38.00",
+        "note": "Uji, Kyoto",
+        "url": "https://www.teaism.com/product/matcha-tin/"
+      },
+      {
+        "name": "Kyoto Matcha for Lattes / Culinary, 100 g",
+        "price": "$28.00",
+        "url": "https://www.teaism.com/product/matcha-for-lattes-culinary/"
+      },
+      {
+        "name": "Ceramic matcha bowl, Midnight Sky",
+        "price": "$30.00",
+        "note": "Made in Japan",
+        "url": "https://www.teaism.com/product/matcha-bowl-midnight-sky/"
+      },
+      {
+        "name": "Bamboo matcha whisk (chasen)",
+        "price": "",
+        "url": "https://www.teaism.com/shop/?s=matcha&post_type=product"
+      },
+      {
+        "name": "Matcha scoop (chashaku)",
+        "price": "",
+        "url": "https://www.teaism.com/shop/?s=matcha&post_type=product"
+      }
+    ],
+    "sources": [
+      {
+        "label": "teaism.com",
+        "url": "https://www.teaism.com/product/matcha-tin/"
+      }
+    ],
+    "checked": "2026-12-16"
+  },
+  "zc-tea-house-columbus-oh": {
+    "about": "ZC Tea is a Columbus tea and matcha brand. Its website currently lists a cart at 1313 E Broad St (Monday to Friday, 8am to 2pm) and a counter at 808 N High St, 2nd floor.",
+    "matcha": "ZC Tea says it partners with Isshiki for matcha sourced from Uji.",
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://zctea.co/"
+      },
+      {
+        "label": "Order online",
+        "url": "https://order.snackpass.co/zctea"
+      }
+    ],
+    "shop": [],
+    "sources": [
+      {
+        "label": "zctea.co",
+        "url": "https://zctea.co/"
+      }
+    ],
+    "checked": "2026-12-16"
   }
 }
