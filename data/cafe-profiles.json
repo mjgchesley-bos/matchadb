@@ -111945,7 +111945,7 @@
   },
   "92a9fdf291": {
     "about": "Chasen Matcha Bar is a matcha bar on North Tyler Street in Dallas with a menu split into classics, specialties and Kettl offerings.",
-    "matcha": "Its house latte is a smooth, bright Yabukita blend and its signature latte a vegetal, nutty blend from Yame.",
+    "matcha": "Its house latte is a smooth, bright Yabukita blend and its signature latte a vegetal, nutty blend from Yame. A Kettl offerings section of the menu adds Kettl's Hinata and Satsuma matchas.",
     "menu": [
       {
         "name": "House matcha latte",
@@ -111965,6 +111965,14 @@
       {
         "name": "Hojicha latte",
         "note": "Roasted matcha and milk."
+      },
+      {
+        "name": "Hinata matcha (Kettl)",
+        "note": "A rich and nutty blend from Yame, with notes of white sesame and lilac."
+      },
+      {
+        "name": "Satsuma matcha (Kettl)",
+        "note": "Single cultivar from Kagoshima with a fresh, spicy aroma and notes of spring greens and white flowers."
       }
     ],
     "links": [
