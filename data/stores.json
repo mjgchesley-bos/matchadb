@@ -7915,5 +7915,68 @@
     "checked": "2026-12-11",
     "lat": 39.982307,
     "lng": -83.004238
+  },
+  {
+    "id": "obubu-wazuka-jp",
+    "name": "Obubu Tea Farms",
+    "kind": "brand-shop",
+    "address": "2 Otsuka Sono, Wazuka-cho, Soraku-gun",
+    "city": "Wazuka",
+    "state": "Kyoto",
+    "zip": "619-1201",
+    "cc": "JP",
+    "url": "https://obubutea.com/",
+    "brands": [
+      {
+        "name": "Obubu Tea Farms",
+        "evidence": "https://obubutea.com/shop/green-tea/matcha/"
+      }
+    ],
+    "note": "Tea farm in Wazuka selling its own matcha and tea online with worldwide shipping.",
+    "checked": "2026-12-15",
+    "lat": 34.8071605,
+    "lng": 135.9129562
+  },
+  {
+    "id": "yamasan-uji-jp",
+    "name": "Yamasan Co., Ltd.",
+    "kind": "brand-shop",
+    "address": "1-67 Uji, Uji-shi",
+    "city": "Uji",
+    "state": "Kyoto",
+    "zip": "",
+    "cc": "JP",
+    "url": "https://kyotoyamasan.com/",
+    "brands": [
+      {
+        "name": "Kyoto Yamasan",
+        "evidence": "https://kyotoyamasan.com/"
+      }
+    ],
+    "note": "Uji matcha and tea maker with a retail and wholesale shop.",
+    "checked": "2026-12-15",
+    "lat": 34.88985,
+    "lng": 135.8021
+  },
+  {
+    "id": "den-greffoen-antwerpen-be",
+    "name": "Den Greffoen (Tea by Teacoach.ken)",
+    "kind": "retailer",
+    "address": "Hoogstraat 37",
+    "city": "Antwerp",
+    "state": "",
+    "zip": "2000",
+    "cc": "BE",
+    "url": "https://teabyteacoachken.be/",
+    "brands": [
+      {
+        "name": "Tea By Teacoach.ken",
+        "evidence": "https://teabyteacoachken.be/contact/"
+      }
+    ],
+    "note": "Tea shop and tea salon in Antwerp, open Tuesday to Sunday 11:00 to 19:00 according to its site.",
+    "checked": "2026-12-15",
+    "lat": 51.2195816,
+    "lng": 4.39826
   }
 ]

@@ -128,7 +128,7 @@ export default async function StorePage({ params }: { params: Promise<{ lang: st
               {prod && <Link href={`/producers/${prod.slug}`} className="text-matcha underline hover:text-forest">The story of {prod.name}</Link>}
               <a href={b.evidence} target="_blank" rel="noopener noreferrer" className="text-matcha underline hover:text-forest">Where {s.name} says it carries it ↗</a>
             </p>
-            {items.length === 0 && range.length > 0 && (
+            {items.length === 0 && range.length > 0 && !profile?.shop?.length && (
               <>
                 <p className="mt-5 text-sm text-ink-muted">The link above shows where {s.name} is listed with {b.name}; we have not read its full shop. This is {b.name}&rsquo;s range as MatchaDB has it{total > range.length ? ` (${range.length} of ${total})` : ""}; {s.name} may not stock every product.</p>
                 <ul className="mt-3 grid gap-2 sm:grid-cols-2">
