@@ -129100,5 +129100,96 @@
         "url": "https://daungomatcha.com/"
       }
     ]
+  },
+  "ccf40c5154": {
+    "about": "La Vie Belle is a boutique café inside the Iberostar Waves hotel in Miami Beach, founded in 2020 by Fabiana Guerrieri and Andrea Destino, both born in Melfi, Italy. It serves breakfast, brunch, lunch, specialty coffee and matcha.",
+    "matcha": "The café says it imports ceremonial-grade Japanese matcha. Hot matcha is whisked by hand with a bamboo chasen, and iced matcha is shaken in small batches.",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "price": "$7 hot · $7.50 iced",
+        "note": "Hot or iced; add lavender for $1.50"
+      },
+      {
+        "name": "Strawberry Matcha Latte",
+        "price": "$9.95",
+        "note": "Fresh strawberry, vanilla, milk and matcha in distinct layers"
+      },
+      {
+        "name": "Ocean Glow Matcha",
+        "price": "$10.95",
+        "note": "Ceremonial matcha with blue spirulina and coconut foam"
+      }
+    ],
+    "hours": [
+      "Daily: 7 AM to 5 PM"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "Inside the Iberostar Waves hotel, about 4 blocks from Lincoln Road, near the Miami Beach Convention Center"
+      ],
+      [
+        "Milk",
+        "Whole milk included; soy, oat, almond or coconut $0.50 more, pistachio $1 more"
+      ],
+      [
+        "Service charge",
+        "18% is added to the bill automatically"
+      ],
+      [
+        "Seating",
+        "Bright indoor room and a covered patio"
+      ],
+      [
+        "Wi-Fi",
+        "Free for guests, with outlets"
+      ],
+      [
+        "Languages",
+        "English and Spanish"
+      ],
+      [
+        "Reservations",
+        "Through OpenTable; walk-ins welcome"
+      ],
+      [
+        "Parking",
+        "Public garages and meters nearby; paid valet at Iberostar Waves"
+      ]
+    ],
+    "links": [
+      {
+        "label": "La Vie Belle website",
+        "url": "https://laviebellemiami.com/"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://laviebellemiami.com/matcha-miami-beach/"
+      },
+      {
+        "label": "Full menu",
+        "url": "https://menu.laviebellemiami.com/"
+      },
+      {
+        "label": "Reserve on OpenTable",
+        "url": "https://www.opentable.com/r/la-vie-belle-miami-beach-reservations-miami-beach"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/laviebellemiami/"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/LaVieBelleMiami/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "La Vie Belle website",
+        "url": "https://laviebellemiami.com/matcha-miami-beach/"
+      }
+    ]
   }
 }
