@@ -11392,5 +11392,668 @@
       "shipping": "Not stated on the pages read",
       "pricing": "Visible after B2B registration"
     }
+  },
+  {
+    "slug": "matcha-hub",
+    "name": "Matcha Hub",
+    "website": "https://matcha-hub.jp",
+    "url": "https://matcha-hub.jp/bulk/",
+    "brands": [],
+    "tags": [
+      "cafe",
+      "retail",
+      "bulk",
+      "private-label",
+      "ingredient"
+    ],
+    "how": [
+      "form",
+      "email"
+    ],
+    "serves": [
+      "intl"
+    ],
+    "summary": "Japanese trading company LEO DESIGN JAPAN exports matcha from named producers: bulk grades, retail cans, latte mixes and private label, for businesses only.",
+    "facts": [
+      "Lists 48 bulk grades, from 10 kg and up to 1 tonne per shipment",
+      "Finished products from 1 carton (50 cans); latte mixes from 2 cases",
+      "Private-label matcha pouches from 30 kg",
+      "Paid bulk samples of 20 g or 100 g",
+      "Kanematsu Seicha cans and Ohashi Seicha latte mixes are named; more on request",
+      "No prices on the site: quotes by email, valid 30 days, in US dollars",
+      "70% payment confirms the order and 30% is paid before shipping, by card (Stripe) or bank transfer",
+      "Large orders ship FOB or FCA Japan; small courier orders are delivered on DAP terms",
+      "Buyers handle import permits, duties and taxes unless the quote says otherwise",
+      "Damaged or wrong goods must be reported within 7 days; food is not returnable"
+    ],
+    "hq": "Yokohama, Japan",
+    "links": [
+      {
+        "label": "Bulk matcha",
+        "url": "https://matcha-hub.jp/bulk/"
+      },
+      {
+        "label": "Finished products",
+        "url": "https://matcha-hub.jp/products/"
+      },
+      {
+        "label": "OEM and private label",
+        "url": "https://matcha-hub.jp/oem/"
+      },
+      {
+        "label": "Terms of trade",
+        "url": "https://matcha-hub.jp/terms/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Home",
+        "url": "https://matcha-hub.jp/"
+      },
+      {
+        "label": "Bulk matcha",
+        "url": "https://matcha-hub.jp/bulk/"
+      },
+      {
+        "label": "Finished products",
+        "url": "https://matcha-hub.jp/products/"
+      },
+      {
+        "label": "Kanematsu range",
+        "url": "https://matcha-hub.jp/products/kanematsu/"
+      },
+      {
+        "label": "Ohashi range",
+        "url": "https://matcha-hub.jp/products/ohashi/"
+      },
+      {
+        "label": "OEM",
+        "url": "https://matcha-hub.jp/oem/"
+      },
+      {
+        "label": "Terms of trade",
+        "url": "https://matcha-hub.jp/terms/"
+      }
+    ],
+    "verified": "2026-12-17",
+    "profile": {
+      "origins": [
+        "Uji and Kyoto",
+        "Shizuoka",
+        "Kagoshima",
+        "Kumamoto",
+        "Miyazaki",
+        "Yame (named on the home page)"
+      ],
+      "products": [
+        "Bulk matcha: ceremonial, premium, basic, culinary, flavoured and organic grades",
+        "Bulk hojicha",
+        "30 g retail cans, plain and flavoured",
+        "Matcha and hojicha latte mixes"
+      ],
+      "organic": "Several bulk grades are listed as organic; ask for the certificate",
+      "minimumOrder": "Bulk from 10 kg; finished products from 1 carton of 50 cans; latte mixes from 2 cases of 30; private label from 30 kg",
+      "samples": "Paid: 20 g or 100 g of bulk grades; ask about finished products",
+      "documentation": "Export documents as set out in the quote; certificates and specifications on request; Eurofins EU test reports on some grades",
+      "certifications": [
+        "FDA, Halal, ISO, Organic and FSSC 22000 are marked per product, as provided by each producer"
+      ],
+      "customers": "Businesses only: cafés, shops, importers, distributors and food makers",
+      "privateLabel": "Your own brand in cans, pouches or sticks, subject to what producers can make",
+      "shipping": "Enquiries from any country. Large orders FOB or FCA Japan; small orders by insured courier, DAP",
+      "pricing": "Quote by email within 7 business days"
+    },
+    "catalog": [
+      {
+        "name": "Uji Ceremonial — Asahi",
+        "notes": "Origin: Uji, Kyoto; cultivar: Asahi; harvest: 2026 · 1st flush. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Ceremonial",
+        "badges": [
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Uji Ceremonial Blend — Okumidori / Yabukita",
+        "notes": "Origin: Uji, Kyoto; cultivar: Okumidori / Yabukita; harvest: 2026 · 1st & 2nd flush; stated to meet Taiwan EU pesticide standards. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Ceremonial",
+        "badges": [
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Uji Ceremonial — Yabukita",
+        "notes": "Origin: Uji, Kyoto; cultivar: Yabukita; harvest: 2026 · 1st flush. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Ceremonial",
+        "badges": [
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Uji Ceremonial Blend",
+        "notes": "Origin: Uji, Kyoto; harvest: 2026 · Blend. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Ceremonial",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Uji Premium",
+        "notes": "Origin: Uji, Kyoto; cultivar: Okumidori / Yabukita; harvest: 2026 · 1st flush; stated to meet Taiwan pesticide standards. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Premium",
+        "badges": [
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Uji Premium Blend",
+        "notes": "Origin: Uji, Kyoto; harvest: 2026 · Blend. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Premium",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Uji Basic Wazuka",
+        "notes": "Origin: Wazuka, Kyoto; cultivar: Okumidori / Kirari / Yabukita / Asatsuyu; harvest: 2026 · Autumn tencha; stated to meet Taiwan pesticide standards. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Basic",
+        "badges": [
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Uji Basic Yamashiro",
+        "notes": "Origin: Minamiyamashiro, Kyoto; harvest: 2026 · Autumn tencha. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Basic",
+        "badges": [
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Uji Culinary Blend",
+        "notes": "Origin: Uji, Kyoto; harvest: 2026 · 2nd harvest. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Culinary",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Shizuoka Ceremonial Special Selection",
+        "notes": "Origin: Shizuoka; cultivar: Yabukita; harvest: 1st flush; stated to meet EU pesticide standards. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Ceremonial",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Shizuoka Ceremonial",
+        "notes": "Origin: Shizuoka; cultivar: Yabukita; harvest: 2025 · 1st harvest. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Ceremonial",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Shizuoka Premium",
+        "notes": "Origin: Shizuoka; cultivar: Yabukita; harvest: 2025 · 2nd harvest. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Premium",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Shizuoka Culinary",
+        "notes": "Origin: Shizuoka; harvest: 2025 · 1st flush. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Culinary",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Shizuoka Culinary Nutty",
+        "notes": "Origin: Shizuoka; harvest: 2025 · Autumn tencha. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Culinary",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Shizuoka Matcha",
+        "notes": "Origin: Shizuoka; cultivar: Yabukita; harvest: 2nd harvest. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Kagoshima Ceremonial — Yutakamidori",
+        "notes": "Origin: Kagoshima; cultivar: Yutakamidori; harvest: 2026 · 1st flush. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Ceremonial",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Kagoshima Ceremonial — Asanoka",
+        "notes": "Origin: Kagoshima; cultivar: Asanoka; harvest: 2026 · 1st flush; stated to meet EU pesticide standards. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Ceremonial",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Kagoshima Ceremonial — Saemidori",
+        "notes": "Origin: Kagoshima; cultivar: Saemidori; harvest: 1st flush. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Ceremonial",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Kagoshima Ceremonial — Okumidori / Yutakamidori",
+        "notes": "Origin: Kagoshima; cultivar: Okumidori / Yutakamidori; harvest: 2025 · 1st flush; stated to meet EU pesticide standards. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Ceremonial",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Kagoshima Premium — Harumoegi",
+        "notes": "Origin: Kagoshima; cultivar: Harumoegi; harvest: 2026 · 1st flush; stated to meet EU pesticide standards. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Premium",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Kagoshima Premium — Kanaya Midori",
+        "notes": "Origin: Kagoshima; cultivar: Kanaya Midori; harvest: 2026 · 1st flush; stated to meet EU pesticide standards. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Premium",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Kagoshima Premium — Yutakamidori",
+        "notes": "Origin: Kagoshima; cultivar: Yutakamidori; harvest: 2nd harvest. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Premium",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Kagoshima Basic — Yabukita / Okata",
+        "notes": "Origin: Kagoshima; cultivar: Yabukita / Okata; harvest: 2025 · 2nd harvest. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Basic",
+        "badges": [
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Kagoshima Basic — Autumn tencha",
+        "notes": "Origin: Kagoshima; harvest: 2026 · Autumn tencha. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Basic",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Kagoshima Culinary",
+        "notes": "Origin: Kagoshima; cultivar: Yutakamidori; harvest: 2025 · Autumn tencha. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Culinary",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Yame Ceremonial Special Selection",
+        "notes": "Origin: Yame, Fukuoka. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Ceremonial",
+        "badges": [
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Yame Ceremonial",
+        "notes": "Origin: Yame, Fukuoka; cultivar: Okumidori; harvest: 1st flush. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Ceremonial",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Yame Matcha",
+        "notes": "Origin: Yame, Fukuoka; harvest: Autumn tencha. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Culinary Basic · Mie Matcha",
+        "notes": "Origin: Mie; harvest: 2nd harvest. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Culinary",
+        "badges": [
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Ibaraki Culinary",
+        "notes": "Origin: Ibaraki (Sashima); cultivar: Ryofu / Yabukita / Fukumidori; harvest: 2026 · 2nd harvest. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Culinary",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Kagoshima & Ibaraki Ceremonial",
+        "notes": "Origin: Kagoshima & Ibaraki; cultivar: Saemidori / Harumidori / Asatsuyu / Yutakamidori; harvest: 2026 · 1st flush; stated to meet EU pesticide standards. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Ceremonial",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Kagoshima & Ibaraki Premium",
+        "notes": "Origin: Kagoshima & Ibaraki; cultivar: Saemidori / Asatsuyu / Sayamakaori; harvest: 2026 · 2nd harvest; stated to meet EU pesticide standards. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Premium",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Nagasaki & Kagoshima Culinary",
+        "notes": "Origin: Nagasaki & Kagoshima; cultivar: Saemidori / Yabukita; harvest: 2025 · Autumn tencha; stated to meet EU pesticide standards. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Culinary",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Japan Ceremonial Blend",
+        "notes": "Origin: Japan; harvest: 2026 · Blend. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Ceremonial",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Uji Organic Ceremonial",
+        "notes": "Origin: Uji, Kyoto; cultivar: Okumidori / Yabukita; harvest: 2026 · 1st flush. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Ceremonial",
+        "badges": [
+          "Organic",
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Uji Organic Premium",
+        "notes": "Origin: Uji, Kyoto; cultivar: Okumidori / Yabukita; harvest: 2026 · 1st flush. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Premium",
+        "badges": [
+          "Organic",
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Uji Organic Culinary Blend",
+        "notes": "Origin: Uji, Kyoto; harvest: 2026 · Blend. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Culinary",
+        "badges": [
+          "Organic",
+          "FDA"
+        ]
+      },
+      {
+        "name": "Uji Organic",
+        "notes": "Origin: Uji, Kyoto; cultivar: Yabukita; harvest: 1st flush; stated to meet Taiwan pesticide standards. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "badges": [
+          "Organic",
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Kagoshima Organic — Yutakamidori / Tsuyuhikari / Asatsuyu",
+        "notes": "Origin: Kagoshima. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "badges": [
+          "Organic",
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Kagoshima Organic — Autumn tencha",
+        "notes": "Origin: Kagoshima; harvest: 2025 · Autumn tencha. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "badges": [
+          "Organic",
+          "FDA"
+        ]
+      },
+      {
+        "name": "Kumamoto Organic",
+        "notes": "Origin: Kumamoto; harvest: Autumn tencha. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "badges": [
+          "Organic",
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Miyazaki Organic",
+        "notes": "Origin: Miyazaki; harvest: Autumn tencha. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "badges": [
+          "Organic",
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Hojicha (Kyoto)",
+        "notes": "Origin: Uji, Kyoto; harvest: 2025. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Hojicha",
+        "badges": [
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Hojicha (Shizuoka)",
+        "notes": "Origin: Shizuoka; harvest: 2026. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Hojicha",
+        "badges": [
+          "FDA"
+        ]
+      },
+      {
+        "name": "Uji Hojicha Basic",
+        "notes": "Origin: Uji, Kyoto; harvest: 2026. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Hojicha",
+        "badges": [
+          "Organic",
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Flavoured Sakura Matcha",
+        "notes": "Harvest: 2026. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Flavoured",
+        "badges": [
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Flavoured Yuzu Matcha",
+        "notes": "Harvest: 2026. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Flavoured",
+        "badges": [
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Flavoured Ginger Matcha",
+        "notes": "Harvest: 2026. From 10 kg.",
+        "url": "https://matcha-hub.jp/bulk/",
+        "grade": "Flavoured",
+        "badges": [
+          "FDA",
+          "Halal",
+          "ISO"
+        ]
+      },
+      {
+        "name": "Suian Matcha, Uji, 30 g can",
+        "notes": "First-flush matcha by Kanematsu Seicha. Minimum 1 carton (50 cans).",
+        "url": "https://matcha-hub.jp/products/kanematsu/",
+        "badges": [
+          "FSSC 22000",
+          "FDA"
+        ],
+        "grade": "Ceremonial"
+      },
+      {
+        "name": "Suian Matcha, Shizuoka, 30 g can",
+        "notes": "First-flush matcha by Kanematsu Seicha. Minimum 1 carton (50 cans).",
+        "url": "https://matcha-hub.jp/products/kanematsu/",
+        "badges": [
+          "FSSC 22000",
+          "FDA"
+        ],
+        "grade": "Ceremonial"
+      },
+      {
+        "name": "Suian Matcha, Kagoshima, 30 g can",
+        "notes": "First-flush matcha by Kanematsu Seicha. Minimum 1 carton (50 cans).",
+        "url": "https://matcha-hub.jp/products/kanematsu/",
+        "badges": [
+          "FSSC 22000",
+          "FDA"
+        ],
+        "grade": "Ceremonial"
+      },
+      {
+        "name": "Flavoured Matcha, Vanilla, 30 g can",
+        "notes": "Ceremonial Uji matcha, no added sugar, by Kanematsu Seicha. Minimum 1 carton (50 cans) per flavour.",
+        "url": "https://matcha-hub.jp/products/kanematsu/",
+        "badges": [
+          "FSSC 22000",
+          "FDA"
+        ]
+      },
+      {
+        "name": "Flavoured Matcha, Strawberry, 30 g can",
+        "notes": "Ceremonial Uji matcha, no added sugar, by Kanematsu Seicha. Minimum 1 carton (50 cans) per flavour.",
+        "url": "https://matcha-hub.jp/products/kanematsu/",
+        "badges": [
+          "FSSC 22000",
+          "FDA"
+        ]
+      },
+      {
+        "name": "Flavoured Matcha, Peach, 30 g can",
+        "notes": "Ceremonial Uji matcha, no added sugar, by Kanematsu Seicha. Minimum 1 carton (50 cans) per flavour.",
+        "url": "https://matcha-hub.jp/products/kanematsu/",
+        "badges": [
+          "FSSC 22000",
+          "FDA"
+        ]
+      },
+      {
+        "name": "Flavoured Matcha, Chocolate, 30 g can",
+        "notes": "Ceremonial Uji matcha, no added sugar, by Kanematsu Seicha. Minimum 1 carton (50 cans) per flavour.",
+        "url": "https://matcha-hub.jp/products/kanematsu/",
+        "badges": [
+          "FSSC 22000",
+          "FDA"
+        ]
+      },
+      {
+        "name": "Matcha Latte mix, 100 g pouch",
+        "notes": "Kagoshima tea, by Ohashi Seicha. Shelf life 360 days. Minimum 2 cases of 30. Lead time about 3 weeks.",
+        "url": "https://matcha-hub.jp/products/ohashi/"
+      },
+      {
+        "name": "Hojicha Latte mix, 100 g pouch",
+        "notes": "Kagoshima tea, by Ohashi Seicha. Shelf life 360 days. Minimum 2 cases of 30. Lead time about 3 weeks.",
+        "url": "https://matcha-hub.jp/products/ohashi/"
+      }
+    ]
   }
 ]
