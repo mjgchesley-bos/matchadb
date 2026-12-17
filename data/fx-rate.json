@@ -1,9 +1,9 @@
 {
-  "usdToJpy": 161.87,
-  "gbpToUsd": 1.287316,
-  "eurToUsd": 1.075396,
-  "audToUsd": 0.648508,
-  "cadToUsd": 0.693481,
-  "asOf": "2026-12-14",
+  "usdToJpy": 162.01,
+  "gbpToUsd": 1.276031,
+  "eurToUsd": 1.0704,
+  "audToUsd": 0.640082,
+  "cadToUsd": 0.692329,
+  "asOf": "2026-12-16",
   "source": "Frankfurter API (ECB daily reference rates), frankfurter.dev"
 }
