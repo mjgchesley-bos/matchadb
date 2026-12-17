@@ -3263,7 +3263,8 @@
       "Private label in tins, bags, stick packs or wholesale bags, packed in Japan or the US",
       "Free samples and custom quotes; new foodservice customers get a matcha kit",
       "(520) 492-1312",
-      "Japan sales office covering Uji and Shizuoka; US office in Tucson, Arizona"
+      "Japan sales office covering Uji and Shizuoka; US office in Tucson, Arizona",
+      "Average transit on a 2,000 kg order: 3 days, by their own figure"
     ],
     "sources": [
       {
@@ -3273,13 +3274,75 @@
       {
         "label": "Bulk range",
         "url": "https://bulk.matcha.com/collections/bulk"
+      },
+      {
+        "label": "Private label and documents",
+        "url": "https://bulk.matcha.com/pages/white-label-and-private-label-matcha-services-list-b2b"
+      },
+      {
+        "label": "Certifications",
+        "url": "https://bulk.matcha.com/pages/customized-formulation-blends-bulk-matcha-wholesale-packaging"
+      },
+      {
+        "label": "Accessories",
+        "url": "https://bulk.matcha.com/collections/wholesale-matcha-accessories-whisk-and-tools"
       }
     ],
-    "verified": "2026-12-16",
+    "verified": "2026-12-17",
     "serves": [
       "us"
     ],
     "catalog": [
+      {
+        "name": "Bulk Ultra Ceremonial (First Flush)",
+        "notes": "First flush, non-GMO.",
+        "price": "From $179.10",
+        "url": "https://bulk.matcha.com/products/bulk-ultra-rare-ceremonial",
+        "grade": "Ceremonial"
+      },
+      {
+        "name": "Bulk Super Ceremonial Matcha",
+        "notes": "Super ceremonial grade.",
+        "price": "From $138.55",
+        "url": "https://bulk.matcha.com/products/bulk-super-ceremonial-matcha",
+        "grade": "Ceremonial"
+      },
+      {
+        "name": "Bulk Organic Super Ceremonial Matcha",
+        "notes": "Organic super ceremonial grade.",
+        "price": "From $137.27",
+        "url": "https://bulk.matcha.com/products/organic-super-ceremonial-3",
+        "grade": "Ceremonial",
+        "badges": [
+          "USDA organic"
+        ]
+      },
+      {
+        "name": "Bulk Organic Barista Ceremonial Matcha",
+        "notes": "Organic barista grade.",
+        "price": "From $107.48",
+        "url": "https://bulk.matcha.com/products/bulk-organic-ceremonial-barista-matcha",
+        "grade": "Ceremonial",
+        "badges": [
+          "USDA organic"
+        ]
+      },
+      {
+        "name": "Bulk Ceremonial Barista Matcha",
+        "notes": "Barista ceremonial grade.",
+        "price": "From $88.68",
+        "url": "https://bulk.matcha.com/products/bulk-ceremonial-barista-matcha",
+        "grade": "Ceremonial"
+      },
+      {
+        "name": "Bulk Organic Café Matcha",
+        "notes": "Organic café grade.",
+        "price": "From $70.12",
+        "url": "https://bulk.matcha.com/products/bulk-organic-cafe-matcha",
+        "badges": [
+          "USDA organic"
+        ]
+      },
       {
         "name": "Bulk Café Matcha",
         "notes": "Matcha for lattes and blended drinks in 500 g, 2.5 kg case or 20 kg bag; on pre-order when checked.",
@@ -3295,27 +3358,87 @@
         "url": "https://bulk.matcha.com/products/bulk-cafe-matcha"
       },
       {
-        "name": "Bulk Organic Café Matcha",
-        "notes": "Organic café grade.",
-        "price": "From $70.12",
+        "name": "Bulk Organic Culinary Matcha",
+        "notes": "Organic culinary grade.",
+        "price": "From $52.73",
+        "url": "https://bulk.matcha.com/products/bulk-organic-culinary-matcha",
+        "grade": "Culinary",
         "badges": [
           "USDA organic"
-        ],
-        "url": "https://bulk.matcha.com/collections/bulk"
-      },
-      {
-        "name": "Bulk Ceremonial Barista Matcha",
-        "notes": "Barista ceremonial grade.",
-        "grade": "Ceremonial",
-        "price": "From $88.68",
-        "url": "https://bulk.matcha.com/collections/bulk"
+        ]
       },
       {
         "name": "Bulk Culinary Matcha",
         "notes": "Culinary grade.",
-        "grade": "Culinary",
         "price": "From $45.48",
-        "url": "https://bulk.matcha.com/collections/bulk"
+        "url": "https://bulk.matcha.com/products/bulk-culinary-matcha",
+        "grade": "Culinary"
+      },
+      {
+        "name": "Organic Matcha Latte Mix, sweetened, 1 kg",
+        "notes": "Sweetened organic matcha latte mix.",
+        "price": "From $39.00",
+        "url": "https://bulk.matcha.com/products/organic-matcha-latte-sweetened-matcha-organic-wholesale-1kg-bag",
+        "badges": [
+          "USDA organic"
+        ]
+      },
+      {
+        "name": "Bulk Conventional Matcha Genmaicha",
+        "notes": "Genmaicha with matcha.",
+        "price": "From $49.00",
+        "url": "https://bulk.matcha.com/products/bulk-conventional-matcha-genmaicha"
+      },
+      {
+        "name": "Bulk Organic Hojicha Powder",
+        "notes": "Roasted green tea powder.",
+        "price": "From $49.12",
+        "url": "https://bulk.matcha.com/products/bulk-organic-hojicha-powder",
+        "badges": [
+          "USDA organic"
+        ]
+      },
+      {
+        "name": "Bamboo matcha whisk",
+        "notes": "Accessory.",
+        "price": "$18.80",
+        "url": "https://bulk.matcha.com/collections/wholesale-matcha-accessories-whisk-and-tools"
+      },
+      {
+        "name": "Whisk stand",
+        "notes": "Accessory.",
+        "price": "$9.98",
+        "url": "https://bulk.matcha.com/collections/wholesale-matcha-accessories-whisk-and-tools"
+      },
+      {
+        "name": "Bamboo scoop",
+        "notes": "Accessory.",
+        "price": "$3.25",
+        "url": "https://bulk.matcha.com/collections/wholesale-matcha-accessories-whisk-and-tools"
+      },
+      {
+        "name": "Stainless steel sifter",
+        "notes": "Accessory.",
+        "price": "$7.40",
+        "url": "https://bulk.matcha.com/collections/wholesale-matcha-accessories-whisk-and-tools"
+      },
+      {
+        "name": "Electric matcha frother",
+        "notes": "Accessory.",
+        "price": "$39.00",
+        "url": "https://bulk.matcha.com/collections/wholesale-matcha-accessories-whisk-and-tools"
+      },
+      {
+        "name": "Black matcha bowl",
+        "notes": "Accessory.",
+        "price": "$16.70",
+        "url": "https://bulk.matcha.com/collections/wholesale-matcha-accessories-whisk-and-tools"
+      },
+      {
+        "name": "White matcha bowl",
+        "notes": "Accessory.",
+        "price": "$16.70",
+        "url": "https://bulk.matcha.com/collections/wholesale-matcha-accessories-whisk-and-tools"
       }
     ],
     "profile": {
@@ -3332,9 +3455,12 @@
       "organic": "USDA Organic options",
       "minimumOrder": "No minimum order quantity",
       "samples": "Free sample on request",
-      "documentation": "Not stated on their site",
+      "documentation": "Certificates of analysis (heavy metals, pesticides, potency), certificates of Japanese origin and organic equivalency",
       "certifications": [
-        "USDA Organic"
+        "USDA Organic",
+        "FSSC 22000",
+        "Kosher (available)",
+        "Organic JAS / JONA"
       ],
       "customers": "Cafés, bakeries, food and drink makers",
       "privateLabel": "Full private label service",

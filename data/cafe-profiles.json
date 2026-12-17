@@ -129140,7 +129140,7 @@
       ],
       [
         "Seating",
-        "Bright indoor room and a covered patio"
+        "Indoor room and a covered garden terrace"
       ],
       [
         "Wi-Fi",
@@ -129157,6 +129157,38 @@
       [
         "Parking",
         "Public garages and meters nearby; paid valet at Iberostar Waves"
+      ],
+      [
+        "Takeout and delivery",
+        "Drinks to go; delivery through Uber Eats"
+      ],
+      [
+        "Catering",
+        "Breakfast, brunch and lunch for meetings and events"
+      ],
+      [
+        "Private events",
+        "Semi-private meeting room for 12 to 16 guests, group tables, and full buyouts on request. Source: opentable.com"
+      ],
+      [
+        "Dogs",
+        "Dog friendly. Source: opentable.com"
+      ],
+      [
+        "Access",
+        "Wheelchair accessible. Source: opentable.com"
+      ],
+      [
+        "Payment",
+        "Visa, Mastercard, American Express and Discover. Source: opentable.com"
+      ],
+      [
+        "Kids",
+        "Children's options and high chairs on request"
+      ],
+      [
+        "Plant-based and gluten-free",
+        "Vegan and gluten-free options; ask your server"
       ]
     ],
     "links": [
@@ -129189,6 +129221,10 @@
       {
         "label": "La Vie Belle website",
         "url": "https://laviebellemiami.com/matcha-miami-beach/"
+      },
+      {
+        "label": "La Vie Belle on OpenTable",
+        "url": "https://www.opentable.com/r/la-vie-belle-miami-beach-reservations-miami-beach"
       }
     ]
   }
