@@ -129227,5 +129227,184 @@
         "url": "https://www.opentable.com/r/la-vie-belle-miami-beach-reservations-miami-beach"
       }
     ]
+  },
+  "3334aaa517": {
+    "about": "Matcha Mama is a matcha and smoothie bar that started in Tulum, Mexico, in 2017. This one is inside the Equinox South Congress club. The company says all its products are plant based and gluten free. Source: matchamama.com",
+    "matcha": "Its menu describes the matcha as premium organic Japanese matcha.",
+    "menu": [
+      {
+        "name": "Premium Organic Matcha",
+        "price": "$4.95"
+      },
+      {
+        "name": "Premium Organic Matcha Latte",
+        "price": "$5.95",
+        "note": "Premium organic Japanese matcha, choice of milk and sweetener"
+      },
+      {
+        "name": "Matcha Attack",
+        "price": "$5.95",
+        "note": "Matcha and cold brew"
+      },
+      {
+        "name": "Iced Matcha Fresa",
+        "price": "$6.95",
+        "note": "Matcha and blended strawberry"
+      },
+      {
+        "name": "Iced Matcha Coconut Cloud",
+        "price": "$6.95",
+        "note": "Matcha, coconut cream, coconut water"
+      },
+      {
+        "name": "Matcha Goddess smoothie",
+        "price": "$11.95",
+        "note": "Matcha, avocado, banana, almond butter, vanilla protein, almond milk"
+      }
+    ],
+    "hours": [
+      "Monday to Friday: 7:30 AM to 6:15 PM",
+      "Saturday: 8 AM to 4:15 PM",
+      "Sunday: 9 AM to 2:15 PM"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "Inside Equinox, 1007 South Congress Avenue"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Matcha Mama website",
+        "url": "https://matchamama.com/"
+      },
+      {
+        "label": "Order online",
+        "url": "https://order.toasttab.com/online/austin-matcha-mama-1007-s-congress-ave-suite-100"
+      },
+      {
+        "label": "Equinox club page",
+        "url": "https://www.equinox.com/clubs/texas/austin"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Matcha Mama ordering page",
+        "url": "https://order.toasttab.com/online/austin-matcha-mama-1007-s-congress-ave-suite-100"
+      },
+      {
+        "label": "Matcha Mama website",
+        "url": "https://matchamama.com/"
+      }
+    ]
+  },
+  "da4179e940": {
+    "about": "Matcha Mama is a matcha and smoothie bar that started in Tulum, Mexico, in 2017. This one is inside the Equinox Highland Park club. The company says all its products are plant based and gluten free. Source: matchamama.com",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "price": "$6.95"
+      },
+      {
+        "name": "Matcha Attack",
+        "price": "$6.95"
+      },
+      {
+        "name": "Berry Matcha",
+        "price": "$5.95"
+      },
+      {
+        "name": "Lavender Matcha",
+        "price": "$5.95"
+      },
+      {
+        "name": "Coconut Matcha",
+        "price": "$6.95"
+      },
+      {
+        "name": "Matcha Goddess smoothie",
+        "price": "$10.95"
+      },
+      {
+        "name": "Matcha Powerballs",
+        "price": "$7.25"
+      },
+      {
+        "name": "Matcha Mama Matcha Ceremonial",
+        "price": "$60.00",
+        "note": "Sold to take home; size not stated"
+      }
+    ],
+    "facts": [
+      [
+        "Where",
+        "Inside Equinox Highland Park"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Matcha Mama website",
+        "url": "https://matchamama.com/"
+      },
+      {
+        "label": "Order online",
+        "url": "https://order.toasttab.com/online/highland-park-matcha-mama-4023-oak-lawn-avenue"
+      },
+      {
+        "label": "Equinox club page",
+        "url": "https://www.equinox.com/clubs/texas/highlandpark-dallas"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Matcha Mama ordering page",
+        "url": "https://order.toasttab.com/online/highland-park-matcha-mama-4023-oak-lawn-avenue"
+      },
+      {
+        "label": "Matcha Mama website",
+        "url": "https://matchamama.com/"
+      }
+    ]
+  },
+  "fsq6940506": {
+    "about": "Matcha Mama is a matcha and smoothie bar that started in Tulum, Mexico, in 2017. This one is inside the Equinox Plano club. The company says all its products are plant based and gluten free. Source: matchamama.com",
+    "hours": [
+      "Monday to Thursday: 7 AM to 6 PM",
+      "Friday: 7 AM to 4 PM",
+      "Saturday: 8 AM to 4 PM",
+      "Sunday: 9 AM to 2:30 PM"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "Inside Equinox Plano, 6109 West Park Boulevard"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Matcha Mama website",
+        "url": "https://matchamama.com/"
+      },
+      {
+        "label": "Order online",
+        "url": "https://order.toasttab.com/online/plano-matcha-mama-6109-west-park-boulevard"
+      },
+      {
+        "label": "Equinox club page",
+        "url": "https://www.equinox.com/clubs/texas/plano"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Matcha Mama ordering page",
+        "url": "https://order.toasttab.com/online/plano-matcha-mama-6109-west-park-boulevard"
+      },
+      {
+        "label": "Matcha Mama website",
+        "url": "https://matchamama.com/"
+      }
+    ]
   }
 }
