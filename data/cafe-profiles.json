@@ -4403,7 +4403,7 @@
     "shop": [
       {
         "name": "Matcha Camellia (40g)",
-        "price": "C$24 / 40 g",
+        "price": "C$24.99 / 40 g",
         "url": "http://smithcafe.com/products/matcha-camellia-40g"
       }
     ],
@@ -9268,7 +9268,7 @@
     "shop": [
       {
         "name": "Matcha Camellia (40g)",
-        "price": "C$24 / 40 g",
+        "price": "C$24.99 / 40 g",
         "url": "http://smithcafe.com/products/matcha-camellia-40g"
       }
     ],
@@ -17514,6 +17514,22 @@
         "label": "Fukucha menu page",
         "url": "https://fukucha-fukujuen.com/menu/"
       }
+    ],
+    "hours": [
+      "Daily: 8am to 8pm, last order 7:30pm (irregular closing days)"
+    ],
+    "hoursFrom": "website",
+    "shop": [
+      {
+        "name": "Fukucha Okoicha matcha, 20 g",
+        "price": "¥2,484",
+        "url": "https://fukucha-fukujuen.com/menu/"
+      },
+      {
+        "name": "Fukucha Ousu matcha, 20 g",
+        "price": "¥1,404",
+        "url": "https://fukucha-fukujuen.com/menu/"
+      }
     ]
   },
   "665275fe5c": {
@@ -17612,6 +17628,14 @@
     "about": "Charin is a tea room in Kamakura that serves whisked matcha and tea by the cup, and says it adjusts the water amount, temperature and steeping time to suit each tea leaf.",
     "matcha": "Its list starts with whisked matcha in three levels (organic, Gokujo and Betsujo), then a single-cultivar Gokou tea, a stem-tea blend and two hojicha. It does not name the farm.",
     "menu": [
+      {
+        "name": "Shitennō Haruka matcha (四天王 永)",
+        "price": "¥1,400"
+      },
+      {
+        "name": "Shitennō Yuwai matcha (四天王 結)",
+        "price": "¥1,300"
+      },
       {
         "name": "Organic matcha",
         "price": "¥1,200"
@@ -17716,6 +17740,30 @@
       {
         "name": "Beef sukiyaki tea soba",
         "price": "¥1,500 incl. tax"
+      },
+      {
+        "name": "抹茶ラテ (matcha latte)",
+        "price": "¥650"
+      },
+      {
+        "name": "いちご抹茶ラテ (iced strawberry matcha latte)",
+        "price": "¥700"
+      },
+      {
+        "name": "あんこ抹茶ラテ (iced red bean matcha latte)",
+        "price": "¥700"
+      },
+      {
+        "name": "マンゴー抹茶ラテ (iced mango matcha latte)",
+        "price": "¥700"
+      },
+      {
+        "name": "甘酒抹茶ラテ (iced amazake matcha latte)",
+        "price": "¥750"
+      },
+      {
+        "name": "抹茶アイスクリーム (matcha ice cream)",
+        "price": "¥350"
       }
     ],
     "hours": [
@@ -18584,7 +18632,6 @@
       },
       {
         "name": "Cup options",
-        "price": "from ¥0",
         "note": "Usucha grade +¥220, stone-ground +¥200, extra strength +¥80, oat milk +¥100; soy milk free."
       }
     ],
@@ -18691,7 +18738,6 @@
       },
       {
         "name": "Cup options",
-        "price": "from ¥0",
         "note": "Usucha grade +¥220, stone-ground +¥200, extra strength +¥80, oat milk +¥100; soy milk free."
       }
     ],
@@ -18798,7 +18844,6 @@
       },
       {
         "name": "Cup options",
-        "price": "from ¥0",
         "note": "Usucha grade +¥220, stone-ground +¥200, extra strength +¥80, oat milk +¥100; soy milk free."
       }
     ],
@@ -18905,7 +18950,6 @@
       },
       {
         "name": "Cup options",
-        "price": "from ¥0",
         "note": "Usucha grade +¥220, stone-ground +¥200, extra strength +¥80, oat milk +¥100; soy milk free."
       }
     ],
@@ -30680,7 +30724,12 @@
         "label": "cafe-hinata.shop/%E8%A4%87%E8%A3%BD-%E3%83%A2%E3%83%BC%E",
         "url": "https://www.cafe-hinata.shop/%E8%A4%87%E8%A3%BD-%E3%83%A2%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0-%E3%83%A9%E3%83%B3%E3%83%81menu"
       }
-    ]
+    ],
+    "hours": [
+      "Thu to Mon: 8:30am to 4:30pm",
+      "Closed Tuesday and Wednesday"
+    ],
+    "hoursFrom": "website"
   },
   "1833e3e0d5": {
     "about": "CafÃ© Matcha is a café in Studio City. Its website lists 15 matcha or hojicha items, including MATCHA LATTE, COCONUT MATCHA, MATCHA & SODA. In its own words: “Café Matcha serves the best matcha in Los Angeles. Visit our Studio City and Melrose Place cafés for matcha lattes, specialty beverages and waffles”.",
@@ -32438,6 +32487,26 @@
       {
         "name": "お濃い抹茶アソートセット",
         "price": "¥3,132"
+      },
+      {
+        "name": "お濃い抹茶ラングドシャ (10)",
+        "price": "¥1,944"
+      },
+      {
+        "name": "お濃い抹茶さくろーる (10)",
+        "price": "¥1,620"
+      },
+      {
+        "name": "抹茶乳菓 翆玉 (10)",
+        "price": "¥1,728"
+      },
+      {
+        "name": "御抹茶餅 (24)",
+        "price": "¥1,080"
+      },
+      {
+        "name": "抹茶ライスクリスピー (10)",
+        "price": "¥1,080"
       }
     ],
     "facts": [
@@ -38921,7 +38990,11 @@
         "price": "$8.50",
         "note": "With Uji or Yame hojicha"
       }
-    ]
+    ],
+    "hours": [
+      "9am to 2pm"
+    ],
+    "hoursFrom": "website"
   },
   "3b23125ef1": {
     "about": "Khyber Coffee & Tea House is a coffee shop in New Brunswick. Its website lists 5 matcha or hojicha items, including Hot Matcha Latte, Iced Matcha, Very Berry Matcha.",
@@ -44610,7 +44683,7 @@
   },
   "7fc4ecc8c7": {
     "about": "お茶の里 きらら is a tea room in 菰野町. In its own words: “三重県四日市・水沢の地から、かぶせ茶や碾茶など、伝統的な製法と現代の技で仕上げた抹茶・日本茶をお届けします。萩村製茶のこだわりと茶づくりの想いをご紹介しています”.",
-    "matcha": "From its website: “135haにおよぶ自社茶園で育てた茶葉を、抹茶・かぶせ茶・碾茶として一貫生産し、国内外のお客様へお届けしています。”",
+    "matcha": "The tea room belongs to Hagimura Seicha, which says it grows its own tea in Suizawa, Mie, and makes tencha for matcha from it.",
     "links": [
       {
         "label": "Website",
@@ -44625,6 +44698,28 @@
       {
         "label": "hagimura.jp home page",
         "url": "https://hagimura.jp/"
+      }
+    ],
+    "hours": [
+      "Tue to Sun: 9:30am to 5pm"
+    ],
+    "hoursFrom": "website",
+    "shop": [
+      {
+        "name": "すいざわ (usucha matcha), 30 g tin",
+        "url": "http://hagimura.jp/"
+      },
+      {
+        "name": "泗翠 (koicha matcha), 30 g tin",
+        "url": "http://hagimura.jp/"
+      },
+      {
+        "name": "奥雲母 (Okumidori matcha), 30 g tin",
+        "url": "http://hagimura.jp/"
+      },
+      {
+        "name": "抹茶スティック (matcha sticks), 2 g × 6",
+        "url": "http://hagimura.jp/"
       }
     ]
   },
@@ -53119,7 +53214,19 @@
       },
       {
         "name": "​お濃抹茶の生シロップ​",
-        "price": "￥120"
+        "price": "￥1,200"
+      },
+      {
+        "name": "冷やし抹茶 (cold whisked matcha), 3 g",
+        "price": "￥980"
+      },
+      {
+        "name": "冷やし抹茶 (cold whisked matcha), 5 g",
+        "price": "￥1,280"
+      },
+      {
+        "name": "お抹茶 with a fresh wagashi",
+        "price": "￥1,650"
       }
     ],
     "facts": [
@@ -53147,7 +53254,12 @@
         "label": "kaminari-issa.com home page",
         "url": "https://www.kaminari-issa.com/"
       }
-    ]
+    ],
+    "hours": [
+      "Mon: 9:30am to 5pm",
+      "Tue to Sun: 9:30am to 5:30pm"
+    ],
+    "hoursFrom": "website"
   },
   "5ac32cd16c": {
     "about": "濃茶茶寮 一茶 is a tea room in 台東区. Its website lists 11 matcha or hojicha items, including ほうじ茶わらびジェラート, 抹茶わらびもち, お抹茶わらびジェラート. In its own words: “お濃茶スイーツ専門店雷一茶では様々なお抹茶スイーツを取り扱っております。 「良質な抹茶は苦くない」をコンセプトに、お抹茶の魅力を発信します。宇治産の手摘み石臼挽き一番茶を使用した究極のスイーツをお試しください”.",
@@ -53194,7 +53306,19 @@
       },
       {
         "name": "​お濃抹茶の生シロップ​",
-        "price": "￥120"
+        "price": "￥1,200"
+      },
+      {
+        "name": "冷やし抹茶 (cold whisked matcha), 3 g",
+        "price": "￥980"
+      },
+      {
+        "name": "冷やし抹茶 (cold whisked matcha), 5 g",
+        "price": "￥1,280"
+      },
+      {
+        "name": "お抹茶 with a fresh wagashi",
+        "price": "￥1,650"
       }
     ],
     "facts": [
@@ -53269,7 +53393,19 @@
       },
       {
         "name": "​お濃抹茶の生シロップ​",
-        "price": "￥120"
+        "price": "￥1,200"
+      },
+      {
+        "name": "冷やし抹茶 (cold whisked matcha), 3 g",
+        "price": "￥980"
+      },
+      {
+        "name": "冷やし抹茶 (cold whisked matcha), 5 g",
+        "price": "￥1,280"
+      },
+      {
+        "name": "お抹茶 with a fresh wagashi",
+        "price": "￥1,650"
       }
     ],
     "facts": [
@@ -53344,7 +53480,19 @@
       },
       {
         "name": "​お濃抹茶の生シロップ​",
-        "price": "￥120"
+        "price": "￥1,200"
+      },
+      {
+        "name": "冷やし抹茶 (cold whisked matcha), 3 g",
+        "price": "￥980"
+      },
+      {
+        "name": "冷やし抹茶 (cold whisked matcha), 5 g",
+        "price": "￥1,280"
+      },
+      {
+        "name": "お抹茶 with a fresh wagashi",
+        "price": "￥1,650"
       }
     ],
     "facts": [
@@ -54453,9 +54601,29 @@
         "name": "上林春松本店 御薄茶 小松の白 40g",
         "price": "¥2,376",
         "url": "https://www.kikuyachaho.co.jp/pages/30/"
+      },
+      {
+        "name": "抹茶 瑞世の昔 30g",
+        "price": "¥5,400",
+        "url": "https://www.kikuyachaho.co.jp/"
+      },
+      {
+        "name": "上林春松本店 御濃茶 嘉辰の昔 40g",
+        "price": "¥4,320",
+        "url": "https://www.kikuyachaho.co.jp/"
+      },
+      {
+        "name": "上林春松本店 御薄茶 五雲の白 40g",
+        "price": "¥2,376",
+        "url": "https://www.kikuyachaho.co.jp/"
       }
     ],
-    "shopFrom": "kikuyachaho.co.jp"
+    "shopFrom": "kikuyachaho.co.jp",
+    "hours": [
+      "10am to 6pm",
+      "Closed Tuesdays (and occasional other days)"
+    ],
+    "hoursFrom": "website"
   },
   "6ddf0c48b0": {
     "about": "Kimiko is a Japanese restaurant in Orléans. Its website lists 7 matcha or hojicha items, including Tokyo bread matcha coco, MATCHA, Coco matcha.",
@@ -68979,6 +69147,18 @@
         "label": "matchahouse.com.au home page",
         "url": "https://www.matchahouse.com.au/"
       }
+    ],
+    "shop": [
+      {
+        "name": "Matcha Powder, drinking grade, 100 g",
+        "price": "A$38.00",
+        "url": "https://matchahouse.com.au/"
+      },
+      {
+        "name": "Matcha Powder, cooking grade, 100 g",
+        "price": "A$38.00",
+        "url": "https://matchahouse.com.au/"
+      }
     ]
   },
   "0029fd0090": {
@@ -70485,7 +70665,7 @@
       },
       {
         "name": "Matcha N-Hype",
-        "price": "999 zł"
+        "price": "from 119.99 PLN"
       }
     ],
     "shop": [
@@ -70960,7 +71140,11 @@
         "url": "https://matcharoastery.com/"
       }
     ],
-    "shopFrom": "matcharoastery.com"
+    "shopFrom": "matcharoastery.com",
+    "hours": [
+      "10am to 5:30pm, last order 5pm"
+    ],
+    "hoursFrom": "website"
   },
   "d3efaff423": {
     "about": "Matcha Stand Maruni is a tea room in 中央区. It sells matcha to take home through its own online shop.",
@@ -73447,7 +73631,7 @@
       },
       {
         "name": "matcha, mleko do wyboru",
-        "price": "90 zł"
+        "price": "19.90 zł"
       },
       {
         "name": "Matcha Latte Truskawka"
@@ -75827,7 +76011,13 @@
         "label": "nigicha.com home page",
         "url": "http://www.nigicha.com/"
       }
-    ]
+    ],
+    "hours": [
+      "Mon to Fri: 8am to 4pm",
+      "Weekends and holidays: 8am to 6pm",
+      "Open every day"
+    ],
+    "hoursFrom": "website"
   },
   "847ece073d": {
     "about": "Ni Hao Tea (Chandler) is a bubble tea shop in Chandler.",
@@ -76356,6 +76546,23 @@
         "label": "ninshu.com/en/real_shop",
         "url": "https://ninshu.com/en/real_shop/"
       }
+    ],
+    "shop": [
+      {
+        "name": "抹茶 仁秀之 翠 (Uji matcha)",
+        "price": "¥1,793",
+        "url": "https://ninshu.com/"
+      },
+      {
+        "name": "抹茶 仁秀之 碧 (Uji matcha)",
+        "price": "¥1,998",
+        "url": "https://ninshu.com/"
+      },
+      {
+        "name": "抹茶 仁秀之 常盤 (Uji matcha)",
+        "price": "¥4,990",
+        "url": "https://ninshu.com/"
+      }
     ]
   },
   "c952343638": {
@@ -76826,6 +77033,24 @@
       {
         "label": "ocha-ukyo.com home page",
         "url": "https://www.ocha-ukyo.com/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "紫鳳 (Uji matcha for thick tea)",
+        "price": "￥7,450",
+        "url": "https://ocha-ukyo.com/"
+      },
+      {
+        "name": "有機栽培抹茶 おくみどり",
+        "price": "￥4,210",
+        "note": "Taking pre-orders when checked",
+        "url": "https://ocha-ukyo.com/"
+      },
+      {
+        "name": "業務用抹茶 80g",
+        "price": "￥3,000",
+        "url": "https://ocha-ukyo.com/"
       }
     ]
   },
@@ -85801,6 +86026,23 @@
         "label": "senkien.jp/f/about",
         "url": "https://www.senkien.jp/f/about"
       }
+    ],
+    "hours": [
+      "Shop: 10am to 5pm, closed Wednesdays",
+      "Tea room: 11am to 5pm, closed Monday to Wednesday"
+    ],
+    "hoursFrom": "website",
+    "shop": [
+      {
+        "name": "宇治御抹茶『永玄』20g",
+        "price": "¥9,072",
+        "url": "https://senkien.jp/"
+      },
+      {
+        "name": "宇治御抹茶『鶴寿』20g",
+        "price": "¥7,560",
+        "url": "https://senkien.jp/"
+      }
     ]
   },
   "e307281614": {
@@ -87858,7 +88100,7 @@
     "shop": [
       {
         "name": "Matcha Camellia (40g)",
-        "price": "C$24 / 40 g",
+        "price": "C$24.99 / 40 g",
         "url": "http://smithcafe.com/products/matcha-camellia-40g"
       }
     ],
@@ -87895,7 +88137,7 @@
     "shop": [
       {
         "name": "Matcha Camellia (40g)",
-        "price": "C$24 / 40 g",
+        "price": "C$24.99 / 40 g",
         "url": "http://smithcafe.com/products/matcha-camellia-40g"
       }
     ],
@@ -87932,7 +88174,7 @@
     "shop": [
       {
         "name": "Matcha Camellia (40g)",
-        "price": "C$24 / 40 g",
+        "price": "C$24.99 / 40 g",
         "url": "http://smithcafe.com/products/matcha-camellia-40g"
       }
     ],
@@ -87969,7 +88211,7 @@
     "shop": [
       {
         "name": "Matcha Camellia (40g)",
-        "price": "C$24 / 40 g",
+        "price": "C$24.99 / 40 g",
         "url": "http://smithcafe.com/products/matcha-camellia-40g"
       }
     ],
@@ -88006,7 +88248,7 @@
     "shop": [
       {
         "name": "Matcha Camellia (40g)",
-        "price": "C$24 / 40 g",
+        "price": "C$24.99 / 40 g",
         "url": "http://smithcafe.com/products/matcha-camellia-40g"
       }
     ],
@@ -89316,7 +89558,12 @@
         "label": "stonemillmatcha-us.com home page",
         "url": "https://www.stonemillmatcha-us.com/"
       }
-    ]
+    ],
+    "hours": [
+      "Mon to Fri: 10am to 4pm",
+      "Sat and Sun: 9am to 7pm"
+    ],
+    "hoursFrom": "website"
   },
   "6ef745117a": {
     "about": "Stories Coffee Co. is a coffee shop in Omaha. Its website lists 3 matcha or hojicha items, including HOT Matcha Latte, ICED Matcha Latte, Peach Matcha Lemonade.",
@@ -100799,7 +101046,12 @@
         "label": "tsusen.net home page",
         "url": "https://www.tsusen.net/"
       }
-    ]
+    ],
+    "hours": [
+      "March to October: 10am to 6pm",
+      "November to February: 10am to 5:30pm"
+    ],
+    "hoursFrom": "website"
   },
   "5833bb5fb5": {
     "about": "T Totaler (The Galeries) is a tea room in Sydney. In its own words: “Shop ceremonial matcha and hojicha powder direct from Japan. We have been working directly with local farmers for over decade with our Japanese matcha”.",
@@ -111968,41 +112220,71 @@
     "shop": [
       {
         "name": "宇治の白（宇治抹茶）　40g",
-        "price": "642円",
+        "price": "1,642円",
         "url": "https://inari-kyoto.com/ohtani"
       },
       {
         "name": "天楽（宇治抹茶）　20g",
-        "price": "642円",
+        "price": "1,642円",
         "url": "https://inari-kyoto.com/ohtani"
       },
       {
         "name": "鳳雲（宇治抹茶）　20g",
-        "price": "409円",
+        "price": "2,409円",
         "url": "https://inari-kyoto.com/ohtani"
       },
       {
         "name": "雲上の鶴（宇治抹茶）　20g",
-        "price": "985円",
+        "price": "2,985円",
         "url": "https://inari-kyoto.com/ohtani"
       },
       {
         "name": "吟泉の白（宇治抹茶）　40g缶",
-        "price": "592円",
+        "price": "2,592円",
         "url": "https://inari-kyoto.com/ohtani"
       },
       {
         "name": "香雲の昔（宇治抹茶）　20g缶",
-        "price": "538円",
+        "price": "2,538円",
         "url": "https://inari-kyoto.com/ohtani"
       },
       {
         "name": "紫凰（手摘み宇治抹茶）　20g缶",
-        "price": "834円",
+        "price": "3,834円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "雅の白（国産抹茶） 40g",
+        "price": "1,258円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "鶴の昔（宇治抹茶） 40g",
+        "price": "2,026円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "宇治の昔（宇治抹茶） 20g",
+        "price": "1,258円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "越天楽（宇治抹茶） 20g",
+        "price": "2,026円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "有機抹茶（宇治抹茶） 30g",
+        "price": "2,268円",
         "url": "https://inari-kyoto.com/ohtani"
       }
     ],
-    "shopFrom": "inari-kyoto.com"
+    "shopFrom": "inari-kyoto.com",
+    "hours": [
+      "10am to 6pm",
+      "Closed Wednesdays"
+    ],
+    "hoursFrom": "website"
   },
   "e099965e20": {
     "about": "CHA10 (read 'cha-to') is a small organic matcha stand in Takajo, Aoi-ku, Shizuoka, serving organically grown tea in several ways.",
@@ -112137,7 +112419,7 @@
       }
     ],
     "hours": [
-      "Mon to Sat: 8am to 5pm"
+      "Daily: 8am to 5pm"
     ],
     "hoursFrom": "website",
     "facts": [
@@ -113192,6 +113474,11 @@
         "name": "製菓用抹茶 100g (for baking)",
         "price": "¥2,160",
         "url": "https://www.uji-cha.com/"
+      },
+      {
+        "name": "宇治抹茶・天禄 40g",
+        "price": "¥2,160",
+        "url": "https://uji-cha.com/"
       }
     ],
     "shopFrom": "uji-cha.com",
@@ -113212,7 +113499,11 @@
         "label": "uji-cha.com",
         "url": "https://www.uji-cha.com/"
       }
-    ]
+    ],
+    "hours": [
+      "Weekdays and the 1st and 2nd Saturday: 9am to 5:30pm"
+    ],
+    "hoursFrom": "website"
   },
   "c343f8f142": {
     "about": "Hanamizuki (花水木) is a small matcha café.",
@@ -113263,6 +113554,16 @@
         "name": "石臼挽き西尾抹茶【尾州みどり】薄茶・お稽古",
         "price": "from ¥1,134",
         "url": "https://www.masumien.co.jp/"
+      },
+      {
+        "name": "石臼挽き西尾抹茶【真清の昔】高級薄茶・濃茶お稽古",
+        "price": "from ¥2,052",
+        "url": "https://www.masumien.co.jp/"
+      },
+      {
+        "name": "石臼挽き西尾抹茶【徳用抹茶】製菓用",
+        "price": "from ¥3,996",
+        "url": "https://www.masumien.co.jp/"
       }
     ],
     "shopFrom": "masumien.co.jp",
@@ -113277,7 +113578,11 @@
         "label": "masumien.co.jp",
         "url": "https://www.masumien.co.jp/"
       }
-    ]
+    ],
+    "hours": [
+      "10am to 5pm"
+    ],
+    "hoursFrom": "website"
   },
   "85776887b7": {
     "about": "３６９miroku is a café in 紀美野町. Its website lists 6 matcha or hojicha items, including RAWほうじ茶ガナッシュタルト 12cm, RAWほうじ茶ガナッシュタルト 16cm, RAWほうじ茶ガナッシュタルト 18cm.",
@@ -117094,7 +117399,13 @@
         "label": "fujita-ocha.com product page",
         "url": "https://www.fujita-ocha.com/matcha"
       }
-    ]
+    ],
+    "hours": [
+      "Mon, Fri, Sat: 9am to 5pm",
+      "Tue to Thu: 9am to 2pm",
+      "Closed Sunday"
+    ],
+    "hoursFrom": "website"
   },
   "fsq67a803e": {
     "shop": [
@@ -117142,7 +117453,12 @@
         "label": "matchalab.co.jp product page",
         "url": "https://matchalab.co.jp/onlineshop/"
       }
-    ]
+    ],
+    "hours": [
+      "10am to 5pm, last order 4:30pm",
+      "Closed Mondays (Tuesday when Monday is a holiday)"
+    ],
+    "hoursFrom": "website"
   },
   "fsq631c4ba": {
     "shop": [
@@ -117710,42 +118026,42 @@
     "shop": [
       {
         "name": "MATCHA BARISTA (SAC DE 100G)",
-        "price": "$17",
+        "price": "$17.90",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA HADONG BIOLOGIQUE (SAC DE 100G)",
-        "price": "$28",
+        "price": "$28.34",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA SORA (BOÎTE DE 40G)",
-        "price": "$18",
+        "price": "$18.65",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA SORA (SAC DE 100G)",
-        "price": "$35",
+        "price": "$35.80",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA UJI (BOÎTE DE 40G)",
-        "price": "$21",
+        "price": "$21.63",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA UJI (SAC DE 100G)",
-        "price": "$40",
+        "price": "$40.28",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA FUKA MIDORI (BOÎTE DE 20G)",
-        "price": "$22",
+        "price": "$22.37",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA KUROGI (SAC DE 50G)",
-        "price": "$23",
+        "price": "$23.86",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       }
     ],
@@ -117768,42 +118084,42 @@
     "shop": [
       {
         "name": "MATCHA BARISTA (SAC DE 100G)",
-        "price": "$17",
+        "price": "$17.90",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA HADONG BIOLOGIQUE (SAC DE 100G)",
-        "price": "$28",
+        "price": "$28.34",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA SORA (BOÎTE DE 40G)",
-        "price": "$18",
+        "price": "$18.65",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA SORA (SAC DE 100G)",
-        "price": "$35",
+        "price": "$35.80",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA UJI (BOÎTE DE 40G)",
-        "price": "$21",
+        "price": "$21.63",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA UJI (SAC DE 100G)",
-        "price": "$40",
+        "price": "$40.28",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA FUKA MIDORI (BOÎTE DE 20G)",
-        "price": "$22",
+        "price": "$22.37",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA KUROGI (SAC DE 50G)",
-        "price": "$23",
+        "price": "$23.86",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       }
     ],
@@ -117849,42 +118165,42 @@
     "shop": [
       {
         "name": "MATCHA BARISTA (SAC DE 100G)",
-        "price": "$17",
+        "price": "$17.90",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA HADONG BIOLOGIQUE (SAC DE 100G)",
-        "price": "$28",
+        "price": "$28.34",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA SORA (BOÎTE DE 40G)",
-        "price": "$18",
+        "price": "$18.65",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA SORA (SAC DE 100G)",
-        "price": "$35",
+        "price": "$35.80",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA UJI (BOÎTE DE 40G)",
-        "price": "$21",
+        "price": "$21.63",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA UJI (SAC DE 100G)",
-        "price": "$40",
+        "price": "$40.28",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA FUKA MIDORI (BOÎTE DE 20G)",
-        "price": "$22",
+        "price": "$22.37",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       },
       {
         "name": "MATCHA KUROGI (SAC DE 50G)",
-        "price": "$23",
+        "price": "$23.86",
         "url": "https://camellia-sinensis.com/fr/thes/matcha"
       }
     ],
@@ -118364,37 +118680,62 @@
     "shop": [
       {
         "name": "宇治の白（宇治抹茶）　40g",
-        "price": "642円",
+        "price": "1,642円",
         "url": "https://inari-kyoto.com/ohtani"
       },
       {
         "name": "天楽（宇治抹茶）　20g",
-        "price": "642円",
+        "price": "1,642円",
         "url": "https://inari-kyoto.com/ohtani"
       },
       {
         "name": "鳳雲（宇治抹茶）　20g",
-        "price": "409円",
+        "price": "2,409円",
         "url": "https://inari-kyoto.com/ohtani"
       },
       {
         "name": "雲上の鶴（宇治抹茶）　20g",
-        "price": "985円",
+        "price": "2,985円",
         "url": "https://inari-kyoto.com/ohtani"
       },
       {
         "name": "吟泉の白（宇治抹茶）　40g缶",
-        "price": "592円",
+        "price": "2,592円",
         "url": "https://inari-kyoto.com/ohtani"
       },
       {
         "name": "香雲の昔（宇治抹茶）　20g缶",
-        "price": "538円",
+        "price": "2,538円",
         "url": "https://inari-kyoto.com/ohtani"
       },
       {
         "name": "紫凰（手摘み宇治抹茶）　20g缶",
-        "price": "834円",
+        "price": "3,834円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "雅の白（国産抹茶） 40g",
+        "price": "1,258円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "鶴の昔（宇治抹茶） 40g",
+        "price": "2,026円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "宇治の昔（宇治抹茶） 20g",
+        "price": "1,258円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "越天楽（宇治抹茶） 20g",
+        "price": "2,026円",
+        "url": "https://inari-kyoto.com/ohtani"
+      },
+      {
+        "name": "有機抹茶（宇治抹茶） 30g",
+        "price": "2,268円",
         "url": "https://inari-kyoto.com/ohtani"
       }
     ],
@@ -118944,7 +119285,7 @@
     "shop": [
       {
         "name": "「宇治産抹茶 常盤昔」40ｇ",
-        "price": "808円",
+        "price": "2,808円",
         "url": "https://shinrakuen-teatime.com/"
       }
     ],
@@ -118967,7 +119308,7 @@
     "shop": [
       {
         "name": "「宇治産抹茶 常盤昔」40ｇ",
-        "price": "808円",
+        "price": "2,808円",
         "url": "https://shinrakuen-teatime.com/"
       }
     ],
@@ -119428,6 +119769,39 @@
         "label": "arincoroll.jp",
         "url": "https://arincoroll.jp/"
       }
+    ],
+    "menu": [
+      {
+        "name": "抹茶クリームと生チョコ (matcha cream and nama chocolate ice crepe)",
+        "price": "¥1,000"
+      },
+      {
+        "name": "濃厚抹茶 (rich matcha ice crepe)",
+        "price": "¥950"
+      },
+      {
+        "name": "抹茶クリームときな粉小豆 (matcha cream, kinako and adzuki ice crepe)",
+        "price": "¥950"
+      },
+      {
+        "name": "製茶辻喜 抹茶アイス (Tsujiki Uji matcha ice cream)",
+        "price": "¥650"
+      },
+      {
+        "name": "抹茶づくし ICED (with Ippodo matcha)",
+        "price": "¥650"
+      },
+      {
+        "name": "抹茶づくし HOT (with Ippodo matcha)",
+        "price": "¥650"
+      }
+    ],
+    "matcha": "The crepe menu names two Kyoto sources: its matcha ice cream is made from leaf from Seicha Tsujiki of Uji, stone-ground, and its matcha drinks use Ippodo matcha.",
+    "facts": [
+      [
+        "About this menu",
+        "It is the menu on the brand's crepe page, so what this stand serves may differ"
+      ]
     ]
   },
   "a7ff8c2672": {
@@ -128516,6 +128890,214 @@
       {
         "label": "CHACHA: premium experiences",
         "url": "https://chacha-bali.com/premium"
+      }
+    ]
+  },
+  "b0d0f4912c": {
+    "about": "お茶村本店 is the shop and second-floor café of Ochamura, a tea business in Yame, Fukuoka.",
+    "matcha": "It sells Yame matcha in tins, including a single-cultivar Okumidori, and matcha sweets and ice cream.",
+    "shop": [
+      {
+        "name": "八女抹茶 奥翠 (Okumidori) 30g",
+        "price": "¥2,980",
+        "url": "https://ochamura.com/"
+      },
+      {
+        "name": "八女抹茶 焙香 30g",
+        "price": "¥1,980",
+        "url": "https://ochamura.com/"
+      },
+      {
+        "name": "八女抹茶 焙月 30g",
+        "price": "¥1,980",
+        "url": "https://ochamura.com/"
+      },
+      {
+        "name": "Tasty八女抹茶 40g",
+        "price": "¥1,480",
+        "url": "https://ochamura.com/"
+      },
+      {
+        "name": "八女抹茶と玉露アイス 6種食べ比べ",
+        "price": "¥3,980",
+        "url": "https://ochamura.com/"
+      }
+    ],
+    "facts": [
+      [
+        "Address",
+        "福岡県八女市室岡1069"
+      ],
+      [
+        "Floors",
+        "Shop on the ground floor, café on the second"
+      ]
+    ],
+    "links": [
+      {
+        "label": "お茶村 website",
+        "url": "https://ochamura.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "お茶村 website",
+        "url": "https://ochamura.com/"
+      }
+    ]
+  },
+  "cbd1813aec": {
+    "about": "大石茶園 (Oishi Tea Factory) is a tea maker in Yame, Fukuoka, founded in 1940. Its website says it is a wholesale company and sends personal shoppers to お茶村.",
+    "matcha": "It makes Yame matcha, including single-cultivar lots such as Saemidori, Seimei and Tsuyuhikari.",
+    "facts": [
+      [
+        "For personal shopping",
+        "The company directs individuals to お茶村, next door"
+      ]
+    ],
+    "links": [
+      {
+        "label": "大石茶園 website",
+        "url": "https://www.oishichaen.co.jp/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "大石茶園 website",
+        "url": "https://www.oishichaen.co.jp/"
+      }
+    ]
+  },
+  "20858e2a7e": {
+    "about": "星野製茶園 (Hoshino Seichaen) is a tea maker in Hoshino village, Yame, founded in 1946, with a shop at its head office.",
+    "matcha": "It says it has made matcha since 1989 in its own tencha factory, ground on 50 stone mills. It also sells matcha au lait, matcha chocolate and matcha cookies.",
+    "hours": [
+      "Daily: 9am to 5pm",
+      "Closed New Year's Day"
+    ],
+    "hoursFrom": "website",
+    "shop": [
+      {
+        "name": "星の抹茶オーレ 180g",
+        "price": "756円",
+        "url": "https://hoshitea.com/"
+      },
+      {
+        "name": "星の抹茶チョコレート 北斗七星 70g",
+        "price": "864円",
+        "url": "https://hoshitea.com/"
+      },
+      {
+        "name": "星の抹茶ソフトクッキー (10)",
+        "price": "1,188円",
+        "url": "https://hoshitea.com/"
+      }
+    ],
+    "facts": [
+      [
+        "Address",
+        "福岡県八女市星野村8136-1"
+      ]
+    ],
+    "links": [
+      {
+        "label": "星野製茶園 website",
+        "url": "https://hoshitea.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "星野製茶園 website",
+        "url": "https://hoshitea.com/"
+      }
+    ]
+  },
+  "a255022fbe": {
+    "about": "岩崎園製茶 (Iwasakien) is a maker of Yame tea in Yame, Fukuoka, with an online shop.",
+    "matcha": "The matcha items we found are blends and sweets: genmaicha and deep-steamed sencha with matcha, and Yame matcha confectionery.",
+    "hours": [
+      "9:30am to 5:30pm",
+      "Closed Saturdays, Sundays and holidays"
+    ],
+    "hoursFrom": "website",
+    "shop": [
+      {
+        "name": "抹茶入玄米茶 100g",
+        "price": "¥648",
+        "url": "https://iwasakien.com/"
+      }
+    ],
+    "facts": [
+      [
+        "Address",
+        "福岡県八女市大島5-1"
+      ]
+    ],
+    "links": [
+      {
+        "label": "岩崎園製茶 website",
+        "url": "https://iwasakien.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "岩崎園製茶 website",
+        "url": "https://iwasakien.com/"
+      }
+    ]
+  },
+  "fa8285b8f3": {
+    "about": "Đầu Ngõ - Matcha and More is a matcha and tea café in Ho Chi Minh City with three addresses.",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "price": "39,000 ₫"
+      },
+      {
+        "name": "Matcha Coldwisk",
+        "price": "40,000 ₫"
+      },
+      {
+        "name": "Matcha Latte Dâu (strawberry)",
+        "price": "45,000 ₫"
+      },
+      {
+        "name": "Matcha kem hạnh nhân (almond cream)",
+        "price": "48,000 ₫"
+      },
+      {
+        "name": "Matcha Thanh Lài (jasmine)",
+        "price": "40,000 ₫"
+      },
+      {
+        "name": "Matcha Caramel",
+        "price": "42,000 ₫"
+      },
+      {
+        "name": "Matcha Kem Muối (salted cream)",
+        "price": "42,000 ₫"
+      },
+      {
+        "name": "Matcha Nước Dừa (coconut water)",
+        "price": "42,000 ₫"
+      }
+    ],
+    "facts": [
+      [
+        "Addresses",
+        "17B Tú Xương (District 3); 1/1K Trần Nhật Duật (District 1); 464/24 Nguyễn Văn Quá (District 12)"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Đầu Ngõ website",
+        "url": "https://daungomatcha.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Đầu Ngõ website",
+        "url": "https://daungomatcha.com/"
       }
     ]
   }

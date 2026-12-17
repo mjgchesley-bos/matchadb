@@ -1058,6 +1058,11 @@
         "price": "€250.00",
         "note": "",
         "url": "https://aiyatea.com/en/shop/organic-matcha-kotobuki-500g/"
+      },
+      {
+        "name": "Ceremonial Organic Matcha Akashi, 80 g",
+        "price": "€95.00",
+        "url": "https://aiyatea.com/"
       }
     ],
     "sources": [
@@ -1369,7 +1374,16 @@
         "url": "https://www.admaritea.com/our-story"
       }
     ],
-    "checked": "2026-12-15"
+    "checked": "2026-12-15",
+    "hours": [
+      "Sunday: 12pm to 5pm",
+      "Monday: closed",
+      "Tuesday: 12pm to 6pm",
+      "Wednesday and Thursday: 11am to 6pm",
+      "Friday: 11am to 7pm",
+      "Saturday: 11am to 6pm"
+    ],
+    "hoursFrom": "website"
   },
   "teaworld-ohg-zeilarn-de-c64fa373": {
     "about": "Teaworld is a tea mail-order business in Upper Bavaria, near Lake Starnberg, founded in February 1993 by Dieter Stolze. It says it grew from 100 teas to more than 1,100, ships from a warehouse of over 1,000 m², and has been a Trusted Shops certified online shop since 2000 and a certified organic business. It lists matcha from Japan and China, from 30 g tins for beginners up to kilogram bags.",
@@ -1444,6 +1458,16 @@
         "price": "from €55.00",
         "note": "",
         "url": "https://www.teaworld.de/japan-matcha-premium-gruener-tee-1000g-teeprojekt"
+      },
+      {
+        "name": "Everyday Organic Matcha Izumi, 30 g (Aiya)",
+        "price": "€28.50",
+        "url": "https://www.teaworld.de/"
+      },
+      {
+        "name": "Ceremonial Organic Matcha Akashi, 80 g (Aiya)",
+        "price": "€95.00",
+        "url": "https://www.teaworld.de/"
       }
     ],
     "sources": [
@@ -2298,6 +2322,11 @@
         "price": "$36.95",
         "note": "Premium grade matcha from Shizuoka, Japan; sample and larger sizes on the listing.",
         "url": "https://www.kuchatea.com/product/Ceremonial-Matcha-Powder-Green-Tea/2744"
+      },
+      {
+        "name": "Matcha Powder Green Tea, 1.5 oz",
+        "price": "$26.95",
+        "url": "https://www.kuchatea.com/"
       }
     ],
     "sources": [
@@ -2354,6 +2383,11 @@
         "price": "$36.95",
         "note": "Premium grade matcha from Shizuoka, Japan; sample and larger sizes on the listing.",
         "url": "https://www.kuchatea.com/product/Ceremonial-Matcha-Powder-Green-Tea/2744"
+      },
+      {
+        "name": "Matcha Powder Green Tea, 1.5 oz",
+        "price": "$26.95",
+        "url": "https://www.kuchatea.com/"
       }
     ],
     "sources": [
@@ -2409,6 +2443,11 @@
         "price": "$36.95",
         "note": "Premium grade matcha from Shizuoka, Japan; sample and larger sizes on the listing.",
         "url": "https://www.kuchatea.com/product/Ceremonial-Matcha-Powder-Green-Tea/2744"
+      },
+      {
+        "name": "Matcha Powder Green Tea, 1.5 oz",
+        "price": "$26.95",
+        "url": "https://www.kuchatea.com/"
       }
     ],
     "sources": [
@@ -2466,6 +2505,11 @@
         "price": "$36.95",
         "note": "Premium grade matcha from Shizuoka, Japan; sample and larger sizes on the listing.",
         "url": "https://www.kuchatea.com/product/Ceremonial-Matcha-Powder-Green-Tea/2744"
+      },
+      {
+        "name": "Matcha Powder Green Tea, 1.5 oz",
+        "price": "$26.95",
+        "url": "https://www.kuchatea.com/"
       }
     ],
     "sources": [
@@ -8412,5 +8456,35 @@
       }
     ],
     "checked": "2026-12-16"
+  },
+  "lunatea-szczecinek": {
+    "about": "Lunatea is a tea and coffee shop in Szczecinek, Poland, with online ordering.",
+    "matcha": "Its matcha category has one product, a Japan Style matcha.",
+    "shop": [
+      {
+        "name": "Herbata Matcha „Japan Style”",
+        "price": "18.00–72.00 zł",
+        "url": "https://lunatea.pl/?product_cat=matcha"
+      }
+    ],
+    "facts": [
+      [
+        "Address",
+        "ul. W. Bartoszewskiego 22, 24, 78-400 Szczecinek"
+      ]
+    ],
+    "checked": "2026-12-16",
+    "links": [
+      {
+        "label": "Lunatea website",
+        "url": "https://lunatea.pl/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lunatea website",
+        "url": "https://lunatea.pl/"
+      }
+    ]
   }
 }
