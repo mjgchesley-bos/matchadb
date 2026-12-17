@@ -12055,5 +12055,129 @@
         "url": "https://matcha-hub.jp/products/ohashi/"
       }
     ]
+  },
+  {
+    "slug": "yanoen",
+    "name": "Yanoen (矢野園)",
+    "website": "https://uji-yanoen.com/en/",
+    "url": "https://uji-yanoen.com/oem/",
+    "brands": [],
+    "tags": [
+      "cafe",
+      "retail",
+      "bulk",
+      "private-label",
+      "ingredient"
+    ],
+    "how": [
+      "form"
+    ],
+    "serves": [
+      "intl"
+    ],
+    "summary": "Tea maker in Ujitawara, Kyoto, founded in 1836, producing matcha and other Japanese teas, including OEM products for other companies.",
+    "facts": [
+      "Founded in 1836; incorporated as Yanoen Corporation in 1949; about 40 employees",
+      "Its English contact page says production is full for existing clients and that starting with new customers is difficult",
+      "A December 2026 notice about FOODEX JAPAN 2027 (9–12 March, Tokyo Big Sight, booth W3-C10) invites wholesale enquiries",
+      "Matcha from stone mill, jet mill, iron mill and ball mill; 80 stone mills making 30–40 g per hour each",
+      "Sterilised matcha from its own dedicated factory, with in-house microbe and quality testing",
+      "Matcha grades run from ceremonial (koicha and usucha) through standard to culinary",
+      "Organic Uji matcha and organic Kagoshima matcha",
+      "Can blend matcha with sugar, chlorella or collagen to order",
+      "Pouches from small sizes to large bulk bags, and tins; labels and printing in Japanese or English",
+      "Matcha prices were revised in June 2025 as tencha costs rose"
+    ],
+    "hq": "Ujitawara, Kyoto, Japan",
+    "links": [
+      {
+        "label": "OEM",
+        "url": "https://uji-yanoen.com/oem/"
+      },
+      {
+        "label": "Matcha grades",
+        "url": "https://uji-yanoen.com/en/original/"
+      },
+      {
+        "label": "Production",
+        "url": "https://uji-yanoen.com/flow/"
+      },
+      {
+        "label": "Sterilised matcha factory",
+        "url": "https://uji-yanoen.com/factory/"
+      },
+      {
+        "label": "Contact",
+        "url": "https://uji-yanoen.com/en/contact/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Home (English)",
+        "url": "https://uji-yanoen.com/en/"
+      },
+      {
+        "label": "Home (Japanese)",
+        "url": "https://uji-yanoen.com/"
+      },
+      {
+        "label": "Company",
+        "url": "https://uji-yanoen.com/about-us/"
+      },
+      {
+        "label": "History",
+        "url": "https://uji-yanoen.com/yanoen/"
+      },
+      {
+        "label": "Quality",
+        "url": "https://uji-yanoen.com/feature/"
+      },
+      {
+        "label": "Production",
+        "url": "https://uji-yanoen.com/flow/"
+      },
+      {
+        "label": "Factory",
+        "url": "https://uji-yanoen.com/factory/"
+      },
+      {
+        "label": "Tea types",
+        "url": "https://uji-yanoen.com/products/"
+      },
+      {
+        "label": "OEM",
+        "url": "https://uji-yanoen.com/oem/"
+      },
+      {
+        "label": "Own range",
+        "url": "https://uji-yanoen.com/original/"
+      },
+      {
+        "label": "Safety",
+        "url": "https://uji-yanoen.com/en/safety/"
+      },
+      {
+        "label": "Contact",
+        "url": "https://uji-yanoen.com/en/contact/"
+      }
+    ],
+    "verified": "2026-12-17",
+    "profile": {
+      "origins": [
+        "Uji / Kyoto",
+        "Kagoshima (organic)"
+      ],
+      "products": [
+        "Stone-ground matcha",
+        "Ground and sterilised matcha for processing",
+        "Own-brand matcha in 20 g, 40 g and 100 g tins, 30 g packs and 2 g sticks",
+        "Matcha and hojicha cappuccino sticks, matcha paste",
+        "Sencha, gyokuro, hojicha and genmaicha"
+      ],
+      "organic": "Says it holds organic certification",
+      "certifications": [
+        "Organic certification (certifier not named on its site)"
+      ]
+    }
   }
 ]
