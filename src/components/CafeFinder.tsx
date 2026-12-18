@@ -610,46 +610,33 @@ export function CafeFinder({ contactEmail, initialRegion = "us", explicitRegion 
 
   return (
     <div>
-      {/* Phones: one dropdown instead of rows of pills (nothing scrolls sideways, and the map is reached sooner). */}
-      <label className="mb-3 block sm:hidden">
-        <span className="font-mono text-xs uppercase tracking-[0.12em] text-ink-faint">{t("c.region.label")}</span>
-        <select value={regionKey} onChange={(e) => changeRegion(e.target.value as RegionKey)} className="mt-1.5 w-full rounded-sm border border-line-strong bg-paper-raised px-3 py-2.5 text-ink focus:border-matcha focus:outline-none">
-          {REGIONS.map((r) => <option key={r.key} value={r.key}>{regionLabel(r.key)}</option>)}
-        </select>
-      </label>
-      <div role="tablist" aria-label={t("c.region.label")} className="mb-4 hidden flex-wrap gap-2 sm:flex">
-        {REGIONS.map((r) => (
-          <button
-            key={r.key}
-            type="button"
-            role="tab"
-            aria-selected={r.key === regionKey}
-            onClick={() => changeRegion(r.key)}
-            className={`rounded-full border px-4 py-1.5 text-sm font-medium transition-colors ${r.key === regionKey ? "border-matcha bg-matcha text-paper" : "border-line-strong bg-paper-raised text-ink hover:bg-matcha-soft"}`}
-          >
-            {regionLabel(r.key)}
-          </button>
-        ))}
-      </div>
-
-      <div className="mb-4 flex flex-wrap items-center gap-2" role="group" aria-label={t("c.mm.showLabel")}>
-        {(["all", "drinks", "sweets", "shop"] as const).map((k) => (
-          <button
-            key={k}
-            type="button"
-            aria-pressed={show === k}
-            onClick={() => setShow(k)}
-            className={`inline-flex items-center gap-2 rounded-full border px-4 py-1.5 text-sm font-medium transition-colors ${show === k ? "border-forest bg-forest text-paper" : "border-line-strong bg-paper-raised text-ink hover:bg-matcha-soft"}`}
-          >
-            {k !== "all" && <span aria-hidden="true" className="h-2.5 w-2.5 rounded-full border border-paper/60" style={{ background: k === "shop" ? "#c9a227" : k === "sweets" ? "#d9779b" : "#6aa84f" }} />}
-            {t(`c.mm.show.${k}` as "c.mm.show.all")}
-          </button>
-        ))}
-        {brand && (
-          <button type="button" onClick={() => setBrand(null)} className="inline-flex items-center gap-1.5 rounded-full border border-matcha bg-matcha-soft px-3 py-1.5 text-sm text-forest hover:bg-matcha hover:text-paper">
-            {t("c.mm.brand", { brand })} <span aria-hidden="true">✕</span>
-          </button>
-        )}
+      {/* One compact toolbar: region dropdown, then the kind filters. The map and list start higher on the page. */}
+      <div className="mb-3 flex flex-wrap items-end gap-x-4 gap-y-3">
+        <label className="block">
+          <span className="font-mono text-xs uppercase tracking-[0.12em] text-ink-faint">{t("c.region.label")}</span>
+          <select value={regionKey} onChange={(e) => changeRegion(e.target.value as RegionKey)} className="mt-1 block min-w-[12rem] rounded-md border border-line-strong bg-white px-3 py-2 text-sm font-medium text-ink focus:border-matcha focus:outline-none">
+            {REGIONS.map((r) => <option key={r.key} value={r.key}>{regionLabel(r.key)}</option>)}
+          </select>
+        </label>
+        <div className="flex flex-wrap items-center gap-2" role="group" aria-label={t("c.mm.showLabel")}>
+          {(["all", "drinks", "sweets", "shop"] as const).map((k) => (
+            <button
+              key={k}
+              type="button"
+              aria-pressed={show === k}
+              onClick={() => setShow(k)}
+              className={`inline-flex items-center gap-2 rounded-full border px-3.5 py-1.5 text-sm font-medium transition-colors ${show === k ? "border-forest bg-forest text-paper" : "border-line-strong bg-white text-ink hover:bg-matcha-soft"}`}
+            >
+              {k !== "all" && <span aria-hidden="true" className="h-2.5 w-2.5 rounded-full border border-paper/60" style={{ background: k === "shop" ? "#c9a227" : k === "sweets" ? "#d9779b" : "#6aa84f" }} />}
+              {t(`c.mm.show.${k}` as "c.mm.show.all")}
+            </button>
+          ))}
+          {brand && (
+            <button type="button" onClick={() => setBrand(null)} className="inline-flex items-center gap-1.5 rounded-full border border-matcha bg-matcha-soft px-3 py-1.5 text-sm text-forest hover:bg-matcha hover:text-paper">
+              {t("c.mm.brand", { brand })} <span aria-hidden="true">✕</span>
+            </button>
+          )}
+        </div>
       </div>
 
       <form onSubmit={runSearch} className="flex flex-col gap-3 lg:flex-row lg:items-end">
@@ -741,7 +728,7 @@ export function CafeFinder({ contactEmail, initialRegion = "us", explicitRegion 
         </div>
       )}
 
-      <div className="mt-6 grid grid-cols-1 lg:grid-cols-[1fr_24rem] gap-5">
+      <div className="mt-4 grid grid-cols-1 lg:grid-cols-[1fr_24rem] gap-5">
         <div>
           <div className="relative h-[360px] lg:h-[648px] rounded-sm overflow-hidden border border-line">
             {token ? <div ref={containerRef} className="h-full w-full" /> : <div className="flex h-full items-center justify-center text-ink-muted">{t("c.cf.noToken")}</div>}

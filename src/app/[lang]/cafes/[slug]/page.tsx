@@ -520,7 +520,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
       <header className="mt-6">
         {/* an owner's page without a cover photo opens on the map, never on bare text */}
         {owner && !owner.page.cover_path && <div className="mb-8"><MiniMap lat={c.lat} lng={c.lng} label={`Map of ${c.name}`} hero /></div>}
-        {!owner && c.id !== DEMO_CAFE_ID && <div className="mb-8"><CafeHero ids={photoIds} name={c.name} lat={c.lat} lng={c.lng} /></div>}
+        {!owner && c.id !== DEMO_CAFE_ID && <CafeHero ids={photoIds} name={c.name} lat={c.lat} lng={c.lng} />}
         {/* On a phone the order is: name and buttons, hours, then rating and story. On a wide screen the hours stand at the right. */}
         <div className="flex flex-col gap-y-7 lg:grid lg:grid-cols-[minmax(0,1fr)_23rem] lg:items-start lg:gap-x-12">
           <div className="contents lg:block lg:min-w-0">

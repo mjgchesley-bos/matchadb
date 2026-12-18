@@ -185,3 +185,16 @@ div.bg-matcha-soft:has(> h2) { background-color: #fff; border-bottom: 1px solid 
 h2.font-mono, h3.font-mono { font-family: var(--font-sans); text-transform: none; letter-spacing: -0.01em; font-size: 1.1rem; font-weight: 650; color: var(--color-ink); }
 /* form fields */
 input.rounded-sm:not([type="checkbox"]):not([type="radio"]), textarea.rounded-sm, select.rounded-sm { border-radius: 8px; background-color: #fff; }
+
+/* Page introductions (title + one sentence) sit on the page itself, not in a green gradient box; a hairline closes them.
+   Only <header> elements: boxed tools and comment panels keep their frames. */
+header.border-2.border-matcha.bg-gradient-to-br {
+  background: none;
+  border-width: 0 0 1px 0;
+  border-color: var(--color-line);
+  border-radius: 0;
+  box-shadow: none;
+  padding-left: 0;
+  padding-right: 0;
+  padding-top: 0.75rem;
+}

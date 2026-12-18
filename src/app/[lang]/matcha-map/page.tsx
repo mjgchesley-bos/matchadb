@@ -33,9 +33,7 @@ export default async function MatchaMapPage({ params }: { params: Promise<{ lang
 
   return (
     <main className="flex-1 max-w-6xl mx-auto w-full px-4 py-3 sm:px-6 sm:py-6">
-      <header className="mb-4 rounded-md border-2 border-matcha bg-gradient-to-br from-matcha-soft to-paper-raised px-5 py-3 shadow-sm max-sm:sr-only">
-        <h1 className="font-display text-2xl sm:text-3xl font-semibold text-ink leading-tight text-balance">{t("cafes.h1")}</h1>
-      </header>
+      <h1 className="mb-3 font-display text-2xl font-semibold leading-tight text-ink text-balance sm:text-3xl max-sm:sr-only">{t("cafes.h1")}</h1>
 
       <CafeFinderFromUrl contactEmail={CONTACT_EMAIL} />
 
