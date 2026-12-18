@@ -9,6 +9,7 @@ import Link from "@/i18n/Link";
 import { useCallback, useContext, useEffect, useRef, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
 import { CafeMenuManager } from "@/components/CafeMenuManager";
+import { CafeEventsManager } from "@/components/CafeEventsManager";
 import { ProductsPanel, type Product } from "@/components/ProductsPanel";
 import { ProductFacts } from "@/components/ProductFacts";
 import { productPhotoUrl } from "@/lib/business-products";
@@ -331,6 +332,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
         </div>
       </div>
 
+      {!demo && <CafeEventsManager cafeId={cafe.id} />}
       {zone("announce", "announcement", page.announcement ? <p className="rounded-sm border-2 border-matcha bg-matcha-soft px-4 py-3 pr-40 text-sm font-medium text-forest">{page.announcement}</p> : hole("Announcement banner (optional): a special, new hours or an event shows here, above everything else."),
         <label className={lbl}>Announcement (a special, new hours, an event; leave empty for none)<input maxLength={240} value={page.announcement ?? ""} onChange={(e) => set("announcement", e.target.value)} className={input} /></label>)}
 

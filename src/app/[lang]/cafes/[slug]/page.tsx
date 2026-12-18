@@ -25,6 +25,8 @@ import { MiniMap } from "@/components/MiniMap";
 import { CafeHero, CafeSideMap } from "@/components/CafePhotoStrip";
 import { DrinkIcon } from "@/components/DrinkIcon";
 import { OwnerCafeSections } from "@/components/OwnerCafeSections";
+import { getCafeEvents } from "@/lib/cafe-events";
+import { CafeEventsCard } from "@/components/CafeEventsCard";
 import { cafeHasOwner, getCafeSuppliers, getOwnerData, ownedPageFreshness } from "@/lib/cafe-owner-page-server";
 import { supplierBySlug } from "@/lib/suppliers";
 import { accentStyle, cafeMediaUrl, DAYS } from "@/lib/cafe-owner-page";
@@ -223,6 +225,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   const siblings = chainSiblings(c);
   const photoIds = [c.id, ...siblings.map((x) => x.id)];
   const profile = getCafeProfile(c.id);
+  const events = await getCafeEvents(c.id);  // only what the café's owner made in the dashboard
   const owner = await getOwnerData(c.id);  // set when the verified owner has customised the page
   const claimed = !!owner || (await cafeHasOwner(c.id));  // an account already owns this café: no "claim" prompt
   // the owner's "Our matcha" choices, looked up again so the page only ever shows what the database holds
@@ -237,7 +240,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
   ).flat();
   // "Matcha supplied by": only a café's own account can name its wholesalers
   const suppliedBy = claimed ? (await getCafeSuppliers(c.id)).flatMap((x) => { const w = supplierBySlug(x); return w ? [w] : []; }) : [];
-  if (claimed) await ownedPageFreshness(c.id);  // an owner edits this page: keep its cached copy for minutes, not a day
+  if (claimed || events.length > 0) await ownedPageFreshness(c.id);  // an owner edits this page: keep its cached copy for minutes, not a day
   const link = "text-matcha hover:text-forest underline";
   // The café's other pages and handles (Instagram, Yelp, TikTok...): every source host that is not its own website.
   const ownHost = c.url ? hostOf(c.url) : "";
@@ -664,8 +667,10 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
               </a>
             </div>
             {/* under the map: what a visitor decides on. Every line is a fact we hold or the owner set. */}
+            {!hasAbout && events.length > 0 && <div className="mt-7"><CafeEventsCard events={events} lang={lang} /></div>}
             {hasAbout && <div className="mt-7 flex flex-col gap-7 [&>div]:w-full">
               <div>
+          {events.length > 0 && <div className="mb-6"><CafeEventsCard events={events} lang={lang} /></div>}
           {owner && <OurMatcha picks={ourPicks} text={owner.page.matcha_info} />}
 
           {profile && (profile.about || profile.matcha || (profile.facts?.length ?? 0) > 0) && !owner?.page.bio && (
