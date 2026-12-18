@@ -9,6 +9,7 @@ import Link from "@/i18n/Link";
 import { useCallback, useContext, useEffect, useRef, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
 import { CafeMenuManager } from "@/components/CafeMenuManager";
+import { AutoFillWithClaude } from "@/components/AutoFillWithClaude";
 import { CafeEventsManager } from "@/components/CafeEventsManager";
 import { ProductsPanel, type Product } from "@/components/ProductsPanel";
 import { ProductFacts } from "@/components/ProductFacts";
@@ -46,6 +47,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
   const [msg, setMsg] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [dirty, setDirty] = useState(false);
+  const [prodKey, setProdKey] = useState(0);   // remounts the products list after Auto fill adds some
   const [menuLabel, setMenuLabel] = useState("Menu");
   const [editing, setEditing] = useState<string | null>(null);
   const orderQueue = useRef<Promise<unknown>>(Promise.resolve());
@@ -340,6 +342,16 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
         </div>
       </div>
 
+      {!demo && (
+        <AutoFillWithClaude
+          kind="cafe"
+          id={cafe.id}
+          current={page as unknown as Record<string, unknown>}
+          productsLabel="your shop"
+          onApply={(f) => { setPage((p) => (p ? ({ ...p, ...f } as OwnerPage) : p)); setDirty(true); }}
+          onProductsAdded={() => setProdKey((k) => k + 1)}
+        />
+      )}
       {!demo && <CafeEventsManager cafeId={cafe.id} />}
       {zone("announce", "announcement", page.announcement ? <p className="rounded-sm border-2 border-matcha bg-matcha-soft px-4 py-3 pr-40 text-sm font-medium text-forest">{page.announcement}</p> : hole("Announcement banner (optional): a special, new hours or an event shows here, above everything else."),
         <label className={lbl}>Announcement (a special, new hours, an event; leave empty for none)<input maxLength={240} value={page.announcement ?? ""} onChange={(e) => set("announcement", e.target.value)} className={input} /></label>)}
@@ -464,7 +476,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
         </div>
       </header>
 
-      <div className="hidden"><ProductsPanel onChange={setProducts} /></div>
+      <div className="hidden"><ProductsPanel key={prodKey} onChange={setProducts} /></div>
       <SortableCards order={sectionOrder(page.section_order, CAFE_SECTIONS)} onOrder={saveOrder} cards={{
         photos: { label: "Photos", node: zone("photos", "photos", photos.length ? (
         <section className="rounded-sm border-2 border-line bg-paper-raised p-5 pr-40 sm:p-6">
@@ -555,7 +567,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
             ))}
           </ul>
         </section>
-      ) : hole("Shop: sell tins, whisks or gift boxes from your page (optional).", "py-8"), <ProductsPanel onChange={setProducts} />) },
+      ) : hole("Shop: sell tins, whisks or gift boxes from your page (optional).", "py-8"), <ProductsPanel key={prodKey} onChange={setProducts} />) },
         reviews: { label: "Reviews, comments & photos", node: hole("Reviews and photos from members show here. MatchaDB manages these; you can reply to them from your page.", "py-6") },
         about: { label: "About", node: zone("about", "about", (page.bio || page.amenities.length) ? (
         <AboutCard id="ed-about" className="" split="story" name={cafe.name} story={page.bio} offers={page.amenities} logo={page.logo_path ? cafeMediaUrl(page.logo_path) : null} />

@@ -4,7 +4,7 @@ import Link from "@/i18n/Link";
 import { useCallback, useContext, useEffect, useRef, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
 import { ProductsPanel } from "@/components/ProductsPanel";
-import { CatalogReader } from "@/components/CatalogReader";
+import { AutoFillWithClaude } from "@/components/AutoFillWithClaude";
 import { SortableCards, type Card } from "@/components/SortableCards";
 import { SUPPLIER_SECTIONS, sectionOrder, type SupplierSection } from "@/lib/section-order";
 import { OK_IMAGE, shrinkImage, shrinkLogo } from "@/lib/image-upload";
@@ -306,10 +306,12 @@ export function SupplierPageEditor() {
 
       </div>
 
-      <CatalogReader
-        slug={sup.slug}
-        current={page as unknown as Record<string, string | null | undefined>}
-        onFields={(f) => { setPage((p) => (p ? { ...p, ...f } : p)); setDirty(true); }}
+      <AutoFillWithClaude
+        kind="supplier"
+        id={sup.slug}
+        current={page as unknown as Record<string, unknown>}
+        productsLabel="Products you sell"
+        onApply={(f) => { setPage((p) => (p ? ({ ...p, ...f } as SupplierPage) : p)); setDirty(true); }}
         onProductsAdded={() => setProdKey((k) => k + 1)}
       />
 
