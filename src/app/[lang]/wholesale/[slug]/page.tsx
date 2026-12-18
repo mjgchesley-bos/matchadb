@@ -63,6 +63,8 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
   if (!s) notFound();
   const p = s.profile;
   const geo = placesFor(s.slug);
+  // the base and the one source are the same place (ZJ Matcha: Jingshan both times): one map, one combined title
+  const same = !!geo.base && geo.sources.length === 1 && Math.abs(geo.base.lat - geo.sources[0].lat) < 0.05 && Math.abs(geo.base.lng - geo.sources[0].lng) < 0.05;
   const [owner, hasOwner] = await Promise.all([getSupplierOwnerData(slug), supplierHasOwner(slug)]);
   if (owner || hasOwner) await ownedPageFreshness();  // a business edits this page: cache it for minutes, not a day
   recheckOwnerListings();
@@ -127,18 +129,23 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
       <header className="mt-6">
         {/* like a café page: it opens on a picture when the owner has one, otherwise on maps of where the supplier is and where its matcha is from */}
         {!owner?.page.cover_path && (geo.base || geo.sources.length > 0) && (
-          <div className={`mb-8 grid gap-4 ${geo.base && geo.sources.length > 0 ? "md:grid-cols-2" : ""}`}>
-            {geo.base && <section aria-labelledby="ws-where" className="overflow-hidden rounded-md border-2 border-line bg-paper-raised shadow-sm">
+          <div className={`mb-8 grid gap-4 ${geo.base && geo.sources.length > 0 && !same ? "md:grid-cols-2" : ""}`}>
+            {same && geo.base && <section aria-labelledby="ws-both" className="overflow-hidden rounded-md border-2 border-line bg-paper-raised shadow-sm">
+              <h2 id="ws-both" className="border-b border-line px-4 py-2.5 font-mono text-xs uppercase tracking-[0.2em] text-forest">Where we are and where our matcha is from</h2>
+              <PlaceMap places={[geo.base]} label={`Map of ${geo.base.label}, where ${s.name} is based and where it says its matcha is from`} />
+              <p className="border-t border-line px-4 py-2 text-sm text-ink-muted">{s.hq && s.hq.length <= 50 ? s.hq : geo.base.label}{geo.base.approx ? " (approximate area)" : ""}, as the supplier lists it</p>
+            </section>}
+            {!same && geo.base && <section aria-labelledby="ws-where" className="overflow-hidden rounded-md border-2 border-line bg-paper-raised shadow-sm">
               <h2 id="ws-where" className="border-b border-line px-4 py-2.5 font-mono text-xs uppercase tracking-[0.2em] text-forest">Where we are</h2>
               <PlaceMap places={[geo.base]} label={`Map of ${geo.base.label}, where ${s.name} is based`} />
               <p className="border-t border-line px-4 py-2 text-sm text-ink-muted"><>{s.hq && s.hq.length <= 50 ? s.hq : geo.base.label}{geo.base.approx ? " (approximate area)" : ""}</></p>
             </section>}
-            {geo.sources.length > 0 && <section aria-labelledby="ws-from" className="overflow-hidden rounded-md border-2 border-line bg-paper-raised shadow-sm">
+            {!same && geo.sources.length > 0 && <section aria-labelledby="ws-from" className="overflow-hidden rounded-md border-2 border-line bg-paper-raised shadow-sm">
               <h2 id="ws-from" className="border-b border-line px-4 py-2.5 font-mono text-xs uppercase tracking-[0.2em] text-forest">Where our matcha is from</h2>
               <PlaceMap places={geo.sources} label={`Map of where ${s.name} says its matcha is from: ${placeLine(geo.sources)}`} />
               <p className="border-t border-line px-4 py-2 text-sm text-ink-muted">{`${placeLine(geo.sources)}, as the supplier lists it${geo.sources.some((x) => x.approx) ? " (dashed areas are approximate)" : ""}`}</p>
             </section>}
-            {!(geo.base && geo.sources.length > 0) && <p className="text-sm text-ink-faint">{geo.base ? "This supplier doesn't say where its matcha is grown." : "Where this supplier is based isn't listed on its site yet."}</p>}
+            {!same && !(geo.base && geo.sources.length > 0) && <p className="text-sm text-ink-faint">{geo.base ? "This supplier doesn't say where its matcha is grown." : "Where this supplier is based isn't listed on its site yet."}</p>}
           </div>
         )}
         <p className="font-mono text-xs tracking-[0.2em] uppercase text-forest mb-2">{t("ws.slug.eyebrow")}</p>
