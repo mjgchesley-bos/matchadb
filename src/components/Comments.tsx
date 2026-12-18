@@ -1,5 +1,6 @@
 "use client";
 
+import { VIDEO_TYPE, videoExt, MB } from "@/lib/media-kind";
 import { Photo } from "@/components/PhotoViewer";
 import Link from "@/i18n/Link";
 import { useEffect, useMemo, useRef, useState } from "react";
@@ -244,9 +245,15 @@ export function Comments({
 
   const addFiles = (list: FileList | null) => {
     if (!list) return;
-    const ok = [...list].filter((f) => /^image\/(jpeg|png|webp)$/.test(f.type));
+    let ok = [...list].filter((f) => /^image\/(jpeg|png|webp)$/.test(f.type) || VIDEO_TYPE.test(f.type));
     if (ok.length < list.length) setMessage(t("c.cm.onlyImages"));
-    setFiles((cur) => [...cur, ...ok].slice(0, MAX_PHOTOS));
+    // one short video per post, up to 25 MB; the post waits for review like any post with a picture
+    const big = ok.filter((f) => VIDEO_TYPE.test(f.type) && f.size > 25 * MB);
+    if (big.length) { ok = ok.filter((f) => !big.includes(f)); setMessage("That video is over 25 MB. Trim it or export it smaller."); }
+    setFiles((cur) => {
+      let haveVideo = cur.some((f) => VIDEO_TYPE.test(f.type));
+      return [...cur, ...ok.filter((f) => { if (!VIDEO_TYPE.test(f.type)) return true; if (haveVideo) return false; haveVideo = true; return true; })].slice(0, MAX_PHOTOS);
+    });
     if (picker.current) picker.current.value = "";
   };
 
@@ -294,9 +301,10 @@ export function Comments({
     const uploaded: string[] = [];
     try {
       for (const f of files) {
-        const blob = await shrink(f);
-        const path = `${user.id}/${crypto.randomUUID()}.jpg`;
-        const { error } = await sb.storage.from(COMMENT_BUCKET).upload(path, blob, { contentType: "image/jpeg", upsert: false });
+        const vid = VIDEO_TYPE.test(f.type);
+        const blob = vid ? f : await shrink(f);
+        const path = `${user.id}/${crypto.randomUUID()}.${vid ? videoExt(f.type) : "jpg"}`;
+        const { error } = await sb.storage.from(COMMENT_BUCKET).upload(path, blob, { contentType: vid ? f.type : "image/jpeg", upsert: false });
         if (error) throw error;
         uploaded.push(path);
       }
@@ -504,8 +512,10 @@ export function Comments({
             <div className="mt-2 flex flex-wrap gap-2">
               {previews.map((src, i) => (
                 <div key={src} className="relative">
-                  {/* eslint-disable-next-line @next/next/no-img-element -- local preview */}
-                  <img src={src} alt={t("c.cm.selected", { n: i + 1 })} className="h-20 w-20 rounded-sm border border-line object-cover" />
+                  {VIDEO_TYPE.test(files[i]?.type ?? "")
+                    ? <video src={src} muted playsInline aria-label={t("c.cm.selected", { n: i + 1 })} className="h-20 w-20 rounded-sm border border-line bg-black object-cover" />
+                    // eslint-disable-next-line @next/next/no-img-element -- local preview
+                    : <img src={src} alt={t("c.cm.selected", { n: i + 1 })} className="h-20 w-20 rounded-sm border border-line object-cover" />}
                   <button
                     type="button"
                     onClick={() => setFiles((cur) => cur.filter((_, j) => j !== i))}
@@ -519,7 +529,7 @@ export function Comments({
             </div>
           )}
           <div className="mt-3 flex flex-wrap items-center gap-3">
-            <input ref={picker} type="file" accept="image/jpeg,image/png,image/webp" multiple className="sr-only" id={`photos-${targetType}`} onChange={(e) => addFiles(e.target.files)} />
+            <input ref={picker} type="file" accept="image/jpeg,image/png,image/webp,video/mp4,video/webm,video/quicktime" multiple className="sr-only" id={`photos-${targetType}`} onChange={(e) => addFiles(e.target.files)} />
             <label
               htmlFor={`photos-${targetType}`}
               onClick={(e) => { if (!user) { e.preventDefault(); signIn(t("c.cm.signInPrompt", { subject })); } }}

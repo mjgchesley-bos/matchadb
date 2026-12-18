@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useT } from "@/i18n/client";
+import { isVideoSrc } from "@/lib/media-kind";
 
 // A member or owner photo opens over the page (never in a new tab): an X button, Escape or a click on the dark background closes it,
 // and the arrows (or arrow keys) move through the other photos of the same set.
@@ -44,14 +45,25 @@ export function Photo({ photos, index = 0, imgClass, className = "block max-w-fu
   return (
     <>
       <button ref={opener} type="button" onClick={() => setAt(index)} className={`${className} cursor-zoom-in`}>
-        {/* eslint-disable-next-line @next/next/no-img-element -- photo from storage, already shrunk */}
-        <img src={photo.src} alt={photo.alt} loading="lazy" className={imgClass} />
+        {isVideoSrc(photo.src) ? (
+          <span className="relative inline-block max-w-full">
+            <video src={`${photo.src}#t=0.1`} preload="metadata" muted playsInline aria-label={photo.alt} className={imgClass} />
+            <span aria-hidden="true" className="absolute inset-0 flex items-center justify-center"><span className="flex h-12 w-12 items-center justify-center rounded-full bg-black/60 text-white">▶</span></span>
+          </span>
+        ) : (
+          // eslint-disable-next-line @next/next/no-img-element -- photo from storage, already shrunk
+          <img src={photo.src} alt={photo.alt} loading="lazy" className={imgClass} />
+        )}
       </button>
       {shown &&
         createPortal(
           <div role="dialog" aria-modal="true" aria-label={shown.alt} className="fixed inset-0 z-[80] flex flex-col items-center justify-center bg-black/85 p-4" onClick={(e) => e.target === e.currentTarget && close()}>
-            {/* eslint-disable-next-line @next/next/no-img-element -- photo from storage */}
-            <img src={shown.src} alt={shown.alt} className="max-h-[85vh] max-w-full rounded-sm object-contain" />
+            {isVideoSrc(shown.src) ? (
+              <video key={shown.src} src={shown.src} controls autoPlay playsInline aria-label={shown.alt} className="max-h-[85vh] max-w-full rounded-sm bg-black" />
+            ) : (
+              // eslint-disable-next-line @next/next/no-img-element -- photo from storage
+              <img src={shown.src} alt={shown.alt} className="max-h-[85vh] max-w-full rounded-sm object-contain" />
+            )}
             {shown.caption && <p className="mt-3 max-w-prose text-center text-sm text-white">{shown.caption}</p>}
             <button ref={closer} type="button" onClick={close} aria-label={t("c.ph.close")} className={`${round} right-3 top-3`}>
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>

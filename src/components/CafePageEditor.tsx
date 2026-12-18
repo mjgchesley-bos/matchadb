@@ -17,6 +17,7 @@ import { SocialIcons } from "@/components/SocialIcons";
 import { SortableCards } from "@/components/SortableCards";
 import { CAFE_SECTIONS, sectionOrder, type CafeSection } from "@/lib/section-order";
 import { OK_IMAGE, shrinkImage, shrinkLogo } from "@/lib/image-upload";
+import { isVideoSrc, VIDEO_TYPE, videoExt, MB } from "@/lib/media-kind";
 import { DEMO_CAFE, DemoCtx, useSb } from "@/lib/demo";
 import { mergeIntoPage, type Suggestions } from "@/lib/autofill";
 import { DEMO_SUGGESTIONS } from "@/lib/demo";
@@ -171,7 +172,14 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
     setMsg("Saved. Your public page updates within about 5 minutes.");
   };
 
-  const upload = async (file: File, kind: "image" | "pdf"): Promise<string | null> => {
+  const upload = async (file: File, kind: "image" | "pdf" | "video"): Promise<string | null> => {
+    if (kind === "video") {
+      if (file.size > 50 * MB) { setMsg("That video is over 50 MB. Trim it or export it smaller."); return null; }
+      const vpath = `${cafe.id}/${crypto.randomUUID()}.${videoExt(file.type)}`;
+      const { error: verr } = await supabase().storage.from("cafe-media").upload(vpath, file, { contentType: file.type, upsert: false });
+      if (verr) { setMsg("The upload didn't go through. Try a smaller file."); return null; }
+      return vpath;
+    }
     if (kind === "pdf") {
       if (file.type !== "application/pdf") { setMsg("Menu files must be a PDF or a picture."); return null; }
       if (file.size > 8 * 1024 * 1024) { setMsg("That PDF is over 8 MB. Try a smaller one."); return null; }
@@ -243,7 +251,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
     setBusy(true);
     setMsg(null);
     for (const file of [...list].slice(0, 16 - photos.length)) {
-      const path = await upload(file, "image");
+      const path = await upload(file, VIDEO_TYPE.test(file.type) ? "video" : "image");
       if (!path) break;
       const { data, error } = await supabase().from("cafe_photos").insert({ cafe_id: cafe.id, path, sort: photos.length }).select("id, path, caption, sort").single();
       if (error || !data) { await supabase().storage.from("cafe-media").remove([path]).catch(() => {}); setMsg("You can add up to 16 photos."); break; }
@@ -464,21 +472,25 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
           <ul className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
             {photos.map((p) => (
               <li key={p.id} className="overflow-hidden rounded-sm border border-line">
-                {/* eslint-disable-next-line @next/next/no-img-element -- owner photo */}
-                <img src={cafeMediaUrl(p.path)} alt={p.caption ?? "Café photo"} className="aspect-[4/3] w-full object-cover" />
+                {isVideoSrc(p.path)
+                  ? <video src={`${cafeMediaUrl(p.path)}#t=0.1`} preload="metadata" muted playsInline className="aspect-[4/3] w-full bg-black object-cover" />
+                  // eslint-disable-next-line @next/next/no-img-element -- owner photo
+                  : <img src={cafeMediaUrl(p.path)} alt={p.caption ?? "Café photo"} className="aspect-[4/3] w-full object-cover" />}
               </li>
             ))}
           </ul>
         </section>
       ) : hole("Photos: show off your café, your drinks and your team.", "py-8"), <section className="" aria-labelledby="ph-h">
         <h2 id="ph-h" className={h2}>Photos of your café ({photos.length}/16)</h2>
-        <p className="mt-1 text-sm text-ink-muted">Photos upload and appear on your page straight away.</p>
+        <p className="mt-1 text-sm text-ink-muted">Photos and short videos (up to 50 MB) upload and appear on your page straight away.</p>
         {photos.length > 0 && (
           <ul className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {photos.map((p) => (
               <li key={p.id} className="flex flex-col gap-1.5 text-sm">
-                {/* eslint-disable-next-line @next/next/no-img-element -- owner photo */}
-                <img src={cafeMediaUrl(p.path)} alt={p.caption ?? "Café photo"} className="h-40 w-full rounded-sm border border-line object-cover" />
+                {isVideoSrc(p.path)
+                  ? <video src={`${cafeMediaUrl(p.path)}#t=0.1`} preload="metadata" muted controls playsInline className="h-40 w-full rounded-sm border border-line bg-black object-cover" />
+                  // eslint-disable-next-line @next/next/no-img-element -- owner photo
+                  : <img src={cafeMediaUrl(p.path)} alt={p.caption ?? "Café photo"} className="h-40 w-full rounded-sm border border-line object-cover" />}
                 <input value={p.caption ?? ""} maxLength={120} onChange={(e) => void captionPhoto(p, e.target.value)} onBlur={() => void saveCaption(p)} placeholder="Caption (optional)" className={input} />
                 <button type="button" onClick={() => void delPhoto(p)} className="w-fit text-xs text-red-700 underline">Remove</button>
               </li>
@@ -487,8 +499,8 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
         )}
         {photos.length < 16 && (
           <label className={`mt-3 inline-block cursor-pointer rounded-full border border-line-strong bg-paper px-4 py-2 text-sm text-ink hover:bg-matcha-soft ${busy ? "pointer-events-none opacity-60" : ""}`}>
-            Add photos
-            <input type="file" multiple accept="image/jpeg,image/png,image/webp" className="sr-only" onChange={(e) => void addPhotos(e.target.files)} />
+            Add photos or videos
+            <input type="file" multiple accept="image/jpeg,image/png,image/webp,video/mp4,video/webm,video/quicktime" className="sr-only" onChange={(e) => void addPhotos(e.target.files)} />
           </label>
         )}
       </section>) },

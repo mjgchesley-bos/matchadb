@@ -7,6 +7,7 @@ import { ProductsPanel } from "@/components/ProductsPanel";
 import { SortableCards, type Card } from "@/components/SortableCards";
 import { SUPPLIER_SECTIONS, sectionOrder, type SupplierSection } from "@/lib/section-order";
 import { OK_IMAGE, shrinkImage, shrinkLogo } from "@/lib/image-upload";
+import { isVideoSrc, VIDEO_TYPE, videoExt, MB } from "@/lib/media-kind";
 import { DemoCtx, useSb } from "@/lib/demo";
 import { DEMO_SUPPLIER } from "@/lib/demo-supplier-data";
 import { cafeMediaUrl } from "@/lib/cafe-owner-page";
@@ -165,8 +166,10 @@ export function SupplierPageEditor() {
     setBusy(true);
     setMsg(null);
     for (const file of [...list].slice(0, 16 - photos.length)) {
-      if (!OK_IMAGE.test(file.type)) { setMsg("Use JPEG, PNG or WebP pictures."); break; }
-      const path = await put(await shrinkImage(file, 1800), "jpg", "image/jpeg");
+      const vid = VIDEO_TYPE.test(file.type);
+      if (!vid && !OK_IMAGE.test(file.type)) { setMsg("Use JPEG, PNG or WebP pictures, or MP4 or WebM videos."); break; }
+      if (vid && file.size > 50 * MB) { setMsg("That video is over 50 MB. Trim it or export it smaller."); break; }
+      const path = vid ? await put(file, videoExt(file.type), file.type) : await put(await shrinkImage(file, 1800), "jpg", "image/jpeg");
       if (!path) break;
       const { data, error } = await supabase().from("supplier_photos").insert({ slug: sup.slug, path, sort: photos.length }).select("id, path, caption, sort").single();
       if (error || !data) { await rm(path); setMsg("You can add up to 16 photos."); break; }
@@ -342,19 +345,21 @@ export function SupplierPageEditor() {
           photos: { label: "Photos", node: (
 <section className={box} aria-labelledby="sp-h">
         <h2 id="sp-h" className={h2}>Photos</h2>
-        <p className="mt-1 text-sm text-ink-muted">Your farm, your mill, your packaging, your team. Up to 16. Photos save as soon as you add them.</p>
+        <p className="mt-1 text-sm text-ink-muted">Your farm, your mill, your packaging, your team. Up to 16 photos or short videos (videos up to 50 MB). They save as soon as you add them.</p>
         <ul className="mt-3 grid gap-3 sm:grid-cols-3">
           {photos.map((p) => (
             <li key={p.id} className="flex flex-col gap-2">
-              {/* eslint-disable-next-line @next/next/no-img-element -- supplier photo */}
-              <img src={cafeMediaUrl(p.path)} alt={p.caption ?? "Photo"} className="h-40 w-full rounded-sm border border-line object-cover" />
+              {isVideoSrc(p.path)
+                ? <video src={`${cafeMediaUrl(p.path)}#t=0.1`} preload="metadata" muted controls playsInline className="h-40 w-full rounded-sm border border-line bg-black object-cover" />
+                // eslint-disable-next-line @next/next/no-img-element -- supplier photo
+                : <img src={cafeMediaUrl(p.path)} alt={p.caption ?? "Photo"} className="h-40 w-full rounded-sm border border-line object-cover" />}
               <button type="button" disabled={busy} onClick={() => void delPhoto(p)} className="self-start text-sm text-ink-muted underline hover:text-ink disabled:opacity-50">Remove</button>
             </li>
           ))}
         </ul>
         <label className={`${pill} mt-3 ${busy || photos.length >= 16 ? "pointer-events-none opacity-60" : ""}`}>
-          Add photos
-          <input type="file" multiple accept="image/jpeg,image/png,image/webp" className="sr-only" onChange={(e) => { void addPhotos(e.target.files); e.target.value = ""; }} />
+          Add photos or videos
+          <input type="file" multiple accept="image/jpeg,image/png,image/webp,video/mp4,video/webm,video/quicktime" className="sr-only" onChange={(e) => { void addPhotos(e.target.files); e.target.value = ""; }} />
         </label>
       </section>
           ) },
