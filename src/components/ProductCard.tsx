@@ -18,9 +18,9 @@ export function ProductCard({ product: p, lang = "en", showListed = false, hideB
   const linkLabel = link ? (link.hostname.includes("amazon.") ? t("pc.viewAmazon") : t("pc.viewProduct")) : "";
   const price = formatPrice(p, t("price.converted"));
   const kind = productKind(p.brand_name, p.product_name);
-  const soft = "rounded-full bg-matcha-soft px-2.5 py-0.5 font-medium text-forest";
+  const soft = "rounded-full border border-line bg-paper px-2.5 py-0.5 font-medium text-ink-muted";
   return (
-    <div className="flex flex-col rounded-[10px] border border-line bg-paper-raised p-5 transition-colors hover:border-matcha">
+    <div className="flex flex-col rounded-[10px] border border-line bg-white p-5 transition-colors hover:border-ink">
       <Link href={`/products/${p.id}`} className="flex flex-1 flex-col">
         {!hideBrand && (
           <span className="flex h-7 items-center justify-between gap-3">
@@ -34,9 +34,6 @@ export function ProductCard({ product: p, lang = "en", showListed = false, hideB
           {kind && <span className="rounded-full border border-line bg-paper px-2.5 py-0.5 font-semibold text-ink">{productKindLabel(kind, lang)}</span>}
           {p.grade && !kind && <span className="rounded-full bg-matcha px-2.5 py-0.5 font-semibold text-paper">{tv("grade", p.grade)}</span>}
           {p.region && <span className={soft}>{tv("region", p.region)}</span>}
-          {(JSON.parse(p.flavor_tags) as string[]).slice(0, 1).map((tag) => (
-            <span key={tag} className={soft}>{tv("flavor", tag)}</span>
-          ))}
           {p.organic_certified === 1 && <span className="rounded-full bg-gold-soft px-2.5 py-0.5 text-gold">{t("pc.organic")}</span>}
           <ShippingChip brand={p.brand_name} lang={lang} />
           {p.provided_by_brand === 1 && <span className="rounded-full border border-matcha px-2.5 py-0.5 font-medium text-forest">{p.owner_seller ? t("pc.bySeller", { name: p.owner_seller }) : t("pc.byBrand")}</span>}

@@ -141,11 +141,11 @@ export default async function RootLayout({
         <I18nProvider lang={lang} messages={clientMessages(lang)}>
         <AuthProvider>
         <CompareProvider>
-        <header className="sticky top-0 z-30 bg-matcha pt-[env(safe-area-inset-top)]">
+        <header className="sticky top-0 z-30 border-b border-line bg-white pt-[env(safe-area-inset-top)]">
           <div className="mx-auto w-full max-w-[90rem] px-4 sm:px-6 py-2.5 sm:py-4 flex flex-wrap items-center gap-x-4 lg:gap-x-12 gap-y-2">
             <Link href="/" className="flex items-baseline group">
-              <span className="font-display text-[1.4rem] sm:text-[1.5rem] font-semibold tracking-tight text-paper">MatchaDB</span>
-              <span className="h-1.5 w-1.5 rounded-full bg-paper ml-0.5 mb-0.5 transition-transform duration-200 group-hover:scale-[1.8]" />
+              <span className="font-display text-[1.4rem] sm:text-[1.5rem] font-semibold tracking-tight text-forest">MatchaDB</span>
+              <span className="h-1.5 w-1.5 rounded-full bg-matcha ml-0.5 mb-0.5 transition-transform duration-200 group-hover:scale-[1.8]" />
             </Link>
             {/* Sign in and the menu sit together in the far top-right corner at every screen size. The language list lives in the footer. */}
             <div className="order-2 ml-auto flex items-center gap-2 lg:order-3 lg:shrink-0">
@@ -155,28 +155,28 @@ export default async function RootLayout({
             <nav className="order-3 flex w-full flex-wrap items-center gap-x-5 gap-y-1 sm:gap-x-8 text-base lg:order-2 lg:w-auto lg:min-w-0 lg:flex-1 lg:justify-start">
               <Link
                 href="/matcha-map"
-                className="hidden sm:inline-flex items-center py-2 text-base font-medium text-paper decoration-2 underline-offset-8 hover:underline focus-visible:underline"
+                className="hidden sm:inline-flex items-center py-2 text-base font-medium text-ink decoration-matcha decoration-2 underline-offset-8 hover:underline focus-visible:underline"
               >
                 <span className="sm:hidden">{t("nav.cafes.short")}</span>
                 <span className="hidden sm:inline">{t("nav.cafes.long")}</span>
               </Link>
               <Link
                 href="/review"
-                className="hidden sm:inline-flex items-center py-2 text-base font-medium text-paper decoration-2 underline-offset-8 hover:underline focus-visible:underline"
+                className="hidden sm:inline-flex items-center py-2 text-base font-medium text-ink decoration-matcha decoration-2 underline-offset-8 hover:underline focus-visible:underline"
               >
                 <span className="sm:hidden">{t("nav.review.short")}</span>
                 <span className="hidden sm:inline">{t("nav.review.long")}</span>
               </Link>
               <Link
                 href="/browse"
-                className="hidden sm:inline-flex items-center py-2 text-base font-medium text-paper decoration-2 underline-offset-8 hover:underline focus-visible:underline"
+                className="hidden sm:inline-flex items-center py-2 text-base font-medium text-ink decoration-matcha decoration-2 underline-offset-8 hover:underline focus-visible:underline"
               >
                 <span className="sm:hidden">{t("nav.search.short")}</span>
                 <span className="hidden sm:inline">{t("nav.search.long")}</span>
               </Link>
               <Link
                 href="/wholesale"
-                className="hidden sm:inline-flex items-center py-2 text-base font-medium text-paper decoration-2 underline-offset-8 hover:underline focus-visible:underline"
+                className="hidden sm:inline-flex items-center py-2 text-base font-medium text-ink decoration-matcha decoration-2 underline-offset-8 hover:underline focus-visible:underline"
               >
                 <span className="sm:hidden">{t("nav.wholesale.short")}</span>
                 <span className="hidden sm:inline">{t("nav.wholesale.long")}</span>
