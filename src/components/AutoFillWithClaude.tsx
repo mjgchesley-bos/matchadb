@@ -149,11 +149,11 @@ export function AutoFillWithClaude({ kind, id, current, productsLabel, onApply, 
       </div>
       <div className="mt-3 flex flex-wrap items-center gap-3">
         <label className="inline-block cursor-pointer rounded-full border border-line-strong bg-paper px-4 py-2 text-sm text-ink hover:bg-paper-raised">
-          {files.length ? `${files.length} file${files.length === 1 ? "" : "s"} chosen` : "Add files"}
+          {files.length ? `${files.length} file${files.length === 1 ? "" : "s"} chosen` : "Upload"}
           <input ref={fileRef} type="file" multiple accept=".pdf,.jpg,.jpeg,.png,.webp,.gif,.docx,.xlsx,.csv,.txt,.md,.html,.htm,application/pdf,image/*" className="sr-only" onChange={(e) => setFiles(Array.from(e.target.files ?? []).slice(0, 5))} />
         </label>
         {files.length > 0 && <button type="button" onClick={() => { setFiles([]); if (fileRef.current) fileRef.current.value = ""; }} className="text-sm text-ink-muted underline hover:text-ink">Clear files</button>}
-        <span className="text-xs text-ink-faint">Up to 5 files, 4 MB together.</span>
+        <span className="text-xs text-ink-faint">{kind === "cafe" ? "Menu, price list, flyers, certifications, press kit, a photo of your menu" : "Catalogue, price list, spec sheets, certifications, brochure, product sheets"} (up to 5 files, 4 MB together)</span>
         <button type="button" disabled={busy} onClick={() => void read()} className="ml-auto rounded-full bg-matcha px-6 py-2 text-sm font-medium text-paper hover:bg-forest disabled:opacity-60">{busy ? "Reading…" : "Auto fill"}</button>
       </div>
       {files.length > 0 && <p className="mt-2 text-xs text-ink-faint">{files.map((f) => f.name).join(", ")}</p>}
