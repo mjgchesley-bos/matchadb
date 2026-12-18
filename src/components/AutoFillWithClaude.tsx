@@ -2,7 +2,7 @@
 
 import { useRef, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
-import { useSb } from "@/lib/demo";
+import { DEMO_SUGGESTIONS, useDemo, useSb } from "@/lib/demo";
 import { priceText } from "@/lib/business-products";
 import { AMENITIES, DAYS, NETWORKS } from "@/lib/cafe-owner-page";
 import { SUPPLIER_NETWORKS, SUPPLIER_TERMS } from "@/lib/supplier-owner-page";
@@ -35,6 +35,7 @@ export function AutoFillWithClaude({ kind, id, current, productsLabel, onApply, 
   onProductsAdded: () => void;
 }) {
   const supabase = useSb();
+  const demo = useDemo();
   const { user } = useAuth();
   const [website, setWebsite] = useState("");
   const [social, setSocial] = useState("");
@@ -62,6 +63,14 @@ export function AutoFillWithClaude({ kind, id, current, productsLabel, onApply, 
     if (!website.trim() && !social.trim() && !files.length) return setMsg("Add a website, a file or a social link first.");
     setBusy(true);
     try {
+      if (demo) {   // the demo tour shows a sample result instead of calling the reader
+        setNotes(["This is a sample. A real account reads your own website, files and links."]);
+        const f = (kind === "cafe" ? DEMO_SUGGESTIONS : { tagline: "Single-origin Japanese matcha for cafés and brands", minimum_order: "1 kg per grade; 5 kg per order", samples: "Paid 30 g tasting kits", links: { instagram: "https://instagram.com/demomatchamill" } }) as Found;
+        setFound(f);
+        setPick(Object.fromEntries(ORDER[kind].filter((k) => f[k as keyof Found]).map((k) => [k, k === "links" || k === "amenities" ? true : !hasNow(k)])));
+        setPickP([]);
+        return;
+      }
       const { data } = await supabase().auth.getSession();
       const fd = new FormData();
       fd.set("kind", kind);
@@ -84,7 +93,7 @@ export function AutoFillWithClaude({ kind, id, current, productsLabel, onApply, 
   };
 
   const apply = async () => {
-    if (!found || !user) return;
+    if (!found || (!user && !demo)) return;
     setBusy(true);
     setMsg(null);
     const patch: FillPatch = {};
@@ -99,7 +108,7 @@ export function AutoFillWithClaude({ kind, id, current, productsLabel, onApply, 
     let added = 0;
     for (const p of chosen) {
       const { error } = await supabase().from("business_products").insert({
-        user_id: user.id, name: p.name, description: p.description ?? "", url: null, price_amount: p.amount ?? null, currency: p.amount ? p.currency ?? "USD" : null,
+        user_id: user!.id, name: p.name, description: p.description ?? "", url: null, price_amount: p.amount ?? null, currency: p.amount ? p.currency ?? "USD" : null,
         size_grams: p.grams ?? null, price: p.amount ? priceText(p.amount, p.currency ?? "USD", p.grams ?? null) : "", photo_path: null, b2c: false, brand: null, link_name: null,
         grade: p.grade ?? null, cultivar: p.cultivar ?? null, region: p.region ?? null,
       });

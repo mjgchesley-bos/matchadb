@@ -12,7 +12,7 @@ export type DemoKind = "cafe" | "wholesale";
 export const DemoCtx = createContext<DemoKind | false>(false);
 export const DEMO_CAFE = { id: DEMO_CAFE_ID, name: "The Demo Matcha House", city: "Nowhere", slug: DEMO_SLUG };
 
-// What "Fill in from public info" returns in the demo (a real café gets this from its own website).
+// What "Auto fill with Claude" returns in the demo tour (a real owner gets this from their own website, files and social links).
 export const DEMO_SUGGESTIONS = {
   order_url: "https://order.toasttab.com/online/demo-matcha-house",
   reservation_url: "https://www.opentable.com/r/demo-matcha-house",
