@@ -311,6 +311,8 @@ export function SupplierPageEditor() {
         id={sup.slug}
         current={page as unknown as Record<string, unknown>}
         productsLabel="Products you sell"
+        photoRoom={Math.max(0, 16 - photos.length)}
+        onMediaAdded={async () => { const { data } = await supabase().from("supplier_photos").select("id, path, caption, sort").eq("slug", sup.slug).order("sort").order("created_at"); setPhotos((data ?? []) as SupplierPhoto[]); }}
         onApply={(f) => { setPage((p) => (p ? ({ ...p, ...f } as SupplierPage) : p)); setDirty(true); }}
         onProductsAdded={() => setProdKey((k) => k + 1)}
       />

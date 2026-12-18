@@ -1,5 +1,6 @@
 import { createClient } from "@supabase/supabase-js";
 import { safeFetch } from "@/lib/safe-fetch";
+import { findMedia, type SiteMedia } from "@/lib/site-media";
 import { cleanFound, MODEL, PROMPT, socialLinks, toolFor, type Kind } from "@/lib/ai-fill";
 
 // "Auto fill with Claude" for the wholesaler and café dashboards. The caller must be signed in and own the listing. Inputs: any files (PDF, picture,
@@ -36,12 +37,14 @@ const SKIP = /\.(jpe?g|png|gif|webp|svg|css|js|zip|mp4)(\?|$)|cart|checkout|logi
 
 type Block = { type: "text"; text: string } | { type: "document" | "image"; source: { type: "base64"; media_type: string; data: string } };
 
-async function readSite(start: string): Promise<{ text: string; pages: number } | null> {
+async function readSite(start: string): Promise<{ text: string; pages: number; media: SiteMedia[] } | null> {
   const home = await safeFetch(start, "text/html", 2_000_000);
   if (!home) return null;
   const html = home.body.toString("utf8");
   const base = new URL(home.url);
   const found = new Map<string, number>();
+  const media = new Map<string, SiteMedia>();
+  findMedia(html, base, media);
   for (const m of html.matchAll(/<a\s[^>]*href=["']([^"'#][^"']*)["'][^>]*>([\s\S]*?)<\/a>/gi)) {
     let u: URL;
     try { u = new URL(m[1], base); } catch { continue; }
@@ -56,11 +59,12 @@ async function readSite(start: string): Promise<{ text: string; pages: number } 
   for (const href of extra) {
     const p = await safeFetch(href, "text/html", 2_000_000);
     if (!p) continue;
+    findMedia(p.body.toString("utf8"), new URL(p.url), media);
     text += `\n\n---\nPage: ${p.url}\n${toText(p.body.toString("utf8"))}`;
     pages++;
     if (text.length > MAX_TEXT) break;
   }
-  return { text: text.slice(0, MAX_TEXT), pages };
+  return { text: text.slice(0, MAX_TEXT), pages, media: [...media.values()] };
 }
 
 export async function POST(req: Request) {
@@ -115,12 +119,13 @@ export async function POST(req: Request) {
   }
 
   let siteUrl: string | null = null;
+  let media: SiteMedia[] = [];
   if (website) {
     try {
       const u = new URL(/^https?:\/\//i.test(website) ? website : `https://${website}`);
       u.protocol = "https:";
       const site = await readSite(u.href);
-      if (site) { blocks.push({ type: "text", text: site.text }); siteUrl = u.href; notes.push(`Read ${site.pages} page${site.pages === 1 ? "" : "s"} of ${u.hostname.replace(/^www\./, "")}.`); }
+      if (site) { blocks.push({ type: "text", text: site.text }); siteUrl = u.href; media = site.media; notes.push(`Read ${site.pages} page${site.pages === 1 ? "" : "s"} of ${u.hostname.replace(/^www\./, "")}.`); }
       else notes.push(`We couldn't read ${u.hostname}. The site may not allow automatic reading; you can upload its pages as a PDF instead.`);
     } catch { notes.push("The website address doesn't look right."); }
   }
@@ -145,6 +150,6 @@ export async function POST(req: Request) {
   // typed or pasted by the owner, so filled in as given
   if (Object.keys(social.links).length) found.links = { ...(found.links ?? {}), ...social.links };
   if (siteUrl && !found.website_url) found.website_url = siteUrl;
-  if (!Object.keys(found).length) return Response.json({ ok: false, error: "We found no business details there.", notes });
-  return Response.json({ ok: true, found, notes });
+  if (!Object.keys(found).length && !media.length) return Response.json({ ok: false, error: "We found no business details there.", notes });
+  return Response.json({ ok: true, found, notes, media });
 }

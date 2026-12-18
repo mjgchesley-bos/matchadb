@@ -316,6 +316,8 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
           id={cafe.id}
           current={page as unknown as Record<string, unknown>}
           productsLabel="your shop"
+          photoRoom={Math.max(0, 16 - photos.length)}
+          onMediaAdded={async () => { const { data } = await supabase().from("cafe_photos").select("id, path, caption, sort").eq("cafe_id", cafe.id).order("sort").order("created_at"); setPhotos((data ?? []) as OwnerPhoto[]); }}
           onApply={(f) => { setPage((p) => (p ? ({ ...p, ...f } as OwnerPage) : p)); setDirty(true); }}
           onProductsAdded={() => setProdKey((k) => k + 1)}
         />
