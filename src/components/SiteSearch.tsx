@@ -100,7 +100,7 @@ export function SiteSearch({ variant = "header" }: { variant?: "header" | "hero"
           placeholder={t("c.search.ph")}
           aria-label={t("c.search.ph")}
           autoComplete="off"
-          className={hero ? "w-full rounded-full border border-line-strong bg-paper-raised px-6 py-4 text-base sm:text-lg text-ink shadow-sm placeholder:text-ink-faint focus:border-matcha focus:outline-2 focus:outline-matcha" : "w-full rounded-full border border-line-strong bg-white px-4 py-2 sm:py-2.5 text-sm text-ink placeholder:text-ink-faint focus:outline-2 focus:outline-offset-2 focus:outline-matcha"}
+          className={hero ? "w-full rounded-full border border-line-strong bg-paper-raised px-6 py-4 text-base sm:text-lg text-ink shadow-sm placeholder:text-ink-faint focus:border-matcha focus:outline-2 focus:outline-matcha" : "w-full rounded-full bg-paper px-4 py-2 sm:py-2.5 text-sm text-ink placeholder:text-ink-faint focus:outline-2 focus:outline-offset-2 focus:outline-paper"}
         />
       </form>
       {open && busy && !res && (
