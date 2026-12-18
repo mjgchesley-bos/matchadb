@@ -4,6 +4,7 @@ import Link from "@/i18n/Link";
 import { useCallback, useContext, useEffect, useRef, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
 import { ProductsPanel } from "@/components/ProductsPanel";
+import { CatalogReader } from "@/components/CatalogReader";
 import { SortableCards, type Card } from "@/components/SortableCards";
 import { SUPPLIER_SECTIONS, sectionOrder, type SupplierSection } from "@/lib/section-order";
 import { OK_IMAGE, shrinkImage, shrinkLogo } from "@/lib/image-upload";
@@ -39,6 +40,7 @@ export function SupplierPageEditor() {
   const [msg, setMsg] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [dirty, setDirty] = useState(false);
+  const [prodKey, setProdKey] = useState(0);   // remounts the products list after the catalogue reader adds some
   const orderQueue = useRef<Promise<unknown>>(Promise.resolve());
 
   useEffect(() => {
@@ -304,6 +306,13 @@ export function SupplierPageEditor() {
 
       </div>
 
+      <CatalogReader
+        slug={sup.slug}
+        current={page as unknown as Record<string, string | null | undefined>}
+        onFields={(f) => { setPage((p) => (p ? { ...p, ...f } : p)); setDirty(true); }}
+        onProductsAdded={() => setProdKey((k) => k + 1)}
+      />
+
       <section className={box} aria-labelledby="sc-h">
         <h2 id="sc-h" className={h2}>Cover photo</h2>
         <p className="mt-1 text-sm text-ink-muted">The big picture at the top of your page. Wide photos (about 3:1) look best.</p>
@@ -341,7 +350,7 @@ export function SupplierPageEditor() {
         </div>
       </section>
           ) },
-          products: { label: "Products you sell", node: <ProductsPanel title="Products you sell" /> },
+          products: { label: "Products you sell", node: <ProductsPanel key={prodKey} title="Products you sell" /> },
           photos: { label: "Photos", node: (
 <section className={box} aria-labelledby="sp-h">
         <h2 id="sp-h" className={h2}>Photos</h2>

@@ -1,6 +1,5 @@
 import { createClient } from "@supabase/supabase-js";
-import { lookup } from "node:dns/promises";
-import { isIP } from "node:net";
+import { safeFetch } from "@/lib/safe-fetch";
 import { parseEventHtml, parseEventText, type EventSuggestion } from "@/lib/event-read";
 
 // "Fill in from a link or a file" for a café owner's event form. The caller must be signed in and own the café. A link is fetched with a plain GET,
@@ -11,57 +10,9 @@ export const runtime = "nodejs";
 export const maxDuration = 30;
 const URL_ = process.env.NEXT_PUBLIC_SUPABASE_URL || "https://gropvtwigbddfikcujhz.supabase.co";
 const KEY = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY || "sb_publishable_dnmAgCJBuiLfaLYCOmv25w_AMkQd0dS";
-const UA = "MatchaDB-owner-autofill/1.0 (+https://www.matchadb.com)";
 const MAX = 3_000_000;
 
-const privateIp = (ip: string) => {
-  if (ip.includes(":")) return /^(::1?$|f[cd]|fe80|::ffff:(10|127|169\.254|172\.(1[6-9]|2\d|3[01])|192\.168|0)\.)/i.test(ip);
-  const [a, b] = ip.split(".").map(Number);
-  return a === 0 || a === 10 || a === 127 || (a === 169 && b === 254) || (a === 172 && b >= 16 && b <= 31) || (a === 192 && b === 168) || a >= 224 || (a === 100 && b >= 64 && b <= 127);
-};
-async function safe(u: URL): Promise<boolean> {
-  if (u.protocol !== "https:" || u.username || u.password || (u.port && u.port !== "443")) return false;
-  const h = u.hostname;
-  if (/^(localhost|.*\.local|.*\.internal)$/i.test(h)) return false;
-  try {
-    if (isIP(h)) return !privateIp(h);
-    const addrs = await lookup(h, { all: true });
-    return addrs.length > 0 && addrs.every((a) => !privateIp(a.address));
-  } catch { return false; }
-}
-
-async function allowed(u: URL): Promise<boolean> {
-  try {
-    const r = await fetch(`${u.origin}/robots.txt`, { headers: { "User-Agent": UA }, signal: AbortSignal.timeout(5000) });
-    if (r.status === 401 || r.status === 403) return false;
-    if (!r.ok) return true;
-    let applies = false;
-    for (const line of (await r.text()).split(/\r?\n/)) {
-      const l = line.split("#")[0].trim();
-      if (/^user-agent:/i.test(l)) applies = l.slice(11).trim() === "*" || /matchadb/i.test(l);
-      else if (applies && /^disallow:/i.test(l)) {
-        const rule = l.slice(9).trim();
-        if (rule && (u.pathname + u.search).startsWith(rule)) return false;
-      }
-    }
-    return true;
-  } catch { return true; }
-}
-
-async function fetchSafe(start: string): Promise<{ type: string; body: Buffer } | null> {
-  let u = new URL(start);
-  for (let hop = 0; hop < 4; hop++) {
-    if (!(await safe(u)) || !(await allowed(u))) return null;
-    const r = await fetch(u, { headers: { "User-Agent": UA, Accept: "text/html,application/pdf" }, redirect: "manual", signal: AbortSignal.timeout(10000) });
-    if (r.status >= 300 && r.status < 400 && r.headers.get("location")) { u = new URL(r.headers.get("location")!, u); continue; }
-    if (!r.ok) return null;
-    const type = (r.headers.get("content-type") ?? "").toLowerCase();
-    if (!/html|pdf/.test(type)) return null;
-    const buf = Buffer.from(await r.arrayBuffer());
-    return buf.length > MAX ? null : { type, body: buf };
-  }
-  return null;
-}
+const fetchSafe = (u: string) => safeFetch(u, "text/html,application/pdf", MAX);
 
 export async function POST(req: Request) {
   const auth = req.headers.get("authorization") ?? "";
