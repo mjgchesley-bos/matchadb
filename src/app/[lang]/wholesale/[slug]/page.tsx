@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
 import { BrandLogo } from "@/components/product-cards";
 import { CONTACT_EMAIL, SITE_URL } from "@/lib/site";
-import { SUPPLIERS, supplierBySlug, type Supplier } from "@/lib/suppliers";
+import { SUPPLIERS, supplierBySlug, TAG_LABELS, type Supplier } from "@/lib/suppliers";
 import { CatalogCard, WholesaleProductCard } from "@/components/WholesaleCards";
 import { getBrandProducts, recheckOwnerListings } from "@/lib/db";
 import { langOf } from "@/i18n/params";
@@ -51,6 +51,8 @@ import { Fragment } from "react";
 import { SUPPLIER_SECTIONS, sectionOrder, type SupplierSection } from "@/lib/section-order";
 import { WholesaleOffer } from "@/components/WholesaleOffer";
 import { cafeMediaUrl } from "@/lib/cafe-owner-page";
+import { PlaceMap } from "@/components/PlaceMap";
+import { placesFor, placeLine } from "@/lib/supplier-places";
 
 export default async function SupplierPage({ params }: { params: Promise<{ lang: string; slug: string }> }) {
   const { slug } = await params;
@@ -60,6 +62,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
   const s = supplierBySlug(slug);
   if (!s) notFound();
   const p = s.profile;
+  const geo = placesFor(s.slug);
   const [owner, hasOwner] = await Promise.all([getSupplierOwnerData(slug), supplierHasOwner(slug)]);
   if (owner || hasOwner) await ownedPageFreshness();  // a business edits this page: cache it for minutes, not a day
   recheckOwnerListings();
@@ -121,22 +124,41 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
         // eslint-disable-next-line @next/next/no-img-element -- supplier cover photo from storage
         <img src={cafeMediaUrl(owner.page.cover_path)} alt={s.name} className="mt-6 h-40 w-full rounded-sm border-2 border-line-strong object-cover sm:h-64" />
       )}
-      <header className="mt-6 rounded-md border-2 border-matcha bg-gradient-to-br from-matcha-soft to-paper-raised p-5 shadow-sm sm:p-8">
+      <header className="mt-6">
+        {/* like a café page: it opens on a picture when the owner has one, otherwise on maps of where the supplier is and where its matcha is from */}
+        {!owner?.page.cover_path && (geo.base || geo.sources.length > 0) && (
+          <div className={`mb-8 grid gap-4 ${geo.base && geo.sources.length > 0 ? "md:grid-cols-2" : ""}`}>
+            {geo.base && <section aria-labelledby="ws-where" className="overflow-hidden rounded-md border-2 border-line bg-paper-raised shadow-sm">
+              <h2 id="ws-where" className="border-b border-line px-4 py-2.5 font-mono text-xs uppercase tracking-[0.2em] text-forest">Where we are</h2>
+              <PlaceMap places={[geo.base]} label={`Map of ${geo.base.label}, where ${s.name} is based`} />
+              <p className="border-t border-line px-4 py-2 text-sm text-ink-muted"><>{s.hq && s.hq.length <= 50 ? s.hq : geo.base.label}{geo.base.approx ? " (approximate area)" : ""}</></p>
+            </section>}
+            {geo.sources.length > 0 && <section aria-labelledby="ws-from" className="overflow-hidden rounded-md border-2 border-line bg-paper-raised shadow-sm">
+              <h2 id="ws-from" className="border-b border-line px-4 py-2.5 font-mono text-xs uppercase tracking-[0.2em] text-forest">Where our matcha is from</h2>
+              <PlaceMap places={geo.sources} label={`Map of where ${s.name} says its matcha is from: ${placeLine(geo.sources)}`} />
+              <p className="border-t border-line px-4 py-2 text-sm text-ink-muted">{`${placeLine(geo.sources)}, as the supplier lists it${geo.sources.some((x) => x.approx) ? " (dashed areas are approximate)" : ""}`}</p>
+            </section>}
+            {!(geo.base && geo.sources.length > 0) && <p className="text-sm text-ink-faint">{geo.base ? "This supplier doesn't say where its matcha is grown." : "Where this supplier is based isn't listed on its site yet."}</p>}
+          </div>
+        )}
         <p className="font-mono text-xs tracking-[0.2em] uppercase text-forest mb-2">{t("ws.slug.eyebrow")}</p>
-        <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
+        <div className="flex items-center gap-4">
           {owner?.page.logo_path ? (
             // eslint-disable-next-line @next/next/no-img-element -- supplier logo from storage
-            <img src={cafeMediaUrl(owner.page.logo_path)} alt={`${s.name} logo`} width={72} height={72} className="h-16 w-16 shrink-0 rounded-md border border-line bg-paper object-contain p-1 sm:h-[72px] sm:w-[72px]" />
+            <img src={cafeMediaUrl(owner.page.logo_path)} alt={`${s.name} logo`} width={96} height={96} className="h-20 w-20 shrink-0 rounded-md border border-line bg-paper object-contain p-1 sm:h-24 sm:w-24" />
           ) : (
             <BrandLogo brandName={s.name} size={64} maxWidth={200} allowTallerThanSize />
           )}
-          <h1 className="font-display text-3xl sm:text-4xl font-semibold text-ink leading-tight text-balance min-w-0 break-words">{s.name}</h1>
+          <h1 className="font-display text-4xl sm:text-6xl font-semibold text-ink leading-[1.02] text-balance min-w-0 break-words">{s.name}</h1>
         </div>
-        {owner?.page.tagline && <p className="mt-3 font-display text-lg text-forest">{owner.page.tagline}</p>}
-        {hasOwner && <p className="mt-3"><span className="inline-flex items-center gap-1.5 rounded-full border border-matcha bg-matcha-soft px-3 py-0.5 text-xs font-medium text-forest">&#10003; Verified supplier account</span></p>}
+        {(s.hq || geo.base) && <p className="mt-2 text-ink-muted">{s.hq && s.hq.length <= 50 ? s.hq : geo.base?.label ?? s.hq}</p>}
+        {owner?.page.tagline && <p className="mt-2 font-display text-lg text-forest">{owner.page.tagline}</p>}
+        <p className="mt-3 flex flex-wrap gap-2">
+          {hasOwner && <span className="inline-flex items-center gap-1.5 rounded-full border border-matcha bg-matcha-soft px-3 py-0.5 text-xs font-medium text-forest">&#10003; Verified supplier account</span>}
+          {s.tags.map((tg) => <span key={tg} className="inline-flex items-center rounded-full border border-line-strong bg-paper-raised px-3 py-0.5 text-xs font-medium text-ink-muted">{TAG_LABELS[tg]}</span>)}
+        </p>
         {owner?.page.certificates && <SupplierCertificates name={s.name} items={owner.page.certificates} />}
-        <p className="mt-4 max-w-3xl text-lg text-ink-muted leading-relaxed">{s.summary}</p>
-        <p className="mt-5 flex flex-wrap items-center gap-3 border-t border-line pt-5">
+        <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-3 border-y border-line py-3 text-sm">
           <a
             href={s.website}
             target="_blank"
@@ -159,7 +181,8 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
               {l.label}
             </a>
           ))}
-        </p>
+        </div>
+        <p className="mt-5 max-w-3xl text-lg text-ink-muted leading-relaxed">{s.summary}</p>
       </header>
 
       {/* The cards below the header, in the owner's order. */}

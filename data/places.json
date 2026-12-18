@@ -1,0 +1,1276 @@
+{
+ "japan": {
+  "key": "japan",
+  "label": "Japan",
+  "level": "country",
+  "lat": 36.5748,
+  "lng": 139.2394,
+  "bbox": [
+   122.7142,
+   20.2146,
+   154.2055,
+   45.6753
+  ],
+  "approx": false
+ },
+ "nishio-aichi-japan": {
+  "key": "nishio-aichi-japan",
+  "label": "Nishio",
+  "level": "city",
+  "lat": 34.8225,
+  "lng": 137.0696,
+  "bbox": [
+   136.9582,
+   34.6839,
+   137.1719,
+   34.9044
+  ],
+  "approx": false
+ },
+ "kyoto-prefecture-japan": {
+  "key": "kyoto-prefecture-japan",
+  "label": "Kyoto Prefecture",
+  "level": "province",
+  "lat": 35.2426,
+  "lng": 135.4546,
+  "bbox": [
+   134.8513,
+   34.706,
+   136.0555,
+   36.15
+  ],
+  "approx": false
+ },
+ "switzerland": {
+  "key": "switzerland",
+  "label": "Switzerland",
+  "level": "country",
+  "lat": 46.7986,
+  "lng": 8.232,
+  "bbox": [
+   5.9559,
+   45.818,
+   10.4921,
+   47.8085
+  ],
+  "approx": false
+ },
+ "uji-kyoto-japan": {
+  "key": "uji-kyoto-japan",
+  "label": "Uji",
+  "level": "city",
+  "lat": 34.8851,
+  "lng": 135.7996,
+  "bbox": [
+   135.7596,
+   34.8585,
+   135.8799,
+   34.9573
+  ],
+  "approx": false
+ },
+ "yame-fukuoka-japan": {
+  "key": "yame-fukuoka-japan",
+  "label": "Yame",
+  "level": "city",
+  "lat": 33.2117,
+  "lng": 130.558,
+  "bbox": [
+   130.517,
+   33.1041,
+   130.8875,
+   33.3064
+  ],
+  "approx": false
+ },
+ "hangzhou-zhejiang-china": {
+  "key": "hangzhou-zhejiang-china",
+  "label": "Hangzhou City",
+  "level": "city",
+  "lat": 30.249,
+  "lng": 120.2052,
+  "bbox": [
+   118.3399,
+   29.1888,
+   120.7255,
+   30.5649
+  ],
+  "approx": false
+ },
+ "kagoshima-prefecture-japan": {
+  "key": "kagoshima-prefecture-japan",
+  "label": "Kagoshima Prefecture",
+  "level": "province",
+  "lat": 31.5216,
+  "lng": 130.5474,
+  "bbox": [
+   128.2052,
+   26.8389,
+   131.3129,
+   32.3286
+  ],
+  "approx": false
+ },
+ "brooklyn-new-york-city-usa": {
+  "key": "brooklyn-new-york-city-usa",
+  "label": "Brooklyn",
+  "level": "city",
+  "lat": 40.6526,
+  "lng": -73.9497,
+  "bbox": [
+   -74.0567,
+   40.5503,
+   -73.8329,
+   40.7394
+  ],
+  "approx": false
+ },
+ "shizuoka-prefecture-japan": {
+  "key": "shizuoka-prefecture-japan",
+  "label": "Shizuoka Prefecture",
+  "level": "province",
+  "lat": 34.9332,
+  "lng": 138.0955,
+  "bbox": [
+   137.4741,
+   34.3724,
+   139.4208,
+   35.6454
+  ],
+  "approx": false
+ },
+ "united-kingdom": {
+  "key": "united-kingdom",
+  "label": "United Kingdom",
+  "level": "country",
+  "lat": 54.7024,
+  "lng": -3.2766,
+  "bbox": [
+   -14.0155,
+   49.695,
+   2.0909,
+   61.041
+  ],
+  "approx": false
+ },
+ "fukuoka-japan": {
+  "key": "fukuoka-japan",
+  "label": "Fukuoka Prefecture",
+  "level": "province",
+  "lat": 33.6251,
+  "lng": 130.618,
+  "bbox": [
+   129.8133,
+   32.9397,
+   131.2495,
+   34.6475
+  ],
+  "approx": false
+ },
+ "kyoto-japan": {
+  "key": "kyoto-japan",
+  "label": "Kyoto",
+  "level": "city",
+  "lat": 35.0116,
+  "lng": 135.7681,
+  "bbox": [
+   135.559,
+   34.8749,
+   135.8784,
+   35.3212
+  ],
+  "approx": false
+ },
+ "irving-texas-usa": {
+  "key": "irving-texas-usa",
+  "label": "Irving",
+  "level": "city",
+  "lat": 32.8295,
+  "lng": -96.9442,
+  "bbox": [
+   -97.034,
+   32.7718,
+   -96.8888,
+   32.954
+  ],
+  "approx": false
+ },
+ "kirishima-kagoshima-japan": {
+  "key": "kirishima-kagoshima-japan",
+  "label": "Kirishima",
+  "level": "city",
+  "lat": 31.741,
+  "lng": 130.7632,
+  "bbox": [
+   130.5895,
+   31.6048,
+   130.9141,
+   31.9428
+  ],
+  "approx": false
+ },
+ "wazuka-kyoto-japan": {
+  "key": "wazuka-kyoto-japan",
+  "label": "Wazuka",
+  "level": "city",
+  "lat": 34.7956,
+  "lng": 135.905,
+  "bbox": [
+   135.8604,
+   34.7632,
+   136.0285,
+   34.855
+  ],
+  "approx": false
+ },
+ "irvine-california-usa": {
+  "key": "irvine-california-usa",
+  "label": "Irvine",
+  "level": "city",
+  "lat": 33.6857,
+  "lng": -117.826,
+  "bbox": [
+   -117.8688,
+   33.5994,
+   -117.678,
+   33.7737
+  ],
+  "approx": false
+ },
+ "australia": {
+  "key": "australia",
+  "label": "Australia",
+  "level": "country",
+  "lat": -24.7761,
+  "lng": 134.755,
+  "bbox": [
+   72.2462,
+   -55.226,
+   168.2261,
+   -9.0912
+  ],
+  "approx": false
+ },
+ "finland": {
+  "key": "finland",
+  "label": "Finland",
+  "level": "country",
+  "lat": 63.2468,
+  "lng": 25.9209,
+  "bbox": [
+   19.0832,
+   59.4542,
+   31.5867,
+   70.0921
+  ],
+  "approx": false
+ },
+ "victoria-australia": {
+  "key": "victoria-australia",
+  "label": "Victoria",
+  "level": "province",
+  "lat": -36.5986,
+  "lng": 144.678,
+  "bbox": [
+   140.9638,
+   -39.1985,
+   150.0333,
+   -33.9808
+  ],
+  "approx": false
+ },
+ "asheville-north-carolina-usa": {
+  "key": "asheville-north-carolina-usa",
+  "label": "Asheville",
+  "level": "city",
+  "lat": 35.5954,
+  "lng": -82.5508,
+  "bbox": [
+   -82.6704,
+   35.4166,
+   -82.4605,
+   35.6561
+  ],
+  "approx": false
+ },
+ "arlington-heights-illinois-usa": {
+  "key": "arlington-heights-illinois-usa",
+  "label": "Arlington Heights",
+  "level": "city",
+  "lat": 42.0812,
+  "lng": -87.9802,
+  "bbox": [
+   -88.0265,
+   42.0325,
+   -87.9445,
+   42.1539
+  ],
+  "approx": false
+ },
+ "china": {
+  "key": "china",
+  "label": "China",
+  "level": "country",
+  "lat": 34.5412,
+  "lng": 108.9237,
+  "bbox": [
+   73.4997,
+   8.6694,
+   134.7702,
+   53.5567
+  ],
+  "approx": false
+ },
+ "melbourne-victoria-australia": {
+  "key": "melbourne-victoria-australia",
+  "label": "Melbourne",
+  "level": "city",
+  "lat": -37.8142,
+  "lng": 144.9632,
+  "bbox": [
+   144.4441,
+   -38.4993,
+   146.1921,
+   -37.3699
+  ],
+  "approx": false
+ },
+ "new-york-city-new-york-usa": {
+  "key": "new-york-city-new-york-usa",
+  "label": "New York",
+  "level": "city",
+  "lat": 40.7127,
+  "lng": -74.006,
+  "bbox": [
+   -74.2588,
+   40.4766,
+   -73.7002,
+   40.9176
+  ],
+  "approx": false
+ },
+ "canada": {
+  "key": "canada",
+  "label": "Canada",
+  "level": "country",
+  "lat": 61.0667,
+  "lng": -107.9917,
+  "bbox": [
+   -141.0027,
+   41.6766,
+   -52.3284,
+   83.3052
+  ],
+  "approx": false
+ },
+ "aichi-prefecture-japan": {
+  "key": "aichi-prefecture-japan",
+  "label": "Aichi Prefecture",
+  "level": "province",
+  "lat": 34.9992,
+  "lng": 137.2546,
+  "bbox": [
+   136.671,
+   34.2763,
+   137.8381,
+   35.4248
+  ],
+  "approx": false
+ },
+ "chiran-minamikyushu-kagoshima-japan": {
+  "key": "chiran-minamikyushu-kagoshima-japan",
+  "label": "Chiran",
+  "level": "city",
+  "lat": 31.3734,
+  "lng": 130.4362,
+  "bbox": [
+   130.3942,
+   31.3372,
+   130.4783,
+   31.4096
+  ],
+  "approx": true
+ },
+ "new-jersey-usa": {
+  "key": "new-jersey-usa",
+  "label": "New Jersey",
+  "level": "province",
+  "lat": 40.0757,
+  "lng": -74.4042,
+  "bbox": [
+   -75.5604,
+   38.7911,
+   -73.8936,
+   41.3573
+  ],
+  "approx": false
+ },
+ "vancouver-canada": {
+  "key": "vancouver-canada",
+  "label": "Vancouver",
+  "level": "city",
+  "lat": 49.2609,
+  "lng": -123.114,
+  "bbox": [
+   -123.225,
+   49.1989,
+   -123.0232,
+   49.3162
+  ],
+  "approx": false
+ },
+ "san-diego-california-usa": {
+  "key": "san-diego-california-usa",
+  "label": "San Diego",
+  "level": "city",
+  "lat": 32.7157,
+  "lng": -117.1638,
+  "bbox": [
+   -117.3098,
+   32.5348,
+   -116.9058,
+   33.1142
+  ],
+  "approx": false
+ },
+ "kawanehon-shizuoka-japan": {
+  "key": "kawanehon-shizuoka-japan",
+  "label": "Kawanehon",
+  "level": "city",
+  "lat": 35.0469,
+  "lng": 138.0818,
+  "bbox": [
+   137.9984,
+   34.9723,
+   138.2398,
+   35.3472
+  ],
+  "approx": false
+ },
+ "kaizuka-osaka-japan": {
+  "key": "kaizuka-osaka-japan",
+  "label": "Kaizuka",
+  "level": "city",
+  "lat": 34.4375,
+  "lng": 135.3582,
+  "bbox": [
+   135.2829,
+   34.3398,
+   135.4343,
+   34.512
+  ],
+  "approx": false
+ },
+ "hardenberg-netherlands": {
+  "key": "hardenberg-netherlands",
+  "label": "Hardenberg",
+  "level": "city",
+  "lat": 52.5755,
+  "lng": 6.6188,
+  "bbox": [
+   6.5772,
+   52.544,
+   6.6583,
+   52.5933
+  ],
+  "approx": false
+ },
+ "minneapolis-minnesota-usa": {
+  "key": "minneapolis-minnesota-usa",
+  "label": "Minneapolis",
+  "level": "city",
+  "lat": 44.9773,
+  "lng": -93.2655,
+  "bbox": [
+   -93.329,
+   44.8907,
+   -93.1939,
+   45.0512
+  ],
+  "approx": false
+ },
+ "portland-oregon-usa": {
+  "key": "portland-oregon-usa",
+  "label": "Portland",
+  "level": "city",
+  "lat": 45.5202,
+  "lng": -122.6742,
+  "bbox": [
+   -122.8367,
+   45.4327,
+   -122.4725,
+   45.6529
+  ],
+  "approx": false
+ },
+ "gifu-prefecture-japan": {
+  "key": "gifu-prefecture-japan",
+  "label": "Gifu Prefecture",
+  "level": "province",
+  "lat": 35.7867,
+  "lng": 137.0461,
+  "bbox": [
+   136.2762,
+   35.1348,
+   137.6524,
+   36.4651
+  ],
+  "approx": false
+ },
+ "vernon-california-usa": {
+  "key": "vernon-california-usa",
+  "label": "Vernon",
+  "level": "city",
+  "lat": 34.0071,
+  "lng": -118.2253,
+  "bbox": [
+   -118.2396,
+   33.9832,
+   -118.1672,
+   34.016
+  ],
+  "approx": false
+ },
+ "south-korea": {
+  "key": "south-korea",
+  "label": "South Korea",
+  "level": "country",
+  "lat": 36.6384,
+  "lng": 127.6961,
+  "bbox": [
+   124.3727,
+   32.9105,
+   132.1236,
+   38.6177
+  ],
+  "approx": false
+ },
+ "tenryu-ward-hamamatsu-shizuoka-japan": {
+  "key": "tenryu-ward-hamamatsu-shizuoka-japan",
+  "label": "Tenryu Ward",
+  "level": "city",
+  "lat": 34.8724,
+  "lng": 137.8161,
+  "bbox": [
+   137.6998,
+   34.8401,
+   138.0587,
+   35.3017
+  ],
+  "approx": false
+ },
+ "broomfield-colorado-usa": {
+  "key": "broomfield-colorado-usa",
+  "label": "Broomfield",
+  "level": "city",
+  "lat": 39.9404,
+  "lng": -105.0521,
+  "bbox": [
+   -105.1657,
+   39.8892,
+   -104.9611,
+   40.0442
+  ],
+  "approx": false
+ },
+ "france": {
+  "key": "france",
+  "label": "France",
+  "level": "country",
+  "lat": 46.6034,
+  "lng": 1.8883,
+  "bbox": [
+   -178.1305,
+   -50.1567,
+   172.3057,
+   51.3051
+  ],
+  "approx": false
+ },
+ "miyazaki-prefecture-japan": {
+  "key": "miyazaki-prefecture-japan",
+  "label": "Miyazaki Prefecture",
+  "level": "province",
+  "lat": 32.0977,
+  "lng": 131.2945,
+  "bbox": [
+   130.7034,
+   31.2516,
+   132.2062,
+   32.839
+  ],
+  "approx": false
+ },
+ "sunnyvale-california-usa": {
+  "key": "sunnyvale-california-usa",
+  "label": "Sunnyvale",
+  "level": "city",
+  "lat": 37.3688,
+  "lng": -122.0363,
+  "bbox": [
+   -122.0652,
+   37.3302,
+   -121.9825,
+   37.4637
+  ],
+  "approx": false
+ },
+ "iga-mie-japan": {
+  "key": "iga-mie-japan",
+  "label": "Iga",
+  "level": "city",
+  "lat": 34.7498,
+  "lng": 136.1423,
+  "bbox": [
+   136.0199,
+   34.5575,
+   136.3423,
+   34.902
+  ],
+  "approx": false
+ },
+ "vancouver-british-columbia-canada": {
+  "key": "vancouver-british-columbia-canada",
+  "label": "Vancouver",
+  "level": "city",
+  "lat": 49.2609,
+  "lng": -123.114,
+  "bbox": [
+   -123.225,
+   49.1989,
+   -123.0232,
+   49.3162
+  ],
+  "approx": false
+ },
+ "los-angeles-california-usa": {
+  "key": "los-angeles-california-usa",
+  "label": "Los Angeles",
+  "level": "city",
+  "lat": 34.0537,
+  "lng": -118.2428,
+  "bbox": [
+   -118.6682,
+   33.6595,
+   -118.1553,
+   34.3373
+  ],
+  "approx": false
+ },
+ "miami-florida-usa": {
+  "key": "miami-florida-usa",
+  "label": "Miami",
+  "level": "city",
+  "lat": 25.7742,
+  "lng": -80.1936,
+  "bbox": [
+   -80.3198,
+   25.7091,
+   -80.1392,
+   25.8558
+  ],
+  "approx": false
+ },
+ "marbella-spain": {
+  "key": "marbella-spain",
+  "label": "Marbella",
+  "level": "city",
+  "lat": 36.5075,
+  "lng": -4.8047,
+  "bbox": [
+   -5.0147,
+   36.46,
+   -4.7306,
+   36.555
+  ],
+  "approx": false
+ },
+ "guizhou-china": {
+  "key": "guizhou-china",
+  "label": "Guizhou",
+  "level": "province",
+  "lat": 27.0,
+  "lng": 107.0,
+  "bbox": [
+   103.6,
+   24.6207,
+   109.594,
+   29.2244
+  ],
+  "approx": false
+ },
+ "tokyo-japan": {
+  "key": "tokyo-japan",
+  "label": "Tokyo",
+  "level": "province",
+  "lat": 35.6769,
+  "lng": 139.7639,
+  "bbox": [
+   135.8537,
+   20.2146,
+   154.2055,
+   35.8602
+  ],
+  "approx": false
+ },
+ "d-sseldorf-germany": {
+  "key": "d-sseldorf-germany",
+  "label": "Dusseldorf",
+  "level": "city",
+  "lat": 51.2254,
+  "lng": 6.7763,
+  "bbox": [
+   6.6888,
+   51.1244,
+   6.9399,
+   51.3524
+  ],
+  "approx": false
+ },
+ "prague-czech-republic": {
+  "key": "prague-czech-republic",
+  "label": "Prague",
+  "level": "city",
+  "lat": 50.0875,
+  "lng": 14.4213,
+  "bbox": [
+   14.2244,
+   49.9419,
+   14.7068,
+   50.1774
+  ],
+  "approx": false
+ },
+ "london-united-kingdom": {
+  "key": "london-united-kingdom",
+  "label": "Greater London",
+  "level": "city",
+  "lat": 51.5074,
+  "lng": -0.1278,
+  "bbox": [
+   -0.5104,
+   51.2868,
+   0.3339,
+   51.6881
+  ],
+  "approx": false
+ },
+ "germany": {
+  "key": "germany",
+  "label": "Germany",
+  "level": "country",
+  "lat": 51.1638,
+  "lng": 10.4478,
+  "bbox": [
+   5.8671,
+   47.2702,
+   15.0419,
+   55.0992
+  ],
+  "approx": false
+ },
+ "sweden": {
+  "key": "sweden",
+  "label": "Sweden",
+  "level": "country",
+  "lat": 59.675,
+  "lng": 14.5209,
+  "bbox": [
+   10.5935,
+   55.1395,
+   24.1777,
+   69.0458
+  ],
+  "approx": false
+ },
+ "riga-latvia": {
+  "key": "riga-latvia",
+  "label": "Riga",
+  "level": "city",
+  "lat": 56.9494,
+  "lng": 24.1052,
+  "bbox": [
+   23.9326,
+   56.8581,
+   24.324,
+   57.0861
+  ],
+  "approx": false
+ },
+ "shanghai-china": {
+  "key": "shanghai-china",
+  "label": "Shanghai",
+  "level": "province",
+  "lat": 31.2313,
+  "lng": 121.47,
+  "bbox": [
+   120.8509,
+   30.6694,
+   123.2257,
+   31.8714
+  ],
+  "approx": false
+ },
+ "sichuan-china": {
+  "key": "sichuan-china",
+  "label": "Sichuan",
+  "level": "province",
+  "lat": 30.5,
+  "lng": 102.5,
+  "bbox": [
+   97.3474,
+   26.0482,
+   108.5427,
+   34.3153
+  ],
+  "approx": false
+ },
+ "hunan-china": {
+  "key": "hunan-china",
+  "label": "Hunan",
+  "level": "province",
+  "lat": 27.6662,
+  "lng": 111.7487,
+  "bbox": [
+   108.7861,
+   24.6477,
+   114.2504,
+   30.1283
+  ],
+  "approx": false
+ },
+ "jiangsu-china": {
+  "key": "jiangsu-china",
+  "label": "Jiangsu",
+  "level": "province",
+  "lat": 33.0,
+  "lng": 120.0,
+  "bbox": [
+   116.3552,
+   30.7603,
+   122.3845,
+   35.1667
+  ],
+  "approx": false
+ },
+ "zhejiang-china": {
+  "key": "zhejiang-china",
+  "label": "Zhejiang",
+  "level": "province",
+  "lat": 29.0,
+  "lng": 120.0,
+  "bbox": [
+   118.0224,
+   27.045,
+   123.3881,
+   31.1824
+  ],
+  "approx": false
+ },
+ "kakegawa-shizuoka-japan": {
+  "key": "kakegawa-shizuoka-japan",
+  "label": "Kakegawa",
+  "level": "city",
+  "lat": 34.7688,
+  "lng": 137.9986,
+  "bbox": [
+   137.9373,
+   34.455,
+   138.1022,
+   34.9201
+  ],
+  "approx": false
+ },
+ "fushimi-kyoto-japan": {
+  "key": "fushimi-kyoto-japan",
+  "label": "Fushimi Ward",
+  "level": "city",
+  "lat": 34.9361,
+  "lng": 135.7613,
+  "bbox": [
+   135.7032,
+   34.8749,
+   135.8784,
+   34.9772
+  ],
+  "approx": false
+ },
+ "fujieda-shizuoka-japan": {
+  "key": "fujieda-shizuoka-japan",
+  "label": "Fujieda",
+  "level": "city",
+  "lat": 34.8674,
+  "lng": 138.2577,
+  "bbox": [
+   138.1517,
+   34.8158,
+   138.3275,
+   35.0157
+  ],
+  "approx": false
+ },
+ "shizuoka-japan": {
+  "key": "shizuoka-japan",
+  "label": "Shizuoka",
+  "level": "city",
+  "lat": 34.9752,
+  "lng": 138.3832,
+  "bbox": [
+   138.083,
+   34.802,
+   138.654,
+   35.6459
+  ],
+  "approx": false
+ },
+ "taiwan": {
+  "key": "taiwan",
+  "label": "Taiwan",
+  "level": "country",
+  "lat": 23.9739,
+  "lng": 120.982,
+  "bbox": [
+   114.2858,
+   10.3297,
+   122.3264,
+   26.4253
+  ],
+  "approx": false
+ },
+ "vietnam": {
+  "key": "vietnam",
+  "label": "Vietnam",
+  "level": "country",
+  "lat": 15.9267,
+  "lng": 107.9651,
+  "bbox": [
+   102.1439,
+   7.7176,
+   114.8573,
+   23.3927
+  ],
+  "approx": false
+ },
+ "aventura-florida-usa": {
+  "key": "aventura-florida-usa",
+  "label": "Aventura",
+  "level": "city",
+  "lat": 25.9565,
+  "lng": -80.1392,
+  "bbox": [
+   -80.1503,
+   25.9311,
+   -80.1233,
+   25.975
+  ],
+  "approx": false
+ },
+ "berlin-germany": {
+  "key": "berlin-germany",
+  "label": "Berlin",
+  "level": "city",
+  "lat": 52.5174,
+  "lng": 13.3951,
+  "bbox": [
+   13.0883,
+   52.3382,
+   13.7612,
+   52.6755
+  ],
+  "approx": false
+ },
+ "hue-vietnam": {
+  "key": "hue-vietnam",
+  "label": "Huế",
+  "level": "province",
+  "lat": 16.553,
+  "lng": 107.69,
+  "bbox": [
+   107.0346,
+   15.9949,
+   108.4806,
+   17.1109
+  ],
+  "approx": false
+ },
+ "ontario-canada": {
+  "key": "ontario-canada",
+  "label": "Ontario",
+  "level": "province",
+  "lat": 50.0007,
+  "lng": -86.001,
+  "bbox": [
+   -95.156,
+   41.6766,
+   -74.3201,
+   56.86
+  ],
+  "approx": false
+ },
+ "monterrey-mexico": {
+  "key": "monterrey-mexico",
+  "label": "Monterrey",
+  "level": "city",
+  "lat": 25.6802,
+  "lng": -100.3153,
+  "bbox": [
+   -100.3551,
+   25.644,
+   -100.2754,
+   25.7164
+  ],
+  "approx": true
+ },
+ "aylesbury-england-united-kingdom": {
+  "key": "aylesbury-england-united-kingdom",
+  "label": "Aylesbury",
+  "level": "city",
+  "lat": 51.8161,
+  "lng": -0.813,
+  "bbox": [
+   -0.8607,
+   51.7948,
+   -0.7727,
+   51.8326
+  ],
+  "approx": false
+ },
+ "san-juan-metro-manila-philippines": {
+  "key": "san-juan-metro-manila-philippines",
+  "label": "San Juan",
+  "level": "city",
+  "lat": 14.6044,
+  "lng": 121.0299,
+  "bbox": [
+   121.0195,
+   14.5907,
+   121.0592,
+   14.6139
+  ],
+  "approx": false
+ },
+ "sharjah-united-arab-emirates": {
+  "key": "sharjah-united-arab-emirates",
+  "label": "Sharjah Emirate",
+  "level": "province",
+  "lat": 24.9761,
+  "lng": 56.2536,
+  "bbox": [
+   53.9777,
+   24.7573,
+   56.6014,
+   25.699
+  ],
+  "approx": false
+ },
+ "mie-prefecture-japan": {
+  "key": "mie-prefecture-japan",
+  "label": "Mie Prefecture",
+  "level": "province",
+  "lat": 34.734,
+  "lng": 136.5154,
+  "bbox": [
+   135.8532,
+   33.6135,
+   137.3256,
+   35.2571
+  ],
+  "approx": false
+ },
+ "sydney-new-south-wales-australia": {
+  "key": "sydney-new-south-wales-australia",
+  "label": "Sydney",
+  "level": "city",
+  "lat": -33.8698,
+  "lng": 151.2083,
+  "bbox": [
+   150.2608,
+   -34.2597,
+   151.3432,
+   -33.3645
+  ],
+  "approx": false
+ },
+ "barcelona-spain": {
+  "key": "barcelona-spain",
+  "label": "Barcelona",
+  "level": "city",
+  "lat": 41.3826,
+  "lng": 2.1771,
+  "bbox": [
+   2.0525,
+   41.3171,
+   2.2284,
+   41.4679
+  ],
+  "approx": false
+ },
+ "perth-western-australia-australia": {
+  "key": "perth-western-australia-australia",
+  "label": "Perth",
+  "level": "city",
+  "lat": -31.9559,
+  "lng": 115.8606,
+  "bbox": [
+   115.8182,
+   -31.9921,
+   115.9029,
+   -31.9197
+  ],
+  "approx": true
+ },
+ "jingshan-yuhang-district-hangzhou-zhejiang-china": {
+  "key": "jingshan-yuhang-district-hangzhou-zhejiang-china",
+  "label": "Jingshan",
+  "level": "city",
+  "lat": 30.3775,
+  "lng": 119.8606,
+  "bbox": [
+   119.746,
+   30.2985,
+   119.9122,
+   30.4536
+  ],
+  "approx": false
+ },
+ "jingshan-hangzhou-china": {
+  "key": "jingshan-hangzhou-china",
+  "label": "Jingshan",
+  "level": "city",
+  "lat": 30.3775,
+  "lng": 119.8606,
+  "bbox": [
+   119.746,
+   30.2985,
+   119.9122,
+   30.4536
+  ],
+  "approx": false
+ },
+ "makinohara-shizuoka-japan": {
+  "key": "makinohara-shizuoka-japan",
+  "label": "Makinohara",
+  "level": "city",
+  "lat": 34.74,
+  "lng": 138.2247,
+  "bbox": [
+   138.1319,
+   34.6188,
+   138.3509,
+   34.8016
+  ],
+  "approx": false
+ },
+ "guangzhou-china": {
+  "key": "guangzhou-china",
+  "label": "Guangzhou City",
+  "level": "city",
+  "lat": 23.1288,
+  "lng": 113.259,
+  "bbox": [
+   112.9524,
+   22.5608,
+   114.0545,
+   23.9322
+  ],
+  "approx": false
+ },
+ "tongren-guizhou-china": {
+  "key": "tongren-guizhou-china",
+  "label": "Tongren",
+  "level": "province",
+  "lat": 27.9529,
+  "lng": 108.584,
+  "bbox": [
+   107.7496,
+   27.1258,
+   109.47,
+   29.0937
+  ],
+  "approx": false
+ },
+ "singapore": {
+  "key": "singapore",
+  "label": "Singapore",
+  "level": "country",
+  "lat": 1.3571,
+  "lng": 103.8195,
+  "bbox": [
+   103.5656,
+   1.1266,
+   104.5712,
+   1.5143
+  ],
+  "approx": false
+ },
+ "bayreuth-germany": {
+  "key": "bayreuth-germany",
+  "label": "Bayreuth",
+  "level": "city",
+  "lat": 49.9446,
+  "lng": 11.5744,
+  "bbox": [
+   11.4751,
+   49.8882,
+   11.6728,
+   49.9773
+  ],
+  "approx": false
+ },
+ "yokohama-japan": {
+  "key": "yokohama-japan",
+  "label": "Yokohama",
+  "level": "city",
+  "lat": 35.4503,
+  "lng": 139.6344,
+  "bbox": [
+   139.4648,
+   35.313,
+   139.7769,
+   35.5928
+  ],
+  "approx": false
+ },
+ "kumamoto-prefecture-japan": {
+  "key": "kumamoto-prefecture-japan",
+  "label": "Kumamoto Prefecture",
+  "level": "province",
+  "lat": 32.645,
+  "lng": 130.6341,
+  "bbox": [
+   129.3216,
+   32.0111,
+   131.3295,
+   33.1952
+  ],
+  "approx": false
+ },
+ "ujitawara-kyoto-japan": {
+  "key": "ujitawara-kyoto-japan",
+  "label": "Ujitawara",
+  "level": "city",
+  "lat": 34.8536,
+  "lng": 135.8882,
+  "bbox": [
+   135.8294,
+   34.8135,
+   135.947,
+   34.8937
+  ],
+  "approx": false
+ },
+ "xinyang-henan-china": {
+  "key": "xinyang-henan-china",
+  "label": "Xinyang",
+  "level": "province",
+  "lat": 32.075,
+  "lng": 114.8533,
+  "bbox": [
+   113.7035,
+   31.3865,
+   115.9386,
+   32.6637
+  ],
+  "approx": false
+ }
+}

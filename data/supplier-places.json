@@ -1,0 +1,947 @@
+{
+ "aiya": {
+  "base": null,
+  "sources": [
+   "japan"
+  ]
+ },
+ "aoi-matcha": {
+  "base": null,
+  "sources": [
+   "nishio-aichi-japan"
+  ]
+ },
+ "aprika-life": {
+  "base": null,
+  "sources": [
+   "japan"
+  ]
+ },
+ "blue-willow-tea": {
+  "base": null,
+  "sources": [
+   "japan"
+  ]
+ },
+ "breakaway-matcha": {
+  "base": null,
+  "sources": [
+   "kyoto-prefecture-japan"
+  ]
+ },
+ "ceremony-matcha": {
+  "base": "switzerland",
+  "sources": [
+   "uji-kyoto-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "chaism": {
+  "base": null,
+  "sources": [
+   "hangzhou-zhejiang-china"
+  ]
+ },
+ "chalait": {
+  "base": null,
+  "sources": [
+   "uji-kyoto-japan"
+  ]
+ },
+ "culinary-teas": {
+  "base": null,
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "cultivate-tea": {
+  "base": null,
+  "sources": [
+   "uji-kyoto-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "davids-tea": {
+  "base": null,
+  "sources": [
+   "japan"
+  ]
+ },
+ "dona": {
+  "base": "brooklyn-new-york-city-usa",
+  "sources": [
+   "kyoto-prefecture-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "encha": {
+  "base": null,
+  "sources": [
+   "uji-kyoto-japan"
+  ]
+ },
+ "funky-matcha": {
+  "base": null,
+  "sources": [
+   "uji-kyoto-japan"
+  ]
+ },
+ "golde": {
+  "base": null,
+  "sources": [
+   "uji-kyoto-japan"
+  ]
+ },
+ "harney-and-sons": {
+  "base": null,
+  "sources": [
+   "japan"
+  ]
+ },
+ "heapwell": {
+  "base": "united-kingdom",
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan"
+  ]
+ },
+ "ikkyu": {
+  "base": "fukuoka-japan",
+  "sources": [
+   "yame-fukuoka-japan"
+  ]
+ },
+ "ippodo": {
+  "base": "kyoto-japan",
+  "sources": [
+   "kyoto-prefecture-japan"
+  ]
+ },
+ "ito-en": {
+  "base": "irving-texas-usa",
+  "sources": [
+   "japan"
+  ]
+ },
+ "jade-leaf-matcha": {
+  "base": null,
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan"
+  ]
+ },
+ "jing-tea": {
+  "base": "united-kingdom",
+  "sources": [
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "kagoshima-tea": {
+  "base": null,
+  "sources": [
+   "kirishima-kagoshima-japan"
+  ]
+ },
+ "kenko-tea": {
+  "base": null,
+  "sources": [
+   "nishio-aichi-japan"
+  ]
+ },
+ "kettl": {
+  "base": null,
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan",
+   "nishio-aichi-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "kiyo-matcha": {
+  "base": "japan",
+  "sources": [
+   "uji-kyoto-japan",
+   "wazuka-kyoto-japan"
+  ]
+ },
+ "kyoto-yamasan": {
+  "base": "uji-kyoto-japan",
+  "sources": [
+   "uji-kyoto-japan",
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "maeda-en": {
+  "base": "irvine-california-usa",
+  "sources": [
+   "japan"
+  ]
+ },
+ "maison-koko": {
+  "base": "australia",
+  "sources": [
+   "uji-kyoto-japan",
+   "shizuoka-prefecture-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "mantra-matcha": {
+  "base": null,
+  "sources": [
+   "uji-kyoto-japan"
+  ]
+ },
+ "matcha-botanicals": {
+  "base": null,
+  "sources": [
+   "uji-kyoto-japan"
+  ]
+ },
+ "matcha-crew": {
+  "base": "finland",
+  "sources": [
+   "kagoshima-prefecture-japan"
+  ]
+ },
+ "matcha-konomi": {
+  "base": null,
+  "sources": [
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "matcha-maiden": {
+  "base": "victoria-australia",
+  "sources": [
+   "uji-kyoto-japan"
+  ]
+ },
+ "matcha-ninja": {
+  "base": null,
+  "sources": [
+   "japan"
+  ]
+ },
+ "matcha-nude": {
+  "base": "asheville-north-carolina-usa",
+  "sources": [
+   "japan"
+  ]
+ },
+ "matcha-outlet": {
+  "base": "arlington-heights-illinois-usa",
+  "sources": [
+   "japan",
+   "china"
+  ]
+ },
+ "matcha-sense": {
+  "base": null,
+  "sources": [
+   "yame-fukuoka-japan"
+  ]
+ },
+ "matcha-union": {
+  "base": "united-kingdom",
+  "sources": [
+   "uji-kyoto-japan",
+   "shizuoka-prefecture-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "matcha-yu-tea": {
+  "base": "melbourne-victoria-australia",
+  "sources": [
+   "kagoshima-prefecture-japan"
+  ]
+ },
+ "matcha-com": {
+  "base": null,
+  "sources": [
+   "japan"
+  ]
+ },
+ "matchabar": {
+  "base": null,
+  "sources": [
+   "kagoshima-prefecture-japan",
+   "nishio-aichi-japan"
+  ]
+ },
+ "matchaeologist": {
+  "base": null,
+  "sources": [
+   "japan"
+  ]
+ },
+ "matchaful": {
+  "base": "new-york-city-new-york-usa",
+  "sources": [
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "midori-spring": {
+  "base": "canada",
+  "sources": [
+   "uji-kyoto-japan",
+   "kyoto-prefecture-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "mizuba-tea-co": {
+  "base": null,
+  "sources": [
+   "uji-kyoto-japan",
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "moocha-matcha": {
+  "base": null,
+  "sources": [
+   "uji-kyoto-japan",
+   "aichi-prefecture-japan"
+  ]
+ },
+ "nami-matcha": {
+  "base": null,
+  "sources": [
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "naoki-matcha": {
+  "base": null,
+  "sources": [
+   "uji-kyoto-japan",
+   "nishio-aichi-japan",
+   "yame-fukuoka-japan",
+   "chiran-minamikyushu-kagoshima-japan"
+  ]
+ },
+ "navitas-organics": {
+  "base": null,
+  "sources": [
+   "japan"
+  ]
+ },
+ "obubu-tea-farms": {
+  "base": "wazuka-kyoto-japan",
+  "sources": [
+   "wazuka-kyoto-japan"
+  ]
+ },
+ "ocha-and-co": {
+  "base": null,
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "omgtea": {
+  "base": "united-kingdom",
+  "sources": [
+   "kagoshima-prefecture-japan"
+  ]
+ },
+ "ooika": {
+  "base": "new-jersey-usa",
+  "sources": [
+   "uji-kyoto-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "palais-des-thes": {
+  "base": null,
+  "sources": [
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "paragon-tea-room": {
+  "base": "vancouver-canada",
+  "sources": [
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "paru-tea": {
+  "base": "san-diego-california-usa",
+  "sources": [
+   "kyoto-prefecture-japan",
+   "kawanehon-shizuoka-japan"
+  ]
+ },
+ "premium-health-japan": {
+  "base": "kaizuka-osaka-japan",
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan",
+   "nishio-aichi-japan"
+  ]
+ },
+ "pure-matcha-partners": {
+  "base": "hardenberg-netherlands",
+  "sources": [
+   "japan",
+   "china"
+  ]
+ },
+ "rishi-tea": {
+  "base": null,
+  "sources": [
+   "yame-fukuoka-japan"
+  ]
+ },
+ "river-and-stone-tea": {
+  "base": "minneapolis-minnesota-usa",
+  "sources": [
+   "japan"
+  ]
+ },
+ "sencha-naturals": {
+  "base": null,
+  "sources": [
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "steven-smith-teamaker": {
+  "base": "portland-oregon-usa",
+  "sources": [
+   "gifu-prefecture-japan"
+  ]
+ },
+ "takaokaya": {
+  "base": "vernon-california-usa",
+  "sources": [
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "teadealers": {
+  "base": "new-york-city-new-york-usa",
+  "sources": [
+   "japan",
+   "china",
+   "south-korea"
+  ]
+ },
+ "tenzo-tea": {
+  "base": null,
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan",
+   "nishio-aichi-japan"
+  ]
+ },
+ "tezumi": {
+  "base": "new-york-city-new-york-usa",
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan",
+   "yame-fukuoka-japan",
+   "tenryu-ward-hamamatsu-shizuoka-japan"
+  ]
+ },
+ "the-tao-of-tea": {
+  "base": "portland-oregon-usa",
+  "sources": [
+   "japan",
+   "china"
+  ]
+ },
+ "the-tea-makers-of-london": {
+  "base": "united-kingdom",
+  "sources": []
+ },
+ "the-tea-spot": {
+  "base": "broomfield-colorado-usa",
+  "sources": []
+ },
+ "tsuki-matcha": {
+  "base": "france",
+  "sources": [
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan",
+   "miyazaki-prefecture-japan"
+  ]
+ },
+ "ujicha-matcha": {
+  "base": "sunnyvale-california-usa",
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "ujido": {
+  "base": null,
+  "sources": [
+   "uji-kyoto-japan"
+  ]
+ },
+ "und": {
+  "base": "japan",
+  "sources": [
+   "uji-kyoto-japan",
+   "yame-fukuoka-japan",
+   "iga-mie-japan"
+  ]
+ },
+ "wakokoro-tea": {
+  "base": "japan",
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan",
+   "nishio-aichi-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "whisk-matcha": {
+  "base": "vancouver-british-columbia-canada",
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan",
+   "nishio-aichi-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "yamamotoyama": {
+  "base": "los-angeles-california-usa",
+  "sources": []
+ },
+ "yoko-matcha": {
+  "base": "miami-florida-usa",
+  "sources": [
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "yunomi": {
+  "base": "japan",
+  "sources": [
+   "kyoto-prefecture-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "zenkyu": {
+  "base": "japan",
+  "sources": []
+ },
+ "european-matcha-supplier": {
+  "base": "marbella-spain",
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan",
+   "guizhou-china"
+  ]
+ },
+ "umu-japan": {
+  "base": "tokyo-japan",
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan",
+   "yame-fukuoka-japan",
+   "wazuka-kyoto-japan"
+  ]
+ },
+ "isshiki-matcha": {
+  "base": "new-york-city-new-york-usa",
+  "sources": [
+   "uji-kyoto-japan"
+  ]
+ },
+ "wakaba-matcha": {
+  "base": "d-sseldorf-germany",
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "kyosun": {
+  "base": "prague-czech-republic",
+  "sources": [
+   "japan"
+  ]
+ },
+ "issa-matcha": {
+  "base": "japan",
+  "sources": [
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "first-agri": {
+  "base": "japan",
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "element-matcha": {
+  "base": null,
+  "sources": [
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "matcha-and-beyond": {
+  "base": "london-united-kingdom",
+  "sources": [
+   "japan"
+  ]
+ },
+ "aiya-europe": {
+  "base": "germany",
+  "sources": [
+   "japan"
+  ]
+ },
+ "the-organic-labs": {
+  "base": "sweden",
+  "sources": [
+   "japan"
+  ]
+ },
+ "allreasons": {
+  "base": "riga-latvia",
+  "sources": [
+   "yame-fukuoka-japan",
+   "china"
+  ]
+ },
+ "sby-matcha": {
+  "base": "shanghai-china",
+  "sources": [
+   "guizhou-china",
+   "sichuan-china",
+   "hunan-china",
+   "jiangsu-china",
+   "zhejiang-china"
+  ]
+ },
+ "maruhori-seicha": {
+  "base": "kakegawa-shizuoka-japan",
+  "sources": [
+   "kakegawa-shizuoka-japan"
+  ]
+ },
+ "kaneshichi-hatakeyama-seicha": {
+  "base": "fushimi-kyoto-japan",
+  "sources": [
+   "uji-kyoto-japan"
+  ]
+ },
+ "kyoto-chanokura": {
+  "base": "kyoto-japan",
+  "sources": [
+   "uji-kyoto-japan"
+  ]
+ },
+ "meiyo-seicha": {
+  "base": "fujieda-shizuoka-japan",
+  "sources": [
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "otsuka-seicha": {
+  "base": "kakegawa-shizuoka-japan",
+  "sources": [
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "88-matcha": {
+  "base": "shizuoka-japan",
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "goodyoung": {
+  "base": "taiwan",
+  "sources": [
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan",
+   "taiwan",
+   "vietnam"
+  ]
+ },
+ "rikyu-matcha": {
+  "base": "tokyo-japan",
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan",
+   "nishio-aichi-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "tiger-shot": {
+  "base": "aventura-florida-usa",
+  "sources": []
+ },
+ "noritual-lab": {
+  "base": "berlin-germany",
+  "sources": [
+   "kyoto-prefecture-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "au-matcha": {
+  "base": "melbourne-victoria-australia",
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan",
+   "nishio-aichi-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "azencha": {
+  "base": "hue-vietnam",
+  "sources": [
+   "vietnam",
+   "japan"
+  ]
+ },
+ "genuine-tea": {
+  "base": "ontario-canada",
+  "sources": [
+   "uji-kyoto-japan"
+  ]
+ },
+ "kokoro-life": {
+  "base": "monterrey-mexico",
+  "sources": [
+   "uji-kyoto-japan",
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "matcha-wholesale-uk": {
+  "base": "aylesbury-england-united-kingdom",
+  "sources": [
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "nakai": {
+  "base": "kyoto-japan",
+  "sources": [
+   "kyoto-prefecture-japan",
+   "kirishima-kagoshima-japan"
+  ]
+ },
+ "rebel-bunny": {
+  "base": "new-york-city-new-york-usa",
+  "sources": [
+   "kyoto-prefecture-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "ritual-matcha-co": {
+  "base": "san-juan-metro-manila-philippines",
+  "sources": [
+   "japan"
+  ]
+ },
+ "salmatcha": {
+  "base": "sharjah-united-arab-emirates",
+  "sources": [
+   "kagoshima-prefecture-japan"
+  ]
+ },
+ "shiro-matcha": {
+  "base": "australia",
+  "sources": [
+   "shizuoka-prefecture-japan"
+  ]
+ },
+ "sokyo": {
+  "base": "japan",
+  "sources": [
+   "uji-kyoto-japan",
+   "nishio-aichi-japan",
+   "mie-prefecture-japan"
+  ]
+ },
+ "tangmist-matcha": {
+  "base": "china",
+  "sources": [
+   "china"
+  ]
+ },
+ "matcha-matcha-matsu": {
+  "base": "sydney-new-south-wales-australia",
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan",
+   "yame-fukuoka-japan",
+   "mie-prefecture-japan"
+  ]
+ },
+ "matchasome": {
+  "base": "berlin-germany",
+  "sources": [
+   "uji-kyoto-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "matchado": {
+  "base": "london-united-kingdom",
+  "sources": [
+   "kyoto-prefecture-japan",
+   "kagoshima-prefecture-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "the-matcha-tokyo": {
+  "base": "tokyo-japan",
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan"
+  ]
+ },
+ "the-matcha-lab-uk": {
+  "base": "london-united-kingdom",
+  "sources": [
+   "kagoshima-prefecture-japan"
+  ]
+ },
+ "the-matcha-house-europe": {
+  "base": "barcelona-spain",
+  "sources": [
+   "japan"
+  ]
+ },
+ "chotto-matcha": {
+  "base": "tokyo-japan",
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan",
+   "shizuoka-prefecture-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "infuse-tea-company": {
+  "base": "perth-western-australia-australia",
+  "sources": [
+   "kyoto-prefecture-japan"
+  ]
+ },
+ "zj-matcha": {
+  "base": "jingshan-yuhang-district-hangzhou-zhejiang-china",
+  "sources": [
+   "jingshan-hangzhou-china"
+  ]
+ },
+ "matcha-from-farm": {
+  "base": "makinohara-shizuoka-japan",
+  "sources": [
+   "makinohara-shizuoka-japan"
+  ]
+ },
+ "runming-tea": {
+  "base": "guangzhou-china",
+  "sources": [
+   "zhejiang-china"
+  ]
+ },
+ "sugimoto-tea": {
+  "base": "japan",
+  "sources": [
+   "japan"
+  ]
+ },
+ "newby-teas": {
+  "base": null,
+  "sources": [
+   "uji-kyoto-japan"
+  ]
+ },
+ "soar-organics": {
+  "base": null,
+  "sources": [
+   "japan"
+  ]
+ },
+ "gui-tea-group": {
+  "base": "tongren-guizhou-china",
+  "sources": [
+   "guizhou-china"
+  ]
+ },
+ "matcha-village": {
+  "base": "jingshan-hangzhou-china",
+  "sources": [
+   "jingshan-hangzhou-china"
+  ]
+ },
+ "tealife-singapore": {
+  "base": "singapore",
+  "sources": [
+   "japan"
+  ]
+ },
+ "perfectted": {
+  "base": "london-united-kingdom",
+  "sources": [
+   "japan"
+  ]
+ },
+ "karu": {
+  "base": null,
+  "sources": [
+   "nishio-aichi-japan"
+  ]
+ },
+ "matcha-magic": {
+  "base": "bayreuth-germany",
+  "sources": [
+   "japan"
+  ]
+ },
+ "matcha-hub": {
+  "base": "yokohama-japan",
+  "sources": [
+   "uji-kyoto-japan",
+   "kyoto-prefecture-japan",
+   "shizuoka-prefecture-japan",
+   "kagoshima-prefecture-japan",
+   "kumamoto-prefecture-japan",
+   "miyazaki-prefecture-japan",
+   "yame-fukuoka-japan"
+  ]
+ },
+ "yanoen": {
+  "base": "ujitawara-kyoto-japan",
+  "sources": [
+   "uji-kyoto-japan",
+   "kagoshima-prefecture-japan"
+  ]
+ },
+ "matcha-origin-co": {
+  "base": "china",
+  "sources": [
+   "hangzhou-zhejiang-china",
+   "xinyang-henan-china"
+  ]
+ }
+}
