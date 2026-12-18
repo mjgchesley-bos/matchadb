@@ -137,11 +137,7 @@ export function AutoFillWithClaude({ kind, id, current, productsLabel, onApply, 
   return (
     <section className="rounded-sm border-2 border-matcha bg-matcha-soft p-5" aria-labelledby={`af-h-${kind}`}>
       <h2 id={`af-h-${kind}`} className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Auto fill with Claude</h2>
-      <p className="mt-1 text-sm text-ink-muted">
-        Give us any of these and we&apos;ll fill in your page for you: your website, your {kind === "cafe" ? "menu, flyers or photos of your menu" : "catalogue, price list or brochure"} (PDF, picture, Word, Excel, CSV or text), and your social profiles.
-        You see every suggestion and choose what to keep; nothing goes on your page until you confirm and save. Files are read once and aren&apos;t stored.
-      </p>
-      <div className="mt-4 grid gap-3 sm:grid-cols-2">
+      <div className="mt-3 grid gap-3 sm:grid-cols-2">
         <label className="block text-sm text-ink-muted">Your website
           <input value={website} onChange={(e) => setWebsite(e.target.value)} placeholder="https://yourbusiness.com" className={`${input} mt-1 w-full`} />
           <span className="mt-1 block text-xs text-ink-faint">We read its home page and a few pages like About, Menu, Wholesale and Contact.</span>
