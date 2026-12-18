@@ -167,3 +167,21 @@ a, button, select, summary, label, input[type="checkbox"], input[type="radio"] {
 .marquee:hover .marquee-track, .marquee:focus-within .marquee-track { animation-play-state: paused; }
 @keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 @media (prefers-reduced-motion: reduce) { .marquee { overflow-x: auto; } .marquee-track { animation: none; } .marquee-set[aria-hidden] { display: none; } }
+
+/* ---- 2026-12-18 refinement (owner-approved): buttons are rounded rectangles, secondary actions are quiet, panels are white with one hairline.
+   Pills stay for search boxes, tags and chips (small padding). Icon buttons with a fixed height/width stay round. ---- */
+:is(a, button, label).rounded-full:is([class~="py-1.5"], [class~="py-2"], [class~="py-2.5"], [class~="py-3"], [class~="py-3.5"]) { border-radius: 6px; }
+div.rounded-full[class*="bottom-"], div.rounded-full.sticky { border-radius: 12px; }
+/* outline buttons: ink on white with a grey hairline instead of a green outline */
+:is(a, button).border.border-matcha.text-matcha:not([aria-pressed="true"]):not([aria-checked="true"]) { border-color: var(--color-line-strong); color: var(--color-ink); background-color: #fff; font-weight: 600; }
+:is(a, button).border.border-matcha.text-matcha:not([aria-pressed="true"]):not([aria-checked="true"]):hover { border-color: var(--color-ink); background-color: #fff; }
+/* panels */
+.border-2 { border-color: var(--color-line); }
+section.rounded-sm.bg-paper-raised, section.rounded-md.bg-paper-raised, div.rounded-sm.border.bg-paper-raised { background-color: #fff; }
+.shadow-md:not(.mapboxgl-popup-content) { box-shadow: 0 1px 2px rgba(14, 23, 18, 0.08); }
+/* panel header bars: white with a hairline, not a green slab */
+div.bg-matcha-soft:has(> h2) { background-color: #fff; border-bottom: 1px solid var(--color-line); }
+/* mono uppercase kickers on panel headings become plain sentence-case headings */
+h2.font-mono, h3.font-mono { font-family: var(--font-sans); text-transform: none; letter-spacing: -0.01em; font-size: 1.1rem; font-weight: 650; color: var(--color-ink); }
+/* form fields */
+input.rounded-sm:not([type="checkbox"]):not([type="radio"]), textarea.rounded-sm, select.rounded-sm { border-radius: 8px; background-color: #fff; }

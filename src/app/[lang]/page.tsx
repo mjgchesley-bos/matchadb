@@ -18,7 +18,7 @@ import { AboutMatchaDB } from "@/components/AboutMatchaDB";
 import { getCafeSlimIndex } from "@/lib/cafes";
 import { GUIDES } from "@/lib/guides";
 import { SUPPLIERS } from "@/lib/suppliers";
-import { HomeCardArt } from "@/components/HomeCardArt";
+import { HomeCardArt, HOME_CARD_CREDITS } from "@/components/HomeCardArt";
 import { BrandMarquee } from "@/components/BrandMarquee";
 import { SiteSearch } from "@/components/SiteSearch";
 import { HeroLoop } from "@/components/HeroLoop";
@@ -124,8 +124,8 @@ export default async function Home({
               {t("h2.lede", { cafes: n(cafeCount), countries: n(countryCount), products: n(productCount), brands: n(brandCount), suppliers: n(SUPPLIERS.length) })}
             </p>
             <p className="mt-7 flex flex-wrap gap-3">
-              <Link href="/matcha-map" className="rounded-full bg-matcha px-5 py-2.5 text-[0.95rem] font-semibold text-paper transition-colors hover:bg-forest">{t("h2.cta.near")}</Link>
-              <Link href="/browse" className="rounded-full border border-matcha px-5 py-2.5 text-[0.95rem] font-medium text-matcha transition-colors hover:bg-matcha-soft">{t("h2.cta.compare")}</Link>
+              <Link href="/matcha-map" className="rounded-md bg-matcha px-5 py-2.5 text-[0.95rem] font-semibold text-paper transition-colors hover:bg-forest">{t("h2.cta.near")}</Link>
+              <Link href="/browse" className="rounded-md border border-line-strong bg-white px-5 py-2.5 text-[0.95rem] font-semibold text-ink transition-colors hover:border-ink">{t("h2.cta.compare")}</Link>
             </p>
             <div className="mt-7 max-w-md"><SiteSearch variant="hero" /></div>
           </div>
@@ -141,16 +141,19 @@ export default async function Home({
               <div className="flex flex-1 flex-col p-6">
                 <h2 className="text-[1.35rem] font-semibold tracking-[-0.02em] text-ink">{d.title}</h2>
                 <p className="mt-2 mb-5 text-ink-muted">{d.text}</p>
-                <Link href={d.href} className="mt-auto w-fit rounded-full border border-matcha px-4 py-2 text-[0.95rem] font-medium text-matcha transition-colors hover:bg-matcha-soft">{d.cta}</Link>
+                <Link href={d.href} className="mt-auto w-fit text-[0.95rem] font-semibold text-ink underline-offset-4 hover:text-matcha hover:underline">{d.cta} &rarr;</Link>
               </div>
             </div>
           ))}
         </div>
-        <div className="mt-8 grid grid-cols-2 gap-6 rounded-xl bg-matcha px-7 py-7 text-paper sm:grid-cols-4 sm:px-9">
+        <p className="mt-2 text-xs text-ink-faint">
+          Photos: {HOME_CARD_CREDITS.map((c, i) => (<span key={c.label}>{i > 0 && " · "}{c.label} by <a href={c.href} rel="noopener noreferrer" className="underline underline-offset-2 hover:text-ink">{c.author}</a>, {c.license}</span>))}, via Wikimedia Commons.
+        </p>
+        <div className="mt-6 grid grid-cols-2 gap-6 rounded-[10px] border border-line bg-white px-7 py-7 text-ink sm:grid-cols-4 sm:px-9">
           {stats.map((s) => (
             <div key={s.label}>
-              <div className="text-[2.1rem] font-bold leading-tight tracking-[-0.03em] tabular-nums">{s.value}</div>
-              <div className="text-sm text-paper/85">{s.label}</div>
+              <div className="text-[2.1rem] font-bold leading-tight tracking-[-0.03em] tabular-nums text-forest">{s.value}</div>
+              <div className="text-sm text-ink-muted">{s.label}</div>
             </div>
           ))}
         </div>

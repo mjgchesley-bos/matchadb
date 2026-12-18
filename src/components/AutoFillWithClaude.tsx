@@ -168,7 +168,7 @@ export function AutoFillWithClaude({ kind, id, current, productsLabel, photoRoom
     return v.length > 400 ? `${v.slice(0, 400)}…` : v;
   };
   return (
-    <section className="rounded-sm border-2 border-matcha bg-matcha-soft p-5" aria-labelledby={`af-h-${kind}`}>
+    <section className="rounded-[10px] border border-line-strong bg-white p-5" aria-labelledby={`af-h-${kind}`}>
       <h2 id={`af-h-${kind}`} className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Auto fill with Claude</h2>
       <div className="mt-3 grid gap-3 sm:grid-cols-2">
         <label className="block text-sm text-ink-muted">Your website
