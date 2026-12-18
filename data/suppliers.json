@@ -12277,5 +12277,234 @@
         "Organic certification (certifier not named on its site)"
       ]
     }
+  },
+  {
+    "slug": "matcha-origin-co",
+    "name": "Matcha Origin Co",
+    "website": "https://matchaoriginco.com",
+    "url": "https://matchaoriginco.com/bulk-matcha/",
+    "brands": [],
+    "tags": [
+      "bulk",
+      "cafe",
+      "retail",
+      "private-label",
+      "ingredient"
+    ],
+    "how": [
+      "form",
+      "email"
+    ],
+    "summary": "A B2B sourcing and supply brand for Chinese-origin matcha, selling to cafés, bakeries, drink brands, food manufacturers, retailers and distributors. It says it is not the manufacturer: production is done by named partners in Hangzhou and Xinyang.",
+    "facts": [
+      "Says it is the sourcing and supply brand, not the manufacturing legal entity; products are made by selected partners",
+      "Partners it names: Organic Matcha Co., Ltd. in Hangzhou (organic operator and exporter) and MATCHA CO., LTD in Gushi County, Xinyang, Henan (manufacturer for selected products)",
+      "Six public profiles with a published USD price guide: culinary, café latte, premium latte, and classic, premium and reserve ceremonial",
+      "Bulk from 20 kg; reference prices for 1–19 kg; 50 g evaluation samples priced $6.90 to $29.90",
+      "Bulk packed in 12.5 kg or 20 kg cartons, or 25 kg fibre drums",
+      "Says its current matcha is made by composite ceramic ball milling across all profiles",
+      "Private label: bulk powder from 20 kg; partner filling commonly from 2,000 to 3,000 units; custom printed pouches generally from about 20,000 printed pieces",
+      "No fixed lead time is published; it is quoted once the packaging and shipping route are known",
+      "Organic certificate held by Organic Matcha Co., Ltd., covering matcha and green tea powder, shown as valid through 31 January 2027; it says this does not cover every product it sells",
+      "Certificates of analysis and test reports are matched to the product, batch or sample they cover; it says third-party reports are shared with qualified buyers, not published, and not every batch gets the same external tests",
+      "Export documents it can support: invoice and packing list, bill of lading, certificate of origin, phytosanitary or sanitary papers",
+      "Contact by the form on its site or by email; it asks for application, volume, target country, packaging and whether samples come first"
+    ],
+    "hq": "China (its pages name partners in Hangzhou, Zhejiang and Gushi County, Xinyang, Henan)",
+    "links": [
+      {
+        "label": "Request samples",
+        "url": "https://matchaoriginco.com/request-samples/"
+      },
+      {
+        "label": "Profiles and price guide",
+        "url": "https://matchaoriginco.com/matcha-profiles/"
+      },
+      {
+        "label": "Private label",
+        "url": "https://matchaoriginco.com/private-label/"
+      },
+      {
+        "label": "Contact",
+        "url": "https://matchaoriginco.com/contact/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Bulk matcha",
+        "url": "https://matchaoriginco.com/bulk-matcha/"
+      },
+      {
+        "label": "Profiles and price guide",
+        "url": "https://matchaoriginco.com/matcha-profiles/"
+      },
+      {
+        "label": "About",
+        "url": "https://matchaoriginco.com/about/"
+      },
+      {
+        "label": "FAQ",
+        "url": "https://matchaoriginco.com/faq/"
+      },
+      {
+        "label": "Production partners",
+        "url": "https://matchaoriginco.com/production-partners/"
+      },
+      {
+        "label": "Origin and production",
+        "url": "https://matchaoriginco.com/origin-production/"
+      },
+      {
+        "label": "Documentation",
+        "url": "https://matchaoriginco.com/available-documentation/"
+      },
+      {
+        "label": "Quality and testing",
+        "url": "https://matchaoriginco.com/quality-testing/"
+      },
+      {
+        "label": "Private label MOQ and lead time",
+        "url": "https://matchaoriginco.com/private-label/moq-lead-time/"
+      },
+      {
+        "label": "Request samples",
+        "url": "https://matchaoriginco.com/request-samples/"
+      },
+      {
+        "label": "Contact",
+        "url": "https://matchaoriginco.com/contact/"
+      }
+    ],
+    "verified": "2026-12-18",
+    "profile": {
+      "origins": [
+        "China (production partners in Hangzhou, Zhejiang and Xinyang, Henan)"
+      ],
+      "products": [
+        "Culinary matcha",
+        "Matcha for lattes (café and premium)",
+        "Ceremonial matcha (classic, premium, reserve)",
+        "Organic matcha (by certificate scope)",
+        "Private label"
+      ],
+      "organic": "Says organic supply goes through Organic Matcha Co., Ltd., whose certificate lists matcha and is shown valid through 31 January 2027; it is not a certificate for every product",
+      "minimumOrder": "Bulk from 20 kg; private label filling about 2,000–3,000 units; custom printed pouches about 20,000",
+      "samples": "50 g evaluation samples, priced $6.90 to $29.90 by profile",
+      "documentation": "Certificate of analysis and test reports matched to the product, batch or sample; third-party reports shared with qualified buyers; export documents on request",
+      "certifications": [
+        "Organic operator certificate held by its partner Organic Matcha Co., Ltd. (through 31 January 2027)"
+      ],
+      "customers": "Cafés, bakeries, drink brands, food manufacturers, retailers, distributors and importers",
+      "privateLabel": "Bulk powder, standard packaging with custom labels, filling and packing, and custom printed pouches",
+      "shipping": "Quoted by project; air, courier and sea routes; freight, duties and taxes confirmed separately",
+      "pricing": "Published USD price guide by profile for samples and 1–19 kg; orders from 20 kg quoted by volume, packaging and destination"
+    },
+    "catalog": [
+      {
+        "name": "Culinary matcha profile",
+        "grade": "Culinary",
+        "uses": [
+          "Baking",
+          "Desserts",
+          "Food manufacturing"
+        ],
+        "origin": "China",
+        "notes": "For baking, cakes, cookies, confectionery and food manufacturing, where finished colour and cost-in-use matter most.",
+        "price": "50 g sample $6.90; 1–4 kg From $39/kg; 5–9 kg From $37/kg; 10–19 kg From $35/kg",
+        "priceNote": "USD, as the site publishes it. Freight, duties and taxes are extra. Orders from 20 kg are quoted by project.",
+        "url": "https://matchaoriginco.com/matcha-profiles/",
+        "options": [
+          "50 g sample",
+          "Bulk from 20 kg: 12.5 kg or 20 kg carton, or 25 kg fibre drum"
+        ]
+      },
+      {
+        "name": "Café / latte matcha profile",
+        "grade": "Latte grade",
+        "uses": [
+          "Hot lattes",
+          "Iced lattes",
+          "High-volume menus"
+        ],
+        "origin": "China",
+        "notes": "Everyday café service for hot, iced and milk-based drinks.",
+        "price": "50 g sample $9.90; 1–4 kg $79/kg; 5–9 kg $75/kg; 10–19 kg $71/kg",
+        "priceNote": "USD, as the site publishes it. Freight, duties and taxes are extra. Orders from 20 kg are quoted by project.",
+        "url": "https://matchaoriginco.com/matcha-profiles/",
+        "options": [
+          "50 g sample",
+          "Bulk from 20 kg: 12.5 kg or 20 kg carton, or 25 kg fibre drum"
+        ]
+      },
+      {
+        "name": "Premium latte matcha profile",
+        "grade": "Latte grade",
+        "uses": [
+          "Signature lattes",
+          "Specialty drinks"
+        ],
+        "origin": "China",
+        "notes": "For signature lattes and premium café programmes.",
+        "price": "50 g sample $14.90; 1–4 kg $149/kg; 5–9 kg $142/kg; 10–19 kg $134/kg",
+        "priceNote": "USD, as the site publishes it. Freight, duties and taxes are extra. Orders from 20 kg are quoted by project.",
+        "url": "https://matchaoriginco.com/matcha-profiles/",
+        "options": [
+          "50 g sample",
+          "Bulk from 20 kg: 12.5 kg or 20 kg carton, or 25 kg fibre drum"
+        ]
+      },
+      {
+        "name": "Classic ceremonial profile",
+        "grade": "Ceremonial",
+        "uses": [
+          "Straight whisking",
+          "Tea bars"
+        ],
+        "origin": "China",
+        "notes": "For straight whisking and premium everyday tea service.",
+        "price": "50 g sample $19.90; 1–4 kg $199/kg; 5–9 kg $189/kg; 10–19 kg $179/kg",
+        "priceNote": "USD, as the site publishes it. Freight, duties and taxes are extra. Orders from 20 kg are quoted by project.",
+        "url": "https://matchaoriginco.com/ceremonial-matcha/",
+        "options": [
+          "50 g sample",
+          "Bulk from 20 kg: 12.5 kg or 20 kg carton, or 25 kg fibre drum"
+        ]
+      },
+      {
+        "name": "Premium ceremonial profile",
+        "grade": "Ceremonial",
+        "uses": [
+          "Tea service",
+          "Artisan tea bars",
+          "Private label"
+        ],
+        "origin": "China",
+        "notes": "For premium tea service and artisan tea bars.",
+        "price": "50 g sample $24.90; 1–4 kg $269/kg; 5–9 kg $256/kg; 10–19 kg $242/kg",
+        "priceNote": "USD, as the site publishes it. Freight, duties and taxes are extra. Orders from 20 kg are quoted by project.",
+        "url": "https://matchaoriginco.com/ceremonial-matcha/",
+        "options": [
+          "50 g sample",
+          "Bulk from 20 kg: 12.5 kg or 20 kg carton, or 25 kg fibre drum"
+        ]
+      },
+      {
+        "name": "Reserve ceremonial profile",
+        "grade": "Ceremonial",
+        "uses": [
+          "High-end whisking",
+          "Brand evaluation"
+        ],
+        "origin": "China",
+        "notes": "For high-end whisking and premium tea programmes.",
+        "price": "50 g sample $29.90; 1–4 kg $329/kg; 5–9 kg $313/kg; 10–19 kg $296/kg",
+        "priceNote": "USD, as the site publishes it. Freight, duties and taxes are extra. Orders from 20 kg are quoted by project.",
+        "url": "https://matchaoriginco.com/ceremonial-matcha/",
+        "options": [
+          "50 g sample",
+          "Bulk from 20 kg: 12.5 kg or 20 kg carton, or 25 kg fibre drum"
+        ]
+      }
+    ]
   }
 ]
