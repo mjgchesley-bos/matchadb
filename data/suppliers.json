@@ -10446,9 +10446,14 @@
       "Dispatch in 7–15 working days; samples within 7 days",
       "Grown, processed and milled in Jingshan, Hangzhou, China",
       "No public price list; quotes within one working day",
-      "Certificate of analysis with every batch"
+      "Certificate of analysis with every batch",
+      "Says it makes 5,000 tonnes a year, with its own tencha line (steaming and drying), stone mills and ball mills on one site",
+      "Trade terms EXW Hangzhou, or FOB Ningbo or Shanghai; payment by bank transfer (T/T)",
+      "Bulk packed in 1 kg foil bags, 10 or 20 kg per carton, or 20 kg bulk bags; shelf life 12 months unopened",
+      "To quote it needs the grade or use, the quantity, organic or conventional, and the destination country or port",
+      "Says each lot is checked against the pesticide limits of the destination market and is whisked and compared bowl by bowl"
     ],
-    "hq": "Jingshan, Hangzhou, China",
+    "hq": "Jingshan, Yuhang District, Hangzhou, Zhejiang, China",
     "links": [
       {
         "label": "Request samples",
@@ -10483,6 +10488,22 @@
       {
         "label": "FAQ",
         "url": "https://zjmatcha.com/faq/"
+      },
+      {
+        "label": "Factory",
+        "url": "https://zjmatcha.com/factory/"
+      },
+      {
+        "label": "Quality and certificates",
+        "url": "https://zjmatcha.com/quality/"
+      },
+      {
+        "label": "Quote",
+        "url": "https://zjmatcha.com/quote/"
+      },
+      {
+        "label": "Matcha stick packs",
+        "url": "https://zjmatcha.com/matcha-stick-packs/"
       }
     ],
     "verified": "2026-12-13",
@@ -10505,8 +10526,8 @@
       ],
       "customers": "Cafés and drink chains, own-label brands, food manufacturers, importers and distributors",
       "privateLabel": "30 g, 50 g and 100 g tins, stand-up pouches and 1–4 g stick packs",
-      "shipping": "Dispatch in 7–15 working days; transit time is extra",
-      "pricing": "No public price list; quoted by grade, quantity and whether organic"
+      "shipping": "Dispatch in 7 to 15 working days; trade terms EXW Hangzhou, or FOB Ningbo or Shanghai; payment by bank transfer; transit time is extra",
+      "pricing": "No public price list; quoted by grade, quantity and whether organic; payment by bank transfer (T/T)"
     },
     "catalog": [
       {
@@ -10517,7 +10538,7 @@
           "Latte",
           "Retail tins"
         ],
-        "notes": "Spring-harvest, shade-grown leaf for whisking and drinking straight, according to the site.",
+        "notes": "Spring-harvest, shade-grown leaf for whisking and drinking straight, according to the site. Colour and taste: vivid green, fresh and smooth, with a seaweed-like aroma and a thick fine foam.",
         "options": [
           "10 kg minimum per grade",
           "1 kg foil bags, 10 or 20 kg per carton"
@@ -10533,7 +10554,7 @@
           "Frappés",
           "Bubble tea"
         ],
-        "notes": "Described as chosen for colour and flavour in milk and plant drinks, hot or iced, priced for daily use.",
+        "notes": "Described as chosen for colour and flavour in milk and plant drinks, hot or iced, priced for daily use. Colour and taste: bright green, a fuller taste with a sweet finish that comes through milk.",
         "options": [
           "10 kg minimum per grade",
           "1 kg foil bags, 10 or 20 kg per carton"
@@ -10550,7 +10571,7 @@
           "Chocolate",
           "Drink mixes"
         ],
-        "notes": "Described as a stronger-tasting grade made to hold colour and flavour in baked and frozen products.",
+        "notes": "Described as a stronger-tasting grade made to hold colour and flavour in baked and frozen products. Colour and taste: green to yellow-green, the strongest tea taste, made to survive heat.",
         "options": [
           "10 kg minimum per grade",
           "1 kg foil bags, 10 or 20 kg per carton"
@@ -10584,7 +10605,7 @@
           "Desserts",
           "Ice cream"
         ],
-        "notes": "Roasted green tea milled to a fine powder, described as nutty and low in bitterness.",
+        "notes": "Roasted green tea milled to a fine powder, described as nutty and low in bitterness. Colour and taste: brown, roasted and mellow, low in bitterness.",
         "options": [
           "10 kg minimum per grade",
           "1 kg foil bags, 10 or 20 kg per carton"
@@ -10600,6 +10621,21 @@
           "1–4 g stick packs: from 2,500 sticks"
         ],
         "url": "https://zjmatcha.com/private-label-matcha/"
+      },
+      {
+        "name": "Matcha stick packs",
+        "origin": "Jingshan, Hangzhou, China",
+        "uses": [
+          "Single servings",
+          "Retail",
+          "Cafés"
+        ],
+        "notes": "Single servings of 1 to 4 g with your design on the stick and the box, from 2,500 sticks per design, according to the site.",
+        "options": [
+          "2,500 sticks minimum per design"
+        ],
+        "url": "https://zjmatcha.com/matcha-stick-packs/",
+        "grade": "Private label"
       }
     ]
   },
@@ -10630,7 +10666,15 @@
       "Says it sells single-origin, unblended matcha from J-GAP-certified farms and produces matcha every month",
       "Single-cultivar bulk matcha listed on the site, including Kirari and Saemidori, plus hōjicha",
       "Says it ships primarily from Japan, with fulfilment hubs in Malaysia and the UK; shipping listed as free",
-      "Wholesale prices are not on the wholesale page; contact them through the form or WhatsApp"
+      "Wholesale prices are not on the wholesale page; contact them through the form or WhatsApp",
+      "The shop sells 20 g samples (¥2,800 to ¥3,200), 500 g and 1 kg packs online, one pack of each size per tea; wholesale starts at 10 kg and is priced on WhatsApp or by form",
+      "Told MatchaDB by email: four cultivars (Kirari, Tsuyuhikari, Saemidori and Yabukita) and wholesale pricing of ¥16,000 to ¥30,000 per kg depending on grade and cultivar; the website shows Kirari, Saemidori and hōjicha",
+      "Told MatchaDB by email: the farm is in its fifth generation, grows on the Makinohara Plateau and processes the leaf in its own facility straight after harvest",
+      "Told MatchaDB by email: pesticide residue test reports are available on request for the lots it has tested",
+      "Online orders usually ship within 5 business days by Japan Post; import duties and taxes may apply",
+      "Run by a&o inc., with a Tokyo office in Setagaya-ku, a UK office in Richmond, London, and the farm in Makinohara; fulfilment also from Malaysia",
+      "Says it does not use the label \"ceremonial grade\", because in Japan it is not an official designation, and describes matcha by origin, cultivar, harvest and how it is processed and stored",
+      "Says the farm tends its own fields in Makinohara and works alongside fellow Shizuoka growers; it names a QOC master (Mr. Watanabe) and a tea ceremony teacher (Yuki Tsuji) on its About page"
     ],
     "hq": "Makinohara, Shizuoka, Japan",
     "links": [
@@ -10659,6 +10703,10 @@
       {
         "label": "Shipping policy",
         "url": "https://www.matchafromfarm.com/policies/shipping-policy"
+      },
+      {
+        "label": "Online shop and wholesale enquiry",
+        "url": "https://www.matchafromfarm.com/"
       }
     ],
     "verified": "2026-12-15",
@@ -10667,22 +10715,68 @@
         "Japan (Makinohara, Shizuoka)"
       ],
       "products": [
-        "Single-cultivar bulk matcha (Kirari, Saemidori)",
-        "Bulk hōjicha",
+        "Single-cultivar matcha (Kirari, Saemidori; Tsuyuhikari and Yabukita per the farm's email)",
+        "Hōjicha",
         "Private label and OEM matcha"
       ],
       "organic": "Says it works only with organic matcha; no certificate is shown on the pages read",
       "minimumOrder": "10 kg wholesale; 20 kg private label or OEM",
-      "samples": "Not described on the wholesale page; ask through the contact form",
-      "documentation": "Not described on the pages read",
+      "samples": "Paid 20 g samples in the online shop: ¥2,800 (Saemidori), ¥3,000 (hōjicha) and ¥3,200 (Kirari); buyers can sample before a bulk order",
+      "documentation": "Pesticide residue test reports on request for lots the farm has tested (told to MatchaDB by email); nothing shown on the website",
       "certifications": [
         "Says its farms are J-GAP certified (no certificate shown)"
       ],
       "customers": "Cafés, retailers and private-label partners",
       "privateLabel": "Private label and OEM from 20 kg, with flexible packaging and labelling, according to the site",
       "shipping": "Ships mainly from Japan; fulfilment hubs in Malaysia and the UK; shipping shown as free",
-      "pricing": "Not listed on the wholesale page; quoted on request"
-    }
+      "pricing": "Online shop prices are shown in yen (1 kg from ¥35,000 to ¥40,000); wholesale from 10 kg is quoted on WhatsApp or by form. The farm told MatchaDB wholesale runs ¥16,000 to ¥30,000 per kg by grade and cultivar"
+    },
+    "catalog": [
+      {
+        "name": "Kirari matcha",
+        "cultivar": "Kirari",
+        "origin": "Makinohara, Shizuoka, Japan",
+        "grade": "Single cultivar",
+        "notes": "Silky and gently sweet, with very little bitterness; the farm suggests drinking it straight. Online shop prices in yen, which can differ by destination.",
+        "price": "¥40,000 (1 kg) · ¥35,000 (500 g) · ¥3,200 (20 g sample)",
+        "options": [
+          "20 g sample",
+          "500 g",
+          "1 kg",
+          "10 kg and up: wholesale price on WhatsApp"
+        ],
+        "url": "https://www.matchafromfarm.com/"
+      },
+      {
+        "name": "Saemidori matcha",
+        "cultivar": "Saemidori",
+        "origin": "Makinohara, Shizuoka, Japan",
+        "grade": "Single cultivar",
+        "notes": "Balanced umami and a crisp finish; the farm calls it great for everyday lattes. Online shop prices in yen, which can differ by destination.",
+        "price": "¥35,000 (1 kg) · ¥25,000 (500 g) · ¥2,800 (20 g sample)",
+        "options": [
+          "20 g sample",
+          "500 g",
+          "1 kg",
+          "10 kg and up: wholesale price on WhatsApp"
+        ],
+        "url": "https://www.matchafromfarm.com/"
+      },
+      {
+        "name": "Hōjicha",
+        "origin": "Makinohara, Shizuoka, Japan",
+        "grade": "Roasted tea",
+        "notes": "Roasted tea with a toasty aroma, described as ideal for lattes and desserts. Online shop prices in yen, which can differ by destination.",
+        "price": "¥38,000 (1 kg) · ¥20,000 (500 g) · ¥3,000 (20 g sample)",
+        "options": [
+          "20 g sample",
+          "500 g",
+          "1 kg",
+          "10 kg and up: wholesale price on WhatsApp"
+        ],
+        "url": "https://www.matchafromfarm.com/"
+      }
+    ]
   },
   {
     "slug": "runming-tea",
@@ -11424,7 +11518,11 @@
       "70% payment confirms the order and 30% is paid before shipping, by card (Stripe) or bank transfer",
       "Large orders ship FOB or FCA Japan; small courier orders are delivered on DAP terms",
       "Buyers handle import permits, duties and taxes unless the quote says otherwise",
-      "Damaged or wrong goods must be reported within 7 days; food is not returnable"
+      "Damaged or wrong goods must be reported within 7 days; food is not returnable",
+      "Producers named on the site: Kanematsu Seicha (Shizuoka, since 1906), which keeps its matcha at -30 °C, and Ohashi Seicha (Kagoshima, including Chiran), which makes the latte mixes",
+      "Suian cans are first-harvest matcha from Uji, Shizuoka and Kagoshima; the flavoured cans use ceremonial Uji matcha with no added sugar",
+      "OEM enquiries are answered by email within 7 business days; Matcha Hub says it checks with its producers what can be made",
+      "Sold and exported by LEO DESIGN JAPAN LLC; the site is for businesses only and accepts enquiries from any country"
     ],
     "hq": "Yokohama, Japan",
     "links": [
@@ -11493,7 +11591,7 @@
       ],
       "organic": "Several bulk grades are listed as organic; ask for the certificate",
       "minimumOrder": "Bulk from 10 kg; finished products from 1 carton of 50 cans; latte mixes from 2 cases of 30; private label from 30 kg",
-      "samples": "Paid: 20 g or 100 g of bulk grades; ask about finished products",
+      "samples": "Paid: 20 g or 100 g of bulk grades; ask about finished products. Quotes are valid for 30 days and sent in US dollars",
       "documentation": "Export documents as set out in the quote; certificates and specifications on request; Eurofins EU test reports on some grades",
       "certifications": [
         "FDA, Halal, ISO, Organic and FSSC 22000 are marked per product, as provided by each producer"

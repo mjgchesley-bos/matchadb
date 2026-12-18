@@ -127777,6 +127777,22 @@
       [
         "Menu note",
         "The café says prices can change at the trailer; check the counter or Instagram for today's availability"
+      ],
+      [
+        "Days",
+        "Open Wednesday to Sunday, 8 AM to 2 PM; closed Monday and Tuesday"
+      ],
+      [
+        "Strawberry Matcha",
+        "Built in layers: house strawberry purée at the bottom of the cup, then your milk, then the matcha. The café says the purée is a little thick and not very sweet"
+      ],
+      [
+        "Banana Cream Top Matcha",
+        "The café suggests sipping through the cream top without a straw and without stirring, so the banana layer comes first and the matcha after"
+      ],
+      [
+        "Style",
+        "An independent coffee and matcha shop in a vintage Airstream on Rose Avenue"
       ]
     ],
     "links": [
@@ -127791,6 +127807,18 @@
       {
         "label": "Instagram",
         "url": "https://instagram.com/saintmaxime.la"
+      },
+      {
+        "label": "Matcha in Venice Beach",
+        "url": "https://saintmaxime.la/matcha-venice-beach/"
+      },
+      {
+        "label": "Strawberry Matcha",
+        "url": "https://saintmaxime.la/strawberry-matcha-venice/"
+      },
+      {
+        "label": "Banana Cream Top Matcha",
+        "url": "https://saintmaxime.la/banana-creamtop-matcha/"
       }
     ],
     "sources": [
@@ -127841,6 +127869,26 @@
       [
         "Phone",
         "+34 641 38 72 68"
+      ],
+      [
+        "Takeaway",
+        "Everything is made to take away. Any drink can come in a can for €0.50 more or in a biscuit cup for €2.50 more"
+      ],
+      [
+        "Prices",
+        "Shown with VAT included"
+      ],
+      [
+        "Açaí",
+        "Organic Amazon açaí, with no preservatives or colourings; the purple is the fruit itself"
+      ],
+      [
+        "Also on the menu",
+        "Açaí bowls in four sizes, açaí in a can, waffles, cookies, ube and chai lattes, infusions and hot chocolate"
+      ],
+      [
+        "Local name",
+        "Gijón is written Xixón on the café's own site"
       ]
     ],
     "links": [
@@ -127855,6 +127903,10 @@
       {
         "label": "Instagram",
         "url": "https://www.instagram.com/morau.xixon"
+      },
+      {
+        "label": "Google Maps",
+        "url": "https://www.google.com/maps?cid=12596358266766784271"
       }
     ],
     "sources": [
@@ -128805,23 +128857,23 @@
     ]
   },
   "45bb4d5ce0": {
-    "about": "CHACHA is a modern Japanese tea house in Pererenan, Bali, serving sencha, hojicha and matcha that the owner selects from across Japan, with wagashi and light Japanese food. The Japanese owner, an architect, designed the house, which has tatami and traditional tea utensils. It opened in November 2026.",
-    "matcha": "The house describes its matcha as carefully selected organic matcha, with the finest ceremonial grade served to dine-in guests. Matcha comes with a wagashi set, in a tasting flight and as a latte (oat milk on request). In the reservation-only Matcha Discovery Experience, guests grind matcha on a stone mill, whisk it and taste three ceremonial-grade matchas.",
+    "about": "CHACHA is a modern Japanese tea house in Pererenan, Bali, run by its Japanese owner, Hiroyuki Miura, an architect who designed the house himself. It serves sencha, hojicha and matcha that the owner selects from across Japan, with wagashi, light Japanese food and nitrogen-infused Nitro Tea. The house has tatami, low Japanese tables and traditional tea utensils such as tea kettles and stone mills. It opened in November 2026.",
+    "matcha": "The house serves a ceremonial-grade matcha it calls RIKYU, and says its matcha is carefully selected, organic and built on rare first-harvest leaves. Dine-in matcha comes as a set with a wagashi of your choice. There is also a Japanese tea flight, a takeaway matcha latte (oat milk on request) and, by reservation only, the Matcha Discovery Experience: grind matcha on a stone mill, whisk it with water from a Japanese tea kettle and taste three ceremonial-grade matchas.",
     "menu": [
       {
-        "name": "Matcha with wagashi set",
-        "price": "",
-        "note": "Dine-in."
+        "name": "RIKYU: ceremonial matcha with wagashi",
+        "price": "Rp180,000",
+        "note": "Dine-in set menu, hot or iced, with a Japanese wagashi of your choice."
       },
       {
-        "name": "Matcha latte",
-        "price": "",
-        "note": "Takeaway. Oat milk on request."
+        "name": "Japanese Tea Ensemble: Green to Gold",
+        "price": "Rp200,000",
+        "note": "Hot only. Three-tea tasting of signature matcha, premium sencha and craft hojicha, with wasanbon (traditional Japanese sugar)."
       },
       {
-        "name": "Japanese tea tasting flight",
-        "price": "",
-        "note": "Sencha, hojicha and matcha."
+        "name": "Matcha latte (takeaway)",
+        "price": "Rp75,000 to Rp85,000",
+        "note": "Hot or iced; oat milk +Rp10,000. The takeaway and delivery menu PDF shows two prices (Rp75,000 and Rp85,000) for this drink."
       },
       {
         "name": "Matcha Discovery Experience",
@@ -128835,7 +128887,7 @@
       }
     ],
     "hours": [
-      "8 AM to 5 PM"
+      "Daily, 8 AM to 5 PM"
     ],
     "hoursFrom": "website",
     "facts": [
@@ -128861,7 +128913,35 @@
       ],
       [
         "Delivery",
-        "Order on GoFood"
+        "GoFood and GrabFood; cold brew in 1 L bottles"
+      ],
+      [
+        "Japanese Tea Feast",
+        "Rp800,000 per person, by reservation: Nitro Tea, a tasting of three Japanese teas with three kinds of mochi, gyokuro, edible tea leaves and ochazuke, plus two mini bottles of cold tea to take home"
+      ],
+      [
+        "Teas",
+        "YOKOZUNA award-winning premium sencha, Rp150,000; TAKUMI naturally farmed hojicha, Rp130,000; a monthly special tea (December: gyokuro from Yame, Fukuoka)"
+      ],
+      [
+        "Nitro Tea",
+        "The tea house says it serves Bali's first nitro tea; iced teas and lattes come in wine glasses"
+      ],
+      [
+        "Food",
+        "Wagashi (Rain Drop, New Wave, Rice Terrace, Warabi Mochi, Hopscotch, Kinako Mochi), ochazuke with konjac rice and isobeyaki"
+      ],
+      [
+        "Prices",
+        "Dine-in prices add 10% tax and 7% service; takeaway adds 10% tax"
+      ],
+      [
+        "Guests",
+        "The press release says guests came from more than 40 countries in the first month; the website says 45 nationalities and a 5.0 Google rating"
+      ],
+      [
+        "Contact",
+        "WhatsApp +62 811 2528 0888 or info@chacha-bali.com"
       ]
     ],
     "links": [
@@ -128880,6 +128960,22 @@
       {
         "label": "WhatsApp",
         "url": "https://wa.me/6281125280888"
+      },
+      {
+        "label": "Menu",
+        "url": "https://chacha-bali.com/menu/en"
+      },
+      {
+        "label": "Takeaway and delivery menu (PDF)",
+        "url": "https://chacha-bali.com/menu.pdf"
+      },
+      {
+        "label": "Matcha page",
+        "url": "https://chacha-bali.com/matcha"
+      },
+      {
+        "label": "Google Maps",
+        "url": "https://maps.app.goo.gl/42A1myzckFtSpY329"
       }
     ],
     "sources": [
@@ -128889,6 +128985,10 @@
       },
       {
         "label": "CHACHA: premium experiences",
+        "url": "https://chacha-bali.com/premium"
+      },
+      {
+        "label": "CHACHA press release (sent by the owner)",
         "url": "https://chacha-bali.com/premium"
       }
     ]
@@ -129164,7 +129264,7 @@
       ],
       [
         "Catering",
-        "Breakfast, brunch and lunch for meetings and events"
+        "Corporate breakfasts, private celebrations and daytime gatherings; most orders start at 10 guests; 5 or more business days' notice"
       ],
       [
         "Private events",
@@ -129184,11 +129284,23 @@
       ],
       [
         "Kids",
-        "Children's options and high chairs on request"
+        "Kid-friendly menu options and high chairs on request"
       ],
       [
         "Plant-based and gluten-free",
         "Vegan and gluten-free options; ask your server"
+      ],
+      [
+        "Style",
+        "A boutique café and cuisine described as a Modern European daytime house; a sit-down café, with takeaway for every drink"
+      ],
+      [
+        "Coffee",
+        "Single-origin specialty beans, rotated through the seasons"
+      ],
+      [
+        "Diets",
+        "Vegan and gluten-free options across breakfast, brunch and lunch; ask your server"
       ]
     ],
     "links": [
@@ -129215,6 +129327,18 @@
       {
         "label": "Facebook",
         "url": "https://www.facebook.com/LaVieBelleMiami/"
+      },
+      {
+        "label": "Directions on Google Maps",
+        "url": "https://maps.google.com/maps?cid=5345501269169954927"
+      },
+      {
+        "label": "Order on Uber Eats",
+        "url": "https://www.ubereats.com/store-browse-uuid/ae5cd722-04b5-4b83-b312-189b6a0c3c6b?diningMode=DELIVERY"
+      },
+      {
+        "label": "Spanish matcha page",
+        "url": "https://laviebellemiami.com/es/matcha-en-miami-beach/"
       }
     ],
     "sources": [
