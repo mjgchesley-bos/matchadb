@@ -27,14 +27,21 @@ function useCafePhotos(ids: string[]): string[] | null {
 
 type Place = { ids: string[]; name: string; lat: number; lng: number };
 
-// The picture at the top of a café page: members' photos. With no photos there is no hero; the small map beside the page does that job.
-export function CafeHero({ ids, name }: Place) {
+// The picture at the top of a café page: members' photos, or, until there are any, a full-width map of the street.
+export function CafeHero({ ids, name, lat, lng }: Place) {
   const paths = useCafePhotos(ids);
-  if (!paths?.length) return null;
+  if (paths === null) return <div className="h-64 w-full bg-matcha-soft sm:h-[26rem]" />;
+  if (!paths.length) {
+    return (
+      <div className="relative">
+        <MiniMap lat={lat} lng={lng} label={`Map of ${name}`} hero />
+      </div>
+    );
+  }
   const shots = paths.map((p) => ({ src: commentPhotoUrl(p), alt: `Member photo of ${name}` }));
   const n = Math.min(paths.length, 5);
   return (
-    <div className={`mb-8 grid gap-2 ${n >= 5 ? "sm:grid-cols-4 sm:grid-rows-2" : n >= 3 ? "sm:grid-cols-3" : n === 2 ? "sm:grid-cols-2" : ""}`}>
+    <div className={`grid gap-2 ${n >= 5 ? "sm:grid-cols-4 sm:grid-rows-2" : n >= 3 ? "sm:grid-cols-3" : n === 2 ? "sm:grid-cols-2" : ""}`}>
       {paths.slice(0, n).map((p, i) => (
         <div key={p} className={`${i === 0 && n >= 5 ? "sm:col-span-2 sm:row-span-2" : ""} ${i > 0 ? "hidden sm:block" : ""}`}>
           <Photo photos={shots} index={i} className="block w-full" imgClass={`w-full object-cover ${i === 0 && n >= 5 ? "h-64 sm:h-[26rem]" : n >= 5 ? "h-[12.75rem]" : n === 1 ? "h-64 sm:h-[26rem]" : "h-64 sm:h-80"}`} />
@@ -44,7 +51,8 @@ export function CafeHero({ ids, name }: Place) {
   );
 }
 
-// The small map beside the page (the name and facts now come first; the map is a card, not the page's opening).
-export function CafeSideMap({ name, lat, lng }: Place) {
-  return <MiniMap lat={lat} lng={lng} label={`Map of ${name}`} />;
+// The small map beside the page is only needed when photos took the top; otherwise the map is already up there.
+export function CafeSideMap({ ids, name, lat, lng }: Place) {
+  const paths = useCafePhotos(ids);
+  return paths?.length ? <MiniMap lat={lat} lng={lng} label={`Map of ${name}`} /> : null;
 }
