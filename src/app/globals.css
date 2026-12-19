@@ -49,7 +49,7 @@
   --color-gold: var(--color-gold);
   --color-gold-soft: var(--color-gold-soft);
 
-  --font-display: var(--font-inter);
+  --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
   --font-sans: var(--font-inter);
   --font-mono: var(--font-inter);
 }

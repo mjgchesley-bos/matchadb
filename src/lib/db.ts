@@ -852,6 +852,18 @@ export async function getRelatedProducts(
   return rowsToObjects<ProductRow>(res);
 }
 
+export type BrandIndexRow = { name: string; products: number };
+// Every brand with at least one listed product, best-known first (the same editorial order as /browse), then A to Z.
+export async function getBrandIndex(): Promise<BrandIndexRow[]> {
+  const db = await getDb();
+  const rows = rowsToObjects<{ name: string; n: number }>(
+    db.exec("SELECT b.name AS name, COUNT(p.id) AS n FROM brands b JOIN products p ON p.brand_id = b.id WHERE p.not_found = 0 GROUP BY b.id")
+  );
+  return rows
+    .map((r) => ({ name: r.name, products: r.n }))
+    .sort((a, b) => getBrandRecognitionScore(b.name) - getBrandRecognitionScore(a.name) || a.name.localeCompare(b.name));
+}
+
 export async function getSitemapEntries() {
   const db = await getDb();
   const products = rowsToObjects<{ id: number }>(

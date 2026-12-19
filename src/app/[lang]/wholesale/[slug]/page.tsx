@@ -190,6 +190,28 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
           ))}
         </div>
         <p className="mt-5 max-w-3xl text-lg text-ink-muted leading-relaxed">{s.summary}</p>
+        {(() => {
+          // At-a-glance facts, straight from the supplier's own site; anything the site does not state is left out, never guessed.
+          const stated = (v?: string) => (v && !/^\s*not stated/i.test(v) ? v : null);
+          const facts: [string, string | null][] = [
+            [t("ws.slug.r.min"), stated(p?.minimumOrder)],
+            [t("ws.slug.r.ship"), stated(p?.shipping)],
+            [t("ws.slug.r.samples"), stated(p?.samples)],
+            [t("ws.slug.r.src"), p?.origins?.length ? p.origins.join(" and ") : null],
+          ];
+          const shown = facts.filter((f): f is [string, string] => !!f[1]);
+          if (shown.length === 0) return null;
+          return (
+            <dl className="mt-6 grid grid-cols-[repeat(auto-fit,minmax(12rem,1fr))] gap-px overflow-hidden rounded-md border border-line bg-line">
+              {shown.map(([k, v]) => (
+                <div key={k} className="bg-white px-4 py-3">
+                  <dt className="text-xs font-semibold uppercase tracking-[0.08em] text-ink-muted">{k}</dt>
+                  <dd className="mt-1 text-sm leading-snug text-ink">{v}</dd>
+                </div>
+              ))}
+            </dl>
+          );
+        })()}
       </header>
 
       {/* The cards below the header, in the owner's order. */}

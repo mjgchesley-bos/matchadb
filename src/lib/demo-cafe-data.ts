@@ -32,7 +32,7 @@ export const DEMO_CAFE_REC: Cafe = {
 export const DEMO_PAGE: OwnerPage = {
   cafe_id: DEMO_CAFE_ID,
   tagline: "Ceremonial matcha, whisked to order",
-  accent: "pink",
+  accent: "green",
   bio: "We are a tiny, made-up matcha bar that exists only to show café owners what their page can do. Everything on this screen is editable and nothing is saved anywhere.",
   matcha_info: "Ceremonial grade from Uji, Kyoto, stone-ground and whisked to order",
   announcement: "Demo special: iced strawberry matcha, two for one on Fridays.",

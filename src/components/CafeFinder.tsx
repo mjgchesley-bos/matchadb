@@ -14,6 +14,8 @@ import { INTL_LANG, localePath, type Locale } from "@/i18n/config";
 import { rich } from "@/i18n/rich";
 import { SuggestCafe } from "@/components/SuggestCafe";
 import { rememberLocation } from "@/lib/approx-location";
+import { supabase } from "@/lib/supabase";
+import { commentPhotoUrl } from "@/components/Comments";
 
 // Find cafés near you whose own website lists matcha, in the US, Canada, Europe, Japan, South Korea and Australia.
 // Search by ZIP, postcode or city, or use your device's location. Your position is only used in your
@@ -209,6 +211,22 @@ export function CafeFinder({ contactEmail, initialRegion = "us", explicitRegion 
     const within = radius > 0 ? matching.filter((x) => (x.dist ?? 0) <= radius) : matching;
     return { listed: within, nearest: matching[0] ?? null, total: matching.length };
   }, [all, nameFilter, origin, radius, unit, moved, myLoc, regionKey]);
+
+  // One small member photo per listed café, when members have shared one (no third-party pictures are ever used).
+  const [rowPhotos, setRowPhotos] = useState<Record<string, string>>({});
+  const photoIds = useMemo(() => listed.slice(0, LIST_CAP).map((x) => x.cafe.id).join(","), [listed]);
+  useEffect(() => {
+    if (!photoIds) return;
+    let live = true;
+    supabase().from("approved_comments").select("target_key, photos").eq("target_type", "cafe").in("target_key", photoIds.split(",")).order("created_at", { ascending: false }).limit(120)
+      .then(({ data }) => {
+        if (!live) return;
+        const m: Record<string, string> = {};
+        for (const r of (data as { target_key: string; photos: string[] | null }[] | null) ?? []) if (r.photos?.length && !m[r.target_key]) m[r.target_key] = r.photos[0];
+        setRowPhotos((prev) => ({ ...prev, ...m }));
+      });
+    return () => { live = false; };
+  }, [photoIds]);
 
   // Every café in the region is a pin, wherever the visitor scrolls (the map clusters them); only the list follows search/radius/view.
   const pins = useMemo(() => (all ?? []).filter((c) => !nameFilter || nameFilter.ids.has(c.id)), [all, nameFilter]);
@@ -793,8 +811,13 @@ export function CafeFinder({ contactEmail, initialRegion = "us", explicitRegion 
                   if (el) cardRefs.current.set(c.id, el);
                   else cardRefs.current.delete(c.id);
                 }}
-                className={`rounded-sm border bg-paper-raised p-4 transition-colors ${selectedId === c.id ? "border-matcha bg-matcha-soft" : "border-line"}`}
+                className={`rounded-md border bg-white p-4 transition-colors ${rowPhotos[c.id] ? "flex gap-4" : ""} ${selectedId === c.id ? "border-matcha bg-matcha-soft" : "border-line"}`}
               >
+                {rowPhotos[c.id] && (
+                  // eslint-disable-next-line @next/next/no-img-element -- member photo from storage
+                  <img src={commentPhotoUrl(rowPhotos[c.id])} alt="" loading="lazy" className="h-24 w-24 shrink-0 self-start rounded-md object-cover" />
+                )}
+                <div className="min-w-0 flex-1">
                 <span className="flex items-baseline justify-between gap-3">
                   <Link href={hrefOf(c)} className="font-display text-lg font-semibold text-ink hover:text-matcha hover:underline">{c.name}</Link>
                   {dist != null && (
@@ -817,6 +840,7 @@ export function CafeFinder({ contactEmail, initialRegion = "us", explicitRegion 
                     {t("c.cf.directions")}
                   </a>
                 </p>
+                </div>
               </li>
             ))}
           </ul>

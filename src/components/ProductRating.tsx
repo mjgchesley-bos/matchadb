@@ -137,8 +137,13 @@ export function ProductRating({ productId, cafeId, productName, className }: { p
       <div className="flex items-center gap-3 flex-wrap">
         {stats.average != null && stats.count >= 1 ? (
           <>
-            <span className="font-display text-2xl font-semibold text-ink tabular-nums">{stats.average.toFixed(1)}</span>
-            <Stars value={stats.average} size={20} />
+            <span className="font-display text-4xl font-semibold leading-none text-ink tabular-nums">{stats.average.toFixed(1)}</span>
+            <span className="flex flex-col gap-0.5">
+              <span className="text-sm font-semibold text-forest">
+                {t(stats.average >= 4.5 ? "c.rt.lbl.exc" : stats.average >= 4 ? "c.rt.lbl.vg" : stats.average >= 3.5 ? "c.rt.lbl.good" : stats.average >= 3 ? "c.rt.lbl.mixed" : "c.rt.lbl.poor")}
+              </span>
+              <Stars value={stats.average} size={18} />
+            </span>
             <span className="text-sm text-ink-muted">
               {t(stats.count === 1 ? "c.rt.count.one" : "c.rt.count.other", { count: stats.count.toLocaleString(INTL_LANG[lang]) })}
             </span>
