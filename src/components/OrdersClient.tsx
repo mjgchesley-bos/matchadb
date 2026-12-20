@@ -13,11 +13,12 @@ import { AgreeTerms } from "@/components/AgreeTerms";
 type Order = {
   id: string; number: number; side: "cafe" | "supplier"; other: string; other_handle: string; items: Item[];
   goods_cents: number; shipping_cents: number; tax_cents: number; total_cents: number; fee_cents: number | null; is_sample?: boolean;
+  pay_route?: "stripe" | "other"; pay_instructions?: string | null; pay_method?: string | null; pay_reference?: string | null; fee_state?: string | null;
   note: string | null; status: string; tracking: string | null; created_at: string; ship_to: Address | null; reorder_asked_at: string | null;
 };
 
 const STATUS: Record<string, string> = {
-  sent: "Awaiting payment", processing: "Payment processing", paid: "Paid", failed: "Payment failed", shipped: "Shipped",
+  sent: "Awaiting payment", accepted: "Accepted, awaiting payment", processing: "Payment processing", paid: "Paid", failed: "Payment failed", shipped: "Shipped",
   refunded: "Refunded", declined: "Declined by café", cancelled: "Withdrawn",
 };
 
@@ -25,7 +26,7 @@ const STATUS: Record<string, string> = {
 // reads "Paid" once Stripe has told the server.
 export function OrdersClient() {
   const { user, ready, signIn } = useAuth();
-  const { enabled, test } = usePayConfig();
+  const { enabled, other, test } = usePayConfig();
   const uid = user?.id ?? null;
   const search = useSearchParams();
   const focus = search.get("id");
@@ -37,6 +38,8 @@ export function OrdersClient() {
   const [asked, setAsked] = useState<string | null>(null);
   const [agreed, setAgreed] = useState<Record<string, boolean>>({});
   const [address, setAddress] = useState<Record<string, Address>>({});
+  const [method, setMethod] = useState<Record<string, string>>({});
+  const [reference, setReference] = useState<Record<string, string>>({});
 
   const load = useCallback(async () => {
     const { data, error } = await supabase().rpc("orders_mine");
@@ -77,10 +80,22 @@ export function OrdersClient() {
     setBusy(null);
     setError({ id: o.id, text: r?.error === "already_paying" ? "A payment for this order is already going through." : "Payment could not be started. Please try again." });
   }
-  async function act(o: Order, fn: "order_close" | "order_shipped" | "order_reorder") {
+  // "paid another way": the café accepts (and gives an address), the wholesaler marks it paid when the money arrives
+  async function accept(o: Order) {
     setBusy(o.id);
     setError(null);
-    const args = fn === "order_shipped" ? { p_id: o.id, p_tracking: tracking[o.id] ?? "" } : { p_id: o.id };
+    const sb = supabase();
+    const saved = await sb.rpc("order_set_address", { p_id: o.id, p_addr: addressFor(o) });
+    const agreedRes = saved.data ? await sb.rpc("terms_accept", { p_version: TERMS_VERSION, p_context: `order:${o.id}` }) : null;
+    const ok = saved.data && agreedRes?.data ? await sb.rpc("order_accept", { p_id: o.id }) : null;
+    setBusy(null);
+    if (!ok || ok.error || !ok.data) setError({ id: o.id, text: "That did not work. Please check the delivery address and try again." });
+    await load();
+  }
+  async function act(o: Order, fn: "order_close" | "order_shipped" | "order_reorder" | "order_dispute_paid" | "order_refunded_other" | "order_mark_paid") {
+    setBusy(o.id);
+    setError(null);
+    const args = fn === "order_shipped" ? { p_id: o.id, p_tracking: tracking[o.id] ?? "" } : fn === "order_mark_paid" ? { p_id: o.id, p_method: method[o.id] ?? "", p_reference: reference[o.id] ?? "" } : { p_id: o.id };
     const { data, error } = await supabase().rpc(fn, args);
     setBusy(null);
     if (error || !data) setError({ id: o.id, text: "That did not work. Please reload and try again." });
@@ -93,7 +108,7 @@ export function OrdersClient() {
 
   return (
     <div className="mt-6 flex flex-col gap-5">
-      {test && <p className="text-sm text-ink-muted">Test mode: no real money moves.</p>}
+      {test && enabled && <p className="text-sm text-ink-muted">Test mode: no real money moves.</p>}
       {sorted.map((o) => (
         <article key={o.id} className={`rounded-sm border bg-paper-raised ${o.id === focus ? "border-matcha" : "border-line"}`}>
           <header className="flex flex-wrap items-center justify-between gap-2 border-b border-line px-4 py-3">
@@ -119,9 +134,17 @@ export function OrdersClient() {
               {o.shipping_cents > 0 && <div className="flex justify-between text-ink-muted"><dt>Shipping</dt><dd>{money(o.shipping_cents)}</dd></div>}
               {o.tax_cents > 0 && <div className="flex justify-between text-ink-muted"><dt>Sales tax</dt><dd>{money(o.tax_cents)}</dd></div>}
               <div className="flex justify-between font-semibold"><dt>Total</dt><dd>{money(o.total_cents)}</dd></div>
-              {o.side === "supplier" && o.fee_cents !== null && <div className="flex justify-between text-ink-faint"><dt>{o.status === "refunded" ? "MatchaDB fee (returned)" : "MatchaDB fee"}</dt><dd>{money(o.fee_cents)}</dd></div>}
+              {o.side === "supplier" && o.fee_cents !== null && <div className="flex justify-between text-ink-faint"><dt>{o.status === "refunded" ? "MatchaDB fee (returned)" : o.pay_route === "other" ? "MatchaDB fee (invoiced monthly)" : "MatchaDB fee"}</dt><dd>{money(o.fee_cents)}</dd></div>}
             </dl>
             {o.note && <p className="mt-2 whitespace-pre-wrap break-words text-ink-muted">{o.note}</p>}
+            {o.pay_route === "other" && o.pay_instructions && !["refunded", "declined", "cancelled"].includes(o.status) && (
+              <p className="mt-3 whitespace-pre-wrap break-words rounded-sm border border-line-strong bg-paper px-3 py-2 text-ink-muted">
+                <span className="font-medium text-ink">{o.side === "cafe" ? `How to pay ${o.other} (outside MatchaDB): ` : "How you asked to be paid: "}</span>{o.pay_instructions}
+              </p>
+            )}
+            {o.pay_route === "other" && o.pay_method && (
+              <p className="mt-2 break-words text-ink-muted"><span className="font-medium text-ink">Paid by:</span> {o.pay_method}{o.pay_reference ? ` · ${o.pay_reference}` : ""}</p>
+            )}
             {o.ship_to && o.status !== "sent" && o.status !== "failed" && (
               <p className="mt-2 break-words text-ink-muted"><span className="font-medium text-ink">Deliver to:</span> {addressLines(o.ship_to).join(" · ")}</p>
             )}
@@ -133,19 +156,37 @@ export function OrdersClient() {
             )}
             {o.tracking && <p className="mt-2 break-words text-ink-muted">Tracking: {o.tracking}</p>}
 
-            {o.side === "cafe" && enabled && (o.status === "sent" || o.status === "failed") && (
+            {o.side === "cafe" && (o.pay_route === "other" ? other : enabled) && (o.status === "sent" || o.status === "failed") && (
               <div className="mt-3 flex flex-col gap-3">
                 <AddressForm value={addressFor(o)} onChange={(a) => setAddress({ ...address, [o.id]: a })} />
                 <AgreeTerms checked={!!agreed[o.id]} onChange={(v) => setAgreed({ ...agreed, [o.id]: v })}>
-                  This purchase is from {o.other}, not MatchaDB. {o.other} is responsible for the goods, delivery and refunds.
+                  {o.pay_route === "other"
+                    ? `This purchase is from ${o.other}, not MatchaDB. MatchaDB does not process this payment. ${o.other} is responsible for the goods, delivery, payment and refunds.`
+                    : `This purchase is from ${o.other}, not MatchaDB. ${o.other} is responsible for the goods, delivery and refunds.`}
                 </AgreeTerms>
               </div>
             )}
             <div className="mt-3 flex flex-wrap items-center gap-3">
-              {o.side === "cafe" && enabled && (o.status === "sent" || o.status === "failed") && (
+              {o.side === "cafe" && o.pay_route !== "other" && enabled && (o.status === "sent" || o.status === "failed") && (
                 <button type="button" disabled={busy === o.id || !agreed[o.id] || !addressReady(addressFor(o))} onClick={() => void pay(o)} className={main}>Accept and pay {money(o.total_cents)}</button>
               )}
-              {(o.status === "sent" || o.status === "failed") && (
+              {o.side === "cafe" && o.pay_route === "other" && other && o.status === "sent" && (
+                <button type="button" disabled={busy === o.id || !agreed[o.id] || !addressReady(addressFor(o))} onClick={() => void accept(o)} className={main}>Accept quote · {money(o.total_cents)}</button>
+              )}
+              {o.side === "supplier" && o.pay_route === "other" && o.status === "accepted" && (
+                <>
+                  <input value={method[o.id] ?? ""} onChange={(e) => setMethod({ ...method, [o.id]: e.target.value })} maxLength={80} placeholder="Paid by (e.g. Wise, bank transfer)" aria-label="How you were paid" className="min-w-0 flex-1 rounded-sm border border-line-strong bg-paper px-2.5 py-2 text-sm" />
+                  <input value={reference[o.id] ?? ""} onChange={(e) => setReference({ ...reference, [o.id]: e.target.value })} maxLength={120} placeholder="Reference (optional)" aria-label="Payment reference" className="min-w-0 flex-1 rounded-sm border border-line-strong bg-paper px-2.5 py-2 text-sm" />
+                  <button type="button" disabled={busy === o.id || (method[o.id] ?? "").trim().length < 2} onClick={() => void act(o, "order_mark_paid")} className={main}>Mark paid</button>
+                </>
+              )}
+              {o.side === "cafe" && o.pay_route === "other" && o.status === "paid" && (
+                <button type="button" disabled={busy === o.id} onClick={() => void act(o, "order_dispute_paid")} className="text-xs text-ink-faint underline">I have not paid this</button>
+              )}
+              {o.side === "supplier" && o.pay_route === "other" && (o.status === "paid" || o.status === "shipped") && (
+                <button type="button" disabled={busy === o.id} onClick={() => void act(o, "order_refunded_other")} className="text-xs text-ink-faint underline">Refunded in full</button>
+              )}
+              {(o.status === "sent" || o.status === "failed" || o.status === "accepted") && (
                 <button type="button" disabled={busy === o.id} onClick={() => void act(o, "order_close")} className="text-xs text-ink-faint underline">
                   {o.side === "cafe" ? "Decline" : "Withdraw quote"}
                 </button>

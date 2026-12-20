@@ -6,8 +6,8 @@ import { supabase } from "@/lib/supabase";
 
 // May this person use payments here? Asked once per person per visit. Everything about payments stays hidden until the answer is yes
 // (in test mode that is only the site's own staff and testers: see mayPay in pay-server).
-type Config = { enabled: boolean; test: boolean };
-const off: Config = { enabled: false, test: false };
+type Config = { enabled: boolean; other: boolean; test: boolean };
+const off: Config = { enabled: false, other: false, test: false };
 let asked: { uid: string; answer: Promise<Config> } | null = null;
 
 async function ask(): Promise<Config> {

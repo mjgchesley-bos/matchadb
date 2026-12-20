@@ -12,7 +12,10 @@ type Past = { id: string; items: Item[]; shipping_cents: number; tax_cents: numb
 // "Send a quote" inside a conversation, for a wholesaler with Stripe connected writing to a café that wrote first.
 // The database decides whether the button shows at all (order_quote_slug).
 export function QuoteForm({ withName, handle, from, onSent }: { withName: string; handle: string; from: string | null; onSent: () => void }) {
-  const { enabled, test } = usePayConfig();
+  const { enabled, other, test } = usePayConfig();
+  const [stripeOk, setStripeOk] = useState(false);   // has this wholesaler connected Stripe?
+  const [route, setRoute] = useState<"stripe" | "other">("other");
+  const [instructions, setInstructions] = useState("");
   const [allowed, setAllowed] = useState(false);
   const [open, setOpen] = useState(false);
   const [rows, setRows] = useState<Row[]>([EMPTY]);
@@ -27,13 +30,16 @@ export function QuoteForm({ withName, handle, from, onSent }: { withName: string
   const [last, setLast] = useState<Past | null>(null);
 
   useEffect(() => {
-    if (!enabled) return;
+    if (!enabled && !other) return;
     let live = true;
     void (async () => {
       const sb = supabase();
       const { data, error } = await sb.rpc("order_quote_slug", { p_with: withName });
       if (!live || error || !data) return;
       setAllowed(true);
+      const st = enabled ? await sb.from("supplier_payments").select("charges_enabled").maybeSingle() : null;
+      const ok = (st?.data as { charges_enabled?: boolean } | null)?.charges_enabled === true;
+      if (live) { setStripeOk(ok); setRoute(ok ? "stripe" : "other"); }
       const hint = await sb.rpc("order_sample_hint", { p_with: withName });   // the café asked for a sample: tick it for them
       if (live && hint.data === true) setSample(true);
       // one tap instead of retyping: their listed products, and the last quote to this café
@@ -49,7 +55,7 @@ export function QuoteForm({ withName, handle, from, onSent }: { withName: string
       }
     })();
     return () => { live = false; };
-  }, [enabled, withName, handle, from]);
+  }, [enabled, other, withName, handle, from]);
 
   function copy(o: Past) {
     setRows(o.items.map((i) => ({ name: i.name, qty: String(i.qty), price: (i.unit_cents / 100).toFixed(2) })));
@@ -63,7 +69,8 @@ export function QuoteForm({ withName, handle, from, onSent }: { withName: string
     setRows((r) => (r.length === 1 && !r[0].name.trim() ? [row] : r.length < 20 ? [...r, row] : r));
   }
 
-  if (!enabled || !allowed) return null;
+  if ((!enabled && !other) || !allowed) return null;
+  const byOther = route === "other";
 
   const items: (Item | null)[] = rows.map((r) => {
     const unit = toCents(r.price);
@@ -72,7 +79,7 @@ export function QuoteForm({ withName, handle, from, onSent }: { withName: string
   });
   const ship = shipping.trim() ? toCents(shipping) : 0;
   const taxCents = tax.trim() ? toCents(tax) : 0;
-  const valid = items.every(Boolean) && ship !== null && taxCents !== null;
+  const valid = items.every(Boolean) && ship !== null && taxCents !== null && (!byOther || instructions.trim().length >= 3);
   const total = valid ? goodsCents(items as Item[]) + ship! + taxCents! : null;
   const set = (i: number, k: keyof Row, v: string) => setRows(rows.map((r, n) => (n === i ? { ...r, [k]: v } : r)));
 
@@ -81,16 +88,17 @@ export function QuoteForm({ withName, handle, from, onSent }: { withName: string
     if (!valid || busy) return;
     setBusy(true);
     setError(null);
-    const { data, error } = await supabase().rpc("order_create", { p_with: withName, p_items: items, p_shipping: ship, p_tax: taxCents, p_note: note, p_sample: sample });
+    const { data, error } = await supabase().rpc("order_create", { p_with: withName, p_items: items, p_shipping: ship, p_tax: taxCents, p_note: note, p_sample: sample, p_route: route, p_instructions: byOther ? instructions : null });
     setBusy(false);
     const res = data as { ok: boolean; error?: string } | null;
-    if (error || !res?.ok) return setError(res?.error === "sample_size" ? "A sample can be at most $100 of goods. Send it as a regular quote instead." : res?.error === "sample_limit" ? "You have already sent this café 3 samples. Send a regular quote instead." : "The quote could not be sent. Check the amounts and try again.");
+    if (error || !res?.ok) return setError(res?.error === "sample_size" ? "A sample can be at most $100 of goods. Send it as a regular quote instead." : res?.error === "instructions" ? "Write how the café should pay you (bank details, Wise, PayPal, an invoice, anything you use)." : res?.error === "sample_limit" ? "You have already sent this café 3 samples. Send a regular quote instead." : "The quote could not be sent. Check the amounts and try again.");
     setOpen(false);
     setRows([EMPTY]);
     setShipping("");
     setTax("");
     setNote("");
     setSample(false);
+    setInstructions("");
     onSent();
   }
 
@@ -127,6 +135,18 @@ export function QuoteForm({ withName, handle, from, onSent }: { withName: string
             <input value={shipping} onChange={(e) => setShipping(e.target.value)} inputMode="decimal" placeholder="Shipping" aria-label="Shipping" className={`${box} min-w-0`} />
             <input value={tax} onChange={(e) => setTax(e.target.value)} inputMode="decimal" placeholder="Sales tax, if any" aria-label="Sales tax" className={`${box} min-w-0`} />
           </div>
+          {stripeOk && other && (
+            <div className="flex flex-wrap gap-4 text-sm text-ink" role="radiogroup" aria-label="How the café pays">
+              <label className="flex items-center gap-2"><input type="radio" name="route" checked={route === "stripe"} onChange={() => setRoute("stripe")} /> Pay on MatchaDB (Stripe)</label>
+              <label className="flex items-center gap-2"><input type="radio" name="route" checked={route === "other"} onChange={() => setRoute("other")} /> Paid another way</label>
+            </div>
+          )}
+          {byOther && (
+            <div className="flex flex-col gap-1">
+              <textarea value={instructions} onChange={(e) => setInstructions(e.target.value)} maxLength={600} rows={3} placeholder="How should the café pay you? e.g. bank transfer details, Wise, PayPal, or your own invoice" aria-label="How to pay" className={box} />
+              <p className="text-xs text-ink-faint">The café pays you directly, outside MatchaDB. You mark the order paid when the money arrives. MatchaDB invoices its fee (10% of goods) monthly.</p>
+            </div>
+          )}
           <label className="flex items-start gap-2 text-sm text-ink">
             <input type="checkbox" checked={sample} onChange={(e) => setSample(e.target.checked)} className="mt-1" />
             <span>This is a sample (up to $100 of goods). No MatchaDB fee.</span>
