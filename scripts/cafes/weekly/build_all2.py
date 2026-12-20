@@ -633,6 +633,16 @@ _CORR = json.load(open(_CORR_FILE, encoding="utf-8")).get("corrections", {}) if 
 for c in cafes:
     for k, v in (_CORR.get(c["id"], {}).get("set") or {}).items():
         if k in ("name", "url", "phone", "address", "city", "zip", "lat", "lng", "focus", "menu", "platform", "ev", "checked"): c[k] = v
+# Menu or page text read on the venue's own site by verify_weak.py (verified_evidence.json, keyed by output id). It only ever replaces WEAK evidence
+# (name-only, a report, or a menu item in embedded data), never a stronger read, and it clears the "name-only"/"reported" tag the weak evidence carried.
+_VE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "verified_evidence.json")
+_VE = json.load(open(_VE_FILE, encoding="utf-8")) if os.path.exists(_VE_FILE) else {}
+for c in cafes:
+    _v = _VE.get(c["id"])
+    if not _v or max([e.get("st", 0) for e in c.get("ev") or []] or [-1]) > 1: continue
+    c["ev"] = _v["ev"]; c["menu"] = _v.get("menu") or c.get("menu"); c["platform"] = c.get("platform") or _v.get("platform"); c["checked"] = _v["checked"]
+    if c.get("via") in ("name", "reported"): c.pop("via", None)
+    stats["weak evidence replaced by a verified read"] += 1
 # "Order online" must be an ordering page: gift-card, rewards and sign-up links found on a site are dropped (LESSONS 2026-11-30). A missing link beats a wrong one.
 _NOT_ORDER = re.compile(r"(?i)gift-?cards?|rewards|sign-?up|loyalty")
 for c in cafes:
