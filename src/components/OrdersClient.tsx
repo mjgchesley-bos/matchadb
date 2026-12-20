@@ -12,7 +12,7 @@ import { AgreeTerms } from "@/components/AgreeTerms";
 
 type Order = {
   id: string; number: number; side: "cafe" | "supplier"; other: string; other_handle: string; items: Item[];
-  goods_cents: number; shipping_cents: number; tax_cents: number; total_cents: number; fee_cents: number | null;
+  goods_cents: number; shipping_cents: number; tax_cents: number; total_cents: number; fee_cents: number | null; is_sample?: boolean;
   note: string | null; status: string; tracking: string | null; created_at: string; ship_to: Address | null; reorder_asked_at: string | null;
 };
 
@@ -100,7 +100,7 @@ export function OrdersClient() {
             <p className="text-sm font-medium text-ink">
               {o.side === "cafe" ? "From " : "To "}
               <Link href={`/messages?with=${encodeURIComponent(o.other_handle)}`} className="underline hover:text-matcha">{o.other}</Link>
-              <span className="ml-2 font-mono text-xs text-ink-faint">#{o.number} · {new Date(o.created_at).toLocaleDateString("en-US", { dateStyle: "medium" })}</span>
+              <span className="ml-2 font-mono text-xs text-ink-faint">{o.is_sample ? "Sample · " : ""}#{o.number} · {new Date(o.created_at).toLocaleDateString("en-US", { dateStyle: "medium" })}</span>
             </p>
             <span className="rounded-full border border-line-strong px-3 py-0.5 font-mono text-xs uppercase tracking-wider text-forest">
               {justPaid && o.id === focus && o.status === "sent" ? "Confirming payment…" : (STATUS[o.status] ?? o.status)}

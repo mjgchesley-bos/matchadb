@@ -19,6 +19,7 @@ export function QuoteForm({ withName, handle, from, onSent }: { withName: string
   const [shipping, setShipping] = useState("");
   const [tax, setTax] = useState("");
   const [note, setNote] = useState("");
+  const [sample, setSample] = useState(false);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
@@ -78,14 +79,16 @@ export function QuoteForm({ withName, handle, from, onSent }: { withName: string
     if (!valid || busy) return;
     setBusy(true);
     setError(null);
-    const { data, error } = await supabase().rpc("order_create", { p_with: withName, p_items: items, p_shipping: ship, p_tax: taxCents, p_note: note });
+    const { data, error } = await supabase().rpc("order_create", { p_with: withName, p_items: items, p_shipping: ship, p_tax: taxCents, p_note: note, p_sample: sample });
     setBusy(false);
-    if (error || !(data as { ok: boolean } | null)?.ok) return setError("The quote could not be sent. Check the amounts and try again.");
+    const res = data as { ok: boolean; error?: string } | null;
+    if (error || !res?.ok) return setError(res?.error === "sample_size" ? "A sample can be at most $100 of goods. Send it as a regular quote instead." : res?.error === "sample_limit" ? "You have already sent this café 3 samples. Send a regular quote instead." : "The quote could not be sent. Check the amounts and try again.");
     setOpen(false);
     setRows([EMPTY]);
     setShipping("");
     setTax("");
     setNote("");
+    setSample(false);
     onSent();
   }
 
@@ -98,7 +101,7 @@ export function QuoteForm({ withName, handle, from, onSent }: { withName: string
         </button>
       ) : (
         <form onSubmit={send} className="flex flex-col gap-3">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-forest">New quote (USD){test ? " · test mode" : ""}</p>
+          <p className="font-mono text-xs uppercase tracking-[0.2em] text-forest">{sample ? "New sample quote" : "New quote"} (USD){test ? " · test mode" : ""}</p>
           {(products.length > 0 || last) && (
             <div className="flex flex-wrap gap-2">
               {last && <button type="button" onClick={() => copy(last)} className="rounded-full border border-matcha bg-matcha-soft px-3 py-1 text-xs font-medium text-forest">Same as last time</button>}
@@ -122,10 +125,14 @@ export function QuoteForm({ withName, handle, from, onSent }: { withName: string
             <input value={shipping} onChange={(e) => setShipping(e.target.value)} inputMode="decimal" placeholder="Shipping" aria-label="Shipping" className={`${box} min-w-0`} />
             <input value={tax} onChange={(e) => setTax(e.target.value)} inputMode="decimal" placeholder="Sales tax, if any" aria-label="Sales tax" className={`${box} min-w-0`} />
           </div>
+          <label className="flex items-start gap-2 text-sm text-ink">
+            <input type="checkbox" checked={sample} onChange={(e) => setSample(e.target.checked)} className="mt-1" />
+            <span>This is a sample (up to $100 of goods). No MatchaDB fee.</span>
+          </label>
           <textarea value={note} onChange={(e) => setNote(e.target.value)} maxLength={600} rows={2} placeholder="Note (delivery time, terms)" aria-label="Note" className={box} />
           <div className="flex flex-wrap items-center gap-3">
             <button type="submit" disabled={!valid || busy} className="rounded-full bg-matcha px-5 py-2 text-sm font-medium text-paper hover:bg-forest disabled:opacity-50">
-              Send quote{total !== null ? ` · ${money(total)}` : ""}
+              {sample ? "Send sample quote" : "Send quote"}{total !== null ? ` · ${money(total)}` : ""}
             </button>
             <button type="button" onClick={() => setOpen(false)} className="text-xs text-ink-faint underline">Cancel</button>
             {error && <span className="text-sm text-red-700" role="alert">{error}</span>}
