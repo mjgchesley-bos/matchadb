@@ -10,7 +10,12 @@
 --        * "mark paid" goes through the server, which CHARGES THE FEE TO THAT CARD FIRST; if the card is declined the order
 --          cannot be marked paid (and the wholesaler cannot quote again until the card works);
 --        * a full refund marked by the wholesaler refunds the fee to the card; partial refunds and chargebacks leave it;
---        * the café can say "I have paid": it is a flag only, shown to the wholesaler and in the owner's fee_exposure view.
+--        * the café can say "I have paid" or "I received my order": that ALSO charges the fee (to the wholesaler's card) and the order
+--          becomes paid, so a wholesaler who never marks anything paid cannot dodge the fee. If the card fails, the fee is retried
+--          whenever the wholesaler opens Orders or changes the card, and they cannot send new quotes until it is cleared;
+--        * after the café says it has paid, neither side can withdraw or decline the order;
+--        * the wholesaler can say "I was not paid": the fee stays, a dispute is logged for the owner (view fee_disputes);
+--        * shipping + tax on a quote is capped (max of 35% of goods and $100) so goods cannot be hidden in the shipping line.
 --     Switched OFF until the owner runs:   update public.orders_switch set other_route = true;
 
 alter table public.orders add column if not exists is_sample boolean not null default false;
@@ -21,6 +26,8 @@ alter table public.orders add column if not exists pay_reference text;
 alter table public.orders add column if not exists fee_state text;
 alter table public.orders add column if not exists fee_charge text;
 alter table public.orders add column if not exists cafe_paid_claim_at timestamptz;
+alter table public.orders add column if not exists fee_failed_at timestamptz;
+alter table public.orders add column if not exists dispute_at timestamptz;
 
 do $$ declare c text; begin
   select conname into c from pg_constraint where conrelid = 'public.orders'::regclass and contype = 'c' and pg_get_constraintdef(oid) ilike '%(status%' and pg_get_constraintdef(oid) ilike '%shipped%';
@@ -29,7 +36,7 @@ do $$ declare c text; begin
     check (status in ('sent', 'accepted', 'processing', 'paid', 'failed', 'shipped', 'refunded', 'declined', 'cancelled'));
   select conname into c from pg_constraint where conrelid = 'public.orders'::regclass and conname = 'orders_route_check';
   if c is null then
-    alter table public.orders add constraint orders_route_check check (pay_route in ('stripe', 'other') and (fee_state is null or fee_state in ('charged', 'refunded', 'void'))
+    alter table public.orders add constraint orders_route_check check (pay_route in ('stripe', 'other') and (fee_state is null or fee_state in ('charged', 'refunded', 'void', 'failed'))
       and (pay_instructions is null or char_length(pay_instructions) <= 600) and (pay_method is null or char_length(pay_method) <= 80) and (pay_reference is null or char_length(pay_reference) <= 120));
   end if;
 end $$;
@@ -114,6 +121,7 @@ begin
   if route = 'stripe' and not exists (select 1 from public.supplier_payments p where p.slug = s and p.charges_enabled) then return json_build_object('ok', false, 'error', 'no_stripe'); end if;
   if route = 'other' and (not public.orders_other_on() or instr is null or char_length(instr) < 3) then return json_build_object('ok', false, 'error', 'instructions'); end if;
   if route = 'other' and not exists (select 1 from public.supplier_billing b where b.slug = s and b.payment_method is not null) then return json_build_object('ok', false, 'error', 'no_card'); end if;
+  if exists (select 1 from public.orders x where x.supplier_user = me and x.fee_state = 'failed') then return json_build_object('ok', false, 'error', 'fee_overdue'); end if;
   if jsonb_typeof(p_items) is distinct from 'array' or jsonb_array_length(p_items) not between 1 and 20 then return json_build_object('ok', false, 'error', 'items'); end if;
   for it in select * from jsonb_array_elements(p_items) loop
     n := btrim(coalesce(it->>'name', ''));
@@ -128,6 +136,11 @@ begin
   if goods < 50 or goods > 5000000 or coalesce(p_shipping, 0) not between 0 and 1000000 or coalesce(p_tax, 0) not between 0 and 1000000 then
     return json_build_object('ok', false, 'error', 'amount');
   end if;
+  -- goods cannot be hidden in the shipping or tax lines (the fee is on goods)
+  if not coalesce(p_sample, false) and coalesce(p_shipping, 0) + coalesce(p_tax, 0) > greatest(round(goods * 0.35), 10000) then
+    return json_build_object('ok', false, 'error', 'shipping_high');
+  end if;
+  if coalesce(p_sample, false) and coalesce(p_shipping, 0) + coalesce(p_tax, 0) > 5000 then return json_build_object('ok', false, 'error', 'shipping_high'); end if;
   if coalesce(p_sample, false) then
     if goods > 10000 then return json_build_object('ok', false, 'error', 'sample_size'); end if;
     if (select count(*) from public.orders where supplier_user = me and cafe_user = o and is_sample and status not in ('declined', 'cancelled')) >= 3 then
@@ -177,22 +190,6 @@ begin
 end $$;
 revoke all on function public.order_accept(uuid) from public, anon;
 grant execute on function public.order_accept(uuid) to authenticated;
-
--- the café says it has paid (a flag only: it does not change the status or the fee)
-create or replace function public.order_cafe_paid(p_id uuid) returns boolean language plpgsql security definer set search_path = public as $$
-declare o public.orders%rowtype;
-begin
-  update public.orders set cafe_paid_claim_at = coalesce(cafe_paid_claim_at, now()), updated_at = now()
-    where id = p_id and cafe_user = auth.uid() and pay_route = 'other' and status = 'accepted' returning * into o;
-  if not found then return false; end if;
-  if o.supplier_user is not null then
-    insert into public.messages (sender_id, recipient_id, body)
-      values (o.cafe_user, o.supplier_user, 'The café says it has paid for order #' || o.number || E'. Please check your account and mark the order paid.\n\nhttps://www.matchadb.com/orders?id=' || o.id);
-  end if;
-  return true;
-end $$;
-revoke all on function public.order_cafe_paid(uuid) from public, anon;
-grant execute on function public.order_cafe_paid(uuid) to authenticated;
 
 -- ---- server only (need the Vault secret): marking paid CHARGES THE FEE FIRST, so MatchaDB's 10% is never on trust
 create or replace function public.pay_billing_get(p_secret text, p_slug text) returns json language plpgsql stable security definer set search_path = public as $$
@@ -269,16 +266,80 @@ begin
   end if;
   return true;
 end $$;
+-- the café says it has paid / received: record the claim and hand the server what it needs to charge the wholesaler's fee
+create or replace function public.pay_claim_info(p_secret text, p_order uuid, p_user uuid) returns json language plpgsql security definer set search_path = public as $$
+declare o public.orders%rowtype; b public.supplier_billing%rowtype;
+begin
+  if not public.pay_secret_ok(p_secret) then raise exception 'not allowed'; end if;
+  update public.orders set cafe_paid_claim_at = coalesce(cafe_paid_claim_at, now()), updated_at = now()
+    where id = p_order and cafe_user = p_user and pay_route = 'other' and status = 'accepted' returning * into o;
+  if not found then return null; end if;
+  select * into b from public.supplier_billing where slug = o.slug and payment_method is not null;
+  if not found then
+    update public.orders set fee_state = 'failed', fee_failed_at = coalesce(fee_failed_at, now()) where id = o.id;
+    return json_build_object('error', 'no_card');
+  end if;
+  return json_build_object('number', o.number, 'fee_cents', public.order_fee_for(o), 'customer', b.stripe_customer, 'payment_method', b.payment_method, 'livemode', b.livemode);
+end $$;
+-- a failed fee (card declined or removed) the supplier can retry: ids of the supplier's orders waiting on it
+create or replace function public.pay_fees_failed(p_secret text, p_user uuid) returns json language plpgsql stable security definer set search_path = public as $$
+begin
+  if not public.pay_secret_ok(p_secret) then raise exception 'not allowed'; end if;
+  return (select coalesce(json_agg(o.id), '[]'::json) from public.orders o where o.supplier_user = p_user and o.pay_route = 'other' and o.status = 'accepted' and o.fee_state = 'failed' and o.cafe_paid_claim_at is not null);
+end $$;
+create or replace function public.pay_retry_info(p_secret text, p_order uuid, p_user uuid) returns json language plpgsql stable security definer set search_path = public as $$
+declare o public.orders%rowtype; b public.supplier_billing%rowtype;
+begin
+  if not public.pay_secret_ok(p_secret) then raise exception 'not allowed'; end if;
+  select * into o from public.orders where id = p_order and supplier_user = p_user and pay_route = 'other' and status = 'accepted' and fee_state = 'failed' and cafe_paid_claim_at is not null;
+  if not found then return null; end if;
+  select * into b from public.supplier_billing where slug = o.slug and payment_method is not null;
+  if not found then return json_build_object('error', 'no_card'); end if;
+  return json_build_object('number', o.number, 'fee_cents', public.order_fee_for(o), 'customer', b.stripe_customer, 'payment_method', b.payment_method, 'livemode', b.livemode);
+end $$;
+create or replace function public.pay_fee_failed(p_secret text, p_order uuid) returns void language plpgsql security definer set search_path = public as $$
+begin
+  if not public.pay_secret_ok(p_secret) then raise exception 'not allowed'; end if;
+  update public.orders set fee_state = 'failed', fee_failed_at = coalesce(fee_failed_at, now()) where id = p_order and pay_route = 'other' and status = 'accepted';
+end $$;
+-- the fee was charged on the café's say-so: the order becomes paid
+create or replace function public.pay_claim_done(p_secret text, p_order uuid, p_fee integer, p_charge text) returns boolean language plpgsql security definer set search_path = public as $$
+declare o public.orders%rowtype;
+begin
+  if not public.pay_secret_ok(p_secret) then raise exception 'not allowed'; end if;
+  update public.orders set status = 'paid', paid_at = now(), pay_method = 'Confirmed paid by the café', fee_cents = p_fee, fee_charge = p_charge,
+    fee_state = case when p_fee > 0 then 'charged' end, fee_failed_at = null, updated_at = now()
+    where id = p_order and pay_route = 'other' and status = 'accepted' and cafe_paid_claim_at is not null returning * into o;
+  if not found then return false; end if;
+  if o.supplier_user is not null then
+    insert into public.messages (sender_id, recipient_id, body)
+      values (o.cafe_user, o.supplier_user, 'The café confirmed it paid for order #' || o.number || E'. It is now marked paid, and MatchaDB\'s fee was charged to your card on file. If you were not paid, open the order and press "I was not paid".\n\nhttps://www.matchadb.com/orders?id=' || o.id);
+  end if;
+  return true;
+end $$;
+-- the wholesaler says it was NOT paid although the café confirmed: the fee stays and a dispute is logged for the owner
+create or replace function public.order_dispute(p_id uuid) returns boolean language plpgsql security definer set search_path = public as $$
+begin
+  update public.orders set dispute_at = coalesce(dispute_at, now()), updated_at = now()
+    where id = p_id and supplier_user = auth.uid() and pay_route = 'other' and cafe_paid_claim_at is not null and status in ('accepted', 'paid');
+  return found;
+end $$;
+revoke all on function public.order_dispute(uuid) from public, anon;
+grant execute on function public.order_dispute(uuid) to authenticated;
+
 revoke all on function public.pay_billing_get(text, text), public.pay_billing_by_customer(text, text), public.pay_billing_set(text, text, text, text, text, text, boolean), public.pay_supplier_slug(text, uuid),
-  public.pay_markpaid_info(text, uuid, uuid), public.pay_markpaid_done(text, uuid, uuid, text, text, integer, text), public.pay_feerefund_info(text, uuid, uuid), public.pay_feerefund_done(text, uuid, uuid) from public;
+  public.pay_markpaid_info(text, uuid, uuid), public.pay_markpaid_done(text, uuid, uuid, text, text, integer, text), public.pay_feerefund_info(text, uuid, uuid), public.pay_feerefund_done(text, uuid, uuid),
+  public.pay_claim_info(text, uuid, uuid), public.pay_fees_failed(text, uuid), public.pay_retry_info(text, uuid, uuid), public.pay_fee_failed(text, uuid), public.pay_claim_done(text, uuid, integer, text) from public;
 grant execute on function public.pay_billing_get(text, text), public.pay_billing_by_customer(text, text), public.pay_billing_set(text, text, text, text, text, text, boolean), public.pay_supplier_slug(text, uuid),
-  public.pay_markpaid_info(text, uuid, uuid), public.pay_markpaid_done(text, uuid, uuid, text, text, integer, text), public.pay_feerefund_info(text, uuid, uuid), public.pay_feerefund_done(text, uuid, uuid) to anon, authenticated;
+  public.pay_markpaid_info(text, uuid, uuid), public.pay_markpaid_done(text, uuid, uuid, text, text, integer, text), public.pay_feerefund_info(text, uuid, uuid), public.pay_feerefund_done(text, uuid, uuid),
+  public.pay_claim_info(text, uuid, uuid), public.pay_fees_failed(text, uuid), public.pay_retry_info(text, uuid, uuid), public.pay_fee_failed(text, uuid), public.pay_claim_done(text, uuid, integer, text) to anon, authenticated;
 
 -- decline / withdraw also works on an accepted quote that has not been paid
 create or replace function public.order_close(p_id uuid) returns boolean language plpgsql security definer set search_path = public as $$
 begin
   update public.orders set status = case when cafe_user = auth.uid() then 'declined' else 'cancelled' end, updated_at = now()
-    where id = p_id and auth.uid() in (cafe_user, supplier_user) and status in ('sent', 'failed', 'accepted');
+    where id = p_id and auth.uid() in (cafe_user, supplier_user) and status in ('sent', 'failed', 'accepted')
+      and cafe_paid_claim_at is null;   -- once the café says it has paid, nobody can walk the order back
   return found;
 end $$;
 revoke all on function public.order_close(uuid) from public, anon;
@@ -293,7 +354,7 @@ language sql stable security definer set search_path = public as $$
     'other_handle', public.dm_handle(case when o.supplier_user = auth.uid() then o.cafe_user else o.supplier_user end),
     'items', o.items, 'goods_cents', o.goods_cents, 'shipping_cents', o.shipping_cents, 'tax_cents', o.tax_cents, 'total_cents', o.total_cents,
     'fee_cents', case when o.supplier_user = auth.uid() then o.fee_cents end,
-    'fee_state', case when o.supplier_user = auth.uid() then o.fee_state end, 'cafe_paid_claim_at', o.cafe_paid_claim_at,
+    'fee_state', case when o.supplier_user = auth.uid() then o.fee_state end, 'cafe_paid_claim_at', o.cafe_paid_claim_at, 'dispute_at', case when o.supplier_user = auth.uid() then o.dispute_at end,
     'is_sample', o.is_sample, 'pay_route', o.pay_route, 'pay_instructions', o.pay_instructions, 'pay_method', o.pay_method, 'pay_reference', o.pay_reference,
     -- the wholesaler sees the address once the order is accepted or paid for; the café sees its own
     'ship_to', case when o.cafe_user = auth.uid() or o.status in ('processing', 'paid', 'shipped') then o.ship_to end,
@@ -320,11 +381,21 @@ begin
     'open_sessions', (select coalesce(json_agg(s.session_id), '[]'::json) from public.order_sessions s where s.order_id = o.id and s.created_at > now() - interval '1 day'));
 end $$;
 
--- OWNER ONLY: orders paid another way where the café says it has paid but the wholesaler has not marked it paid for 3+ days
--- (the only place a fee could slip: follow up with the wholesaler). Not readable by the site or by members.
-create or replace view public.fee_exposure as
-  select o.number, o.slug, o.goods_cents / 100.0 as goods_usd, round(o.goods_cents * 0.10) / 100.0 as fee_usd, o.cafe_paid_claim_at
-  from public.orders o where o.pay_route = 'other' and o.status = 'accepted' and o.cafe_paid_claim_at < now() - interval '3 days' and not o.is_sample order by o.cafe_paid_claim_at;
-revoke all on public.fee_exposure from public, anon, authenticated;
+-- OWNER ONLY (not readable by the site or members):
+--  fee_disputes: wholesalers who say they were not paid although the café confirmed (the fee stays; decide each by hand)
+--  fee_unpaid: fees that failed to charge (card declined/removed), oldest first
+--  fee_watch: wholesalers with 2+ full refunds in 60 days, or quotes with shipping+tax above 25% of goods
+create or replace view public.fee_disputes as
+  select o.number, o.slug, o.goods_cents / 100.0 as goods_usd, o.fee_cents / 100.0 as fee_usd, o.dispute_at, o.cafe_paid_claim_at, o.status
+  from public.orders o where o.dispute_at is not null order by o.dispute_at;
+create or replace view public.fee_unpaid as
+  select o.number, o.slug, round(o.goods_cents * 0.10) / 100.0 as fee_usd, o.fee_failed_at
+  from public.orders o where o.fee_state = 'failed' order by o.fee_failed_at;
+create or replace view public.fee_watch as
+  select 'refunds' as why, o.slug, count(*)::text as detail from public.orders o where o.status = 'refunded' and o.updated_at > now() - interval '60 days' group by o.slug having count(*) >= 2
+  union all
+  select 'shipping share', o.slug, ('order #' || o.number) from public.orders o
+    where not o.is_sample and (o.shipping_cents + o.tax_cents) > o.goods_cents * 0.25 and o.created_at > now() - interval '60 days';
+revoke all on public.fee_disputes, public.fee_unpaid, public.fee_watch from public, anon, authenticated;
 
 select 'orders_samples_routes.sql done' as result;

@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "@/i18n/Link";
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { useAuth } from "@/components/AuthProvider";
 import { supabase } from "@/lib/supabase";
@@ -14,7 +14,7 @@ import { FeeCard } from "@/components/FeeCard";
 type Order = {
   id: string; number: number; side: "cafe" | "supplier"; other: string; other_handle: string; items: Item[];
   goods_cents: number; shipping_cents: number; tax_cents: number; total_cents: number; fee_cents: number | null; is_sample?: boolean;
-  pay_route?: "stripe" | "other"; pay_instructions?: string | null; pay_method?: string | null; pay_reference?: string | null; fee_state?: string | null; cafe_paid_claim_at?: string | null;
+  pay_route?: "stripe" | "other"; pay_instructions?: string | null; pay_method?: string | null; pay_reference?: string | null; fee_state?: string | null; cafe_paid_claim_at?: string | null; dispute_at?: string | null;
   note: string | null; status: string; tracking: string | null; created_at: string; ship_to: Address | null; reorder_asked_at: string | null;
 };
 
@@ -29,6 +29,7 @@ export function OrdersClient() {
   const { user, ready, signIn } = useAuth();
   const { enabled, other, test } = usePayConfig();
   const uid = user?.id ?? null;
+  const retried = useRef(false);
   const search = useSearchParams();
   const focus = search.get("id");
   const justPaid = search.get("paid") === "1";
@@ -44,7 +45,13 @@ export function OrdersClient() {
 
   const load = useCallback(async () => {
     const { data, error } = await supabase().rpc("orders_mine");
-    setOrders(error ? [] : ((data as Order[]) ?? []));
+    const list = error ? [] : ((data as Order[]) ?? []);
+    setOrders(list);
+    // a MatchaDB fee that failed to charge earlier (card declined) is retried whenever a wholesaler opens their orders
+    if (list.some((o) => o.side === "supplier" && o.fee_state === "failed") && !retried.current) {
+      retried.current = true;
+      void payPost("/api/pay/fee-retry", {}).then(() => supabase().rpc("orders_mine")).then((r) => r?.data && setOrders(r.data as Order[]));
+    }
   }, []);
   useEffect(() => {
     if (!uid) return;
@@ -102,6 +109,15 @@ export function OrdersClient() {
     if (!r?.ok) setError({ id: o.id, text: r?.error === "card" ? "Your card for MatchaDB fees was declined, so the order was not marked paid. Change the card and try again." : r?.error === "no_card" ? "Add a card for MatchaDB fees first." : "That did not work. Please reload and try again." });
     await load();
   }
+  // the café says it has paid / received: that alone charges the wholesaler's fee and marks the order paid
+  async function cafePaid(o: Order) {
+    setBusy(o.id);
+    setError(null);
+    const r = await payPost<{ ok: boolean }>("/api/pay/cafe-paid", { order: o.id });
+    setBusy(null);
+    if (!r?.ok) setError({ id: o.id, text: "That did not work. Please reload and try again." });
+    await load();
+  }
   async function refundOther(o: Order) {
     setBusy(o.id);
     setError(null);
@@ -110,7 +126,7 @@ export function OrdersClient() {
     if (!r?.ok) setError({ id: o.id, text: "That did not work. Please reload and try again." });
     await load();
   }
-  async function act(o: Order, fn: "order_close" | "order_shipped" | "order_reorder" | "order_cafe_paid") {
+  async function act(o: Order, fn: "order_close" | "order_shipped" | "order_reorder" | "order_dispute") {
     setBusy(o.id);
     setError(null);
     const args = fn === "order_shipped" ? { p_id: o.id, p_tracking: tracking[o.id] ?? "" } : { p_id: o.id };
@@ -203,12 +219,19 @@ export function OrdersClient() {
                 o.cafe_paid_claim_at ? (
                   <span className="text-sm text-forest" role="status">You told {o.other} you have paid.</span>
                 ) : (
-                  <button type="button" disabled={busy === o.id} onClick={() => void act(o, "order_cafe_paid")} className="rounded-full border border-matcha px-4 py-1.5 text-sm font-medium text-forest hover:bg-matcha-soft">I have paid</button>
+                  <>
+                    <button type="button" disabled={busy === o.id} onClick={() => void cafePaid(o)} className="rounded-full border border-matcha px-4 py-1.5 text-sm font-medium text-forest hover:bg-matcha-soft">I have paid</button>
+                    <button type="button" disabled={busy === o.id} onClick={() => void cafePaid(o)} className="text-xs text-ink-faint underline">I received my order</button>
+                  </>
                 )
               )}
               {o.side === "supplier" && o.pay_route === "other" && o.status === "accepted" && o.cafe_paid_claim_at && (
                 <span className="basis-full text-sm font-medium text-forest">{o.other} says it has paid. Check your account, then mark the order paid.</span>
               )}
+              {o.side === "supplier" && o.pay_route === "other" && o.cafe_paid_claim_at && !o.dispute_at && (o.status === "accepted" || o.status === "paid") && (
+                <button type="button" disabled={busy === o.id} onClick={() => void act(o, "order_dispute")} className="text-xs text-ink-faint underline">I was not paid</button>
+              )}
+              {o.side === "supplier" && o.dispute_at && <span className="basis-full text-xs text-ink-faint">You said you were not paid. MatchaDB will review this.</span>}
               {o.side === "supplier" && o.pay_route === "other" && (o.status === "paid" || o.status === "shipped") && (
                 <button type="button" disabled={busy === o.id} onClick={() => void refundOther(o)} className="text-xs text-ink-faint underline">Refunded in full</button>
               )}
