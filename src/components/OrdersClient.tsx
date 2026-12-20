@@ -145,6 +145,7 @@ export function OrdersClient() {
     <div className="mt-6 flex flex-col gap-5">
       {test && enabled && <p className="text-sm text-ink-muted">Test mode: no real money moves.</p>}
       {other && orders.some((o) => o.side === "supplier") && <FeeCard />}
+      {orders.some((o) => o.side === "cafe") && <p className="text-sm text-ink-muted"><Link href="/how-ordering-works" className="underline hover:text-matcha">How ordering works</Link></p>}
       {sorted.map((o) => (
         <article key={o.id} className={`rounded-sm border bg-paper-raised ${o.id === focus ? "border-matcha" : "border-line"}`}>
           <header className="flex flex-wrap items-center justify-between gap-2 border-b border-line px-4 py-3">
