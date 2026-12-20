@@ -1870,16 +1870,34 @@
     "brand": "David's Tea",
     "product_name": "Grand Cru Matcha",
     "source_url": "https://davidstea.com/en-us/products/organic-grand-cru-matcha",
-    "status": "no_variants_found",
-    "httpStatus": 200
+    "status": "ok",
+    "method": "manual_read",
+    "scrapedAt": "2026-12-20T16:00:00.000Z",
+    "variants": [
+      {
+        "label": "50 g, regular price on the US store",
+        "grams": 50,
+        "priceNative": 59,
+        "currency": "USD"
+      }
+    ]
   },
   "73": {
     "id": 73,
     "brand": "David's Tea",
     "product_name": "Matcha Matsu",
     "source_url": "https://davidstea.com/en-us/products/organic-matcha-matsu",
-    "status": "no_variants_found",
-    "httpStatus": 200
+    "status": "ok",
+    "method": "manual_read",
+    "scrapedAt": "2026-12-20T16:00:00.000Z",
+    "variants": [
+      {
+        "label": "1.8 oz (51 g), regular price on the US store",
+        "grams": 51.0291,
+        "priceNative": 39,
+        "currency": "USD"
+      }
+    ]
   },
   "74": {
     "id": 74,
@@ -14319,8 +14337,17 @@
     "brand": "Zenkyu",
     "product_name": "Single Origin - Okumidori",
     "source_url": "https://zenkyumatcha.com/products/single-origin-okumidori-uji",
-    "status": "no_variants_found",
-    "httpStatus": 200
+    "status": "ok",
+    "method": "manual_read",
+    "scrapedAt": "2026-12-20T16:00:00.000Z",
+    "variants": [
+      {
+        "label": "30 g pack (listed sold out on 2026-12-20)",
+        "grams": 30,
+        "priceNative": 8300,
+        "currency": "JPY"
+      }
+    ]
   },
   "727": {
     "id": 727,
