@@ -85689,5 +85689,10 @@
 "d": "REMOVE",
 "r": "closed: Google Maps lists this place at this address as permanently closed (matched by name and street number)",
 "at": "2026-12-14"
+},
+"74ce53af7b": {
+"d": "REMOVE",
+"r": "not a venue: Kakegawa's every-three-years tea and art festival, listed at city hall; its old web address is now an unrelated tea media site",
+"at": "2026-12-16"
 }
 }

@@ -598,11 +598,12 @@ json.dump(_held, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "
 print("add gate: new venues held for lack of a matcha drink on their own site:", len(_held), dict(collections.Counter(h["tier"] for h in _held)))
 # Auto-generated directory pages (directory_hosts.py, 2026-12-13) are neither a website nor evidence. A venue with nothing else behind it
 # is dropped unless matcha is in its name, a member rated or saved it, or it is an owner's or a matcha specialist's listing.
-from directory_hosts import is_directory as _isdir
+from directory_hosts import is_directory as _isdir, borrowed_page as _borrowed
 def _no_directory(c):
     ev = c.get("ev") or []
-    if not (_isdir(c.get("url")) or any(_isdir(e.get("u")) for e in ev)): return True
-    c["ev"] = [e for e in ev if not _isdir(e.get("u"))]
+    bad = lambda e: _isdir(e.get("u")) or _borrowed(c["name"], e.get("u"))
+    if not (_isdir(c.get("url")) or any(bad(e) for e in ev)): return True
+    c["ev"] = [e for e in ev if not bad(e)]
     if _isdir(c.get("url")): c["url"] = None
     if _isdir(c.get("menu")): c["menu"] = None
     return bool(c["ev"] or c.get("focus") or c["id"] in _MEMBER or re.search("matcha|抹茶|말차", c["name"], re.I))

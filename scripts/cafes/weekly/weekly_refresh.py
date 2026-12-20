@@ -307,7 +307,7 @@ def publish(tmp_d, tmp_p, new, old):
         subprocess.run(["git", "checkout", "--", "data/cafes", "public/data"], cwd=REPO)
         raise SystemExit("npm run build failed; nothing was published")
     run(["git", "add", "-A"], cwd=REPO)
-    msg = f"Cafés weekly refresh {TODAY}: {sum(old.values())} -> {sum(new.values())}\n\nCo-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>"
+    msg = f"Cafés weekly refresh {TODAY}: {sum(old.values())} -> {sum(new.values())}\n\nCo-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>\n[skip-cd]"      # OWNER RULE 2026-12-15: no extra Amplify build; the change goes live with the daily FX-rate build
     run(["git", "commit", "-q", "-m", msg], cwd=REPO)
     run(["git", "pull", "-q", "--rebase", "--autostash", "origin", "main"], cwd=REPO)     # daily bots (FX, news) push while a long crawl runs
     run(["git", "push", "-q", "origin", "main"], cwd=REPO)
