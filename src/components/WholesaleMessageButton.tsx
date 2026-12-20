@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "@/i18n/Link";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
@@ -56,6 +57,7 @@ function CafeButtons({ slug, name, website, cafe }: { slug: string; name: string
         </button>}
         <button type="button" onClick={() => setAsk("quote")} className={cafe ? quiet : `${quiet} !bg-matcha !text-paper hover:!bg-forest`}>{t("c.wsr.quote.btn")}</button>
         <button type="button" onClick={() => setAsk("sample")} className={quiet}>{t("c.wsr.sample.btn")}</button>
+        <Link href="/how-ordering-works" className={quiet}>{t("c.wsr.how.btn")}</Link>
       </div>
       {ask && <SupplierRequestDialog suppliers={[{ slug, name }]} kind={ask} onClose={() => setAsk(null)} />}
       {closed && (

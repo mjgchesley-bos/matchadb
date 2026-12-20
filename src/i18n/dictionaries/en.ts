@@ -1871,6 +1871,7 @@ export const en = {
   "wsc.lead": "The suppliers you saved, side by side. Every detail is what the supplier states itself; a blank means it does not say.",
   "c.wsr.quote.btn": "Request a quote",
   "c.wsr.sample.btn": "Request a sample",
+  "c.wsr.how.btn": "How ordering works",
   "c.wsr.quote.h": "Request a quote",
   "c.wsr.sample.h": "Request a sample",
   "c.wsr.message.h": "Send a message",

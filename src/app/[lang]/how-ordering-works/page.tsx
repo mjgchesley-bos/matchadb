@@ -19,6 +19,11 @@ export default async function HowOrderingWorksPage({ params }: { params: Promise
   const lang: Locale = raw;
   return (
     <LegalPage lang={lang} englishOnly eyebrow="For cafés" title="How ordering works" updated="December 20, 2026">
+      <p>
+        <strong>Rolling out:</strong> quotes, samples and payment inside MatchaDB are being switched on wholesaler by wholesaler. Until a
+        wholesaler offers them, you agree the quote and how to pay directly with them by message.
+      </p>
+
       <h2>In short</h2>
       <ul>
         <li><strong>You pay nothing extra.</strong> The total on a quote is exactly what you pay. MatchaDB&apos;s fee is paid by the wholesaler, not by you.</li>
