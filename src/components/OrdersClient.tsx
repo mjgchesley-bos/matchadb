@@ -10,6 +10,7 @@ import { TERMS_VERSION, addressLines, money, type Address, type Item } from "@/l
 import { AddressForm, addressReady } from "@/components/AddressForm";
 import { AgreeTerms } from "@/components/AgreeTerms";
 import { FeeCard } from "@/components/FeeCard";
+import { trackingNumber, trackingUrl } from "@/lib/tracking";
 
 type Order = {
   id: string; number: number; side: "cafe" | "supplier"; other: string; other_handle: string; items: Item[];
@@ -189,7 +190,14 @@ export function OrdersClient() {
                 <Link href={`/messages?with=${encodeURIComponent(o.other_handle)}&quote=${o.id}`} className={main}>Review and send quote</Link>
               </p>
             )}
-            {o.tracking && <p className="mt-2 break-words text-ink-muted">Tracking: {o.tracking}</p>}
+            {o.tracking && (
+              <p className="mt-2 break-words text-ink-muted">
+                Tracking: {o.tracking}
+                {trackingNumber(o.tracking) && (
+                  <> · <a href={trackingUrl(trackingNumber(o.tracking)!)} target="_blank" rel="noopener noreferrer" className="text-forest underline">Track this parcel</a></>
+                )}
+              </p>
+            )}
 
             {o.side === "cafe" && (o.pay_route === "other" ? other : enabled) && (o.status === "sent" || o.status === "failed") && (
               <div className="mt-3 flex flex-col gap-3">
@@ -242,7 +250,7 @@ export function OrdersClient() {
               )}
               {o.side === "supplier" && o.status === "paid" && (
                 <>
-                  <input value={tracking[o.id] ?? ""} onChange={(e) => setTracking({ ...tracking, [o.id]: e.target.value })} maxLength={200} placeholder="Tracking number (optional)" aria-label="Tracking number" className="min-w-0 flex-1 rounded-sm border border-line-strong bg-paper px-2.5 py-2 text-sm" />
+                  <input value={tracking[o.id] ?? ""} onChange={(e) => setTracking({ ...tracking, [o.id]: e.target.value })} maxLength={200} placeholder="Carrier and tracking number (optional)" aria-label="Tracking number" className="min-w-0 flex-1 rounded-sm border border-line-strong bg-paper px-2.5 py-2 text-sm" />
                   <button type="button" disabled={busy === o.id} onClick={() => void act(o, "order_shipped")} className={main}>Mark shipped</button>
                 </>
               )}
