@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { supabase } from "@/lib/supabase";
 import { usePayConfig } from "@/lib/use-pay";
+import { FeeCard } from "@/components/FeeCard";
 import { goodsCents, money, toCents, type Item } from "@/lib/pay-money";
 
 type Row = { name: string; qty: string; price: string };
@@ -16,6 +17,7 @@ export function QuoteForm({ withName, handle, from, onSent }: { withName: string
   const [stripeOk, setStripeOk] = useState(false);   // has this wholesaler connected Stripe?
   const [route, setRoute] = useState<"stripe" | "other">("other");
   const [instructions, setInstructions] = useState("");
+  const [hasCard, setHasCard] = useState(false);
   const [allowed, setAllowed] = useState(false);
   const [open, setOpen] = useState(false);
   const [rows, setRows] = useState<Row[]>([EMPTY]);
@@ -79,7 +81,7 @@ export function QuoteForm({ withName, handle, from, onSent }: { withName: string
   });
   const ship = shipping.trim() ? toCents(shipping) : 0;
   const taxCents = tax.trim() ? toCents(tax) : 0;
-  const valid = items.every(Boolean) && ship !== null && taxCents !== null && (!byOther || instructions.trim().length >= 3);
+  const valid = items.every(Boolean) && ship !== null && taxCents !== null && (!byOther || (instructions.trim().length >= 3 && hasCard));
   const total = valid ? goodsCents(items as Item[]) + ship! + taxCents! : null;
   const set = (i: number, k: keyof Row, v: string) => setRows(rows.map((r, n) => (n === i ? { ...r, [k]: v } : r)));
 
@@ -91,7 +93,7 @@ export function QuoteForm({ withName, handle, from, onSent }: { withName: string
     const { data, error } = await supabase().rpc("order_create", { p_with: withName, p_items: items, p_shipping: ship, p_tax: taxCents, p_note: note, p_sample: sample, p_route: route, p_instructions: byOther ? instructions : null });
     setBusy(false);
     const res = data as { ok: boolean; error?: string } | null;
-    if (error || !res?.ok) return setError(res?.error === "sample_size" ? "A sample can be at most $100 of goods. Send it as a regular quote instead." : res?.error === "instructions" ? "Write how the café should pay you (bank details, Wise, PayPal, an invoice, anything you use)." : res?.error === "sample_limit" ? "You have already sent this café 3 samples. Send a regular quote instead." : "The quote could not be sent. Check the amounts and try again.");
+    if (error || !res?.ok) return setError(res?.error === "sample_size" ? "A sample can be at most $100 of goods. Send it as a regular quote instead." : res?.error === "no_card" ? "Add a card for MatchaDB fees first (above)." : res?.error === "instructions" ? "Write how the café should pay you (bank details, Wise, PayPal, an invoice, anything you use)." : res?.error === "sample_limit" ? "You have already sent this café 3 samples. Send a regular quote instead." : "The quote could not be sent. Check the amounts and try again.");
     setOpen(false);
     setRows([EMPTY]);
     setShipping("");
@@ -142,9 +144,10 @@ export function QuoteForm({ withName, handle, from, onSent }: { withName: string
             </div>
           )}
           {byOther && (
-            <div className="flex flex-col gap-1">
+            <div className="flex flex-col gap-2">
+              <FeeCard onChange={setHasCard} />
               <textarea value={instructions} onChange={(e) => setInstructions(e.target.value)} maxLength={600} rows={3} placeholder="How should the café pay you? e.g. bank transfer details, Wise, PayPal, or your own invoice" aria-label="How to pay" className={box} />
-              <p className="text-xs text-ink-faint">The café pays you directly, outside MatchaDB. You mark the order paid when the money arrives. MatchaDB invoices its fee (10% of goods) monthly.</p>
+              <p className="text-xs text-ink-faint">The café pays you directly, outside MatchaDB. You mark the order paid when the money arrives. MatchaDB's fee (10% of goods) is charged to your card on file when you mark the order paid.</p>
             </div>
           )}
           <label className="flex items-start gap-2 text-sm text-ink">

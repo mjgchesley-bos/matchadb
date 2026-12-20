@@ -4,11 +4,13 @@
 --     A sample is at most $100 of goods and at most 3 per café per wholesaler. The quote form ticks the box by itself when the
 --     café's latest request to that wholesaler was a sample request (order_sample_hint).
 --  2. "PAID ANOTHER WAY": a wholesaler without Stripe (or who prefers another method) writes how to pay on the quote
---     (bank transfer, Wise, PayPal, Razorpay, Alipay, their own invoice, anything). Flow:
---        sent -> (café accepts) accepted -> (wholesaler marks paid, with method + reference) paid -> shipped
---     The café can answer "I haven't paid this" and the order goes back to accepted with no fee. MatchaDB's fee on such an
---     order is the same 10% of goods, recorded as 'due' and invoiced to the wholesaler monthly (see the fee_ledger view).
---     A full refund marked by the wholesaler voids the fee. Partial refunds and chargebacks leave it, as on Stripe orders.
+--     (bank transfer, Wise, PayPal, Razorpay, Alipay, their own invoice, anything). MatchaDB's 10% is NEVER on trust:
+--        * to quote this way the wholesaler first puts a CARD ON FILE for MatchaDB's fees (Stripe, on MatchaDB's own account);
+--        * flow: sent -> (café accepts) accepted -> (wholesaler marks paid) paid -> shipped;
+--        * "mark paid" goes through the server, which CHARGES THE FEE TO THAT CARD FIRST; if the card is declined the order
+--          cannot be marked paid (and the wholesaler cannot quote again until the card works);
+--        * a full refund marked by the wholesaler refunds the fee to the card; partial refunds and chargebacks leave it;
+--        * the café can say "I have paid": it is a flag only, shown to the wholesaler and in the owner's fee_exposure view.
 --     Switched OFF until the owner runs:   update public.orders_switch set other_route = true;
 
 alter table public.orders add column if not exists is_sample boolean not null default false;
@@ -17,6 +19,8 @@ alter table public.orders add column if not exists pay_instructions text;
 alter table public.orders add column if not exists pay_method text;
 alter table public.orders add column if not exists pay_reference text;
 alter table public.orders add column if not exists fee_state text;
+alter table public.orders add column if not exists fee_charge text;
+alter table public.orders add column if not exists cafe_paid_claim_at timestamptz;
 
 do $$ declare c text; begin
   select conname into c from pg_constraint where conrelid = 'public.orders'::regclass and contype = 'c' and pg_get_constraintdef(oid) ilike '%(status%' and pg_get_constraintdef(oid) ilike '%shipped%';
@@ -25,7 +29,7 @@ do $$ declare c text; begin
     check (status in ('sent', 'accepted', 'processing', 'paid', 'failed', 'shipped', 'refunded', 'declined', 'cancelled'));
   select conname into c from pg_constraint where conrelid = 'public.orders'::regclass and conname = 'orders_route_check';
   if c is null then
-    alter table public.orders add constraint orders_route_check check (pay_route in ('stripe', 'other') and (fee_state is null or fee_state in ('due', 'invoiced', 'settled', 'void'))
+    alter table public.orders add constraint orders_route_check check (pay_route in ('stripe', 'other') and (fee_state is null or fee_state in ('charged', 'refunded', 'void'))
       and (pay_instructions is null or char_length(pay_instructions) <= 600) and (pay_method is null or char_length(pay_method) <= 80) and (pay_reference is null or char_length(pay_reference) <= 120));
   end if;
 end $$;
@@ -40,6 +44,27 @@ create or replace function public.orders_other_on() returns boolean language sql
 $$;
 revoke all on function public.orders_other_on() from public;
 grant execute on function public.orders_other_on() to authenticated;
+
+-- the card MatchaDB charges its fee to (Stripe customer on MatchaDB's own account). Nothing here is readable from the browser;
+-- billing_mine() shows only brand and last four digits.
+create table if not exists public.supplier_billing (
+  slug text primary key check (slug ~ '^[a-z0-9-]{2,80}$'),
+  stripe_customer text not null unique,
+  payment_method text,
+  brand text,
+  last4 text,
+  livemode boolean not null default false,
+  updated_at timestamptz not null default now()
+);
+alter table public.supplier_billing enable row level security;
+revoke all on table public.supplier_billing from anon, authenticated;
+create or replace function public.billing_mine() returns json language sql stable security definer set search_path = public as $$
+  select coalesce((select json_build_object('has_card', b.payment_method is not null, 'brand', b.brand, 'last4', b.last4)
+    from public.supplier_billing b join public.supplier_owners x on x.slug = b.slug where x.user_id = auth.uid() order by x.created_at limit 1),
+    json_build_object('has_card', false));
+$$;
+revoke all on function public.billing_mine() from public, anon;
+grant execute on function public.billing_mine() to authenticated;
 
 -- the fee on one order: none for samples; 10% of goods; none before fee_free_until; none after 12 months from the café's first paid, non-sample order
 create or replace function public.order_fee_for(o public.orders) returns integer language plpgsql stable security definer set search_path = public as $$
@@ -88,6 +113,7 @@ begin
   if route not in ('stripe', 'other') then return json_build_object('ok', false, 'error', 'route'); end if;
   if route = 'stripe' and not exists (select 1 from public.supplier_payments p where p.slug = s and p.charges_enabled) then return json_build_object('ok', false, 'error', 'no_stripe'); end if;
   if route = 'other' and (not public.orders_other_on() or instr is null or char_length(instr) < 3) then return json_build_object('ok', false, 'error', 'instructions'); end if;
+  if route = 'other' and not exists (select 1 from public.supplier_billing b where b.slug = s and b.payment_method is not null) then return json_build_object('ok', false, 'error', 'no_card'); end if;
   if jsonb_typeof(p_items) is distinct from 'array' or jsonb_array_length(p_items) not between 1 and 20 then return json_build_object('ok', false, 'error', 'items'); end if;
   for it in select * from jsonb_array_elements(p_items) loop
     n := btrim(coalesce(it->>'name', ''));
@@ -152,46 +178,90 @@ end $$;
 revoke all on function public.order_accept(uuid) from public, anon;
 grant execute on function public.order_accept(uuid) to authenticated;
 
--- the wholesaler has been paid: records how, and MatchaDB's fee for the monthly invoice
-create or replace function public.order_mark_paid(p_id uuid, p_method text, p_reference text) returns boolean language plpgsql security definer set search_path = public as $$
-declare o public.orders%rowtype; m text := left(btrim(coalesce(p_method, '')), 80);
-begin
-  if char_length(m) < 2 then return false; end if;
-  select * into o from public.orders where id = p_id and supplier_user = auth.uid() and pay_route = 'other' and status = 'accepted' for update;
-  if not found then return false; end if;
-  update public.orders set status = 'paid', paid_at = now(), pay_method = m, pay_reference = nullif(left(btrim(coalesce(p_reference, '')), 120), ''),
-    fee_cents = public.order_fee_for(o), fee_state = 'due', updated_at = now() where id = o.id;
-  if o.cafe_user is not null then
-    insert into public.messages (sender_id, recipient_id, body)
-      values (o.supplier_user, o.cafe_user, 'Order #' || o.number || ' is marked paid (' || m || E'). If that is not right, open the order and press "I have not paid this".\n\nhttps://www.matchadb.com/orders?id=' || o.id);
-  end if;
-  return true;
-end $$;
-revoke all on function public.order_mark_paid(uuid, text, text) from public, anon;
-grant execute on function public.order_mark_paid(uuid, text, text) to authenticated;
-
--- the café says it has not paid: back to accepted, no fee. Only before shipping.
-create or replace function public.order_dispute_paid(p_id uuid) returns boolean language plpgsql security definer set search_path = public as $$
+-- the café says it has paid (a flag only: it does not change the status or the fee)
+create or replace function public.order_cafe_paid(p_id uuid) returns boolean language plpgsql security definer set search_path = public as $$
 declare o public.orders%rowtype;
 begin
-  update public.orders set status = 'accepted', paid_at = null, fee_cents = null, fee_state = null, pay_method = null, pay_reference = null, updated_at = now()
-    where id = p_id and cafe_user = auth.uid() and pay_route = 'other' and status = 'paid' returning * into o;
+  update public.orders set cafe_paid_claim_at = coalesce(cafe_paid_claim_at, now()), updated_at = now()
+    where id = p_id and cafe_user = auth.uid() and pay_route = 'other' and status = 'accepted' returning * into o;
   if not found then return false; end if;
   if o.supplier_user is not null then
     insert into public.messages (sender_id, recipient_id, body)
-      values (o.cafe_user, o.supplier_user, 'Order #' || o.number || E' was marked paid, but the café says it has not paid. It is back to "accepted".\n\nhttps://www.matchadb.com/orders?id=' || o.id);
+      values (o.cafe_user, o.supplier_user, 'The café says it has paid for order #' || o.number || E'. Please check your account and mark the order paid.\n\nhttps://www.matchadb.com/orders?id=' || o.id);
   end if;
   return true;
 end $$;
-revoke all on function public.order_dispute_paid(uuid) from public, anon;
-grant execute on function public.order_dispute_paid(uuid) to authenticated;
+revoke all on function public.order_cafe_paid(uuid) from public, anon;
+grant execute on function public.order_cafe_paid(uuid) to authenticated;
 
--- the wholesaler refunded the café in full: the fee is void. (A partial refund leaves the fee.)
-create or replace function public.order_refunded_other(p_id uuid) returns boolean language plpgsql security definer set search_path = public as $$
+-- ---- server only (need the Vault secret): marking paid CHARGES THE FEE FIRST, so MatchaDB's 10% is never on trust
+create or replace function public.pay_billing_get(p_secret text, p_slug text) returns json language plpgsql stable security definer set search_path = public as $$
+begin
+  if not public.pay_secret_ok(p_secret) then raise exception 'not allowed'; end if;
+  return (select row_to_json(b) from public.supplier_billing b where b.slug = p_slug);
+end $$;
+create or replace function public.pay_billing_by_customer(p_secret text, p_customer text) returns json language plpgsql stable security definer set search_path = public as $$
+begin
+  if not public.pay_secret_ok(p_secret) then raise exception 'not allowed'; end if;
+  return (select row_to_json(b) from public.supplier_billing b where b.stripe_customer = p_customer);
+end $$;
+create or replace function public.pay_billing_set(p_secret text, p_slug text, p_customer text, p_pm text, p_brand text, p_last4 text, p_live boolean) returns void
+language plpgsql security definer set search_path = public as $$
+begin
+  if not public.pay_secret_ok(p_secret) then raise exception 'not allowed'; end if;
+  insert into public.supplier_billing (slug, stripe_customer, payment_method, brand, last4, livemode) values (p_slug, p_customer, p_pm, p_brand, p_last4, p_live)
+  on conflict (slug) do update set stripe_customer = excluded.stripe_customer, payment_method = coalesce(excluded.payment_method, public.supplier_billing.payment_method),
+    brand = coalesce(excluded.brand, public.supplier_billing.brand), last4 = coalesce(excluded.last4, public.supplier_billing.last4), livemode = excluded.livemode, updated_at = now();
+end $$;
+-- which listing does this signed-in wholesaler run?
+create or replace function public.pay_supplier_slug(p_secret text, p_user uuid) returns text language plpgsql stable security definer set search_path = public as $$
+begin
+  if not public.pay_secret_ok(p_secret) then raise exception 'not allowed'; end if;
+  return (select x.slug from public.supplier_owners x where x.user_id = p_user order by x.created_at limit 1);
+end $$;
+
+-- what the server needs to charge the fee for marking this order paid
+create or replace function public.pay_markpaid_info(p_secret text, p_order uuid, p_user uuid) returns json language plpgsql stable security definer set search_path = public as $$
+declare o public.orders%rowtype; b public.supplier_billing%rowtype;
+begin
+  if not public.pay_secret_ok(p_secret) then raise exception 'not allowed'; end if;
+  select * into o from public.orders where id = p_order and supplier_user = p_user and pay_route = 'other' and status = 'accepted';
+  if not found then return null; end if;
+  select * into b from public.supplier_billing where slug = o.slug and payment_method is not null;
+  if not found then return json_build_object('error', 'no_card'); end if;
+  return json_build_object('number', o.number, 'fee_cents', public.order_fee_for(o), 'customer', b.stripe_customer, 'payment_method', b.payment_method, 'livemode', b.livemode);
+end $$;
+create or replace function public.pay_markpaid_done(p_secret text, p_order uuid, p_user uuid, p_method text, p_reference text, p_fee integer, p_charge text) returns boolean
+language plpgsql security definer set search_path = public as $$
+declare o public.orders%rowtype; m text := left(btrim(coalesce(p_method, '')), 80);
+begin
+  if not public.pay_secret_ok(p_secret) then raise exception 'not allowed'; end if;
+  if char_length(m) < 2 then return false; end if;
+  update public.orders set status = 'paid', paid_at = now(), pay_method = m, pay_reference = nullif(left(btrim(coalesce(p_reference, '')), 120), ''),
+    fee_cents = p_fee, fee_charge = p_charge, fee_state = case when p_fee > 0 then 'charged' end, updated_at = now()
+    where id = p_order and supplier_user = p_user and pay_route = 'other' and status = 'accepted' returning * into o;
+  if not found then return false; end if;
+  if o.cafe_user is not null then
+    insert into public.messages (sender_id, recipient_id, body)
+      values (o.supplier_user, o.cafe_user, 'Order #' || o.number || ' is marked paid (' || m || E').\n\nhttps://www.matchadb.com/orders?id=' || o.id);
+  end if;
+  return true;
+end $$;
+-- full refund of an order paid another way: the fee goes back to the card
+create or replace function public.pay_feerefund_info(p_secret text, p_order uuid, p_user uuid) returns json language plpgsql stable security definer set search_path = public as $$
 declare o public.orders%rowtype;
 begin
-  update public.orders set status = 'refunded', fee_state = 'void', updated_at = now()
-    where id = p_id and supplier_user = auth.uid() and pay_route = 'other' and status in ('paid', 'shipped') returning * into o;
+  if not public.pay_secret_ok(p_secret) then raise exception 'not allowed'; end if;
+  select * into o from public.orders where id = p_order and supplier_user = p_user and pay_route = 'other' and status in ('paid', 'shipped');
+  if not found then return null; end if;
+  return json_build_object('number', o.number, 'charge', o.fee_charge, 'fee_cents', coalesce(o.fee_cents, 0));
+end $$;
+create or replace function public.pay_feerefund_done(p_secret text, p_order uuid, p_user uuid) returns boolean language plpgsql security definer set search_path = public as $$
+declare o public.orders%rowtype;
+begin
+  if not public.pay_secret_ok(p_secret) then raise exception 'not allowed'; end if;
+  update public.orders set status = 'refunded', fee_state = case when fee_state = 'charged' then 'refunded' else fee_state end, updated_at = now()
+    where id = p_order and supplier_user = p_user and pay_route = 'other' and status in ('paid', 'shipped') returning * into o;
   if not found then return false; end if;
   if o.cafe_user is not null then
     insert into public.messages (sender_id, recipient_id, body)
@@ -199,8 +269,10 @@ begin
   end if;
   return true;
 end $$;
-revoke all on function public.order_refunded_other(uuid) from public, anon;
-grant execute on function public.order_refunded_other(uuid) to authenticated;
+revoke all on function public.pay_billing_get(text, text), public.pay_billing_by_customer(text, text), public.pay_billing_set(text, text, text, text, text, text, boolean), public.pay_supplier_slug(text, uuid),
+  public.pay_markpaid_info(text, uuid, uuid), public.pay_markpaid_done(text, uuid, uuid, text, text, integer, text), public.pay_feerefund_info(text, uuid, uuid), public.pay_feerefund_done(text, uuid, uuid) from public;
+grant execute on function public.pay_billing_get(text, text), public.pay_billing_by_customer(text, text), public.pay_billing_set(text, text, text, text, text, text, boolean), public.pay_supplier_slug(text, uuid),
+  public.pay_markpaid_info(text, uuid, uuid), public.pay_markpaid_done(text, uuid, uuid, text, text, integer, text), public.pay_feerefund_info(text, uuid, uuid), public.pay_feerefund_done(text, uuid, uuid) to anon, authenticated;
 
 -- decline / withdraw also works on an accepted quote that has not been paid
 create or replace function public.order_close(p_id uuid) returns boolean language plpgsql security definer set search_path = public as $$
@@ -221,7 +293,7 @@ language sql stable security definer set search_path = public as $$
     'other_handle', public.dm_handle(case when o.supplier_user = auth.uid() then o.cafe_user else o.supplier_user end),
     'items', o.items, 'goods_cents', o.goods_cents, 'shipping_cents', o.shipping_cents, 'tax_cents', o.tax_cents, 'total_cents', o.total_cents,
     'fee_cents', case when o.supplier_user = auth.uid() then o.fee_cents end,
-    'fee_state', case when o.supplier_user = auth.uid() then o.fee_state end,
+    'fee_state', case when o.supplier_user = auth.uid() then o.fee_state end, 'cafe_paid_claim_at', o.cafe_paid_claim_at,
     'is_sample', o.is_sample, 'pay_route', o.pay_route, 'pay_instructions', o.pay_instructions, 'pay_method', o.pay_method, 'pay_reference', o.pay_reference,
     -- the wholesaler sees the address once the order is accepted or paid for; the café sees its own
     'ship_to', case when o.cafe_user = auth.uid() or o.status in ('processing', 'paid', 'shipped') then o.ship_to end,
@@ -248,10 +320,11 @@ begin
     'open_sessions', (select coalesce(json_agg(s.session_id), '[]'::json) from public.order_sessions s where s.order_id = o.id and s.created_at > now() - interval '1 day'));
 end $$;
 
--- OWNER ONLY: what each wholesaler owes for orders paid another way. Not readable by the site or by members.
-create or replace view public.fee_ledger as
-  select o.slug, date_trunc('month', o.paid_at)::date as month, o.fee_state, count(*) as orders, sum(o.goods_cents) / 100.0 as goods_usd, sum(o.fee_cents) / 100.0 as fee_usd
-  from public.orders o where o.pay_route = 'other' and o.fee_state in ('due', 'invoiced') group by 1, 2, 3 order by 2 desc, 1;
-revoke all on public.fee_ledger from public, anon, authenticated;
+-- OWNER ONLY: orders paid another way where the café says it has paid but the wholesaler has not marked it paid for 3+ days
+-- (the only place a fee could slip: follow up with the wholesaler). Not readable by the site or by members.
+create or replace view public.fee_exposure as
+  select o.number, o.slug, o.goods_cents / 100.0 as goods_usd, round(o.goods_cents * 0.10) / 100.0 as fee_usd, o.cafe_paid_claim_at
+  from public.orders o where o.pay_route = 'other' and o.status = 'accepted' and o.cafe_paid_claim_at < now() - interval '3 days' and not o.is_sample order by o.cafe_paid_claim_at;
+revoke all on public.fee_exposure from public, anon, authenticated;
 
 select 'orders_samples_routes.sql done' as result;

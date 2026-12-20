@@ -9,11 +9,12 @@ import { payPost, usePayConfig } from "@/lib/use-pay";
 import { TERMS_VERSION, addressLines, money, type Address, type Item } from "@/lib/pay-money";
 import { AddressForm, addressReady } from "@/components/AddressForm";
 import { AgreeTerms } from "@/components/AgreeTerms";
+import { FeeCard } from "@/components/FeeCard";
 
 type Order = {
   id: string; number: number; side: "cafe" | "supplier"; other: string; other_handle: string; items: Item[];
   goods_cents: number; shipping_cents: number; tax_cents: number; total_cents: number; fee_cents: number | null; is_sample?: boolean;
-  pay_route?: "stripe" | "other"; pay_instructions?: string | null; pay_method?: string | null; pay_reference?: string | null; fee_state?: string | null;
+  pay_route?: "stripe" | "other"; pay_instructions?: string | null; pay_method?: string | null; pay_reference?: string | null; fee_state?: string | null; cafe_paid_claim_at?: string | null;
   note: string | null; status: string; tracking: string | null; created_at: string; ship_to: Address | null; reorder_asked_at: string | null;
 };
 
@@ -92,10 +93,27 @@ export function OrdersClient() {
     if (!ok || ok.error || !ok.data) setError({ id: o.id, text: "That did not work. Please check the delivery address and try again." });
     await load();
   }
-  async function act(o: Order, fn: "order_close" | "order_shipped" | "order_reorder" | "order_dispute_paid" | "order_refunded_other" | "order_mark_paid") {
+  // marking paid charges MatchaDB's fee to the card on file first; a full refund returns it
+  async function markPaid(o: Order) {
     setBusy(o.id);
     setError(null);
-    const args = fn === "order_shipped" ? { p_id: o.id, p_tracking: tracking[o.id] ?? "" } : fn === "order_mark_paid" ? { p_id: o.id, p_method: method[o.id] ?? "", p_reference: reference[o.id] ?? "" } : { p_id: o.id };
+    const r = await payPost<{ ok: boolean; error?: string }>("/api/pay/mark-paid", { order: o.id, method: method[o.id] ?? "", reference: reference[o.id] ?? "" });
+    setBusy(null);
+    if (!r?.ok) setError({ id: o.id, text: r?.error === "card" ? "Your card for MatchaDB fees was declined, so the order was not marked paid. Change the card and try again." : r?.error === "no_card" ? "Add a card for MatchaDB fees first." : "That did not work. Please reload and try again." });
+    await load();
+  }
+  async function refundOther(o: Order) {
+    setBusy(o.id);
+    setError(null);
+    const r = await payPost<{ ok: boolean }>("/api/pay/fee-refund", { order: o.id });
+    setBusy(null);
+    if (!r?.ok) setError({ id: o.id, text: "That did not work. Please reload and try again." });
+    await load();
+  }
+  async function act(o: Order, fn: "order_close" | "order_shipped" | "order_reorder" | "order_cafe_paid") {
+    setBusy(o.id);
+    setError(null);
+    const args = fn === "order_shipped" ? { p_id: o.id, p_tracking: tracking[o.id] ?? "" } : { p_id: o.id };
     const { data, error } = await supabase().rpc(fn, args);
     setBusy(null);
     if (error || !data) setError({ id: o.id, text: "That did not work. Please reload and try again." });
@@ -109,6 +127,7 @@ export function OrdersClient() {
   return (
     <div className="mt-6 flex flex-col gap-5">
       {test && enabled && <p className="text-sm text-ink-muted">Test mode: no real money moves.</p>}
+      {other && orders.some((o) => o.side === "supplier") && <FeeCard />}
       {sorted.map((o) => (
         <article key={o.id} className={`rounded-sm border bg-paper-raised ${o.id === focus ? "border-matcha" : "border-line"}`}>
           <header className="flex flex-wrap items-center justify-between gap-2 border-b border-line px-4 py-3">
@@ -177,14 +196,21 @@ export function OrdersClient() {
                 <>
                   <input value={method[o.id] ?? ""} onChange={(e) => setMethod({ ...method, [o.id]: e.target.value })} maxLength={80} placeholder="Paid by (e.g. Wise, bank transfer)" aria-label="How you were paid" className="min-w-0 flex-1 rounded-sm border border-line-strong bg-paper px-2.5 py-2 text-sm" />
                   <input value={reference[o.id] ?? ""} onChange={(e) => setReference({ ...reference, [o.id]: e.target.value })} maxLength={120} placeholder="Reference (optional)" aria-label="Payment reference" className="min-w-0 flex-1 rounded-sm border border-line-strong bg-paper px-2.5 py-2 text-sm" />
-                  <button type="button" disabled={busy === o.id || (method[o.id] ?? "").trim().length < 2} onClick={() => void act(o, "order_mark_paid")} className={main}>Mark paid</button>
+                  <button type="button" disabled={busy === o.id || (method[o.id] ?? "").trim().length < 2} onClick={() => void markPaid(o)} className={main}>Mark paid (charges MatchaDB&apos;s fee)</button>
                 </>
               )}
-              {o.side === "cafe" && o.pay_route === "other" && o.status === "paid" && (
-                <button type="button" disabled={busy === o.id} onClick={() => void act(o, "order_dispute_paid")} className="text-xs text-ink-faint underline">I have not paid this</button>
+              {o.side === "cafe" && o.pay_route === "other" && o.status === "accepted" && (
+                o.cafe_paid_claim_at ? (
+                  <span className="text-sm text-forest" role="status">You told {o.other} you have paid.</span>
+                ) : (
+                  <button type="button" disabled={busy === o.id} onClick={() => void act(o, "order_cafe_paid")} className="rounded-full border border-matcha px-4 py-1.5 text-sm font-medium text-forest hover:bg-matcha-soft">I have paid</button>
+                )
+              )}
+              {o.side === "supplier" && o.pay_route === "other" && o.status === "accepted" && o.cafe_paid_claim_at && (
+                <span className="basis-full text-sm font-medium text-forest">{o.other} says it has paid. Check your account, then mark the order paid.</span>
               )}
               {o.side === "supplier" && o.pay_route === "other" && (o.status === "paid" || o.status === "shipped") && (
-                <button type="button" disabled={busy === o.id} onClick={() => void act(o, "order_refunded_other")} className="text-xs text-ink-faint underline">Refunded in full</button>
+                <button type="button" disabled={busy === o.id} onClick={() => void refundOther(o)} className="text-xs text-ink-faint underline">Refunded in full</button>
               )}
               {(o.status === "sent" || o.status === "failed" || o.status === "accepted") && (
                 <button type="button" disabled={busy === o.id} onClick={() => void act(o, "order_close")} className="text-xs text-ink-faint underline">
