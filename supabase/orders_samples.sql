@@ -80,3 +80,19 @@ begin
     'fee_cents', fee, 'stripe_account', p.stripe_account, 'livemode', p.livemode,
     'open_sessions', (select coalesce(json_agg(s.session_id), '[]'::json) from public.order_sessions s where s.order_id = o.id and s.created_at > now() - interval '1 day'));
 end $$;
+
+-- the quote form ticks "sample" by itself when the café's latest request to this wholesaler was a sample request
+-- (made from our sample button) and no quote has been sent since. The wholesaler can still untick it.
+create or replace function public.order_sample_hint(p_with text) returns boolean
+language plpgsql stable security definer set search_path = public as $$
+declare me uuid := auth.uid(); o uuid; s text; r record;
+begin
+  s := public.order_quote_slug(p_with);
+  if s is null then return false; end if;
+  o := public.dm_resolve(p_with);
+  select kind, created_at into r from public.supplier_requests where cafe_user = o and slug = s and kind in ('sample', 'quote') order by created_at desc limit 1;
+  if not found or r.kind <> 'sample' or r.created_at < now() - interval '60 days' then return false; end if;
+  return not exists (select 1 from public.orders where supplier_user = me and cafe_user = o and created_at > r.created_at);
+end $$;
+revoke all on function public.order_sample_hint(text) from public, anon;
+grant execute on function public.order_sample_hint(text) to authenticated;

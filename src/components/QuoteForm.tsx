@@ -34,6 +34,8 @@ export function QuoteForm({ withName, handle, from, onSent }: { withName: string
       const { data, error } = await sb.rpc("order_quote_slug", { p_with: withName });
       if (!live || error || !data) return;
       setAllowed(true);
+      const hint = await sb.rpc("order_sample_hint", { p_with: withName });   // the café asked for a sample: tick it for them
+      if (live && hint.data === true) setSample(true);
       // one tap instead of retyping: their listed products, and the last quote to this café
       const [mine, past] = await Promise.all([sb.from("business_products").select("name, price").order("created_at"), sb.rpc("orders_mine")]);
       if (!live) return;
