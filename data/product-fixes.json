@@ -98,5 +98,55 @@
   "region": "Yame",
   "why": "Stated as the origin on the seller's product page",
   "checked": "2026-12-14"
+ },
+ "David's Tea||Grand Cru Matcha": {
+  "source_url": "https://davidstea.com/en-us/products/organic-grand-cru-matcha",
+  "why": "The old product page now returns 404; the same product is at this address on the brand's own site",
+  "checked": "2026-12-20"
+ },
+ "David's Tea||Matcha Matsu": {
+  "source_url": "https://davidstea.com/en-us/products/organic-matcha-matsu",
+  "why": "The old product page now returns 404; the same product is at this address on the brand's own site",
+  "checked": "2026-12-20"
+ },
+ "David's Tea||Organic Banana Matcha": {
+  "source_url": "https://davidstea.com/en-us/products/organic-banana-matcha",
+  "why": "The old product page now returns 404; the same product is at this address on the brand's own site",
+  "checked": "2026-12-20"
+ },
+ "David's Tea||Organic Blueberry Matcha": {
+  "source_url": "https://davidstea.com/en-us/products/organic-blueberry-matcha",
+  "why": "The old product page now returns 404; the same product is at this address on the brand's own site",
+  "checked": "2026-12-20"
+ },
+ "David's Tea||Organic Cherry Blossom Matcha": {
+  "source_url": "https://davidstea.com/en-us/products/organic-cherry-blossom-matcha",
+  "why": "The old product page now returns 404; the same product is at this address on the brand's own site",
+  "checked": "2026-12-20"
+ },
+ "David's Tea||Organic Lemonade Matcha": {
+  "source_url": "https://davidstea.com/en-us/products/organic-lemonade-matcha",
+  "why": "The old product page now returns 404; the same product is at this address on the brand's own site",
+  "checked": "2026-12-20"
+ },
+ "David's Tea||Organic Piña Colada Matcha": {
+  "source_url": "https://davidstea.com/en-us/products/organic-pina-colada-matcha",
+  "why": "The old product page now returns 404; the same product is at this address on the brand's own site",
+  "checked": "2026-12-20"
+ },
+ "David's Tea||Vanilla Matcha": {
+  "source_url": "https://davidstea.com/en-us/products/organic-vanilla-matcha",
+  "why": "The old product page now returns 404; the same product is at this address on the brand's own site",
+  "checked": "2026-12-20"
+ },
+ "Zenkyu||Single Origin - Okumidori": {
+  "source_url": "https://zenkyumatcha.com/products/single-origin-okumidori-uji",
+  "why": "The old product page now returns 404; the same product is at this address on the brand's own site",
+  "checked": "2026-12-20"
+ },
+ "Matcha Ninja||Matcha Ninja - 30 SERVING": {
+  "source_url": "https://www.matchaninja.com/products/matcha-ninja-30-serving-eu",
+  "why": "The old product page now returns 404; the same product is at this address on the brand's own site",
+  "checked": "2026-12-20"
  }
 }

@@ -33,5 +33,327 @@
     "reason": "Listed twice: same product page as /products/113, which is kept.",
     "sourceUrl": "https://global.fukujuen.com/products/powdered-japanese-tea-matcha-kotobuki-no-shiro-20g",
     "checkedDate": "2026-12-13"
+  },
+  {
+    "brand": "Tsuki Matcha",
+    "product": "L'Original - Grade Ceremonial",
+    "reason": "The brand's page for this product (/en/products/original) now serves Le Miyazaki, grade cérémonial at 29.99 EUR, which is already listed as its own product; the record was a stale duplicate of it.",
+    "sourceUrl": "https://tsukimatcha.com/en/products/original",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Aiya",
+    "product": "Sweetened Roasted Matcha To Go Sticks",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://aiya-america.com/sweetened-roasted-matcha-to-go-sticks/",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "DoMatcha",
+    "product": "Digest Specialty Health Blend Organic Tea",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://domatcha.com/products/digest-green-mix",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Encha",
+    "product": "Matcha Latte Powder - Keto Collagen",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://encha.com/products/encha-matcha-latte-powder-keto-collagen-matcha-powder",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Encha",
+    "product": "Matcha Latte Powder - Reishi Mushroom",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://encha.com/products/encha-matcha-latte-powder-reishi-mushroom",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Encha",
+    "product": "Matcha Latte Powder - Vanilla",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://encha.com/products/encha-matcha-latte-powder-vanilla-matcha",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Encha",
+    "product": "Matcha Latte Powder Sweetened - Lightly Sweet",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://encha.com/products/encha-matcha-latte-powder-sweetened-lightly-sweet-matcha-powder",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Epic Matcha",
+    "product": "Ceremonial Grade Matcha",
+    "reason": "The brand's website no longer resolves (domain lookup failed on 2026-12-14 and again on 2026-12-20), so the product cannot be bought or checked.",
+    "sourceUrl": "https://shop.epicmatcha.com/products/ceremonial-grade-matcha-from-japan",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Epic Matcha",
+    "product": "Culinary Grade Matcha",
+    "reason": "The brand's website no longer resolves (domain lookup failed on 2026-12-14 and again on 2026-12-20), so the product cannot be bought or checked.",
+    "sourceUrl": "https://shop.epicmatcha.com/products/culinary-grade-matcha-from-japan",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Horii Shichimeien",
+    "product": "Reiwa 7 (2025) Kansai Tea Competition Award-Winning Matcha",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://horiishichimeien.com/en/products/reiwa-7-2025-kansai-tea-competition-award-winning-matcha",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Horii Shichimeien",
+    "product": "Reiwa 7 (2025) Kansai Tea Competition Prize-Winning Matcha",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://horiishichimeien.com/en/products/reiwa-7-2025-kansai-tea-competition-awarded-matcha",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Horii Shichimeien",
+    "product": "Uji Fudo (Terroir of Uji)",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://horiishichimeien.com/en/products/uji-fudo-terroir-of-uji-uji-of-uji",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Kiss Me Organics",
+    "product": "Ceremonial Grade Matcha",
+    "reason": "The brand's website no longer resolves (domain lookup failed on 2026-12-14 and again on 2026-12-20), so the product cannot be bought or checked.",
+    "sourceUrl": "https://us.kissmeorganics.com/shop/ceremonial-matcha/",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Kiss Me Organics",
+    "product": "Culinary Grade Matcha",
+    "reason": "The brand's website no longer resolves (domain lookup failed on 2026-12-14 and again on 2026-12-20), so the product cannot be bought or checked.",
+    "sourceUrl": "https://us.kissmeorganics.com/shop/culinary-matcha/",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Kiss Me Organics",
+    "product": "Matcha Capsules",
+    "reason": "The brand's website no longer resolves (domain lookup failed on 2026-12-14 and again on 2026-12-20), so the product cannot be bought or checked.",
+    "sourceUrl": "https://us.kissmeorganics.com/shop/matcha-capsule/",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Kiss Me Organics",
+    "product": "Vita Matcha",
+    "reason": "The brand's website no longer resolves (domain lookup failed on 2026-12-14 and again on 2026-12-20), so the product cannot be bought or checked.",
+    "sourceUrl": "https://us.kissmeorganics.com/shop/vita-matcha/",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Maeda-en",
+    "product": "NAKED MATCHA Organic Matcha Green Tea Powder",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://maeda-en.com/collections/matcha/products/naked-matcha-organic-matcha",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Morihan",
+    "product": "Hyo-Matcha Ryoryoku",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://tea-and-coffee.shop/view/item/000000000119",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "My Matcha Life",
+    "product": "Foodie's Matcha (Culinary Grade)",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://shop.mymatchalife.com/products/foodies-matcha-3-5oz",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Navitas Organics",
+    "product": "Instant Matcha Latte Mix",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://navitasorganics.com/products/matcha-latte",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Rocky's",
+    "product": "SC Koshun",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://www.rockysmatcha.com/products/rockys-matcha-single-cultivar-koshun-matcha-20g",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Rocky's",
+    "product": "SC Saeakari",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://www.rockysmatcha.com/products/rockys-matcha-single-cultivar-saeakari-matcha-20g",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Rocky's",
+    "product": "SC Samidori",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://www.rockysmatcha.com/products/rockys-matcha-for-awake-ny-single-cultivar-samidori-matcha-20g",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "TeaDealers",
+    "product": "Asahi 6007",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://www.teadealers.com/products/japan-asahi-6007-matcha",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Ujido",
+    "product": "Sweet Matcha Latte",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://ujido.com/products/sweet-matcha-16oz",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Zenkyu",
+    "product": "Nishio Blend - Asahi & Samidori",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://zenkyumatcha.com/products/nishio-blend-asahi-samidori-20g",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Howdy Matcha",
+    "product": "Year of the Horse Matcha",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://howdymatcha.co/products/year-of-the-horse",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Whisk Matcha",
+    "product": "Chokudai Matcha (勅題抹茶)30g",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://whiskmatcha.ca/products/30g",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Matcha Botanicals",
+    "product": "Vanilla | Ceremonial Matcha",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://matchabotanicals.com/products/vanille-matcha",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Gotcha Matcha",
+    "product": "Gotcha Matcha Cafe Grade 100g Pouch - For Immunity and Energy",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://gotchamatcha.com/products/gotcha-matcha-cafe-grade-100g-pouch-for-immunity-and-energy",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Kyoto Yamasan",
+    "product": "Well-Balanced Japanese Café Grade Matcha AKASHI",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://kyotoyamasan-onlinestore.com/products/cafe-grade-matcha-akashi-50g",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Fukujuen",
+    "product": "Sweetened Matcha",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://global.fukujuen.com/products/new-arrival-japanese-tea-sweetened-matcha-100g-bag",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Encha",
+    "product": "Matcha Latte Powder - Lavender",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://encha.com/products/encha-matcha-latte-powder-lavender",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Rocky's",
+    "product": "rocky's matcha Minamisatsuma Ceremonial Blend",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://www.rockysmatcha.com/products/rockys-matcha-minamisatsuma-ceremonial-blend-1kg",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Rocky's",
+    "product": "rocky's matcha Kyotanabe Ceremonial Blend",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://www.rockysmatcha.com/products/rockys-matcha-kyotanabe-ceremonial-blend-1kg",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Rocky's",
+    "product": "rocky's matcha Kira",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://www.rockysmatcha.com/products/rockys-matcha-kira-1kg",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Rocky's",
+    "product": "rocky's matcha Tsuyuhikari",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://www.rockysmatcha.com/products/rockys-matcha-tsuyuhikari-1kg",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Rocky's",
+    "product": "rocky's matcha Yabukita",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://www.rockysmatcha.com/products/rockys-matcha-yabukita-1kg",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Rocky's",
+    "product": "rocky's matcha Saemidori",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://www.rockysmatcha.com/products/rockys-matcha-saemidori-1kg",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Rocky's",
+    "product": "rocky's matcha Asahina",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://www.rockysmatcha.com/products/rockys-matcha-ryokuan-1kg",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Rocky's",
+    "product": "rocky's matcha Minami Ceremonial Blend",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://www.rockysmatcha.com/products/rockys-matcha-minami-ceremonial-blend-1kg",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Rocky's",
+    "product": "rocky's matcha Sasaki Ceremonial Blend",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://www.rockysmatcha.com/products/rockys-matcha-sasaki-ceremonial-blend-1kg",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Rocky's",
+    "product": "rocky's matcha Uji Premium Ceremonial Blend",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://www.rockysmatcha.com/products/rockys-matcha-premium-ceremonial-blend-1kg-copy",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "Rocky's",
+    "product": "rocky's matcha Yamabuki",
+    "reason": "The product page returns HTTP 404 (checked 2026-12-14 and again 2026-12-20) and the brand's own site no longer lists a product by this name.",
+    "sourceUrl": "https://www.rockysmatcha.com/products/rockys-matcha-yamabuki-1kg",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "David's Tea",
+    "product": "Organic Cinnamon Bun Matcha",
+    "reason": "The product page returns HTTP 404 and the flavour is absent from David's Tea's own product sitemap (checked 2026-12-20); it appears discontinued.",
+    "sourceUrl": "https://davidstea.com/en-us/products/cinnamon-bun-matcha-organic-50-grams-us",
+    "checkedDate": "2026-12-20"
+  },
+  {
+    "brand": "David's Tea",
+    "product": "Organic Key Lime Matcha",
+    "reason": "The product page returns HTTP 404 and the flavour is absent from David's Tea's own product sitemap (checked 2026-12-20); it appears discontinued.",
+    "sourceUrl": "https://davidstea.com/en-us/products/key-lime-matcha-organic-50-grams",
+    "checkedDate": "2026-12-20"
   }
 ]

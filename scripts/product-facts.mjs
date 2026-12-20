@@ -10,8 +10,8 @@ function applyProductFixes(db, dataDir) {
   for (const [key, f] of Object.entries(JSON.parse(fs.readFileSync(file, "utf-8")))) {
     const [brand, name] = key.split("||");
     db.run(
-      "UPDATE products SET cultivar=COALESCE(?,cultivar), region=COALESCE(?,region) WHERE product_name=? AND brand_id=(SELECT id FROM brands WHERE name=?)",
-      [f.cultivar ?? null, f.region ?? null, name, brand]
+      "UPDATE products SET cultivar=COALESCE(?,cultivar), region=COALESCE(?,region), source_url=COALESCE(?,source_url) WHERE product_name=? AND brand_id=(SELECT id FROM brands WHERE name=?)",
+      [f.cultivar ?? null, f.region ?? null, f.source_url ?? null, name, brand]
     );
   }
 }

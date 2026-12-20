@@ -1869,7 +1869,7 @@
     "id": 72,
     "brand": "David's Tea",
     "product_name": "Grand Cru Matcha",
-    "source_url": "https://davidstea.com/en-us/products/organic-grand-cru-matcha-us",
+    "source_url": "https://davidstea.com/en-us/products/organic-grand-cru-matcha",
     "status": "no_variants_found",
     "httpStatus": 200
   },
@@ -1877,7 +1877,7 @@
     "id": 73,
     "brand": "David's Tea",
     "product_name": "Matcha Matsu",
-    "source_url": "https://davidstea.com/en-us/products/organic-matcha-matsu-us",
+    "source_url": "https://davidstea.com/en-us/products/organic-matcha-matsu",
     "status": "no_variants_found",
     "httpStatus": 200
   },
@@ -1885,25 +1885,52 @@
     "id": 74,
     "brand": "David's Tea",
     "product_name": "Organic Banana Matcha",
-    "source_url": "https://davidstea.com/en-us/products/organic-banana-matcha-us",
-    "status": "no_variants_found",
-    "httpStatus": 200
+    "source_url": "https://davidstea.com/en-us/products/organic-banana-matcha",
+    "status": "ok",
+    "method": "manual_read",
+    "scrapedAt": "2026-12-20T15:00:00.000Z",
+    "variants": [
+      {
+        "label": "1.8 oz (51 g), regular price on the US store",
+        "grams": 51.0291,
+        "priceNative": 17.98,
+        "currency": "USD"
+      }
+    ]
   },
   "75": {
     "id": 75,
     "brand": "David's Tea",
     "product_name": "Organic Blueberry Matcha",
-    "source_url": "https://davidstea.com/en-us/products/organic-blueberry-matcha-us",
-    "status": "no_variants_found",
-    "httpStatus": 200
+    "source_url": "https://davidstea.com/en-us/products/organic-blueberry-matcha",
+    "status": "ok",
+    "method": "manual_read",
+    "scrapedAt": "2026-12-20T15:00:00.000Z",
+    "variants": [
+      {
+        "label": "1.8 oz (51 g), regular price on the US store",
+        "grams": 51.0291,
+        "priceNative": 15.58,
+        "currency": "USD"
+      }
+    ]
   },
   "76": {
     "id": 76,
     "brand": "David's Tea",
     "product_name": "Organic Cherry Blossom Matcha",
-    "source_url": "https://davidstea.com/en-us/products/organic-cherry-blossom-matcha-us",
-    "status": "no_variants_found",
-    "httpStatus": 200
+    "source_url": "https://davidstea.com/en-us/products/organic-cherry-blossom-matcha",
+    "status": "ok",
+    "method": "manual_read",
+    "scrapedAt": "2026-12-20T15:00:00.000Z",
+    "variants": [
+      {
+        "label": "1.8 oz (51 g), regular price on the US store",
+        "grams": 51.0291,
+        "priceNative": 14.48,
+        "currency": "USD"
+      }
+    ]
   },
   "77": {
     "id": 77,
@@ -1942,9 +1969,18 @@
     "id": 80,
     "brand": "David's Tea",
     "product_name": "Organic Lemonade Matcha",
-    "source_url": "https://davidstea.com/en-us/products/organic-lemonade-matcha-us",
-    "status": "no_variants_found",
-    "httpStatus": 200
+    "source_url": "https://davidstea.com/en-us/products/organic-lemonade-matcha",
+    "status": "ok",
+    "method": "manual_read",
+    "scrapedAt": "2026-12-20T15:00:00.000Z",
+    "variants": [
+      {
+        "label": "1.8 oz (51 g), regular price on the US store",
+        "grams": 51.0291,
+        "priceNative": 15.58,
+        "currency": "USD"
+      }
+    ]
   },
   "81": {
     "id": 81,
@@ -2001,9 +2037,18 @@
     "id": 84,
     "brand": "David's Tea",
     "product_name": "Organic Piña Colada Matcha",
-    "source_url": "https://davidstea.com/en-us/products/organic-pina-colada-matcha-us",
-    "status": "no_variants_found",
-    "httpStatus": 200
+    "source_url": "https://davidstea.com/en-us/products/organic-pina-colada-matcha",
+    "status": "ok",
+    "method": "manual_read",
+    "scrapedAt": "2026-12-20T15:00:00.000Z",
+    "variants": [
+      {
+        "label": "1.8 oz (51 g), regular price on the US store",
+        "grams": 51.0291,
+        "priceNative": 17.98,
+        "currency": "USD"
+      }
+    ]
   },
   "85": {
     "id": 85,
@@ -2077,9 +2122,18 @@
     "id": 89,
     "brand": "David's Tea",
     "product_name": "Vanilla Matcha",
-    "source_url": "https://davidstea.com/en-us/products/vanilla-matcha-us",
-    "status": "no_variants_found",
-    "httpStatus": 200
+    "source_url": "https://davidstea.com/en-us/products/organic-vanilla-matcha",
+    "status": "ok",
+    "method": "manual_read",
+    "scrapedAt": "2026-12-20T15:00:00.000Z",
+    "variants": [
+      {
+        "label": "1.8 oz (51 g), regular price on the US store",
+        "grams": 51.0291,
+        "priceNative": 15.58,
+        "currency": "USD"
+      }
+    ]
   },
   "92": {
     "id": 92,
@@ -14264,7 +14318,7 @@
     "id": 726,
     "brand": "Zenkyu",
     "product_name": "Single Origin - Okumidori",
-    "source_url": "https://zenkyumatcha.com/products/single-origin-okumidori-40g",
+    "source_url": "https://zenkyumatcha.com/products/single-origin-okumidori-uji",
     "status": "no_variants_found",
     "httpStatus": 200
   },
@@ -19348,7 +19402,7 @@
     "id": 973,
     "brand": "Matcha Ninja",
     "product_name": "Matcha Ninja - 30 SERVING",
-    "source_url": "https://matchaninja.com/products/matcha-ninja-30-serving-ca",
+    "source_url": "https://www.matchaninja.com/products/matcha-ninja-30-serving-eu",
     "status": "no_variants_found",
     "httpStatus": 200
   },
