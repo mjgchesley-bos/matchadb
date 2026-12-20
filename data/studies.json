@@ -1,7 +1,91 @@
 {
- "generatedAt": "2026-12-13T22:33:56.728Z",
- "count": 838,
+ "generatedAt": "2026-12-20T13:01:58.901Z",
+ "count": 848,
  "studies": [
+  {
+   "id": 1040,
+   "title": "Formulation and Evaluation of Stress-Alleviating Vegan Gummies: In vitro and in vivo Characterization",
+   "authors": [
+    "Chanchal Pagar",
+    "Sanjay Jayprakash Kshirsagar",
+    "Umesh Laddha",
+    "Neelam L. Dashputre",
+    "Janhavi Ganore",
+    "Prashant Adhav"
+   ],
+   "journal": "Indian Journal of Pharmaceutical Education and Research",
+   "year": 2027,
+   "doi": "10.5530/ijper.20273096",
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Observational (human)",
+   "relevance": "mention",
+   "mentions": 1,
+   "topics": [
+    "Cognition, mood and stress",
+    "L-theanine and caffeine",
+    "Food products and applications",
+    "Metabolism and weight"
+   ],
+   "matchaIn": "abstract",
+   "abstract": "Introduction: Stress is a physiological and psychological response to challenging situations, affecting over 75% of adults globally and contributing to various health concerns. There is increasing demand for vegan nutraceutical delivery systems that are effective, palatable, and user-friendly. Materials and Methods: Lion’s Mane Mushroom Extract, Matcha Green Tea, L-Theanine, and Vitamin B12 were selected as bio-actives. Gummies were formulated using plant-based agar and carrageenan through a heat-congealing technique. Texture was optimized using a 32 factorial design. Formulations were assessed for quality parameters, ingredient compatibility (via FT-IR), 60-day stability, and nutritional content. In vivo efficacy was tested in stressed Wistar rats. Results: Optimized gummies were blue, bear-shaped, soft, chewy, elastic, and non-sticky, with a soothing aroma and sweet & citrus flavour. Mean pH was 6.13 (±0.15). Net weight per gummy was 5.76 g, with 18.6% average moisture. Nutritional values (per 100 g) included 183 kcal, 0.25 g protein, 45.6 g carbohydrates, 26.1 g total sugars (20.3 g added), and <0.5 g fat. Texture analysis showed hardness of 180 g, springiness of 4.31 mm, gumminess of 129 g, and chewiness of 5.5 mJ. Gummies remained stable for 60 days. In vivo study showed positive effects on stress-like behaviours, comparable to market alternatives. Conclusion: The developed vegan gummies provide a stable, effective, and consumer-friendly delivery platform for stress-relieving nutraceuticals.",
+   "keywords": [
+    "stress reduction",
+    "nutraceutical delivery systems",
+    "theanine",
+    "vitamin B12",
+    "carrageenan",
+    "texture optimization",
+    "functional food formulation"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://www.ijper.org/article/61/1s/s27.pdf",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 1041,
+   "title": "“Thick Like Pea-soup, Fragrant, and Not Very Palatable”: Western Encounters with Chanoyu and Matcha in Meiji Japan",
+   "authors": [
+    "Rebecca Corbett"
+   ],
+   "journal": "BRILL eBooks",
+   "year": 2026,
+   "doi": "10.1163/9789004776340-007",
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Not classified (no abstract)",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [
+    "Market, culture and sustainability"
+   ],
+   "matchaIn": "title",
+   "abstract": "",
+   "keywords": [
+    "tea ceremony",
+    "matcha",
+    "Meiji period",
+    "Japanese tea culture",
+    "Western perceptions of Japan"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "book"
+  },
   {
    "id": 3,
    "title": "A CE/TA-stratified systematic review and evidence map of matcha and green tea bioactives in endocrine stress regulation: testosterone, cortisol, and the T:C ratio.",
@@ -929,7 +1013,7 @@
     "Hawa Nur Illahi Lubis",
     "Farhan Indra"
    ],
-   "journal": "Journal of Multidisciplinary Science MIKAILALSYS",
+   "journal": "Journal of Multidisciplinary Science: MIKAILALSYS",
    "year": 2026,
    "doi": "10.58578/mikailalsys.v4i2.10040",
    "pmid": null,
@@ -1013,8 +1097,8 @@
     "review-article"
    ],
    "isOa": true,
-   "oaUrl": "https://doi.org/10.3390/foods15162782",
-   "citedBy": 2,
+   "oaUrl": "https://www.mdpi.com/2304-8158/15/16/2782/pdf",
+   "citedBy": 3,
    "sources": [
     "pubmed",
     "openalex",
@@ -1690,7 +1774,7 @@
     "Food products and applications"
    ],
    "matchaIn": "abstract",
-   "abstract": "Imagine Agnes, a barista extraordinaire known for her latte art so intricate it looked like miniature Renaissance paintings. Agnes loved her job, the camaraderie with her colleagues, and the endless stream of caffeine-craving humans she fueled daily. But lately, something had been nagging at her. The café was facing a slump, customers dwindling faster than frothed milk in an unattended cappuccino. The owner, bless his optimistic soul, kept attributing it to \"seasonal fluctuations\" and muttering about \"the fickle nature of the modern coffee consumer.\" Agnes, however, wasn't buying it. She suspected something deeper, a shift in the city's caffeine landscape. Whispers of new cafes popping up like dandelions after spring rain had reached her ears. A trendy matcha spot just down the street was drawing crowds with promises of zen-like tranquility and Instagrammable green drinks. In this chapter: The Story · The Living-Systems Idea · The Math — Spelled Out · In the Markets · Operationalize It · The Luminous Lens · Reflection Prompts · References. Chapter Twelve of The Economics of Interdependence, Volume 4 of the Living Systems Textbooks, a thirty-six-volume arc from economics to finance read through living-systems and complexity science, by Ammanuel Santa Anna (Luminous Prosperity Inc., 2026). The chapter is deposited on its own and as part of the book (doi:10.5281/zenodo.24862910). Read about it at https://economics.hautelumiere.life/. The house: hautelumiere.life. Part of the Luminous Library, held as a public trust: free to read, for everyone, for ever, under the Luminous Library Licence 1.0 (https://hautelumiere.life/library-licence). Every right is reserved to the Author.",
+   "abstract": "The Economics of Interdependence is available as a published edition at https://store.hautelumiere.life/#living-systems-economics. Imagine Agnes, a barista extraordinaire known for her latte art so intricate it looked like miniature Renaissance paintings. Agnes loved her job, the camaraderie with her colleagues, and the endless stream of caffeine-craving humans she fueled daily. But lately, something had been nagging at her. The café was facing a slump, customers dwindling faster than frothed milk in an unattended cappuccino. The owner, bless his optimistic soul, kept attributing it to \"seasonal fluctuations\" and muttering about \"the fickle nature of the modern coffee consumer.\" Agnes, however, wasn't buying it. She suspected something deeper, a shift in the city's caffeine landscape. Whispers of new cafes popping up like dandelions after spring rain had reached her ears. A trendy matcha spot just down the street was drawing crowds with promises of zen-like tranquility and Instagrammable green drinks. In this chapter: The Story · The Living-Systems Idea · The Math — Spelled Out · In the Markets · Operationalize It · The Luminous Lens · Reflection Prompts · References. Chapter Twelve of The Economics of Interdependence, Volume 4 of the Living Systems Textbooks, a thirty-six-volume arc from economics to finance read through living-systems and complexity science, by Ammanuel Santa Anna (Luminous Prosperity Inc., 2026). The chapter is deposited on its own and as part of the book (doi:10.5281/zenodo.24862910). Read about it at https://economics.hautelumiere.life/. The house: hautelumiere.life. Part of the Luminous Library, held as a public trust: free to read, for everyone, for ever, under the Luminous Library Licence 1.0 (https://hautelumiere.life/library-licence). Every right is reserved to the Author.",
    "keywords": [
     "network measurement",
     "network modeling",
@@ -1701,8 +1785,8 @@
    ],
    "mesh": [],
    "pubTypes": [],
-   "isOa": true,
-   "oaUrl": "https://zenodo.org/records/24863232/files/lst-04-the-economics-of-interdependence-ch12.pdf",
+   "isOa": false,
+   "oaUrl": null,
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -1763,7 +1847,7 @@
     "Chenglong Xia",
     "ZHU Yong"
    ],
-   "journal": "DOAJ (DOAJ: Directory of Open Access Journals)",
+   "journal": "Chaye kexue",
    "year": 2026,
    "doi": null,
    "pmid": null,
@@ -1790,8 +1874,8 @@
    ],
    "mesh": [],
    "pubTypes": [],
-   "isOa": false,
-   "oaUrl": null,
+   "isOa": true,
+   "oaUrl": "https://doaj.org/article/9dc96c967064494597938ea0e898d1cf",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -2405,7 +2489,7 @@
     "Sherine Badawy",
     "Aya AEF Nemt-Allah"
    ],
-   "journal": "Egyptian Dental Journal /Egyptian Dental Journal",
+   "journal": "Egyptian Dental Journal",
    "year": 2026,
    "doi": "10.21608/edj.2025.427503.3641",
    "pmid": null,
@@ -2492,7 +2576,59 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 4,
+   "citedBy": 5,
+   "sources": [
+    "pubmed",
+    "openalex",
+    "europepmc"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 1042,
+   "title": "Effects of Commercial Matcha-Based Beverage Formulations on the Color Stability and Surface Gloss of Resin-Based Composites.",
+   "authors": [
+    "Arı SB",
+    "Atamer Durmuş E",
+    "Balçık Ç",
+    "Ulukaradağ G",
+    "Ersöz B"
+   ],
+   "journal": "European journal of dentistry",
+   "year": 2026,
+   "doi": "10.1055/s-0046-1830294",
+   "pmid": "43211681",
+   "pmcid": null,
+   "language": "eng",
+   "design": "In vitro / cell study",
+   "relevance": "subject",
+   "mentions": 13,
+   "topics": [
+    "Skin, oral and dental",
+    "Processing, milling and quality",
+    "Food products and applications"
+   ],
+   "matchaIn": "title",
+   "abstract": "Objectives: This article evaluates the effects of three commercially available matcha-based beverage formulations (conventional Green matcha, spirulina-containing Blue matcha, and beetroot/blackberry-containing Pink berry matcha) on the color stability and surface gloss of three resin-based composites compared with distilled water. Materials and methods: In this in vitro accelerated continuous-immersion study, 96 disc-shaped specimens (n = 8/subgroup) of three resin composites (G-ænial Anterior, Clearfil Majesty Esthetic, Estelite Sigma Quick) were continuously immersed in one of four solutions for 30 days. Color change (CIEDE2000, ΔE00) and surface gloss (60° glossmeter) were measured at baseline and after 7, 14, 21, and 30 days. Statistical analysis: Data were analyzed with a repeated-measures general linear model, with material and solution as between-subject factors and time as the within-subject factor; pairwise comparisons used Bonferroni correction, and 30-day gloss retention was analyzed with a two-way analysis of variance. Results: Immersion solution and time significantly affected color change (p < 0.001); the material main effect did not (p = 0.077), although the material × time interaction was significant (p = 0.002). At 30 days, ΔE00 was 11.27 ± 1.67 for Pink berry matcha, 5.39 ± 0.70 for Blue matcha, 3.83 ± 1.71 for Green matcha, and 2.53 ± 1.37 for distilled water; all four values exceeded the acceptability threshold (1.8), and each matcha formulation differed significantly from distilled water (p < 0.01). Gloss was significantly affected by material, solution, and time (p ≤ 0.001), with a significant material × solution interaction (p = 0.024). At 30 days, gloss was significantly lower in all matcha groups than in distilled water (p < 0.001), whereas 30-day gloss retention in the matcha-exposed groups (73-80%) did not differ significantly among materials (p = 0.310). Conclusion: Within the limitations of this accelerated protocol, commercial matcha-based beverages, particularly the Pink berry matcha formulation, produced greater color change and gloss reduction than distilled water in resin composites. Color change depended mainly on immersion solution and time, and absolute gloss differences among materials largely reflected baseline gloss. These findings are product-level and require confirmation under more clinically representative exposure conditions.",
+   "keywords": [
+    "composite resin",
+    "color stability",
+    "surface gloss",
+    "beverage staining",
+    "Spirulina",
+    "beetroot",
+    "blackberry",
+    "accelerated aging",
+    "dental restorations",
+    "stain resistance",
+    "CIEDE2000 color difference",
+    "gloss retention"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://doi.org/10.1055/s-0046-1830294",
+   "citedBy": 0,
    "sources": [
     "pubmed",
     "openalex",
@@ -3525,7 +3661,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 0,
+   "citedBy": 1,
    "sources": [
     "openalex"
    ],
@@ -3541,7 +3677,7 @@
     "Gusti Fauza",
     "Norhashila Hashim"
    ],
-   "journal": "IOP Conference Series Earth and Environmental Science",
+   "journal": "IOP Conference Series: Earth and Environmental Science",
    "year": 2026,
    "doi": "10.1088/1755-1315/1584/1/012068",
    "pmid": null,
@@ -3571,7 +3707,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://iopscience.iop.org/article/10.1088/1755-1315/1584/1/012068/pdf",
-   "citedBy": 0,
+   "citedBy": 1,
    "sources": [
     "openalex"
    ],
@@ -3759,6 +3895,51 @@
    "kind": "article"
   },
   {
+   "id": 1043,
+   "title": "Growth and yield responses of tea shoots (Camellia sinensis var. assamica) to shade intensity and foliar fertiliser concentration for matcha production",
+   "authors": [
+    "Intan Ratna Dewi Anjarsari",
+    "Faza Kamilatun Nuha",
+    "Santi Rosniawaty",
+    "IFTITA FITRIA"
+   ],
+   "journal": "Research on Crops",
+   "year": 2026,
+   "doi": "10.31830/2348-7542.2026.roc-1371",
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Agronomy / cultivation",
+   "relevance": "subject",
+   "mentions": 4,
+   "topics": [
+    "Cultivation and shading",
+    "Processing, milling and quality",
+    "Metabolism and weight"
+   ],
+   "matchaIn": "title",
+   "abstract": "Indonesian tea plantations are dominated by Camellia sinensis var. assamica, whose thick, coarse leaves do not naturally meet matcha quality standards. Optimising shade intensity and foliar fertiliser concentration may improve matcha-related shoot traits while sustaining productivity, although their combined effects on assamica remain insufficiently understood. A field experiment was conducted from December 2025 to May 2026 at the Experimental Garden of the Research Institute for Tea and Cinchona, Gambung, West Java, Indonesia, on clone GMB 7. A split-plot design with three replications was used, with shading (0, 65, 75 and 85%) as main plots and foliar fertiliser concentration (0, 10, 15 and 20 mL/L) as subplots. Shading of 65–85% increased the chlorophyll index (SPAD 32.94–39.80 vs. 26.30–27.05) and stomatal density (253.08–269.21 vs. 222.08/mm2) and reduced leaf thickness, but lowered fresh shoot weight from the second plucking onwards. Shading of 75% gave the highest pekoe-to-Banji ratio (1.78 at the third plucking), whereas 85% increased Banji shoots. Foliar fertiliser had no consistent effect, and its interaction with shading was significant only at the second plucking. Shading of 75% is suggested as a practical means of steering var. assamica toward matcha raw material, at the cost of lower shoot yield.",
+   "keywords": [
+    "Camellia sinensis var. assamica",
+    "shade intensity",
+    "shoot yield",
+    "leaf quality",
+    "chlorophyll index",
+    "stomatal density",
+    "plucking",
+    "tea plantation management"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
    "id": 44,
    "title": "Hepatoprotective and nutraceutical effects of Spirulina platensis and Matcha green tea on Eimeria stiedae Infected Rabbits: An integrated in vivo and in silico approach.",
    "authors": [
@@ -3855,8 +4036,45 @@
    ],
    "mesh": [],
    "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 1044,
+   "title": "Historiografi Matcha: Memetakan Evolusi Supply Chain dari Ritual Zen Hingga Menjadi Tren Komoditas Global",
+   "authors": [
+    "Dwiocta Syafitri",
+    "Kralawi Sita"
+   ],
+   "journal": "Jurnal Budaya Etnika",
+   "year": 2026,
+   "doi": "10.26742/jbe.v10i2.5238",
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Other / not stated",
+   "relevance": "subject",
+   "mentions": 6,
+   "topics": [
+    "Market, culture and sustainability"
+   ],
+   "matchaIn": "title",
+   "abstract": "Abstrak: Fenomena lonjakan pertumbuhan volume ekspor HS Code 0902.10 (termasuk matcha) pada tahun 2025 mencapai 74,57% dibandingkan 2024 sebesar 13,08%. Pertumbuhan ini tidak muncul begitu saja, melainkan berakar dari keunggulan kompetitif sejarah evolusi supply chain perdagangan kuno baik dari hulu hingga hilir yang terbentuk selama berabad-abad sebelumnya. Metode penelitian menggunakan mixed-method dengan desain eksplanatori sekuensial, teknik analisis menggunakan historiografi melalui lima tahap analisis. Sampel diambil sebanyak 9 topik sesuai jumlah populasi dengan teknik purposive sampling. Kesimpulan dari analisis historiografi adalah menghasilkan 25 kejadian sejarah yang mempengaruhi evolusi supply chain matcha Jepang dari Zaman Kamakura hingga Zaman Reiwa. Abstract: The export volume of HS Code 0902.10 (including matcha) is projected to grow by 74,57% in 2025, compared to 13,08% in 2024. This growth did not occur in isolation; rather, it stems from the competitive advantages forged through the historical evolution of the trade supply chain spanning from upstream to downstream over the preceding centuries. The study employed a mixed-methods approach with a sequential explanatory design, utilizing historiography as the analytical technique across five stages. A purposive sampling technique was used to select nine topics, encompassing the entire study population. The historiographical analysis identified 25 historical events that influenced the evolution of the Japanese matcha supply chain from the Kamakura period through the Reiwa period.",
+   "keywords": [
+    "matcha",
+    "supply chain evolution",
+    "Kamakura period",
+    "Japanese tea culture"
+   ],
+   "mesh": [],
+   "pubTypes": [],
    "isOa": true,
-   "oaUrl": "https://doi.org/10.5281/zenodo.20718850",
+   "oaUrl": "https://jurnal.isbi.ac.id/index.php/etnika/article/view/5238",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -3898,6 +4116,98 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7419033/011_p017.pdf",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 1045,
+   "title": "Hub. 0857 4523 9520, Produsen Susu Bubuk Full Cream Malang Welljoy Innovation Center",
+   "authors": [
+    "Chelsi Adelia"
+   ],
+   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+   "year": 2026,
+   "doi": "10.5281/zenodo.25369064",
+   "pmid": null,
+   "pmcid": null,
+   "language": "id",
+   "design": "Other / not stated",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [
+    "Processing, milling and quality",
+    "Food products and applications",
+    "Market, culture and sustainability"
+   ],
+   "matchaIn": "keywords",
+   "abstract": "Sedang mencari Supplier Susu Bubuk Full Cream di Malang untuk kebutuhan usaha minuman, kafe, maupun bisnis kuliner? Welljoy Innovation Center hadir sebagai penyedia bahan baku minuman berkualitas dengan pilihan produk premium dan harga kompetitif. Keunggulan Supplier Susu Bubuk Full Cream Welljoy Welljoy Innovation Center menyediakan berbagai kebutuhan bahan baku minuman untuk UMKM, reseller, kedai, coffee shop, hingga franchise minuman kekinian. Produk bubuk minuman tersedia dalam lebih dari 55 varian rasa, seperti Thai Tea, Matcha, Taro, Red Velvet, Chocolate, kopi, dan Milkshake. Kualitas Produk untuk Berbagai Kebutuhan Sebagai Supplier Susu Bubuk Full Cream, Welljoy mengutamakan kualitas produk dengan rasa premium, tekstur halus, warna pekat, serta mudah larut tanpa air panas. Produk tersedia dengan harga kompetitif sehingga cocok untuk mendukung perkembangan usaha minuman. Pengiriman ke Berbagai Wilayah Memiliki offline store di Kota Malang, Welljoy Innovation Center melayani pelanggan dari Malang, Surabaya, Pasuruan, dan berbagai daerah lainnya. Pengiriman juga tersedia ke seluruh Indonesia. Pilihan Kemitraan Usaha Minuman Kekinian Selain menyediakan bahan baku, Welljoy menawarkan paket usaha, konsultasi bisnis, edukasi, serta kemitraan franchise untuk membantu pengusaha pemula maupun pelaku bisnis mengembangkan usahanya. Hubungi admin untuk mendapatkan informasi produk dan pemesanan melalui WhatsApp 0857 4523 9520. Alamat dan Media Sosial Welljoy Innovation Center Offline Store: Kota Malang, Jawa Timur. Kontak WhatsApp: Admin Order 1: 0823-4371-5225 Admin Order 2: 0877-2034-4437 Offline Store: 0857-4523-9520 Media Sosial: Instagram: @welljoypowderdrink.id Instagram: @franchiseminuman.id TikTok: Welljoy Powder Drink YouTube: Welljoy Powder Drink #welljoypowderdrink #supplierbubukminuman #produsenbubukminuman #bubukminumanmalang #bubukminumanpremium #usahaminumankekinian",
+   "keywords": [
+    "drink",
+    "milk powder",
+    "matcha",
+    "taro",
+    "Red Velvet",
+    "chocolate",
+    "coffee",
+    "milkshakes",
+    "small and medium-sized enterprises",
+    "business partnerships",
+    "Malang",
+    "product packaging and branding"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://doi.org/10.5281/zenodo.25369064",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 1046,
+   "title": "Hub. 0857 4523 9520, Supplier Susu Bubuk Full Cream Malang Welljoy Innovation Center",
+   "authors": [
+    "Chelsi Adelia"
+   ],
+   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+   "year": 2026,
+   "doi": "10.5281/zenodo.25184817",
+   "pmid": null,
+   "pmcid": null,
+   "language": "id",
+   "design": "Other / not stated",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [
+    "Processing, milling and quality",
+    "Aroma, flavor and sensory",
+    "Food products and applications"
+   ],
+   "matchaIn": "keywords",
+   "abstract": "Hub. 0857 4523 9520, Supplier Susu Bubuk Full Cream Malang Welljoy Innovation Center Sedang mencari Supplier Susu Bubuk Full Cream di Malang untuk kebutuhan usaha minuman, kafe, maupun bisnis kuliner? Welljoy Innovation Center hadir sebagai penyedia bahan baku minuman berkualitas dengan pilihan produk premium dan harga kompetitif. Kami melayani kebutuhan pelaku UMKM, reseller, kedai minuman, hingga franchise minuman kekinian. Supplier Susu Bubuk Full Cream Malang untuk Kebutuhan Usaha Memilih bahan baku berkualitas merupakan langkah penting dalam menjaga cita rasa minuman. Melalui Supplier Susu Bubuk Full Cream, pelaku usaha dapat memenuhi kebutuhan bahan minuman untuk berbagai kreasi menu, seperti milkshake, minuman cokelat, kopi susu, dan aneka minuman kekinian. Welljoy Innovation Center juga menyediakan lebih dari 55 varian bubuk minuman premium, mulai dari Thai Tea, Matcha, Taro, Red Velvet, Chocolate, hingga Fruit Series. Keunggulan Produk Welljoy Pilihan varian rasa lengkap. Kualitas premium dan rasa kuat. Tekstur bubuk halus dan mudah larut. Harga kompetitif untuk kebutuhan usaha. Pengiriman ke seluruh Indonesia. Supplier Bahan Baku Minuman untuk UMKM dan Franchise Selain menyediakan bubuk minuman, Welljoy mendukung pengembangan bisnis melalui paket usaha, konsultasi, kemitraan franchise, dan edukasi bisnis minuman kekinian. Layanan ini cocok bagi pemula maupun pengusaha yang ingin mengembangkan bisnis minuman secara lebih terarah. Hubungi Supplier Susu Bubuk Full Cream Malang Dapatkan informasi produk dan konsultasi kebutuhan bahan baku melalui kontak berikut. Welljoy Innovation Center Admin Offline Store: 0857 4523 9520 WhatsApp: https://wa.me/6285745239520 Alamat supplier: Offline Store Welljoy Innovation Center, Kota Malang, Jawa Timur. Media Sosial: Instagram: https://www.instagram.com/welljoypowderdrink.id/ Instagram: https://www.instagram.com/franchiseminuman.id/ TikTok: @welljoypowderdrink.id YouTube: https://www.youtube.com/@welljoypowderdrink Percayakan kebutuhan bahan baku usaha minuman Anda kepada Welljoy Innovation Center, partner supplier bubuk minuman premium untuk bisnis yang berkembang!",
+   "keywords": [
+    "milk powder",
+    "beverage ingredients",
+    "milkshakes",
+    "matcha",
+    "taro",
+    "Red Velvet",
+    "chocolate",
+    "fruit flavor",
+    "small and medium-sized enterprises",
+    "franchise",
+    "beverage industry",
+    "Malang"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://doi.org/10.5281/zenodo.25184817",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -3993,7 +4303,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2624-7402/8/1/21/pdf",
-   "citedBy": 3,
+   "citedBy": 4,
    "sources": [
     "openalex"
    ],
@@ -4676,8 +4986,8 @@
    ],
    "mesh": [],
    "pubTypes": [],
-   "isOa": true,
-   "oaUrl": "https://doi.org/10.5281/zenodo.24457759",
+   "isOa": false,
+   "oaUrl": null,
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -4897,6 +5207,56 @@
    "kind": "article"
   },
   {
+   "id": 1047,
+   "title": "Matcha and Cognitive Function: The Role of Caffeine and L-Theanine Compounds (A Narrative Review)",
+   "authors": [
+    "Ai Leen Yaqutah",
+    "Ahmad Syauqy",
+    "Citra Maharani",
+    "Tia Wida Ekaputri Hz"
+   ],
+   "journal": "Asian Journal of Healthy and Science",
+   "year": 2026,
+   "doi": "10.58631/ajhs.v5i12.355",
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Randomized controlled trial",
+   "relevance": "subject",
+   "mentions": 7,
+   "topics": [
+    "Cognition, mood and stress",
+    "Antioxidants and polyphenols",
+    "L-theanine and caffeine",
+    "Processing, milling and quality"
+   ],
+   "matchaIn": "title",
+   "abstract": "Increasing cognitive demands in academic and professional environments necessitate effective strategies to maintain attention, information processing speed, and executive function. Matcha, a powdered green tea derived from Camellia sinensis and containing caffeine, L-theanine, and catechins, represents a potential alternative to isolated caffeine consumption. This study aimed to examine the neurobiological mechanisms, pharmacological interactions, and clinical evidence regarding the potential effects of matcha and its bioactive compounds on cognitive function. A narrative review was conducted through structured literature searches across PubMed, Scopus, ScienceDirect, the Cochrane Central Register of Controlled Trials (CENTRAL), and Google Scholar through November 9, 2026. Randomized controlled trials investigating whole matcha, combined caffeine and L-theanine administration, and individual bioactive compounds were purposively selected and synthesized. The combined administration of caffeine and L-theanine demonstrated improvements in sustained attention, reaction time, and executive control, particularly under conditions of cognitive stress, sleep deprivation, and physical fatigue. Proposed neurobiological mechanisms included adenosine receptor antagonism, neurotransmitter modulation, and context-dependent changes in alpha-band neural oscillations. Whole matcha consumption demonstrated potential benefits for selective attention and social cognition; however, improvements in global cognitive function remained inconsistent. Methodological heterogeneity, small sample sizes, and variations in dosage limited the generalizability of the findings. In conclusion, matcha shows promising potential for enhancing cognitive function, although the available evidence remains insufficient to establish definitive dietary recommendations or confirm pharmacological synergy between its bioactive compounds. Further large-scale randomized controlled trials employing factorial designs are warranted to clarify the individual and combined effects of these compounds on cognitive function.",
+   "keywords": [
+    "matcha",
+    "green tea",
+    "Camellia sinensis",
+    "caffeine",
+    "theanine",
+    "catechins",
+    "cognitive function",
+    "sustained attention",
+    "executive function",
+    "reaction time",
+    "sleep deprivation",
+    "fatigue"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://ajhsjournal.ph/index.php/gp/article/download/355/318",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
    "id": 62,
    "title": "Matcha and Green Tea Bioactives Modulate the Testosterone-to-Cortisol Ratio: A Systematic Review of Endocrine Stress Regulation by L-Theanine and EGCG",
    "authors": [
@@ -5014,6 +5374,59 @@
     "openalex"
    ],
    "kind": "book"
+  },
+  {
+   "id": 1048,
+   "title": "Matcha as a food ingredient: from compositional variability toward specification-driven formulation design",
+   "authors": [
+    "Xiaomin Zheng",
+    "Qi zhu",
+    "Tengda Li",
+    "Xianwei Zhang",
+    "Chong Sun",
+    "Huiqing Sun",
+    "Weiran Yang",
+    "Zhen‐Yuan Zhu"
+   ],
+   "journal": "Trends in Food Science & Technology",
+   "year": 2026,
+   "doi": "10.1016/j.tifs.2026.106339",
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Food science / processing",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [
+    "Processing, milling and quality",
+    "Food products and applications",
+    "Authenticity and analytical methods"
+   ],
+   "matchaIn": "title",
+   "abstract": "",
+   "keywords": [
+    "matcha",
+    "Camellia sinensis",
+    "formulation design",
+    "glass transition temperature",
+    "moisture conditions",
+    "stability envelope",
+    "water activity",
+    "phenolic compounds",
+    "particle size distribution",
+    "inverse design",
+    "machine learning",
+    "chemometrics"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
   },
   {
    "id": 63,
@@ -5170,7 +5583,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2072-6643/18/10/1613/pdf?version=1779494963",
-   "citedBy": 3,
+   "citedBy": 6,
    "sources": [
     "pubmed",
     "openalex",
@@ -6010,7 +6423,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1951952/pdf",
-   "citedBy": 0,
+   "citedBy": 1,
    "sources": [
     "pubmed",
     "openalex",
@@ -6288,7 +6701,7 @@
     "Nurfitriyana Nurfitriyana",
     "Dwi Hardestyarik"
    ],
-   "journal": "Dedikatif Jurnal Pengabdian Masyarakat",
+   "journal": "Dedikatif: Jurnal Pengabdian Masyarakat",
    "year": 2026,
    "doi": "10.62330/dedikatif.v1i02.803",
    "pmid": null,
@@ -6553,7 +6966,7 @@
     "Ghia Tri Jayanti",
     "Handayani Madania Insani"
    ],
-   "journal": "PRODUCTUM Jurnal Desain Produk (Pengetahuan dan Perancangan Produk)",
+   "journal": "PRODUCTUM: Jurnal Desain Produk (Pengetahuan dan Perancangan Produk)",
    "year": 2026,
    "doi": "10.24821/productum.v9i2.18380",
    "pmid": null,
@@ -7079,6 +7492,56 @@
     "openalex"
    ],
    "kind": "article"
+  },
+  {
+   "id": 1049,
+   "title": "Research Progress of Multi-Category Matcha in Regulating Cell Proliferation Homeostasis and Anti-Aging",
+   "authors": [
+    "Charles Chao Zou"
+   ],
+   "journal": "Preprints.org",
+   "year": 2026,
+   "doi": "10.20944/preprints202612.1603.v1",
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Review",
+   "relevance": "subject",
+   "mentions": 5,
+   "topics": [
+    "Antioxidants and polyphenols",
+    "Gut and microbiome",
+    "Cultivation and shading",
+    "Processing, milling and quality"
+   ],
+   "matchaIn": "title",
+   "abstract": "Dysregulation of cell proliferation homeostasis is the shared cytological basis of physiological aging and malignant lesions. Taking \"cell-cycle arrest, SASP suppression and intervention in mutated cells\" as the main line, this review compares the differential effects of four generalized ground-tencha-type matcha categories derived from green, white, oolong and black tea. Available in vitro and animal evidence indicates that fermentation degree reshapes the bioactive-component profile and thereby markedly alters the amplitude of modulation along the p53-p21 and AMPK/mTOR pathways; the matrix formed by polyphenols, dietary fiber and condensed tannins in whole matcha powder retards polyphenol release and modulates gut microbiota, which distinguishes matcha from isolated EGCG supplements. Most current evidence remains confined to the cellular and animal level, and inconsistency in shading duration, particle-size distribution and contaminant background among raw materials limits cross-study comparability. Quality-control priorities, namely shade cultivation, particle-size control and contaminant screening, are therefore proposed, and a strict demarcation between in vitro/animal findings and human clinical evidence is emphasized.",
+   "keywords": [
+    "matcha",
+    "anti-aging",
+    "cell cycle arrest",
+    "senescence-associated secretory phenotype",
+    "p53/p21 pathway",
+    "AMPK/mTOR signaling",
+    "fermentation degree",
+    "green tea",
+    "white tea",
+    "oolong tea",
+    "black tea",
+    "polyphenols"
+   ],
+   "mesh": [],
+   "pubTypes": [
+    "Preprint"
+   ],
+   "isOa": true,
+   "oaUrl": "https://doi.org/10.20944/preprints202612.1603.v1",
+   "citedBy": 0,
+   "sources": [
+    "openalex",
+    "europepmc"
+   ],
+   "kind": "preprint"
   },
   {
    "id": 927,
@@ -8890,8 +9353,8 @@
     "catechins",
     "antioxidant activity",
     "ORAC",
-    "purchase decision",
-    "motivational factors"
+    "reducing power",
+    "free radical scavenging"
    ],
    "mesh": [],
    "pubTypes": [],
@@ -9120,7 +9583,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2223-7747/14/11/1631/pdf?version=1748340667",
-   "citedBy": 15,
+   "citedBy": 16,
    "sources": [
     "pubmed",
     "openalex",
@@ -9863,7 +10326,7 @@
    "authors": [
     "NAGWA I.H. IBRAHIM*; DOAA ASMAA M. DARWISH*"
    ],
-   "journal": "The Medical Journal of Cairo University/The Medical Journal of Cairo University",
+   "journal": "The Medical Journal of Cairo University",
    "year": 2025,
    "doi": "10.21608/mjcu.2025.464472",
    "pmid": null,
@@ -10963,7 +11426,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://repo.urk.edu.pl/seam/resource/rest/download/URK856f62c535c94769b601b2ef721055b8?entityId=URKb1c863379c154a818ebd6f98a88fdb76&entityType=article",
-   "citedBy": 3,
+   "citedBy": 4,
    "sources": [
     "pubmed",
     "openalex",
@@ -11471,7 +11934,7 @@
     "Wahyu Supartono",
     "Megita Ryanjani Tanuputri"
    ],
-   "journal": "IOP Conference Series Earth and Environmental Science",
+   "journal": "IOP Conference Series: Earth and Environmental Science",
    "year": 2025,
    "doi": "10.1088/1755-1315/1485/1/012006",
    "pmid": null,
@@ -14810,7 +15273,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/1422-0067/26/21/10631/pdf?version=1762156056",
-   "citedBy": 30,
+   "citedBy": 36,
    "sources": [
     "pubmed",
     "openalex",
@@ -15640,7 +16103,7 @@
    "mesh": [],
    "pubTypes": [],
    "isOa": true,
-   "oaUrl": "https://doi.org/10.1016/j.afres.2025.101080",
+   "oaUrl": "https://www.sciencedirect.com/science/article/pii/S2772502225003889/pdf",
    "citedBy": 23,
    "sources": [
     "openalex"
@@ -16275,7 +16738,7 @@
    "authors": [
     "Hadeer M. Shehata"
    ],
-   "journal": "Egyptian Academic Journal of Biological Sciences. C, Physiology and Molecular Biology/Egyptian Academic Journal of Biological Sciences. C, Physiology and  Molecular Biology",
+   "journal": "Egyptian Academic Journal of Biological Sciences. C, Physiology and Molecular Biology",
    "year": 2025,
    "doi": "10.21608/eajbsc.2025.435470",
    "pmid": null,
@@ -16578,7 +17041,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2079-4983/16/12/444/pdf?version=1764338371",
-   "citedBy": 2,
+   "citedBy": 3,
    "sources": [
     "pubmed",
     "openalex",
@@ -16632,7 +17095,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2227-9059/13/7/1656/pdf?version=1751882507",
-   "citedBy": 11,
+   "citedBy": 12,
    "sources": [
     "pubmed",
     "openalex",
@@ -16703,7 +17166,7 @@
     "Ashraf Hassanien",
     "Asmaa Yousef"
    ],
-   "journal": "Microbes and Infectious Diseases /Microbes and Infectious Diseases",
+   "journal": "Microbes and Infectious Diseases",
    "year": 2025,
    "doi": "10.21608/mid.2025.356628.2494",
    "pmid": null,
@@ -16872,7 +17335,7 @@
    "mesh": [],
    "pubTypes": [],
    "isOa": true,
-   "oaUrl": "https://doi.org/10.1016/j.hnm.2025.200302",
+   "oaUrl": "https://www.sciencedirect.com/science/article/pii/S2666149725000052/pdf",
    "citedBy": 15,
    "sources": [
     "openalex"
@@ -17296,7 +17759,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1016/j.fochx.2024.101234",
-   "citedBy": 79,
+   "citedBy": 82,
    "sources": [
     "pubmed",
     "openalex",
@@ -17366,7 +17829,7 @@
    ],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 42,
+   "citedBy": 43,
    "sources": [
     "pubmed",
     "openalex",
@@ -17941,7 +18404,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 1,
+   "citedBy": 2,
    "sources": [
     "openalex"
    ],
@@ -18076,7 +18539,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1371/journal.pone.0309287",
-   "citedBy": 45,
+   "citedBy": 47,
    "sources": [
     "pubmed",
     "openalex",
@@ -18133,7 +18596,9 @@
    "id": 260,
    "title": "Effect of Matcha Tea Versus Green Tea on Salivary pH and Flow Rate in High Caries Risk Patients: A Randomized Controlled Trial.",
    "authors": [
-    "Hadier Mahmoud Ahmed Gad"
+    "Hadier Mahmoud Ahmed Gad",
+    "El Baz, Maha Abdelsalam",
+    "Manar Abdelmageed Elmokanen"
    ],
    "journal": "Advanced Dental Journal",
    "year": 2024,
@@ -18226,7 +18691,7 @@
     "E Lie",
     "Reggie Surya"
    ],
-   "journal": "IOP Conference Series Earth and Environmental Science",
+   "journal": "IOP Conference Series: Earth and Environmental Science",
    "year": 2024,
    "doi": "10.1088/1755-1315/1352/1/012085",
    "pmid": null,
@@ -19275,7 +19740,7 @@
     "Muhammad Dandi Ilahi",
     "Eko Sumartono"
    ],
-   "journal": "MESTAKA Jurnal Pengabdian Kepada Masyarakat",
+   "journal": "MESTAKA: Jurnal Pengabdian Kepada Masyarakat",
    "year": 2024,
    "doi": "10.58184/mestaka.v3i1.264",
    "pmid": null,
@@ -19446,7 +19911,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1016/j.crfs.2024.100823",
-   "citedBy": 30,
+   "citedBy": 31,
    "sources": [
     "pubmed",
     "openalex",
@@ -19564,7 +20029,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2072-6643/16/17/2907/pdf?version=1725066732",
-   "citedBy": 15,
+   "citedBy": 17,
    "sources": [
     "pubmed",
     "openalex",
@@ -19757,7 +20222,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2304-8158/13/8/1167/pdf?version=1712828868",
-   "citedBy": 54,
+   "citedBy": 56,
    "sources": [
     "pubmed",
     "openalex",
@@ -20052,6 +20517,56 @@
    "kind": "article"
   },
   {
+   "id": 1050,
+   "title": "Natural Therapeutic Agents' Efficacy in Preventive Strategies against the Periodontal Pathogen Aggregatibacter actinomycetemcomitans: An In Vitro Study.",
+   "authors": [
+    "Hermes S",
+    "Alatwan S",
+    "Johansson A",
+    "Bogren A"
+   ],
+   "journal": "Oral (Basel, Switzerland)",
+   "year": 2024,
+   "doi": "10.3390/oral4030033",
+   "pmid": "43213518",
+   "pmcid": "PMC13880973",
+   "language": "eng",
+   "design": "In vitro / cell study",
+   "relevance": "subject",
+   "mentions": 5,
+   "topics": [
+    "Inflammation and immunity",
+    "Skin, oral and dental",
+    "Market, culture and sustainability"
+   ],
+   "matchaIn": "keywords",
+   "abstract": "Adolescent carriers of the Aggregatibacter actinomycetemcomitans JP2 genotype have an increased risk of developing periodontitis, due to the bacterium's high leukotoxin (LtxA) production. LtxA contributes to marginal bone loss by killing immunity cells, thus activating the proinflammatory interleukin-1β (IL-1β), which, in turn, activates the osteoclasts. A possible strategy to prevent periodontitis might be to neutralize LtxA in JP2-infected individuals. The aim of this study was to investigate whether extracts from Matcha or Guava leaves can prolong the viability of macrophages in cell cultures by neutralizing the highly leukotoxic JP2 genotype bacteria. The A. actinomycetemcomitans JP2 genotype was pretreated with extracts from either Matcha or Guava leaves. Later, the extracts were rinsed off, before JP2 bacteria were exposed to macrophage cell cultures. The experiment was repeated, where JP2 bacteria were persistently treated with the extracts instead, i.e., the extracts were not rinsed off. The macrophage viability after bacterial exposure was analyzed and compared with that of macrophages exposed to untreated JP2 bacteria. IL-1β secretion in the cell culture medium was quantified in all group samples. Pretreatment of the A. actinomycetemcomitans JP2 genotype with Matcha or Guava leaf extracts moderately neutralized LtxA activity, which resulted in prolonged macrophage viability and decreased IL-1β secretion. These effects of prolonged macrophage viability were enhanced when extracts were persistently present during the exposure period. The results indicate that Matcha and Guava leaf extracts have effects on the virulence of the A. actinomycetemcomitans JP2 genotype that may be useful in future treatment strategies to prevent periodontitis in JP2 bacterium carriers.",
+   "keywords": [
+    "Aggregatibacter actinomycetemcomitans",
+    "Matcha®",
+    "green tea",
+    "guava",
+    "interleukin-1β",
+    "leukotoxin",
+    "periodontitis prevention",
+    "guava leaf extract",
+    "macrophage viability",
+    "IL-1β",
+    "natural antibacterial agents",
+    "periodontal pathogens"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://www.mdpi.com/2673-6373/4/3/33/pdf",
+   "citedBy": 1,
+   "sources": [
+    "pubmed",
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
    "id": 295,
    "title": "Nghiên cứu ảnh hưởng của công đoạn lựa chọn nguyên liệu và chế độ xử lý nhiệt đến một số chỉ tiêu chất lượng của bột matcha chè truồi (Camellia sinensis) trồng tại Phú Lộc, Thừa Thiên Huế",
    "authors": [
@@ -20245,7 +20760,7 @@
     "Anita Dwi Puspitasari",
     "Farikha Maharani"
    ],
-   "journal": "PengabdianMu Jurnal Ilmiah Pengabdian kepada Masyarakat",
+   "journal": "PengabdianMu: Jurnal Ilmiah Pengabdian kepada Masyarakat",
    "year": 2024,
    "doi": "10.33084/pengabdianmu.v9i2.5788",
    "pmid": null,
@@ -20607,7 +21122,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1016/j.heliyon.2024.e31553",
-   "citedBy": 113,
+   "citedBy": 115,
    "sources": [
     "pubmed",
     "openalex",
@@ -21290,7 +21805,7 @@
     "Siti Mahdaria",
     "Raditya Pratama Putra"
    ],
-   "journal": "Jurnal Ilmu Komunikasi UHO Jurnal Penelitian Kajian Ilmu Komunikasi dan Informasi",
+   "journal": "Jurnal Ilmu Komunikasi UHO: Jurnal Penelitian Kajian Ilmu Komunikasi dan Informasi",
    "year": 2024,
    "doi": "10.52423/jikuho.v9i2.188",
    "pmid": null,
@@ -21407,7 +21922,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1016/j.crfs.2024.100843",
-   "citedBy": 5,
+   "citedBy": 6,
    "sources": [
     "pubmed",
     "openalex",
@@ -22045,7 +22560,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.jstage.jst.go.jp/article/jcbn/advpub/0/advpub_22-81/_pdf",
-   "citedBy": 22,
+   "citedBy": 24,
    "sources": [
     "pubmed",
     "openalex",
@@ -22107,7 +22622,7 @@
    ],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 52,
+   "citedBy": 53,
    "sources": [
     "pubmed",
     "openalex",
@@ -22495,7 +23010,7 @@
     "Ana Tavares",
     "Nair Gomes"
    ],
-   "journal": "Higiene Alimentar/Higiene alimentar",
+   "journal": "Higiene Alimentar",
    "year": 2023,
    "doi": "10.37585/ha2023.02matcha",
    "pmid": null,
@@ -22626,7 +23141,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1016/j.fochx.2023.100657",
-   "citedBy": 21,
+   "citedBy": 22,
    "sources": [
     "pubmed",
     "openalex",
@@ -22736,7 +23251,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://link.springer.com/content/pdf/10.1007/s11130-023-01121-2.pdf",
-   "citedBy": 66,
+   "citedBy": 69,
    "sources": [
     "pubmed",
     "openalex",
@@ -22992,7 +23507,7 @@
    "authors": [
     "Tereza Raquel Pereira Tavares"
    ],
-   "journal": "LA Referencia (Red Federada de Repositorios Institucionales de Publicaciones Científicas)",
+   "journal": "Repositório Institucional da Universidade Federal do Ceará (UFC)",
    "year": 2023,
    "doi": null,
    "pmid": null,
@@ -24354,7 +24869,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 30,
+   "citedBy": 31,
    "sources": [
     "pubmed",
     "openalex",
@@ -24455,7 +24970,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 16,
+   "citedBy": 17,
    "sources": [
     "openalex"
    ],
@@ -24605,7 +25120,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/1420-3049/28/20/7018/pdf?version=1696988942",
-   "citedBy": 42,
+   "citedBy": 44,
    "sources": [
     "pubmed",
     "openalex",
@@ -24707,7 +25222,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.sciencedirect.com/science/article/pii/S2665927122002180/pdf",
-   "citedBy": 83,
+   "citedBy": 84,
    "sources": [
     "pubmed",
     "openalex",
@@ -24723,7 +25238,7 @@
     "W. I. Al-Jugifi",
     "Hussein J. Alhadithi"
    ],
-   "journal": "IOP Conference Series Earth and Environmental Science",
+   "journal": "IOP Conference Series: Earth and Environmental Science",
    "year": 2023,
    "doi": "10.1088/1755-1315/1252/1/012135",
    "pmid": null,
@@ -24814,7 +25329,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.3389/fnut.2023.1153983",
-   "citedBy": 18,
+   "citedBy": 19,
    "sources": [
     "pubmed",
     "openalex",
@@ -25351,7 +25866,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://gaexcellence.com/ijlgc/article/download/2276/1943",
-   "citedBy": 1,
+   "citedBy": 2,
    "sources": [
     "openalex"
    ],
@@ -25619,7 +26134,7 @@
     "Tetsuaki Arai",
     "Takanobu Takihara"
    ],
-   "journal": "Alzheimer s & Dementia",
+   "journal": "Alzheimer's & Dementia",
    "year": 2022,
    "doi": "10.1002/alz.069150",
    "pmid": null,
@@ -25643,7 +26158,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 3,
+   "citedBy": 4,
    "sources": [
     "openalex"
    ],
@@ -25704,7 +26219,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/1422-0067/23/22/14169/pdf?version=1668691029",
-   "citedBy": 59,
+   "citedBy": 61,
    "sources": [
     "pubmed",
     "openalex",
@@ -25770,7 +26285,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 34,
+   "citedBy": 35,
    "sources": [
     "pubmed",
     "openalex",
@@ -25942,7 +26457,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://link.springer.com/content/pdf/10.1007/s00404-021-06381-4.pdf",
-   "citedBy": 14,
+   "citedBy": 15,
    "sources": [
     "pubmed",
     "openalex",
@@ -26124,53 +26639,13 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/1420-3049/27/8/2493/pdf?version=1649832924",
-   "citedBy": 33,
+   "citedBy": 34,
    "sources": [
     "pubmed",
     "openalex",
     "europepmc"
    ],
    "kind": "article"
-  },
-  {
-   "id": 404,
-   "title": "Hellyer, Robert. Green with Milk and Sugar: When Japan Filled America’s Tea Cups.",
-   "authors": [
-    "Nobuko Toyosawa"
-   ],
-   "journal": "Archiv orientální",
-   "year": 2022,
-   "doi": "10.47979/aror.j.90.1.216-218",
-   "pmid": null,
-   "pmcid": null,
-   "language": "en",
-   "design": "Other / not stated",
-   "relevance": "subject",
-   "mentions": 4,
-   "topics": [
-    "Market, culture and sustainability",
-    "Food products and applications"
-   ],
-   "matchaIn": "keywords",
-   "abstract": "With the prevalence of matcha desserts, as well as the well-publicized health benefits of matcha today, readers might assume from the title of Robert Hellyer's new book that it is about the American cultural borrowing of Japanese tea practices. Contrary to that expectation, Hellyer tells a story of how the global tea trade facilitated the growth of tea-drinking cultures in both the U.S. and Japan in the nineteenth and twentieth centuries when tea became an essential component of the national diet. Adopting the term \"teaways\" from the more well-known concept of \"foodways\" that investigates all activities associated with food, the book examines how tea played a role in the intersection of culture and history. Although tea and tea practices came to Japan from China during the Heian period (794-1185 CE), drinking tea became more distinctly Japanese after the late twelfth century. During the medieval era, Zen Buddhist monks promoted tea for medicinal purposes, and social and cultural elites developed \"the tea ceremony (cha no yu), in which matcha is prepared, served, and consumed in a series of intricate rituals\" (p.9). At the same time, sites of cultural exchange and production shifted during the Edo period (1600-1868) leading the popularization of tea within all facets of society from aristocracy to the everyday marketplace. Various regions made their name for their renowned types of teas, and tea was served on many occasions, spanning social divides. Immediately after the American Revolution, Americans followed the tea drinking practices, such as the consumption of green and black teas, of the mother country, England. However, Americans soon \"chose to capitalize on a fruit of independence\" (p.20) and utilize the Canton trade rather than depend on the English East India Company and other European merchant groups to import their teas (p.21).",
-   "keywords": [
-    "tea trade",
-    "matcha",
-    "tea culture",
-    "foodways",
-    "tea ceremony",
-    "Canton trade",
-    "Edo period Japan"
-   ],
-   "mesh": [],
-   "pubTypes": [],
-   "isOa": true,
-   "oaUrl": "https://aror.orient.cas.cz/index.php/ArOr/article/download/469/82",
-   "citedBy": 0,
-   "sources": [
-    "openalex"
-   ],
-   "kind": "book"
   },
   {
    "id": 405,
@@ -26992,7 +27467,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://ejurnal.stmik-budidarma.ac.id/index.php/JSON/article/download/4241/2790",
-   "citedBy": 17,
+   "citedBy": 18,
    "sources": [
     "openalex"
    ],
@@ -27238,7 +27713,7 @@
    "title": "The combined effects of L-Carnitine and matcha green tea in the formulation of effervescent powder for weight loss management as a dietary supplement",
    "authors": [
     "Ajay Ramdas Nannar",
-    "Raosaheb S. Shendge",
+    "Raosaheb Sopanrao Shendge",
     "K. S. Salunkhe"
    ],
    "journal": "BOHR Journal of Pharmaceutical Studies",
@@ -27706,7 +28181,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 56,
+   "citedBy": 57,
    "sources": [
     "pubmed",
     "openalex",
@@ -28159,7 +28634,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 40,
+   "citedBy": 41,
    "sources": [
     "pubmed",
     "openalex",
@@ -28225,7 +28700,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/1420-3049/26/19/5836/pdf?version=1632827888",
-   "citedBy": 89,
+   "citedBy": 91,
    "sources": [
     "pubmed",
     "openalex",
@@ -28329,7 +28804,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 10,
+   "citedBy": 11,
    "sources": [
     "pubmed",
     "openalex",
@@ -28831,7 +29306,7 @@
     "research-article"
    ],
    "isOa": true,
-   "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8292538/",
+   "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8292538/pdf/13197_2021_Article_5086.pdf",
    "citedBy": 34,
    "sources": [
     "pubmed",
@@ -28898,7 +29373,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.sciencedirect.com/science/article/pii/S0271531720306084/pdf",
-   "citedBy": 47,
+   "citedBy": 49,
    "sources": [
     "pubmed",
     "openalex",
@@ -29189,7 +29664,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 73,
+   "citedBy": 74,
    "sources": [
     "openalex",
     "europepmc"
@@ -29919,7 +30394,7 @@
     "Terri Bond",
     "Jenkins G"
    ],
-   "journal": "Nutrition and Food Technology Open Access",
+   "journal": "Nutrition and Food Technology: Open Access",
    "year": 2021,
    "doi": "10.16966/2470-6086.174",
    "pmid": null,
@@ -30133,7 +30608,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1016/j.tifs.2021.10.021",
-   "citedBy": 71,
+   "citedBy": 74,
    "sources": [
     "openalex",
     "europepmc"
@@ -30476,7 +30951,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2304-8158/9/4/483/pdf?version=1586681729",
-   "citedBy": 194,
+   "citedBy": 199,
    "sources": [
     "pubmed",
     "openalex",
@@ -31008,7 +31483,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://dergipark.org.tr/en/download/article-file/998404",
-   "citedBy": 9,
+   "citedBy": 10,
    "sources": [
     "openalex"
    ],
@@ -31063,7 +31538,7 @@
     "research-article"
    ],
    "isOa": true,
-   "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7406592/",
+   "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7406592/pdf/10068_2020_Article_772.pdf",
    "citedBy": 57,
    "sources": [
     "pubmed",
@@ -31186,7 +31661,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2072-6643/12/12/3639/pdf?version=1606799387",
-   "citedBy": 69,
+   "citedBy": 70,
    "sources": [
     "pubmed",
     "openalex",
@@ -31347,7 +31822,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://publikace.k.utb.cz/bitstream/10563/1009769/3/Postprint_1009769.pdf",
-   "citedBy": 29,
+   "citedBy": 30,
    "sources": [
     "openalex",
     "europepmc"
@@ -31419,7 +31894,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.sciencedirect.com/science/article/pii/S2213231720309368/pdf",
-   "citedBy": 50,
+   "citedBy": 51,
    "sources": [
     "pubmed",
     "openalex",
@@ -31483,7 +31958,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/1420-3049/26/1/85/pdf?version=1609062695",
-   "citedBy": 440,
+   "citedBy": 448,
    "sources": [
     "pubmed",
     "openalex",
@@ -31930,7 +32405,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 91,
+   "citedBy": 95,
    "sources": [
     "pubmed",
     "openalex",
@@ -31996,7 +32471,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 35,
+   "citedBy": 36,
    "sources": [
     "pubmed",
     "openalex",
@@ -32212,7 +32687,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://tsukuba.repo.nii.ac.jp/records/2001807",
-   "citedBy": 17,
+   "citedBy": 18,
    "sources": [
     "openalex",
     "europepmc"
@@ -32273,7 +32748,7 @@
     "Diah Asmarandani",
     "Krishna Hutama"
    ],
-   "journal": "Jurnal Seni dan Reka Rancang Jurnal Ilmiah Magister Desain",
+   "journal": "Jurnal Seni dan Reka Rancang: Jurnal Ilmiah Magister Desain",
    "year": 2020,
    "doi": "10.25105/jsrr.v3i1.8312",
    "pmid": null,
@@ -33093,7 +33568,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://www.spandidos-publications.com/10.3892/or.2018.6789/download",
-   "citedBy": 97,
+   "citedBy": 99,
    "sources": [
     "pubmed",
     "openalex",
@@ -33395,7 +33870,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://www.jstage.jst.go.jp/article/jos/68/12/68_ess19208/_pdf",
-   "citedBy": 19,
+   "citedBy": 20,
    "sources": [
     "pubmed",
     "openalex",
@@ -33599,7 +34074,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://www.vestnik-vsuet.ru/vguit/article/download/2032/2814",
-   "citedBy": 14,
+   "citedBy": 15,
    "sources": [
     "openalex"
    ],
@@ -33787,8 +34262,7 @@
    "id": 547,
    "title": "Plan de negocios para la producción y comercialización de bebidas naturales frías a base del té de matcha en la ciudad de Quito",
    "authors": [
-    "Molina Ávila",
-    "Ramiro Alexander"
+    "Ramiro Alexander Molina Ávila"
    ],
    "journal": "",
    "year": 2019,
@@ -33982,7 +34456,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.5740/jaoacint.19-0129",
-   "citedBy": 49,
+   "citedBy": 51,
    "sources": [
     "pubmed",
     "openalex",
@@ -34040,7 +34514,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.cell.com/article/S2405844019303482/pdf",
-   "citedBy": 54,
+   "citedBy": 56,
    "sources": [
     "pubmed",
     "openalex",
@@ -34288,8 +34762,8 @@
    ],
    "mesh": [],
    "pubTypes": [],
-   "isOa": false,
-   "oaUrl": null,
+   "isOa": true,
+   "oaUrl": "https://www.jstage.jst.go.jp/article/sogokanko/18/0/18_20/_pdf",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -34411,7 +34885,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://doi.org/10.12944/crnfsj.6.1.04",
-   "citedBy": 73,
+   "citedBy": 76,
    "sources": [
     "openalex"
    ],
@@ -34426,7 +34900,7 @@
     "Ionela Sârbu",
     "Alexandru Petre"
    ],
-   "journal": "IOP Conference Series Materials Science and Engineering",
+   "journal": "IOP Conference Series: Materials Science and Engineering",
    "year": 2018,
    "doi": "10.1088/1757-899x/374/1/012072",
    "pmid": null,
@@ -34573,7 +35047,7 @@
     "Hiroshi NISHIKAWA",
     "Yoriyuki Nakamura"
    ],
-   "journal": "Japan Agricultural Research Quarterly JARQ",
+   "journal": "Japan Agricultural Research Quarterly: JARQ",
    "year": 2018,
    "doi": "10.6090/jarq.52.143",
    "pmid": null,
@@ -34643,8 +35117,8 @@
    ],
    "mesh": [],
    "pubTypes": [],
-   "isOa": false,
-   "oaUrl": null,
+   "isOa": true,
+   "oaUrl": "https://www.jstage.jst.go.jp/article/jjfcs/25/1/25_7/_pdf",
    "citedBy": 5,
    "sources": [
     "openalex"
@@ -34891,7 +35365,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2304-8158/7/2/17/pdf?version=1518599435",
-   "citedBy": 44,
+   "citedBy": 46,
    "sources": [
     "pubmed",
     "openalex",
@@ -35174,7 +35648,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6128439/pdf/",
-   "citedBy": 82,
+   "citedBy": 83,
    "sources": [
     "pubmed",
     "openalex",
@@ -35812,7 +36286,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2072-6643/10/10/1468/pdf?version=1539162130",
-   "citedBy": 107,
+   "citedBy": 109,
    "sources": [
     "pubmed",
     "openalex",
@@ -35990,7 +36464,7 @@
    ],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 83,
+   "citedBy": 85,
    "sources": [
     "pubmed",
     "openalex",
@@ -36208,7 +36682,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 34,
+   "citedBy": 35,
    "sources": [
     "openalex"
    ],
@@ -36269,7 +36743,7 @@
    ],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 87,
+   "citedBy": 88,
    "sources": [
     "pubmed",
     "openalex",
@@ -37056,7 +37530,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1167/17.3.1",
-   "citedBy": 101,
+   "citedBy": 102,
    "sources": [
     "pubmed",
     "openalex",
@@ -37469,7 +37943,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://nagasaki-u.repo.nii.ac.jp/record/3225/files/JCLS4_105.pdf",
-   "citedBy": 0,
+   "citedBy": 1,
    "sources": [
     "openalex"
    ],
@@ -37786,7 +38260,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 46,
+   "citedBy": 48,
    "sources": [
     "pubmed",
     "openalex",
@@ -37836,7 +38310,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://teascience.in/index.php/ijts/article/download/295/239",
-   "citedBy": 3,
+   "citedBy": 2,
    "sources": [
     "openalex"
    ],
@@ -37903,7 +38377,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/1420-3049/21/4/474/pdf?version=1460373631",
-   "citedBy": 60,
+   "citedBy": 63,
    "sources": [
     "pubmed",
     "openalex",
@@ -39399,7 +39873,7 @@
     "Cardiovascular and blood pressure"
    ],
    "matchaIn": "abstract",
-   "abstract": "Inledning Efter att ha ägnat mig åt Chanoyu-japansk teceremoni under ett antal år har jag valt att skriva C-uppsats, där jag försöker utröna relationen mellan Japansk teceremoni och religion/livsåskådning Japansk teceremoni är en estetisk och \"andlig\" disciplin, vilken tog sin form under medeltida Japan, men vars ursprung återfinns hos munkar i kinesiska tempel. Idag finns ett antal teceremoniskolor, med förgreningar i Japan. Den mest internationellt utbredda av de olika teceremonitraditionerna, är Urasenke-skolan som återfinns i ett flertal länder, över hela världen, för att nämna några länder i Europa; bland annat i Belgien, Italien, Spanien, Österrike, Bulgarien och Finland. Vi som utövar teceremoni i Sverige är medlemmar i Urasenke Tankokai Sweden, som är direkt ställt under Urasenkeskolan i Kyoto, Japan. Vår ordförande heter Eiko Duke och är teceremonimästare, med te-namnet Soei. Hon har i Sverige omkring tjugo elever i sin shachu (medlemmar som aktivt utövar teceremoni).1.1 Syfte Jag vill i uppsatsen undersöka hur man idag, företrädesvis inom teceremonins context ser på relationen teceremoni och religion/livsåskådning och då i första hand zenbuddhismen som är klart relaterad till teceremoni.I dagen diskurs råder delade meningar om relationen teceremoni och religion, företrädesvis zenbuddhismen. Är teceremonin identisk med zenbuddhism eller inte? Är japansk teceremoni en \"religiös handling\", förutsätter den en religion eller typ av religiositet? Detta är några av de frågor jag vill försöka besvara.1.2 Material och Metod För att ge en ingång till teceremonin, kommer jag att belysa begreppen för te, ge en kort historik om teet och dess ursprung och även ge en inblick i utbildningens utformning. Den litteratur jag huvudsakligen studerat är An introduction to Japanese tea ritual, 1991 av Jennifer L. Anderson, The tea ceremony and women´s empowerment in modern Japan, 2004 av Etsuko Kato och Wind in the pines-classic writings of the way of tea as a buddhist path, 1995, en antologi sammanställd av Dennis Hirota. Etsuko Kato, är japanska och tar i sin bok upp relationen mellan teceremoni och religion i kapitel ett och två. Hennes hållning är att teceremonin inte är identisk med zenbuddism och 4 för att ge en bakgrund till resonemanget kommer jag att beskriva teet som buddhistisk Väg, beskriva utbildningen, referera stormästare på Urasenkeskolan, fundera över zazens funktion, terminiologin för te, samt exemplifiera Jennifer Andersons ingång till teceremonin, som integrerad med zen och religion. Förra året skrev jag ett Pm inom Religionsbeteendevetenskap (Vt-08), med titeln \" Japanska Tehusetett empiriskt exempel i ett mångkulturellt samhälle\", där jag började fundera över relationen mellan teceremoni och religion/livsåskådning.Jag baserade PM:et på ett intervjumaterial med ett antal teceremoniutövare av japansk och svensk härkomst i tegruppen i Sverige, samt använde min egen erfarenhet som utövare av teceremoni och som guide och programansvarig för Japanska Tehuset vid Etnografiska Muséet. Jag kommer att inflika en del av svaren även i diskussionen i denna uppsats. Wind in the Pines är ett samlingsverk med till exempel delar ur Namporoku som betraktas som \"bibeln\" i teceremonin, och materialet är nedtecknat efter Sen Rikyus lära.(teceremonins fader). Jag kommer att referera till Wind in the Pines, för att beskriva teceremonin som buddistisk väg. Jag har även läst en rad andra verk, som referenslitteratur. För att belysa zen och zazen, sittande meditation, kommer jag att ställa meditation i relation till bön, och titta på vilka skillnaderna kan vara. Även shintoism, daoism och konfucianism avspeglas i teceremonin och jag kommer att ägna en översikt åt hur dessa har gjort avtryck bland annat på teceremonins grundbegrepp wa, kei, sei, jaku.(harmoni,respekt, renhet och sinnesro.)2. Japansk teceremoni Att förbereda och dricka matcha, det gröna vispade teet, utvecklades i Japan till en \"andlig\" (spirituel) och estetisk disciplin, och har haft ett genomgripande inflytande på Japansk civilisation. Grundbegreppet för teceremoni är harmoni. Här följer några formuleringar som beskriver vad japansk teceremoni är, ur dess egen kontext;Den förre stormästaren i Urasenkeskolan, Iemoto Hounsai Soshitsu Sen, för vilken teet som \"fredsrörelse\" med begreppet harmoni står i centrum, uttrycker det såhär: \" the essence of Chado is the spirit of harmony or \"wa\" /…/ This \"wa\" is the determinant for human beings to have their hearts in touch and be in proper communication, and it concides with human love\". We have to make more advances in getting the concept of \"Peacefulness through a Bowl of Tea\".(Urasenke newsletter March 1. 2006, No 106)",
+   "abstract": "Inledning Efter att ha ägnat mig åt Chanoyu-japansk teceremoni under ett antal år har jag valt att skriva C-uppsats, där jag försöker utröna relationen mellan Japansk teceremoni och religion/livsåskådning Japansk teceremoni är en estetisk och \"andlig\" disciplin, vilken tog sin form under medeltida Japan, men vars ursprung återfinns hos munkar i kinesiska tempel. Idag finns ett antal teceremoniskolor, med förgreningar i Japan. Den mest internationellt utbredda av de olika teceremonitraditionerna, är Urasenke-skolan som återfinns i ett flertal länder, över hela världen, för att nämna några länder i Europa; bland annat i Belgien, Italien, Spanien, Österrike, Bulgarien och Finland. Vi som utövar teceremoni i Sverige är medlemmar i Urasenke Tankokai Sweden, som är direkt ställt under Urasenkeskolan i Kyoto, Japan. Vår ordförande heter Eiko Duke och är teceremonimästare, med te-namnet Soei. Hon har i Sverige omkring tjugo elever i sin shachu (medlemmar som aktivt utövar teceremoni). 1.1 Syfte Jag vill i uppsatsen undersöka hur man idag, företrädesvis inom teceremonins context ser på relationen teceremoni och religion/livsåskådning och då i första hand zenbuddhismen som är klart relaterad till teceremoni. I dagen diskurs råder delade meningar om relationen teceremoni och religion, företrädesvis zenbuddhismen. Är teceremonin identisk med zenbuddhism eller inte? Är japansk teceremoni en \"religiös handling\", förutsätter den en religion eller typ av religiositet? Detta är några av de frågor jag vill försöka besvara. 1.2 Material och Metod För att ge en ingång till teceremonin, kommer jag att belysa begreppen för te, ge en kort historik om teet och dess ursprung och även ge en inblick i utbildningens utformning. Den litteratur jag huvudsakligen studerat är An introduction to Japanese tea ritual, 1991 av Jennifer L. Anderson, The tea ceremony and women´s empowerment in modern Japan, 2004 av Etsuko Kato och Wind in the pines-classic writings of the way of tea as a buddhist path, 1995, en antologi sammanställd av Dennis Hirota. Etsuko Kato, är japanska och tar i sin bok upp relationen mellan teceremoni och religion i kapitel ett och två. Hennes hållning är att teceremonin inte är identisk med zenbuddism och 4 för att ge en bakgrund till resonemanget kommer jag att beskriva teet som buddhistisk Väg, beskriva utbildningen, referera stormästare på Urasenkeskolan, fundera över zazens funktion, terminiologin för te, samt exemplifiera Jennifer Andersons ingång till teceremonin, som integrerad med zen och religion. Förra året skrev jag ett Pm inom Religionsbeteendevetenskap (Vt-08), med titeln \" Japanska Tehusetett empiriskt exempel i ett mångkulturellt samhälle\", där jag började fundera över relationen mellan teceremoni och religion/livsåskådning. Jag baserade PM:et på ett intervjumaterial med ett antal teceremoniutövare av japansk och svensk härkomst i tegruppen i Sverige, samt använde min egen erfarenhet som utövare av teceremoni och som guide och programansvarig för Japanska Tehuset vid Etnografiska Muséet. Jag kommer att inflika en del av svaren även i diskussionen i denna uppsats. Wind in the Pines är ett samlingsverk med till exempel delar ur Namporoku som betraktas som \"bibeln\" i teceremonin, och materialet är nedtecknat efter Sen Rikyus lära. (teceremonins fader). Jag kommer att referera till Wind in the Pines, för att beskriva teceremonin som buddistisk väg. Jag har även läst en rad andra verk, som referenslitteratur. För att belysa zen och zazen, sittande meditation, kommer jag att ställa meditation i relation till bön, och titta på vilka skillnaderna kan vara. Även shintoism, daoism och konfucianism avspeglas i teceremonin och jag kommer att ägna en översikt åt hur dessa har gjort avtryck bland annat på teceremonins grundbegrepp wa, kei, sei, jaku.(harmoni, respekt, renhet och sinnesro.) 2. Japansk teceremoni Att förbereda och dricka matcha, det gröna vispade teet, utvecklades i Japan till en \"andlig\" (spirituel) och estetisk disciplin, och har haft ett genomgripande inflytande på Japansk civilisation. Grundbegreppet för teceremoni är harmoni. Här följer några formuleringar som beskriver vad japansk teceremoni är, ur dess egen kontext; Den förre stormästaren i Urasenkeskolan, Iemoto Hounsai Soshitsu Sen, för vilken teet som \"fredsrörelse\" med begreppet harmoni står i centrum, uttrycker det såhär: \" the essence of Chado is the spirit of harmony or \"wa\" /…/ This \"wa\" is the determinant for human beings to have their hearts in touch and be in proper communication, and it concides with human love\". We have to make more advances in getting the concept of \"Peacefulness through a Bowl of Tea\". (Urasenke newsletter March 1. 2006, No 106)",
    "keywords": [
     "Japanese tea ceremony",
     "tea ceremony",
@@ -39724,7 +40198,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 105,
+   "citedBy": 106,
    "sources": [
     "pubmed",
     "openalex",
@@ -39917,7 +40391,7 @@
     "Tetsuhisa Goto",
     "Yuko Yoshida"
    ],
-   "journal": "Methods in enzymology on CD-ROM/Methods in enzymology",
+   "journal": "Methods in Enzymology",
    "year": 1999,
    "doi": "10.1016/s0076-6879(99)99013-4",
    "pmid": null,
