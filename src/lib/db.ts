@@ -14,7 +14,7 @@ import { PRODUCT_KIND_ENTRIES, productKind } from "./product-kinds";
 
 // The built database plus the products business owners list (b2c-overlay.ts). The owners' list is checked at most every
 // OWNER_TTL_MS; the database is rebuilt in memory only when that list changes.
-const OWNER_TTL_MS = 5_000;   // short: what a business saves is meant to be live right away
+const OWNER_TTL_MS = 30_000;   // what a business saves shows within half a minute (the editor says so); 5 s used up the free plan's data allowance
 let engine: Promise<{ SQL: initSqlJs.SqlJsStatic; file: Buffer }> | null = null;
 let current: { db: Database; sig: string } | null = null;
 let checkedAt = 0;

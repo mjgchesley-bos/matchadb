@@ -26,6 +26,7 @@ import { ProductRating } from "@/components/ProductRating";
 import { ShelfButtons } from "@/components/ShelfButtons";
 import { CompareButton } from "@/components/CompareButton";
 import { Comments } from "@/components/Comments";
+import { LazyMount } from "@/components/LazyMount";
 import { usd30 } from "@/lib/unit-price";
 import { SITE_URL } from "@/lib/site";
 import { langOf } from "@/i18n/params";
@@ -651,7 +652,7 @@ export default async function ProductDetailPage({
       {/* Ratings and reviews stay near the top, as on cafe pages. */}
       <div className={FRAMED}>
         <ProductRating productId={product.id} productName={product.product_name} className="mb-5 max-w-md" />
-        <Comments alwaysOpen targetType="product" targetKey={String(product.id)} subject={product.product_name} />
+        <LazyMount><Comments alwaysOpen targetType="product" targetKey={String(product.id)} subject={product.product_name} /></LazyMount>
       </div>
 
       {insight && (

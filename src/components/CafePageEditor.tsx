@@ -1,6 +1,7 @@
 "use client";
 
 import { AboutCard } from "@/components/AboutCard";
+import { BusyNotice } from "@/components/BusyNotice";
 import { OurMatcha } from "@/components/OurMatcha";
 import { HoursList } from "@/components/HoursList";
 import { MatchaPicker } from "@/components/MatchaPicker";
@@ -294,6 +295,7 @@ export function CafePageEditor({ onState }: { onState?: (s: { name: string; page
 
   return (
     <div style={accentStyle(page.accent)} className="flex flex-col gap-5">
+      <BusyNotice show={busy} />
       <div className="rounded-md border-2 border-matcha bg-matcha-soft px-4 py-3 text-sm text-forest">
         <p className="font-medium">This is your page, exactly as visitors see it.</p>
         <p className="mt-0.5">Click the green <strong>Edit</strong> button on any part (logo, cover photo, tagline, links, hours, our matcha, shop, about, photos, menu) to change it right where it sits. Dashed boxes are empty spots waiting for you.</p>

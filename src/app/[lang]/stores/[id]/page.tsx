@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "@/i18n/Link";
 import { notFound } from "next/navigation";
 import { Comments } from "@/components/Comments";
+import { LazyMount } from "@/components/LazyMount";
 import { ProductRating } from "@/components/ProductRating";
 import { JsonLd } from "@/components/JsonLd";
 import { formatPlace } from "@/lib/cafe-types";
@@ -184,7 +185,7 @@ export default async function StorePage({ params }: { params: Promise<{ lang: st
         </section>
       )}
       <div className="mt-6 rounded-sm border border-line bg-paper-raised p-5 sm:p-6 [&>section]:mt-0">
-        <Comments targetType="cafe" targetKey={s.commentsFrom ?? s.id} subject={s.name} />
+        <LazyMount><Comments targetType="cafe" targetKey={s.commentsFrom ?? s.id} subject={s.name} /></LazyMount>
       </div>
       <p className="mt-6 text-sm">
         <Link href="/matcha-map" className="text-matcha hover:text-forest">&larr; {t("c.st.page.back")}</Link>

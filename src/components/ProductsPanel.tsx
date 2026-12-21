@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "@/i18n/Link";
+import { BusyNotice } from "@/components/BusyNotice";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
 import { useDemo, useSb } from "@/lib/demo";
@@ -166,6 +167,7 @@ export function ProductsPanel({ onChange, title = "Products you sell" }: { onCha
 
   return (
     <section className="rounded-sm border-2 border-line bg-paper-raised p-5" aria-label={title}>
+      <BusyNotice show={busy} />
       <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">{title} ({products.length})</h2>
       <p className="mt-1 text-sm text-ink-muted">Add each product once. It shows on your page straight away; switch on &ldquo;Add to B2C product inventory&rdquo; to list it for shoppers too.</p>
       {products.length > 0 && (

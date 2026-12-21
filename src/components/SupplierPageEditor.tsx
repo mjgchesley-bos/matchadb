@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "@/i18n/Link";
+import { BusyNotice } from "@/components/BusyNotice";
 import { useCallback, useContext, useEffect, useRef, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
 import { ProductsPanel } from "@/components/ProductsPanel";
@@ -249,6 +250,7 @@ export function SupplierPageEditor() {
 
   return (
     <div className="flex flex-col gap-6">
+      <BusyNotice show={busy} />
       <div className={`${box} flex flex-wrap items-center gap-3`}>
         <div>
           <p className={h2}>Your listing</p>

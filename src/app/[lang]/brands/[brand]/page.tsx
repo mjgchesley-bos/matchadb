@@ -10,6 +10,7 @@ import { getBrandProducts, getComparablePrices, recheckOwnerListings } from "@/l
 import { getBrandSummary } from "@/lib/product-insight";
 import { ProductCard } from "@/components/ProductCard";
 import { Comments } from "@/components/Comments";
+import { LazyMount } from "@/components/LazyMount";
 import { FavoriteBrandButton } from "@/components/FavoriteBrandButton";
 import { BrandLogo } from "@/components/product-cards";
 import { JsonLd } from "@/components/JsonLd";
@@ -414,7 +415,7 @@ export default async function BrandPage({
         </section>
       )}
 
-      <Comments targetType="brand" targetKey={brandName} subject={brandName} />
+      <LazyMount><Comments targetType="brand" targetKey={brandName} subject={brandName} /></LazyMount>
     </main>
   );
 }

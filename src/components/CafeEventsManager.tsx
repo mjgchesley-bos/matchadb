@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
+import { BusyNotice } from "@/components/BusyNotice";
 import { CafeEventsCard } from "@/components/CafeEventsCard";
 import { useSb } from "@/lib/demo";
 import { OK_IMAGE, shrinkImage } from "@/lib/image-upload";
@@ -120,6 +121,7 @@ export function CafeEventsManager({ cafeId }: { cafeId: string }) {
   const past = events.filter((e) => isOver(e));
   return (
     <section aria-labelledby="ev-h" className="rounded-md border-2 border-line bg-paper-raised p-4">
+      <BusyNotice show={busy} />
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h2 id="ev-h" className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Events</h2>
         {!draft && <button type="button" onClick={() => { setDraft({ ...BLANK }); setMsg(null); }} className="rounded-full bg-matcha px-4 py-1.5 text-sm font-medium text-paper hover:bg-forest">Add an event</button>}

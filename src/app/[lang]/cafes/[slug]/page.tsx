@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "@/i18n/Link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { Comments } from "@/components/Comments";
+import { LazyMount } from "@/components/LazyMount";
 import { FavoriteCafeButton } from "@/components/FavoriteCafeButton";
 import { ShareButton } from "@/components/ShareButton";
 import { ReportNoMatchaButton } from "@/components/ReportNoMatchaButton";
@@ -445,7 +446,7 @@ export default async function CafePage({ params }: { params: Promise<Params> }) 
           ),
           reviews: (
             <>
-          <Comments alwaysOpen targetType="cafe" targetKey={c.id} subject={c.name} heading={t("cafe.reviews.heading")} placeholder={t("cafe.reviews.ph")} siblings={siblings} />
+          <LazyMount><Comments alwaysOpen targetType="cafe" targetKey={c.id} subject={c.name} heading={t("cafe.reviews.heading")} placeholder={t("cafe.reviews.ph")} siblings={siblings} /></LazyMount>
             </>
           ),
           about: (
