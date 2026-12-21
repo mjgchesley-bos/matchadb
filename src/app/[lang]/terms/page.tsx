@@ -15,7 +15,7 @@ export default async function TermsPage({ params }: { params: Promise<{ lang: st
   if (!isLocale(raw)) notFound();
   const lang: Locale = raw;
   return (
-    <LegalPage lang={lang} englishOnly eyebrow="Legal" title="Terms of Use" updated="December 7, 2026">
+    <LegalPage lang={lang} englishOnly eyebrow="Legal" title="Terms of Use" updated="December 20, 2026">
       <p>By using matchadb.com you agree to these terms. If you don&apos;t agree, please don&apos;t use the site.</p>
 
       <h2>Informational use only</h2>
@@ -129,16 +129,32 @@ export default async function TermsPage({ params }: { params: Promise<{ lang: st
 
       <h3>Payments</h3>
       <p>
-        Payments are processed by Stripe, an independent company, into the seller&apos;s own Stripe
-        account. Sellers must accept the{" "}
-        <a href="https://stripe.com/legal/connect-account" rel="noopener noreferrer" target="_blank">
-          Stripe Connected Account Agreement
-        </a>{" "}
-        and buyers pay on Stripe&apos;s checkout page. The seller is the merchant of record. MatchaDB does
-        not receive or hold the sale money (only its own fee) and does not store card or bank account
-        numbers. We are not responsible for Stripe&apos;s acts, outages, fees, holds, reserves, reversals,
-        declines or payout timing, or for fraud by a buyer or seller. Payment made outside MatchaDB is
-        entirely between the buyer and seller.
+        A seller chooses, on each quote, one of two ways to be paid. MatchaDB never receives or holds the sale money
+        (only its own fee) and does not store card or bank account numbers.
+      </p>
+      <ul>
+        <li>
+          <strong>Pay on MatchaDB.</strong> Payments are processed by Stripe, an independent company, into the
+          seller&apos;s own Stripe account. Sellers must accept the{" "}
+          <a href="https://stripe.com/legal/connect-account" rel="noopener noreferrer" target="_blank">
+            Stripe Connected Account Agreement
+          </a>{" "}
+          and buyers pay on Stripe&apos;s checkout page. The seller is the merchant of record. We are not responsible
+          for Stripe&apos;s acts, outages, fees, holds, reserves, reversals, declines or payout timing.
+        </li>
+        <li>
+          <strong>Paid another way.</strong> The seller writes payment instructions on the quote (for example a bank
+          transfer, Wise, PayPal or the seller&apos;s own invoice). The buyer accepts the quote and pays the seller
+          directly, outside MatchaDB. The seller must keep a business card on file with MatchaDB (set up through
+          Stripe) for MatchaDB&apos;s fee. The order becomes paid when the seller marks it paid, or when the buyer
+          confirms that it has paid or received the goods. Such a payment is entirely between the buyer and the
+          seller, and we are not responsible for it.
+        </li>
+      </ul>
+      <p>
+        A buyer who confirms payment must do so only once the payment has really been sent. A quote&apos;s shipping and
+        tax together may not exceed the larger of 35% of the goods or $100. MatchaDB is not responsible for fraud by a
+        buyer or seller, and does not guarantee that a buyer will pay or that a seller will deliver.
       </p>
 
       <h3>MatchaDB&apos;s fee</h3>
@@ -153,15 +169,27 @@ export default async function TermsPage({ params }: { params: Promise<{ lang: st
           with that buyer&apos;s first paid order with that seller. Buyers pay MatchaDB no separate fee.
         </li>
         <li>
-          By connecting a payment account, the seller authorizes MatchaDB and Stripe to deduct the fee
-          automatically from each payment. Stripe&apos;s own processing fees are separate and are paid by
-          the seller.
+          <strong>On Stripe orders</strong>, by connecting a payment account the seller authorizes MatchaDB and Stripe
+          to deduct the fee automatically from each payment. Stripe&apos;s own processing fees are separate and are paid
+          by the seller.
         </li>
         <li>
-          The fee is earned when the buyer&apos;s payment succeeds.{" "}
-          <strong>If the seller refunds an order in full through Stripe, we return the fee.</strong> It is not
-          returned, in whole or part, for partial refunds, chargebacks or disputes, or refunds made outside
-          Stripe, unless we choose to or the law requires it.
+          <strong>On orders paid another way</strong>, the seller authorizes MatchaDB to charge the fee to the card on
+          file at the moment the order is marked paid. If the charge fails the order cannot be marked paid; a failed
+          fee charge is retried whenever the seller opens their orders, and the seller cannot send new quotes until it
+          clears. If the buyer confirms that it has paid or received the order, the fee is charged and the order is
+          marked paid even if the seller has not done so. If the seller was not actually paid, the seller must press
+          &ldquo;I was not paid&rdquo; on the order; the fee stays while MatchaDB reviews it with the seller. Once a
+          buyer has confirmed payment, neither side can cancel the order.
+        </li>
+        <li>
+          Samples carry no fee and do not start the 12 months. Orders placed outside MatchaDB carry no fee.
+        </li>
+        <li>
+          The fee is earned when the buyer&apos;s payment succeeds, or when an order paid another way is marked paid.{" "}
+          <strong>If the seller refunds an order in full, we return the fee</strong> (automatically for Stripe orders;
+          to the card on file when the seller marks an order paid another way as refunded). It is not returned, in
+          whole or part, for partial refunds, lost chargebacks or disputes, unless we choose to or the law requires it.
         </li>
         <li>The seller is responsible for any tax on the fee. We may deduct or invoice amounts a seller owes us.</li>
         <li>
