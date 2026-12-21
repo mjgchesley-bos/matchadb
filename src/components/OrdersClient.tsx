@@ -11,6 +11,7 @@ import { AddressForm, addressReady } from "@/components/AddressForm";
 import { AgreeTerms } from "@/components/AgreeTerms";
 import { FeeCard } from "@/components/FeeCard";
 import { trackingNumber, trackingUrl } from "@/lib/tracking";
+import { downloadOrdersCsv } from "@/lib/orders-csv";
 
 type Order = {
   id: string; number: number; side: "cafe" | "supplier"; other: string; other_handle: string; items: Item[];
@@ -145,6 +146,7 @@ export function OrdersClient() {
     <div className="mt-6 flex flex-col gap-5">
       {test && enabled && <p className="text-sm text-ink-muted">Test mode: no real money moves.</p>}
       {other && orders.some((o) => o.side === "supplier") && <FeeCard />}
+      <p className="text-sm text-ink-muted"><button type="button" onClick={() => downloadOrdersCsv(orders)} className="underline hover:text-matcha">Download all orders as a spreadsheet (CSV)</button> for your accounting software.</p>
       {orders.some((o) => o.side === "cafe") && <p className="text-sm text-ink-muted"><Link href="/how-ordering-works" className="underline hover:text-matcha">How ordering works</Link></p>}
       {sorted.map((o) => (
         <article key={o.id} className={`rounded-sm border bg-paper-raised ${o.id === focus ? "border-matcha" : "border-line"}`}>
