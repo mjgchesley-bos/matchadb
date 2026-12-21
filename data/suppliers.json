@@ -12506,5 +12506,269 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "opus-matcha",
+    "name": "Opus MATCHA",
+    "website": "https://opusmatcha.com",
+    "url": "https://opusmatcha.com/wholesale",
+    "brands": [],
+    "tags": [
+      "bulk",
+      "cafe",
+      "private-label",
+      "ingredient"
+    ],
+    "how": [
+      "form",
+      "email"
+    ],
+    "serves": [
+      "intl"
+    ],
+    "summary": "A Kyoto-based wholesale supplier of Japanese matcha for cafés, restaurants and food manufacturers worldwide, in ceremonial, latte and bakery grades from 3 kg, with private label.",
+    "facts": [
+      "Wholesale from 3 kg in 1 kg bags of ceremonial, latte and bakery grades",
+      "Wholesale reference price stated as from $70 per kg at the 3 kg minimum, excluding shipping",
+      "Says it is certified organic (JAS, USDA, EU); its email to MatchaDB says it has a JAS-certified organic line and a separate non-organic Uji line",
+      "20 g samples by grade, shipped within a week",
+      "Certificate of Analysis, Certificate of Origin and other documents available",
+      "Shipped by EMS or courier express air freight, said to arrive in 7 to 14 days",
+      "Private label from 3 kg with your own label: can with inner pouch (300 JPY a piece), small pouch (50 JPY) or a custom pouch; label printing and application 100 JPY a label; matcha priced separately",
+      "Says each order is freshly milled at a partner facility, packed in nitrogen-flushed light-blocking bags, and keeps 12 months unopened",
+      "Founder and CEO Ken Fukuda; office at Shimogyo-ku, Kyoto",
+      "Request a price list and samples through its inquiry form or by email"
+    ],
+    "hq": "Kyoto, Japan",
+    "links": [
+      {
+        "label": "Wholesale",
+        "url": "https://opusmatcha.com/wholesale"
+      },
+      {
+        "label": "Private label",
+        "url": "https://opusmatcha.com/private-label"
+      },
+      {
+        "label": "Sample request and contact",
+        "url": "https://opusmatcha.com/contact"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wholesale",
+        "url": "https://opusmatcha.com/wholesale"
+      },
+      {
+        "label": "Private label",
+        "url": "https://opusmatcha.com/private-label"
+      },
+      {
+        "label": "About",
+        "url": "https://opusmatcha.com/about"
+      },
+      {
+        "label": "Contact",
+        "url": "https://opusmatcha.com/contact"
+      }
+    ],
+    "verified": "2026-12-21",
+    "profile": {
+      "origins": [
+        "Japan (Uji; produced at a partner facility)"
+      ],
+      "products": [
+        "Ceremonial matcha",
+        "Latte grade matcha",
+        "Bakery grade matcha",
+        "Organic matcha",
+        "Private label"
+      ],
+      "organic": "Says it is certified organic (JAS, USDA, EU); it told MatchaDB it has a JAS-certified organic line and a separate non-organic Uji line",
+      "minimumOrder": "3 kg (standard packing 1 kg bags); private label also from 3 kg in total",
+      "samples": "20 g samples by grade, shipped within about a week",
+      "documentation": "Certificate of Analysis, Certificate of Origin and other documents available",
+      "certifications": [
+        "Says organic: JAS, USDA, EU (no certificate shown)"
+      ],
+      "customers": "Cafés, restaurants and food manufacturers",
+      "privateLabel": "From 3 kg with your own label; packaging options priced per piece on its page",
+      "shipping": "EMS or courier express air freight with tracking and customs invoices; said to take 7 to 14 days",
+      "pricing": "From $70 per kg at 3 kg, excluding shipping, as the site states; a full price list on request"
+    }
+  },
+  {
+    "slug": "straits-gourmet",
+    "name": "Straits Gourmet",
+    "website": "https://straitsgourmet.com",
+    "url": "https://straitsgourmet.com/wholesale-matcha.html",
+    "brands": [],
+    "tags": [
+      "bulk",
+      "cafe",
+      "ingredient"
+    ],
+    "how": [
+      "form",
+      "email"
+    ],
+    "serves": [
+      "intl"
+    ],
+    "summary": "A Singapore-headquartered matcha producer selling to businesses only, from 100 kg, from farms it says it owns in Japan and China. Free samples.",
+    "facts": [
+      "Businesses only: ingredient and F&B distributors, coffee and beverage distributors, bubble tea and café chains, and beverage manufacturers; no consumer sales",
+      "Orders start from 100 kg; samples are free",
+      "Says it grows the matcha on its own farms: in Japan in Kagoshima, Shizuoka, Kyoto, Nara and Mie; in China in Guizhou, Sichuan, Hubei and Zhejiang",
+      "Four grade families: ceremonial and premium, latte and beverage (ball-milled), stone-milled, and hojicha and genmaicha powder (Japan only)",
+      "Both origins can be bought on one set of terms",
+      "Pricing is not published; it follows a formal quotation after the specification is agreed",
+      "Documents depend on the product and destination market and are confirmed before the quotation",
+      "Says it supplies Asia Pacific, the Middle East, Europe, the Americas and Africa",
+      "Legal entity Straits Gourmet Holdings Pte. Ltd., Singapore",
+      "Contact by enquiry form, email or WhatsApp"
+    ],
+    "hq": "Singapore",
+    "links": [
+      {
+        "label": "Wholesale and bulk matcha",
+        "url": "https://straitsgourmet.com/wholesale-matcha.html"
+      },
+      {
+        "label": "Request samples",
+        "url": "https://straitsgourmet.com/contact.html"
+      },
+      {
+        "label": "Questions and answers",
+        "url": "https://straitsgourmet.com/faq.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wholesale and bulk matcha",
+        "url": "https://straitsgourmet.com/wholesale-matcha.html"
+      },
+      {
+        "label": "About",
+        "url": "https://straitsgourmet.com/about.html"
+      },
+      {
+        "label": "FAQ",
+        "url": "https://straitsgourmet.com/faq.html"
+      },
+      {
+        "label": "Contact",
+        "url": "https://straitsgourmet.com/contact.html"
+      }
+    ],
+    "verified": "2026-12-21",
+    "profile": {
+      "origins": [
+        "Japan (Kagoshima, Shizuoka, Kyoto, Nara, Mie)",
+        "China (Guizhou, Sichuan, Hubei, Zhejiang)"
+      ],
+      "products": [
+        "Ceremonial and premium matcha",
+        "Latte and beverage matcha (ball-milled)",
+        "Stone-milled matcha",
+        "Hojicha and genmaicha powder"
+      ],
+      "organic": "Not stated on the pages read",
+      "minimumOrder": "100 kg",
+      "samples": "Free, for the grades that fit your application",
+      "documentation": "Which documents apply depends on the product and destination; confirmed before the formal quotation",
+      "certifications": [],
+      "customers": "Ingredient and F&B distributors, coffee and beverage distributors, bubble tea and café chains, beverage manufacturers",
+      "privateLabel": "Not stated on the pages read",
+      "shipping": "Scheduled shipments from its farms in Japan and China through its team in Singapore",
+      "pricing": "Not published; formal quotation after the specification is agreed"
+    }
+  },
+  {
+    "slug": "chinh-son-tea",
+    "name": "Chinh Son Tea",
+    "website": "https://www.trachinhson.com",
+    "url": "https://www.trachinhson.com/en/contact/",
+    "brands": [],
+    "tags": [
+      "bulk",
+      "cafe",
+      "retail",
+      "private-label",
+      "ingredient"
+    ],
+    "how": [
+      "form",
+      "email"
+    ],
+    "serves": [
+      "intl"
+    ],
+    "summary": "A Hanoi tea company that says it has made matcha in Vietnam since 2008, from a 50-hectare Yabukita growing area in Moc Chau, selling bulk and export matcha, hojicha and genmaicha powder, with OEM and an online retail shop.",
+    "facts": [
+      "Says it pioneered matcha production in Vietnam in 2008 and invested in Japanese production lines in 2015",
+      "Raw material: Yabukita (imported from Japan) and Shan Tuyet, grown at about 1,100 to 1,500 m in Moc Chau and Ha Giang; it says it covers about 50 ha",
+      "Product lines on its shop: ceremonial, spring (drinks), summer (food and latte), autumn (industrial) matcha, Shantea matcha, houjicha and genmaicha powder",
+      "Sells to consumers on its site as well as to businesses",
+      "Lists ISO 22000:2018, HACCP, Halal and FDA registration; a certificate page is on its site",
+      "Free samples (typically 30 to 50 g per grade) for verified businesses; the courier cost is paid by the buyer and, it says, refunded on the first bulk order",
+      "Offers OEM/ODM, export and a foodservice (Horeca) price list",
+      "In an email to MatchaDB it quotes a capacity of 50 to 60 tons a month, a 25 to 30 day lead time and EXW prices from an attached quotation (not reproduced here)",
+      "Contact by foodservice or export form, email or WhatsApp"
+    ],
+    "hq": "Hanoi, Vietnam",
+    "links": [
+      {
+        "label": "Contact and export form",
+        "url": "https://www.trachinhson.com/en/contact/"
+      },
+      {
+        "label": "Certificates",
+        "url": "https://www.trachinhson.com/en/certificate/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Home",
+        "url": "https://www.trachinhson.com/"
+      },
+      {
+        "label": "About us",
+        "url": "https://www.trachinhson.com/en/about-us/"
+      },
+      {
+        "label": "Certificates",
+        "url": "https://www.trachinhson.com/en/certificate/"
+      },
+      {
+        "label": "Contact",
+        "url": "https://www.trachinhson.com/en/contact/"
+      }
+    ],
+    "verified": "2026-12-21",
+    "profile": {
+      "origins": [
+        "Vietnam (Moc Chau and Ha Giang highlands)"
+      ],
+      "products": [
+        "Ceremonial matcha",
+        "Latte and food matcha",
+        "Industrial matcha",
+        "Shantea matcha (Shan Tuyet)",
+        "Houjicha powder",
+        "Genmaicha powder"
+      ],
+      "organic": "Not stated on the pages read",
+      "minimumOrder": "Not stated on its site; ask the supplier",
+      "samples": "Free samples (30 to 50 g per grade) for verified businesses; the buyer pays the courier, refunded on the first bulk order, as it states",
+      "documentation": "Certificate page with ISO 22000:2018, HACCP, Halal and FDA registration",
+      "certifications": [
+        "Lists ISO 22000:2018, HACCP, Halal, FDA registration (download on its certificate page)"
+      ],
+      "customers": "Coffee shops and stores, exporters and importers, food and drink manufacturers",
+      "privateLabel": "Says it offers OEM/ODM",
+      "shipping": "Export by DHL/FedEx for samples; bulk by quotation",
+      "pricing": "Wholesale prices by quotation; retail prices are on its online shop"
+    }
   }
 ]
