@@ -129530,5 +129530,217 @@
         "url": "https://matchamama.com/"
       }
     ]
+  },
+  "faeb3ff89f": {
+    "about": "Finjan Coffee Co. is a specialty Middle Eastern coffee shop in San Diego from the team behind Tahini, their Middle Eastern street food spot. Founded by Moody and Osama, it pairs locally roasted James Coffee Co. beans with Arabic and Turkish traditions: Turkish coffee brewed in hot sand, Moroccan mint tea, house-made knafeh and baklawa, and matcha as one of its most-ordered drinks.",
+    "matcha": "PARU premium-grade matcha from Kyoto, whisked fresh for every drink and sweetened with date syrup. Any iced matcha can take a cold foam: matcha, salted pistachio, vanilla, lemon, salted date or (seasonal) pecan praline. Whole milk is standard; oat and almond milk are 50 cents extra. Current prices are on each café's online ordering menu.",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "note": "PARU matcha whisked with milk and date syrup, hot or iced."
+      },
+      {
+        "name": "Double Matcha",
+        "note": "Iced matcha latte topped with matcha cold foam."
+      },
+      {
+        "name": "Matcha Americano",
+        "note": "Matcha and water, hot or iced."
+      },
+      {
+        "name": "Sparkling Matcha Mint Lemonade",
+        "note": "Matcha over sparkling lemonade with fresh mint."
+      },
+      {
+        "name": "Dirty matcha",
+        "note": "A single or double shot of espresso added to any matcha latte."
+      },
+      {
+        "name": "Pecan Praline Matcha Latte (seasonal)",
+        "note": "Hot with praline crumble, or iced with pecan praline cold foam."
+      },
+      {
+        "name": "Rose Cardamom Matcha Latte (seasonal)",
+        "note": "Hot with rose cardamom syrup and rose petals, or iced with rose cardamom cold foam."
+      },
+      {
+        "name": "Sparkling Rose Cardamom Matcha Lemonade (seasonal)",
+        "note": "Matcha and sparkling lemonade with rose cardamom syrup."
+      }
+    ],
+    "hours": [
+      "Monday to Thursday: 6:30am to 5pm",
+      "Friday: 6:30am to 10pm",
+      "Saturday: 8am to 10pm",
+      "Sunday: 8am to 8pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Founders",
+        "Moody and Osama"
+      ],
+      [
+        "From the team behind",
+        "Tahini (Middle Eastern street food, San Diego)"
+      ],
+      [
+        "Coffee",
+        "Locally roasted James Coffee Co. beans"
+      ],
+      [
+        "Also serves",
+        "Turkish coffee brewed in hot sand, Moroccan mint tea, knafeh, house-made baklawa, pastries and croissants"
+      ],
+      [
+        "Good to know",
+        "Open late on Fridays and Saturdays; Wi-Fi and outlets"
+      ],
+      [
+        "Other location",
+        "Mission Valley (Hazard Center)"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Matcha at Finjan",
+        "url": "https://finjanco.com/matcha/"
+      },
+      {
+        "label": "Full menu",
+        "url": "https://finjanco.com/menu/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/finjanco/"
+      },
+      {
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@finjanco"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Finjan Coffee Co. Kearny Mesa page",
+        "url": "https://finjanco.com/finjan-kearny-mesa-coffee-matcha-pastries/"
+      },
+      {
+        "label": "Finjan Coffee Co. (the café itself): matcha",
+        "url": "https://finjanco.com/matcha/"
+      },
+      {
+        "label": "Finjan Coffee Co.: menu",
+        "url": "https://finjanco.com/menu/"
+      },
+      {
+        "label": "Finjan Coffee Co.: our story",
+        "url": "https://finjanco.com/our-story/"
+      }
+    ]
+  },
+  "49679cb338": {
+    "about": "Finjan Coffee Co. is a specialty Middle Eastern coffee shop in San Diego from the team behind Tahini, their Middle Eastern street food spot. Founded by Moody and Osama, it pairs locally roasted James Coffee Co. beans with Arabic and Turkish traditions: Turkish coffee brewed in hot sand, Moroccan mint tea, house-made knafeh and baklawa, and matcha as one of its most-ordered drinks.",
+    "matcha": "PARU premium-grade matcha from Kyoto, whisked fresh for every drink and sweetened with date syrup. Any iced matcha can take a cold foam: matcha, salted pistachio, vanilla, lemon, salted date or (seasonal) pecan praline. Whole milk is standard; oat and almond milk are 50 cents extra. Current prices are on each café's online ordering menu.",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "note": "PARU matcha whisked with milk and date syrup, hot or iced."
+      },
+      {
+        "name": "Double Matcha",
+        "note": "Iced matcha latte topped with matcha cold foam."
+      },
+      {
+        "name": "Matcha Americano",
+        "note": "Matcha and water, hot or iced."
+      },
+      {
+        "name": "Sparkling Matcha Mint Lemonade",
+        "note": "Matcha over sparkling lemonade with fresh mint."
+      },
+      {
+        "name": "Dirty matcha",
+        "note": "A single or double shot of espresso added to any matcha latte."
+      },
+      {
+        "name": "Pecan Praline Matcha Latte (seasonal)",
+        "note": "Hot with praline crumble, or iced with pecan praline cold foam."
+      },
+      {
+        "name": "Rose Cardamom Matcha Latte (seasonal)",
+        "note": "Hot with rose cardamom syrup and rose petals, or iced with rose cardamom cold foam."
+      },
+      {
+        "name": "Sparkling Rose Cardamom Matcha Lemonade (seasonal)",
+        "note": "Matcha and sparkling lemonade with rose cardamom syrup."
+      }
+    ],
+    "hours": [
+      "Monday to Friday: 6:30am to 5pm",
+      "Saturday and Sunday: 8am to 5pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Founders",
+        "Moody and Osama"
+      ],
+      [
+        "From the team behind",
+        "Tahini (Middle Eastern street food, San Diego)"
+      ],
+      [
+        "Coffee",
+        "Locally roasted James Coffee Co. beans"
+      ],
+      [
+        "Also serves",
+        "Turkish coffee brewed in hot sand, Moroccan mint tea, knafeh, house-made baklawa, pastries and croissants"
+      ],
+      [
+        "Good to know",
+        "Parking lot outside the café; Wi-Fi and outlets"
+      ],
+      [
+        "Other location",
+        "Kearny Mesa"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Matcha at Finjan",
+        "url": "https://finjanco.com/matcha/"
+      },
+      {
+        "label": "Full menu",
+        "url": "https://finjanco.com/menu/"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/finjanco/"
+      },
+      {
+        "label": "TikTok",
+        "url": "https://www.tiktok.com/@finjanco"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Finjan Coffee Co. Mission Valley page",
+        "url": "https://finjanco.com/finjan-mission-valley-coffee-matcha-at-hazard-center/"
+      },
+      {
+        "label": "Finjan Coffee Co. (the café itself): matcha",
+        "url": "https://finjanco.com/matcha/"
+      },
+      {
+        "label": "Finjan Coffee Co.: menu",
+        "url": "https://finjanco.com/menu/"
+      },
+      {
+        "label": "Finjan Coffee Co.: our story",
+        "url": "https://finjanco.com/our-story/"
+      }
+    ]
   }
 }
