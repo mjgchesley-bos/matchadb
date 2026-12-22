@@ -12770,5 +12770,97 @@
       "shipping": "Export by DHL/FedEx for samples; bulk by quotation",
       "pricing": "Wholesale prices by quotation; retail prices are on its online shop"
     }
+  },
+  {
+    "slug": "one-with-tea",
+    "name": "One with Tea",
+    "website": "https://onewithtea.com",
+    "url": "https://onewithtea.com/pages/wholesale",
+    "brands": [],
+    "tags": [
+      "bulk",
+      "cafe",
+      "private-label",
+      "retail"
+    ],
+    "how": [
+      "form",
+      "email"
+    ],
+    "serves": [
+      "us"
+    ],
+    "summary": "A US importer of Japanese matcha selling wholesale to US businesses only, from 1 kg out of US stock, with list prices published per kilo, free samples of every grade, and private label from 45 kg.",
+    "facts": [
+      "US businesses only: cafés, bubble tea shops, restaurants, hotels, bakeries, studios, retailers and private label brands",
+      "Four grades: Latte Grade (Organic), Ceremonial (Organic), Superior and Royal; Superior and Royal are Uji ceremonial grades and are not organic certified",
+      "Published list prices per kg: Latte Grade $100 to $145, Ceremonial $185 to $225, Superior $295 to $325, Royal $375 to $425; the written quote fixes the exact price and holds it for 21 days",
+      "Volume discounts on Latte Grade and Ceremonial: 10% off from 10 kg and 20% off from 100 kg",
+      "Minimum 1 kg for in-stock bulk; Latte Grade and Ceremonial ship from US inventory in 2 to 3 business days, Superior and Royal on request",
+      "Says Latte Grade and Ceremonial are USDA Organic, certified by QCS, and that its producers hold JAS",
+      "Free samples, one set per business: 30 g of every grade",
+      "Lab testing for heavy metals, pesticides, microbes and radiation, with results on request",
+      "Made-to-order runs from Japan take 4 to 6 weeks from deposit plus transit; the buyer is the importer of record and pays duty on those runs",
+      "Private label runs of 45 kg (750 pouches of 60 g or 1,500 of 30 g) in nitrogen-flushed, heat-sealed aluminum pouches with your labels",
+      "In-stock bulk is paid in full before shipping; made-to-order and private label take a 50% deposit with the balance before shipment",
+      "Founder Christian Mauerer reviews every request personally and replies within 2 business days"
+    ],
+    "hq": "United States",
+    "links": [
+      {
+        "label": "Wholesale page and application form",
+        "url": "https://onewithtea.com/pages/wholesale"
+      },
+      {
+        "label": "Private label",
+        "url": "https://onewithtea.com/pages/private-label-matcha"
+      },
+      {
+        "label": "Order calculator",
+        "url": "https://onewithtea.com/pages/matcha-order-calculator"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wholesale",
+        "url": "https://onewithtea.com/pages/wholesale"
+      },
+      {
+        "label": "Price table",
+        "url": "https://onewithtea.com/pages/wholesale#volume-pricing"
+      },
+      {
+        "label": "Private label",
+        "url": "https://onewithtea.com/pages/private-label-matcha"
+      },
+      {
+        "label": "About",
+        "url": "https://onewithtea.com/pages/about"
+      }
+    ],
+    "verified": "2026-12-22",
+    "profile": {
+      "origins": [
+        "Japan (it names Uji, Nishio, Shizuoka, Kagoshima and Miyazaki in its farm story; the grade origin for Latte Grade and Ceremonial is stated simply as Japan)"
+      ],
+      "products": [
+        "Latte Grade matcha (organic)",
+        "Ceremonial matcha (organic)",
+        "Superior (Uji ceremonial)",
+        "Royal (Uji ceremonial)",
+        "Private label"
+      ],
+      "organic": "Latte Grade and Ceremonial: USDA Organic, certified by QCS, as it states; Superior and Royal are not organic certified",
+      "minimumOrder": "1 kg for in-stock bulk; 45 kg for private label",
+      "samples": "Free, one set per business, 30 g of every grade",
+      "documentation": "Lab results for heavy metals, pesticides, microbes and radiation available on request",
+      "certifications": [
+        "USDA Organic (QCS) for Latte Grade and Ceremonial, as it states"
+      ],
+      "customers": "US cafés, bubble tea shops, restaurants and hotels, bakeries, wellness studios, retailers and private label brands",
+      "privateLabel": "45 kg runs with your own labels, 4 to 6 weeks from deposit and artwork approval plus transit",
+      "shipping": "In-stock grades ship from US inventory in 2 to 3 business days with no customs entry; made-to-order runs from Japan are imported by the buyer",
+      "pricing": "Published list prices per kg by grade (see facts); exact price by written quote"
+    }
   }
 ]
