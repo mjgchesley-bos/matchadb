@@ -1599,5 +1599,27 @@
     "92a9fdf291"
    ]
   }
+ ],
+ "livingroomstl.com": [
+  {
+   "brand": "Big Heart Tea Co.",
+   "quote": "Matcha Latte Big Heart Teas Matcha with your choice of milk $5.00",
+   "page": "https://order.toasttab.com/online/living-room-coffee-and-kitchen-2810-sutton-blvd",
+   "product": null,
+   "cafes": [
+    "9c73c0aa67"
+   ]
+  }
+ ],
+ "nourishcafemarket.com": [
+  {
+   "brand": "Big Heart Tea Co.",
+   "quote": "Matcha Energy Bites: Focus chia, oats, coconut butter, Big Heart Tea matcha, maple syrup, lions mane, arrowroot",
+   "page": "https://nourishcafemarket.com/ingredients",
+   "product": null,
+   "cafes": [
+    "41779dbb95"
+   ]
+  }
  ]
 }

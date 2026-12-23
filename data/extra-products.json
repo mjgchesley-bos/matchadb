@@ -16588,5 +16588,81 @@
    }
   ],
   "usd_native": false
+ },
+ {
+  "product_name": "Happy Matcha",
+  "price_size_grams": 17.0,
+  "price_native": 18.0,
+  "price_currency": "USD",
+  "price_needs_review": 0,
+  "price_review_reason": null,
+  "fx_converted": 0,
+  "grade": "Culinary",
+  "cultivar": null,
+  "region": "Shizuoka",
+  "organic_certified": 1,
+  "source_url": "https://bighearttea.com/products/happy-matcha-sticks",
+  "has_contradictions": 0,
+  "not_found": 0,
+  "disclosed_json": "{\"page_title\": \"Happy Matcha\", \"price\": \"USD 18.00 (10 ct sticks)\", \"ingredients\": \"organic matcha\", \"farm\": \"Mukoujima family, Happy Mukoujima Farm, base of Mt. Ishidani, Shizuoka, Japan (farming since 1982)\", \"claims\": \"Certified organic, shade grown, spring harvested, direct trade\", \"net_weight\": \"10 single-serve packets, 0.6 oz (17 g)\", \"brew\": \"Empty a packet into a 16 oz water bottle and shake\", \"shelf_life\": \"2 years\", \"grade_statement\": \"The brand's own farm partner calls it culinary grade (jet-milled, produced at moderately large scale)\"}",
+  "page_notes": "From the brand's own shop page and partner-story blog post, read 2026-12-22. Grade is the brand's own description. Also sold as a 30-count box at $50.00 and as a 'Tea For Two' pair of sticks at $4.00; per-stick weight for those sizes is not stated, so only the 10-count (17 g) is priced per gram.",
+  "price_link_only": 0,
+  "tasting_notes": null,
+  "flavor_tags": "[]",
+  "use_tags": "[]",
+  "l_theanine_mg_g": null,
+  "l_theanine_source": null,
+  "l_theanine_note": null,
+  "egcg_mg_g": null,
+  "egcg_source": null,
+  "egcg_note": null,
+  "brand": "Big Heart Tea Co.",
+  "sizes": [
+   {
+    "size_grams": 17.0,
+    "price_native": 18.0,
+    "price_currency": "USD",
+    "all_amounts_json": "[18.0]"
+   }
+  ],
+  "usd_native": true
+ },
+ {
+  "product_name": "Matcha",
+  "price_size_grams": 100.0,
+  "price_native": 46.55,
+  "price_currency": "USD",
+  "price_needs_review": 0,
+  "price_review_reason": null,
+  "fx_converted": 0,
+  "grade": null,
+  "cultivar": null,
+  "region": "Shizuoka",
+  "organic_certified": 1,
+  "source_url": "https://bighearttea.com/products/organic-matcha",
+  "has_contradictions": 0,
+  "not_found": 0,
+  "disclosed_json": "{\"page_title\": \"Matcha\", \"price\": \"USD 46.55 (loose 100 g)\", \"ingredients\": \"100% certified organic matcha\", \"origin\": \"Shizuoka, Japan\", \"tasting_notes\": \"Rich, smooth, and delicate\"}",
+  "page_notes": "From the brand's own shop page, read 2026-12-22. Grade is not stated on the page.",
+  "price_link_only": 0,
+  "tasting_notes": "Rich, smooth, and delicate",
+  "flavor_tags": "[]",
+  "use_tags": "[]",
+  "l_theanine_mg_g": null,
+  "l_theanine_source": null,
+  "l_theanine_note": null,
+  "egcg_mg_g": null,
+  "egcg_source": null,
+  "egcg_note": null,
+  "brand": "Big Heart Tea Co.",
+  "sizes": [
+   {
+    "size_grams": 100.0,
+    "price_native": 46.55,
+    "price_currency": "USD",
+    "all_amounts_json": "[46.55]"
+   }
+  ],
+  "usd_native": true
  }
 ]
