@@ -62,9 +62,15 @@ ITEM_NAME = re.compile(r'"(?:name|title|label|item_name|altText|headerImageAlt|i
 CJK_ADDR = re.compile(r"[぀-ヿ㐀-鿿가-힯]")
 NAME_FOCUS = re.compile(r'matcha|抹茶|まっちゃ|マッチャ|말차', re.I)
 
+MOJIBAKE = re.compile("[\u00c2\u00c3][\u0080-\u00bf]")
+
 def clean(s):
     if s is None: return ""
-    return str(s).replace("\ufffd", "").strip().encode("utf-8", "ignore").decode("utf-8")
+    s = str(s).replace("\ufffd", "").strip().encode("utf-8", "ignore").decode("utf-8")
+    if MOJIBAKE.search(s):      # place data sometimes stores UTF-8 read as Latin-1 ("Caf" + two junk characters for one accented e)
+        try: s = s.encode("latin-1").decode("utf-8")
+        except UnicodeError: pass
+    return s
 
 def evidence(r):
     """Best evidence first. st: 3 = text on a menu page, 2 = text on another page, 1 = a menu item in embedded data."""
@@ -129,6 +135,8 @@ def merge(old, new):
     if old.get("status") == "ok" and new.get("status") != "ok": return old
     if new.get("status") == "ok" and old.get("status") != "ok": return new
     if new.get("status") != "ok": return new
+    # 2026-12-23: merging dropped the "manual" mark, so a later weekly crawl replaced a hand-read menu with a handbook line or a cake price.
+    if new.get("via") == "manual" and new.get("matcha") and old.get("via") != "manual": return new
     hits = list(old.get("hits", []))
     urls = {h["url"] for h in hits}
     for h in new.get("hits", []):

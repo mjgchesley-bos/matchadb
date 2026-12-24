@@ -106,5 +106,49 @@
  {
   "name": "teaism",
   "city": "washington"
+ },
+ {
+  "name": "maci cafe",
+  "city": "denver"
+ },
+ {
+  "name": "kochi cafe",
+  "city": "denver"
+ },
+ {
+  "name": "window coffee bar",
+  "city": "phoenix"
+ },
+ {
+  "name": "window coffee bar",
+  "city": "tempe"
+ },
+ {
+  "name": "matilda",
+  "city": "phoenix"
+ },
+ {
+  "name": "firefly organic",
+  "city": "scottsdale"
+ },
+ {
+  "name": "cafe babu",
+  "city": "nashville"
+ },
+ {
+  "name": "flora + fauna",
+  "city": "nashville"
+ },
+ {
+  "name": "fawkes alley",
+  "city": "minneapolis"
+ },
+ {
+  "name": "aiyaohno",
+  "city": "vancouver"
+ },
+ {
+  "name": "wa cafe",
+  "city": "london"
  }
 ]
