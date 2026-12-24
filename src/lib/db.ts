@@ -364,6 +364,7 @@ export async function getPopularProducts(limit: number, shipsTo?: ShipRegion): P
      JOIN brands b ON p.brand_id = b.id
      WHERE p.not_found = 0 AND ${EXCLUDE_NOVELTY_FORMATS_SQL}${shipping ? ` AND ${shipping.sql}` : ""}
      ORDER BY
+       (p.grade IN ('Ceremonial','Koicha','Usucha')) DESC,
        (p.grade IS NOT NULL AND p.region IS NOT NULL AND p.flavor_tags != '[]') DESC,
        (p.price_per_gram IS NULL) ASC,
        p.price_per_gram ASC`,

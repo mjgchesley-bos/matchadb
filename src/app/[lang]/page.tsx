@@ -22,13 +22,13 @@ import { HomeCardArt, HOME_CARD_CREDITS } from "@/components/HomeCardArt";
 import { BrandMarquee } from "@/components/BrandMarquee";
 import { SiteSearch } from "@/components/SiteSearch";
 import { HeroLoop } from "@/components/HeroLoop";
-import { homeAlts, photoSrc } from "@/lib/photos";
+import { homeAlts } from "@/lib/photos";
 import { getT } from "@/i18n/server";
 import { isLocale, fmtNum, type Locale } from "@/i18n/config";
 import { pageAlternates } from "@/i18n/seo";
 
 // How many products the "Popular right now" row shows.
-const HOME_POPULAR = 4;
+const HOME_POPULAR = 12;
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   const { lang } = await params;
@@ -147,7 +147,7 @@ export default async function Home({
           ))}
         </div>
         <p className="mt-2 text-xs text-ink-faint">
-          Photos: {HOME_CARD_CREDITS.map((c, i) => (<span key={c.label}>{i > 0 && " · "}{c.label} by <a href={c.href} rel="noopener noreferrer" className="underline underline-offset-2 hover:text-ink">{c.author}</a>, {c.license}</span>))}, via Wikimedia Commons.
+          Photos: {HOME_CARD_CREDITS.map((c, i) => (<span key={c.label}>{i > 0 && " · "}{c.label} by <a href={c.href} rel="noopener noreferrer" className="underline underline-offset-2 hover:text-ink">{c.author}</a>, {c.license}, via {c.source}</span>))}.
         </p>
         <div className="mt-6 grid grid-cols-2 gap-6 rounded-[10px] border border-line bg-white px-7 py-7 text-ink sm:grid-cols-4 sm:px-9">
           {stats.map((s) => (
@@ -176,22 +176,9 @@ export default async function Home({
 
       <BrandMarquee lang={lang} className="mx-auto max-w-[74rem] px-6 pt-14" />
 
-      <section className="mx-auto max-w-[74rem] px-6 pt-14 pb-14" aria-labelledby="home-use">
-        <h2 id="home-use" className="text-[1.9rem] font-semibold tracking-[-0.02em] text-ink">{t("c.match.use")}</h2>
-        <div className="mt-6 grid gap-4 sm:grid-cols-3">
-          {([["Tea", "open-tin", "tea"], ["Lattes", "pour-iced-latte", "lattes"], ["Culinary", "sifting-powder", "kitchen"]] as const).map(([use, img, key]) => (
-            <Link key={use} href={`/browse?use=${use}`} className="group block overflow-hidden rounded-[6px] border border-line bg-paper-raised">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={photoSrc(img, 700)} alt="" loading="lazy" className="block aspect-[4/3] w-full object-cover" />
-              <span className="flex items-center justify-between gap-3 px-5 py-4">
-                <span><span className="block text-xl font-semibold text-ink">{t(`h.use.${key}`)}</span><span className="block text-sm text-ink-muted">{t(`h.use.${key}.d`)}</span></span>
-                <span aria-hidden="true" className="text-xl text-matcha transition-transform group-hover:translate-x-1">&rarr;</span>
-              </span>
-            </Link>
-          ))}
-        </div>
-        <div className="mt-10 flex items-baseline justify-between gap-4">
-          <h2 className="text-[1.4rem] font-semibold tracking-[-0.02em] text-ink">{t("pop.title")}</h2>
+      <section className="mx-auto max-w-[74rem] px-6 pt-14 pb-14" aria-labelledby="home-popular">
+        <div className="flex items-baseline justify-between gap-4">
+          <h2 id="home-popular" className="text-[1.9rem] font-semibold tracking-[-0.02em] text-ink">{t("pop.title")}</h2>
           <Link href="/browse" className="text-sm font-medium text-matcha hover:text-forest">{t("h.seeAll", { total: n(total) })} &rarr;</Link>
         </div>
         <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
