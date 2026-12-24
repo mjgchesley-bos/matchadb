@@ -108,5 +108,41 @@
     "basis": "The only place we found this brand's products is this Amazon listing",
     "evidence": "https://www.amazon.com/Distinctly-Organic-Matcha-Green-Tea/dp/B01N7QYN6I",
     "checked": "2026-10-30"
+  },
+  {
+    "brand": "Hokoen",
+    "name": "Sazen Tea",
+    "channel": "online",
+    "url": "https://www.sazentea.com/",
+    "basis": "Sells it in its own online shop (a Kyoto-area retailer shipping worldwide); its labels on the tins say 'Your Tea Supplier: sazentea.com'",
+    "evidence": "https://www.sazentea.com/en/products/c26-hokoen-matcha",
+    "checked": "2026-12-23"
+  },
+  {
+    "brand": "Maruyasu",
+    "name": "Sazen Tea",
+    "channel": "online",
+    "url": "https://www.sazentea.com/",
+    "basis": "Sells it in its own online shop (a Kyoto-area retailer shipping worldwide); its labels on the tins say 'Your Tea Supplier: sazentea.com'",
+    "evidence": "https://www.sazentea.com/en/products/c121-maruyasu",
+    "checked": "2026-12-23"
+  },
+  {
+    "brand": "Kanbayashi Shunsho",
+    "name": "Sazen Tea",
+    "channel": "online",
+    "url": "https://www.sazentea.com/",
+    "basis": "Sells it in its own online shop (a Kyoto-area retailer shipping worldwide); its labels on the tins say 'Your Tea Supplier: sazentea.com'",
+    "evidence": "https://www.sazentea.com/en/products/c114-kanbayashi-shunsho-matcha",
+    "checked": "2026-12-23"
+  },
+  {
+    "brand": "Hekisuien",
+    "name": "Sazen Tea",
+    "channel": "online",
+    "url": "https://www.sazentea.com/",
+    "basis": "Sells it in its own online shop (a Kyoto-area retailer shipping worldwide); its labels on the tins say 'Your Tea Supplier: sazentea.com'",
+    "evidence": "https://www.sazentea.com/en/products/c25-hekisuien-matcha",
+    "checked": "2026-12-23"
   }
 ]

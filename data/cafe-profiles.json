@@ -129742,5 +129742,253 @@
         "url": "https://finjanco.com/our-story/"
       }
     ]
+  },
+  "ff049c0c0e": {
+    "about": "Tea Camilla is a cozy independent tea store in downtown Danvers, Massachusetts, on Locust Street just around the corner from Danvers Square. Joanie founded it in 2017 in her hometown, and the shop stocks more than 150 loose-leaf teas and botanical herbs plus teaware, candles, honey, snacks and notebooks. You can have a cup there or take it to go. The name comes from the family dog, Camilla, known as ’Milla.",
+    "matcha": "Matcha lattes are made to order, hot or iced: in their words, real unsweetened ceremonial grade green tea leaves ground to a fine powder and whisked with hot water and milk. Sweeten it with cane sugar, local raw honey, stevia or one of their house simple syrups. The shop also sells matcha to take home: Japanese tins on the shelf (seen in store, December 2026), Happy Matcha sticks, bowls and whisks.",
+    "menu": [
+      {
+        "name": "Matcha latte, hot",
+        "note": "Small 12oz $5, medium 16oz $7, large 20oz $9."
+      },
+      {
+        "name": "Matcha latte, iced",
+        "note": "Small 16oz $7, medium 24oz $9, large 32oz $11."
+      },
+      {
+        "name": "Extra matcha or a shot of matcha",
+        "note": "+$1 (menu board in the shop)."
+      },
+      {
+        "name": "Sweeteners and syrups",
+        "note": "Cane sugar, local raw honey or stevia, or a flavor-infused simple syrup: vanilla bean, lavender, rose-lime, strawberry, pure Vermont maple, ginger, hazelnut, peppermint or cardamom-clove."
+      }
+    ],
+    "hours": [
+      "Monday to Saturday: 10am to 6pm",
+      "Sunday: 10am to 4pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Founder",
+        "Joanie, who opened Tea Camilla in 2017 in her hometown of Danvers"
+      ],
+      [
+        "Matcha to take home",
+        "Japanese matcha tins on the shelf in store (seen on a visit on 23 December 2026): Hekisuien Matcha Chiyo no Sakae 30 g, Kanbayashi Shunsho Oshogatsuyo Matcha Daifuku 40 g and Hokoen Matcha Unryu 40 g (all Kyoto), and Maruyasu Matcha Seiro 30 g (Shiga). The labels read “Your Tea Supplier: sazentea.com”. Prices not recorded."
+      ],
+      [
+        "Also sells matcha gear",
+        "Happy Matcha sticks (10 count $18, Tea For Two $3.99), Slate and Pinku chawan bowls, a bamboo whisk and a matcha pin, per their website"
+      ],
+      [
+        "Also serves",
+        "Hot and iced loose-leaf teas (100+ varieties), chai and other tea lattes, sparkling iced tea mocktails and lemonade drinks"
+      ],
+      [
+        "Good to know",
+        "Free public parking on Hobart St, a block and a half away; no designated lot. Holiday hours: Christmas Eve 10am to 2pm, closed Christmas Day"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Visit and café menu",
+        "url": "https://teacamilla.com/pages/visit"
+      },
+      {
+        "label": "Matcha shop",
+        "url": "https://teacamilla.com/collections/matcha"
+      },
+      {
+        "label": "About us",
+        "url": "https://teacamilla.com/pages/about-us"
+      },
+      {
+        "label": "Hekisuien Chiyo no Sakae on MatchaDB",
+        "url": "https://www.matchadb.com/products/161"
+      },
+      {
+        "label": "Hokoen Matcha Unryu on MatchaDB",
+        "url": "https://www.matchadb.com/products/1641"
+      },
+      {
+        "label": "Maruyasu Matcha Seiro on MatchaDB",
+        "url": "https://www.matchadb.com/products/1647"
+      },
+      {
+        "label": "Kanbayashi Shunsho Oshōgatsuyō Matcha Daifuku on MatchaDB",
+        "url": "https://www.matchadb.com/products/1645"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/teacamillashop/"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/teaCAMILLAshop/"
+      }
+    ],
+    "shop": [
+      {
+        "name": "Happy Matcha 10 ct Sticks",
+        "price": "$18.00",
+        "note": "Single-serve stick packs.",
+        "url": "https://teacamilla.com/products/happy-matcha-10-ct-sticks"
+      },
+      {
+        "name": "Happy Matcha Tea For Two",
+        "price": "$3.99",
+        "note": "A two-stick pack.",
+        "url": "https://teacamilla.com/products/happy-matcha-tea-for-two"
+      },
+      {
+        "name": "Bamboo Matcha Tea Whisk",
+        "price": "$15.00",
+        "note": "Chasen in a paper tube.",
+        "url": "https://teacamilla.com/products/bamboo-matcha-tea-whisk-in-paper-tube-matcha-bestseller"
+      },
+      {
+        "name": "Slate Matcha Chawan Bowl",
+        "price": "$24.00",
+        "note": "Matcha bowl.",
+        "url": "https://teacamilla.com/products/slate-matcha-chawan-bowl"
+      },
+      {
+        "name": "Pinku Matcha Chawan Bowl",
+        "price": "$44.00",
+        "note": "Matcha bowl.",
+        "url": "https://teacamilla.com/products/pinku-matcha-chawan-bowl"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Tea Camilla (the café itself): visit page and café menu",
+        "url": "https://teacamilla.com/pages/visit"
+      },
+      {
+        "label": "Tea Camilla: about us",
+        "url": "https://teacamilla.com/pages/about-us"
+      },
+      {
+        "label": "Tea Camilla: matcha collection",
+        "url": "https://teacamilla.com/collections/matcha"
+      },
+      {
+        "label": "Seen in store by the MatchaDB owner, 23 December 2026 (menu board and tin labels)",
+        "url": "https://teacamilla.com/"
+      }
+    ]
+  },
+  "2657c324ae": {
+    "about": "Naomi Joe is a Tacoma coffee roaster whose café sits upstairs inside 7 Seas Brewing, at 2101 Jefferson Ave. Coffee starts at 8am, three hours before the taproom opens. They roast in-house and serve the coffee in the same room, with pastries from Three Hearts Bakery and breakfast sandwiches from Memoranda Kitchen.",
+    "matcha": "The café menu has a full matcha section made with Mizuba matcha: a matcha latte with no added sweetener, traditional matcha whisked with water, and a sparkling matcha. Add matcha or hojicha to any drink for $2. They also run matcha and tea subscriptions through their online shop.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "note": "Mizuba matcha and milk, no added sweetener. Hot 8 oz $6.25, 12 oz $6.95, 16 oz $7.75; iced 12 oz $7.45, 16 oz $8.25."
+      },
+      {
+        "name": "Traditional matcha",
+        "note": "Mizuba matcha whisked with water, no milk or sweetener. Hot 8 oz $5.00, 12 oz $5.25, 16 oz $5.50; iced 12 oz $5.75, 16 oz $6.00."
+      },
+      {
+        "name": "Sparkling matcha",
+        "note": "Sparkling water with a Mizuba matcha float. 12 oz $5.75, 16 oz $6.00."
+      },
+      {
+        "name": "Hojicha latte",
+        "note": "Mizuba roasted green tea and milk. Hot 8 oz $6.25, 12 oz $6.95, 16 oz $7.75; iced 12 oz $7.45, 16 oz $8.25."
+      },
+      {
+        "name": "Add matcha or hojicha",
+        "note": "+$2.00 to any drink."
+      }
+    ],
+    "hours": [
+      "Regular hours: 8am to 5pm",
+      "Dec 24 and 31: 8am to 4pm",
+      "Dec 25: closed",
+      "Jan 1: 8am to 5pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "Upstairs inside 7 Seas Brewing; use the wooden double doors under the 7 Seas Brewing sign"
+      ],
+      [
+        "Matcha",
+        "Mizuba matcha; the online shop has a Mizuba matcha collection"
+      ],
+      [
+        "Also at",
+        "The Proctor Farmers' Market on Saturdays (select Saturdays in winter)"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Café menu",
+        "url": "https://naomijoecoffee.com/pages/menu"
+      },
+      {
+        "label": "Visit the Tacoma café",
+        "url": "https://naomijoecoffee.com/pages/visit"
+      },
+      {
+        "label": "Mizuba matcha, tea and tools",
+        "url": "https://naomijoecoffee.com/collections/mizuba-matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Naomi Joe: café menu",
+        "url": "https://naomijoecoffee.com/pages/menu"
+      },
+      {
+        "label": "Naomi Joe: visit page",
+        "url": "https://naomijoecoffee.com/pages/visit"
+      }
+    ]
+  },
+  "3b91cad397": {
+    "about": "U Progu Natury is an organic food shop and deli in Wrocław, on Warmińska, with a café counter and an all-day menu: breakfasts, sandwiches, tortillas, pinsa, lunch, desserts and drinks.",
+    "matcha": "The drinks menu has a matcha section with two drinks, a matcha latte made with ceremonial matcha, oat milk and honey, and a pistachio matcha. The shop also has a matcha category for matcha to take home.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "note": "22 zl. Ceremonial matcha, oat milk, honey."
+      },
+      {
+        "name": "Pistachio matcha",
+        "note": "24 zl. Matcha, oat milk, pistachio paste, honey."
+      }
+    ],
+    "facts": [
+      [
+        "Also",
+        "Organic shop and deli with a matcha category online"
+      ],
+      [
+        "Prices",
+        "In zloty, as listed on the menu page"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Menu",
+        "url": "https://uprogunatury.pl/menu/"
+      },
+      {
+        "label": "Matcha in the shop",
+        "url": "https://uprogunatury.pl/kategoria/herbaty/matcha/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "U Progu Natury: menu page",
+        "url": "https://uprogunatury.pl/menu/"
+      }
+    ]
   }
 }

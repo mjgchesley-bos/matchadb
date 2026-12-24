@@ -12862,5 +12862,189 @@
       "shipping": "In-stock grades ship from US inventory in 2 to 3 business days with no customs entry; made-to-order runs from Japan are imported by the buyer",
       "pricing": "Published list prices per kg by grade (see facts); exact price by written quote"
     }
+  },
+  {
+    "slug": "maruyasu",
+    "name": "Maruyasu Tea (丸安茶業)",
+    "website": "https://oumi-maruyasu.shop/",
+    "url": "https://oumi-maruyasu.shop/pages/%E6%A5%AD%E5%8B%99%E7%94%A8%E5%95%86%E5%93%81",
+    "brands": [
+      "Maruyasu"
+    ],
+    "tags": [
+      "cafe",
+      "retail",
+      "bulk",
+      "ingredient"
+    ],
+    "how": [
+      "form"
+    ],
+    "serves": [
+      "intl"
+    ],
+    "summary": "Tea wholesaler in Tsuchiyama, Kōka, Shiga, founded in 1872, with a business catalogue of matcha powders sold in 500 g bags by the case of six, plus its own ceremonial matcha range in 30 g tins.",
+    "facts": [
+      "Founded in 1872 (Meiji 5); makes, roasts, processes and wholesales tea and runs its own tea room and shop in Tsuchiyama",
+      "Business catalogue lists seven matcha powders, each in 500 g bags by the case of six, plus a matcha and sugar mix in 1 kg bags by the case of six",
+      "Catalogue notes which products may be labelled Shiga-grown or Uji matcha",
+      "One Uji matcha powder is prepared for the Taiwan export market",
+      "Prices are not published on the catalogue page; enquiries by phone, fax or the contact form (site in Japanese, with English and USD options in the shop)",
+      "Its consumer shop sells 30 g ceremonial tins, including Seiro, Shimizuoto, Zenraku, Seihō, Onkō, Hakkakuten, Jikō, Kōmyō and Tendō",
+      "Overseas wholesale terms are not stated on the page",
+      "Also supplies sencha, hojicha, black tea, rose and cherry-blossom powders, butterfly pea powder and tea bags"
+    ],
+    "hq": "Kōka, Shiga, Japan",
+    "sources": [
+      {
+        "label": "Business products catalogue",
+        "url": "https://oumi-maruyasu.shop/pages/%E6%A5%AD%E5%8B%99%E7%94%A8%E5%95%86%E5%93%81"
+      },
+      {
+        "label": "Shop home",
+        "url": "https://oumi-maruyasu.shop/"
+      },
+      {
+        "label": "How to order",
+        "url": "https://oumi-maruyasu.shop/pages/%E3%81%8A%E8%B2%B7%E7%89%A9%E6%96%B9%E6%B3%95"
+      },
+      {
+        "label": "Press release on its 2025 matcha range",
+        "url": "https://zaikei.co.jp/releases/3180741/"
+      }
+    ],
+    "verified": "2026-12-23",
+    "profile": {
+      "origins": [
+        "Japan (Shiga)"
+      ],
+      "products": [
+        "Matcha powders for confectionery and drinks",
+        "Own ceremonial matcha in 30 g tins",
+        "Sencha, hojicha and black tea",
+        "Tea powders and bags"
+      ],
+      "organic": "Not stated on their site",
+      "minimumOrder": "One case of six 500 g bags per catalogue item",
+      "samples": "Not stated on their site",
+      "documentation": "Not stated on their site",
+      "certifications": [
+        "ISO 22000:2018 food safety management"
+      ],
+      "customers": "Confectioners, bakers, cafés and food makers",
+      "privateLabel": "Not stated on their site",
+      "shipping": "Japan; overseas not stated",
+      "pricing": "On request"
+    },
+    "catalog": [
+      {
+        "name": "Matcha powder (M-BW500)",
+        "notes": "Dark green with mellow richness and umami and a sweet, full aroma. Suited to ice cream, confectionery and drinks.",
+        "price": "On request (500 g bags, case of six)",
+        "url": "https://oumi-maruyasu.shop/pages/%E6%A5%AD%E5%8B%99%E7%94%A8%E5%95%86%E5%93%81",
+        "region": "Shiga"
+      },
+      {
+        "name": "Matcha powder (M-R500)",
+        "notes": "Dark green, sweet and savoury with a mellow aroma. For confectionery and matcha drinks.",
+        "price": "On request (500 g bags, case of six)",
+        "url": "https://oumi-maruyasu.shop/pages/%E6%A5%AD%E5%8B%99%E7%94%A8%E5%95%86%E5%93%81",
+        "region": "Shiga"
+      },
+      {
+        "name": "Uji matcha powder (M-UJ500)",
+        "notes": "Bright green with a faint sweetness and clean astringency; a bitter, fresh young-leaf character for processing. May be labelled Uji matcha.",
+        "price": "On request (500 g bags, case of six)",
+        "url": "https://oumi-maruyasu.shop/pages/%E6%A5%AD%E5%8B%99%E7%94%A8%E5%95%86%E5%93%81",
+        "region": "Kyoto (Uji)"
+      },
+      {
+        "name": "Uji matcha powder for Taiwan export (T-UJ500)",
+        "notes": "The same Uji matcha powder, prepared for the Taiwan export market.",
+        "price": "On request (500 g bags, case of six)",
+        "url": "https://oumi-maruyasu.shop/pages/%E6%A5%AD%E5%8B%99%E7%94%A8%E5%95%86%E5%93%81",
+        "region": "Kyoto (Uji)"
+      },
+      {
+        "name": "Matcha powder (M-E1500)",
+        "notes": "Bright green with faint sweetness and light astringency. For fresh and baked confectionery and drinks.",
+        "price": "On request (500 g bags, case of six)",
+        "url": "https://oumi-maruyasu.shop/pages/%E6%A5%AD%E5%8B%99%E7%94%A8%E5%95%86%E5%93%81",
+        "region": "Shiga"
+      },
+      {
+        "name": "Matcha powder (M-E2500)",
+        "notes": "Bright green with a bitterness that stands up to milk. For fresh and baked confectionery.",
+        "price": "On request (500 g bags, case of six)",
+        "url": "https://oumi-maruyasu.shop/pages/%E6%A5%AD%E5%8B%99%E7%94%A8%E5%95%86%E5%93%81",
+        "region": "Shiga"
+      },
+      {
+        "name": "Matcha powder (M-E3500)",
+        "notes": "Yellow-green with a punchy bitterness, used mainly as an accent in baked goods.",
+        "price": "On request (500 g bags, case of six)",
+        "url": "https://oumi-maruyasu.shop/pages/%E6%A5%AD%E5%8B%99%E7%94%A8%E5%95%86%E5%93%81",
+        "region": "Shiga"
+      }
+    ]
+  },
+  {
+    "slug": "nara-tea-co",
+    "name": "Nara Tea Co.",
+    "website": "https://narateacompany.com/",
+    "url": "https://narateacompany.com/pages/wholesale-for-cafes-restaurants",
+    "brands": [
+      "Marukyu Koyamaen",
+      "Kanbayashi Shunsho"
+    ],
+    "tags": [
+      "cafe",
+      "retail"
+    ],
+    "how": [
+      "form",
+      "email"
+    ],
+    "serves": [
+      "us"
+    ],
+    "summary": "US importer and online shop for Japanese matcha and tea that supplies cafés, restaurants, hotels, bakeries and specialty food businesses from a US warehouse.",
+    "facts": [
+      "Supplies ceremonial and café-grade matcha, sencha, hojicha, gyokuro and more to food businesses across the United States",
+      "Ships from its US warehouse",
+      "Offers product recommendations and menu support",
+      "Sells matcha by brand in its shop, including Marukyu Koyamaen and Kanbayashi Shunsho",
+      "Wholesale pricing is not published; enquire by email or the form on its wholesale page"
+    ],
+    "sources": [
+      {
+        "label": "Wholesale for cafés and restaurants",
+        "url": "https://narateacompany.com/pages/wholesale-for-cafes-restaurants"
+      },
+      {
+        "label": "Kanbayashi Shunsho at Nara Tea Co.",
+        "url": "https://narateacompany.com/collections/kanbayashi-shunsho"
+      }
+    ],
+    "verified": "2026-12-23",
+    "profile": {
+      "origins": [
+        "Japan"
+      ],
+      "products": [
+        "Ceremonial and café-grade matcha",
+        "Sencha, hojicha, gyokuro",
+        "Matcha tools and teaware"
+      ],
+      "organic": "Organic matcha sold in its shop",
+      "minimumOrder": "Not stated on their site",
+      "samples": "Not stated on their site",
+      "documentation": "Not stated on their site",
+      "certifications": [],
+      "customers": "Cafés, restaurants, hotels, bakeries and specialty food businesses",
+      "privateLabel": "Not stated on their site",
+      "shipping": "From a US warehouse",
+      "pricing": "On request"
+    }
   }
 ]

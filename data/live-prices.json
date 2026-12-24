@@ -3220,19 +3220,25 @@
     "product_name": "Chiyo no Sakae",
     "source_url": "https://www.sazentea.com/en/products/p248-matcha-chiyo-no-sakae.html",
     "status": "ok",
-    "method": "browser_datalayer",
-    "scrapedAt": "2026-07-17T02:30:05.165Z",
+    "method": "manual_page_read",
+    "scrapedAt": "2026-12-23T16:00:00.000Z",
     "variants": [
       {
         "label": "30g Branded CAN",
         "grams": 30,
-        "priceNative": 16.2,
+        "priceNative": 19.44,
         "currency": "USD"
       },
       {
         "label": "150g Branded CAN",
         "grams": 150,
-        "priceNative": 63.72,
+        "priceNative": 79.92,
+        "currency": "USD"
+      },
+      {
+        "label": "300g Branded CAN",
+        "grams": 300,
+        "priceNative": 155.52,
         "currency": "USD"
       }
     ]

@@ -37677,11 +37677,7 @@
 "r": "Boston audit: Matcha Green Tea Latte, pre-sweetened matcha blended w/ steamed milk, ",
 "at": "2026-11-13"
 },
-"ff049c0c0e": {
-"d": "REMOVE",
-"r": "Boston audit: Tea shop with no drink menu. Matcha is only a tea product category. No matcha drink confir",
-"at": "2026-11-13"
-},
+"ff049c0c0e": {"d": "KEEP", "r": "Owner visited 2026-12-23: matcha latte menu board and shelf of Japanese matcha tins; own site café m…", "at": "2026-12-23"},
 "9681b3c8d9": {
 "d": "KEEP",
 "r": "Boston audit: NEW! 'Flavor Wheel' Iced Matcha, rotating fruit flavors (bigbearinthes",
@@ -39882,11 +39878,7 @@
 "r": "Poland audit: slodkichlopak.pl/o-nas/menu/: 'Matcha Latte', 'Ice Matcha Latte', 'Ice",
 "at": "2026-11-14"
 },
-"3b91cad397": {
-"d": "REMOVE",
-"r": "Poland audit: Online tea and health shop, no café; retail only.",
-"at": "2026-11-14"
-},
+"3b91cad397": {"d": "KEEP", "r": "Re-read 2026-12-23: own site has a menu page with a matcha latte and a pistachio matcha (22 and 24 zl)", "at": "2026-12-23"},
 "682ec9a9de": {
 "d": "KEEP",
 "r": "Poland audit: yamamotomatcha.com: 'matcha latte' and 'pure matcha' among café offeri",
@@ -58274,14 +58266,7 @@
 "ev": "https://sweetalchemyicecreamery.com/cakeorder/",
 "q": "am Cake” order item to begin. How can I order composed cakes (such as Matcha Made in Heaven) with my own ice cream / cake / frosting flavors? Customized cakes t"
 },
-"2657c324ae": {
-"d": "REMOVE",
-"r": "owner rule 2026-11-18: matcha only as a product for sale or a shop link; a retailer, not a cafe",
-"at": "2026-11-18",
-"rule": "R2",
-"ev": "https://naomijoecoffee.com/",
-"q": "tea Gifts & tea Merch Online Store Gift Card In-Store Cafe Gift Card Matcha & Tea Subscriptions Catering Wholesale Visit us Instagram Search Shop Shop all coff"
-},
+"2657c324ae": {"d": "KEEP", "r": "Re-read 2026-12-23: own site menu page lists matcha lattes with sizes and prices (Mizuba matcha)", "at": "2026-12-23"},
 "5bc3226523": {
 "d": "REMOVE",
 "r": "owner rule 2026-11-18: matcha only as a product for sale or a shop link; a retailer, not a cafe",
@@ -85694,5 +85679,11 @@
 "d": "REMOVE",
 "r": "not a venue: Kakegawa's every-three-years tea and art festival, listed at city hall; its old web address is now an unrelated tea media site",
 "at": "2026-12-16"
+}
+,
+"c762586f86": {
+"d": "REMOVE",
+"r": "Owner request 2026-12-23 (brand email): online-only matcha brand, not a public cafe; listed as a brand instead",
+"at": "2026-12-23"
 }
 }

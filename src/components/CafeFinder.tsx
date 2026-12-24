@@ -23,7 +23,7 @@ import { commentPhotoUrl } from "@/components/Comments";
 // to Mapbox's geocoder to turn it into a point.)
 
 // A place on the Matcha map. kind: "drinks" (a café serving matcha), "shop" (sells packaged matcha to take home), or "brandcafe" (a café a matcha brand lists as where to find it).
-type Cafe = { id: string; name: string; address: string; city: string; state: string; zip: string; lat: number; lng: number; focus: boolean; nameOnly: boolean; reported: boolean; told?: boolean; cc: string; kind: "drinks" | "shop" | "brandcafe" | "sweets"; brands?: string[]; home?: boolean };
+type Cafe = { id: string; name: string; address: string; city: string; state: string; zip: string; lat: number; lng: number; focus: boolean; nameOnly: boolean; reported: boolean; told?: boolean; cc: string; kind: "drinks" | "shop" | "brandcafe" | "sweets"; brands?: string[]; home?: boolean; alsoShop?: boolean };
 type Show = "all" | "drinks" | "sweets" | "shop";
 type ShopRow = [string, string, string, string, string, string, number, number, string, "s" | "b", string[]];
 const fromShop = (r: ShopRow): Cafe => ({ id: r[0], name: r[1], address: r[2], city: r[3], state: r[4], zip: r[5], lat: r[6], lng: r[7], cc: r[8] || "US", focus: true, nameOnly: false, reported: false, kind: r[9] === "s" ? "shop" : "brandcafe", brands: r[10] });
@@ -96,18 +96,20 @@ export function CafeFinder({ contactEmail, initialRegion = "us", explicitRegion 
   // Brands carried by cafés that also appeared in a brand's own store list (the store was merged into the café listing): keeps the brand filter working.
   const [cafeBrands, setCafeBrands] = useState<Record<string, string[]>>({});
   const [sweets, setSweets] = useState<Set<string>>(new Set());
+  // Cafés that serve matcha drinks AND sell matcha to take home: listed under both filters.
+  const [both, setBoth] = useState<Set<string>>(new Set());
   const [show, setShow] = useState<Show>("all");
   const [brand, setBrand] = useState<string | null>(null);
   const everything = useMemo(
-    () => (Object.keys(lists).length ? [...REGIONS.flatMap((r) => lists[r.key] ?? []).map((c) => (takeHome.has(c.id) ? { ...c, kind: "shop" as const, home: true } : sweets.has(c.id) ? { ...c, kind: "sweets" as const, home: true } : c)).map((c) => (cafeBrands[c.id] ? { ...c, brands: cafeBrands[c.id] } : c)), ...shops] : null),
-    [lists, shops, takeHome, sweets, cafeBrands]
+    () => (Object.keys(lists).length ? [...REGIONS.flatMap((r) => lists[r.key] ?? []).map((c) => (both.has(c.id) ? { ...c, alsoShop: true } : takeHome.has(c.id) ? { ...c, kind: "shop" as const, home: true } : sweets.has(c.id) ? { ...c, kind: "sweets" as const, home: true } : c)).map((c) => (cafeBrands[c.id] ? { ...c, brands: cafeBrands[c.id] } : c)), ...shops] : null),
+    [lists, shops, takeHome, sweets, both, cafeBrands]
   );
   // The filter chips decide what the map, the list and the search all see.
   const all = useMemo(
-    () => (everything ? everything.filter((c) => (show === "all" || (show === "shop" ? c.kind === "shop" : show === "sweets" ? c.kind === "sweets" : c.kind === "drinks" || c.kind === "brandcafe")) && (!brand || (c.brands ?? []).includes(brand))) : null),
+    () => (everything ? everything.filter((c) => (show === "all" || (show === "shop" ? c.kind === "shop" || !!c.alsoShop : show === "sweets" ? c.kind === "sweets" : c.kind === "drinks" || c.kind === "brandcafe")) && (!brand || (c.brands ?? []).includes(brand))) : null),
     [everything, show, brand]
   );
-  const sellsLabel = (c: Cafe) => (c.kind === "sweets" ? t("c.mm.sellsSweets") : c.kind === "shop" ? t("c.mm.sellsShop") : c.kind === "brandcafe" ? t("c.mm.sellsBrandCafe") : t("c.mm.sellsDrinks"));
+  const sellsLabel = (c: Cafe) => (c.alsoShop ? `${t("c.mm.sellsDrinks")} · ${t("c.mm.sellsShop")}` : c.kind === "sweets" ? t("c.mm.sellsSweets") : c.kind === "shop" ? t("c.mm.sellsShop") : c.kind === "brandcafe" ? t("c.mm.sellsBrandCafe") : t("c.mm.sellsDrinks"));
   const [loadError, setLoadError] = useState(false);
   const [query, setQuery] = useState("");
   // One search bar: a café name narrows the list to those cafés (nameFilter); a place sets the origin.
@@ -173,6 +175,10 @@ export function CafeFinder({ contactEmail, initialRegion = "us", explicitRegion 
     fetch("/data/take-home.json")
       .then((r) => (r.ok ? (r.json() as Promise<string[]>) : []))
       .then((ids) => live && setTakeHome(new Set(ids)))
+      .catch(() => {});
+    fetch("/data/both.json")
+      .then((r) => (r.ok ? (r.json() as Promise<string[]>) : []))
+      .then((ids) => live && setBoth(new Set(ids)))
       .catch(() => {});
     fetch("/data/sweets.json")
       .then((r) => (r.ok ? (r.json() as Promise<string[]>) : []))
