@@ -22,8 +22,12 @@ import { pageAlternates } from "@/i18n/seo";
 
 // A shop on the stores map that has its own page, for the comments members left about it. Only stores that carry
 // a `commentsFrom` id are linked from the map; the id keeps comments left when the venue was on the café map.
+// Built the first time someone asks for each page, then kept for a day: prebuilding every store page added ~12 MB to the build output,
+// and the host refuses a deployment over 220 MB.
+export const revalidate = 86400;
+export const dynamicParams = true;
 export function generateStaticParams() {
-  return getStores().filter((s) => s.commentsFrom).map((s) => ({ id: s.id }));
+  return [];
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string; id: string }> }): Promise<Metadata> {
