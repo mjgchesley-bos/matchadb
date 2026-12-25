@@ -1,6 +1,13 @@
 {
  "_note": "Verified corrections applied on every build. Add an entry whenever a venue/owner reports a change and we confirm it independently (never from the email alone).",
  "corrections": {
+  "d22beaa75f": {
+   "set": {
+    "address":"夏見302-3"
+   },
+   "why": "Reported 2026-12-25 by email (address was 夏見251); confirmed independently on the cafe's own page minatoya-coffee.net/shop/nabari/ (structured data and page text both say 三重県名張市夏見302-3, Lead Town Nabari). Pin left as is: it is about 30 m from the page's own coordinates.",
+   "at": "2026-12-25"
+  },
   "6480dbbb21": {
    "set": {
     "name": "Omega Tea Lab - Anaheim Hills"
