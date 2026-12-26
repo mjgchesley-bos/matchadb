@@ -181,8 +181,8 @@ export default async function Home({
           <h2 id="home-popular" className="text-[1.9rem] font-semibold tracking-[-0.02em] text-ink">{t("pop.title")}</h2>
           <Link href="/browse" className="text-sm font-medium text-matcha hover:text-forest">{t("h.seeAll", { total: n(total) })} &rarr;</Link>
         </div>
-        <div className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          {popular.map((p) => <ProductCard key={p.id} product={p} lang={lang} />)}
+        <div className="mt-4 grid auto-rows-fr gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {popular.map((p) => <ProductCard key={p.id} product={p} lang={lang} compact />)}
         </div>
       </section>
 

@@ -11,7 +11,7 @@ import { getT, getTV } from "@/i18n/server";
 import type { Locale } from "@/i18n/config";
 
 // showListed: also print the date the seller listed the product (used when the list is sorted by newest).
-export function ProductCard({ product: p, lang = "en", showListed = false, hideBrand = false }: { product: ProductRow; lang?: Locale; showListed?: boolean; hideBrand?: boolean }) {
+export function ProductCard({ product: p, lang = "en", showListed = false, hideBrand = false, compact = false }: { product: ProductRow; lang?: Locale; showListed?: boolean; hideBrand?: boolean; compact?: boolean }) {
   const link = getExternalLinkInfo(p.source_url);
   const t = getT(lang);
   const tv = getTV(lang);
@@ -28,9 +28,9 @@ export function ProductCard({ product: p, lang = "en", showListed = false, hideB
             <BrandLogo brandName={p.brand_name} size={24} maxWidth={92} plain logoAlt={t("pc.logoAlt", { brand: p.brand_name })} />
           </span>
         )}
-        <span className="mt-1.5 text-[1.05rem] font-semibold leading-snug text-ink">{p.product_name}</span>
+        <span className={`mt-1.5 text-[1.05rem] font-semibold leading-snug text-ink${compact ? " line-clamp-2" : ""}`}>{p.product_name}</span>
         <SellerStars productId={p.id} source={link?.hostname} showListed={showListed} lang={lang} />
-        <div className="mt-3 mb-3 flex flex-wrap gap-1.5 text-xs">
+        <div className={`mt-3 mb-3 flex flex-wrap gap-1.5 text-xs${compact ? " max-h-6 overflow-hidden" : ""}`}>
           {kind && <span className="rounded-full border border-line bg-paper px-2.5 py-0.5 font-semibold text-ink">{productKindLabel(kind, lang)}</span>}
           {p.grade && !kind && <span className="rounded-full bg-matcha px-2.5 py-0.5 font-semibold text-paper">{tv("grade", p.grade)}</span>}
           {p.region && <span className={soft}>{tv("region", p.region)}</span>}
