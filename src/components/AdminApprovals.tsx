@@ -48,14 +48,14 @@ function WholesalerOutreachCard({ slug, rows, onDone }: { slug: string; rows: Ws
         <p className="text-xs text-ink-muted">{rows.length} request{rows.length === 1 ? "" : "s"}{samples ? `, ${samples} for samples` : ""}</p>
       </div>
       <p className="mt-1 text-ink-muted">
-        {hasEmail ? "We hold a trade email for them and send one notice a day once the request is sent." : "No email on file: contact them yourself."}
+        {hasEmail ? "We hold a trade email for them, but automatic emails are switched off, so contact them yourself." : "No email on file: contact them yourself."}
         {held ? " Some requests are held until you approve the café claim." : ""}
         {sup?.url ? <> {" "}<a href={sup.url} target="_blank" rel="noopener noreferrer" className="text-matcha underline hover:text-forest">Their wholesale page</a></> : null}
       </p>
       <ul className="mt-2 flex flex-col gap-2">
         {rows.map((r, i) => (
           <li key={i} className="rounded-sm bg-paper px-3 py-2">
-            <p className="text-xs text-ink-faint">{r.kind === "sample" ? "Sample request" : r.kind === "quote" ? "Quote request" : "Message"} · {r.status === "held" ? "held for your approval" : r.status === "waiting" ? "waiting for the wholesaler to sign up" : r.status === "email" ? "emailed to them" : r.status} · {new Date(r.created_at).toLocaleString()}</p>
+            <p className="text-xs text-ink-faint">{r.kind === "sample" ? "Sample request" : r.kind === "quote" ? "Quote request" : "Message"} · {r.status === "held" ? "held for your approval" : r.status === "waiting" ? "waiting for the wholesaler to sign up" : r.status === "email" ? "waiting for you to contact them" : r.status} · {new Date(r.created_at).toLocaleString()}</p>
             <p className="text-ink">{r.business ?? r.member ?? "A café"}{r.email ? <span className="text-ink-faint"> · {r.email}</span> : null}</p>
             <p className="mt-1 whitespace-pre-line text-ink-muted">{r.body.length > 400 ? r.body.slice(0, 400) + "…" : r.body}</p>
           </li>

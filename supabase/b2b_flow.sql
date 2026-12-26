@@ -49,6 +49,17 @@ revoke all on function public.buyer_who(uuid) from public, anon, authenticated;
 
 -- ---------------------------------------------------------------- the email to a wholesaler with no account, now saying who asked
 drop function if exists public.send_supplier_request_notice(text, text, uuid, integer);
+create table if not exists public.app_switches (
+  name text primary key,
+  enabled boolean not null default false,
+  note text,
+  changed_at timestamptz not null default now()
+);
+alter table public.app_switches enable row level security;
+revoke all on public.app_switches from public, anon, authenticated;
+insert into public.app_switches (name, enabled, note) values ('supplier_request_notice_email', false, 'Email to a wholesaler with no account when a cafe sends a request. Off until the owner supplies the email templates.')
+  on conflict (name) do nothing;
+
 create or replace function public.send_supplier_request_notice(p_to text, p_slug text, p_token uuid, p_waiting integer, p_who text) returns bigint
 language plpgsql security definer set search_path = public as $$
 declare
@@ -59,6 +70,8 @@ declare
   l2 text := 'It was sent through your free wholesale listing on MatchaDB, a matcha database that cafe owners use to find suppliers: ';
   l3 text := 'Sign in to open your inbox and reply to the cafe directly. Signing in with an address at your company confirms the listing is yours.';
 begin
+  -- off until the owner's email templates exist (public.app_switches, 'supplier_request_notice_email')
+  if not coalesce((select enabled from public.app_switches where name = 'supplier_request_notice_email'), false) then return null; end if;
   if p_slug !~ '^[a-z0-9-]{2,80}$' or p_to is null or p_token is null then return null; end if;
   select btrim(decrypted_secret) into k from vault.decrypted_secrets where name = 'resend_api_key';
   if k is null then return null; end if;
