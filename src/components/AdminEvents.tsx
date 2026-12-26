@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useState } from "react";
 import { supabase } from "@/lib/supabase";
+import { Photo as PhotoViewer } from "@/components/PhotoViewer";
 
 // Staff review of posted events and event photos (supabase/event_submissions.sql). Approving an event or photo copies its pictures from the
 // private upload bucket to the public one; the staff-only policies in the database keep everyone else out.
@@ -32,11 +33,8 @@ function Thumbs({ paths }: { paths: string[] }) {
   if (paths.length === 0) return <p className="text-xs text-ink-faint">No pictures.</p>;
   return (
     <div className="flex flex-wrap gap-2">
-      {urls.map((u) => (
-        <a key={u} href={u} target="_blank" rel="noopener noreferrer">
-          {/* eslint-disable-next-line @next/next/no-img-element -- private signed URL, staff only */}
-          <img src={u} alt="Submitted picture" className="h-24 w-24 rounded-sm border border-line object-cover" />
-        </a>
+      {urls.map((u, i) => (
+        <PhotoViewer key={u} index={i} photos={urls.map((x) => ({ src: x, alt: "Submitted picture" }))} imgClass="h-24 w-24 rounded-sm border border-line object-cover" />
       ))}
     </div>
   );

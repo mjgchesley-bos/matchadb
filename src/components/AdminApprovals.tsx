@@ -150,10 +150,7 @@ function Proof({ text, files }: { text?: string | null; files: string[] }) {
       {urls.length > 0 && (
         <p className="mt-2 flex flex-wrap gap-2">
           {urls.map((u, i) => (
-            <a key={u} href={u} target="_blank" rel="noopener noreferrer">
-              {/* eslint-disable-next-line @next/next/no-img-element -- private, short-lived link */}
-              <img src={u} alt={`Proof photo ${i + 1}`} className="h-28 w-28 rounded-sm border border-line object-cover" />
-            </a>
+            <Photo key={u} index={i} photos={urls.map((x, j) => ({ src: x, alt: `Proof photo ${j + 1}` }))} imgClass="h-28 w-28 rounded-sm border border-line object-cover" />
           ))}
         </p>
       )}
