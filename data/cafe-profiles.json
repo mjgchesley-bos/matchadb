@@ -129990,5 +129990,86 @@
         "url": "https://uprogunatury.pl/menu/"
       }
     ]
+  },
+  "b947d0ae2b": {
+    "about": "Moments Cafe is a neighborhood café in West Newton, on Washington Street, serving coffee, ceremonial Japanese matcha, fresh pastries and small plates. Matcha lattes come hot or iced, with two house-made fruit-puree versions (mango and strawberry), a hojicha latte, and a seasonal matcha cookie butter latte on the Holiday Edition menu.",
+    "matcha": "Its website says it serves ceremonial Japanese matcha, and the menu board lists \"ceremonial matcha\" in the matcha lattes. The café does not name the farm or brand.",
+    "menu": [
+      {
+        "name": "Matcha Latte (iced or hot)",
+        "price": "$7",
+        "note": "Ceremonial matcha, milk and sugar syrup."
+      },
+      {
+        "name": "Mango Matcha Latte",
+        "price": "$8",
+        "note": "Ceremonial matcha latte with house-made mango puree."
+      },
+      {
+        "name": "Strawberry Matcha Latte",
+        "price": "$8",
+        "note": "Ceremonial matcha latte with house-made strawberry puree."
+      },
+      {
+        "name": "Hojicha Latte (iced or hot)",
+        "price": "$7",
+        "note": "Dark roasted hojicha, milk and sugar syrup."
+      },
+      {
+        "name": "Matcha Cookie Butter Latte",
+        "price": "$8.75 iced, $7.75 hot",
+        "note": "Holiday Edition menu, seasonal. Cookie butter drinks are not gluten free."
+      }
+    ],
+    "facts": [
+      [
+        "Milk and extras",
+        "Whole or 2% milk; oat or almond milk for lattes +$0.75; house-made syrup (milk syrup, tiramisu or vanilla) +$0.75; house-made cream top +$1.50"
+      ],
+      [
+        "Make it your own",
+        "Per the Holiday Edition menu, specialty flavors can be mixed and matched with espresso, cold brew, matcha, hojicha or cocoa, hot or iced"
+      ],
+      [
+        "Also on the menu",
+        "Espresso drinks, cold brew, chai latte, hot chocolate and tea, plus specialty lattes such as Tiramisu and Einspanner"
+      ],
+      [
+        "Order online",
+        "Pickup through Toast, linked from the café's website; gift cards available"
+      ],
+      [
+        "Menu seen",
+        "On the café's menu boards, 26 December 2026 (a visitor's photos); prices can change"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.momentscafema.com/"
+      },
+      {
+        "label": "Order online (Toast)",
+        "url": "https://toast.app/r/moments-cafe-1284-washington-st/order/r-4b8781ad-0e3a-41e7-b34c-7167622ab829?diningOption=takeout"
+      },
+      {
+        "label": "Instagram",
+        "url": "https://www.instagram.com/moments.newton/"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/share/1Gxr68yZge/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Moments Cafe (the café itself)",
+        "url": "https://www.momentscafema.com/"
+      },
+      {
+        "label": "Moments Cafe menu boards, photographed in the café 26 Dec 2026",
+        "url": "https://www.momentscafema.com/"
+      }
+    ]
   }
 }
