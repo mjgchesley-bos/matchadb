@@ -28,9 +28,9 @@ export function ProductCard({ product: p, lang = "en", showListed = false, hideB
             <BrandLogo brandName={p.brand_name} size={24} maxWidth={92} plain logoAlt={t("pc.logoAlt", { brand: p.brand_name })} />
           </span>
         )}
-        <span className={`mt-1.5 text-[1.05rem] font-semibold leading-snug text-ink${compact ? " line-clamp-2" : ""}`}>{p.product_name}</span>
-        <SellerStars productId={p.id} source={link?.hostname} showListed={showListed} lang={lang} />
-        <div className={`mt-3 mb-3 flex flex-wrap gap-1.5 text-xs${compact ? " max-h-6 overflow-hidden" : ""}`}>
+        <span className={`mt-1.5 text-[1.05rem] font-semibold leading-snug text-ink${compact ? " line-clamp-2 min-h-[2.9rem]" : ""}`}>{p.product_name}</span>
+        {!compact && <SellerStars productId={p.id} source={link?.hostname} showListed={showListed} lang={lang} />}
+        <div className={`mt-3 mb-3 flex flex-wrap gap-1.5 text-xs${compact ? " h-6 overflow-hidden" : ""}`}>
           {kind && <span className="rounded-full border border-line bg-paper px-2.5 py-0.5 font-semibold text-ink">{productKindLabel(kind, lang)}</span>}
           {p.grade && !kind && <span className="rounded-full bg-matcha px-2.5 py-0.5 font-semibold text-paper">{tv("grade", p.grade)}</span>}
           {p.region && <span className={soft}>{tv("region", p.region)}</span>}
@@ -43,7 +43,7 @@ export function ProductCard({ product: p, lang = "en", showListed = false, hideB
             </span>
           )}
         </div>
-        <span className="mt-auto flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5 border-t border-line pt-3 text-sm">
+        <span className={`mt-auto flex flex-wrap items-baseline justify-between gap-x-3 gap-y-0.5 border-t border-line pt-3 text-sm`}>
           {price.kind === "unresolved" ? (
             <span className="italic text-ink-faint">{p.source_url ? t("pc.seeWebsite") : t("pc.priceNotConfirmed")}</span>
           ) : price.kind === "linkOnly" ? (
@@ -54,7 +54,7 @@ export function ProductCard({ product: p, lang = "en", showListed = false, hideB
               {!price.caution && p.price_per_gram != null ? (
                 <>
                   <span className="text-lg font-semibold tabular-nums text-ink">{t("prod.price.per30", { price: usd30(p.price_per_gram) })}</span>
-                  <span className="text-xs tabular-nums text-ink-faint">{price.text}</span>
+                  <span className={`text-xs tabular-nums text-ink-faint${compact ? " w-full truncate" : ""}`}>{price.text}</span>
                 </>
               ) : (
                 <span className="font-semibold tabular-nums text-ink">
@@ -67,8 +67,8 @@ export function ProductCard({ product: p, lang = "en", showListed = false, hideB
         </span>
       </Link>
       {link && (
-        <a href={link.url} target="_blank" rel="noopener noreferrer" className="mt-1 inline-flex min-h-10 flex-wrap items-center gap-x-1 text-xs text-matcha transition-colors hover:text-forest sm:mt-2.5 sm:min-h-0">
-          {linkLabel} &rarr; <span className="text-ink-faint">{link.hostname}</span>
+        <a href={link.url} target="_blank" rel="noopener noreferrer" className={`mt-1 inline-flex min-h-10 items-center gap-x-1 text-xs text-matcha transition-colors hover:text-forest sm:mt-2.5 sm:min-h-0${compact ? " flex-nowrap whitespace-nowrap overflow-hidden" : " flex-wrap"}`}>
+          {linkLabel} &rarr; <span className={`text-ink-faint${compact ? " truncate" : ""}`}>{link.hostname}</span>
         </a>
       )}
     </div>
