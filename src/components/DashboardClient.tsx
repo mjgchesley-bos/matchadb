@@ -166,6 +166,20 @@ export function DashboardClient() {
         </ul>
       </nav>
       <div className="flex min-w-0 flex-col gap-4">
+        {wholesale && (() => {
+          const asks = data.convos.filter((c) => c.unread > 0 && /^(Quote|Sample) request/.test(c.last));
+          if (asks.length === 0) return null;
+          const samples = asks.filter((c) => /^Sample request/.test(c.last)).length;
+          return (
+            <section role="status" className="flex flex-wrap items-center justify-between gap-3 rounded-md border-2 border-matcha bg-matcha-soft px-5 py-4">
+              <p className="text-ink">
+                <span className="font-display text-lg font-semibold">{asks.length === 1 ? "A café has sent you a request" : `${asks.length} cafés have sent you requests`}</span>
+                {samples > 0 && <span className="text-ink-muted"> · {samples === 1 ? "1 asks for samples" : `${samples} ask for samples`}</span>}
+              </p>
+              <Link href={asks.length === 1 ? talk(asks[0].handle ?? asks[0].name) : "/messages"} className="rounded-md bg-matcha px-5 py-2 text-sm font-medium text-paper hover:bg-forest">Read and reply</Link>
+            </section>
+          );
+        })()}
         {left.length > 0 && (
           <section className="rounded-md border border-line bg-white p-5">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
