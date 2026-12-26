@@ -6,6 +6,7 @@ import Link from "@/i18n/Link";
 import { useCallback, useEffect, useState } from "react";
 import { commentPhotoUrl } from "@/components/Comments";
 import { supabase } from "@/lib/supabase";
+import { SUPPLIERS } from "@/lib/suppliers";
 
 // The staff approvals queue: everything waiting for a decision, pre-reviewed automatically so the common case is one click.
 // Verdicts: "valid" (green) = the checks that can be made automatically all agree; "look" (amber) = nothing wrong, but it cannot be proved
@@ -20,6 +21,50 @@ type Rev = { id: string; created_at: string; member: string; product_id: number;
 type Done = { id: string; decided_at: string; kind: "cafe_owner" | "wholesaler"; business: string; status: "approved" | "declined"; member: string; cafe_id: string | null; auto_reason?: string | null };
 type Removal = { id: string; created_at: string; cafe_id: string; cafe_name: string | null; note: string | null; member: string | null; reports: number };
 type Queue = { done?: Done[]; requests: Req[]; removals?: Removal[]; comments: Cmt[]; reviews: Rev[]; events: number; event_photos: number };
+type WsReq = { slug: string; kind: "quote" | "sample" | "message"; status: string; created_at: string; body: string; member: string | null; business: string | null; email: string | null;
+  on_site: boolean; has_email: boolean; contacted_at: string | null; cafe_claim_pending: boolean };
+// A request still needs us when the wholesaler has no account here and we have not contacted them since the request was written.
+const needsOutreach = (r: WsReq) => !r.on_site && r.status !== "delivered" && (!r.contacted_at || r.created_at > r.contacted_at);
+function groupWs(rows: WsReq[]) {
+  const by = new Map<string, WsReq[]>();
+  for (const r of rows.filter(needsOutreach)) by.set(r.slug, [...(by.get(r.slug) ?? []), r]);
+  return [...by.entries()].sort((a, b) => Math.max(...b[1].map((x) => +new Date(x.created_at))) - Math.max(...a[1].map((x) => +new Date(x.created_at))));
+}
+function WholesalerOutreachCard({ slug, rows, onDone }: { slug: string; rows: WsReq[]; onDone: () => void }) {
+  const sup = SUPPLIERS.find((x) => x.slug === slug);
+  const [busy, setBusy] = useState(false);
+  const samples = rows.filter((r) => r.kind === "sample").length;
+  const hasEmail = rows.some((r) => r.has_email);
+  const held = rows.some((r) => r.status === "held");
+  async function done() {
+    setBusy(true);
+    await supabase().rpc("admin_mark_wholesaler_contacted", { p_slug: slug });
+    setBusy(false); onDone();
+  }
+  return (
+    <li className="rounded-sm border-2 border-amber-400 bg-paper-raised p-4 text-sm text-ink">
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <p className="font-semibold">{sup?.name ?? slug} <span className="font-normal text-ink-muted">· not on MatchaDB yet</span></p>
+        <p className="text-xs text-ink-muted">{rows.length} request{rows.length === 1 ? "" : "s"}{samples ? `, ${samples} for samples` : ""}</p>
+      </div>
+      <p className="mt-1 text-ink-muted">
+        {hasEmail ? "We hold a trade email for them and send one notice a day once the request is sent." : "No email on file: contact them yourself."}
+        {held ? " Some requests are held until you approve the café claim." : ""}
+        {sup?.url ? <> {" "}<a href={sup.url} target="_blank" rel="noopener noreferrer" className="text-matcha underline hover:text-forest">Their wholesale page</a></> : null}
+      </p>
+      <ul className="mt-2 flex flex-col gap-2">
+        {rows.map((r, i) => (
+          <li key={i} className="rounded-sm bg-paper px-3 py-2">
+            <p className="text-xs text-ink-faint">{r.kind === "sample" ? "Sample request" : r.kind === "quote" ? "Quote request" : "Message"} · {r.status === "held" ? "held for your approval" : r.status === "waiting" ? "waiting for the wholesaler to sign up" : r.status === "email" ? "emailed to them" : r.status} · {new Date(r.created_at).toLocaleString()}</p>
+            <p className="text-ink">{r.business ?? r.member ?? "A café"}{r.email ? <span className="text-ink-faint"> · {r.email}</span> : null}</p>
+            <p className="mt-1 whitespace-pre-line text-ink-muted">{r.body.length > 400 ? r.body.slice(0, 400) + "…" : r.body}</p>
+          </li>
+        ))}
+      </ul>
+      <button type="button" disabled={busy} onClick={done} className="mt-3 rounded-sm border-2 border-matcha px-3 py-1.5 text-xs font-semibold text-matcha hover:bg-matcha-soft disabled:opacity-50">{busy ? "Saving…" : "I have contacted them"}</button>
+    </li>
+  );
+}
 type Match = { id: string; name: string; city: string; cc: string; host: string | null; score: number; slug: string };
 type Verdict = { level: "valid" | "look" | "flag"; reasons: string[]; matches: Match[]; cafeId: string | null };
 
@@ -294,10 +339,11 @@ export function useQueueCount(enabled: boolean): number | null {
   useEffect(() => {
     if (!enabled) return;
     let live = true;
-    const load = () => supabase().rpc("admin_queue").then(({ data, error }) => {
+    const load = () => Promise.all([supabase().rpc("admin_queue"), supabase().rpc("admin_wholesale_requests")]).then(([{ data, error }, w]) => {
       if (!live || error || !data) return;
       const q = data as Queue;
-      setN(q.requests.length + (q.removals?.length ?? 0) + q.events + q.event_photos);
+      const out = !w.error && Array.isArray(w.data) ? groupWs(w.data as WsReq[]).length : 0;
+      setN(q.requests.length + (q.removals?.length ?? 0) + q.events + q.event_photos + out);
     });
     void load();
     const id = setInterval(load, 60000);
@@ -330,13 +376,16 @@ function DoneRow({ d }: { d: Done }) {
 
 export function AdminApprovals({ onOpenEvents }: { onOpenEvents: () => void }) {
   const [q, setQ] = useState<Queue | null | "error">(null);
+  const [ws, setWs] = useState<WsReq[]>([]);
   const load = useCallback(() => {
     void supabase().rpc("admin_queue").then(({ data, error }) => setQ(error || !data ? "error" : (data as Queue)));
+    void supabase().rpc("admin_wholesale_requests").then(({ data, error }) => setWs(error || !Array.isArray(data) ? [] : (data as WsReq[])));
   }, []);
   useEffect(load, [load]);
   if (q === null) return <p className="mt-4 text-sm text-ink-faint">Loading…</p>;
   if (q === "error") return <p className="mt-4 text-sm text-ink-muted">The queue isn&apos;t available yet. Run <code>supabase/admin_queue.sql</code> in the Supabase SQL editor once.</p>;
-  const total = q.requests.length + (q.removals?.length ?? 0) + q.events + q.event_photos;
+  const outreach = groupWs(ws);
+  const total = q.requests.length + (q.removals?.length ?? 0) + q.events + q.event_photos + outreach.length;
   return (
     <section className="mt-4" aria-label="Approvals queue">
       {total === 0 ? (
@@ -348,6 +397,13 @@ export function AdminApprovals({ onOpenEvents }: { onOpenEvents: () => void }) {
         <div className="mt-5">
           <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Café claims and wholesaler requests ({q.requests.length})</h2>
           <ul className="mt-2 flex flex-col gap-3">{q.requests.map((r) => <RequestCard key={r.id} r={r} onDone={load} />)}</ul>
+        </div>
+      )}
+      {outreach.length > 0 && (
+        <div className="mt-5">
+          <h2 className="font-mono text-xs uppercase tracking-[0.2em] text-forest">Wholesalers to contact ({outreach.length})</h2>
+          <p className="mt-1 text-sm text-ink-muted">Cafés have asked these wholesalers for samples or quotes, but the wholesalers have no account here, so nobody on their side knows yet.</p>
+          <ul className="mt-2 flex flex-col gap-3">{outreach.map(([slug, rows]) => <WholesalerOutreachCard key={slug} slug={slug} rows={rows} onDone={load} />)}</ul>
         </div>
       )}
       {q.removals && q.removals.length > 0 && (
