@@ -26,7 +26,8 @@ const ERRORS: Record<string, string> = {
   cafes_only: "Requests can only be sent by cafés. This account is set up as another kind of business.",
 };
 
-export function SupplierRequestDialog({ suppliers, kind: initial, pickKind = false, onClose, draft }: {
+export function SupplierRequestDialog({ suppliers, kind: initial, pickKind = false, onClose, draft, sampleTerms = null }: {
+  sampleTerms?: string | null;   // what the supplier says about samples, shown when a café asks for one
   suppliers: { slug: string; name: string }[];
   kind: RequestKind;
   pickKind?: boolean;      // the quote board lets the café choose between a quote and a sample request
@@ -270,6 +271,9 @@ export function SupplierRequestDialog({ suppliers, kind: initial, pickKind = fal
             <button type="button" aria-pressed={kind === "quote"} onClick={() => setKind("quote")} className={chip(kind === "quote")}>{t("c.wsr.quote.btn")}</button>
             <button type="button" aria-pressed={kind === "sample"} onClick={() => setKind("sample")} className={chip(kind === "sample")}>{t("c.wsr.sample.btn")}</button>
           </div>
+        )}
+        {kind === "sample" && one && sampleTerms && !/^\s*not stated/i.test(sampleTerms) && (
+          <p className="mt-3 rounded-sm border border-line bg-paper px-3 py-2 text-sm text-ink"><span className="font-medium">Samples from {one}:</span> {sampleTerms}</p>
         )}
         <label htmlFor="wsr-text" className="mt-4 block text-sm text-ink-muted">{t("c.wsr.label")}</label>
         <textarea id="wsr-text" autoFocus required rows={5} maxLength={900} value={text} onChange={(e) => setText(e.target.value)} placeholder={hint} className={input} />

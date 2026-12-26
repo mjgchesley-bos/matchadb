@@ -9,6 +9,10 @@ export type SupplierPage = {
   cover_path: string | null;
   minimum_order: string | null;
   samples: string | null;
+  sample_policy?: "free" | "paid" | "none" | null;   // added 2026-12-26 (supabase/supplier_sample_terms.sql)
+  sample_size?: string | null;
+  sample_price_cents?: number | null;
+  sample_note?: string | null;
   shipping: string | null;
   certifications: string | null;
   private_label: string | null;
@@ -54,3 +58,14 @@ export const SUPPLIER_TERMS: { key: keyof SupplierPage; label: string; hint: str
   { key: "private_label", label: "Private label / OEM", hint: "e.g. your brand on cans from 100 units" },
   { key: "customers", label: "Who you sell to", hint: "e.g. cafés, brands, manufacturers" },
 ];
+
+// One line for the sample terms, written from the structured fields (the owner's note comes last). Prices are USD: samples are quoted in dollars.
+export function sampleLine(p: Pick<SupplierPage, "sample_policy" | "sample_size" | "sample_price_cents" | "sample_note">): string | null {
+  const size = p.sample_size?.trim();
+  const note = p.sample_note?.trim();
+  let head: string | null = null;
+  if (p.sample_policy === "free") head = ["Free sample", size].filter(Boolean).join(" · ");
+  else if (p.sample_policy === "paid") head = ["Paid sample", size, p.sample_price_cents ? `$${(p.sample_price_cents / 100).toFixed(p.sample_price_cents % 100 ? 2 : 0)}` : null].filter(Boolean).join(" · ");
+  else if (p.sample_policy === "none") head = "No samples at the moment";
+  return [head, note].filter(Boolean).join(" · ") || null;
+}

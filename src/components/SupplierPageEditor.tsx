@@ -13,7 +13,8 @@ import { isVideoSrc, VIDEO_TYPE, videoExt, MB } from "@/lib/media-kind";
 import { DemoCtx, useSb } from "@/lib/demo";
 import { DEMO_SUPPLIER } from "@/lib/demo-supplier-data";
 import { cafeMediaUrl } from "@/lib/cafe-owner-page";
-import { MAX_CERTIFICATES, SUPPLIER_NETWORKS, SUPPLIER_TERMS, type SupplierCertificate, type SupplierFile, type SupplierPage, type SupplierPhoto } from "@/lib/supplier-owner-page";
+import { toCents } from "@/lib/pay-money";
+import { MAX_CERTIFICATES, SUPPLIER_NETWORKS, SUPPLIER_TERMS, sampleLine, type SupplierCertificate, type SupplierFile, type SupplierPage, type SupplierPhoto } from "@/lib/supplier-owner-page";
 
 // The wholesaler's editor: the business profile a supplier customises (logo, cover photo, about, ordering terms, contact and links, photos, catalog files, products).
 // It is the wholesale twin of the café page editor. Everything saved appears on the supplier's /wholesale/<slug> page (supabase/supplier_pages.sql).
@@ -34,6 +35,11 @@ export function SupplierPageEditor() {
   const [owned, setOwned] = useState<Owned[] | null>(null);
   const [sup, setSup] = useState<Owned | null>(null);
   const [page, setPage] = useState<SupplierPage | null>(null);
+  const [priceTxt, setPriceTxt] = useState("");
+  const priceFor = useRef<string | null>(null);
+  useEffect(() => {   // show the saved sample price once when the page loads
+    if (page && priceFor.current !== page.slug) { priceFor.current = page.slug; setPriceTxt(page.sample_price_cents ? (page.sample_price_cents / 100).toFixed(2) : ""); }
+  }, [page]);
   const [photos, setPhotos] = useState<SupplierPhoto[]>([]);
   const [files, setFiles] = useState<SupplierFile[]>([]);
   const [fileLabel, setFileLabel] = useState("Catalog");
@@ -113,10 +119,11 @@ export function SupplierPageEditor() {
     for (const [k, v] of [["Website", page.website_url], ["Apply or order link", page.order_url], ...Object.entries(page.links)] as [string, string | null][]) {
       if (v && v.trim() && !https.test(v.trim())) { setBusy(false); return setMsg(`${k}: the link must start with https://`); }
     }
+    if (page.sample_policy === 'paid' && !page.sample_price_cents) { setBusy(false); return setMsg('Paid samples: enter the price of one sample, between $0.50 and $100.'); }
     const links: Record<string, string> = {};
     for (const [k, v] of Object.entries(page.links)) if (v && v.trim()) links[k] = v.trim();
     const row = {
-      slug: sup.slug, tagline: clean(page.tagline), bio: clean(page.bio), minimum_order: clean(page.minimum_order), samples: clean(page.samples), shipping: clean(page.shipping),
+      slug: sup.slug, tagline: clean(page.tagline), bio: clean(page.bio), minimum_order: clean(page.minimum_order), samples: page.sample_policy ? sampleLine(page) : clean(page.samples), sample_policy: page.sample_policy ?? null, sample_size: page.sample_policy && page.sample_policy !== 'none' ? clean(page.sample_size ?? null) : null, sample_price_cents: page.sample_policy === 'paid' ? (page.sample_price_cents ?? null) : null, sample_note: clean(page.sample_note ?? null), shipping: clean(page.shipping),
       certifications: clean(page.certifications), private_label: clean(page.private_label), pricing: clean(page.pricing), customers: clean(page.customers), lead_time: clean(page.lead_time ?? null), availability: clean(page.availability ?? null),
       phone: clean(page.phone), public_email: clean(page.public_email), website_url: clean(page.website_url), order_url: clean(page.order_url), links,
     };
@@ -350,9 +357,47 @@ export function SupplierPageEditor() {
         <h2 id="st-h" className={h2}>Ordering terms</h2>
         <p className="mt-1 text-sm text-ink-muted">What a buyer wants to know before they write to you. Leave blank anything you don&apos;t want to state.</p>
         <div className="mt-3 grid gap-3 sm:grid-cols-2">
-          {SUPPLIER_TERMS.map((t) => (
+          {SUPPLIER_TERMS.filter((t) => t.key !== "samples").map((t) => (
             <label key={t.key} className={lbl}>{t.label}<input maxLength={300} value={(page[t.key] as string | null) ?? ""} onChange={(e) => set(t.key, e.target.value as never)} placeholder={t.hint} className={input} /></label>
           ))}
+        </div>
+        <div className="mt-5 rounded-sm border border-line bg-paper p-4">
+          <p className={h2}>Samples</p>
+          <p className="mt-1 text-sm text-ink-muted">Cafés see this on your page and before they ask. Prices are in US dollars.</p>
+          <div className="mt-3 grid gap-3 sm:grid-cols-3">
+            <label className={lbl}>Do you send samples?
+              <select value={page.sample_policy ?? ""} onChange={(e) => set("sample_policy", (e.target.value || null) as SupplierPage["sample_policy"])} className={input}>
+                <option value="">Not stated</option>
+                <option value="free">Yes, free</option>
+                <option value="paid">Yes, for a price</option>
+                <option value="none">Not at the moment</option>
+              </select>
+            </label>
+            {(page.sample_policy === "free" || page.sample_policy === "paid") && (
+              <label className={lbl}>What is in a sample
+                <input maxLength={60} value={page.sample_size ?? ""} onChange={(e) => set("sample_size", e.target.value)} placeholder="e.g. 30 g of each grade" className={input} />
+              </label>
+            )}
+            {page.sample_policy === "paid" && (
+              <label className={lbl}>Price of one sample (USD)
+                <input inputMode="decimal" value={priceTxt} onChange={(e) => { setPriceTxt(e.target.value); const c = toCents(e.target.value.replace(/^\$/, "")); set("sample_price_cents", c && c >= 50 && c <= 10000 ? c : null); }} placeholder="12.00" className={input} />
+              </label>
+            )}
+          </div>
+          <label className={`${lbl} mt-3`}>Anything else about samples (optional)
+            <input maxLength={200} value={page.sample_note ?? ""} onChange={(e) => set("sample_note", e.target.value)} placeholder="e.g. shipping included; cafés only; refunded on a first order" className={input} />
+          </label>
+          {page.sample_policy === "paid" && (
+            <div className="mt-4 rounded-sm border border-line bg-paper-raised p-3 text-sm leading-relaxed text-ink-muted">
+              <p className="font-medium text-ink">How you get paid for a sample</p>
+              <p className="mt-1">When a café asks for a sample, use &ldquo;Send a quote&rdquo; in the conversation: the sample box is ticked for you and your price is filled in. There are two ways to be paid.</p>
+              <ul className="mt-2 list-disc pl-5">
+                <li><strong className="text-ink">Through MatchaDB:</strong> connect Stripe under Payments on your <Link href="/business" className="underline">business page</Link>. The café pays by card and the money goes to your Stripe account.</li>
+                <li><strong className="text-ink">Another way:</strong> type your own payment instructions (an invoice, PayPal, a bank transfer) on the quote. The café sees them only on that quote, never on your public page.</li>
+              </ul>
+              <p className="mt-2">There is no MatchaDB fee on samples (up to $100 of goods, three per café).</p>
+            </div>
+          )}
         </div>
       </section>
           ) },

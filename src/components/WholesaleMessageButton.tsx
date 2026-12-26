@@ -14,15 +14,15 @@ import { localePath } from "@/i18n/config";
 // At the top of every wholesale page: "Request a quote" and "Request a sample" for everyone (the form sorts out who they are,
 // SupplierRequestDialog), plus "Send message" for café owners. A wholesaler with a MatchaDB account gets these in its inbox; one without
 // gets an email at its own published trade address (supabase/b2b_flow.sql). Wholesalers can't open conversations with cafés.
-export function WholesaleMessageButton({ slug, name, website }: { slug: string; name: string; website: string }) {
+export function WholesaleMessageButton({ slug, name, website, samples = null }: { slug: string; name: string; website: string; samples?: string | null }) {
   const type = useAccountType();
   const { user, ready } = useAuth();
   if (type === "wholesaler") return <BusinessMessageButton handle={`wholesale:${slug}`} />;
   if (!ready || (user && type === null)) return null;   // still finding out who this is
-  return <CafeButtons slug={slug} name={name} website={website} cafe={type === "cafe_owner"} />;
+  return <CafeButtons slug={slug} name={name} website={website} cafe={type === "cafe_owner"} samples={samples} />;
 }
 
-function CafeButtons({ slug, name, website, cafe }: { slug: string; name: string; website: string; cafe: boolean }) {
+function CafeButtons({ slug, name, website, cafe, samples }: { slug: string; name: string; website: string; cafe: boolean; samples: string | null }) {
   const t = useT();
   const lang = useLang();
   const router = useRouter();
@@ -59,7 +59,7 @@ function CafeButtons({ slug, name, website, cafe }: { slug: string; name: string
         <button type="button" onClick={() => setAsk("sample")} className={quiet}>{t("c.wsr.sample.btn")}</button>
         <Link href="/how-ordering-works" className={quiet}>{t("c.wsr.how.btn")}</Link>
       </div>
-      {ask && <SupplierRequestDialog suppliers={[{ slug, name }]} kind={ask} onClose={() => setAsk(null)} />}
+      {ask && <SupplierRequestDialog suppliers={[{ slug, name }]} kind={ask} sampleTerms={samples} onClose={() => setAsk(null)} />}
       {closed && (
         <div className="fixed inset-0 z-[60] flex items-center justify-center bg-ink/50 px-4" onMouseDown={(e) => e.target === e.currentTarget && setClosed(false)}>
           <div role="dialog" aria-modal="true" aria-labelledby="ws-msg-note" className="w-full max-w-sm rounded-md border-2 border-matcha bg-paper-raised p-6 text-center shadow-lg">

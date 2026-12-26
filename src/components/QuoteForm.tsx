@@ -43,7 +43,15 @@ export function QuoteForm({ withName, handle, from, onSent }: { withName: string
       const ok = (st?.data as { charges_enabled?: boolean } | null)?.charges_enabled === true;
       if (live) { setStripeOk(ok); setRoute(ok ? "stripe" : "other"); }
       const hint = await sb.rpc("order_sample_hint", { p_with: withName });   // the café asked for a sample: tick it for them
-      if (live && hint.data === true) setSample(true);
+      if (live && hint.data === true) {
+        setSample(true);
+        // the wholesaler's own sample terms, from their page: one sample at their price
+        const own = await sb.from("supplier_owners").select("slug").limit(1).maybeSingle();
+        const sl = (own.data as { slug: string } | null)?.slug;
+        const pg = sl ? await sb.from("supplier_pages").select("sample_policy, sample_size, sample_price_cents").eq("slug", sl).maybeSingle() : null;
+        const t = pg?.data as { sample_policy: string | null; sample_size: string | null; sample_price_cents: number | null } | null;
+        if (live && t?.sample_policy === "paid" && t.sample_price_cents) setRows([{ name: `Sample${t.sample_size ? ` (${t.sample_size})` : ""}`.slice(0, 120), qty: "1", price: (t.sample_price_cents / 100).toFixed(2) }]);
+      }
       // one tap instead of retyping: their listed products, and the last quote to this café
       const [mine, past] = await Promise.all([sb.from("business_products").select("name, price").order("created_at"), sb.rpc("orders_mine")]);
       if (!live) return;

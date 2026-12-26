@@ -39,6 +39,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
 
 import { DEMO_SUPPLIER_SLUG } from "@/lib/demo-supplier-data";
 import { getSupplierOwnerData, supplierHasOwner } from "@/lib/supplier-owner-server";
+import { sampleLine } from "@/lib/supplier-owner-page";
 import { ownedPageFreshness } from "@/lib/cafe-owner-page-server";
 import { OwnerFreshness } from "@/components/OwnerFreshness";
 import { SupplierOwnerSections } from "@/components/SupplierOwnerSections";
@@ -119,7 +120,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
           <span aria-hidden="true">/</span>
           <span className="text-ink-faint">{s.name}</span>
         </nav>
-        {s.slug !== DEMO_SUPPLIER_SLUG && <WholesaleMessageButton slug={s.slug} name={s.name} website={s.url} />}
+        {s.slug !== DEMO_SUPPLIER_SLUG && <WholesaleMessageButton slug={s.slug} name={s.name} website={s.url} samples={(owner?.page.sample_policy ? sampleLine(owner.page) : (owner?.page.samples ?? p?.samples)) || null} />}
       </div>
 
       {owner?.page.cover_path && (
@@ -196,7 +197,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
           const facts: [string, string | null][] = [
             [t("ws.slug.r.min"), stated(p?.minimumOrder)],
             [t("ws.slug.r.ship"), stated(p?.shipping)],
-            [t("ws.slug.r.samples"), stated(p?.samples)],
+            [t("ws.slug.r.samples"), owner?.page.sample_policy ? sampleLine(owner.page) : stated(owner?.page.samples ?? p?.samples)],
             [t("ws.slug.r.src"), p?.origins?.length ? p.origins.join(" and ") : null],
           ];
           const shown = facts.filter((f): f is [string, string] => !!f[1]);
