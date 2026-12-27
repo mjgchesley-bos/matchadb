@@ -130177,5 +130177,261 @@
         "url": "https://www.bubblebrew.co/"
       }
     ]
+  },
+  "96d9f181a4": {
+    "about": "Beany's To Go is a café in Saratoga Springs. Its website lists 3 matcha or hojicha items, including Matcha Tea Jitters, Matcha Freeze, Matcha Tea.",
+    "menu": [
+      {
+        "name": "Matcha Tea Jitters",
+        "price": "$5.95"
+      },
+      {
+        "name": "Matcha Freeze",
+        "price": "$4.95"
+      },
+      {
+        "name": "Matcha Tea",
+        "price": "$4.50"
+      }
+    ],
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://beanysespresso.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://beanysespresso.com/menu/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "beanysespresso.com/menu",
+        "url": "https://beanysespresso.com/menu/"
+      }
+    ]
+  },
+  "c9eaeb15b4": {
+    "about": "Guldægget Bakery Hjerting is a café in Esbjerg V. Its website lists 2 matcha or hojicha items, including Matcha latte, Matcha te.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "price": "55 kr"
+      },
+      {
+        "name": "Matcha te",
+        "price": "50 kr"
+      }
+    ],
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://cafeguldaegget.dk/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://cafeguldaegget.dk/cafe/menukort/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "cafeguldaegget.dk/cafe/menukort",
+        "url": "https://cafeguldaegget.dk/cafe/menukort/"
+      }
+    ]
+  },
+  "4835e30045": {
+    "about": "Cafe Guldægget is a café in Esbjerg. Its website lists 2 matcha or hojicha items, including Matcha latte, Matcha te.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "price": "55 kr"
+      },
+      {
+        "name": "Matcha te",
+        "price": "50 kr"
+      }
+    ],
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://cafeguldaegget.dk/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://cafeguldaegget.dk/cafe/menukort/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "cafeguldaegget.dk/cafe/menukort",
+        "url": "https://cafeguldaegget.dk/cafe/menukort/"
+      }
+    ]
+  },
+  "fsq2e47e8e": {
+    "about": "Guldægget ApS is a café in Esbjerg. Its website lists 2 matcha or hojicha items, including Matcha latte, Matcha te.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "price": "55 kr"
+      },
+      {
+        "name": "Matcha te",
+        "price": "50 kr"
+      }
+    ],
+    "facts": [
+      [
+        "One website, several shops",
+        "This information is from the website all its shops share, so it may differ at this one"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://cafeguldaegget.dk/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://cafeguldaegget.dk/cafe/menukort/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "cafeguldaegget.dk/cafe/menukort",
+        "url": "https://cafeguldaegget.dk/cafe/menukort/"
+      }
+    ]
+  },
+  "c2c7c556b4": {
+    "about": "Myori Cafe is a café in Hempstead. Its website lists 7 matcha or hojicha items, including Matcha Affogato, Strawberry Matcha Affogato, Matcha Latte. In its own words: “A little café with lots of happy. Discover bubble tea, illy coffee, matcha, ice cream, desserts and bento boxes at Myori Café in Bellmore, New York”.",
+    "menu": [
+      {
+        "name": "Matcha Affogato"
+      },
+      {
+        "name": "Strawberry Matcha Affogato"
+      },
+      {
+        "name": "Matcha Latte"
+      },
+      {
+        "name": "Vanilla Matcha Latte"
+      },
+      {
+        "name": "Strawberry Matcha Latte"
+      },
+      {
+        "name": "Matcha Cloud"
+      },
+      {
+        "name": "Matcha Shot"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://myoricafe.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://myoricafe.com/menu.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "myoricafe.com/menu.html",
+        "url": "https://myoricafe.com/menu.html"
+      },
+      {
+        "label": "myoricafe.com home page",
+        "url": "https://myoricafe.com/"
+      }
+    ]
+  },
+  "fsqfaf7e33": {
+    "about": "No4 is a café in Clowne. Its website lists 3 matcha or hojicha items, including Matcha, No.4 Matcha Latte, No.4 Iced Matcha.",
+    "menu": [
+      {
+        "name": "Matcha",
+        "price": "£4.70"
+      },
+      {
+        "name": "No.4 Matcha Latte",
+        "price": "£4.70"
+      },
+      {
+        "name": "No.4 Iced Matcha",
+        "price": "£4.70"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.no4atclowne.com/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://www.no4atclowne.com/drinks-menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "no4atclowne.com/drinks-menu",
+        "url": "https://www.no4atclowne.com/drinks-menu"
+      },
+      {
+        "label": "no4atclowne.com home page",
+        "url": "https://www.no4atclowne.com/"
+      }
+    ]
+  },
+  "a166cf5eb5": {
+    "about": "Strava Weganska Cukiernia i Catering is a café in Zielonki. Its website lists 2 matcha or hojicha items, including Matcha latte, Ice matcha latte.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "price": "18 zł"
+      },
+      {
+        "name": "Ice matcha latte",
+        "price": "18 zł"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://stravacatering.pl/"
+      },
+      {
+        "label": "Menu",
+        "url": "https://stravacatering.pl/menustravy/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "stravacatering.pl/menustravy",
+        "url": "https://stravacatering.pl/menustravy/"
+      }
+    ]
   }
 }
