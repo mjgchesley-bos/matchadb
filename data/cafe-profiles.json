@@ -130433,5 +130433,468 @@
         "url": "https://stravacatering.pl/menustravy/"
       }
     ]
+  },
+  "0c6c931031": {
+    "about": "MillCross Coffee Bar and Kitchen is a café with a kitchen in Culver City. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "price": "$6.75",
+        "note": "Kodemari ceremonial matcha and steamed milk, 12 oz."
+      },
+      {
+        "name": "Matcha + Chai Matcha Latte",
+        "price": "$6.75",
+        "note": "Kodemari ceremonial matcha and steamed milk, 12 oz."
+      },
+      {
+        "name": "Lavender-Sage Matcha Latte",
+        "note": "Kodemari ceremonial matcha; on the café's own online-ordering menu."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://millcrosscoffee.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://order.chownow.com/order/43448/locations/65414"
+      }
+    ]
+  },
+  "e581def8a6": {
+    "about": "The Bogey Hole Cafe is a café in Sydney. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Iced Matcha",
+        "price": "$9",
+        "note": "Listed with iced mocha on its drinks menu."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.bogeyholecafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://www.bogeyholecafe.com/menu"
+      }
+    ]
+  },
+  "d80da38275": {
+    "about": "Elephant Cafe is a café in Melbourne. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Iced Matcha",
+        "price": "$6.00 / $7.00"
+      },
+      {
+        "name": "Iced Strawberry Matcha",
+        "price": "$8.50"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://elephantneportwilliamstown.com.au/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://elephant-cafe.com.au/pages/menu"
+      }
+    ]
+  },
+  "37b27a1cd7": {
+    "about": "Elephantcafemooneeponds is a café in Melbourne. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Iced Matcha",
+        "price": "$6.00 / $7.00"
+      },
+      {
+        "name": "Iced Strawberry Matcha",
+        "price": "$8.50"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://elephant-cafe.com.au/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://elephant-cafe.com.au/"
+      }
+    ]
+  },
+  "f24ab2cce4": {
+    "about": "Thumbody is a café in Paramus. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "note": "Ceremonial grade matcha with your choice of steamed milk, hot or iced. Make it a Dirty Matcha with a double shot of espresso."
+      },
+      {
+        "name": "The Hulk",
+        "note": "A formulation of matcha and ube."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.thumbody.world"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://thumbody.world/pages/menu-1"
+      }
+    ]
+  },
+  "c899e59ae6": {
+    "about": "Backlot Coffee is a coffee shop. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "note": "On its menu with alternative milks and syrups."
+      },
+      {
+        "name": "Vanilla Mint Matcha",
+        "note": "Seasonal."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://backlotcoffee.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://www.backlotcoffee.com/pages/central-street-menu"
+      }
+    ]
+  },
+  "31cecd657a": {
+    "about": "Backlot Coffee is a coffee shop. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "note": "On its menu with alternative milks and syrups."
+      },
+      {
+        "name": "Vanilla Mint Matcha",
+        "note": "Seasonal."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://backlotcoffee.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://www.backlotcoffee.com/pages/central-street-menu"
+      }
+    ]
+  },
+  "5dd7bb684a": {
+    "about": "Kocimiętka - kocia kawiarnia Poznań is a cat café in Poznań. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "price": "21 zł"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://kocimietka.eu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://kocimietka.eu/pages/menu"
+      }
+    ]
+  },
+  "ca49469add": {
+    "about": "Groundskeeper Willie Coffee Roasters is a coffee roaster and café on the Sunshine Coast. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Ceremonial matcha",
+        "note": "Whisked to order, per its About page."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.groundskeeperwillie.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://www.groundskeeperwillie.com/pages/about"
+      }
+    ]
+  },
+  "9e4759431d": {
+    "about": "Coffee Factory Roasters is a coffee roaster and café in Red Lodge. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha Tea",
+        "note": "Listed with its hot teas."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.coffeefactoryroasters.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://coffeefactoryroasters.com/pages/menu"
+      }
+    ]
+  },
+  "f7a57ef24d": {
+    "about": "The Mixing Bowl Café is a café in Crete. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha Tea Latte",
+        "note": "On its tea menu."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://mixingbowlcafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://mixingbowlcafe.com/sip-it/"
+      }
+    ]
+  },
+  "7986512a4e": {
+    "about": "L'Atelier Geneviève is a café in Paris. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Latté matcha",
+        "note": "Organic whole or plant milk."
+      },
+      {
+        "name": "Latté chaï matcha"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://lateliergenevieve.fr"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://ceramicafe-genevieve.fr/pages/carte-boissons-formule-paris-11"
+      }
+    ]
+  },
+  "6949f3fb33": {
+    "about": "Ceramicafé Geneviève is a café in Paris. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Latté matcha",
+        "note": "Organic whole or plant milk."
+      },
+      {
+        "name": "Latté chaï matcha"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.ceramicafe-genevieve.fr"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://ceramicafe-genevieve.fr/pages/carte-boissons-formule-paris-11"
+      }
+    ]
+  },
+  "fsq67fb7b8": {
+    "about": "Chalyamba is a café in Lyon. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha latté",
+        "price": "4,90 €"
+      },
+      {
+        "name": "Matcha glacé",
+        "price": "4,90 €"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://chalyamba-lyon.fr"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://chalyamba-lyon.fr/fr/services"
+      }
+    ]
+  },
+  "fsq52ec26e": {
+    "about": "Djon's Village Market is a market with a café counter in Indialantic. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha Tea Latte",
+        "note": "On the café menu."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://djonsvillagemarket.com"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://www.djonsvillagemarket.com/menus"
+      }
+    ]
+  },
+  "fsq827fa38": {
+    "about": "Way of Bean Coffee Club is a coffee club in Oracle. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha Tea Latte",
+        "price": "$5.00-$5.50"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.wayofbeancoffeeclub.com"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://www.wayofbeancoffeeclub.com/menu"
+      }
+    ]
+  },
+  "111ead96b7": {
+    "about": "Arctic Fire is a café in Riverton. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha",
+        "price": "$5.75-$7.75",
+        "note": "Matcha tea over ice with milk."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://arcticfire.biz"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://arcticfire.biz/menu"
+      }
+    ]
+  },
+  "6e6b28836c": {
+    "about": "L'instant S-cape is a café in Durbuy. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha Latte (hot or cold)",
+        "price": "5,20 €",
+        "note": "Green tea and creamy milk."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.instantscape.be/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://www.instantscape.be/notre-carte"
+      }
+    ]
+  },
+  "4c720ffbc2": {
+    "about": "Rustika Cafe and Bakery: Downtown is a café and bakery in Houston. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha Tea Latte",
+        "note": "Green tea matcha and steamed milk."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://rustikacafe.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://www.rustikacafe.com/menu"
+      }
+    ]
+  },
+  "21512b6beb": {
+    "about": "Co&Wo café is a café in Havířov. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "price": "95 Kč"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.co-wo.cz/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://co-wo.cz/kavarna/menu"
+      }
+    ]
   }
 }
