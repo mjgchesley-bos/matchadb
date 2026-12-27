@@ -130071,5 +130071,111 @@
         "url": "https://www.momentscafema.com/"
       }
     ]
+  },
+  "daf66609c6": {
+    "about": "BubbleBrew Cafe & Bistro is a veteran-owned and woman-owned café and bistro in Logan, near Utah State University, with all-day breakfast, lunch and dinner, specialty coffee, dirty sodas and a nine-drink matcha menu. It has a west-side drive-thru and indoor booths.",
+    "matcha": "The café says it whisks ceremonial Ujido matcha. Nine matcha drinks, each in 12, 16 and 24 oz.",
+    "menu": [
+      {
+        "name": "Traditional Matcha",
+        "price": "$5.25 / $5.75 / $6.25",
+        "note": "Matcha, plain. Sizes 12 / 16 / 24 oz."
+      },
+      {
+        "name": "Strawberry Matcha",
+        "price": "$5.25 / $5.75 / $6.25",
+        "note": "Strawberry and vanilla."
+      },
+      {
+        "name": "Vanilla Matcha",
+        "price": "$5.25 / $5.75 / $6.25",
+        "note": "Matcha and vanilla."
+      },
+      {
+        "name": "Lavender Matcha",
+        "price": "$5.25 / $5.75 / $6.25",
+        "note": "Lavender and vanilla."
+      },
+      {
+        "name": "Honey Matcha",
+        "price": "$5.25 / $5.75 / $6.25",
+        "note": "Honey and vanilla."
+      },
+      {
+        "name": "Brown Sugar Matcha",
+        "price": "$5.25 / $5.75 / $6.25",
+        "note": "Brown sugar and cinnamon."
+      },
+      {
+        "name": "Raspberry Matcha",
+        "price": "$5.25 / $5.75 / $6.25",
+        "note": "Raspberry."
+      },
+      {
+        "name": "White Chocolate Matcha",
+        "price": "$5.25 / $5.75 / $6.25",
+        "note": "White chocolate."
+      },
+      {
+        "name": "White Chocolate Raspberry Matcha",
+        "price": "$5.25 / $5.75 / $6.25",
+        "note": "White chocolate and raspberry."
+      }
+    ],
+    "hours": [
+      "Monday–Saturday 7:00am–8:00pm",
+      "Sunday 7:00am–3:00pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Matcha prices",
+        "12 oz $5.25, 16 oz $5.75, 24 oz $6.25 (all nine drinks)"
+      ],
+      [
+        "Also on the menu",
+        "Coffee and espresso, cold brew, chai, hot chocolate, and signature and build-your-own dirty sodas"
+      ],
+      [
+        "Food",
+        "Breakfast, lunch and dinner served all day, made to order"
+      ],
+      [
+        "Seating and service",
+        "Booths, free Wi-Fi, outlets, west-side drive-thru and online pickup ordering"
+      ],
+      [
+        "Ownership",
+        "Veteran-owned and woman-owned (per the owner)"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.bubblebrew.co/"
+      },
+      {
+        "label": "Full menu",
+        "url": "https://menu.bubblebrew.co/"
+      },
+      {
+        "label": "Order online",
+        "url": "https://order.bubblebrew.co/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "BubbleBrew menu (the café itself)",
+        "url": "https://menu.bubblebrew.co/"
+      },
+      {
+        "label": "BubbleBrew coffee page (the café itself)",
+        "url": "https://www.bubblebrew.co/coffee/"
+      },
+      {
+        "label": "Suggestion from the café's owner, 27 Dec 2026, checked against its own site",
+        "url": "https://www.bubblebrew.co/"
+      }
+    ]
   }
 }
