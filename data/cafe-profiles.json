@@ -130896,5 +130896,273 @@
         "url": "https://co-wo.cz/kavarna/menu"
       }
     ]
+  },
+  "5e7f7c8d29": {
+    "about": "Corde Coffee is a coffee shop in Geneva. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "price": "7 CHF",
+        "note": "Green tea powder in water and steamed milk, with or without sugar."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://cordecoffee.com"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://cordecoffee.com/pages/sans-cafe"
+      }
+    ]
+  },
+  "8649428b2a": {
+    "about": "Zhi Tea is a tea room in Austin. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Ceremonial Matcha Service, shot",
+        "price": "$4",
+        "note": "Ceremonial grade matcha."
+      },
+      {
+        "name": "Ceremonial Matcha Service, bowl",
+        "price": "$8",
+        "note": "Ceremonial grade matcha."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.zhitea.com"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://zhitea.com/pages/zhi-tea-menu"
+      }
+    ]
+  },
+  "bd196cb7b4": {
+    "about": "Ramen Masuta is a ramen restaurant in Rancho Cucamonga. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Double Matcha (12 oz)",
+        "price": "$5.95",
+        "note": "Ceremonial matcha, house-made matcha and vanilla cream, matcha powder."
+      },
+      {
+        "name": "Organic Matcha Iced Tea (unsweetened)",
+        "price": "$3.50"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.ramenmasuta.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://ordering.chownow.com/order/25044/locations?add_cn_ordering_class=true"
+      }
+    ]
+  },
+  "e766030fb4": {
+    "about": "Drip Studio HNL Specialty Coffee is a specialty coffee shop in Honolulu. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha and hojicha",
+        "note": "Ceremonial grade, whisked to order, per its own page."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://DripStudioHNL.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "http://DripStudioHNL.com/"
+      }
+    ]
+  },
+  "345a98502d": {
+    "about": "Charleston Creamery is an ice cream and coffee shop on Johns Island. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Cold Matcha Latte",
+        "note": "Smooth, lightly sweet, no bitterness, per the shop."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://charlestoncreamery.com"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://www.whollycowicecream.com/pages/wholly-cow-coffee-beans"
+      }
+    ]
+  },
+  "f4851d7543": {
+    "about": "Cheesecake Bakery is a cheesecake café in Kraków. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "price": "18 zł",
+        "note": "Matcha and milk."
+      },
+      {
+        "name": "Iced Matcha Latte",
+        "price": "20 zł",
+        "note": "Matcha, milk and ice."
+      },
+      {
+        "name": "Strawberry Matcha Latte",
+        "note": "On its menu."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://cheesecake-bakery.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://cheesecake-bakery.com/pages/menu"
+      }
+    ]
+  },
+  "77a4f217bd": {
+    "about": "Frankie's on Franklin is a café in Adelaide. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Pure Ceremonial Matcha",
+        "price": "8.5 / 10",
+        "note": "Add strawberry, blueberry or earl grey +2."
+      },
+      {
+        "name": "Coco Matcha Cloud",
+        "price": "8.5 / 10"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://frankiesonfranklin.com.au/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://www.frankiesonfranklin.com.au/drinks"
+      }
+    ]
+  },
+  "fsq5b6f2e7": {
+    "about": "Uptown Poke is a poke restaurant with bubble tea in New York. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha Tea",
+        "price": "$7.00",
+        "note": "Listed under its bubble tea."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://uptownpokenyc.com"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "http://order.chownow.com/order/12822/locations"
+      }
+    ]
+  },
+  "fsq61bdf65": {
+    "about": "The Capsule Café is a café in Ericeira. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "price": "€4.00 hot / €4.50 iced"
+      },
+      {
+        "name": "Kyoto Winter Matcha",
+        "price": "€5.50 hot",
+        "note": "Double matcha with apple spice."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://capsule.cafe"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://menu.capsule.cafe/"
+      }
+    ]
+  },
+  "fsq636f790": {
+    "about": "L’Emotion Bistro is a bistro in Warsaw. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "price": "25 zł"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.lemotionbistro.pl"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "https://lemotionbistro.pl/menu"
+      }
+    ]
+  },
+  "fsq6685462": {
+    "about": "When Coffee Meets Whisky is a café and whisky bar in Riga. Its own website lists matcha drinks on its menu.",
+    "menu": [
+      {
+        "name": "Moba Ceremonial Matcha",
+        "price": "6"
+      },
+      {
+        "name": "Boba Matcha",
+        "price": "7"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://wcmw.bar"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 27 Dec 2026",
+        "url": "http://wcmw.bar"
+      }
+    ]
   }
 }
