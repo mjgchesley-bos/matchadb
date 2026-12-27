@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-20T13:01:58.901Z",
- "count": 848,
+ "generatedAt": "2026-12-27T14:12:36.141Z",
+ "count": 855,
  "studies": [
   {
    "id": 1040,
@@ -8,7 +8,7 @@
    "authors": [
     "Chanchal Pagar",
     "Sanjay Jayprakash Kshirsagar",
-    "Umesh Laddha",
+    "Umesh Dilip Laddha",
     "Neelam L. Dashputre",
     "Janhavi Ganore",
     "Prashant Adhav"
@@ -385,7 +385,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://doi.org/10.9734/afsj/2026/v25i4870",
-   "citedBy": 0,
+   "citedBy": 1,
    "sources": [
     "openalex"
    ],
@@ -521,6 +521,54 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://ejournal.umkla.ac.id/index.php/cerata/article/download/2744/739",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 1051,
+   "title": "Analisis Pengawasan Kualitas Produk Dalam Mempertahankan Konsistensi Rasa Pada UMKM The Matcha Kyoto",
+   "authors": [
+    "Fifa Elfrida Aisha",
+    "Fikri Pirmansyah",
+    "Zehrotul Maulidia",
+    "Naufal Hanif Juliansyah",
+    "Siti Zubaidah"
+   ],
+   "journal": "Jurnal Ekonomi Bisnis dan Kewirausahaan",
+   "year": 2026,
+   "doi": "10.69714/fy18zm26",
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Food science / processing",
+   "relevance": "subject",
+   "mentions": 4,
+   "topics": [
+    "Processing, milling and quality",
+    "Food products and applications",
+    "Market, culture and sustainability",
+    "Cognition, mood and stress"
+   ],
+   "matchaIn": "title",
+   "abstract": "Small and medium-sized enterprises (SMEs) in the food and beverage sector continue to grow with increasingly similar product offerings, making taste consistency a key factor in business competitiveness. This study aims to evaluate the quality control practices implemented by The Matcha Kyoto SME in maintaining taste consistency, particularly in a partnership (franchise) business model operating across multiple locations. This study employed a descriptive qualitative approach using a case study strategy. Data were collected through interviews with the business owner, field observations, and documentation, and were analyzed through data reduction, data presentation, and conclusion drawing. The findings indicate that The Matcha Kyoto attempts to maintain taste consistency by using specific recipe measurements established by the owner as a distinctive feature that differentiates its products from competitors. However, quality control at its two branches, namely Bangkalan and Telang, is still conducted in a relatively simple manner and is not yet supported by written standard operating procedures (SOPs). Based on these conditions, the existing quality control system has not been fully effective in ensuring taste uniformity across branches because standardized guidelines have not yet been established for consistent implementation at each business location. The reliance on the owner's recipes and instructions also indicates that the quality control system needs to be improved through the standardization of ingredient measurements, preparation processes, and routine monitoring. Furthermore, the unavailability of online delivery services and the ongoing halal certification process are additional aspects that require attention in overall business management. This study is expected to provide recommendations for The Matcha Kyoto to develop a more structured quality control system to maintain taste consistency and support business sustainability.",
+   "keywords": [
+    "quality control",
+    "small and medium-sized enterprises",
+    "food and beverage industry",
+    "franchise business model",
+    "standard operating procedures",
+    "recipe standardization",
+    "halal certification",
+    "online delivery services",
+    "corporate sustainability"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://journal.smartpublisher.id/index.php/jeber/article/download/2355/1784",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -1114,7 +1162,7 @@
     "Milica Arizanova",
     "Božidar Ristovski",
     "Elena Velickova",
-    "D. Doneva-Sapceska"
+    "Donka Doneva-Sapceska"
    ],
    "journal": "",
    "year": 2026,
@@ -1164,7 +1212,7 @@
     "Agustinus",
     "Diah Ayu"
    ],
-   "journal": "Jurnal Ekonomi Pendidikan dan Pengabdian Masyarakat",
+   "journal": "Jurnal Ekonomi, Pendidikan dan Pengabdian Masyarakat",
    "year": 2026,
    "doi": "10.63200/jependimas.v3i1.67",
    "pmid": null,
@@ -1464,6 +1512,54 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://doi.org/10.12944/crnfsj.14.2.29",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 1052,
+   "title": "Comparative Evaluation of the Color Stability of Nanohybrid and Microhybrid Composite Resins Exposed to Coffee, Green Tea, Black Tea, and Matcha",
+   "authors": [
+    "Nilay Bayraktar",
+    "Menekşe Ersoysal",
+    "Osman Tolga Harorlı"
+   ],
+   "journal": "Süleyman Demirel Üniversitesi Sağlık Bilimleri Dergisi",
+   "year": 2026,
+   "doi": "10.22312/sdusbed.2047128",
+   "pmid": null,
+   "pmcid": null,
+   "language": "tr",
+   "design": "Sensory / consumer",
+   "relevance": "subject",
+   "mentions": 7,
+   "topics": [
+    "Skin, oral and dental",
+    "Processing, milling and quality",
+    "Food products and applications"
+   ],
+   "matchaIn": "title",
+   "abstract": "Amaç: Bu çalışmada, farklı renklendirici solüsyonların farklı doldurucu yapılarına sahip iki rezin esaslı kompozit materyalin zaman içerisindeki renk stabilitesi üzerindeki etkilerinin değerlendirilmesi amaçlandı. Gereç ve Yöntem: Farklı doldurucu yapılarına sahip iki rezin kompozit incelendi: nanohibrit kompozit DIA (DiaDent, Cheongju, Güney Kore) ve mikrohibrit kompozit SAR (Saremco, St. Gallen, İsviçre). Disk şeklinde örnekler hazırlandı ve rastgele beş renklendirici solüsyon grubuna ayrıldı: distile su, kahve, yeşil çay, siyah çay ve matcha çayı. Renk ölçümleri, başlangıçta, 24. saatte, 7. günde ve 30. günde bir spektrofotometre kullanılarak CIEDE2000 (ΔE₀₀) sistemine göre gerçekleştirildi. Veriler, doğrusal karma etkili model kullanılarak analiz edildi; ardından tahmini marjinal ortalamalar kullanılarak Tukey düzeltmeli ikili karşılaştırmalar yapıldı (α = 0,05). Bulgular: Renklendirici solüsyon türü, kompozit materyal ve yaşlandırma süresi ΔE₀₀ değerlerini anlamlı düzeyde etkiledi (p < 0,05). Kahve, tüm değerlendirme dönemlerinde her iki kompozitte de en yüksek renk değişikliği değerlerini oluşturdu. Matcha çayı da özellikle 30 gün sonunda SAR kompozitinde belirgin renk değişikliğine neden oldu ve elde edilen değerler kahve grubundaki değerlere yaklaştı. Distile su ve yeşil çay en düşük ΔE₀₀ değerlerini ve en yüksek renk stabilitesini gösterdi. Tüm renklendirici gruplarda renk değişiklikleri zamanla arttı. SAR kompoziti, özellikle kahve ve matcha çayı gruplarında DIA'ya kıyasla renk değişikliğine daha yüksek duyarlılık gösterdi. Sonuç: Rezin kompozitlerin renk stabilitesi; renklendirici solüsyon türü, kompozit formülasyonu ve yaşlandırma süresinden anlamlı düzeyde etkilendi. Kahve ve matcha çayı en yüksek renklendirme potansiyelini gösterirken, distile su ve yeşil çay minimal renk değişikliğine neden oldu. Nanohibrit kompozit, mikrohibrit kompozite kıyasla daha yüksek renk stabilitesi gösterdi.",
+   "keywords": [
+    "color stability",
+    "hybrid nanocomposites",
+    "microhybrid composite",
+    "coffee staining",
+    "matcha tea",
+    "green tea",
+    "black tea",
+    "staining solutions",
+    "filler structure",
+    "aging time",
+    "CIEDE2000 color difference",
+    "composite resin"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://doi.org/10.22312/sdusbed.2047128",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -2618,11 +2714,10 @@
     "Spirulina",
     "beetroot",
     "blackberry",
-    "accelerated aging",
-    "dental restorations",
-    "stain resistance",
+    "dental aesthetics",
+    "gloss retention",
     "CIEDE2000 color difference",
-    "gloss retention"
+    "esthetic restorative materials"
    ],
    "mesh": [],
    "pubTypes": [],
@@ -2696,7 +2791,7 @@
    "id": 28,
    "title": "Effects of Direct Covering with Different Shade Nets on The Tea Canopy Microenvironment and Flavonoid Composition of Tencha",
    "authors": [
-    "LIU Yijie, CHEN Jiaying, FANG Qiting, YE Jianhui, JIN Zijing",
+    "LIU Yijie",
     "CHEN Jiaying",
     "Qiting Fang",
     "YE Jianhui",
@@ -2993,7 +3088,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://link.springer.com/content/pdf/10.1007/s11694-026-04070-x.pdf",
-   "citedBy": 1,
+   "citedBy": 2,
    "sources": [
     "openalex"
    ],
@@ -3008,7 +3103,7 @@
     "Chelsea Gomes Teixeira",
     "Ni Putu Ayu Lestari"
    ],
-   "journal": "Zentrum Economic Business Management Accounting Research",
+   "journal": "Zentrum Economic, Business, Management, Accounting Research",
    "year": 2026,
    "doi": "10.69657/jd5rpd23",
    "pmid": null,
@@ -4074,7 +4169,7 @@
    "mesh": [],
    "pubTypes": [],
    "isOa": true,
-   "oaUrl": "https://jurnal.isbi.ac.id/index.php/etnika/article/view/5238",
+   "oaUrl": "https://jurnal.isbi.ac.id/index.php/etnika/article/download/5238/2773",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -4116,6 +4211,49 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7419033/011_p017.pdf",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
+   "id": 1053,
+   "title": "Hub. 0857 4523 9520, Pabrik Susu Bubuk Full Cream Malang Welljoy Innovation Center",
+   "authors": [
+    "Chelsi Adelia"
+   ],
+   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+   "year": 2026,
+   "doi": "10.5281/zenodo.25551195",
+   "pmid": null,
+   "pmcid": null,
+   "language": "id",
+   "design": "Other / not stated",
+   "relevance": "subject",
+   "mentions": 2,
+   "topics": [
+    "Processing, milling and quality",
+    "Food products and applications"
+   ],
+   "matchaIn": "keywords",
+   "abstract": "Sedang mencari Supplier Susu Bubuk Full Cream di Malang untuk kebutuhan usaha minuman, kafe, maupun franchise? Welljoy Innovation Center hadir sebagai penyedia bahan baku minuman berkualitas dengan pilihan produk premium dan harga kompetitif. Berlokasi di Kota Malang, Welljoy melayani pelanggan dari berbagai daerah di Jawa Timur hingga seluruh Indonesia. Keunggulan Supplier Susu Bubuk Full Cream Malang Memilih Supplier Susu Bubuk Full Cream yang tepat menjadi langkah penting dalam menjaga kualitas produk minuman. Bahan baku yang berkualitas dapat membantu menghasilkan rasa creamy, tekstur lembut, dan cita rasa konsisten. Welljoy Innovation Center menyediakan beragam bubuk minuman dengan lebih dari 55 varian rasa, seperti Thai Tea, Matcha, Taro, Chocolate, Red Velvet, dan Milkshake. Produk tersedia untuk mendukung kebutuhan UMKM, kedai minuman, coffee shop, hingga bisnis franchise. Pilihan Bahan Baku untuk Berbagai Usaha Selain menyediakan bubuk minuman premium, Welljoy juga mendukung pengembangan bisnis melalui paket usaha, konsultasi, dan kemitraan franchise. Pengiriman tersedia ke Malang, Surabaya, Pasuruan, serta seluruh Indonesia. Lokasi dan Kontak Pemesanan Welljoy Ingin mendapatkan informasi produk dan harga Supplier Susu Bubuk Full Cream? Hubungi admin Welljoy Innovation Center untuk konsultasi dan pemesanan. Alamat Offline Store:Welljoy Innovation Center, Kota Malang, Jawa Timur. WhatsApp:0857-4523-9520 Media Sosial: Instagram: @welljoypowderdrink.id Instagram: @franchiseminuman.id TikTok: @welljoypowderdrink.id YouTube: Welljoy Powder Drink Percayakan kebutuhan bahan baku minuman kepada Welljoy Innovation Center dan kembangkan usaha minuman Anda bersama supplier terpercaya!",
+   "keywords": [
+    "milk powder",
+    "matcha",
+    "taro",
+    "chocolate",
+    "Red Velvet",
+    "milkshakes",
+    "small and medium-sized enterprises",
+    "franchise",
+    "coffee shop",
+    "beverage industry"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://doi.org/10.5281/zenodo.25551195",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -4496,7 +4634,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.3390/foods15132323",
-   "citedBy": 3,
+   "citedBy": 4,
    "sources": [
     "pubmed",
     "openalex",
@@ -4912,7 +5050,7 @@
     "Keiko Oda",
     "Melody Smith"
    ],
-   "journal": "",
+   "journal": "Open Science Framework",
    "year": 2026,
    "doi": "10.17605/osf.io/dcf6p",
    "pmid": null,
@@ -5980,6 +6118,53 @@
    "kind": "article"
   },
   {
+   "id": 1054,
+   "title": "Matcha Slim Powder Reviews A Complete Guide to Ingredients, Benefits, and Weight Management!",
+   "authors": [
+    "rohir62965 rohir62965"
+   ],
+   "journal": "Figshare",
+   "year": 2026,
+   "doi": "10.6084/m9.figshare.35493322",
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Observational (human)",
+   "relevance": "subject",
+   "mentions": 19,
+   "topics": [
+    "Cognition, mood and stress",
+    "Metabolism and weight",
+    "Antioxidants and polyphenols",
+    "L-theanine and caffeine"
+   ],
+   "matchaIn": "title",
+   "abstract": "What Is Matcha Slim Powder? Matcha Slim Powder is presented as a powder-based wellness product associated with matcha and weight-management goals. Powder supplements are popular because they can generally be mixed into water or another beverage, making them convenient for people who prefer drinks over capsules or tablets. Matcha itself is a traditional Japanese green tea product made by grinding specially cultivated green tea leaves into a fine powder. Unlike ordinary brewed green tea, matcha involves consuming the powdered leaf itself. Traditional matcha naturally contains several plant compounds, including:CatechinsEpigallocatechin gallate (EGCG)CaffeineL-theanineAntioxidant compoundsThese substances have attracted scientific interest because of their possible roles in energy metabolism and other aspects of health. However, it is important to distinguish traditional matcha from a branded supplement. A product called Matcha Slim Powder may contain additional ingredients or a different concentration of matcha. Consumers should always check the actual ingredient label before making assumptions about its formula. How Does Matcha Slim Powder Work? The potential way a matcha-based supplement may support wellness depends on its ingredients. Matcha naturally contains caffeine and catechins. Both have been studied for their possible influence on energy expenditure and metabolism.1. Supporting Normal Energy Levels Matcha contains natural caffeine, which can temporarily increase alertness and reduce feelings of tiredness. For individuals who feel sluggish during the day, a caffeine-containing beverage may provide a temporary energy boost. However, caffeine sensitivity differs from person to person. Excessive intake may cause nervousness, sleep disturbances, or a racing heartbeat.2. Providing Antioxidant Compounds Green tea contains catechins, a group of naturally occurring plant compounds. One particularly researched catechin is EGCG. Antioxidants help protect cells from oxidative stress, although their effects depend on overall diet, health, and lifestyle. Matcha can therefore be a convenient way to include plant-derived antioxidant compounds in a balanced diet.3. Supporting an Active Lifestyle A balanced weight-management routine requires regular movement, appropriate nutrition, sufficient sleep, and consistent habits.A matcha-based drink may fit into this routine as an alternative to sugary beverages. It should not be considered a replacement for physical activity or nutritious meals.4. Complementing Healthy Eating Habits Replacing high-calorie drinks with unsweetened tea can help some individuals reduce their overall calorie intake. This benefit comes primarily from the beverage substitution rather than a special fat-burning effect. Matcha Slim Powder should therefore be viewed, at most, as a possible addition to healthy habits rather than a standalone weight-loss solution.“OFFICIAL WEBSITE”https://matcha-slim.com/VISITE HERE:-https://matchaaslim.com/https://matchaslim.ca/http://getmatchaslim.net/",
+   "keywords": [
+    "matcha",
+    "weight management",
+    "weight loss supplements",
+    "green tea",
+    "catechins",
+    "epigallocatechin gallate",
+    "caffeine",
+    "antioxidants",
+    "energy expenditure",
+    "energy metabolism",
+    "beverage substitution",
+    "energy intake"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://doi.org/10.6084/m9.figshare.35493322",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "article"
+  },
+  {
    "id": 68,
    "title": "Matcha Superfood Reviews Nature's Green Powerhouse",
    "authors": [
@@ -6479,7 +6664,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2304-8158/15/10/1810/pdf",
-   "citedBy": 10,
+   "citedBy": 11,
    "sources": [
     "pubmed",
     "openalex",
@@ -7054,7 +7239,7 @@
     "Sunarto Kadir",
     "Moh. Rivai Nakoe"
    ],
-   "journal": "International Journal of Health Economics and Social Sciences (IJHESS)",
+   "journal": "International Journal of Health, Economics, and Social Sciences (IJHESS)",
    "year": 2026,
    "doi": null,
    "pmid": null,
@@ -7237,7 +7422,7 @@
     "Saruntorn Panjavongroj",
     "Saran Jarernsuk"
    ],
-   "journal": "Engineering Technology & Applied Science Research",
+   "journal": "Engineering, Technology & Applied Science Research",
    "year": 2026,
    "doi": "10.48084/etasr.17269",
    "pmid": null,
@@ -8095,7 +8280,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.3389/fnut.2026.1824862",
-   "citedBy": 3,
+   "citedBy": 4,
    "sources": [
     "pubmed",
     "openalex",
@@ -8152,6 +8337,52 @@
     "openalex"
    ],
    "kind": "article"
+  },
+  {
+   "id": 1055,
+   "title": "Tea and Matcha: A Practical Guide to Safer, Higher-Value Tea and Matcha Supply Chains",
+   "authors": [
+    "Karen Pendergrass"
+   ],
+   "journal": "Heavy Metal Index",
+   "year": 2026,
+   "doi": "10.83376/ics.hb.tea-and-matcha",
+   "pmid": null,
+   "pmcid": null,
+   "language": "en",
+   "design": "Agronomy / cultivation",
+   "relevance": "subject",
+   "mentions": 5,
+   "topics": [
+    "Safety, contaminants and toxicity",
+    "Cultivation and shading",
+    "Market, culture and sustainability"
+   ],
+   "matchaIn": "title",
+   "abstract": "A supplier remediation handbook for tea and matcha supply chains. It explains the multi-metal hazard landscape in Camellia sinensis, the difference between infusion transfer and whole-leaf matcha ingestion, soil acidity and amendment levers, plucking, shading, and factory processing controls, and serving-size dose budgeting, then covers regulatory limits, laboratory testing and lot sampling, mitigation economics, and origin action roadmaps.",
+   "keywords": [
+    "tea supply chain",
+    "matcha",
+    "Camellia sinensis",
+    "multi-metal contamination",
+    "heavy metal remediation",
+    "soil acidity",
+    "soil amendment",
+    "tea plucking",
+    "shading",
+    "regulatory limits",
+    "lot sampling",
+    "laboratory testing"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://doi.org/10.83376/ics.hb.tea-and-matcha",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "book"
   },
   {
    "id": 94,
@@ -8338,7 +8569,7 @@
     "Keiko Oda",
     "Melody Smith"
    ],
-   "journal": "",
+   "journal": "Open Science Framework",
    "year": 2026,
    "doi": "10.17605/osf.io/ehw7k",
    "pmid": null,
@@ -8392,7 +8623,7 @@
     "Mariusz Wręczycki",
     "Klaudia Kozyra"
    ],
-   "journal": "Journal of Education Health and Sport",
+   "journal": "Journal of Education, Health and Sport",
    "year": 2026,
    "doi": "10.12775/jehs.2026.88.69725",
    "pmid": null,
@@ -8579,7 +8810,7 @@
    "authors": [
     "Reinata Putri Arini Limodiredjo"
    ],
-   "journal": "Journal of Economics Management and Accounting",
+   "journal": "Journal of Economics, Management, and Accounting",
    "year": 2026,
    "doi": "10.65310/8ng0yb47",
    "pmid": null,
@@ -8665,7 +8896,7 @@
    "title": "The Most Commonly Consumed Beverages Among Orthodontic Patients Interacting With Color Changes of Orthodontic Appliances: A Pilot Questionnaire Study",
    "authors": [
     "Gabrielė Trakinytė",
-    "Giedrė Trakinienė"
+    "Giedrė Trakiniené"
    ],
    "journal": "Lithuanian University of Health Sciences",
    "year": 2026,
@@ -8715,7 +8946,7 @@
     "Gabrielė Trakinytė",
     "D Trakinis",
     "Arūnas Vasiliauskas",
-    "Giedrė Trakinienė"
+    "Giedrė Trakiniené"
    ],
    "journal": "Lithuanian University of Health Sciences",
    "year": 2026,
@@ -9151,6 +9382,53 @@
     "europepmc"
    ],
    "kind": "article"
+  },
+  {
+   "id": 1056,
+   "title": "Utjecaj nutrijenata i bioaktivnih spojeva matcha čaja na ljudsko zdravlje",
+   "authors": [
+    "Lara Špinderk"
+   ],
+   "journal": "Repository of the Faculty of Food Technology and Biotechnology",
+   "year": 2026,
+   "doi": null,
+   "pmid": null,
+   "pmcid": null,
+   "language": "hr",
+   "design": "Agronomy / cultivation",
+   "relevance": "subject",
+   "mentions": 5,
+   "topics": [
+    "Cognition, mood and stress",
+    "Metabolism and weight",
+    "Cardiovascular and blood pressure",
+    "Antioxidants and polyphenols"
+   ],
+   "matchaIn": "title",
+   "abstract": "Matcha je fini prah zelenog čaja tipa tencha dobiven od biljke Camellia sinensis, tradicionalno uzgajane u Japanu. Zbog specifičnog načina uzgoja, koji uključuje zasjenjivanje biljaka prije berbe, te posebne tehnologije prerade i mljevenja listova, matcha se odlikuje jedinstvenim kemijskim sastavom i visokom nutritivnom vrijednošću. Sadrži brojne biološki aktivne spojeve, među kojima se posebno ističu polifenoli i katehini, aminokiselina L-teanin, kofein, klorofil, prehrambena vlakna te vitamini i mineralne tvari. Zbog takvog sastava matchi se pripisuju antioksidativni i protuupalni učinci te potencijalno povoljno djelovanje na kognitivne funkcije, metabolizam glukoze i lipida te kardiometaboličko zdravlje. Cilj ovog rada bio je prikazati specifičnosti matcha čaja s obzirom na način uzgoja, proizvodnje i kemijski sastav te analizirati dostupne znanstvene spoznaje o utjecaju njegovih nutrijenata i bioaktivnih spojeva na ljudsko zdravlje. Iako istraživanja upućuju na brojne potencijalne zdravstvene dobrobiti, klinička istraživanja na ljudima još su uvijek ograničena.",
+   "keywords": [
+    "matcha",
+    "Camellia sinensis",
+    "green tea",
+    "bioactive compounds",
+    "polyphenols",
+    "catechins",
+    "theanine",
+    "caffeine",
+    "chlorophyll",
+    "dietary fiber",
+    "vitamins and minerals",
+    "antioxidant activity"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": true,
+   "oaUrl": "https://urn.nsk.hr/urn:nbn:hr:159:534715",
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "thesis"
   },
   {
    "id": 110,
@@ -9596,7 +9874,7 @@
    "title": "A Comparison of the Effects of Matcha and Green Tea on Enamel Surface Roughness",
    "authors": [
     "R Falah Abdulwahab",
-    "M Saleem Khalaf"
+    "Muna Saleem Khalaf"
    ],
    "journal": "مجله علمی دانشگاه علوم پزشکی بابل",
    "year": 2025,
@@ -9838,7 +10116,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 15,
+   "citedBy": 16,
    "sources": [
     "pubmed",
     "openalex",
@@ -9978,7 +10256,7 @@
    "id": 938,
    "title": "Analysis of Quality Characteristics and Flavor Compound Differences Among Jingshan Green Tea, Matcha and Black Tea",
    "authors": [
-    "LU Jian, FU Zhouping, MA Guicen, WANG Dong, HU Kangying, ZHANG Jingjing, CHEN Liyan, ZHANG Yingbin, ZHOU Sujuan, HONG Yiwei, ZHANG Xiangchun, CHEN Hongping, HOU Zhiwei, YU Jizhong",
+    "LU Jian",
     "Zhouping Fu",
     "Guicen Ma",
     "WANG Dong",
@@ -10824,7 +11102,7 @@
     "Ardiawan Bagus Harisa",
     "Indra Gamayanto"
    ],
-   "journal": "Journal of Games Game Art and Gamification",
+   "journal": "Journal of Games, Game Art, and Gamification",
    "year": 2025,
    "doi": "10.21512/jggag.v10i2.13261",
    "pmid": null,
@@ -11126,7 +11404,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://link.springer.com/content/pdf/10.1007/s44445-025-00035-w.pdf",
-   "citedBy": 10,
+   "citedBy": 12,
    "sources": [
     "pubmed",
     "openalex",
@@ -11338,7 +11616,7 @@
     "Rusul Falah Abdulwahab",
     "Muna Saleem Khalaf"
    ],
-   "journal": "Eurasian Chemical Communications",
+   "journal": "Journal of Medicinal and Pharmaceutical Chemistry Research",
    "year": 2025,
    "doi": "10.48309/jmpcr.2025.468590.1340",
    "pmid": null,
@@ -11886,7 +12164,7 @@
    "title": "Development of matcha yogurt technology and its physiological-hygienic assessment",
    "authors": [
     "I. V. Skulska",
-    "O. Y. Tsisaryk",
+    "О. Y. Tsisaryk",
     "V. Y. Holubev"
    ],
    "journal": "Scientific Messenger of LNU of Veterinary Medicine and Biotechnologies",
@@ -12461,7 +12739,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2304-8158/14/1/97/pdf?version=1735799340",
-   "citedBy": 10,
+   "citedBy": 11,
    "sources": [
     "pubmed",
     "openalex",
@@ -13131,7 +13409,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 16,
+   "citedBy": 18,
    "sources": [
     "pubmed",
     "openalex",
@@ -14111,7 +14389,7 @@
    "id": 940,
    "title": "Lightweight Online Sorting Method of Milled Tea Based on Improved YOLOv5s",
    "authors": [
-    "LI Bing, ZHU Yong, XIA Chenglong, LI Feilong, CAI Zhenyang, WU Hao",
+    "LI Bing",
     "ZHU Yong",
     "XIA Chenglong",
     "Feilong Li",
@@ -14922,7 +15200,7 @@
    "title": "Matcha ve Siyah Çayın İki Farklı Tek Renk Rezin Kompozitin Yüzey Özellikleri Üzerine Etkisi",
    "authors": [
     "Nese Ezgi Karaoglan",
-    "Asiye Pınar KARAKAŞ",
+    "ASİYE PINAR KARAKAŞ TUNCEL",
     "Gülsüm GÜNANA",
     "Gülçin Bilgin Göçmen",
     "Pınar Yılmaz Atalı"
@@ -15473,7 +15751,7 @@
    "id": 208,
    "title": "OBTAINING AND CHARACTERIZATION OF PVA/NACAS COMPOSITE FILMS WITH MATCHA TEA ADDITIVE",
    "authors": [
-    "Sema Samatya Yilmaz",
+    "Sema Samatya Yılmaz",
     "Bedriye Ucpinar",
     "Ayşe Nur Zambak",
     "Ayşe Aytaç"
@@ -16502,7 +16780,7 @@
    ],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 8,
+   "citedBy": 9,
    "sources": [
     "pubmed",
     "openalex",
@@ -16646,11 +16924,11 @@
    "title": "STRATEGI INOVASI PRODUK DAN DIGITAL MARKETING UNTUK MENINGKATKAN PENJUALAN PADA PRODUK UMKM BITESCAPE-LLONI",
    "authors": [
     "Aurelia Janet Kwelju",
-    "Viriany"
+    "Viriany Viriany"
    ],
    "journal": "Jurnal Serina Abdimas",
    "year": 2025,
-   "doi": null,
+   "doi": "10.24912/jsa.v3i4.37304",
    "pmid": null,
    "pmcid": null,
    "language": "en",
@@ -16682,7 +16960,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://journal.untar.ac.id/index.php/JSA/article/download/37304/22829",
-   "citedBy": 0,
+   "citedBy": 1,
    "sources": [
     "openalex"
    ],
@@ -17041,7 +17319,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2079-4983/16/12/444/pdf?version=1764338371",
-   "citedBy": 3,
+   "citedBy": 5,
    "sources": [
     "pubmed",
     "openalex",
@@ -17110,10 +17388,8 @@
     "А.М. Саидов",
     "Д.А. Калитка",
     "Dmitriy Kalitka",
-    "Алматы мемлекеттік бизнес колледжі, Алматы қ., Қазақстан",
     "Г.К. Есеева",
-    "Ж.Е. Балгужинова",
-    "Gainiya Eseeva"
+    "Ж.Е. Балгужинова"
    ],
    "journal": "Mechanics and Technologies",
    "year": 2025,
@@ -17242,7 +17518,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://dergipark.org.tr/tr/download/article-file/5101459",
-   "citedBy": 2,
+   "citedBy": 3,
    "sources": [
     "openalex"
    ],
@@ -17759,7 +18035,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1016/j.fochx.2024.101234",
-   "citedBy": 82,
+   "citedBy": 84,
    "sources": [
     "pubmed",
     "openalex",
@@ -18369,7 +18645,7 @@
    "authors": [
     "Ulrich H. Engelhardt"
    ],
-   "journal": "Reference series in phytochemistry",
+   "journal": "Reference Series in Phytochemistry",
    "year": 2024,
    "doi": "10.1007/978-3-031-38663-3_27",
    "pmid": null,
@@ -18539,7 +18815,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1371/journal.pone.0309287",
-   "citedBy": 47,
+   "citedBy": 48,
    "sources": [
     "pubmed",
     "openalex",
@@ -18597,7 +18873,7 @@
    "title": "Effect of Matcha Tea Versus Green Tea on Salivary pH and Flow Rate in High Caries Risk Patients: A Randomized Controlled Trial.",
    "authors": [
     "Hadier Mahmoud Ahmed Gad",
-    "El Baz, Maha Abdelsalam",
+    "Maha El Baz",
     "Manar Abdelmageed Elmokanen"
    ],
    "journal": "Advanced Dental Journal",
@@ -19060,7 +19336,7 @@
     "Ewa Olek",
     "Katarzyna Burda"
    ],
-   "journal": "Journal of Education Health and Sport",
+   "journal": "Journal of Education, Health and Sport",
    "year": 2024,
    "doi": "10.12775/jehs.2024.68.51235",
    "pmid": null,
@@ -20321,7 +20597,7 @@
    "title": "Matcha tea",
    "authors": [
     "Karolina Jakubczyk",
-    "Joanna Kika",
+    "Joanna Kochman",
     "Kinga Szymczykowska",
     "Katarzyna Janda"
    ],
@@ -20556,13 +20832,16 @@
     "periodontal pathogens"
    ],
    "mesh": [],
-   "pubTypes": [],
+   "pubTypes": [
+    "research-article"
+   ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2673-6373/4/3/33/pdf",
    "citedBy": 1,
    "sources": [
     "pubmed",
-    "openalex"
+    "openalex",
+    "europepmc"
    ],
    "kind": "article"
   },
@@ -21296,7 +21575,7 @@
     "Yang Tian",
     "Yiyang Yang"
    ],
-   "journal": "Food Production Processing and Nutrition",
+   "journal": "Food Production, Processing and Nutrition",
    "year": 2024,
    "doi": "10.1186/s43014-023-00198-1",
    "pmid": null,
@@ -21331,7 +21610,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://fppn.biomedcentral.com/counter/pdf/10.1186/s43014-023-00198-1",
-   "citedBy": 19,
+   "citedBy": 20,
    "sources": [
     "openalex"
    ],
@@ -22473,7 +22752,7 @@
     "M. M. Vorobet’s",
     "ОЛЕКСАНДРА ЗАХАРОВСЬКА"
    ],
-   "journal": "Herald of Khmelnytskyi National University Technical sciences",
+   "journal": "Herald of Khmelnytskyi National University. Technical sciences",
    "year": 2024,
    "doi": "10.31891/2307-5732-2024-339-4-9",
    "pmid": null,
@@ -22847,7 +23126,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 54,
+   "citedBy": 55,
    "sources": [
     "pubmed",
     "openalex",
@@ -22949,7 +23228,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 61,
+   "citedBy": 62,
    "sources": [
     "pubmed",
     "openalex",
@@ -23251,7 +23530,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://link.springer.com/content/pdf/10.1007/s11130-023-01121-2.pdf",
-   "citedBy": 69,
+   "citedBy": 71,
    "sources": [
     "pubmed",
     "openalex",
@@ -23554,7 +23833,7 @@
    "authors": [
     "Ulrich H. Engelhardt"
    ],
-   "journal": "Reference series in phytochemistry",
+   "journal": "Reference Series in Phytochemistry",
    "year": 2023,
    "doi": "10.1007/978-3-031-04195-2_27-1",
    "pmid": null,
@@ -25329,7 +25608,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://doi.org/10.3389/fnut.2023.1153983",
-   "citedBy": 19,
+   "citedBy": 20,
    "sources": [
     "pubmed",
     "openalex",
@@ -25432,20 +25711,19 @@
    ],
    "journal": "Thammasat Journal of Japanese Studies",
    "year": 2023,
-   "doi": null,
+   "doi": "10.33876/2311-0546/2023-3/26-41",
    "pmid": null,
    "pmcid": null,
    "language": "th",
-   "design": "Food science / processing",
+   "design": "Agronomy / cultivation",
    "relevance": "subject",
-   "mentions": 16,
+   "mentions": 2,
    "topics": [
     "Market, culture and sustainability",
-    "Aroma, flavor and sensory",
-    "Food products and applications"
+    "Cultivation and shading"
    ],
    "matchaIn": "keywords",
-   "abstract": "In recent years we have seen sweets and drinks made from matcha (抹茶：Matcha) are popular in Japan and are spreading overseas. In this article we will explore how these things happen. When did it start? The Study have shown that the factors that make matcha-based sweets and drinks popular both at Japan and abroad are due to the Japanese sweets food culture, also known as wagashi (和菓子：wagashi) made from matcha has a long history. In 1958, the first matcha soft cream was produced in Japan, followed by a major confectionery manufacturer in Japan that began to use matcha in production and sold in large numbers throughout the country and are exported to foreign countries. And large international companies such as Haagen-Dazs produced matcha-flavored ice cream cups in 1996, and the last one was due to the use of the Cool Japan policy to push the Japanese food industry, including sweets and drinks made from matcha to Japanese soft power. There are cafes that use matcha to create menus both in Japan and abroad. It also generates tourism income from foreigners who like sweets and drinks made from matcha come to Japan to experience the culture in person. To understand the proliferation of matcha-based sweets and drinks from overseas, therefore analyzed the marketing strategies of 3 major brands together, namely Haagen-Dazs matcha ice cream, Uji matcha KitKat and Starbucks matcha latte, found that the three brands, despite having different strategies, But each contributed to the prevalence of matcha-based sweets and drinks.",
+   "abstract": "С целью изучения народных календарно-астрономических знаний жителей Республики Таджикистан летом 2022 г. была проведена этнографическая экспедиция по долине реки Зеравшан. Было опрошено 39 информаторов-таджиков из 23 кишлаков в Горно-Матчинском, Айнинском и Педжикентском районах, территория которых находится в долине р. Зеравшан. Собранный материал показал достаточно высокий уровень традиционных астрономических знаний населения. В Пенджикентском районе, где имеются компактные поселения этнических узбеков, знания существенно хуже и в основном ограничиваются остаточными сведениями, полученными в советской средней школе. На Зеравшане отмечают четыре народных праздника, связанных с сельским хозяйством: Навруз — Новый год, Джуфт Баророн — праздник первой запашки, Сада – окончание зимней чилли (50 дней и 50 ночей до Навруза) и Мехргон — праздник сбора урожая. Наиболее значимым из них является Навруз, а Сада и Мехргон, хотя и получили в последнее время статус общегосударственных, особенным образом не отмечаются. В восприятии населения они являются обычными выходными днями. Неожиданным фактом, который не укладывается в известные календарные схемы, оказалось то, что празднование Навруза существенно отличается от даты весеннего равноденствия, с которой обычно его связывают. Так, в некоторых кишлаках его отмечают с 5 по 10 марта, а в еще в одном – 12 марта. Это на 9–16 дней раньше весеннего равноденствия. В других кишлаках он празднуется в среднем позже равноденствия — с 17 по 30 марта или с 14 по 31 марта. Из звезд местное население лучше всего знает Сириус, который имеет в долине Зеравшана двойное название. От верховьев реки до кишлаков Кудишар и Пастигав звезду называют «Сармо» (морозная звезда), а западнее, начиная с кишлака Падрог, ее называют «Ситораи хунук» (холодная звезда), как и в других селениях Таджикистана, сведения о которых имеются. Кроме того, жителям известен астеризм «Семь братьев», который иногда отождествляют с Плеядами, а иногда с созвездием Большой Медведицы. In order to study the folk calendar and astronomical knowledge of the inhabitants of the Republic of Tajikistan, an ethnographic expedition was carried out along the valley of the Zeravshan River in the summer of 2022. We interviewed thirty-eight Tajik informants from twenty-three villages in the Gornaya-Matcha, Aini and Penjikent regions, where the Zeravshan River passes. The collected material shows a fairly high level of folk astronomical knowledge. In the Penjikent region, where ethnic Uzbeks live compactly, knowledge is significantly lower and is mainly limited to residual information obtained in the Soviet secondary school. Zeravshan settlers celebrate four folk holidays related to agriculture: Nawruz — the New year, Juft Baroron — the holiday of the first plowing, Sada — the end of the winter chilya (50 days and 50 nights before Nawruz) and Mekhrgon — the harvest festival. The most significant of them is Nawruz. Sada and Mehrgon, although they have recently received the status of national holidays, are not celebrated in a special way. For the population, they are ordinary days off. An unexpected fact that does not fit into the known calendar schemes is that Nawruz is not celebrated on the day of the vernal equinox, with which it is usually associated. Rather, in some villages it is celebrated from March 5 to March 10, and in other – on March 12. These dates are 9–16 days before the equinox. In some villages, it is celebrated after the equinox – from 17 to 30 March or from 14 to 31 March. Of all the stars, the local population of Zeravshan River knows Sirius best of all. It has a double name there. From the upper reaches of the river to the villages of Kudishar and Pastigav, the star is called “Sarmo” (frost star), and to the west, starting from the village of Padrog, it is called “Sitorai Hunuk” (cold star), as in other villages of Tajikistan which we know about. In addition, the Seven Brothers asterism is known. Sometimes it is identified with the Pleiades, and sometimes with the constellation Ursa Major.",
    "keywords": [
     "matcha",
     "wagashi",
@@ -25455,13 +25733,16 @@
     "food tourism",
     "marketing strategy",
     "brand marketing",
-    "Starbucks"
+    "Starbucks",
+    "traditional astronomy",
+    "folk calendar",
+    "Navruz"
    ],
    "mesh": [],
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://so02.tci-thaijo.org/index.php/japanese/article/download/259476/176685",
-   "citedBy": 0,
+   "citedBy": 4,
    "sources": [
     "openalex"
    ],
@@ -25645,7 +25926,7 @@
     "Heru Irianto",
     "Setyowati Setyowati"
    ],
-   "journal": "Journal of Cooperative Small and Medium Enterprise Development",
+   "journal": "Journal of Cooperative, Small and Medium Enterprise Development",
    "year": 2022,
    "doi": "10.20961/cosmed.v1i1.61958",
    "pmid": null,
@@ -25732,7 +26013,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2304-8158/11/19/2964/pdf?version=1664206560",
-   "citedBy": 29,
+   "citedBy": 30,
    "sources": [
     "pubmed",
     "openalex",
@@ -25746,7 +26027,7 @@
    "authors": [
     "Liliia KRYZHAK"
    ],
-   "journal": "Herald of Khmelnytskyi National University Technical sciences",
+   "journal": "Herald of Khmelnytskyi National University. Technical sciences",
    "year": 2022,
    "doi": "10.31891/2307-5732-2022-307-2-182-187",
    "pmid": null,
@@ -25823,7 +26104,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "http://www.repositorio.usac.edu.gt/20194/1/Andrea%20Alejandra%20Azurdia%20Ju%C3%A1rez.pdf",
-   "citedBy": 0,
+   "citedBy": 1,
    "sources": [
     "openalex"
    ],
@@ -25977,8 +26258,8 @@
    ],
    "mesh": [],
    "pubTypes": [],
-   "isOa": false,
-   "oaUrl": null,
+   "isOa": true,
+   "oaUrl": "https://dergipark.org.tr/tr/pub/currresdentsci/issue/80500/1378365",
    "citedBy": 1,
    "sources": [
     "openalex"
@@ -26639,7 +26920,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/1420-3049/27/8/2493/pdf?version=1649832924",
-   "citedBy": 34,
+   "citedBy": 35,
    "sources": [
     "pubmed",
     "openalex",
@@ -27057,7 +27338,7 @@
    "title": "Matcha Yeşil Çayı (Camellia sinensis) ve Sağlık Üzerine Etkileri",
    "authors": [
     "Seda Kaya",
-    "Funda Pınar Çakıroğlu"
+    "Funda Pınar Çakiroğlu"
    ],
    "journal": "Ankara University - AVESIS",
    "year": 2022,
@@ -27249,7 +27530,7 @@
    "authors": [
     "Rita Eka Setianingsih",
     "Liaw Bunfa",
-    "Abdulah Rakhman",
+    "Abdullah Rakhman",
     "Ari Hadi Prasetyo"
    ],
    "journal": "Jurnal Ilmiah Hospitality",
@@ -27467,7 +27748,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://ejurnal.stmik-budidarma.ac.id/index.php/JSON/article/download/4241/2790",
-   "citedBy": 18,
+   "citedBy": 19,
    "sources": [
     "openalex"
    ],
@@ -27515,7 +27796,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 28,
+   "citedBy": 29,
    "sources": [
     "openalex"
    ],
@@ -28906,8 +29187,8 @@
    ],
    "mesh": [],
    "pubTypes": [],
-   "isOa": false,
-   "oaUrl": null,
+   "isOa": true,
+   "oaUrl": "https://ppm.edu.pl/info/article/PUMb244c534855041989e3c6704e98e5718/",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -29167,7 +29448,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 125,
+   "citedBy": 126,
    "sources": [
     "pubmed",
     "openalex",
@@ -30098,7 +30379,7 @@
     "Hong‐Zhou Tan",
     "Yajie Wang"
    ],
-   "journal": "Journal of Physics Conference Series",
+   "journal": "Journal of Physics: Conference Series",
    "year": 2021,
    "doi": "10.1088/1742-6596/1848/1/012014",
    "pmid": null,
@@ -30569,7 +30850,7 @@
     "Niraj Kumar Jha",
     "Sachin Kumar Singh",
     "Dinesh Kumar Chellappan",
-    "Philip M. Hansbro",
+    "Philip Michael Hansbro",
     "Kamal Dua",
     "Yuki Kurauchi"
    ],
@@ -30768,6 +31049,40 @@
    "kind": "article"
   },
   {
+   "id": 1057,
+   "title": "抹茶產業之服務行銷策略研究-以平安京茶事與Matcha One為例",
+   "authors": [
+    "蘇崇文"
+   ],
+   "journal": "",
+   "year": 2021,
+   "doi": "10.6342/ntu202100472",
+   "pmid": null,
+   "pmcid": null,
+   "language": "zh",
+   "design": "Not classified (no abstract)",
+   "relevance": "subject",
+   "mentions": 1,
+   "topics": [
+    "Market, culture and sustainability"
+   ],
+   "matchaIn": "title",
+   "abstract": "",
+   "keywords": [
+    "service marketing strategy",
+    "tea retail"
+   ],
+   "mesh": [],
+   "pubTypes": [],
+   "isOa": false,
+   "oaUrl": null,
+   "citedBy": 0,
+   "sources": [
+    "openalex"
+   ],
+   "kind": "thesis"
+  },
+  {
    "id": 483,
    "title": "[Corrigendum] Effects of green tea, matcha tea and their components epigallocatechin gallate and quercetin on MCF‑7 and MDA‑MB‑231 breast carcinoma cells.",
    "authors": [
@@ -30951,7 +31266,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/2304-8158/9/4/483/pdf?version=1586681729",
-   "citedBy": 199,
+   "citedBy": 201,
    "sources": [
     "pubmed",
     "openalex",
@@ -31958,7 +32273,7 @@
    ],
    "isOa": true,
    "oaUrl": "https://www.mdpi.com/1420-3049/26/1/85/pdf?version=1609062695",
-   "citedBy": 448,
+   "citedBy": 451,
    "sources": [
     "pubmed",
     "openalex",
@@ -32138,7 +32453,7 @@
    "id": 1002,
    "title": "Matcha Çayı Hakkında Güncel Yaklaşımlar",
    "authors": [
-    "NEDİME GÜNDÜZ",
+    "Nedime Gündüz",
     "Melis AKHALİL"
    ],
    "journal": "Istanbul Medipol University - AVESIS",
@@ -32471,7 +32786,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 36,
+   "citedBy": 37,
    "sources": [
     "pubmed",
     "openalex",
@@ -33180,7 +33495,7 @@
    "title": "Avaliação da ingestão de chá-verde e matcha no perfil antropométrico e parâmetros bioquímicos",
    "authors": [
     "Ligia Prestes Fernandes",
-    "Humberto M. Spindola",
+    "Humberto Moreira Spindola",
     "Flavia Noeli de Souza Infante",
     "Juliana Bürger Rodrigues"
    ],
@@ -33218,7 +33533,7 @@
    "mesh": [],
    "pubTypes": [],
    "isOa": true,
-   "oaUrl": "http://www.rbone.com.br/index.php/rbone/article/view/1062",
+   "oaUrl": "https://www.rbone.com.br/index.php/rbone/article/download/1062/878",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -33732,7 +34047,7 @@
    ],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 118,
+   "citedBy": 119,
    "sources": [
     "pubmed",
     "openalex",
@@ -34799,7 +35114,7 @@
    "mesh": [],
    "pubTypes": [],
    "isOa": true,
-   "oaUrl": "https://hiroshima.repo.nii.ac.jp/records/2025731",
+   "oaUrl": "https://hiroshima.repo.nii.ac.jp/record/2025731/files/HNBK_11_141.pdf",
    "citedBy": 0,
    "sources": [
     "openalex"
@@ -34810,7 +35125,7 @@
    "id": 558,
    "title": "An Experiment Comparing the Effect of Tea (Camellia sinensis) Types as an Arab-habit on Individual and Pathogenic-bacteria, at High-altitude Area, Taif, KSA, \"VISION 2030\"",
    "authors": [],
-   "journal": "Journal of Chemical Biological and Physical Sciences",
+   "journal": "Journal of Chemical, Biological and Physical Sciences",
    "year": 2018,
    "doi": "10.24214/jcbps.b.8.3.57281",
    "pmid": null,
@@ -35712,7 +36027,7 @@
     "Randomized Controlled Trial"
    ],
    "isOa": true,
-   "oaUrl": "https://avesis.hacettepe.edu.tr/publication/details/9de766d6-1e9f-49ff-8c1b-940e4f22d5a7/oai/document.pdf",
+   "oaUrl": "http://hdl.handle.net/11655/20757",
    "citedBy": 45,
    "sources": [
     "pubmed",
@@ -35813,7 +36128,7 @@
     "Zhengwu Jiang",
     "Yanwei Wang"
    ],
-   "journal": "Journal of Wuhan University of Technology-Mater Sci Ed",
+   "journal": "Journal of Wuhan University of Technology-Mater. Sci. Ed.",
    "year": 2018,
    "doi": "10.1007/s11595-018-1990-x",
    "pmid": null,
@@ -36337,7 +36652,7 @@
     "Klaudia Koprowska",
     "Justyna Kałduńska",
     "Maria Pasławska",
-    "Karolina P. Jakubczyk"
+    "Karolina Jakubczyk"
    ],
    "journal": "Polish Platform of Medical Research",
    "year": 2018,
@@ -36667,21 +36982,25 @@
     "Authenticity and analytical methods"
    ],
    "matchaIn": "title",
-   "abstract": "",
+   "abstract": "This study aimed to evaluate certain physicochemical quality characteristics, organic acid and mineral compositions of ice creams produced with different green tea powder (GTP) concentrations. The increment of GTP caused an increase in the fat, titratable acidity, viscosity, overrun and b * values, while decreasing the total solid, protein, pH, first dripping time, complete melting time, L * and a * values. The citric, lactic, acetic and propionic acid amounts of samples showed an increase with the increment of GTP, while orotic and butyric acids decreased. Conversely, malic acid was not detected in any of the samples. The Ca, Cu, Mg, K, Zn and Na concentrations of samples increased with the increment of GTP, while Al and Fe were not found in any of the samples. On the sensory evaluation, the highest overall acceptability scores were given to control by the panellists and followed by GTP (%1) and GTP (%2) , respectively.",
    "keywords": [
-    "matcha",
     "green tea powder",
+    "matcha",
     "ice cream",
-    "sensory properties",
-    "physicochemical properties",
     "organic acids",
     "mineral content",
-    "functional foods"
+    "physicochemical properties",
+    "sensory evaluation",
+    "overrun",
+    "titratable acidity",
+    "color",
+    "citric acid",
+    "lactic acid"
    ],
    "mesh": [],
    "pubTypes": [],
-   "isOa": false,
-   "oaUrl": null,
+   "isOa": true,
+   "oaUrl": "https://dergipark.org.tr/en/download/article-file/272298",
    "citedBy": 35,
    "sources": [
     "openalex"
@@ -37530,7 +37849,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://doi.org/10.1167/17.3.1",
-   "citedBy": 102,
+   "citedBy": 103,
    "sources": [
     "pubmed",
     "openalex",
@@ -37685,7 +38004,7 @@
    "pubTypes": [],
    "isOa": true,
    "oaUrl": "https://journals.sagepub.com/doi/pdf/10.1177/1934578X1601100835",
-   "citedBy": 10,
+   "citedBy": 11,
    "sources": [
     "pubmed",
     "openalex",
@@ -38260,7 +38579,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 48,
+   "citedBy": 49,
    "sources": [
     "pubmed",
     "openalex",
@@ -39112,7 +39431,7 @@
     "Chang Il Ju",
     "Shuangling Li"
    ],
-   "journal": "Food Science",
+   "journal": "食品科学",
    "year": 2014,
    "doi": "10.7506/spkx1002-6630-201402031",
    "pmid": null,
@@ -39684,7 +40003,7 @@
     "Cüneyt Dinçer",
     "Ayhan Topuz",
     "İsmail Tontul",
-    "HİLAL ŞAHİN",
+    "Hilal Şahin",
     "Mehmet Torun",
     "Feramuz Özdemir"
    ],
@@ -40088,7 +40407,7 @@
     "Authenticity and analytical methods"
    ],
    "matchaIn": "keywords",
-   "abstract": "Zeleni čaj, dobiven iz lišća biljke Camellia sinensis, jedno je od najpopularnijih pića na svijetu. Razlozi popularnosti su organoleptička svojstva i mogući pozitivni utjecaji na ljudsko zdravlje. Pozitivni učinci vezuju se uz njegov kemijski sastav, posebice visok udjel polifenola koji posjeduju jako antioksidativno djelovanje. Cilj ovog istraživanja bilo je ispitivanje sastava polifenola i metilksantina u 13 zelenih čajeva te određivanje njihove antioksidativne aktivnosti. Četiri zelena čaja (Matcha, Gyokuro, Twinings of London i Longjing), odabrana kao reprezentativni uzorci, razlikovala su se načinom primjene (rinfuza, filter-vrećice) i načinom proizvodnje. Promjene udjela ukupnih fenola i flavonoida ovisno o različitim uvjetima pripreme čajeva (temperatura, duljina trajanja ekstrakcije, višestruko ponovljanje ekstrakcije istog uzorka), kao i tijekom jednodnevnog stajanja pripremljenih čajeva na sobnoj temperaturi, praćene su spektrofotometrijskim metodama. Udjeli pojedinačnih fenolnih sastojaka i metilksantina određeni su primjenom metoda tekućinske kromatografije visoke djelotvornosti (HPLC-PDA). Antioksidativna svojstva čajeva određena su primjenom triju metoda: reakcijom s 1, 1-difenil-2-pikrilhidrazil radikalom (DPPH), reakcijom s 2, 2'-azino-bis(3-etilbenzotiazolin-6-sulfonskom kiselinom) (ABTS- radikal) te reakcijom s Fe3+-2, 4, 6-tripiridil-S-tirazin kompleksom (FRAP). Kod većine čajeva udjel ispitivanih sastojaka povećao se povišenjem temperature, duljim trajanjem ekstrakcije te duljim stajanjem pripremljenih uzoraka na sobnoj temperaturi. Višestrukim ponavljanjem ekstrakcija istog uzorka udjeli istih su se smanjili. Pokazalo se da su najznačajniji fenolni sastojci zelenog čaja katehini posebice (-)-epigalokatehin-galat (EGCG). Od metilksantina najzastupljeniji je kafein. Svi čajevi posjeduju visoku antioksidativnu aktivnost.",
+   "abstract": "Zeleni čaj, dobiven iz lišća biljke Camellia sinensis, jedno je od najpopularnijih pića na svijetu. Razlozi popularnosti su organoleptička svojstva i mogući pozitivni utjecaji na ljudsko zdravlje. Pozitivni učinci vezuju se uz njegov kemijski sastav, posebice visok udjel polifenola koji posjeduju jako antioksidativno djelovanje. Cilj ovog istraživanja bilo je ispitivanje sastava polifenola i metilksantina u 13 zelenih čajeva te određivanje njihove antioksidativne aktivnosti. Četiri zelena čaja (Matcha, Gyokuro, Twinings of London i Longjing), odabrana kao reprezentativni uzorci, razlikovala su se načinom primjene (rinfuza, filter-vrećice) i načinom proizvodnje. Promjene udjela ukupnih fenola i flavonoida ovisno o različitim uvjetima pripreme čajeva (temperatura, duljina trajanja ekstrakcije, višestruko ponovljanje ekstrakcije istog uzorka), kao i tijekom jednodnevnog stajanja pripremljenih čajeva na sobnoj temperaturi, praćene su spektrofotometrijskim metodama. Udjeli pojedinačnih fenolnih sastojaka i metilksantina određeni su primjenom metoda tekućinske kromatografije visoke djelotvornosti (HPLC-PDA). Antioksidativna svojstva čajeva određena su primjenom triju metoda: reakcijom s 1,1-difenil-2-pikrilhidrazil radikalom (DPPH), reakcijom s 2,2'-azino-bis(3-etilbenzotiazolin-6-sulfonskom kiselinom) (ABTS- radikal) te reakcijom s Fe3+-2,4,6-tripiridil-S-tirazin kompleksom (FRAP). Kod većine čajeva udjel ispitivanih sastojaka povećao se povišenjem temperature, duljim trajanjem ekstrakcije te duljim stajanjem pripremljenih uzoraka na sobnoj temperaturi. Višestrukim ponavljanjem ekstrakcija istog uzorka udjeli istih su se smanjili. Pokazalo se da su najznačajniji fenolni sastojci zelenog čaja katehini posebice (-)-epigalokatehin-galat (EGCG). Od metilksantina najzastupljeniji je kafein. Svi čajevi posjeduju visoku antioksidativnu aktivnost.",
    "keywords": [
     "green tea",
     "Camellia sinensis",
@@ -40198,7 +40517,7 @@
    "pubTypes": [],
    "isOa": false,
    "oaUrl": null,
-   "citedBy": 106,
+   "citedBy": 107,
    "sources": [
     "pubmed",
     "openalex",
