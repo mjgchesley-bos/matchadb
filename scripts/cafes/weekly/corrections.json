@@ -10512,6 +10512,13 @@
     "lng": 135.9005
    },
    "why": "Japan address register check 2026-12-28: our address and postcode agree with each other, but the pin sat km away; moved to the national address search location for the street address."
+  },
+  "84705b7fad": {
+   "set": {
+    "lat": 34.58789,
+    "lng": 135.4829
+   },
+   "why": "Japan address register check 2026-12-28: postcode and phone area code both say Sakai (Ayanocho-higashi 1-1); the pin sat 17 km away in Osaka city; moved to the national address search location."
   }
  }
 }
