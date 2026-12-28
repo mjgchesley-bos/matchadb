@@ -131164,5 +131164,143 @@
         "url": "http://wcmw.bar"
       }
     ]
+  },
+  "42dba1104a": {
+    "about": "Matcha Angels is a Japanese-British family-owned matcha bar in Churchill Square, Brighton. Its own website says every drink is made with organic matcha from Japanese tea farms, whisked fresh, and that an online store is coming soon.",
+    "menu": [
+      {
+        "name": "Iced Matcha Latte",
+        "price": "£4.99",
+        "note": "Gently sweetened cold foam over ice with freshly whisked matcha."
+      },
+      {
+        "name": "Vanilla Iced Matcha Latte",
+        "price": "£5.49",
+        "note": "Golden vanilla with iced cold foam milk, topped with matcha and salted caramel sauce."
+      },
+      {
+        "name": "Green Velvet Matcha",
+        "price": "£3.99 / £4.99",
+        "note": "Hot milk foam with freshly whisked premium-grade matcha; small and large."
+      },
+      {
+        "name": "Golden Banana Iced Matcha Latte",
+        "price": "£5.49",
+        "note": "Banana fruit and syrup under iced cold foam milk with matcha and salted caramel sauce."
+      },
+      {
+        "name": "Strawberry Iced Matcha Latte",
+        "price": "£5.49",
+        "note": "Natural strawberry puree with iced cold foam milk, topped with matcha and strawberry sauce."
+      },
+      {
+        "name": "Sakura Cherry Blossom Iced Matcha Latte",
+        "price": "£5.49",
+        "note": "Natural cherry puree with iced cold foam milk and cherry blossom sauce, topped with matcha."
+      },
+      {
+        "name": "Extra shot of matcha",
+        "price": "£1"
+      },
+      {
+        "name": "Matcha cream",
+        "price": "75p"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://matchaangels.uk/"
+      },
+      {
+        "label": "Drinks menu",
+        "url": "https://matchaangels.uk/pages/drinks-menu"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Drinks menu on the café's own website, read 28 Dec 2026",
+        "url": "https://matchaangels.uk/pages/drinks-menu"
+      },
+      {
+        "label": "About page on the café's own website, read 28 Dec 2026",
+        "url": "https://matchaangels.uk/pages/about-us"
+      }
+    ]
+  },
+  "a7fe85c585": {
+    "about": "Mudhouse Cafe is a coffee trailer at 102 W 3rd St in downtown Austin serving coffee, matcha, bao and handmade beef dumplings. Its own website lists two matcha drinks and says current prices are shown when you order online.",
+    "menu": [
+      {
+        "name": "Ube Matcha",
+        "note": "Smooth matcha topped with sweet purple ube cream."
+      },
+      {
+        "name": "Vanilla Bean Matcha",
+        "note": "Smooth matcha topped with vanilla cream."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://mudhousecafe.com/"
+      },
+      {
+        "label": "Signature drinks",
+        "url": "https://mudhousecafe.com/signature-drinks/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Signature drinks page on the café's own website, read 28 Dec 2026",
+        "url": "https://mudhousecafe.com/signature-drinks/"
+      },
+      {
+        "label": "Ube matcha page on the café's own website, read 28 Dec 2026",
+        "url": "https://mudhousecafe.com/ube-matcha/"
+      }
+    ]
+  },
+  "bbab44efa2": {
+    "about": "Headspa Matcha Bar is the matcha bar of Headspa by Lasercouture, a Japanese head-spa studio in Ottensen, Hamburg (Friedensallee 251). Its own website says it serves premium matcha pure, creamy or over ice, and rents out a matcha event cart for weddings and company events.",
+    "menu": [],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.headspa-hamburg.de/matcha-bar/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Matcha bar page on the studio's own website, read 28 Dec 2026",
+        "url": "https://www.headspa-hamburg.de/matcha-bar/"
+      }
+    ]
+  },
+  "5ad71bf4b1": {
+    "about": "The Crumble Lab is the café of The Crumble Bar at Lagerstraße 19 in Hamburg's Schanzenviertel: warm crumbles, homemade cakes, desserts, coffee and matcha, plus pop-ups and workshops. Its own website names matcha creations such as the Coco Matcha Cloud, a matcha latte with banana pudding and a matcha latte crème brûlée.",
+    "menu": [
+      {
+        "name": "Coco Matcha Cloud"
+      },
+      {
+        "name": "Matcha Latte Bananapudding"
+      },
+      {
+        "name": "Matcha Latte Crème Brûlée"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://thecrumblebar.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "The café's own website, read 28 Dec 2026",
+        "url": "https://thecrumblebar.com/"
+      }
+    ]
   }
 }
