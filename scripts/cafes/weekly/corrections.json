@@ -10413,6 +10413,42 @@
     "address": "早稲田鶴巻町111"
    },
    "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "585a561745": {
+   "set": {
+    "zip": "600-8003"
+   },
+   "why": "Japan postcode check 2026-12-28: the cafe's own page gives this postcode for the same street address we list."
+  },
+  "fsq6aaf3c5": {
+   "set": {
+    "zip": "603-8214"
+   },
+   "why": "Japan postcode check 2026-12-28: the cafe's own page gives this postcode for the same street address we list."
+  },
+  "b284eb7bab": {
+   "set": {
+    "zip": "377-1404"
+   },
+   "why": "Japan postcode check 2026-12-28: the cafe's own page gives this postcode for the same street address we list."
+  },
+  "fadda366d3": {
+   "set": {
+    "zip": "520-0822"
+   },
+   "why": "Japan postcode check 2026-12-28: the cafe's own page gives this postcode for the same street address we list."
+  },
+  "f899ab1b75": {
+   "set": {
+    "zip": "381-0401"
+   },
+   "why": "Japan postcode check 2026-12-28: the cafe's own page gives this postcode for the same street address we list."
+  },
+  "239950c1f7": {
+   "set": {
+    "zip": "930-0059"
+   },
+   "why": "Japan postcode check 2026-12-28: the cafe's own page gives this postcode for the same street address we list."
   }
  }
 }
