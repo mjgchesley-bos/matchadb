@@ -10449,6 +10449,69 @@
     "zip": "930-0059"
    },
    "why": "Japan postcode check 2026-12-28: the cafe's own page gives this postcode for the same street address we list."
+  },
+  "11a906d0ac": {
+   "set": {
+    "lat": 36.14471,
+    "lng": 140.5256
+   },
+   "why": "Japan address register check 2026-12-28: our address and postcode agree with each other, but the pin sat km away; moved to the national address search location for the street address."
+  },
+  "b0961a393f": {
+   "set": {
+    "lat": 35.93368,
+    "lng": 139.36711
+   },
+   "why": "Japan address register check 2026-12-28: our address and postcode agree with each other, but the pin sat km away; moved to the national address search location for the street address."
+  },
+  "fsq4e759be": {
+   "set": {
+    "lat": 33.82653,
+    "lng": 130.86038
+   },
+   "why": "Japan address register check 2026-12-28: our address and postcode agree with each other, but the pin sat km away; moved to the national address search location for the street address."
+  },
+  "29c45bdf63": {
+   "set": {
+    "lat": 35.02307,
+    "lng": 135.75162
+   },
+   "why": "Japan address register check 2026-12-28: our address and postcode agree with each other, but the pin sat km away; moved to the national address search location for the street address."
+  },
+  "d0e79913a7": {
+   "set": {
+    "lat": 33.57535,
+    "lng": 133.54147
+   },
+   "why": "Japan address register check 2026-12-28: our address and postcode agree with each other, but the pin sat km away; moved to the national address search location for the street address."
+  },
+  "f5efde067a": {
+   "set": {
+    "lat": 35.05997,
+    "lng": 135.99435
+   },
+   "why": "Japan address register check 2026-12-28: our address and postcode agree with each other, but the pin sat km away; moved to the national address search location for the street address."
+  },
+  "7bbdfc8ecd": {
+   "set": {
+    "lat": 39.31686,
+    "lng": 140.56525
+   },
+   "why": "Japan address register check 2026-12-28: our address and postcode agree with each other, but the pin sat km away; moved to the national address search location for the street address."
+  },
+  "25301bcfc0": {
+   "set": {
+    "lat": 35.18082,
+    "lng": 132.535
+   },
+   "why": "Japan address register check 2026-12-28: our address and postcode agree with each other, but the pin sat km away; moved to the national address search location for the street address."
+  },
+  "096fae6b42": {
+   "set": {
+    "lat": 35.10786,
+    "lng": 135.9005
+   },
+   "why": "Japan address register check 2026-12-28: our address and postcode agree with each other, but the pin sat km away; moved to the national address search location for the street address."
   }
  }
 }
