@@ -3,7 +3,7 @@
  "corrections": {
   "d22beaa75f": {
    "set": {
-    "address":"夏見302-3"
+    "address": "夏見302-3"
    },
    "why": "Reported 2026-12-25 by email (address was 夏見251); confirmed independently on the cafe's own page minatoya-coffee.net/shop/nabari/ (structured data and page text both say 三重県名張市夏見302-3, Lead Town Nabari). Pin left as is: it is about 30 m from the page's own coordinates.",
    "at": "2026-12-25"
@@ -10209,6 +10209,210 @@
    },
    "why": "Owner emailed 2026-12-22 (suite D); confirmed on the café's own site hibyecoffeeco.com (30770 Russell Ranch Rd, Suite D, Westlake Village, CA 91362). Phone and website already matched; hours are not stored.",
    "at": "2026-12-22"
+  },
+  "2c51ec0439": {
+   "set": {
+    "address": "三良坂町三良坂808"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "293832d837": {
+   "set": {
+    "address": "Hirukawa, 字矢柱3444-7"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "fsq28adbf6": {
+   "set": {
+    "address": "御幸町2丁目46"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "fsq4daa77b": {
+   "set": {
+    "address": "前渡東町7-117"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "fsq4eafc00": {
+   "set": {
+    "address": "葛の葉町3-3-11"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "158d112f66": {
+   "set": {
+    "address": "大字上島字長池2232"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "3bba8a3920": {
+   "set": {
+    "address": "難波4-3-3"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "fsq4dca927": {
+   "set": {
+    "address": "小川西町4-12-15"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "dc4014b5d8": {
+   "set": {
+    "address": "小川町2-1846"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "ba33fc347c": {
+   "set": {
+    "address": "西中町1-16"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "0384964625": {
+   "set": {
+    "address": "佐古木4丁目563-5"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "c6c5430947": {
+   "set": {
+    "address": "中央区水島町11-10"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "c473a7932a": {
+   "set": {
+    "address": "相楽台3丁目1-1"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "fsq69dc01e": {
+   "set": {
+    "address": "松葉町2丁目3-1"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "123d08fdca": {
+   "set": {
+    "address": "幡野町105"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "e60b32110e": {
+   "set": {
+    "address": "目黒3-11-7"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "adc95c4a30": {
+   "set": {
+    "address": "東灘区御影中町1-8-1"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "b9b4a29d70": {
+   "set": {
+    "address": "博多区住吉2丁目12-3"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "88562bed8f": {
+   "set": {
+    "address": "南矢名2丁目6-31"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "728e5bad6e": {
+   "set": {
+    "address": "字浜47-11"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "38654a8032": {
+   "set": {
+    "address": "佐藤3丁目11-3"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "1187923072": {
+   "set": {
+    "address": "愛知県豊橋市佐藤3丁目11-3"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "d201163bd7": {
+   "set": {
+    "address": "滋賀県近江八幡市大杉町32"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "89fc7ed2bf": {
+   "set": {
+    "address": "石川県金沢市元町2丁目4-8"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "d31710e54f": {
+   "set": {
+    "address": "小町1-2-12"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "bd2fc040d7": {
+   "set": {
+    "address": "静岡県静岡市駿河区曲金3丁目4-6"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "7a87e4468b": {
+   "set": {
+    "address": "鼎一色136-3"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "fsq590bea1": {
+   "set": {
+    "address": "本町5-7"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "b0de248527": {
+   "set": {
+    "address": "小倉北区鍛冶町1丁目4-17"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "afd2ba5670": {
+   "set": {
+    "address": "針崎西2丁目7-3"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "fsq89b1f4b": {
+   "set": {
+    "address": "萩原町萩原1744"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "8f26beac26": {
+   "set": {
+    "address": "梅坪町280-1"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "fsq5f1a637": {
+   "set": {
+    "address": "中区大須2-17-25"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
+  },
+  "41d340ade3": {
+   "set": {
+    "address": "早稲田鶴巻町111"
+   },
+   "why": "Japan address check 2026-12-27: the cafe's own page gives the street number as in the new address; the only address on its pages in the same town. Pin left as is."
   }
  }
 }
