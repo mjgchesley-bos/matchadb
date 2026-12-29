@@ -131302,5 +131302,122 @@
         "url": "https://thecrumblebar.com/"
       }
     ]
+  },
+  "61b9601188": {
+    "about": "Skoom Coffee is a coffee shop at 197 King St E in Toronto. Its own website lists matcha drinks on its menu, made with ceremonial-grade matcha.",
+    "menu": [
+      {
+        "name": "Iced Cherry Matcha",
+        "price": "CAD$7.50–8.50",
+        "note": "Cherry puree syrup with ceremonial-grade matcha."
+      },
+      {
+        "name": "White Choco Matcha"
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://skoomcoffee.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 28 Dec 2026",
+        "url": "https://skoomcoffee.com/"
+      }
+    ]
+  },
+  "453a6fd1bd": {
+    "about": "Xavier Artisan Bistro is a bistro-style café and market at River Prairie in Altoona, Wisconsin, serving sandwiches, organic coffee and housecrafted gelato. Its own website lists a matcha latte on its menu.",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "price": "$5.00",
+        "note": "Powdered green tea and steamed milk; can be made iced."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.xabistro.com"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 28 Dec 2026",
+        "url": "https://www.xabistro.com"
+      }
+    ]
+  },
+  "b8eed1590c": {
+    "about": "NO.17 is a café and bar at Pósthússtræti 17 in central Reykjavík, part of the Birch venues. Its own website lists two matcha drinks made with Japanese matcha.",
+    "menu": [
+      {
+        "name": "Matcha Latte",
+        "price": "1.080 kr.",
+        "note": "Japanese matcha and milk."
+      },
+      {
+        "name": "Dirty Matcha",
+        "price": "1.280 kr.",
+        "note": "Japanese matcha with espresso."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.birch.is/no17"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 28 Dec 2026",
+        "url": "https://www.birch.is/no17"
+      }
+    ]
+  },
+  "222b69fddf": {
+    "about": "Good Karma Cafe is the café counter inside Dover Natural Marketplace at 7 Chestnut St in Dover, New Hampshire. Its own website lists a smoothie made with matcha.",
+    "menu": [
+      {
+        "name": "Green Matcha Tea",
+        "price": "$9.99",
+        "note": "Smoothie of spinach, banana, flax meal, matcha, almond milk, vanilla and protein."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://www.dovernaturalfood.com"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 28 Dec 2026",
+        "url": "http://www.dovernaturalfood.com"
+      }
+    ]
+  },
+  "a982bdeadf": {
+    "about": "Seesaw Beans and Coffee is a specialty coffee shop at 6302 Beach Blvd in Buena Park, California. Its own website has a matcha section on its menu and says it uses ceremonial-grade matcha from Yame, Japan.",
+    "menu": [
+      {
+        "name": "Matcha",
+        "note": "Ceremonial-grade matcha from Yame, Japan, per its website."
+      }
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "http://seesawbeansandcoffee.com/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Menu on the café's own website, read 28 Dec 2026",
+        "url": "http://seesawbeansandcoffee.com/"
+      }
+    ]
   }
 }

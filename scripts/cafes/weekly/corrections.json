@@ -10519,6 +10519,12 @@
     "lng": 135.4829
    },
    "why": "Japan address register check 2026-12-28: postcode and phone area code both say Sakai (Ayanocho-higashi 1-1); the pin sat 17 km away in Osaka city; moved to the national address search location."
+  },
+  "4835e30045": {
+   "set": {
+    "address": "Kongensgade 70"
+   },
+   "why": "The cafe's own website (read 28 Dec 2026) says the cafe is at Kongensgade 70, 6700 Esbjerg."
   }
  }
 }
