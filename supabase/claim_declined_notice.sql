@@ -10,6 +10,9 @@ declare h record; claims text := current_setting('request.jwt.claims', true); su
 begin
   if new.kind <> 'cafe_owner' or new.status = old.status then return new; end if;
   if new.status = 'declined' then
+    -- one location declined while others are still waiting or already approved: the held requests stay
+    if exists (select 1 from public.account_requests x where x.user_id = new.user_id and x.kind = 'cafe_owner' and x.id <> new.id and x.status = 'pending')
+       or exists (select 1 from public.cafe_owners o where o.user_id = new.user_id) then return new; end if;
     select count(*) into n from public.held_requests where user_id = new.user_id and released_at is null;
     delete from public.held_requests where user_id = new.user_id and released_at is null;
     if n > 0 and who is not null and who <> new.user_id then

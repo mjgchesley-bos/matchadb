@@ -6,6 +6,7 @@ import { supabase } from "@/lib/supabase";
 import { useT } from "@/i18n/client";
 import { pendingClaim } from "@/lib/claim-intent";
 import { readDraft } from "@/lib/request-draft";
+import { LocationPicker, type Loc } from "@/components/LocationPicker";
 
 type Kind = "general" | "cafe_owner" | "wholesaler";
 
@@ -19,6 +20,7 @@ export function AccountTypeWelcome() {
   const [kind, setKind] = useState<Kind>("general");
   const [business, setBusiness] = useState("");
   const [website, setWebsite] = useState("");
+  const [locs, setLocs] = useState<Loc[]>([]);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState<string | null>(null);
   const flag = (id: string) => `matchadb-type-chosen:${id}`;
@@ -64,9 +66,20 @@ export function AccountTypeWelcome() {
     if (kind === "general") return done(uid);
     if (website.trim() && !/^https:\/\/\S+$/.test(website.trim())) return setErr(t("c.ty.https"));
     setBusy(true);
-    const { error } = await supabase().from("account_requests").insert({ kind, business: business.trim(), website: website.trim() || null });
+    const sb = supabase();
+    // a café owner who picked their locations files one claim per location (so each can be approved on its own);
+    // otherwise the one claim by name, as before
+    const rows = kind === "cafe_owner" && locs.length > 0
+      ? locs.map((l) => ({ kind, business: business.trim(), website: website.trim() || null, cafe_id: l.id, note: `Location: ${l.name} (${l.place})`.slice(0, 500) }))
+      : [{ kind, business: business.trim(), website: website.trim() || null }];
+    let failed = 0;
+    for (const row of rows) {
+      const { error } = await sb.from("account_requests").insert(row);
+      if (error && error.code !== "23505") failed += 1;
+    }
+    if (failed === rows.length) { setBusy(false); return setErr(t("c.ty.err")); }
+    if (locs.length > 0) await sb.rpc("auto_approve_my_request").then(undefined, () => {});   // their own address may approve it on the spot
     setBusy(false);
-    if (error) return setErr(t("c.ty.err"));
     done(uid);
   }
 
@@ -93,6 +106,13 @@ export function AccountTypeWelcome() {
         {kind !== "general" && (
           <div className="mt-4 flex flex-col gap-3">
             <label className="block text-sm text-ink-muted">{t("c.ty.business")}<input required minLength={2} maxLength={80} value={business} onChange={(e) => setBusiness(e.target.value)} className={input} /></label>
+            {kind === "cafe_owner" && (
+              <div>
+                <p className="text-sm text-ink-muted">{t("c.loc.signup")}</p>
+                <p className="mb-2 text-xs text-ink-faint">{t("c.loc.signupHint")}</p>
+                <LocationPicker value={locs} onChange={setLocs} />
+              </div>
+            )}
             <label className="block text-sm text-ink-muted">{t("c.ty.site")}<input maxLength={160} value={website} onChange={(e) => setWebsite(e.target.value)} placeholder="https://" className={input} /></label>
             <p className="text-xs text-ink-faint">{t("c.tw.note")}</p>
           </div>

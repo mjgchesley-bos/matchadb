@@ -4,6 +4,7 @@ import Link from "@/i18n/Link";
 import { useCallback, useEffect, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
 import { ClaimProof } from "@/components/ClaimProof";
+import { ClaimMoreToggle } from "@/components/ClaimMoreLocations";
 import { useSb } from "@/lib/demo";
 import { useT } from "@/i18n/client";
 import { CLAIM_KEY, claimId, pendingClaim, skipNamePrompt } from "@/lib/claim-intent";
@@ -101,6 +102,7 @@ export function ClaimButton({ kind, id, name, className = "self-center px-4 py-2
           <div role="dialog" aria-modal="true" aria-labelledby="claim-thanks" className="max-h-[92dvh] w-full max-w-sm overflow-y-auto rounded-md border-2 border-matcha bg-paper-raised p-6 text-center shadow-lg">
             <p id="claim-thanks" className="font-display text-xl font-semibold leading-snug text-ink">{t(popup === "approved" ? "c.cl.approved" : cafe ? "c.cl.thanks" : "c.cl.thanksW")}</p>
             {popup === "sent" && <ClaimProof kind={cafe ? "cafe_owner" : "wholesaler"} />}
+            {cafe && <ClaimMoreToggle className="mt-4" />}
             <div className="mt-5 flex flex-col items-center gap-3">
               {popup === "approved" ? (
                 <>

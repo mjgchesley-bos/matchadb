@@ -6,6 +6,7 @@ import { BusinessAccountFooter } from "@/components/BusinessAccountFooter";
 import { CafePageEditor } from "@/components/CafePageEditor";
 import { SupplierPageEditor } from "@/components/SupplierPageEditor";
 import { SupplierPayments } from "@/components/SupplierPayments";
+import { ClaimMoreToggle } from "@/components/ClaimMoreLocations";
 import { useAccountType } from "@/lib/use-account-type";
 
 // The business account's home: the editor for their public page. A café owner edits their café page; a wholesaler edits their wholesale page.
@@ -24,6 +25,7 @@ export function BusinessHome() {
           ? "Make your wholesale page your own: a logo and cover photo, your story, ordering terms, contact details, photos, catalogs and the products you sell. It's live the moment you save."
           : "Make your page your own: a cover photo, your story, hours, menu, photos, every social link and the products you sell. It's live the moment you save."}
       </p>
+      {type === "cafe_owner" && <ClaimMoreToggle className="mt-5" />}
       <div className="mt-8">{wholesale ? <SupplierPageEditor /> : <CafePageEditor />}</div>
       {wholesale && <SupplierPayments />}
       <BusinessAccountFooter />
