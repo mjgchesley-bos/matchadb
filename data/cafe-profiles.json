@@ -131419,5 +131419,97 @@
         "url": "http://seesawbeansandcoffee.com/"
       }
     ]
+  },
+  "dfba6a57f4": {
+    "about": "Lower Coast Coffee Co. has two uptown New Orleans cafés; this is its Freret Street café, around the corner from Tulane and Loyola. Its own website says it serves coffee, espresso drinks, matcha creations, sandwiches, pastries and gelato, with open mic and storytelling evenings and a zero-proof cocktail menu.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "note": "Classic, hot or iced."
+      },
+      {
+        "name": "Seasonal matcha creations",
+        "note": "Rotating drinks such as a salted pistachio matcha latte or a gingerbread matcha latte; the café's matcha page also shows past seasonal drinks, so check its current menu."
+      }
+    ],
+    "matcha": "Lower Coast says its matcha is ceremonial grade, first-harvest matcha from Uji, Japan, bought through a partner in California, stored with care and whisked by hand to order.",
+    "hours": [
+      "Daily: 7am to 7pm"
+    ],
+    "hoursFrom": "website",
+    "facts": [
+      [
+        "Where",
+        "5039 Freret Street, New Orleans, LA 70115"
+      ],
+      [
+        "Other café",
+        "3318 Magazine Street, New Orleans"
+      ],
+      [
+        "Events",
+        "Open mic, poetry and storytelling evenings, per the café's website"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Freret Street café",
+        "url": "https://www.lowercoastcoffee.com/freret-street"
+      },
+      {
+        "label": "Matcha at Lower Coast",
+        "url": "https://www.lowercoastcoffee.com/matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Freret Street page on the café's own website, read 28 Dec 2026",
+        "url": "https://www.lowercoastcoffee.com/freret-street"
+      },
+      {
+        "label": "Matcha page on the café's own website, read 28 Dec 2026",
+        "url": "https://www.lowercoastcoffee.com/matcha"
+      }
+    ]
+  },
+  "88d7ffcbd3": {
+    "about": "Lower Coast Coffee Co. is a New Orleans coffee company with two uptown cafés; this one is on Magazine Street. Its own website says it serves a signature coffee and chicory cold brew and matcha lattes, and was voted top 3 for matcha in Gambit's Best of New Orleans 2026 readers' choice.",
+    "menu": [
+      {
+        "name": "Matcha latte",
+        "note": "Classic, hot or iced."
+      },
+      {
+        "name": "Seasonal matcha creations",
+        "note": "Rotating drinks such as a salted pistachio matcha latte or a gingerbread matcha latte; the café's matcha page also shows past seasonal drinks, so check its current menu."
+      }
+    ],
+    "matcha": "Lower Coast says its matcha is ceremonial grade, first-harvest matcha from Uji, Japan, bought through a partner in California, stored with care and whisked by hand to order.",
+    "facts": [
+      [
+        "Where",
+        "3318 Magazine Street, New Orleans"
+      ],
+      [
+        "Other café",
+        "5039 Freret Street, New Orleans"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Website",
+        "url": "https://www.lowercoastcoffee.com/"
+      },
+      {
+        "label": "Matcha at Lower Coast",
+        "url": "https://www.lowercoastcoffee.com/matcha"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Matcha page on the café's own website, read 28 Dec 2026",
+        "url": "https://www.lowercoastcoffee.com/matcha"
+      }
+    ]
   }
 }

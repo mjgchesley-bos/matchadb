@@ -13,7 +13,7 @@ import { money } from "@/lib/pay-money";
 type Order = { id: string; number: number; side: "cafe" | "supplier"; other: string; other_handle: string; total_cents: number; currency?: string; status: string; reorder_asked_at: string | null };
 type Convo = { handle?: string; name: string; last: string; unread: number };
 type Check = { label: string; done: boolean };
-type Sent = { id: number; slug: string; kind: string; created_at: string };
+type Sent = { id: number; slug: string; kind: string; created_at: string; via?: string; delivered_at?: string | null };
 type Data = { checks: Check[]; orders: Order[]; convos: Convo[]; sent: Sent[]; rating: { average: number; count: number } | null };
 
 type Row = { key: string; title: string; sub: string; href: string; action: string };
@@ -68,7 +68,7 @@ export function DashboardClient() {
         sb.from("business_products").select("id").eq("user_id", uid).limit(1),
         sb.rpc("orders_mine"),
         sb.rpc("inbox"),
-        wholesale ? Promise.resolve({ data: [] }) : sb.from("supplier_requests").select("id, slug, kind, created_at").order("created_at", { ascending: false }).limit(6),
+        wholesale ? Promise.resolve({ data: [] }) : sb.from("supplier_requests").select("id, slug, kind, created_at, via, delivered_at").order("created_at", { ascending: false }).limit(6),
         wholesale || !key ? Promise.resolve({ data: null }) : sb.from("cafe_rating_stats").select("rating_count, average").eq("cafe_id", key).maybeSingle(),
       ]);
       if (!live) return;
@@ -138,7 +138,7 @@ export function DashboardClient() {
         </>
       )}
       <Panel title="Requests you sent" empty="Nothing sent yet. Find a supplier below."
-        rows={data.sent.map((s) => ({ key: String(s.id), title: s.slug.replace(/-/g, " "), sub: `${s.kind} · ${new Date(s.created_at).toLocaleDateString("en-US", { dateStyle: "medium" })}`, href: `/wholesale/${s.slug}`, action: "View" }))} />
+        rows={data.sent.map((s) => ({ key: String(s.id), title: s.slug.replace(/-/g, " "), sub: `${s.kind} · ${new Date(s.created_at).toLocaleDateString("en-US", { dateStyle: "medium" })} · ${s.delivered_at ? "In their inbox, replies arrive in Messages" : "Held: they have not joined MatchaDB yet. It reaches their inbox the day they do"}`, href: `/wholesale/${s.slug}`, action: "View" }))} />
     </>
   );
 
