@@ -10,7 +10,7 @@ import { money } from "@/lib/pay-money";
 
 // One screen for a business: finish the public page first, then what needs doing today. It only reads; every action lives on
 // the page it links to.
-type Order = { id: string; number: number; side: "cafe" | "supplier"; other: string; other_handle: string; total_cents: number; status: string; reorder_asked_at: string | null };
+type Order = { id: string; number: number; side: "cafe" | "supplier"; other: string; other_handle: string; total_cents: number; currency?: string; status: string; reorder_asked_at: string | null };
 type Convo = { handle?: string; name: string; last: string; unread: number };
 type Check = { label: string; done: boolean };
 type Sent = { id: number; slug: string; kind: string; created_at: string };
@@ -111,7 +111,7 @@ export function DashboardClient() {
 
   const wholesale = type === "wholesaler";
   const talk = (handle: string) => `/messages?with=${encodeURIComponent(handle)}`;
-  const orderRow = (o: Order, action: string): Row => ({ key: o.id, title: o.other, sub: `#${o.number} · ${money(o.total_cents)}`, href: `/orders?id=${o.id}`, action });
+  const orderRow = (o: Order, action: string): Row => ({ key: o.id, title: o.other, sub: `#${o.number} · ${money(o.total_cents, o.currency)}`, href: `/orders?id=${o.id}`, action });
   const left = data.checks.filter((c) => !c.done);
   const unread = data.convos.filter((c) => c.unread > 0).map((c): Row => ({ key: c.handle ?? c.name, title: c.name, sub: c.last, href: talk(c.handle ?? c.name), action: "Read" }));
   const mine = data.orders.filter((o) => o.side === (wholesale ? "supplier" : "cafe"));

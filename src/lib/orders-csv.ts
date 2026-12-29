@@ -2,7 +2,7 @@
 // (QuickBooks, Xero, Zoho Books, Wave, GnuCash, a spreadsheet) can import it. Built in the visitor's browser from
 // orders they can already see; nothing is sent anywhere.
 type Row = {
-  number: number; created_at: string; side: string; other: string; items: { name: string; qty: number; unit_cents: number }[];
+  number: number; created_at: string; side: string; other: string; items: { name: string; qty: number; unit_cents: number; unit?: string }[]; currency?: string; valid_until?: string | null; lead_days?: number | null; incoterm?: string | null;
   goods_cents: number; shipping_cents: number; tax_cents: number; total_cents: number; fee_cents: number | null; is_sample?: boolean;
   status: string; pay_route?: string; pay_method?: string | null; pay_reference?: string | null; tracking: string | null;
 };
@@ -15,12 +15,13 @@ const cell = (v: unknown) => {
 const usd = (c: number | null) => (c === null || c === undefined ? "" : (c / 100).toFixed(2));
 
 export function ordersCsv(orders: Row[]): string {
-  const head = ["Order number", "Date", "Role", "Other business", "Items", "Goods (USD)", "Shipping (USD)", "Tax (USD)", "Total (USD)", "MatchaDB fee (USD)", "Sample", "Status", "Paid via", "Payment method", "Payment reference", "Tracking"];
+  const head = ["Order number", "Date", "Role", "Other business", "Items", "Currency", "Goods", "Shipping", "Tax", "Total", "MatchaDB fee", "Sample", "Status", "Paid via", "Payment method", "Payment reference", "Tracking", "Quote valid until", "Ready to ship (days)", "Trade term"];
   const lines = orders.map((o) => [
     o.number, o.created_at.slice(0, 10), o.side === "supplier" ? "Seller" : "Buyer", o.other,
-    o.items.map((i) => `${i.qty} x ${i.name} @ ${usd(i.unit_cents)}`).join("; "),
-    usd(o.goods_cents), usd(o.shipping_cents), usd(o.tax_cents), usd(o.total_cents), o.side === "supplier" ? usd(o.fee_cents) : "",
+    o.items.map((i) => `${i.qty} x ${i.name} @ ${usd(i.unit_cents)}${i.unit ? ` per ${i.unit}` : ""}`).join("; "),
+    (o.currency ?? "usd").toUpperCase(), usd(o.goods_cents), usd(o.shipping_cents), usd(o.tax_cents), usd(o.total_cents), o.side === "supplier" ? usd(o.fee_cents) : "",
     o.is_sample ? "yes" : "no", o.status, o.pay_route === "other" ? "Paid another way" : "Stripe", o.pay_method ?? "", o.pay_reference ?? "", o.tracking ?? "",
+    o.valid_until?.slice(0, 10) ?? "", o.lead_days ?? "", o.incoterm ?? "",
   ].map(cell).join(","));
   return "\uFEFF" + [head.map(cell).join(","), ...lines].join("\r\n") + "\r\n";
 }

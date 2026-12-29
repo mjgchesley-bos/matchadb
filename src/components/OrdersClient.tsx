@@ -16,6 +16,7 @@ import { downloadOrdersCsv } from "@/lib/orders-csv";
 type Order = {
   id: string; number: number; side: "cafe" | "supplier"; other: string; other_handle: string; items: Item[];
   goods_cents: number; shipping_cents: number; tax_cents: number; total_cents: number; fee_cents: number | null; is_sample?: boolean;
+  currency?: string; valid_until?: string | null; lead_days?: number | null; incoterm?: string | null;
   pay_route?: "stripe" | "other"; pay_instructions?: string | null; pay_method?: string | null; pay_reference?: string | null; fee_state?: string | null; cafe_paid_claim_at?: string | null; dispute_at?: string | null;
   note: string | null; status: string; tracking: string | null; created_at: string; ship_to: Address | null; reorder_asked_at: string | null;
 };
@@ -24,6 +25,9 @@ const STATUS: Record<string, string> = {
   sent: "Awaiting payment", accepted: "Accepted, awaiting payment", processing: "Payment processing", paid: "Paid", failed: "Payment failed", shipped: "Shipped",
   refunded: "Refunded", declined: "Declined by café", cancelled: "Withdrawn",
 };
+const TERM: Record<string, string> = { EXW: "EXW (buyer collects)", FCA: "FCA (handed to buyer's carrier)", FOB: "FOB (loaded on the ship)", CIF: "CIF (seller pays freight and insurance)", DAP: "DAP (delivered, buyer pays import duty)", DDP: "DDP (delivered, duty paid)" };
+// a quote nobody has accepted or paid before its date can no longer be (the database refuses it too)
+const expired = (o: { status: string; valid_until?: string | null }) => (o.status === "sent" || o.status === "failed") && !!o.valid_until && Date.parse(o.valid_until) < Date.now();
 
 // Quotes and orders, for the café and for the wholesaler (supabase/orders.sql). Paying happens on Stripe; an order only
 // reads "Paid" once Stripe has told the server.
@@ -157,24 +161,34 @@ export function OrdersClient() {
               <span className="ml-2 font-mono text-xs text-ink-faint">{o.is_sample ? "Sample · " : ""}#{o.number} · {new Date(o.created_at).toLocaleDateString("en-US", { dateStyle: "medium" })}</span>
             </p>
             <span className="rounded-full border border-line-strong px-3 py-0.5 font-mono text-xs uppercase tracking-wider text-forest">
-              {justPaid && o.id === focus && o.status === "sent" ? "Confirming payment…" : (STATUS[o.status] ?? o.status)}
+              {justPaid && o.id === focus && o.status === "sent" ? "Confirming payment…" : (expired(o) ? "Quote expired" : (STATUS[o.status] ?? o.status))}
             </span>
           </header>
           <div className="px-4 py-3 text-sm text-ink">
             <ul className="divide-y divide-line">
               {o.items.map((i, n) => (
                 <li key={n} className="flex justify-between gap-3 py-1.5">
-                  <span className="min-w-0 break-words">{i.qty} × {i.name}</span>
-                  <span className="tabular-nums">{money(i.qty * i.unit_cents)}</span>
+                  <span className="min-w-0 break-words">{i.qty} × {i.name}{i.unit ? ` (${i.unit})` : ""}</span>
+                  <span className="tabular-nums">{money(i.qty * i.unit_cents, o.currency)}</span>
                 </li>
               ))}
             </ul>
             <dl className="mt-2 flex flex-col gap-0.5 border-t border-line-strong pt-2 tabular-nums">
-              {o.shipping_cents > 0 && <div className="flex justify-between text-ink-muted"><dt>Shipping</dt><dd>{money(o.shipping_cents)}</dd></div>}
-              {o.tax_cents > 0 && <div className="flex justify-between text-ink-muted"><dt>Sales tax</dt><dd>{money(o.tax_cents)}</dd></div>}
-              <div className="flex justify-between font-semibold"><dt>Total</dt><dd>{money(o.total_cents)}</dd></div>
-              {o.side === "supplier" && o.fee_cents !== null && <div className="flex justify-between text-ink-faint"><dt>{o.status === "refunded" ? "MatchaDB fee (returned)" : o.pay_route === "other" ? "MatchaDB fee (charged to your card)" : "MatchaDB fee"}</dt><dd>{money(o.fee_cents)}</dd></div>}
+              {o.shipping_cents > 0 && <div className="flex justify-between text-ink-muted"><dt>Shipping</dt><dd>{money(o.shipping_cents, o.currency)}</dd></div>}
+              {o.tax_cents > 0 && <div className="flex justify-between text-ink-muted"><dt>Tax</dt><dd>{money(o.tax_cents, o.currency)}</dd></div>}
+              <div className="flex justify-between font-semibold"><dt>Total</dt><dd>{money(o.total_cents, o.currency)}</dd></div>
+              {o.side === "supplier" && o.fee_cents !== null && <div className="flex justify-between text-ink-faint"><dt>{o.status === "refunded" ? "MatchaDB fee (returned)" : o.pay_route === "other" ? "MatchaDB fee (charged to your card)" : "MatchaDB fee"}</dt><dd>{money(o.fee_cents, o.currency)}</dd></div>}
             </dl>
+            {(o.lead_days !== null && o.lead_days !== undefined) || o.incoterm || (o.valid_until && (o.status === "sent" || o.status === "failed")) ? (
+              <p className="mt-2 break-words text-ink-muted">
+                {[
+                  o.lead_days !== null && o.lead_days !== undefined ? `Ready to ship in ${o.lead_days} ${o.lead_days === 1 ? "day" : "days"}` : "",
+                  o.incoterm ? `Trade term: ${TERM[o.incoterm] ?? o.incoterm}` : "",
+                  o.valid_until && (o.status === "sent" || o.status === "failed") ? (expired(o) ? `Expired ${new Date(o.valid_until).toLocaleDateString("en-US", { dateStyle: "medium" })}` : `Valid until ${new Date(o.valid_until).toLocaleDateString("en-US", { dateStyle: "medium" })}`) : "",
+                ].filter(Boolean).join(" · ")}
+              </p>
+            ) : null}
+            {expired(o) && o.side === "cafe" && <p className="mt-2 rounded-sm border border-line-strong bg-paper px-3 py-2 text-ink-muted">This quote has expired. Ask {o.other} for a new one; prices and stock may have changed.</p>}
             {o.note && <p className="mt-2 whitespace-pre-wrap break-words text-ink-muted">{o.note}</p>}
             {o.pay_route === "other" && o.pay_instructions && !["refunded", "declined", "cancelled"].includes(o.status) && (
               <p className="mt-3 whitespace-pre-wrap break-words rounded-sm border border-line-strong bg-paper px-3 py-2 text-ink-muted">
@@ -202,7 +216,7 @@ export function OrdersClient() {
               </p>
             )}
 
-            {o.side === "cafe" && (o.pay_route === "other" ? other : enabled) && (o.status === "sent" || o.status === "failed") && (
+            {o.side === "cafe" && !expired(o) && (o.pay_route === "other" ? other : enabled) && (o.status === "sent" || o.status === "failed") && (
               <div className="mt-3 flex flex-col gap-3">
                 <AddressForm value={addressFor(o)} onChange={(a) => setAddress({ ...address, [o.id]: a })} />
                 <AgreeTerms checked={!!agreed[o.id]} onChange={(v) => setAgreed({ ...agreed, [o.id]: v })}>
@@ -213,11 +227,11 @@ export function OrdersClient() {
               </div>
             )}
             <div className="mt-3 flex flex-wrap items-center gap-3">
-              {o.side === "cafe" && o.pay_route !== "other" && enabled && (o.status === "sent" || o.status === "failed") && (
-                <button type="button" disabled={busy === o.id || !agreed[o.id] || !addressReady(addressFor(o))} onClick={() => void pay(o)} className={main}>Accept and pay {money(o.total_cents)}</button>
+              {o.side === "cafe" && !expired(o) && o.pay_route !== "other" && enabled && (o.status === "sent" || o.status === "failed") && (
+                <button type="button" disabled={busy === o.id || !agreed[o.id] || !addressReady(addressFor(o))} onClick={() => void pay(o)} className={main}>Accept and pay {money(o.total_cents, o.currency)}</button>
               )}
-              {o.side === "cafe" && o.pay_route === "other" && other && o.status === "sent" && (
-                <button type="button" disabled={busy === o.id || !agreed[o.id] || !addressReady(addressFor(o))} onClick={() => void accept(o)} className={main}>Accept quote · {money(o.total_cents)}</button>
+              {o.side === "cafe" && !expired(o) && o.pay_route === "other" && other && o.status === "sent" && (
+                <button type="button" disabled={busy === o.id || !agreed[o.id] || !addressReady(addressFor(o))} onClick={() => void accept(o)} className={main}>Accept quote · {money(o.total_cents, o.currency)}</button>
               )}
               {o.side === "supplier" && o.pay_route === "other" && o.status === "accepted" && (
                 <>

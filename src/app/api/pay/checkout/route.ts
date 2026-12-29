@@ -1,7 +1,7 @@
 import { SITE, caller, isTestKey, mayPay, payEnabled, payRpc, stripe } from "@/lib/pay-server";
-import { TERMS_VERSION, checkoutLines, type Address, type Item } from "@/lib/pay-money";
+import { TERMS_VERSION, checkoutLines, stripeAmount, type Address, type Item } from "@/lib/pay-money";
 
-type Info = { number: number; items: Item[]; shipping_cents: number; tax_cents: number; total_cents: number; fee_cents: number; stripe_account: string; livemode: boolean; ship_to: Address | null; open_sessions: string[] };
+type Info = { number: number; items: Item[]; shipping_cents: number; tax_cents: number; total_cents: number; currency?: string; fee_cents: number; stripe_account: string; livemode: boolean; ship_to: Address | null; open_sessions: string[] };
 
 // The café pays a quote: a Stripe Checkout page made ON the wholesaler's account, with MatchaDB's fee taken from it.
 // Every amount comes from the database; the browser only says which order.
@@ -30,9 +30,9 @@ export async function POST(req: Request) {
     const session = await stripe().checkout.sessions.create(
       {
         mode: "payment",
-        line_items: checkoutLines(info.items, info.shipping_cents, info.tax_cents),
+        line_items: checkoutLines(info.items, info.shipping_cents, info.tax_cents, info.currency ?? "usd"),
         payment_intent_data: { description: `MatchaDB order #${info.number}`, metadata: { order },
-          shipping: { name: to.name, address: { line1: to.line1, line2: to.line2 ?? undefined, city: to.city, state: to.state ?? undefined, postal_code: to.postal, country: to.country } }, ...(info.fee_cents > 0 ? { application_fee_amount: info.fee_cents } : {}) },
+          shipping: { name: to.name, address: { line1: to.line1, line2: to.line2 ?? undefined, city: to.city, state: to.state ?? undefined, postal_code: to.postal, country: to.country } }, ...(info.fee_cents > 0 ? { application_fee_amount: stripeAmount(info.fee_cents, info.currency ?? "usd") } : {}) },
         metadata: { order },
         customer_email: me.email,
         success_url: `${SITE}/orders?id=${order}&paid=1`,

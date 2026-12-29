@@ -18,6 +18,18 @@ type Result = { ok: boolean; error?: string; held?: boolean; inbox?: number; ema
 type Found = { id: string; name: string; place: string };
 type Step = "find" | "add" | "none" | "write";
 
+// Optional details a wholesaler needs to answer a quote or sample request properly. They are written into the message as plain lines,
+// so nothing about how requests are stored or delivered changes (and the wholesaler reads them in their inbox like any message).
+const DETAIL_FIELDS: { key: string; label: string; ph: string; options?: string[] }[] = [
+  { key: "use", label: "What it is for", ph: "", options: ["Drinks and lattes", "Ceremonial / straight tea", "Baking and culinary", "Retail packs to resell", "Not sure yet"] },
+  { key: "volume", label: "How much, how often", ph: "e.g. 2 kg a month" },
+  { key: "packaging", label: "Packaging", ph: "e.g. 1 kg bags, 100 g tins" },
+  { key: "country", label: "Deliver to (country)", ph: "e.g. United States" },
+  { key: "needed", label: "Needed by", ph: "e.g. end of January" },
+  { key: "certs", label: "Certifications needed", ph: "e.g. organic, JAS" },
+];
+const detailLines = (d: Record<string, string>) => DETAIL_FIELDS.map((f) => (d[f.key]?.trim() ? `${f.label}: ${d[f.key].trim().replace(/\s+/g, " ").slice(0, 80)}` : "")).filter(Boolean);
+
 const ERRORS: Record<string, string> = {
   name: "Please add your name.",
   business: "Please add your café's name.",
@@ -42,6 +54,7 @@ export function SupplierRequestDialog({ suppliers, kind: initial, pickKind = fal
   const [text, setText] = useState(draft?.text ?? "");
   const [name, setName] = useState(draft?.name ?? "");
   const [place, setPlace] = useState(draft?.place ?? "");
+  const [details, setDetails] = useState<Record<string, string>>({});
   const [buyer, setBuyer] = useState<Buyer | null>(draft?.buyer ?? null);
   const [step, setStep] = useState<Step>(draft ? "write" : "find");
   const [q, setQ] = useState("");
@@ -50,6 +63,10 @@ export function SupplierRequestDialog({ suppliers, kind: initial, pickKind = fal
   const [err, setErr] = useState<string | null>(null);
   const [done, setDone] = useState<Result | null>(null);
   const resumed = useRef(false);
+  const lines = kind === "message" ? [] : detailLines(details);
+  // what is actually sent: the café's words, then the details as lines
+  const composed = text.trim() + (lines.length ? `\n\n${lines.join("\n")}` : "");
+  const tooLong = composed.length > 900;
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === "Escape" && onClose();
@@ -107,7 +124,7 @@ export function SupplierRequestDialog({ suppliers, kind: initial, pickKind = fal
     setErr(null);
     const sb = supabase();
     const { data, error } = await sb.rpc("buyer_request", {
-      p_kind: kind, p_slugs: suppliers.map((s) => s.slug), p_body: text, p_name: name, p_place: place,
+      p_kind: kind, p_slugs: suppliers.map((s) => s.slug), p_body: composed, p_name: name, p_place: place,
       p_cafe_id: buyer?.cafeId ?? null, p_business: buyer?.business ?? null, p_website: buyer?.website || null,
     });
     let r = data as Result | null;
@@ -123,7 +140,7 @@ export function SupplierRequestDialog({ suppliers, kind: initial, pickKind = fal
     }
     setBusy(false);
     setDone(r);
-  }, [kind, suppliers, text, name, place, buyer]);
+  }, [kind, suppliers, composed, name, place, buyer]);
 
   // back from signing in: send what was written
   useEffect(() => {
@@ -134,9 +151,9 @@ export function SupplierRequestDialog({ suppliers, kind: initial, pickKind = fal
 
   function submit(e: React.FormEvent) {
     e.preventDefault();
-    if (!text.trim() || !name.trim() || busy) return;
+    if (!text.trim() || !name.trim() || busy || tooLong) return;
     if (uid) return void send();
-    saveDraft({ suppliers, kind, text, name, place, buyer });
+    saveDraft({ suppliers, kind, text: composed, name, place, buyer });
     skipNamePrompt();
     onClose();
     signIn("Sign in to send your request. We kept what you wrote.");
@@ -277,6 +294,26 @@ export function SupplierRequestDialog({ suppliers, kind: initial, pickKind = fal
         )}
         <label htmlFor="wsr-text" className="mt-4 block text-sm text-ink-muted">{t("c.wsr.label")}</label>
         <textarea id="wsr-text" autoFocus required rows={5} maxLength={900} value={text} onChange={(e) => setText(e.target.value)} placeholder={hint} className={input} />
+        {kind !== "message" && (
+          <details className="mt-3 rounded-sm border border-line bg-paper px-3 py-2">
+            <summary className="cursor-pointer text-sm font-medium text-forest">Add details so they can answer in one reply (optional)</summary>
+            <div className="mt-2 grid grid-cols-1 gap-3 sm:grid-cols-2">
+              {DETAIL_FIELDS.map((f) => (
+                <label key={f.key} className="block text-sm text-ink-muted">{f.label}
+                  {f.options ? (
+                    <select value={details[f.key] ?? ""} onChange={(e) => setDetails({ ...details, [f.key]: e.target.value })} className={input}>
+                      <option value="">Choose</option>
+                      {f.options.map((o) => <option key={o} value={o}>{o}</option>)}
+                    </select>
+                  ) : (
+                    <input maxLength={80} value={details[f.key] ?? ""} onChange={(e) => setDetails({ ...details, [f.key]: e.target.value })} placeholder={f.ph} className={input} />
+                  )}
+                </label>
+              ))}
+            </div>
+          </details>
+        )}
+        {tooLong && <p className="mt-2 text-xs text-red-700" role="alert">Your message and details are {composed.length - 900} characters over the 900 limit. Shorten your message or clear a detail.</p>}
         <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
           <label className="block text-sm text-ink-muted">Your name<input required maxLength={60} autoComplete="name" value={name} onChange={(e) => setName(e.target.value)} className={input} /></label>
           <label className="block text-sm text-ink-muted">Town<input maxLength={80} value={place} onChange={(e) => setPlace(e.target.value)} className={input} /></label>
@@ -285,7 +322,7 @@ export function SupplierRequestDialog({ suppliers, kind: initial, pickKind = fal
         <p className="mt-2 text-xs leading-relaxed text-ink-faint">The supplier sees your name, café and town, not your email address. Their reply arrives in your MatchaDB messages.</p>
         {err && <p className="mt-3 text-sm text-red-700" role="alert">{err}</p>}
         <div className="mt-4 flex flex-wrap items-center gap-4">
-          <button type="submit" disabled={busy || !text.trim() || !name.trim()} className={primary}>{t("c.wsr.send")}</button>
+          <button type="submit" disabled={busy || !text.trim() || !name.trim() || tooLong} className={primary}>{t("c.wsr.send")}</button>
           <button type="button" onClick={onClose} className={quiet}>{t("c.wsmsg.close")}</button>
         </div>
       </form>
