@@ -131719,5 +131719,129 @@
         "url": "https://aboutcafe.club"
       }
     ]
+  },
+  "86787f2441": {
+    "about": "Yellow Ladder Coffee is an independent London coffee business with three shops in Underground and rail stations: Canada Water, Whitechapel and Canary Wharf. This is its Canada Water shop. The owner says it serves matcha, including iced matcha, alongside specialty espresso, filter coffee, decaf and pastries. The business's own website shows photos of iced matcha made to order.",
+    "matcha": "The owner says every Yellow Ladder shop serves matcha, including iced matcha. Its own website captions photos \"Iced matcha, opening-day edition\" and \"Hot coffee, iced matcha. Both made to order.\" No matcha menu or brand is published, so which matcha they use isn't known.",
+    "hours": [
+      "Daily: 5:30am to 8pm"
+    ],
+    "facts": [
+      [
+        "Where",
+        "Unit 3, Canada Water Station, Surrey Quays Road, London SE16 2BY"
+      ],
+      [
+        "Find it",
+        "Our first shop, inside the station by the entrance, opened in 2021."
+      ],
+      [
+        "Opened",
+        "Canada Water 2021; Canary Wharf is the newest shop"
+      ],
+      [
+        "Other shops",
+        "Canada Water, Whitechapel, Canary Wharf"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Yellow Ladder Coffee, this shop",
+        "url": "https://yellowladdercoffee.com/locations/canada-water"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Yellow Ladder Coffee's own website, read 30 Dec 2026",
+        "url": "https://yellowladdercoffee.com/locations/canada-water"
+      },
+      {
+        "label": "Address, hours and matcha details sent by the owner, 30 Dec 2026 (hours as reported; check before you go)",
+        "url": "https://yellowladdercoffee.com"
+      }
+    ]
+  },
+  "518ce4ec46": {
+    "about": "Yellow Ladder Coffee is an independent London coffee business with three shops in Underground and rail stations: Canada Water, Whitechapel and Canary Wharf. This is its Whitechapel shop. The owner says it serves matcha, including iced matcha, alongside specialty espresso, filter coffee, decaf and pastries. The business's own website shows photos of iced matcha made to order.",
+    "matcha": "The owner says every Yellow Ladder shop serves matcha, including iced matcha. Its own website captions photos \"Iced matcha, opening-day edition\" and \"Hot coffee, iced matcha. Both made to order.\" No matcha menu or brand is published, so which matcha they use isn't known.",
+    "hours": [
+      "Daily: 5:30am to 9pm"
+    ],
+    "facts": [
+      [
+        "Where",
+        "Unit 1, Whitechapel Station, 277 Whitechapel Road, London E1 1BY"
+      ],
+      [
+        "Find it",
+        "A silver kiosk on the station concourse."
+      ],
+      [
+        "Opened",
+        "Canada Water 2021; Canary Wharf is the newest shop"
+      ],
+      [
+        "Other shops",
+        "Canada Water, Whitechapel, Canary Wharf"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Yellow Ladder Coffee, this shop",
+        "url": "https://yellowladdercoffee.com/locations/whitechapel"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Yellow Ladder Coffee's own website, read 30 Dec 2026",
+        "url": "https://yellowladdercoffee.com/locations/whitechapel"
+      },
+      {
+        "label": "Address, hours and matcha details sent by the owner, 30 Dec 2026 (hours as reported; check before you go)",
+        "url": "https://yellowladdercoffee.com"
+      }
+    ]
+  },
+  "60d46f6aa2": {
+    "about": "Yellow Ladder Coffee is an independent London coffee business with three shops in Underground and rail stations: Canada Water, Whitechapel and Canary Wharf. This is its Canary Wharf shop. The owner says it serves matcha, including iced matcha, alongside specialty espresso, filter coffee, decaf and pastries. The business's own website shows photos of iced matcha made to order.",
+    "matcha": "The owner says every Yellow Ladder shop serves matcha, including iced matcha. Its own website captions photos \"Iced matcha, opening-day edition\" and \"Hot coffee, iced matcha. Both made to order.\" No matcha menu or brand is published, so which matcha they use isn't known.",
+    "hours": [
+      "Mon–Fri: 6am to 8pm",
+      "Sat–Sun: 7am to 7:30pm"
+    ],
+    "facts": [
+      [
+        "Where",
+        "Kiosk 7, Level -1, Canada Place, 38 Canada Square, London E14 5AH"
+      ],
+      [
+        "Find it",
+        "Enter Canada Place from the Jubilee line and look straight ahead for the yellow sign; the kiosk is on Level -1."
+      ],
+      [
+        "Opened",
+        "Canada Water 2021; Canary Wharf is the newest shop"
+      ],
+      [
+        "Other shops",
+        "Canada Water, Whitechapel, Canary Wharf"
+      ]
+    ],
+    "links": [
+      {
+        "label": "Yellow Ladder Coffee, this shop",
+        "url": "https://yellowladdercoffee.com/locations/canary-wharf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Yellow Ladder Coffee's own website, read 30 Dec 2026",
+        "url": "https://yellowladdercoffee.com/locations/canary-wharf"
+      },
+      {
+        "label": "Address, hours and matcha details sent by the owner, 30 Dec 2026 (hours as reported; check before you go)",
+        "url": "https://yellowladdercoffee.com"
+      }
+    ]
   }
 }
