@@ -12,7 +12,7 @@ begin
   update public.account_requests set status = 'declined' where id = rid;
   n := n + 1; if exists (select 1 from public.held_requests where user_id = c and released_at is null) then fails := fails || ' not_dropped'; end if;
   select m.body into body from public.messages m where m.sender_id = st and m.recipient_id = c;
-  n := n + 1; if body is null or body not like '2 requests to wholesalers were not sent%' or body not like '%Test Cafe%' then fails := fails || ' message:' || coalesce(body, 'none'); end if;
+  n := n + 1; if body is null or body not like 'Your 2 requests to wholesalers were not sent%' or body not like '%Test Cafe%' then fails := fails || ' message:' || coalesce(body, 'none'); end if;
   n := n + 1; if (select emailed_at from public.messages where sender_id = st and recipient_id = c) is not null then fails := fails || ' emailed'; end if;
   -- nothing held, nothing said
   insert into public.account_requests (user_id, kind, business, status) values (st, 'cafe_owner', 'No Held Cafe', 'pending') returning id into rid;
