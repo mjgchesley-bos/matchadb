@@ -23,7 +23,7 @@ const MENU_RE = new RegExp(MENU_WORDS, "i");
 const MENU_PATH = new RegExp(String.raw`menu|drinks?|beverages?|carte|speisekarte|getr[aä]nke|bebidas|carta|bevande|boissons|メニュー|ドリンク|메뉴|음료`, "i");
 const LOC_RE = /locations?|visit|find[- ]us|our[- ](caf[eé]s?|shops?|stores?)|caf[eé]s?|stores?|店舗|アクセス|매장/i;
 const SITEMAP_RE = new RegExp(`(${MENU_WORDS}|location|visit|cafe|caf\\u00e9|store|shop|matcha|tea|seasonal|specials?|about)`, "i");
-const PLATFORMS = /toasttab\.com|square\.site|squareup\.com|clover\.com|olo\.com|chownow\.com|order\.online|ordering\.|menus?\./i;
+const PLATFORMS = /toasttab\.com|square\.site|squareup\.com|clover\.com|olo\.com|chownow\.com|mylightspeed\.app|order\.online|ordering\.|menus?\./i;
 const PROBE_PATHS = ["/menu", "/menus", "/our-menu", "/drinks", "/drink-menu", "/food-and-drink", "/food-drink", "/beverages", "/coffee", "/order", "/shop", "/pages/menu", "/pages/drinks"];
 const SKIP_URL = /[\/_-](cart|account|login|gift|careers|jobs|privacy|terms|policies|catering|blog|press|news|wholesale|franchise|investors?)\b|\.(jpe?g|png|gif|webp|svg|css|js|zip|mp4)(\?|$)/i;
 

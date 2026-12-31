@@ -15,7 +15,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 TODAY = datetime.date.today()
 TAG = TODAY.strftime("%Y%m%d")
 WEEK = TODAY.isocalendar()[1]
-P = re.compile(r"toasttab\.com|square\.site|squareup\.com|clover\.com|chownow\.com", re.I)
+P = re.compile(r"toasttab\.com|square\.site|squareup\.com|clover\.com|chownow\.com|mylightspeed\.app", re.I)      # Lightspeed added 2026-12-30 (spot-check: Nomu, Amsterdam)
 MAXN = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 0
 
 site_res, rendered, listed_r = {}, {}, set()

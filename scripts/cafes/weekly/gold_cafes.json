@@ -150,5 +150,17 @@
  {
   "name": "wa cafe",
   "city": "london"
+ },
+ {
+  "name": "nomu",
+  "city": "amsterdam"
+ },
+ {
+  "name": "ikenocha",
+  "city": "barcelona"
+ },
+ {
+  "name": "茶庭",
+  "city": "大阪"
  }
 ]
