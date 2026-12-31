@@ -32,11 +32,13 @@ export default async function EventsPage({ params }: { params: Promise<{ lang: s
             "@type": "Event",
             name: e.name,
             startDate: e.start,
-            ...(e.end ? { endDate: e.end } : {}),
+            endDate: e.end ?? e.start,
+            ...(e.images?.length ? { image: e.images.slice(0, 3) } : {}),
             eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
             location: { "@type": "Place", name: e.venue ?? e.city, address: { "@type": "PostalAddress", addressLocality: e.city, addressCountry: e.country } },
             description: e.blurb,
             url: e.url,
+            ...(e.organizer ? { organizer: { "@type": "Organization", name: e.organizer } } : {}),
           })),
         }}
       />
