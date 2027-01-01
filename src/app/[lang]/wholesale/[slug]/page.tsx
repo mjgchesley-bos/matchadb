@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
   const alternates = pageAlternates(lang, `/wholesale/${s.slug}`);
   const title = t("ws.slug.title", { name: s.name });
   const description = s.profile
-    ? `${s.name}${s.hq ? ` (${s.hq})` : ""} supplies bulk matcha from ${s.profile.origins.join(" and ")}. ${s.profile.minimumOrder}. Terms and certifications as the supplier states them.`
+    ? `${s.name}${s.hq ? ` (${s.hq})` : ""} supplies bulk matcha from ${s.profile.origins.join(" and ")}. ${/^\s*not stated/i.test(s.profile.minimumOrder) ? "" : `${s.profile.minimumOrder}. `}Terms and certifications as the supplier states them.`
     : `${s.name}: ${s.summary} Wholesale details and products as the supplier states them.`;
   return { title, description: lang === "en" ? description : t("ws.desc"), alternates, openGraph: { title, description, url: alternates.canonical }, ...(s.slug === DEMO_SUPPLIER_SLUG ? { robots: { index: false, follow: false } } : {}) };
 }
@@ -79,7 +79,7 @@ export default async function SupplierPage({ params }: { params: Promise<{ lang:
     ...(hq ? [{ label: t("ws.slug.r.hq"), value: hq }] : []),
     { label: t("ws.slug.r.src"), value: p.origins.join(" and ") },
     { label: t("ws.slug.r.grades"), value: p.organic },
-    { label: t("ws.slug.r.min"), value: p.minimumOrder },
+    ...(/^\s*not stated/i.test(p.minimumOrder) ? [] : [{ label: t("ws.slug.r.min"), value: p.minimumOrder }]),
     { label: t("ws.slug.r.docs"), value: p.documentation },
     { label: t("ws.slug.r.samples"), value: p.samples },
     { label: t("ws.slug.r.pl"), value: p.privateLabel },

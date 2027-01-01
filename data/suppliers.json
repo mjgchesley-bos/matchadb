@@ -12615,10 +12615,10 @@
     "serves": [
       "intl"
     ],
-    "summary": "A Singapore-headquartered matcha producer selling to businesses only, from 100 kg, from farms it says it owns in Japan and China. Free samples.",
+    "summary": "A Singapore-headquartered matcha producer selling to businesses only, with flexible order sizes, from farms it says it owns in Japan and China. Free samples.",
     "facts": [
       "Businesses only: ingredient and F&B distributors, coffee and beverage distributors, bubble tea and café chains, and beverage manufacturers; no consumer sales",
-      "Orders start from 100 kg; samples are free",
+      "Order sizes are flexible: buyers share their application and expected monthly volume and it quotes to suit; samples are free",
       "Says it grows the matcha on its own farms: in Japan in Kagoshima, Shizuoka, Kyoto, Nara and Mie; in China in Guizhou, Sichuan, Hubei and Zhejiang",
       "Four grade families: ceremonial and premium, latte and beverage (ball-milled), stone-milled, and hojicha and genmaicha powder (Japan only)",
       "Both origins can be bought on one set of terms",
@@ -12645,6 +12645,10 @@
     ],
     "sources": [
       {
+        "label": "Home page",
+        "url": "https://straitsgourmet.com/"
+      },
+      {
         "label": "Wholesale and bulk matcha",
         "url": "https://straitsgourmet.com/wholesale-matcha.html"
       },
@@ -12661,7 +12665,7 @@
         "url": "https://straitsgourmet.com/contact.html"
       }
     ],
-    "verified": "2026-12-21",
+    "verified": "2027-01-01",
     "profile": {
       "origins": [
         "Japan (Kagoshima, Shizuoka, Kyoto, Nara, Mie)",
@@ -12674,7 +12678,7 @@
         "Hojicha and genmaicha powder"
       ],
       "organic": "Not stated on the pages read",
-      "minimumOrder": "100 kg",
+      "minimumOrder": "Not stated",
       "samples": "Free, for the grades that fit your application",
       "documentation": "Which documents apply depends on the product and destination; confirmed before the formal quotation",
       "certifications": [],
