@@ -18150,5 +18150,137 @@
    }
   ],
   "usd_native": false
+ },
+ {
+  "product_name": "Yutakamidori Platinum First Harvest Matcha",
+  "price_size_grams": 30.0,
+  "price_native": 23.9,
+  "price_currency": "EUR",
+  "price_needs_review": 0,
+  "price_review_reason": null,
+  "fx_converted": 1,
+  "grade": "Ceremonial",
+  "cultivar": null,
+  "region": "Kagoshima, Japan",
+  "organic_certified": 0,
+  "source_url": "https://happylatte.eu/en/matcha/first-harvest/",
+  "has_contradictions": 0,
+  "not_found": 0,
+  "disclosed_json": "{\"page_title\": \"Matcha · First harvest · Yutakamidori\", \"origin\": \"Kagoshima, Japan\", \"harvest\": \"First harvest\", \"cultivar\": \"Yutakamidori\", \"prep\": \"2-4 g in 60-80 ml of water at 70-80 C; about 12 cups from 30 g at 2.5 g per cup\", \"delivery\": \"Canary Islands only\"}",
+  "page_notes": "From Happy Latte's own shop pages, read 2027-01-01. Grade, origin and flavour wording are the brand's own. Happy Latte is a Tenerife brand that delivers to the Canary Islands only (not mainland Spain).",
+  "price_link_only": 0,
+  "tasting_notes": "Gentle umami, natural sweetness and a creamy texture; a fuller green-tea character with a fresh vegetal finish (brand's description).",
+  "flavor_tags": "[]",
+  "use_tags": "[]",
+  "l_theanine_mg_g": null,
+  "l_theanine_source": null,
+  "l_theanine_note": null,
+  "egcg_mg_g": null,
+  "egcg_source": null,
+  "egcg_note": null,
+  "brand": "Happy Latte",
+  "sizes": [
+   {
+    "size_grams": 30.0,
+    "price_native": 23.9,
+    "price_currency": "EUR",
+    "all_amounts_json": "[23.9]"
+   },
+   {
+    "size_grams": 80.0,
+    "price_native": 56.9,
+    "price_currency": "EUR",
+    "all_amounts_json": "[56.9]"
+   }
+  ],
+  "usd_native": false
+ },
+ {
+  "product_name": "Saemidori Gold First Harvest Matcha",
+  "price_size_grams": 30.0,
+  "price_native": 20.9,
+  "price_currency": "EUR",
+  "price_needs_review": 0,
+  "price_review_reason": null,
+  "fx_converted": 1,
+  "grade": null,
+  "cultivar": null,
+  "region": "Kagoshima, Japan",
+  "organic_certified": 0,
+  "source_url": "https://happylatte.eu/en/matcha/saemidori-first-harvest/",
+  "has_contradictions": 0,
+  "not_found": 0,
+  "disclosed_json": "{\"page_title\": \"Matcha · First harvest · Saemidori\", \"origin\": \"Kagoshima, Japan\", \"harvest\": \"First harvest\", \"cultivar\": \"Saemidori\", \"prep\": \"2-4 g in 60-80 ml of water at 70-80 C; about 12 cups from 30 g at 2.5 g per cup\", \"batch_documents\": \"Batch documents on request\", \"delivery\": \"Canary Islands only\"}",
+  "page_notes": "From Happy Latte's own shop pages, read 2027-01-01. Grade, origin and flavour wording are the brand's own. Happy Latte is a Tenerife brand that delivers to the Canary Islands only (not mainland Spain).",
+  "price_link_only": 0,
+  "tasting_notes": "Gentle umami and natural sweetness with a fresh finish; works with water or in a delicate latte (brand's description).",
+  "flavor_tags": "[]",
+  "use_tags": "[]",
+  "l_theanine_mg_g": null,
+  "l_theanine_source": null,
+  "l_theanine_note": null,
+  "egcg_mg_g": null,
+  "egcg_source": null,
+  "egcg_note": null,
+  "brand": "Happy Latte",
+  "sizes": [
+   {
+    "size_grams": 30.0,
+    "price_native": 20.9,
+    "price_currency": "EUR",
+    "all_amounts_json": "[20.9]"
+   },
+   {
+    "size_grams": 80.0,
+    "price_native": 49.9,
+    "price_currency": "EUR",
+    "all_amounts_json": "[49.9]"
+   }
+  ],
+  "usd_native": false
+ },
+ {
+  "product_name": "Matchakra Bio Organic Matcha",
+  "price_size_grams": 40.0,
+  "price_native": 20.9,
+  "price_currency": "EUR",
+  "price_needs_review": 0,
+  "price_review_reason": null,
+  "fx_converted": 1,
+  "grade": null,
+  "cultivar": null,
+  "region": "Japan",
+  "organic_certified": 1,
+  "source_url": "https://happylatte.eu/en/matchakra-40g/",
+  "has_contradictions": 0,
+  "not_found": 0,
+  "disclosed_json": "{\"page_title\": \"Matchakra Bio Matcha\", \"origin\": \"Japan\", \"harvest\": \"First- and second-harvest blend\", \"certification\": \"EU organic, CZ-BIO-002 (applies to this product only); agricultural origin non-EU (Japan)\", \"prep\": \"2-4 g in 60-80 ml of water at 70-80 C\", \"delivery\": \"Canary Islands only\"}",
+  "page_notes": "From Happy Latte's own shop pages, read 2027-01-01. Grade, origin and flavour wording are the brand's own. Happy Latte is a Tenerife brand that delivers to the Canary Islands only (not mainland Spain).",
+  "price_link_only": 0,
+  "tasting_notes": "A smooth, balanced everyday matcha for water, iced or lattes (brand's description).",
+  "flavor_tags": "[]",
+  "use_tags": "[]",
+  "l_theanine_mg_g": null,
+  "l_theanine_source": null,
+  "l_theanine_note": null,
+  "egcg_mg_g": null,
+  "egcg_source": null,
+  "egcg_note": null,
+  "brand": "Happy Latte",
+  "sizes": [
+   {
+    "size_grams": 40.0,
+    "price_native": 20.9,
+    "price_currency": "EUR",
+    "all_amounts_json": "[20.9]"
+   },
+   {
+    "size_grams": 80.0,
+    "price_native": 39.9,
+    "price_currency": "EUR",
+    "all_amounts_json": "[39.9]"
+   }
+  ],
+  "usd_native": false
  }
 ]

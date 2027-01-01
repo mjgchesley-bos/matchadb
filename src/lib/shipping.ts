@@ -34,6 +34,12 @@ export type BrandShipping = {
 };
 
 export const BRAND_SHIPPING: Record<string, BrandShipping> = {
+  "Happy Latte": {
+    not: ["US", "CA", "UK", "EU", "AU", "JP"],
+    note: "Delivers to Tenerife and the other Canary Islands only; mainland delivery is not available.",
+    source: "https://happylatte.eu/en/matcha/",
+    checked: "2027-01-01",
+  },
   "Cha Cha Matcha": {
     only: ["US", "CA"],
     note: "Ships to the U.S., Puerto Rico and Canada.",

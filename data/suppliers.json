@@ -13050,5 +13050,70 @@
       "shipping": "From a US warehouse",
       "pricing": "On request"
     }
+  },
+  {
+    "slug": "happy-latte",
+    "name": "Happy Latte",
+    "website": "https://happylatte.eu/",
+    "url": "https://happylatte.eu/en/wholesale/",
+    "brands": [
+      "Happy Latte"
+    ],
+    "tags": [
+      "cafe",
+      "retail"
+    ],
+    "how": [
+      "form",
+      "email"
+    ],
+    "serves": [
+      "eu"
+    ],
+    "summary": "Tenerife brand that supplies Japanese matcha to cafés and home customers across the Canary Islands, with first-harvest and organic matchas in café packs from 250 g.",
+    "facts": [
+      "Three Japanese matchas: Yutakamidori Platinum and Saemidori Gold (first harvest, Kagoshima) and Matchakra Bio (organic first- and second-harvest blend)",
+      "Café packs of 250 g, 500 g and 1 kg; 5 kg and 10 kg on request",
+      "Delivers to Tenerife and the other Canary Islands only; it does not ship to mainland Spain",
+      "Also supplies ube powder and blue spirulina",
+      "Samples and a price list are available on request; the price list is not published"
+    ],
+    "sources": [
+      {
+        "label": "Wholesale page",
+        "url": "https://happylatte.eu/en/wholesale/"
+      },
+      {
+        "label": "Matcha range and prices",
+        "url": "https://happylatte.eu/en/matcha/"
+      },
+      {
+        "label": "Matchakra Bio product page (organic certification)",
+        "url": "https://happylatte.eu/en/matchakra-40g/"
+      }
+    ],
+    "verified": "2027-01-01",
+    "profile": {
+      "origins": [
+        "Japan"
+      ],
+      "products": [
+        "Yutakamidori Platinum first-harvest matcha",
+        "Saemidori Gold first-harvest matcha",
+        "Matchakra Bio organic matcha",
+        "Ube powder and blue spirulina"
+      ],
+      "organic": "Matchakra Bio is EU organic (CZ-BIO-002); the certification covers that product only",
+      "minimumOrder": "Café packs start at 250 g (250 g, 500 g, 1 kg; ask about 5 or 10 kg)",
+      "samples": "Yes, on request",
+      "documentation": "Product and batch documents on request",
+      "certifications": [
+        "EU organic (CZ-BIO-002), Matchakra Bio only"
+      ],
+      "customers": "Cafés and creators in Tenerife and the Canary Islands",
+      "privateLabel": "Private-label enquiries accepted through its quote form",
+      "shipping": "Tenerife and the other Canary Islands only; not mainland Spain",
+      "pricing": "Price list on request"
+    }
   }
 ]
