@@ -113,7 +113,7 @@ export function Comments({
   siblings?: { id: string; label: string; slug: string }[]; // other locations of a select chain
   alwaysOpen?: boolean; // the writing box is on the page from the start (café pages); signing in is asked for only on Post or Add photos
 }) {
-  const { user, signIn } = useAuth();
+  const { user, signIn, refreshStats } = useAuth();
   const t = useT();
   const lang = useLang();
   const dateFmt = useMemo(() => new Intl.DateTimeFormat(INTL_LANG[lang], { year: "numeric", month: "short", day: "numeric" }), [lang]);
@@ -320,6 +320,7 @@ export function Comments({
       setComposeOpen(false);
       setMessage(data.status === "pending" ? t("c.cm.thanksPending") : t("c.cm.thanks"));
       setTick((t) => t + 1);
+      void refreshStats();
     } catch (e) {
       if (uploaded.length) await sb.storage.from(COMMENT_BUCKET).remove(uploaded);
       const msg = e instanceof Error ? e.message : "";

@@ -55,6 +55,10 @@ export function AccountClient() {
   const acctType = useAccountType();
   const t = useT();
   const [editingAvatar, setEditingAvatar] = useState(false);
+  // Tier and points are read once at sign-in, so ratings and comments made since then would not show; re-read them whenever My matcha opens.
+  useEffect(() => {
+    if (user) void refreshStats();
+  }, [user, refreshStats]);
   const [allRatings, setAllRatings] = useState(false);
   const [favorites, setFavorites] = useState<number[] | null>(null);
   const [ratings, setRatings] = useState<Rated[] | null>(null);

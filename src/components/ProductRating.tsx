@@ -16,7 +16,7 @@ const fmt = (n: number) => (Number.isInteger(n) ? n.toFixed(1) : String(n));
 
 // Rates a product (productId) or, with cafeId, a café.
 export function ProductRating({ productId, cafeId, productName, className }: { productId?: number; cafeId?: string; productName: string; className?: string }) {
-  const { user, signIn } = useAuth();
+  const { user, signIn, refreshStats } = useAuth();
   const t = useT();
   const lang = useLang();
   const table = cafeId ? "cafe_ratings" : "ratings";
@@ -102,10 +102,11 @@ export function ProductRating({ productId, cafeId, productName, className }: { p
         window.gtag?.("event", "rating_submit", { [col]: key, rating });
         setMessage(t("c.rt.saved"));
         void loadStats();
+        void refreshStats();
       }
       setSaving(false);
     },
-    [user, signIn, table, col, key, productName, loadStats, t]
+    [user, signIn, refreshStats, table, col, key, productName, loadStats, t]
   );
 
   const clear = async () => {
@@ -116,6 +117,7 @@ export function ProductRating({ productId, cafeId, productName, className }: { p
       setMine(null);
       setMessage(t("c.rt.removed"));
       void loadStats();
+      void refreshStats();
     }
     setSaving(false);
   };
