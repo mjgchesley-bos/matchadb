@@ -27,6 +27,7 @@ function useCafePhotos(ids: string[]): string[] | null {
 
 type Place = { ids: string[]; name: string; lat: number; lng: number };
 
+// The strip never runs taller than about 26rem whatever the photo count (4 photos used to wrap into two tall rows and push the café name off screen).
 // The picture at the top of a café page: members' photos, or, until there are any, a full-width map of the street.
 export function CafeHero({ ids, name, lat, lng }: Place) {
   const paths = useCafePhotos(ids);
@@ -41,10 +42,10 @@ export function CafeHero({ ids, name, lat, lng }: Place) {
   const shots = paths.map((p) => ({ src: commentPhotoUrl(p), alt: `Member photo of ${name}` }));
   const n = Math.min(paths.length, 5);
   return (
-    <div className={`grid gap-2 ${n >= 5 ? "sm:grid-cols-4 sm:grid-rows-2" : n >= 3 ? "sm:grid-cols-3" : n === 2 ? "sm:grid-cols-2" : ""}`}>
+    <div className={`grid gap-2 ${n >= 5 ? "sm:grid-cols-4 sm:grid-rows-2" : n === 4 ? "sm:grid-cols-4" : n === 3 ? "sm:grid-cols-3" : n === 2 ? "sm:grid-cols-2" : ""}`}>
       {paths.slice(0, n).map((p, i) => (
         <div key={p} className={`${i === 0 && n >= 5 ? "sm:col-span-2 sm:row-span-2" : ""} ${i > 0 ? "hidden sm:block" : ""}`}>
-          <Photo photos={shots} index={i} className="block w-full" imgClass={`w-full object-cover ${i === 0 && n >= 5 ? "h-64 sm:h-[26rem]" : n >= 5 ? "h-[12.75rem]" : n === 1 ? "h-64 sm:h-[26rem]" : "h-64 sm:h-80"}`} />
+          <Photo photos={shots} index={i} className="block w-full" imgClass={`w-full object-cover ${i === 0 && n >= 5 ? "h-64 sm:h-[26rem]" : n >= 5 ? "h-[12.75rem]" : n === 1 ? "h-64 sm:h-[26rem]" : n === 4 ? "h-64 sm:h-72" : "h-64 sm:h-80"}`} />
         </div>
       ))}
     </div>
