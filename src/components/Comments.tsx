@@ -561,22 +561,7 @@ export function Comments({
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-ink/50 p-4" onClick={() => setAskRating(false)}>
           <div role="dialog" aria-modal="true" aria-labelledby={`rate-ask-${targetType}`} onClick={(e) => e.stopPropagation()} className="w-full max-w-sm rounded-[10px] border border-line bg-paper-raised p-7 text-center shadow-lg">
             <h3 id={`rate-ask-${targetType}`} className="text-lg font-semibold text-ink text-balance">{t("c.cm.rateTitle", { subject })}</h3>
-            <div className="mt-5 inline-flex gap-1" onMouseLeave={() => setHoverStar(0)}>
-              {[1, 2, 3, 4, 5].map((n) => (
-                <button
-                  key={n}
-                  type="button"
-                  autoFocus={n === 1}
-                  aria-label={t("c.rt.valuetext", { n: String(n) })}
-                  onMouseEnter={() => setHoverStar(n)}
-                  onFocus={() => setHoverStar(n)}
-                  onClick={() => void rateThenPost(n)}
-                  className="rounded-sm p-0.5 transition-transform hover:scale-110 focus-visible:outline focus-visible:outline-2 focus-visible:outline-matcha"
-                >
-                  <Stars value={n <= hoverStar ? 1 : 0} size={40} count={1} />
-                </button>
-              ))}
-            </div>
+            <DragStars onRate={(n) => void rateThenPost(n)} hover={hoverStar} setHover={setHoverStar} label={(n) => t("c.rt.valuetext", { n: String(n) })} />
             <p className="mt-5">
               <button type="button" onClick={() => void rateThenPost(null)} className="text-xs text-ink-faint underline underline-offset-2 hover:text-ink-muted">
                 {t("c.cm.rateSkip")}
@@ -624,5 +609,55 @@ export function Comments({
         )}
       </div>
     </section>
+  );
+}
+
+// Five big stars you slide a finger (or the mouse) along and release to score, in half-star steps.
+function DragStars({ onRate, hover, setHover, label }: { onRate: (n: number) => void; hover: number; setHover: (n: number) => void; label: (n: number) => string }) {
+  const pad = useRef<HTMLDivElement | null>(null);
+  const down = useRef(false);
+  const at = (x: number) => {
+    const r = pad.current!.getBoundingClientRect();
+    return Math.max(0.5, Math.ceil(Math.max(0, Math.min(1, (x - r.left) / r.width)) * 10) / 2);
+  };
+  return (
+    <div
+      ref={pad}
+      role="slider"
+      tabIndex={0}
+      autoFocus
+      aria-valuemin={0.5}
+      aria-valuemax={5}
+      aria-valuenow={hover || undefined}
+      aria-valuetext={hover ? label(hover) : undefined}
+      className="mt-5 inline-flex cursor-pointer touch-none select-none rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-matcha"
+      onPointerDown={(e) => {
+        try { e.currentTarget.setPointerCapture(e.pointerId); } catch {}
+        down.current = true;
+        setHover(at(e.clientX));
+      }}
+      onPointerMove={(e) => {
+        if (e.pointerType === "mouse" || down.current) setHover(at(e.clientX));
+      }}
+      onPointerUp={(e) => {
+        if (!down.current) return;
+        down.current = false;
+        onRate(at(e.clientX));
+      }}
+      onPointerCancel={() => {
+        down.current = false;
+        setHover(0);
+      }}
+      onPointerLeave={() => {
+        if (!down.current) setHover(0);
+      }}
+      onKeyDown={(e) => {
+        if (e.key === "ArrowRight" || e.key === "ArrowUp") { e.preventDefault(); setHover(Math.min(5, (hover || 0) + 0.5)); }
+        else if (e.key === "ArrowLeft" || e.key === "ArrowDown") { e.preventDefault(); setHover(Math.max(0.5, (hover || 1) - 0.5)); }
+        else if ((e.key === "Enter" || e.key === " ") && hover) { e.preventDefault(); onRate(hover); }
+      }}
+    >
+      <Stars value={hover} size={44} />
+    </div>
   );
 }

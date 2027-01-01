@@ -7,8 +7,7 @@ import { supabase } from "@/lib/supabase";
 import { useLang, useT } from "@/i18n/client";
 import { INTL_LANG } from "@/i18n/config";
 
-// Community star rating for one product. Hover to preview in half-star steps, click (or
-// tap) to rate; you need to be signed in, and each person has one rating they can change.
+// Community star rating for one product. Hover to preview in half-star steps; press and drag along the stars, then release, to rate; you need to be signed in, and each person has one rating they can change.
 // The community score (the average, with the number of ratings beside it) shows from the first rating.
 
 type Stats = { count: number; average: number | null };
@@ -33,6 +32,7 @@ export function ProductRating({ productId, cafeId, productName, className }: { p
   const [saving, setSaving] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
   const pad = useRef<HTMLDivElement | null>(null);
+  const dragging = useRef(false);
 
   const loadStats = useCallback(async () => {
     const { data, error } = await supabase().from(view).select("rating_count, average").eq(col, key).maybeSingle();
@@ -164,10 +164,28 @@ export function ProductRating({ productId, cafeId, productName, className }: { p
           aria-valuenow={shown || undefined}
           aria-valuetext={shown ? t("c.rt.valuetext", { n: fmt(shown) }) : t("c.rt.notRated")}
           className="inline-flex cursor-pointer touch-none select-none rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-matcha"
-          onPointerMove={(e) => setHover(valueAt(e.clientX))}
-          onPointerLeave={() => setHover(null)}
-          onClick={(e) => {
-            if (!saving) void submit(valueAt(e.clientX));
+          onPointerDown={(e) => {
+            if (saving) return;
+            try { e.currentTarget.setPointerCapture(e.pointerId); } catch {}
+            dragging.current = true;
+            setHover(valueAt(e.clientX));
+          }}
+          onPointerMove={(e) => {
+            if (e.pointerType === "mouse" || dragging.current) setHover(valueAt(e.clientX));
+          }}
+          onPointerUp={(e) => {
+            if (!dragging.current) return;
+            dragging.current = false;
+            const v = valueAt(e.clientX);
+            setHover(v);
+            void submit(v).finally(() => setHover(null));
+          }}
+          onPointerCancel={() => {
+            dragging.current = false;
+            setHover(null);
+          }}
+          onPointerLeave={() => {
+            if (!dragging.current) setHover(null);
           }}
           onKeyDown={(e) => {
             const cur = draft ?? mine ?? 0;
