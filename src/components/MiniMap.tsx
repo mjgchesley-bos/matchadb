@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import mapboxgl from "mapbox-gl";
 import "mapbox-gl/dist/mapbox-gl.css";
 
@@ -9,8 +9,18 @@ import "mapbox-gl/dist/mapbox-gl.css";
 export function MiniMap({ lat, lng, label, wide = false, hero = false }: { lat: number; lng: number; label: string; wide?: boolean; hero?: boolean }) {
   const ref = useRef<HTMLDivElement | null>(null);
   const token = process.env.NEXT_PUBLIC_MAPBOX_TOKEN;
+  // Mapbox bills every map that starts ("map load"). Crawlers that run JavaScript and maps far below the fold were most of the bill,
+  // so the map only starts once a real visitor has it on (or almost on) screen.
+  const [near, setNear] = useState(false);
   useEffect(() => {
     if (!ref.current || !token) return;
+    if (/bot|crawl|spider|slurp|headless|lighthouse|preview|facebookexternalhit/i.test(navigator.userAgent) || navigator.webdriver) return;
+    const io = new IntersectionObserver((e) => { if (e.some((x) => x.isIntersecting)) { setNear(true); io.disconnect(); } }, { rootMargin: "200px" });
+    io.observe(ref.current);
+    return () => io.disconnect();
+  }, [token]);
+  useEffect(() => {
+    if (!ref.current || !token || !near) return;
     mapboxgl.accessToken = token;
     const map = new mapboxgl.Map({ container: ref.current, style: hero ? "mapbox://styles/mapbox/streets-v12" : "mapbox://styles/mapbox/light-v11", center: [lng, lat], zoom: hero ? 15.5 : wide ? 15 : 14.2, attributionControl: false, cooperativeGestures: true });
     map.addControl(new mapboxgl.NavigationControl({ showCompass: false }), "top-right");
@@ -49,7 +59,7 @@ export function MiniMap({ lat, lng, label, wide = false, hero = false }: { lat: 
       window.clearTimeout(tintTimer);
       map.remove();
     };
-  }, [lat, lng, token, wide, hero]);
+  }, [lat, lng, token, wide, hero, near]);
   if (!token) return null;
   return <div ref={ref} role="img" aria-label={label} className={hero ? "h-64 w-full sm:h-[26rem]" : wide ? "h-44 w-full sm:h-60" : "h-56 w-full sm:h-64"} />;
 }

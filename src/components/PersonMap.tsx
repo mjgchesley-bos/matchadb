@@ -1,5 +1,6 @@
 "use client";
 
+import { isBot } from "@/lib/isBot";
 import { useEffect, useRef, useState } from "react";
 import "mapbox-gl/dist/mapbox-gl.css";
 import type { PersonPlace } from "@/lib/matcha-people";
@@ -48,7 +49,8 @@ export function PersonMap({ places, allLabel, label }: { places: PersonPlace[]; 
     (async () => {
       const mapboxgl = (await import("mapbox-gl")).default;
       if (cancelled || !box.current) return;
-      mapboxgl.accessToken = token;
+      if (isBot()) return;
+    mapboxgl.accessToken = token;
       const first = places.filter((p) => p.view === places[0].view);
       const map = new mapboxgl.Map({ container: el, style: "mapbox://styles/mapbox/light-v11", center: [first[0].lng, first[0].lat], zoom: 5, minZoom: 1, attributionControl: true, cooperativeGestures: true });
       map.addControl(new mapboxgl.NavigationControl({ showCompass: false }), "top-right");

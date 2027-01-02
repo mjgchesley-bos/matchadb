@@ -1,5 +1,6 @@
 "use client";
 
+import { isBot } from "@/lib/isBot";
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import mapboxgl from "mapbox-gl";
 import "mapbox-gl/dist/mapbox-gl.css";
@@ -43,6 +44,7 @@ function TownMap({ spots, label }: { spots: Spot[]; label: string }) {
   const token = process.env.NEXT_PUBLIC_MAPBOX_TOKEN;
   useEffect(() => {
     if (!ref.current || !token || !spots.length) return;
+    if (isBot()) return;
     mapboxgl.accessToken = token;
     const pick = (xs: number[], q: number) => [...xs].sort((a, b) => a - b)[Math.round((xs.length - 1) * q)];
     const lats = spots.map((s) => s.lat), lngs = spots.map((s) => s.lng);

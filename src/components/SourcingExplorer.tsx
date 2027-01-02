@@ -1,5 +1,6 @@
 "use client";
 
+import { isBot } from "@/lib/isBot";
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "@/i18n/Link";
 import mapboxgl from "mapbox-gl";
@@ -253,6 +254,7 @@ export function SourcingExplorer({ locations, totalProducts }: { locations: MapL
   useEffect(() => {
     const token = process.env.NEXT_PUBLIC_MAPBOX_TOKEN;
     if (!containerRef.current || mapRef.current || !token) return;
+    if (isBot()) return;
     mapboxgl.accessToken = token;
         const map = new mapboxgl.Map({
       container: containerRef.current,

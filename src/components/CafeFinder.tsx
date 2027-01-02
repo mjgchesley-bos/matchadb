@@ -1,5 +1,6 @@
 "use client";
 
+import { isBot } from "@/lib/isBot";
 import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "@/i18n/Link";
 import mapboxgl from "mapbox-gl";
@@ -250,6 +251,7 @@ export function CafeFinder({ contactEmail, initialRegion = "us", explicitRegion 
   useEffect(() => {
     const token = process.env.NEXT_PUBLIC_MAPBOX_TOKEN;
     if (!containerRef.current || mapRef.current || !token) return;
+    if (isBot()) return;
     mapboxgl.accessToken = token;
     const map = new mapboxgl.Map({ container: containerRef.current, style: "mapbox://styles/mapbox/light-v11", bounds: regionByKey(initialRegion).bounds, fitBoundsOptions: { padding: 20 } });
     mapRef.current = map;

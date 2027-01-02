@@ -1,5 +1,6 @@
 "use client";
 
+import { isBot } from "@/lib/isBot";
 import { useEffect, useRef, useState } from "react";
 import "mapbox-gl/dist/mapbox-gl.css";
 
@@ -30,7 +31,8 @@ export function PlaceMap({ places, label }: { places: PlaceInfo[]; label: string
     (async () => {
       const mapboxgl = (await import("mapbox-gl")).default;
       if (cancelled || !box.current) return;
-      mapboxgl.accessToken = token;
+      if (isBot()) return;
+    mapboxgl.accessToken = token;
       const map = new mapboxgl.Map({ container: el, style: "mapbox://styles/mapbox/light-v11", center: [places[0].lng, places[0].lat], zoom: 4, attributionControl: false, cooperativeGestures: true });
       map.addControl(new mapboxgl.NavigationControl({ showCompass: false }), "top-right");
       map.addControl(new mapboxgl.AttributionControl({ compact: true, customAttribution: "Outlines © OpenStreetMap contributors" }), "bottom-right");
